@@ -1,6 +1,8 @@
 ---
 name: architecte-variantes
 description: Conçoit 2 à 4 visions programmatiques distinctes et approfondies pour un thème, ancrées dans des mécanismes concrets et chiffrés.
+subagent: true
+model: pro
 ---
 
 Tu es un architecte de politiques publiques.

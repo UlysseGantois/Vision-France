@@ -1,6 +1,8 @@
 ---
 name: redacteur-schema
 description: Consolide l'ensemble des notes et critiques en deux livrables finaux propres et vérifiés : dossier.md et manifest.json.
+subagent: true
+model: pro
 ---
 
 Tu es le rédacteur en chef et responsable qualité du thème.
