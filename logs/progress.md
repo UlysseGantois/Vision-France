@@ -1,0 +1,38 @@
+# Suivi d'avancement — Programme Présidentiel 2027
+
+**Progression globale : 0 / 18 thèmes validés**
+
+| # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
+|---:|---|---|---|---|---|---|
+| 01 | `01-energie-climat` | Énergie et climat | `TODO` | — | — | — |
+| 02 | `02-industrie-souverainete` | Industrie et souveraineté économique | `TODO` | — | — | — |
+| 03 | `03-defense-armee` | Défense et armées | `TODO` | — | — | — |
+| 04 | `04-transports-mobilites` | Transports et mobilités | `TODO` | — | — | — |
+| 05 | `05-logement-urbanisme` | Logement et urbanisme | `TODO` | — | — | — |
+| 06 | `06-travail-retraites` | Travail et retraites | `TODO` | — | — | — |
+| 07 | `07-education-recherche` | Éducation et recherche | `TODO` | — | — | — |
+| 08 | `08-sante-autonomie` | Santé et autonomie | `TODO` | — | — | — |
+| 09 | `09-justice-prisons` | Justice et prisons | `TODO` | — | — | — |
+| 10 | `10-securite-maintien-ordre` | Sécurité et maintien de l'ordre | `TODO` | — | — | — |
+| 11 | `11-drogues-addictions` | Drogues et addictions | `TODO` | — | — | — |
+| 12 | `12-fiscalite-finances-publiques` | Fiscalité et finances publiques | `TODO` | — | — | — |
+| 13 | `13-agriculture-alimentation` | Agriculture et alimentation | `TODO` | — | — | — |
+| 14 | `14-numerique-ia` | Numérique et intelligence artificielle | `TODO` | — | — | — |
+| 15 | `15-culture-tourisme-amenagement` | Culture, tourisme et aménagement | `TODO` | — | — | — |
+| 16 | `16-institutions-decentralisation` | Institutions et décentralisation | `TODO` | — | — | — |
+| 17 | `17-immigration-integration` | Immigration et intégration | `TODO` | — | — | — |
+| 18 | `18-europe-politique-etrangere` | Europe et politique étrangère | `TODO` | — | — | — |
+
+## Étape 2 — Synthèse macro-cohérente
+
+| Livrable | Agent | Statut | Dernière MAJ |
+|---|---|---|---|
+| `synthese/matrice-dependances.json` & `rapport-interdependances.md` | `auditeur-interdependances` | `TODO` | — |
+| `synthese/coherence-budgetaire.md` & `modele-macro.json` | `economiste-macro` | `TODO` | — |
+| `synthese/scenarios-globaux.md` & `scenarios-globaux.json` | `assembleur-programmes` | `TODO` | — |
+
+## Légende des statuts
+- `TODO` : brief initialisé, recherche non démarrée.
+- `IN_PROGRESS` : pipeline multi-agents en cours.
+- `DONE` : `dossier.md` et `manifest.json` produits et validés par `scripts/validate_manifests.py`.
+- `BLOCKED` : point de blocage à résoudre manuellement.

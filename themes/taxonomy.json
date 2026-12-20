@@ -1,0 +1,169 @@
+{
+  "projet": "Programme Présidentiel 2027",
+  "horizon": "2027-2037",
+  "version": "1.0",
+  "themes": [
+    {
+      "id": "01-energie-climat",
+      "numero": 1,
+      "titre": "Énergie et climat",
+      "pole": "Economie, transition et souverainete",
+      "perimetre_synthetique": "Mix électrique, nucléaire et ENR, réseaux, marché européen de l'électricité, décarbonation de la chaleur et de l'industrie, signal-prix carbone, eau et adaptation climatique.",
+      "pays_benchmarks_prioritaires": ["Suède", "Allemagne", "Danemark", "Espagne"],
+      "liens_prioritaires": ["02-industrie-souverainete", "04-transports-mobilites", "05-logement-urbanisme", "12-fiscalite-finances-publiques", "13-agriculture-alimentation", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "02-industrie-souverainete",
+      "numero": 2,
+      "titre": "Industrie et souveraineté économique",
+      "pole": "Economie, transition et souverainete",
+      "perimetre_synthetique": "Réindustrialisation, chaînes de valeur critiques, compétitivité hors-prix et coût, financement productif, commande publique, foncier et normes industrielles, politique commerciale.",
+      "pays_benchmarks_prioritaires": ["Allemagne", "Pays-Bas", "Suède", "Italie"],
+      "liens_prioritaires": ["01-energie-climat", "03-defense-armee", "06-travail-retraites", "07-education-recherche", "12-fiscalite-finances-publiques", "14-numerique-ia", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "03-defense-armee",
+      "numero": 3,
+      "titre": "Défense et armées",
+      "pole": "Regalien et affaires etrangeres",
+      "perimetre_synthetique": "Format des armées, dissuasion nucléaire, haute intensité, stocks et BITD, réserve, espace et cyberdéfense militaire, LPM, OTAN et défense européenne.",
+      "pays_benchmarks_prioritaires": ["Royaume-Uni", "Suède", "Allemagne", "Pologne"],
+      "liens_prioritaires": ["02-industrie-souverainete", "10-securite-maintien-ordre", "12-fiscalite-finances-publiques", "14-numerique-ia", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "04-transports-mobilites",
+      "numero": 4,
+      "titre": "Transports et mobilités",
+      "pole": "Economie, transition et souverainete",
+      "perimetre_synthetique": "Rail (fret, RER métropolitains, petites lignes, concurrence), route et périurbain, électrification des flottes, aérien et maritime, tarification et péages, gouvernance AOM et SNCF.",
+      "pays_benchmarks_prioritaires": ["Suisse", "Allemagne", "Pays-Bas", "Espagne"],
+      "liens_prioritaires": ["01-energie-climat", "05-logement-urbanisme", "12-fiscalite-finances-publiques", "15-culture-tourisme-amenagement", "16-institutions-decentralisation"]
+    },
+    {
+      "id": "05-logement-urbanisme",
+      "numero": 5,
+      "titre": "Logement et urbanisme",
+      "pole": "Territoires et cadre de vie",
+      "perimetre_synthetique": "Construction, foncier et ZAN, densification, logement social (HLM), locatif privé et encadrement des loyers, DPE et rénovation thermique, copropriétés, sans-abrisme.",
+      "pays_benchmarks_prioritaires": ["Autriche", "Suisse", "Pays-Bas", "Royaume-Uni"],
+      "liens_prioritaires": ["01-energie-climat", "04-transports-mobilites", "12-fiscalite-finances-publiques", "15-culture-tourisme-amenagement", "16-institutions-decentralisation", "17-immigration-integration"]
+    },
+    {
+      "id": "06-travail-retraites",
+      "numero": 6,
+      "titre": "Travail et retraites",
+      "pole": "Social et capital humain",
+      "perimetre_synthetique": "Marché du travail, assurance chômage, temps de travail, salaires et partage de la valeur, formation continue, dialogue social, système de retraites (répartition, capitalisation, âge, pénibilité).",
+      "pays_benchmarks_prioritaires": ["Danemark", "Pays-Bas", "Suède", "Allemagne"],
+      "liens_prioritaires": ["02-industrie-souverainete", "07-education-recherche", "08-sante-autonomie", "12-fiscalite-finances-publiques", "17-immigration-integration"]
+    },
+    {
+      "id": "07-education-recherche",
+      "numero": 7,
+      "titre": "Éducation et recherche",
+      "pole": "Social et capital humain",
+      "perimetre_synthetique": "Enseignement primaire, secondaire et professionnel, carte scolaire, public et privé sous contrat, statut des enseignants, enseignement supérieur et grandes écoles, recherche publique et transfert.",
+      "pays_benchmarks_prioritaires": ["Suède", "Suisse", "Pays-Bas", "Corée du Sud"],
+      "liens_prioritaires": ["02-industrie-souverainete", "06-travail-retraites", "12-fiscalite-finances-publiques", "14-numerique-ia", "17-immigration-integration"]
+    },
+    {
+      "id": "08-sante-autonomie",
+      "numero": 8,
+      "titre": "Santé et autonomie",
+      "pole": "Social et capital humain",
+      "perimetre_synthetique": "Hôpital et cliniques, médecine de ville et déserts médicaux, prévention, santé mentale, régulation Ondam et complémentaires, médicament, perte d'autonomie et grand âge.",
+      "pays_benchmarks_prioritaires": ["Allemagne", "Pays-Bas", "Suisse", "Danemark"],
+      "liens_prioritaires": ["06-travail-retraites", "11-drogues-addictions", "12-fiscalite-finances-publiques", "13-agriculture-alimentation", "14-numerique-ia", "17-immigration-integration"]
+    },
+    {
+      "id": "09-justice-prisons",
+      "numero": 9,
+      "titre": "Justice et prisons",
+      "pole": "Regalien et affaires etrangeres",
+      "perimetre_synthetique": "Justice civile, pénale et administrative, délais et moyens humains, politique pénale et peines, prisons et alternatives à l'incarcération, prévention de la récidive, justice des mineurs, indépendance du parquet.",
+      "pays_benchmarks_prioritaires": ["Pays-Bas", "Danemark", "Allemagne", "Belgique"],
+      "liens_prioritaires": ["10-securite-maintien-ordre", "11-drogues-addictions", "12-fiscalite-finances-publiques", "14-numerique-ia", "16-institutions-decentralisation"]
+    },
+    {
+      "id": "10-securite-maintien-ordre",
+      "numero": 10,
+      "titre": "Sécurité et maintien de l'ordre",
+      "pole": "Regalien et affaires etrangeres",
+      "perimetre_synthetique": "Police nationale, gendarmerie, polices municipales et sécurité privée, prévention et répression de la délinquance, crime organisé, maintien de l'ordre, déontologie et contrôle, outils technologiques et vidéo.",
+      "pays_benchmarks_prioritaires": ["Royaume-Uni", "Allemagne", "Pays-Bas", "Belgique"],
+      "liens_prioritaires": ["03-defense-armee", "09-justice-prisons", "11-drogues-addictions", "14-numerique-ia", "16-institutions-decentralisation", "17-immigration-integration"]
+    },
+    {
+      "id": "11-drogues-addictions",
+      "numero": 11,
+      "titre": "Drogues et addictions",
+      "pole": "Social et capital humain",
+      "perimetre_synthetique": "Régime légal et régulation des substances (cannabis, cocaïne, opioïdes, drogues de synthèse, alcool, tabac) et addictions comportementales, réduction des risques, soins addictologiques, économie des trafics.",
+      "pays_benchmarks_prioritaires": ["Portugal", "Suisse", "Pays-Bas", "Canada"],
+      "liens_prioritaires": ["08-sante-autonomie", "09-justice-prisons", "10-securite-maintien-ordre", "12-fiscalite-finances-publiques", "14-numerique-ia"]
+    },
+    {
+      "id": "12-fiscalite-finances-publiques",
+      "numero": 12,
+      "titre": "Fiscalité et finances publiques",
+      "pole": "Economie, transition et souverainete",
+      "perimetre_synthetique": "Structure des prélèvements (IR, TVA, IS, capital, successions, impôts locaux), niches fiscales, revue et maîtrise des dépenses publiques, trajectoire dette et déficit, conformité aux règles européennes.",
+      "pays_benchmarks_prioritaires": ["Suède", "Pays-Bas", "Danemark", "Suisse"],
+      "liens_prioritaires": ["01-energie-climat", "02-industrie-souverainete", "05-logement-urbanisme", "06-travail-retraites", "16-institutions-decentralisation", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "13-agriculture-alimentation",
+      "numero": 13,
+      "titre": "Agriculture et alimentation",
+      "pole": "Territoires et cadre de vie",
+      "perimetre_synthetique": "Revenu agricole et partage de la valeur, renouvellement des générations et foncier agricole, PAC, pesticides, eau, élevage et méthane, souveraineté protéique, agroécologie et agriculture de précision, accès à une alimentation saine.",
+      "pays_benchmarks_prioritaires": ["Pays-Bas", "Danemark", "Allemagne", "Espagne"],
+      "liens_prioritaires": ["01-energie-climat", "02-industrie-souverainete", "08-sante-autonomie", "15-culture-tourisme-amenagement", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "14-numerique-ia",
+      "numero": 14,
+      "titre": "Numérique et intelligence artificielle",
+      "pole": "Economie, transition et souverainete",
+      "perimetre_synthetique": "Infrastructures (cloud, data centers, fibre et 5G), IA (capacités de calcul, modèles, adoption PME et État), régulation des plateformes (DSA/DMA, mineurs, désinformation), cybersécurité civile, État plateforme.",
+      "pays_benchmarks_prioritaires": ["Danemark", "Royaume-Uni", "Allemagne", "Corée du Sud"],
+      "liens_prioritaires": ["01-energie-climat", "02-industrie-souverainete", "03-defense-armee", "07-education-recherche", "10-securite-maintien-ordre", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "15-culture-tourisme-amenagement",
+      "numero": 15,
+      "titre": "Culture, tourisme et aménagement",
+      "pole": "Territoires et cadre de vie",
+      "perimetre_synthetique": "Politique culturelle (exception culturelle, audiovisuel public, patrimoine, intermittence), gestion des flux touristiques et surtourisme, aménagement territorial (villes moyennes, ruralité, services de proximité).",
+      "pays_benchmarks_prioritaires": ["Espagne", "Royaume-Uni", "Autriche", "Suisse"],
+      "liens_prioritaires": ["04-transports-mobilites", "05-logement-urbanisme", "12-fiscalite-finances-publiques", "13-agriculture-alimentation", "16-institutions-decentralisation"]
+    },
+    {
+      "id": "16-institutions-decentralisation",
+      "numero": 16,
+      "titre": "Institutions et décentralisation",
+      "pole": "Regalien et affaires etrangeres",
+      "perimetre_synthetique": "Ve République (régime, mode de scrutin, 49.3, référendum, rôle du Parlement), millefeuille territorial, autonomie fiscale locale, différenciation et Outre-mer, fonction publique, simplification normative.",
+      "pays_benchmarks_prioritaires": ["Suisse", "Allemagne", "Espagne", "Danemark"],
+      "liens_prioritaires": ["04-transports-mobilites", "05-logement-urbanisme", "09-justice-prisons", "10-securite-maintien-ordre", "12-fiscalite-finances-publiques", "15-culture-tourisme-amenagement"]
+    },
+    {
+      "id": "17-immigration-integration",
+      "numero": 17,
+      "titre": "Immigration et intégration",
+      "pole": "Regalien et affaires etrangeres",
+      "perimetre_synthetique": "Gestion des flux (travail, études, famille, asile), contrôle des frontières et OQTF, Schengen et Pacte Asile-Migration, intégration (langue, emploi, reconnaissance des diplômes, laïcité, mixité), accès aux droits sociaux.",
+      "pays_benchmarks_prioritaires": ["Danemark", "Allemagne", "Pays-Bas", "Canada"],
+      "liens_prioritaires": ["05-logement-urbanisme", "06-travail-retraites", "07-education-recherche", "08-sante-autonomie", "10-securite-maintien-ordre", "18-europe-politique-etrangere"]
+    },
+    {
+      "id": "18-europe-politique-etrangere",
+      "numero": 18,
+      "titre": "Europe et politique étrangère",
+      "pole": "Regalien et affaires etrangeres",
+      "perimetre_synthetique": "Gouvernance et budget de l'UE, dette commune, élargissement, marché unique et commerce européen, relation franco-allemande, autonomie stratégique (États-Unis, Chine), Afrique et Méditerranée, APD, multilatéralisme.",
+      "pays_benchmarks_prioritaires": ["Allemagne", "Pays-Bas", "Italie", "Espagne"],
+      "liens_prioritaires": ["01-energie-climat", "02-industrie-souverainete", "03-defense-armee", "12-fiscalite-finances-publiques", "13-agriculture-alimentation", "17-immigration-integration"]
+    }
+  ]
+}
