@@ -1,0 +1,127 @@
+{
+  "version": "1.0",
+  "max_concurrency": 2,
+  "default_timeout_sec": 1200,
+  "ignore_user_config": true,
+  "retry_escalation": {
+    "escalate_after_validation_failures": 2,
+    "effort_ladder": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max",
+      "ultra"
+    ],
+    "persistent_allowed_models": [
+      "gpt-6.3-astra"
+    ]
+  },
+  "model_catalog": {
+    "gpt-6.3-astra": {
+      "description": "Most capable",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra", "persistent"]
+    },
+    "gpt-6.2-astra": {
+      "description": "Complex coding and professional work",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-6.2-sol": {
+      "description": "Fast everyday coding",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-6.1-terra": {
+      "description": "Visual understanding and computer use",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-6.1-sol": {
+      "description": "Previous-generation coding",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-6-astra": {
+      "description": "Previous-generation advanced reasoning",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-6-sol": {
+      "description": "Legacy coding",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-6-luna": {
+      "description": "Fast, affordable tasks",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    },
+    "gpt-5.6-luna": {
+      "description": "Legacy lightweight model",
+      "allowed_efforts": ["low", "medium", "high", "xhigh", "max", "ultra"]
+    }
+  },
+  "roles": {
+    "exploration": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "write_access": false,
+      "search": true,
+      "description": "Recherche factuelle, état des lieux et benchmarks européens avec web search."
+    },
+    "extraction": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "write_access": false,
+      "search": false,
+      "description": "Extraction structurée en JSON conforme à un schéma à partir de notes validées."
+    },
+    "architecte_variantes": {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": false,
+      "description": "Conception de 2 à 4 variantes programmatiques contrastées, chiffrées et articulées."
+    },
+    "critique": {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": true,
+      "description": "Crash-test contradictoire (effets pervers, chiffrage, droit UE/Constitution, transposabilité)."
+    },
+    "redaction_dossier": {
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "write_access": false,
+      "search": true,
+      "description": "Consolidation du dossier final complet et vérifications web des sources signalées faibles."
+    },
+    "synthese_macro": {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": true,
+      "description": "Audit d'interdépendances, bouclage macro-budgétaire et assemblage de méta-programmes."
+    },
+    "fix_validation": {
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "write_access": false,
+      "search": false,
+      "description": "Correction chirurgicale après échec de validation schéma ou cohérence numérique."
+    },
+    "micro_triage": {
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "write_access": false,
+      "search": false,
+      "description": "Tâches légères de classification, vérification rapide ou formatage minimal."
+    }
+  },
+  "agent_to_role": {
+    "etat-des-lieux": "exploration",
+    "benchmark-voisins": "exploration",
+    "architecte-variantes": "architecte_variantes",
+    "avocat-du-diable": "critique",
+    "redacteur-schema": "redaction_dossier",
+    "redacteur-schema-json": "extraction",
+    "auditeur-interdependances": "synthese_macro",
+    "economiste-macro": "synthese_macro",
+    "assembleur-programmes": "synthese_macro"
+  }
+}
