@@ -1,6 +1,6 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 1 / 18 thèmes validés**
+**Progression globale : 2 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 08 | `08-sante-autonomie` | Santé et autonomie | `TODO` | — | — | — |
 | 09 | `09-justice-prisons` | Justice et prisons | `TODO` | — | — | — |
 | 10 | `10-securite-maintien-ordre` | Sécurité et maintien de l'ordre | `TODO` | — | — | — |
-| 11 | `11-drogues-addictions` | Drogues et addictions | `TODO` | — | — | — |
+| 11 | `11-drogues-addictions` | Drogues et addictions | `DONE` | 4 | OK (9250 mots) | 2026-12-21 |
 | 12 | `12-fiscalite-finances-publiques` | Fiscalité et finances publiques | `TODO` | — | — | — |
 | 13 | `13-agriculture-alimentation` | Agriculture et alimentation | `TODO` | — | — | — |
 | 14 | `14-numerique-ia` | Numérique et intelligence artificielle | `TODO` | — | — | — |

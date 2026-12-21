@@ -1,0 +1,742 @@
+{
+  "theme_id": "11-drogues-addictions",
+  "titre": "Drogues et addictions",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La politique française des drogues et addictions souffre d'un double déséquilibre structurel : elle consacre ~1,8 Md€/an à la répression des stupéfiants (309 800 mis en cause pour usage simple en 2025, AFD recouvrée à ~24 % avec 1,1 Md€ de reste à recouvrer) sans enrayer la diffusion du narcotrafic (79 % des communes) ni la baisse du prix réel de la cocaïne pure (~73 % de pureté), tout en sous-taxant massivement le vin tranquille (4,19 €/hl en 2026, ~3 centimes/bouteille) face à 41 080 décès annuels liés à l'alcool contre ~1 230 pour l'ensemble des drogues illicites. À cela s'ajoutent un délai moyen d'attente de 58 jours en CSAPA (IGAS, septembre 2026) et la dépendance structurelle des jeux d'argent (14,1 Md€ de PBJ en 2025) aux parieurs excessifs.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Coût social annuel (Tabac / Alcool / Drogues illicites)",
+        "valeur": "156 Md€ / 102 Md€ / 7,7 Md€ (base 2019 ; ~185 / ~121 / ~9,1 Md€ en €2026 ; Cour des comptes 2024 : 8,9 Md€ illicites)",
+        "annee": "2019 / 2024",
+        "source": "OFDT — Pierre Kopp (2023) & Cour des comptes (nov. 2024)",
+        "url": "https://www.ofdt.fr/publications/le-cout-social-des-drogues-estimation-en-france-en-2019"
+      },
+      {
+        "indicateur": "Solde net annuel pour les finances publiques (Tabac / Alcool / Illicites)",
+        "valeur": "-1,7 Md€ / -3,3 Md€ / -2,0 Md€ par an (après économies de retraites non versées)",
+        "annee": "2019 (pub. 2023)",
+        "source": "OFDT — Pierre Kopp (2023)",
+        "url": "https://www.ofdt.fr/publications/le-cout-social-des-drogues-estimation-en-france-en-2019"
+      },
+      {
+        "indicateur": "Mortalité évitable annuelle (Tabac / Alcool / Illicites)",
+        "valeur": "73 189 / 41 080 / ~1 230 décès",
+        "annee": "2019 (pub. 2023)",
+        "source": "OFDT — Pierre Kopp (2023)",
+        "url": "https://www.ofdt.fr/publications/le-cout-social-des-drogues-estimation-en-france-en-2019"
+      },
+      {
+        "indicateur": "Alcool pur commercialisé par habitant (15+) et tarif accise vin 2026",
+        "valeur": "9,75 L AP/hab. (~5,7 M hlap, 52 % vin) ; vin tranquille taxé à 4,19 €/hl (spiritueux : 1 932,42 €/hlap)",
+        "annee": "2024 / 2026",
+        "source": "OFDT (bilan 2024) & DGDDI / Douane (tarifs 2026)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHemGFroCYd06RLN632GMaxMhG2p2GNvGfXB4CMl2ejNozdhcmhBWZn0Peaw39s3NZk5re6kl3iO3oOxt-zTyU1g8PZCJ9WILnkxoxKLhMNXyUxpL58U4DeN4xjTPU_xGemdbtiS7O8jHN9xyta12zscvAxzgrZn4I14eqoUQ=="
+      },
+      {
+        "indicateur": "Tabagisme quotidien (adultes 18-75 ans & jeunes 16 ans) et écart fiscal",
+        "valeur": "18 % adultes (-4 M fumeurs vs 2014) ; 3,1 % à 16 ans ; marché hors réseau estimé à 17,7 % (~4,3 Md€)",
+        "annee": "2023-2024",
+        "source": "Santé publique France, OFDT (ESPAD 2024) & Douane/MILDECA (TAFE)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMtx31yh8hHxtwLip4JVgjj--_JARljLuEJAQJIKRFvh8caHN6wIi7nRoNUkmAvCu8xptH8ugIOiDMUeLWA3c1rgnShZPLJ2Fsw0mBlzdc0QPzmAH-iiNtwd897_soMEf0Ho1dCaeZ7gfFj0rCn5PC-msMy6N0OEVVKo_H1eaPN21ncT5kytH7FQvPb6SVAt-FbDq734"
+      },
+      {
+        "indicateur": "Cocaïne : usagers annuels, pureté moyenne et saisies",
+        "valeur": "1,1 M usagers/an ; pureté ~73 % ; 53,5 t saisies (2024) et 84,3 t consolidées (2025, dont 31,26 t par la Douane seule)",
+        "annee": "2023-2025",
+        "source": "OFDT & Direction générale des douanes (Budget.gouv.fr)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaIwBO8Zrisa9pFKx_cCdWJQpmctT14p1hQTSuHWYiq06qRqoAWHO2zQdEyGXK71gnbGS6hSIEsjRBbQfz9RWd2W_Pq7fXdQ0j1PvEJ5YhUQ5U3wXDx8p1x9XEu8Uj17Or4FLdXJi9W4q8B_2KMLkRYQ=="
+      },
+      {
+        "indicateur": "Répression de l'usage simple, AFD et confiscations définitives",
+        "valeur": "309 800 mis en cause (2025) ; ~220 000 AFD stup. (2024, ~24 % payés, 1,1 Md€ RAR) ; 145 M€ reversés par AGRASC (toutes infractions)",
+        "annee": "2024-2025",
+        "source": "Cour des comptes (avril 2026) & AGRASC bilan 2025",
+        "url": "https://www.ccomptes.fr/fr/publications/le-bilan-des-amendes-forfaitaires-delictuelles"
+      },
+      {
+        "indicateur": "Emprise territoriale, coût de répression et délai CSAPA",
+        "valeur": "79 % des communes touchées ; 1,8 Md€/an répression ; 110 morts règlements de comptes (2024) ; 58 jours d'attente CSAPA",
+        "annee": "2022-2026",
+        "source": "Cour des comptes (nov. 2024) & IGAS (sept. 2026)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoLebrpdZVR8K3ffgtrTzsoGL30mAY_ah0dLAkSoO6_I68F6JNlsyopwTqq84C53hF4FeOHNHmmvqFlP9qlGwNmoZTkOmnQA6CXu100t4R72FZlUrfyKkt0P7VNscybEYnDZRBhUMNHoQpe-xae54FsJnlq9xtIU6oS3sgbaMkAnvYGw=="
+      },
+      {
+        "indicateur": "Jeux d'argent et de hasard : produit brut (PBJ) et joueurs excessifs",
+        "valeur": "PBJ 14,1 Md€ (+3,0 %), dont 2,61 Md€ en ligne ; ~1,4 M risque modéré et ~370 000 joueurs excessifs",
+        "annee": "2025",
+        "source": "Autorité nationale des jeux (ANJ)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRRCt3_TLrOC9tp6zlZx35s7WNqUPmdL1bt59cKbk6iAJzrH35s7WNqUPmdL1bt59cKbk6iAJzrH-pFYqE0wJlB21U1qeCw9M4CjDgxA7qPzU6cM_yluapzBlv51Ct-xPUUaXe0HG4zmING435HDk3Yccn4VUJQ37mTBuM1wqs"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "Les taxes sur le tabac et l'alcool rapportent net à l'État.",
+        "realite_empirique": "Faux sur le solde budgétaire complet : même après économies de retraites non versées, le tabac (-1,7 Md€/an) et l'alcool (-3,3 Md€/an) creusent les finances publiques, les accises ne couvrant qu'un peu plus de la moitié des soins publics alcool (7,8 Md€ base 2019).",
+        "source": "OFDT — Pierre Kopp (2023)"
+      },
+      {
+        "idee_recue": "La hausse des prix du tabac crée un marché parallèle dépassant 33 %.",
+        "realite_empirique": "L'étude publique indépendante TAFE chiffre le marché hors réseau à 17,7 % (surtout achats transfrontaliers, écart fiscal ~4,3 Md€), contre 33,2 % dans le rapport KPMG financé par Philip Morris, tandis que le tabagisme adulte a chuté de 25 % à 18 % en dix ans.",
+        "source": "Douanes / MILDECA (TAFE 2023) & Santé publique France (2024)"
+      },
+      {
+        "idee_recue": "Les drogues illicites tuent et coûtent plus cher à la société que l'alcool.",
+        "realite_empirique": "L'ordre de grandeur sanitaire est inverse : 41 080 décès/an et 246 000 hospitalisations pour l'alcool (102 Md€ base 2019) contre ~1 230 décès pour les drogues illicites (7,7 à 8,9 Md€), bien que les illicites génèrent des externalités criminelles spécifiques (110 morts en 2024).",
+        "source": "OFDT — Kopp (2023) & Cour des comptes (2024)"
+      },
+      {
+        "idee_recue": "La dépénalisation fait exploser la consommation de drogue chez les jeunes.",
+        "realite_empirique": "Ni au Portugal (dépénalisation depuis 2001), ni dans les évaluations allemandes EKOCAN (2025-2026), ni dans la méta-analyse JAACAP (2024) sur les modèles non commerciaux ; seule la légalisation commerciale agressive est associée à des hausses modestes chez les jeunes adultes.",
+        "source": "Pawar et al. (2024, JAACAP), UKE EKOCAN (2025-2026), ICAD Portugal"
+      },
+      {
+        "idee_recue": "Les prisons françaises sont remplies de simples fumeurs de cannabis.",
+        "realite_empirique": "Si ~17-18 % des détenus sont écroués pour infractions aux stupéfiants, l'essentiel relève du trafic, de la récidive ou du cumul d'infractions ; l'usage simple seul est majoritairement orienté vers l'AFD (76 % en 2024). En revanche, 26 % des détenus fument du cannabis quotidiennement en détention.",
+        "source": "OFDT (ESSPRI 2024) & Cour des comptes (avril 2026)"
+      },
+      {
+        "idee_recue": "Multiplier les saisies assèche le marché et les salles supervisées créent un appel d'air.",
+        "realite_empirique": "Malgré des saisies record (53,5 t en 2024 ; 84,3 t consolidées en 2025), le prix du gramme de cocaïne pure a baissé de ~30 % depuis 2012 (pureté ~73 %). Les études COSINUS et Cousien et al. (2024) confirment la baisse des infections et ~11 M€ de coûts médicaux évités sur 10 ans sans hausse de criminalité locale.",
+        "source": "OFDT, Inserm (2021) & Cousien et al. (2024, BMC Public Health)"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "dissuasion-patrimoniale-ciblee",
+      "nom": "Dissuasion patrimoniale ciblée",
+      "axe_strategique": "Prohibition maintenue x Frappe financière et dissuasion graduée",
+      "vision_directrice": "Cette doctrine refuse de banaliser par la loi des substances addictives et concentrées (résine à 29 % THC, cocaïne à 73 %), tout en rompant avec l'inefficacité prouvée du statu quo répressif (7 enquêteurs anti-blanchiment centraux à l'OFAST fin 2024, AFD recouvrée à ~24 %). Elle concentre l'appareil régalien sur les profits criminels, la corruption portuaire et la récidive, avec des sanctions proportionnées réellement exécutées et sans bouleverser la fiscalité viticole.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Choc patrimonial, portuaire et anti-corruption",
+          "description": "Recrutement de +150 enquêteurs financiers/cyber avec grille salariale dérogatoire (type DGSE/Tracfin) et +300 douaniers équipés de scanners sur Le Havre, Marseille, Dunkerque et les Antilles, avec audits anti-corruption et renforcement du PNACO (loi n° 2025-532).",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Remplacement du tout-AFD par la dissuasion graduée proportionnée",
+          "description": "Suppression de l'AFD automatique. Primo-interpellation : avertissement probatoire tracé ou amende proportionnée au revenu / jour-amende. Récidive ou cocaïne/opioïdes : injonction de soin financée ou travail d'intérêt général rapide (TIG) pour éviter l'insolvabilité et la fuite impunie.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Coopération numérique légale et traçabilité tabac",
+          "description": "Coopération judiciaire ciblée sur les métadonnées, les drones de livraison et les flux crypto (interdiction des mixeurs), sans porte dérobée affaiblissant le chiffrement E2EE. Mise en place d'une traçabilité publique indépendante du tabac et contrôles frontaliers accrus.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Encadrement publicitaire strict des jeux en ligne",
+          "description": "Complétant la taxe publicitaire de 15 % déjà instaurée par la LFSS 2025, restriction des horaires TV et des incitations promotionnelles à l'acquisition (calibrée pour résister aux annulations judiciaires espagnoles) et renforcement du contrôle algorithmique par l'ANJ.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Prévention scolaire CPS et socle TSO/naloxone sanctuarisé",
+          "description": "Déploiement ciblé des programmes probants Unplugged (collège) et Good Behavior Game (primaire), maintien intégral des TSO (~87 % de couverture) et généralisation de la naloxone à emporter pour éviter le désastre sanitaire suédois pré-naloxone, sans extension des HSA.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Belgique / Pays-Bas (Anvers & Rotterdam)",
+          "politique": "Programme Secure Chain et sécurisation portuaire intégrée (2024-2025)",
+          "resultat_observe": "Chute de 40 à 50 % des saisies portuaires locales sur Anvers/Rotterdam sans baisse démontrée de la pureté ni des traces dans les eaux usées (effet matelas d'eau).",
+          "condition_transposition_france": "Exige une coordination européenne stricte pour éviter le report vers les ports secondaires français et les Antilles, ainsi que des audits anti-corruption sur des ports moins intégrés.",
+          "source": "Global Initiative / EUDA (2025)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0g1jCHIRCvARE7uoIpQA3cfMBng_b_T2cLksWksozXJDzsuJxiqQCKDOzRWlniXqOZAfy-Vn5U6EPzHPKop6MlCVO12X7bB0tlJpFlgJ8sx9apaDYIuGeuep1Qf55GDUe9qmZnCCuK9WdB-rSmBuVY3aR3q2nLWbnWbNyhUEM-UJ7KpJRRztz-dAdiiT6d453TCYE25No-bPi8fG5-LCHsH9ovmcYe9Ho"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Décret royal 958/2020 (encadrement publicitaire strict des jeux d'argent en ligne)",
+          "resultat_observe": "Baisse de 58 % du flux de nouveaux comptes joueurs selon la DGOJ ; toutefois la Cour suprême espagnole a annulé en avril 2024 plusieurs restrictions (bonus d'acquisition, célébrités, réseaux sociaux).",
+          "condition_transposition_france": "Impose une base législative nationale proportionnée et un calibrage compatible avec la liberté d'entreprendre et les règles de la LFSS 2025 déjà votées.",
+          "source": "DGOJ & Osborne Clarke (avril 2024)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMhOTp-AUWA6GLVLjYt2Xp8iCbnw5ksrN_Y86fJz56CUW2yCdq4qhzfNnCgA8PmebXqxvjBxEyvH0ltVr7axli3HAStRLUH28iaRoSTQAIbQvXVNbvhn6Cq87zT0nsLfuU31QDNn-kV1bln9pjXcc7thn1pEtNiSo51B-ycTfxOCxBEvcdhvzWlkD7mWh4RPyS1_tk5toCNrwNnNZhwRpwMrMF6UObdmSZFBEQ3s1eeQ3DM4SCl7k="
+        },
+        {
+          "pays": "Suède (contre-exemple sanitaire)",
+          "politique": "Tolérance zéro pénale (1988) puis assouplissement pragmatique (naloxone, seringues)",
+          "resultat_observe": "Mortalité par drogue historiquement parmi les plus hautes d'UE (>60-80/million hab.), puis baisse >35 % dès la généralisation de la naloxone et des seringues stériles.",
+          "condition_transposition_france": "Justifie la sanctuarisation absolue du socle TSO français et de la naloxone à emporter même dans une doctrine pénale ferme.",
+          "source": "NIH/PubMed & bilans sanitaires suédois",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXsRxRPPucZAS7D4GCLCbWSvqb4T6eSCGtDzi3b4JOLk8hSeF5ATNvWeYcE5H4dN3PyTsGG6KzqHlLjwfPQq-kuB7RmWzLIIOXkvU6KzqHlLjwfPQq-kuB7RmWzLIIOXkvU6KzqHlLjwfPQq"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Coût budgétaire net assumé de -0,69 Md€/an sans mobilisation de nouvelles recettes fiscales de rendement.",
+        "Maintien de la loi d'airain de la prohibition (pureté record de la cocaïne et du THC) et statu quo sur les 41 080 décès annuels liés à l'alcool.",
+        "Perdants : usagers récidivistes (sanction réellement exécutée), clubs sportifs dépendant du sponsoring jeux, intermédiaires de blanchiment."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.60,
+        "depenses_central": 0.80,
+        "depenses_max": 1.10,
+        "recettes_min": 0.06,
+        "recettes_central": 0.11,
+        "recettes_max": 0.18,
+        "solde_net_central": -0.69,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Dépenses : +450 ETP grille cyber/douanes + maintenance scanners/scellés/protection témoins/PNACO (0,50 central), places injonction/TIG pour 80k-120k récidivistes (0,18), CPS/naloxone/contrôle (0,12). Recettes : confiscations AGRASC prudentes (0,08 central, base 145 M€ toutes infractions), amendes proportionnées (0,02), jeux net LFSS 2025 (0,01)."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "neutre",
+          "explication": "Effet macroéconomique limité ; la sécurité portuaire évite des perturbations mais peut légèrement alourdir les coûts logistiques."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Aucun choc fiscal sur les produits de grande consommation légaux (vin, bière, tabac inchangés hors tendanciel)."
+        },
+        "emploi": {
+          "tendance": "neutre",
+          "explication": "Création directe limitée (+450 ETP publics) et maintien de l'emploi viticole/brassicole ; risque de désinsertion pour les récidivistes sanctionnés."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "Impact négligeable sur les émissions nationales de gaz à effet de serre."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "Les sanctions pénales/financières sur l'usage et l'absence de prix minimum alcool pèsent davantage sur les ménages modestes."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Impossibilité d'affaiblir le chiffrement E2EE (arrêt CEDH Podchasov c. Russie, 13 févr. 2024).",
+          "Censures du Conseil constitutionnel n° 2025-885 DC (12 juin 2025) excluant l'accès direct du renseignement aux bases fiscales et le dossier-coffre non contradictoire.",
+          "Risque QPC (art. 8 DDHC) écarté en abandonnant la SATD bancaire automatique sans juge au profit du jour-amende/TIG."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Capacité des juridictions, des SPIP et des quartiers haute sécurité à absorber les enquêtes PNACO et les injonctions/TIG.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "10-securite-maintien-ordre",
+          "condition_requise": "Sanctuarisation des effectifs PJ/OFAST anti-blanchiment face aux urgences de voie publique et grille salariale cyber.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Cadre légal de coopération sur les métadonnées, drones et flux crypto conforme à l'arrêt Podchasov.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Coopération policière et douanière renforcée avec Anvers, Rotterdam, Espagne et pays sources latino-américains.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "tension",
+          "description": "Maintien d'environ 17-18 % de détenus ILS et allongement possible des procédures financières complexes."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "tension",
+          "description": "Les places d'injonction aident ponctuellement mais l'inaction fiscale sur l'alcool maintient ~246 000 hospitalisations/an."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Creusement net du solde public de -0,69 Md€/an sans nouvelle assiette fiscale."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Baisse des revenus de sponsoring pour les clubs sportifs professionnels liés aux paris en ligne."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Confiscations plafonnées à +0,05/+0,12 Md€/an (vs +0,25 Md€ irréaliste) compte tenu de la base AGRASC 2025 de 145 M€ toutes infractions confondues.",
+        "Abandon de toute porte dérobée sur le chiffrement E2EE (CEDH Podchasov) et respect des censures du Conseil constitutionnel n° 2025-885 DC.",
+        "Suppression du double comptage sur la taxe publicitaire de 15 % des jeux d'argent déjà votée en LFSS 2025 et abandon de la SATD sans juge (risque QPC et débancarisation).",
+        "Ventilation complète des coûts cachés (grille salariale cyber dérogatoire, maintenance scanners, stockage des scellés, protection des témoins)."
+      ]
+    },
+    {
+      "id": "depenalisation-sanitaire-integrale",
+      "nom": "Dépénalisation sanitaire intégrale",
+      "axe_strategique": "Prohibition du trafic maintenue x Dépénalisation et choc fiscal alcool",
+      "vision_directrice": "Tout en maintenant l'interdit sur la production et le trafic de drogues illicites, cette variante renverse l'hypocrisie sanitaire française : elle remplace l'amende pénale pour usage simple par un accompagnement médico-social à la portugaise (déployé par vagues après ouverture préalable des soins et du logement) et attaque le premier fléau mortel évitable via une accise sur le vin conforme au droit européen (100 €/hl >8,5 % vol.), réduisant simultanément les décès et les inégalités de santé.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Dépénalisation administrative séquencée et ~100 CDDO",
+          "description": "Abrogation du délit d'usage simple et de l'AFD pour toutes les substances. Création de ~100 Commissions départementales de dissuasion et d'orientation, déployées par vagues territoriales sur 2 à 4 ans uniquement lorsque le délai CSAPA passe sous 21 jours et que le Logement d'abord est livré.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Choc capacitaire médico-social, IPA, HSA et héroïne médicalisée",
+          "description": "Doublement progressif de l'ONDAM addictologie (+0,75 Md€/an incluant revalorisation du stock médical et délégation infirmiers IPA/généralistes), ouverture de 15 à 20 HSA, programme THA (diacétylmorphine) pour 1 500 à 2 500 patients réfractaires et cofinancement Logement d'abord.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Accise vin à l'hectolitre conforme Directive 92/83/CEE",
+          "description": "Relèvement progressif sur 5 ans de l'accise vins tranquilles de 4,19 €/hl à 100 €/hl (>8,5 % vol., +0,72 €/bouteille de 75 cl) et taux réduit à 50 €/hl (≤8,5 % vol., incitant à la désalcoolisation), alignement bières/prémix et fin du plafonnement d'indexation (+1,75 %).",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Redevance santé jeux (UK) et trajectoire tabac",
+          "description": "Instauration d'une redevance obligatoire de 0,5 à 1 % du PBJ (modèle britannique Gambling Levy 2025, en sus de la taxe pub 15 % LFSS 2025) affectée aux soins/prévention/recherche, et poursuite de la trajectoire tabac (+5 %/an réel).",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Prévention CPS universelle et cannabis médical",
+          "description": "Généralisation scolaire de Good Behavior Game (primaire) et Unplugged (collège), publication immédiate des décrets d'application de l'article 78 de la LFSS 2024 pour le cannabis médical remboursé.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Portugal",
+          "politique": "Loi 30/2000 (dépénalisation de l'usage, Commissions de dissuasion CDT et soins)",
+          "resultat_observe": "Chute des nouveaux diagnostics VIH chez les injecteurs de 907 (2000) à 18 (2017) et baisse marquée des surdoses ; rebond post-austérité 2022-2024 avec le crack et la crise du logement.",
+          "condition_transposition_france": "Exige un financement pérenne des CSAPA/CAARUD et du Logement d'abord avant la levée de la sanction pénale pour éviter l'essoufflement lisboète.",
+          "source": "ICAD Portugal (2024) & OFDT",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS9xkOvHh1tYetdQAtDPAARUApjVj9tYvURROvRWbZeqiE2KeixyQ2oVmxlhfDzn5QypjMMpLRn_anhhTsawyWcrVbRMtI0_mngtfiyjuQ_rUBfl7_7hDM8yGGz4yArh19F2iRLl5Jo8t4kGqU"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Politique des 4 piliers et traitement assisté par héroïne (HeGeBe)",
+          "resultat_observe": "Chute de 60 à 70 % de la délinquance acquisitive dès la première année pour 1 400-1 800 patients réfractaires ; coût ~18 600-21 000 CHF/an inférieur aux économies judiciaires et hospitalières.",
+          "condition_transposition_france": "Requiert une loi pérenne (sortie du statut expérimental des HSA) et la gestion de l'acceptabilité locale (NIMBY).",
+          "source": "HUG & revue Cochrane Ferri et al. (2011)",
+          "url": "https://doi.org/10.1002/14651858.CD003410.pub4"
+        },
+        {
+          "pays": "Écosse (Royaume-Uni)",
+          "politique": "Minimum Unit Pricing sur l'alcool (0,50 £ puis 0,65 £ en 2024)",
+          "resultat_observe": "Baisse de 13,4 % des décès entièrement attribuables à l'alcool (~156 vies/an) et de 4,1 % des hospitalisations chroniques, gains maximaux dans les 40 % de zones les plus défavorisées.",
+          "condition_transposition_france": "La transposition française passe par une accise à l'hectolitre (Directive 92/83/CEE) captant la recette pour l'État plutôt qu'un prix minimum contestable devant la CJUE.",
+          "source": "Wyper et al. (2023, The Lancet)",
+          "url": "https://doi.org/10.1016/S0140-6736(23)00497-X"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Laisse le marché noir du cannabis et de la cocaïne intégralement entre les mains des réseaux criminels (la loi d'airain persiste sur l'offre).",
+        "Affrontement politique frontal avec la filière viticole d'entrée de gamme (déjà en crise d'arrachage) et risque de rejet municipal NIMBY autour des 15-20 HSA.",
+        "Perdants : viticulteurs entrée de gamme, consommateurs réguliers d'alcool bon marché, buralistes, distributeurs low-cost."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.26,
+        "depenses_central": 1.78,
+        "depenses_max": 2.39,
+        "recettes_min": 1.12,
+        "recettes_central": 2.13,
+        "recettes_max": 3.14,
+        "solde_net_central": 0.35,
+        "type_depense": "mixte",
+        "horizon_effet": "long_terme_5plus",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Dépenses : CDDO (0,11), doublement ONDAM + revalorisation stock/IPA (0,75), 18 HSA + THA 2 000 pts + cofinancement Logement d'abord (0,24), CPS/cannabis médical (0,18), fonds viticole/buralistes front-loadé (0,50 moy. 5 ans). Recettes : vin base OFDT 2024 projetée 2031 (~21 M hl) x -12 % vol. x +95,8 €/hl ≈ +1,70 Md€ + bière/prémix (+0,25), redevance jeux 0,5-1 % (0,10), tabac net AFD (+0,08)."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "neutre",
+          "explication": "L'attrition du secteur viticole entrée de gamme est compensée à long terme par la baisse de mortalité/morbidité active."
+        },
+        "inflation": {
+          "tendance": "negatif",
+          "explication": "Légère hausse ponctuelle de l'indice alimentaire/boissons (+0,72 €/bouteille de vin >8,5 % et tabac +5 %/an réel)."
+        },
+        "emploi": {
+          "tendance": "neutre",
+          "explication": "Création de milliers d'emplois médico-sociaux compensée par les pertes dans la viticulture entrée de gamme, les CHR et les buralistes."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "Impact limité ; reconversion écologique possible de vignobles en arrachage."
+        },
+        "inegalites": {
+          "tendance": "fortement_positif",
+          "explication": "L'évidence écossaise montre un gain sanitaire massif pour les hommes des 40 % de zones les plus défavorisées et la fin de la pénalisation des jeunes précaires."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Directive 92/83/CEE (art. 9) : interdiction de taxer le vin à l'hectolitre d'alcool pur sans unanimité UE ; contournée par une accise à l'hl de produit fini (100 €/hl >8,5 %, 50 €/hl ≤8,5 %).",
+          "Vigilance article 110 TFUE sur la non-discrimination fiscale indirecte entre vins, bières et spiritueux importés.",
+          "Pérennisation législative indispensable des HSA et du THA (sortie du statut expérimental)."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Recrutement/formation d'addictologues, délégation IPA et ouverture de lits de psychiatrie avant dépénalisation.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Livraison effective de places Logement d'abord pour éviter des scènes ouvertes de rue (risque Oregon/Lisbonne).",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Portage PLF/PLFSS du relèvement de l'accise vin à l'hl et de la redevance santé jeux.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Temps scolaire garanti pour déployer universellement GBG et Unplugged.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "incompatibilite_potentielle",
+          "description": "Choc économique violent sur les bassins viticoles déjà en surproduction et arrachage (Gironde, Languedoc), atténué par le fonds de 0,50 Md€/an."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Répercussions sur la restauration rurale, les CHR et l'image gastronomique/œnotouristique."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Baisse majeure des 246 000 hospitalisations alcooliques/an et des pathologies infectieuses à horizon 3-10 ans."
+        },
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "synergie",
+          "description": "Désengorgement immédiat des parquets (fin de ~220 000 AFD stupéfiants) et baisse de la délinquance acquisitive sous THA."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "synergie",
+          "description": "Excédent budgétaire net structurel de +0,35 Md€/an réduisant le déficit des branches maladie et État."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Correction de la bombe juridique Directive 92/83/CEE (art. 9) : abandon de la taxe à l'hlap sur le vin au profit d'un droit à l'hectolitre de produit fini (100 €/hl >8,5 %, 50 €/hl ≤8,5 %).",
+        "Recalcul intégral sur base OFDT 2024 (9,75 L AP/hab.) projetée en 2031 avec élasticité réaliste (-12 % volume au lieu de -8 %) et hausse du fonds viticole à 0,50 Md€/an.",
+        "Suppression de l'échéance irréaliste année 1 -> année 2 : dépénalisation par vagues territoriales conditionnées au délai CSAPA <21 j, délégation IPA et cofinancement Logement d'abord.",
+        "Suppression du double comptage sur la taxe publicitaire 15 % jeux (LFSS 2025) et revalorisation salariale du stock médical existant."
+      ]
+    },
+    {
+      "id": "monopole-public-cannabis-regule",
+      "nom": "Monopole public du cannabis régulé",
+      "axe_strategique": "Offre légale contrôlée x Monopole public centralisé (modèle SQDC)",
+      "vision_directrice": "Tirant les conséquences de la loi d'airain de la prohibition et de l'échec néerlandais de la porte arrière, cette variante intègre la production et la vente de cannabis dans un monopole public non lucratif seed-to-sale (modèle québécois SQDC) afin de reprendre 45 à 60 % du marché en 5 ans sans livrer la demande aux géants du tabac/alcool, tout en réallouant les heures policières vers la cocaïne et les nitazènes. Consciente du mur UE/ONU, elle sépare une Phase 1 compatible UE (2027-2029) d'une Phase 2 conditionnelle.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Séquençage juridique UE/ONU en deux phases",
+          "description": "Phase 1 (2027-2029) compatible UE : dépénalisation simple, essais pilotes scientifiques nationaux (type suisse art. 8a) et coalition DE/NL/BE/ES/MT/LU. Phase 2 (2030+) conditionnelle à un protocole Schengen art. 71 / art. 37 TFUE et évolution internationale, sans réserve unilatérale vouée au rejet.",
+          "instrument": "diplomatie_ue"
+        },
+        {
+          "nom": "Monopole public seed-to-sale densifié (600-800 points)",
+          "description": "Société publique du cannabis achetant sous contrat à des agriculteurs français agréés et distribuant via 600 à 800 points (boutiques dédiées et pharmacies conventionnées à marge fixe). Interdit aux <21 ans, paquet neutre, zéro pub, plafond standard 15 % THC, contrôle de résidence frontalier.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Tarification de conquête anti-marché noir",
+          "description": "Prix d'attaque de lancement fixé à 6,5-7,5 €/g sur l'entrée de gamme (concurrençant les 8 €/g de résine de rue), montant vers ~7,5-8,5 €/g en moyenne pondérée avec accise progressive au mg de THC pour décourager les taux extrêmes.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Réallocation police/justice anti-cocaïne et tests routiers actifs",
+          "description": "Fin de l'AFD cannabis et redéploiement des ~0,35 Md€ équivalents d'heures libérées vers le PNACO, le blanchiment, la cocaïne et les nitazènes. Réforme des contrôles routiers vers des seuils d'intoxication active (au lieu des métabolites résiduels) avec sanctions alourdies.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Fléchage sanitaire ≥35 %, clause sunset et mesures licites modérées",
+          "description": "Affectation de ≥35 % des recettes nettes cannabis aux CSAPA, santé mentale et CPS sous suivi indépendant (type EKOCAN) avec clause sunset en cas de hausse >20 % des troubles psychotiques urgents ou décès routiers. Désplafonnement alcool (+1,75 %), surtaxe prémix et redevance jeux 0,5 % PBJ.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Canada (Québec SQDC vs Ontario/Alberta)",
+          "politique": "Cannabis Act (oct. 2018) avec comparaison interprovinciale monopole public vs boutiques privées",
+          "resultat_observe": "70 à 75 % des dépenses basculées vers le légal (69 % SQDC avec 104 succursales pour 9 M hab. à ~3,8-3,9 €/g ; ~80 % Ontario), >5,4 Md$ CAD de recettes cumulées, usage quotidien jeune globalement stable.",
+          "condition_transposition_france": "À densité québécoise équivalente, la France doit ouvrir 600 à 800 points (via officines conventionnées), lancer à 6,5-7,5 €/g et maîtriser la porosité Schengen.",
+          "source": "Santé Canada — Rapport d'examen législatif (mars 2024)",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/laws-regulations/cannabis-act-legislative-review.html"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Essais pilotes scientifiques de cannabis récréatif (art. 8a LStup, ~10 500 adultes)",
+          "resultat_observe": "Aucune hausse des consommations ni des troubles à l'ordre public ; réorientation des usagers vers des taux de THC plus faibles et la vaporisation.",
+          "condition_transposition_france": "Modèle directement transposable dès la Phase 1 (2027-2029) en compatibilité avec le principe de précaution.",
+          "source": "OFSP/BAG Suisse (synthèse 2025)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXQ1N6scCnhpIQ10k1-tTpj2O4txKOc56I537QR30NEd6vSkgsEJt1AMAuJ07bJRJkHtdw6v9zQYRXY-y5Tb07vz_ddh_IU4ZUwtIvsdTd6oWQe_1JcbvoFkoq8Q5lIQLR9jO7dSRmk8yz2ZebkW7P4T2xHx-5HA=="
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Wietexperiment — chaîne d'approvisionnement fermée dans 10 communes (2024-2026)",
+          "resultat_observe": "Baisse du prix des fleurs légales, qualité mieux évaluée, aucune hausse d'usage démontrée mais goulets initiaux sur le haschisch et le track-and-trace.",
+          "condition_transposition_france": "Confirme qu'il faut légaliser l'amont et l'aval conjointement et anticiper techniquement la traçabilité et les produits résineux.",
+          "source": "Government.nl & RAND Europe / WODC (2024-2026)",
+          "url": "https://www.rand.org"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Risque diplomatique et juridique maximal avec les traités ONU (1961) et l'UE (art. 71 Schengen, art. 37 TFUE), repoussant la Phase 2 au-delà de 2029.",
+        "Risque sanitaire documenté de hausse modeste de l'usage chez les jeunes adultes (Pawar et al., 2024) et risque transitoire de reconversion violente des dealers vers la cocaïne.",
+        "Perdants : réseaux criminels cannabis, industrie du tabac/alcool exclue, opposants moraux à la légalisation et maires refusant un point de vente."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.82,
+        "depenses_central": 1.15,
+        "depenses_max": 1.55,
+        "recettes_min": 1.08,
+        "recettes_central": 1.62,
+        "recettes_max": 2.40,
+        "solde_net_central": 0.47,
+        "type_depense": "mixte",
+        "horizon_effet": "long_terme_5plus",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Régime Phase 2 si engagée. Dépenses : monopole IT/labos/sécurité/amort. 600-800 pts (0,35), soins ≥35 % + tests routiers actifs (0,55), frappe cocaïne/nitazènes addit. (0,22), suivi EKOCAN/sunset (0,03). Recettes : 300 t captées (~45-60 % marché) x 3,7 €/g = 1,11 Md€ + cotisations/IS (0,27) - AFD (0,03) = 1,35 Md€ ; alcool désplafonné/prémix (0,20) + redevance jeux 0,5 % (0,07)."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Formalisation d'une filière agricole/distribution de plusieurs milliards d'euros et création d'emplois déclarés."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Absence de choc sur le panier courant des ménages non-consommateurs ; prix du vin de table inchangé."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Formalisation de 15 000 à 40 000 ETP dans la production agricole contrôlée, la logistique et la distribution réglementée."
+        },
+        "emissions_ges": {
+          "tendance": "negatif",
+          "explication": "Risque d'émissions électriques/hydriques si la culture sous serres chauffées/LED est insuffisamment encadrée."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "Fin de la pénalisation disproportionnée des jeunes des quartiers populaires, mais action faible sur la mortalité alcoolique inégalitaire."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Convention unique ONU de 1961 : une dénonciation-réadhésion unilatérale sur modèle bolivien risquerait un rejet par un tiers d'États parties.",
+          "Article 71 de la Convention de Schengen et article 37 TFUE (non-discrimination des monopoles commerciaux entre États membres).",
+          "Délai de réalisation dépassant largement un quinquennat unique pour la Phase 2 commerciale."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Construction d'une coalition UE (DE/NL/BE/ES/MT/LU) et négociation d'un cadre dérogatoire Schengen/ONU avant la Phase 2.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Capacité à absorber ≥35 % des recettes fléchées (addictologues, santé mentale) et évaluation des troubles psychotiques.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Bascule des procédures d'usage simple vers le crime organisé cocaïne et la sécurité routière d'intoxication active.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "13-agriculture-alimentation",
+          "condition_requise": "Cahier des charges agricole, énergétique et hydrique pour la production française sous contrat.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "tension",
+          "description": "Frictions diplomatiques avec les partenaires UE prohibitionnistes et consommation de capital politique français."
+        },
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "tension",
+          "description": "Risque transitoire de reconversion violente de petits trafiquants cannabis vers la cocaïne et les cathinones."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "tension",
+          "description": "Débat médico-légal et fiabilité des tests salivaires mesurant l'intoxication active au THC."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Consommation électrique et hydrique accrue si la culture indoor LED se développe sans norme environnementale."
+        },
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "synergie",
+          "description": "Chute massive des procédures judiciaires simples et désengorgement partiel des parquets."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "synergie",
+          "description": "Apport budgétaire net de +0,47 Md€/an à 5 ans (potentiel >+1 Md€ à 7-10 ans si >70 % du marché capté)."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Abandon de l'illusion de la « réserve bolivienne » unilatérale (ONU 1961 art. 50) : scission explicite en Phase 1 compatible UE (2027-2029) et Phase 2 conditionnelle.",
+        "Correction d'échelle SQDC : densité portée de 250-350 à 600-800 points (via pharmacies conventionnées) et prix d'attaque abaissé de 9 € à 6,5-7,5 €/g face aux 8 €/g de rue.",
+        "Recalibrage prudent du taux de capture à 300 t (45-60 % du marché à 5 ans) ramenant le solde net de +1,20 à +0,47 Md€/an et suppression du double comptage jeux LFSS 2025.",
+        "Ajout d'une clause sunset chiffrée (>20 % urgences psychotiques/mortalité routière), du contrôle de résidence transfrontalier et des coûts sécuritaires/amortissements."
+      ]
+    },
+    {
+      "id": "voie-associative-subsidiarite",
+      "nom": "Voie associative, subsidiarité et fiscalité pigouvienne",
+      "axe_strategique": "Pilier non commercial compatible UE x Subsidiarité et taxe alcool modérée",
+      "vision_directrice": "Refondue après l'audit juridique pour accentuer le contraste avec le monopole commercial de V3 et écarter tout verrou ONU ou constitutionnel (art. 72 al. 4), cette variante adopte un Pilier 1 strictement non commercial immédiatement compatible avec le droit UE (autoculture et Cannabis Social Clubs débureaucratisés, verrou anti-MedCanG). L'absence de rente commerciale cannabis est compensée par une fiscalité pigouvienne modérée sur l'alcool (50 €/hl >8,5 %) finançant la prévention décentralisée.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Autoculture et Cannabis Social Clubs débureaucratisés",
+          "description": "Dépénalisation de la détention personnelle et autoculture limitée (3 plants/adulte). Autorisation des CSCs à but non lucratif sous déclaration contrôlée ex post sous 60 jours (casier vierge, registre UBO, plafonds réalistes), évitant le blocage allemand (<0,1 % de la demande) sans tacite autorisation aveugle.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Verrou anti-MedCanG et expérimentation art. 37-1",
+          "description": "Encadrement strict interdisant la télé-prescription laxiste de cannabis médical (faille allemande). Toute éventuelle phase pilote municipale de distribution ultérieure relève exclusivement de la loi nationale (art. 37-1 de la Constitution) et non de l'art. 72 al. 4.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "ARCA léger sans profilage nominatif RGPD",
+          "description": "Contrôle sanitaire/THC et financier des CSCs par un régulateur léger vérifiant les bénéficiaires effectifs (registre UBO, sans critère discriminatoire visant les sociétés cotées), avec limites anonymes par délivrance et zéro fichage algorithmique nominatif.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Fiscalité pigouvienne modérée à l'hectolitre et jeux",
+          "description": "Relèvement progressif conforme Directive 92/83/CEE des vins tranquilles à 50 €/hl (>8,5 % vol., +0,36 €/bouteille ; 25 €/hl ≤8,5 % vol.), désplafonnement d'indexation, alignement bières/prémix et redevance santé jeux 0,5 % PBJ (hors taxe pub 15 % LFSS 2025).",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Contrats pluriannuels ARS-communes et lutte haut du spectre",
+          "description": "Fléchage territorial vers les CSAPA/CAARUD de proximité, la prévention CPS et les tests routiers d'intoxication active, avec maintien de la pression policière sur la cocaïne, les nitazènes et les CSCs-façades.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Allemagne",
+          "politique": "Konsumcannabisgesetz (KCanG, avril 2024 — Pilier 1 autoculture et Anbauvereinigungen)",
+          "resultat_observe": "Suivis intérimaires EKOCAN (sept. 2025 / avril 2026) : aucune crise sanitaire jeune, fort allègement policier et judiciaire, mais clubs sur-bureaucratisés (<0,1 % de la demande) et explosion parallèle de la télé-prescription médicale (MedCanG).",
+          "condition_transposition_france": "Précédent juridique UE le plus direct : transposable dès 2027 à condition de simplifier les clubs (ex post 60 j) et de verrouiller la télémédecine.",
+          "source": "Projet EKOCAN / UKE (2025-2026)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrA5xVBHWAbj6kyqixvdL7MjTh5LowLHvyRxrofJl2AenXxg4WAS_n3oEHtvNt34X-rjkBhTslSduMochTwyYIsUEfu2MqL1M329xPasFpv5FDaLqamI6e9tL_25TIw5jj_757W13VIucnvCY_yqVQN6OG0QWdq0wfX_lgsGnac4Q="
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Modèle de tolérance et passage au Wietexperiment (2024-2026)",
+          "resultat_observe": "Démontre le risque criminel d'une tolérance sans production légale ; le Pilier 1 associatif français contourne ce piège à petite échelle en autorisant la culture à but non lucratif en circuit fermé.",
+          "condition_transposition_france": "Ne répond pas à la demande des usagers occasionnels qui ne souhaitent ni cultiver ni adhérer à une association.",
+          "source": "RAND Europe / Government.nl (2024-2026)",
+          "url": "https://www.government.nl"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Assèchement limité du trafic criminel de cannabis (15 à 30 % seulement si les clubs décollent) : les usagers occasionnels restent tournés vers le marché noir.",
+        "Choc viticole modéré (+0,36 €/bouteille) suscitant malgré tout l'hostilité d'une partie de la filière vinicole entrée de gamme.",
+        "Perdants : usagers sans accès à un club, viticulteurs entrée de gamme, réseaux cannabis perdant une fraction de leurs acheteurs réguliers."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.57,
+        "depenses_central": 0.85,
+        "depenses_max": 1.22,
+        "recettes_min": 0.95,
+        "recettes_central": 1.37,
+        "recettes_max": 1.83,
+        "solde_net_central": 0.52,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Dépenses : ARCA léger/contrôles ex post CSCs (0,16), contrats ARS-communes soins/CPS/tests routiers (0,35), transition viticole modérée (0,20), lutte cocaïne/clubs-façades (0,14). Recettes : cannabis non lucratif TVA/emplois net AFD (0,18), accise alcool 50 €/hl (~21 M hl x -7 % x +45,8 €/hl ≈ +0,89) + bière/prémix (+0,23) = 1,12 Md€, redevance jeux 0,5 % (0,07)."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "neutre",
+          "explication": "Peu d'activité marchande cannabis (sphère associative) et léger rééquilibrage fiscal alcool."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Impact mineur (+0,36 €/bouteille de vin tranquille >8,5 % vol. sur une trajectoire pluriannuelle)."
+        },
+        "emploi": {
+          "tendance": "neutre",
+          "explication": "Créations modestes d'emplois associatifs et médico-sociaux compensant l'ajustement viticole mineur."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "Risque énergétique limité par la faible échelle et la culture extérieure/domestique encadrée."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "Fin des AFD pénalisant les jeunes précaires et baisse graduelle de la morbidité alcoolique modérée."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "Compatibilité UE immédiate du Pilier 1 non commercial (décision-cadre 2004/757/JAI, précédent KCanG allemand) ; risque faible de contentieux.",
+          "Interdiction stricte de toute dérogation pénale locale via art. 72 al. 4 : l'art. 37-1 reste requis si une expérimentation commerciale devait ultérieurement être envisagée.",
+          "Respect du RGPD (limites anonymes) et de la liberté d'entreprendre (art. 4 DDHC / art. 49 TFUE) via le registre UBO non discriminatoire."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Habilitation législative nationale (art. 37-1) pour tout pilote futur et clarification des contrats ARS-communes.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Capacité des ARS à contractualiser localement la prévention CPS et l'offre CSAPA/CAARUD.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Vote en PLF/PLFSS du relèvement progressif à 50 €/hl et de la redevance jeux 0,5 %.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Contrôle rapide de casier judiciaire des dirigeants de CSCs et réorientation vers les stupéfiants durs.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Ajustement modéré sur les vins d'entrée de gamme (+0,36 €/bouteille), amorti par le fonds de 0,20 Md€/an."
+        },
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "synergie",
+          "description": "Suppression rapide des procédures d'usage simple (~220 000 AFD stupéfiants) dès 2027 sans attendre de traité UE."
+        },
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "tension",
+          "description": "Risque de CSCs-façades infiltrés si les préfectures manquent de moyens de contrôle ex post, et persistance du deal pour occasionnels."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "synergie",
+          "description": "Solde net robuste de +0,52 Md€/an dès 5 ans, indépendant de toute renégociation ONU/Schengen."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Repositionnement complet après audit (ex-concessions-locales-marche-encadre) pour accentuer la différence avec V3 et lever le verrou UE/ONU/Schengen.",
+        "Suppression de la dérogation pénale via art. 72 al. 4 (inconstitutionnelle) et de l'exclusion discriminatoire des sociétés cotées (art. 4 DDHC / art. 49 TFUE) au profit d'un Pilier 1 non commercial et d'un registre UBO neutre.",
+        "Remplacement de la tacite autorisation à 90 jours (risque clubs-façades) par une déclaration contrôlée ex post sous 60 j avec casier vierge, et ajout d'un verrou anti-MedCanG sur la télémédecine.",
+        "Abandon du profilage algorithmique nominatif des acheteurs (risque RGPD/CNIL) au profit de limites anonymes par délivrance et suppression des frontières opt-in/opt-out entre maires."
+      ]
+    }
+  ]
+}
