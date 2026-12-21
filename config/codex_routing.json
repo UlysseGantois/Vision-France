@@ -2,6 +2,15 @@
   "version": "1.0",
   "max_concurrency": 2,
   "default_timeout_sec": 1200,
+  "effort_timeouts_sec": {
+    "low": 300,
+    "medium": 600,
+    "high": 900,
+    "xhigh": 1200,
+    "max": 1500,
+    "ultra": 1800,
+    "persistent": 3600
+  },
   "ignore_user_config": true,
   "retry_escalation": {
     "escalate_after_validation_failures": 2,

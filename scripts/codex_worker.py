@@ -700,7 +700,13 @@ def run_codex_worker(
         )
 
     eff_ignore_user = bool(config.get("ignore_user_config", True)) if ignore_user_config is None else bool(ignore_user_config)
-    eff_timeout = int(config.get("default_timeout_sec", 1200)) if timeout is None else int(timeout)
+    effort_timeouts = config.get("effort_timeouts_sec", {})
+    if timeout is not None:
+        eff_timeout = int(timeout)
+    elif chosen_effort in effort_timeouts:
+        eff_timeout = int(effort_timeouts[chosen_effort])
+    else:
+        eff_timeout = int(config.get("default_timeout_sec", 1200))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = out_path.with_name(out_path.name + ".tmp")
@@ -717,7 +723,7 @@ def run_codex_worker(
     stdout_log = logs_p / f"{log_prefix}.stdout.log"
 
     # 3. Construction exacte de la commande (options globales AVANT `exec`)
-    cmd: list[str] = [binary, "-a", "never"]
+    cmd: list[str] = [binary, "-c", 'approval_policy="never"']
     if chosen_search:
         cmd.append("--search")
     cmd.extend([

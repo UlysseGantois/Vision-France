@@ -140,9 +140,11 @@ def validate_theme_dir(
     validator: Draft7Validator,
     min_words: int,
     tolerance: float,
-) -> tuple[list[str], dict[str, Any]]:
-    """Valide un dossier de thème et retourne (liste_erreurs, metadonnees)."""
+    strict_urls: bool = False,
+) -> tuple[list[str], list[str], dict[str, Any]]:
+    """Valide un dossier de thème et retourne (liste_erreurs, liste_warnings, metadonnees)."""
     errors: list[str] = []
+    warnings: list[str] = []
     info: dict[str, Any] = {
         "theme": theme_dir.name,
         "words": None,
@@ -151,7 +153,7 @@ def validate_theme_dir(
 
     if not theme_dir.is_dir():
         errors.append(f"Dossier de thème introuvable : {theme_dir}")
-        return errors, info
+        return errors, warnings, info
 
     # 1. Vérification de dossier.md et du nombre de mots
     dossier_path = theme_dir / "dossier.md"
@@ -173,7 +175,7 @@ def validate_theme_dir(
     manifest_path = theme_dir / "manifest.json"
     if not manifest_path.is_file():
         errors.append("Fichier manquant : manifest.json")
-        return errors, info
+        return errors, warnings, info
 
     try:
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -181,10 +183,10 @@ def validate_theme_dir(
         errors.append(
             f"manifest.json invalide (erreur JSON ligne {exc.lineno}, colonne {exc.colno}) : {exc.msg}"
         )
-        return errors, info
+        return errors, warnings, info
     except OSError as exc:
         errors.append(f"Impossible de lire manifest.json : {exc}")
-        return errors, info
+        return errors, warnings, info
 
     # 3. Validation stricte contre le schéma JSON (Draft 07)
     schema_errors = sorted(
@@ -195,7 +197,7 @@ def validate_theme_dir(
         errors.append(f"Schéma [{format_json_path(err.absolute_path)}] : {err.message}")
 
     if not isinstance(manifest, dict):
-        return errors, info
+        return errors, warnings, info
 
     # 4. Cohérence theme_id vs nom du dossier
     theme_id = manifest.get("theme_id")
@@ -204,10 +206,28 @@ def validate_theme_dir(
             f"Incohérence theme_id : '{theme_id}' != nom du dossier '{theme_dir.name}'"
         )
 
+    # 4b. Traçabilité des URLs dans diagnostic_france.chiffres_cles
+    diag = manifest.get("diagnostic_france")
+    if isinstance(diag, dict):
+        for c_idx, ch in enumerate(diag.get("chiffres_cles") or []):
+            if not isinstance(ch, dict):
+                continue
+            url = (ch.get("url") or "").strip() if isinstance(ch.get("url"), str) else ""
+            if url and not url.startswith(("http://", "https://")):
+                errors.append(
+                    f"diagnostic_france.chiffres_cles[{c_idx}].url invalide : '{url}' (doit commencer par http:// ou https://)"
+                )
+            elif not url:
+                msg = f"diagnostic_france.chiffres_cles[{c_idx}] ({ch.get('indicateur', '?')}) : url manquante"
+                if strict_urls:
+                    errors.append(msg)
+                else:
+                    warnings.append(msg)
+
     # 5. Contrôles métiers par variante
     variantes = manifest.get("variantes")
     if not isinstance(variantes, list):
-        return errors, info
+        return errors, warnings, info
 
     info["variantes"] = len(variantes)
     seen_ids: set[str] = set()
@@ -276,7 +296,25 @@ def validate_theme_dir(
                             f"effets_de_bord_sortants[{e_idx}].theme_affecte ('{theme_id}')"
                         )
 
-    return errors, info
+        # Traçabilité des URLs dans benchmarks_references
+        bms = var.get("benchmarks_references")
+        if isinstance(bms, list):
+            for b_idx, bm in enumerate(bms):
+                if not isinstance(bm, dict):
+                    continue
+                url = (bm.get("url") or "").strip() if isinstance(bm.get("url"), str) else ""
+                if url and not url.startswith(("http://", "https://")):
+                    errors.append(
+                        f"{label} : benchmarks_references[{b_idx}].url invalide : '{url}' (doit commencer par http:// ou https://)"
+                    )
+                elif not url:
+                    msg = f"{label} : benchmarks_references[{b_idx}] ({bm.get('pays', '?')}) : url manquante"
+                    if strict_urls:
+                        errors.append(msg)
+                    else:
+                        warnings.append(msg)
+
+    return errors, warnings, info
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -318,6 +356,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--strict-all",
         action="store_true",
         help="Exige la présence et la validation des 18 thèmes listés dans themes/taxonomy.json.",
+    )
+    parser.add_argument(
+        "--strict-urls",
+        action="store_true",
+        help="Traite l'absence de champ url dans chiffres_cles et benchmarks_references comme une erreur bloquante.",
     )
     parser.add_argument(
         "-v",
@@ -368,24 +411,30 @@ def main() -> int:
     failed = 0
 
     for theme_dir in theme_dirs:
-        errors, info = validate_theme_dir(
+        errors, warnings, info = validate_theme_dir(
             theme_dir,
             validator=validator,
             min_words=args.min_words,
             tolerance=args.tolerance,
+            strict_urls=args.strict_urls,
         )
         if errors:
             failed += 1
             print(f"[ECHEC] {info['theme']} ({len(errors)} erreur(s))")
             for err in errors:
                 print(f"  - {err}")
+            for w in warnings:
+                print(f"  [WARN] {w}")
         else:
             passed += 1
-            if args.verbose or args.targets:
+            if args.verbose or args.targets or warnings:
                 print(
                     f"[OK] {info['theme']} "
-                    f"(dossier: {info['words']} mots, variantes: {info['variantes']})"
+                    f"(dossier: {info['words']} mots, variantes: {info['variantes']}"
+                    f"{f', {len(warnings)} warning(s) url' if warnings else ''})"
                 )
+            for w in warnings:
+                print(f"  [WARN] {w}")
 
     print(f"\nRésumé : {passed}/{total} thème(s) valide(s), {failed} en échec.")
     return 1 if failed > 0 else 0
