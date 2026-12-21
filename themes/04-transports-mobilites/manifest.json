@@ -1,0 +1,912 @@
+{
+  "theme_id": "04-transports-mobilites",
+  "titre": "Transports et mobilités",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France combine des infrastructures de transport développées, une forte dépendance automobile et un financement public structurellement important. La voiture représente 82 % des voyageurs-kilomètres intérieurs en 2025, tandis que le fret ferroviaire atteint seulement 10,2 % des tonnes-kilomètres. La dispersion géographique des emplois et des logements limite les possibilités de substitution collective en milieu rural. Le vieillissement du réseau ferroviaire, les capacités industrielles de régénération, la faible couverture tarifaire des transports collectifs et l'inertie du parc automobile constituent les principaux verrous structurels. Le mix électrique bas-carbone, la dynamique de fréquentation ferroviaire et le savoir-faire des réseaux urbains offrent néanmoins des leviers substantiels. Les quatre stratégies proposées arbitrent entre performance des corridors, tarification des externalités routières, accessibilité territoriale et décarbonation des déplacements automobiles contraints. Leurs effets restent conditionnés par les capacités opérationnelles, les comportements des usagers, les assiettes fiscales effectivement mobilisables et le droit européen.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Dépense nationale de transport et dépenses des administrations publiques",
+        "valeur": "541,4 Md€ (18,1 % du PIB), dont 82,4 Md€ de dépenses publiques",
+        "annee": "2025",
+        "source": "SDES, Bilan annuel des transports en 2025, 2026, p. 36",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=#page=36"
+      },
+      {
+        "indicateur": "Part automobile dans les voyageurs-kilomètres intérieurs",
+        "valeur": "82 %",
+        "annee": "2025",
+        "source": "SDES, Infographie du bilan annuel des transports 2025, novembre 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2026-11/dossiers_06_sdes_bilan_annuel_transports_2025_novembre2026_infographie.pdf#page=1"
+      },
+      {
+        "indicateur": "Part modale et trafic du fret ferroviaire",
+        "valeur": "10,2 % des tonnes-kilomètres, 34,4 milliards de tonnes-kilomètres, trafic en hausse de 4,3 %",
+        "annee": "2025",
+        "source": "ART, Bilan ferroviaire 2025, décembre 2026, p. 13",
+        "url": "https://www.autorite-transports.fr/wp-content/uploads/2026/12/bilan-ferroviaire-2025_essentiel.pdf#page=13"
+      },
+      {
+        "indicateur": "Émissions territoriales de gaz à effet de serre des transports",
+        "valeur": "122,9 MtCO₂e, soit une baisse de 9 % par rapport à 2019",
+        "annee": "2025",
+        "source": "SDES, Chiffres clés des transports, émissions de gaz à effet de serre",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-transports/fr/18-emissions-de-gaz-a-effet"
+      },
+      {
+        "indicateur": "Longueur du réseau ferroviaire",
+        "valeur": "27 370 km, en diminution de 15 % depuis 1995",
+        "annee": "2025",
+        "source": "SDES, Bilan annuel des transports en 2025, 2026, p. 23",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=#page=23"
+      },
+      {
+        "indicateur": "Offre ferroviaire de voyageurs",
+        "valeur": "414 millions de trains-kilomètres",
+        "annee": "2025",
+        "source": "ART, Bilan ferroviaire 2025, décembre 2026, p. 15",
+        "url": "https://www.autorite-transports.fr/wp-content/uploads/2026/12/bilan-ferroviaire-2025_essentiel.pdf#page=15"
+      },
+      {
+        "indicateur": "Concours publics aux TER et Intercités",
+        "valeur": "19,3 € par train-kilomètre",
+        "annee": "2025",
+        "source": "ART, Bilan ferroviaire 2025, décembre 2026, p. 24",
+        "url": "https://www.autorite-transports.fr/wp-content/uploads/2026/12/bilan-ferroviaire-2025_essentiel.pdf#page=24"
+      },
+      {
+        "indicateur": "Couverture tarifaire des dépenses de fonctionnement des transports collectifs urbains",
+        "valeur": "41 % au niveau national, 45 % en Île-de-France et 18 % dans les AOM de moins de 100 000 habitants",
+        "annee": "2025",
+        "source": "Cour des comptes, La contribution des usagers au financement des transports collectifs urbains, 2025",
+        "url": "https://www.ccomptes.fr/fr/publications/la-contribution-des-usagers-au-financement-des-transports-collectifs-urbains"
+      },
+      {
+        "indicateur": "Produit du versement mobilité",
+        "valeur": "12,8 Md€",
+        "annee": "2025",
+        "source": "SDES, Bilan annuel des transports en 2025, 2026, p. 55",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=#page=55"
+      },
+      {
+        "indicateur": "Circulation métropolitaine des poids lourds",
+        "valeur": "36 milliards de poids lourds-kilomètres, dont 25,2 milliards sous pavillon français et 10,8 milliards sous pavillon étranger",
+        "annee": "2025",
+        "source": "SDES, Bilan annuel des transports en 2025, 2026, p. 175",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=#page=175"
+      },
+      {
+        "indicateur": "Circulation des véhicules lourds sur les autoroutes concédées",
+        "valeur": "15,2 milliards de véhicules-kilomètres lourds, selon un champ statistique distinct de celui du SDES",
+        "annee": "2025",
+        "source": "ASFA, Chiffres clés 2026, p. 2",
+        "url": "https://autoroutes.fr/FCKeditor/UserFiles/File/ASFA_Chiffres_cles_2026.pdf#page=2"
+      },
+      {
+        "indicateur": "Parc d'autocars et d'autobus",
+        "valeur": "67 400 autocars et 27 900 autobus au 1er janvier 2026",
+        "annee": "2026",
+        "source": "SDES, Parc d'autocars et d'autobus au 1er janvier 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/67-400-autocars-et-27-900-autobus-en-circulation-au-1er-janvier-2026"
+      },
+      {
+        "indicateur": "Parc de voitures particulières et électrification du stock",
+        "valeur": "40 millions de voitures, âge moyen de 11,8 ans, part électrique de 3,5 %",
+        "annee": "2026",
+        "source": "SDES, Infographie du parc de voitures particulières au 1er janvier 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/infographies/9565"
+      },
+      {
+        "indicateur": "Part électrique des ventes de voitures neuves",
+        "valeur": "46,4 % en novembre 2026",
+        "annee": "2026",
+        "source": "SDES, Motorisations des véhicules légers neufs, novembre 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/motorisations-des-vehicules-legers-neufs-emissions-de-co2-et-bonus-ecologique-novembre-2026?dossier=1274&rubrique=28"
+      },
+      {
+        "indicateur": "Produit des malus automobiles",
+        "valeur": "985 M€ selon le rapport de l'Assemblée nationale, avec une divergence documentaire signalée concernant le montant 2025",
+        "annee": "2025",
+        "source": "Assemblée nationale, Rapport sur le projet de loi de finances pour 2027, 2026",
+        "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tIII-a14.raw"
+      },
+      {
+        "indicateur": "Points de recharge électrique ouverts au public",
+        "valeur": "Plus de 200 000 points en métropole en juillet 2026",
+        "annee": "2026",
+        "source": "ADEME, Batterie, autonomie, prix, les atouts réels de la voiture électrique, 2026",
+        "url": "https://infos.ademe.fr/mobilite-transports/2026/batterie-autonomie-prix-les-atouts-reels-de-la-voiture-electrique/"
+      },
+      {
+        "indicateur": "Vulnérabilité des ménages aux dépenses de carburant",
+        "valeur": "13,5 % des ménages ruraux consacrent plus d'un mois de revenu au carburant, contre 9 % des ménages urbains",
+        "annee": "2021",
+        "source": "Insee Première n° 2125, publication 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9037833"
+      },
+      {
+        "indicateur": "Résultats économiques des concessions autoroutières",
+        "valeur": "12,4 Md€ de péages, 4,3 Md€ de résultat net et taux de rentabilité interne moyen de 7,9 % pour les concessions historiques",
+        "annee": "2024",
+        "source": "ART, Rapport annuel 2025, tome 2, publié en 2026, p. 76",
+        "url": "https://www.autorite-transports.fr/wp-content/uploads/2026/06/ra_art_tome-2_web.pdf#page=76"
+      },
+      {
+        "indicateur": "Programme annuel de renouvellement ferroviaire",
+        "valeur": "1 017 km de voies, 275 km de caténaires et 380 aiguillages prévus",
+        "annee": "2026",
+        "source": "SNCF Réseau, Carte nationale des principaux chantiers en 2026",
+        "url": "https://www.sncf-reseau.com/fr/cartes/carte-nationale-principaux-chantiers-en-2026"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "La voiture relève partout d'un simple confort individuel.",
+        "realite_empirique": "Les espaces ruraux disposent de 64 emplois pour 100 actifs résidents. En 2021, 13,5 % des ménages ruraux consacrent plus d'un mois de revenu au carburant. Cette dépendance découle notamment de la dispersion des emplois et des services.",
+        "source": "Insee Première n° 1948 et n° 2125, https://www.insee.fr/fr/statistiques/7622203 et https://www.insee.fr/fr/statistiques/9037833"
+      },
+      {
+        "idee_recue": "La concurrence ferroviaire dégrade systématiquement le service public.",
+        "realite_empirique": "Les prix réels de la liaison Madrid–Valence ont diminué de 50 % entre 2019 et 2025 après la libéralisation espagnole. La couverture des coûts par la billetterie reste cependant limitée au corridor Madrid–Barcelone parmi les axes étudiés en 2025. Les résultats commerciaux ne permettent pas une extrapolation automatique aux TER.",
+        "source": "CNMC, Bilan ferroviaire annuel 2025, juillet 2026, https://www.cnmc.es/prensa/inf-anual-ferro-25-20260717"
+      },
+      {
+        "idee_recue": "La quasi-gratuité des transports collectifs suffit à provoquer un report massif depuis la voiture.",
+        "realite_empirique": "Le billet allemand à 9 € de l'été 2022 a augmenté les voyages ferroviaires de 35 %, tandis que le trafic automobile a diminué de seulement 1 à 5 %. La ponctualité ferroviaire s'est dégradée, illustrant les contraintes de capacité.",
+        "source": "Journal of Public Economics, Almost fare free: Impact of a cheap public transport ticket, 2026, https://www.sciencedirect.com/science/article/pii/S0047272726000915"
+      },
+      {
+        "idee_recue": "Toute nouvelle ligne à grande vitesse est automatiquement rentable et écologiquement pertinente.",
+        "realite_empirique": "Sur six LGV françaises étudiées, le trafic réalisé était inférieur de 24 % aux prévisions. Le bilan économique et environnemental dépend du trafic effectif, du report modal, du coût de construction et des alternatives de régénération du réseau.",
+        "source": "Cour des comptes, La grande vitesse ferroviaire, 2014, p. 95, https://www.ccomptes.fr/sites/default/files/EzPublish/20141023_rapport_grande_vitesse_ferroviaire.pdf#page=95"
+      },
+      {
+        "idee_recue": "Le véhicule électrique émet autant de gaz à effet de serre que le véhicule thermique en France.",
+        "realite_empirique": "L'ADEME estime une empreinte carbone environ 2,25 fois inférieure sur 240 000 km grâce notamment au mix électrique français. Les impacts miniers, les particules d'abrasion et la congestion subsistent.",
+        "source": "ADEME, 2026, https://infos.ademe.fr/mobilite-transports/2026/batterie-autonomie-prix-les-atouts-reels-de-la-voiture-electrique/"
+      },
+      {
+        "idee_recue": "Les bénéfices des concessions autoroutières constituent une recette publique immédiatement récupérable.",
+        "realite_empirique": "Les concessions ont dégagé 4,3 Md€ de résultat net en 2024, avec un taux de rentabilité interne historique moyen de 7,9 %. Leur récupération éventuelle dépend des contrats, des échéances et du cadre législatif. Le dossier inscrit zéro recette additionnelle à ce titre.",
+        "source": "ART, Rapport annuel 2025, tome 2, p. 76, https://www.autorite-transports.fr/wp-content/uploads/2026/06/ra_art_tome-2_web.pdf#page=76"
+      },
+      {
+        "idee_recue": "Une écotaxe poids lourds peut financer à elle seule une politique ambitieuse de mobilité.",
+        "realite_empirique": "L'abandon de l'écotaxe française a entraîné environ 958 M€ d'indemnités. Les données nationales de circulation ne permettent pas d'établir directement une assiette taxable de plusieurs milliards de kilomètres. Le rendement dépend des tronçons retenus, des exemptions, des détours et du recouvrement.",
+        "source": "Cour des comptes, Écotaxe poids lourds, 2017, p. 18, https://www.ccomptes.fr/sites/default/files/EzPublish/05-ecotaxe-poids-lourds-Tome-1.pdf#page=18"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "rail-fiable",
+      "nom": "Fiabiliser le rail existant avant d’étendre le réseau",
+      "axe_strategique": "Investissement public et amélioration de l'offre sur les corridors ferroviaires existants",
+      "vision_directrice": "Concentrer les ressources publiques sur la fiabilité, la capacité et la fréquence du réseau ferroviaire existant afin d'améliorer sa compétitivité pour les voyageurs réguliers et le fret. La priorité donnée aux actifs existants implique de différer certaines lignes nouvelles et de concentrer les investissements sur les corridors où la demande peut justifier une offre renforcée. La montée en charge doit suivre les capacités industrielles disponibles et intégrer les perturbations temporaires provoquées par les travaux.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Régénération ferroviaire prioritaire",
+          "description": "Renouveler 200 à 300 km supplémentaires par an, avec une cible de 250 km en 2032 et 750 km cumulés entre 2028 et 2032. Le coût central annuel atteint 0,750 Md€, sur la base de 250 km à 3 M€/km. Les tranches sont conditionnées à la disponibilité des entreprises et aux fenêtres de chantier.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Traitement ciblé des goulets de capacité",
+          "description": "Financer 12 tranches annuelles d'ouvrages de capacité à 25 M€ chacune au centre, soit 0,300 Md€/an. Attribuer à chaque opération un identifiant unique et un coût à terminaison pour éviter tout double compte avec la régénération ou les SERM.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Soutien aux terminaux de fret",
+          "description": "Financer 12 terminaux annuels à hauteur de 5 M€ par projet au centre, soit 0,060 Md€ de transferts en capital. Respecter les seuils et intensités du règlement UE 2026/562, notamment le plafond de 50 % des coûts admissibles pour le régime simplifié retenu.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Services conventionnés et substitutions pendant les travaux",
+          "description": "Commander 10 millions de trains-kilomètres supplémentaires à 24 € nets consolidés par kilomètre et 8 millions de cars-kilomètres de substitution à 5 €. Le coût central annuel atteint 0,280 Md€. Vérifier les disponibilités de matériel roulant et de conducteurs.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Gouvernance des capacités et des horaires",
+          "description": "Financer 40 équipes de coordination à 2 M€ par an, soit 0,080 Md€. Construire des horaires compatibles avec les travaux, les services voyageurs et les sillons fret, conformément au règlement UE 2026/1184 et à l'indépendance du gestionnaire d'infrastructure.",
+          "instrument": "organisation_etat"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suisse",
+          "politique": "RAIL 2000, investissements ferroviaires et coordination avec la tarification du fret routier",
+          "resultat_observe": "Le fret ferroviaire représente 35 % des tonnes-kilomètres en 2025. Les performances dépendent conjointement de l'infrastructure, de la régularité des services et des instruments tarifaires.",
+          "condition_transposition_france": "Prioriser les sillons fret et la fiabilité des horaires, en adaptant les investissements à la géographie et à la demande françaises.",
+          "source": "Office fédéral de la statistique, Statistique du transport de marchandises 2025, 2026",
+          "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36935762/master"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Transfert modal du fret transalpin et tunnels ferroviaires",
+          "resultat_observe": "La part ferroviaire du fret transalpin atteint 68,6 % en 2025 contre 70,3 % en 2024. Environ 960 000 camions traversent encore les Alpes, au-dessus de l'objectif de 650 000.",
+          "condition_transposition_france": "Coordonner sillons, travaux, terminaux et politiques routières. Les contraintes géographiques alpines limitent la généralisation des taux observés.",
+          "source": "Office fédéral des transports suisse, Rapport sur le transfert du trafic, mars 2026",
+          "url": "https://www.bav.admin.ch/fr/newnsb/pAzo0IO4kxRefXD7Hdnrf"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Ouverture à la concurrence des services ferroviaires à grande vitesse",
+          "resultat_observe": "Environ 40 millions de voyageurs à grande vitesse en 2024, en hausse de 77 % depuis 2019. Les prix réels Madrid–Valence ont diminué de 50 % entre 2019 et 2025. Seul Madrid–Barcelone couvre les coûts étudiés par la billetterie en 2025.",
+          "condition_transposition_france": "Appliquer les enseignements aux axes commerciaux suffisamment denses et disposant de capacités disponibles. Les services régionaux nécessitent une analyse spécifique de leurs obligations et concours publics.",
+          "source": "CNMC, Bilan ferroviaire annuel 2025, juillet 2026",
+          "url": "https://www.cnmc.es/prensa/inf-anual-ferro-25-20260717"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Franchise ferroviaire East Coast, contre-exemple",
+          "resultat_observe": "La franchise a pris fin prématurément en 2018 après des prévisions de recettes excessivement optimistes et des difficultés de coordination avec Network Rail.",
+          "condition_transposition_france": "Répartir contractuellement les risques de demande et de travaux selon la capacité de chaque acteur à les contrôler, et sécuriser les hypothèses relatives aux sillons.",
+          "source": "House of Commons, Transport Committee, East Coast rail franchise, 2018",
+          "url": "https://publications.parliament.uk/pa/cm201719/cmselect/cmtrans/891/89105.htm"
+        },
+        {
+          "pays": "Union européenne",
+          "politique": "Développement des lignes ferroviaires à grande vitesse, contre-exemple de surinvestissement",
+          "resultat_observe": "Le coût moyen des lignes auditées atteint 25 M€/km, avec des dépassements fréquents et une efficacité variable selon les projets.",
+          "condition_transposition_france": "Comparer systématiquement les projets neufs aux solutions de régénération et de traitement ciblé des goulets, sur la base des coûts complets et du trafic attendu.",
+          "source": "Cour des comptes européenne, Rapport spécial 19/2018",
+          "url": "https://op.europa.eu/webpub/eca/special-reports/high-speed-rail-19-2018/en/"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : navetteurs réguliers, chargeurs industriels et portuaires, entreprises dépendantes de la fiabilité ferroviaire.",
+        "Perdants : promoteurs de LGV nouvelles et territoires situés hors des corridors prioritaires, dont les projets peuvent être différés.",
+        "Les voyageurs subissent des perturbations temporaires liées aux travaux, même avec des services de substitution.",
+        "Les finances publiques supportent une dépense nette importante, avec une concurrence possible entre régénération, matériel roulant et autres investissements publics.",
+        "Le risque politique principal tient à l'inégalité territoriale perçue et à la contestation de chantiers qui dégradent temporairement la qualité du service."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.07,
+        "depenses_central": 1.47,
+        "depenses_max": 2.13,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -1.47,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants en milliards d'euros constants 2026 par an, régime atteint en 2032, APU consolidées selon SEC 2010 avec SNCF Réseau inclus. Fonctionnement central de 0,360 Md€ = 10 M trains-km × 24 € + 8 M cars-km × 5 € + 40 équipes × 2 M€. Investissement public de 1,050 Md€ = 250 km × 3 M€ + 12 tranches × 25 M€. Transferts en capital de 0,060 Md€ = 12 terminaux × 5 M€. Scénario bas incluant une provision industrielle de 0,025 Md€. Aucune recette additionnelle comptabilisée. Cumul B.9 2028–2032 de −4,342 Md€, avec soldes annuels de −0,270, −0,568, −0,866, −1,168 et −1,470 Md€. Charge d'intérêts illustrative de 0,130 Md€/an à 3 % sur le cumul final, suivie dans le thème fiscalité. Un besoin éventuel de matériel roulant neuf, illustré par 40 rames pour 0,400 Md€ ponctuel, reste à chiffrer séparément si les loyers programmés ne le couvrent pas."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La fiabilité des déplacements domicile-travail et du fret peut augmenter la productivité et réduire les coûts logistiques à moyen terme. L'effet dépend de la capacité de livraison des travaux et aucun multiplicateur quantifié n'est retenu."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Les gains de fiabilité peuvent réduire certains coûts de transport, tandis que la mobilisation de capacités industrielles ferroviaires contraintes risque de renchérir temporairement les chantiers."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Les travaux, la maintenance et les services supplémentaires accroissent la demande de compétences ferroviaires, notamment 180 à 230 conducteurs supplémentaires réserve comprise pour l'offre centrale."
+        },
+        "emissions_ges": {
+          "tendance": "negatif",
+          "explication": "Le report de voyageurs et de marchandises vers le rail peut diminuer les émissions territoriales de transport, sous réserve d'une offre attractive et d'un bilan favorable des travaux."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Les ménages desservis par les corridors bénéficient d'une mobilité améliorée, tandis que les territoires éloignés du réseau peuvent subir un désavantage relatif dans l'allocation des investissements."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Le règlement UE 2026/562, notamment ses articles 4 et 12, encadre les aides aux terminaux de fret jusqu'au 31 décembre 2034. L'aide simplifiée de 5 M€ suppose au moins 10 M€ de coûts admissibles à une intensité maximale de 50 %.",
+          "Toute aide dépassant les seuils applicables doit respecter les autres régimes admissibles ou faire l'objet d'une notification au titre des articles 93, 107 et 108 TFUE. Le fractionnement artificiel des projets est exclu.",
+          "Le règlement UE 2026/1184 encadre l'allocation des capacités ferroviaires et s'applique aux horaires à partir du 14 décembre 2030. L'indépendance du gestionnaire d'infrastructure doit être préservée conformément au droit européen.",
+          "Les contrats de services publics doivent respecter le règlement 1370/2007 et les dispositions françaises relatives à la reprise des personnels.",
+          "La consolidation des transferts entre l'État et SNCF Réseau est impérative dans le calcul du solde B.9 SEC 2010."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Garantir les raccordements électriques et les capacités des sous-stations nécessaires à l'intensification de l'offre ferroviaire.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Inscrire les dépenses de régénération et d'exploitation dans une trajectoire pluriannuelle compatible avec les dépenses nettes européennes et la consolidation des APU.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Organiser une coordination stable entre régions, SNCF Réseau, État et autorités organisatrices pour les horaires, les contrats et les travaux.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Favoriser l'accès aux gares et la concentration de la demande à proximité des corridors ferroviaires renforcés.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "Un transfert modal effectif vers le rail peut réduire les consommations d'énergies fossiles et les émissions du transport."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "synergie",
+          "description": "La fiabilisation des dessertes améliore l'attractivité résidentielle des secteurs proches des gares et facilite la coordination urbanisme-transport."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le programme dégrade le solde public de 1,470 Md€/an au centre en 2032 et appelle un financement explicite de la trajectoire cumulée et des intérêts."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "La concentration des moyens sur les corridors peut accentuer les écarts d'accessibilité avec les destinations touristiques et les territoires périphériques."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le scénario initial de 400 km supplémentaires de renouvellement annuel représentait une hausse de 39,3 % du programme 2026. La cible centrale est ramenée à 250 km et conditionnée à la capacité industrielle réelle.",
+        "Les travaux peuvent neutraliser une partie de l'offre existante. Des simulations horaires et une enveloppe annuelle centrale de 40 M€ pour les substitutions routières sont intégrées.",
+        "Les aides aux terminaux sont plafonnées à 5 M€ par projet dans le régime simplifié retenu, avec contrôle de l'intensité d'aide et du non-fractionnement.",
+        "Les péages et transferts internes à l'ensemble des APU sont consolidés et les ouvrages font l'objet d'un contrôle de non-recouvrement avec les programmes SERM.",
+        "Le besoin de matériel roulant et les ressources humaines doivent être vérifiés avant engagement. Les gains socio-économiques attendus ne sont pas inscrits en recettes publiques."
+      ]
+    },
+    {
+      "id": "route-tarifee",
+      "nom": "Faire payer l’usage routier aux lieux et heures de saturation",
+      "axe_strategique": "Tarification des externalités routières et de la congestion avec alternatives préalables",
+      "vision_directrice": "Utiliser les prix pour réduire la congestion et faire contribuer les usagers aux coûts collectifs de la circulation routière. La stratégie combine une taxation kilométrique des poids lourds sur certains axes et une tarification urbaine des franchissements aux heures pertinentes. Elle investit d'abord dans des alternatives et prévoit une compensation forfaitaire ciblée. Le dispositif assume une hausse du coût des déplacements pour les usagers captifs insuffisamment compensés et subordonne son équilibre budgétaire à la validation des assiettes et du fondement juridique.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Taxe kilométrique des poids lourds",
+          "description": "Étendre la taxation à des axes non concédés selon des barèmes compatibles avec Eurovignette. Le scénario central suppose 6 milliards de poids lourds-kilomètres potentiels, un facteur combiné d'assujettissement, de maintien du trafic et de recouvrement de 80 %, puis un tarif moyen de 0,10 €/km.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Droit urbain autonome de congestion",
+          "description": "Créer une habilitation législative fondée sur l'article 9 paragraphe 1 bis de la directive Eurovignette. Le scénario central teste 60 millions de franchissements payants à 3 €, répartis entre trois à cinq métropoles pilotes. Prévoir un instrument alternatif fondé sur l'article 7 quinquies bis si nécessaire, avec recalcul des assiettes.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Compensation forfaitaire non discriminatoire",
+          "description": "Verser 400 € par an à 500 000 bénéficiaires sélectionnés suivant leurs ressources, horaires de travail et conditions d'accessibilité. Prévoir 0,200 Md€ de transferts et 0,020 Md€ de gestion, sans modulation selon le nombre de passages ni discrimination liée à la résidence ou à l'immatriculation nationale.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Déploiement préalable de bus express",
+          "description": "Créer 60 millions de bus-kilomètres annuels supplémentaires à 4 € nets par kilomètre, soit 0,240 Md€/an. Déployer l'offre à 25 %, 60 % puis 100 % entre 2028 et 2030 avant la montée en charge de la perception.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Collecte réversible et facturation à blanc",
+          "description": "Déployer 400 sites neufs entre 2028 et 2032 par tranches réversibles, avec 40 M€ d'amorçage informatique en 2028. Tester la facturation pendant au moins six mois avant perception, sécuriser les données de plaques d'immatriculation et commencer le renouvellement des équipements en 2033.",
+          "instrument": "reglementation"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suède",
+          "politique": "Péage de congestion horaire expérimenté à Stockholm en 2006",
+          "resultat_observe": "Le trafic franchissant le cordon a diminué d'environ 20 % lors de l'expérimentation.",
+          "condition_transposition_france": "Retenir des cordons dans les zones denses dotées d'alternatives capacitaires et vérifier les reports vers les itinéraires périphériques.",
+          "source": "Eliasson et al., The Stockholm congestion-charging trial 2006, 2009",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0965856408001572"
+        },
+        {
+          "pays": "Suède",
+          "politique": "Péages de congestion de Stockholm et Göteborg, bilan à dix ans",
+          "resultat_observe": "Les changements de comportement perdurent à Stockholm, mais la sensibilité aux augmentations tarifaires ultérieures diminue. Le dispositif de Göteborg rencontre davantage de rejet politique.",
+          "condition_transposition_france": "Adapter la géométrie des cordons aux métropoles polycentriques, tester l'acceptabilité et prévoir des compensations fondées sur les contraintes individuelles.",
+          "source": "Börjesson et Kristoffersson, The Swedish Congestion Charges: Ten Years On, 2017",
+          "url": "https://www.transportportal.se/swopec/cts2017-2.pdf"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Redevance poids lourds liée aux prestations et infrastructures ferroviaires alternatives",
+          "resultat_observe": "En 2025, 68,6 % du fret transalpin emprunte le rail. Le nombre de poids lourds, proche de 960 000, demeure supérieur à l'objectif fixé.",
+          "condition_transposition_france": "Articuler la taxe avec des alternatives crédibles et un contrôle des détours. Les résultats dépendent aussi de l'investissement ferroviaire et de la géographie alpine.",
+          "source": "Office fédéral des transports suisse, Rapport sur le transfert du trafic, mars 2026",
+          "url": "https://www.bav.admin.ch/fr/newnsb/pAzo0IO4kxRefXD7Hdnrf"
+        },
+        {
+          "pays": "France",
+          "politique": "Écotaxe poids lourds et contrat Écomouv', réforme abandonnée en 2014",
+          "resultat_observe": "L'abandon du dispositif a entraîné environ 958 M€ d'indemnités de sortie.",
+          "condition_transposition_france": "Voter le périmètre et les barèmes avant les grands engagements industriels, fractionner les marchés et tester la collecte sans perception effective.",
+          "source": "Cour des comptes, Écotaxe poids lourds, 2017, p. 18",
+          "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/05-ecotaxe-poids-lourds-Tome-1.pdf#page=18"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : usagers des bus express, travailleurs disposant d'alternatives crédibles et chargeurs dont l'activité bénéficie de la fluidité routière.",
+        "Perdants : travailleurs automobiles captifs hors barème de compensation, sous-traitants du transport routier disposant de faibles marges et communes affectées par les détours.",
+        "Un automobiliste franchissant deux fois par jour un cordon à 3 € pendant 220 jours acquitterait 1 320 € bruts annuels, soit 920 € après une compensation de 400 € s'il y est éligible.",
+        "Le risque de rejet social est élevé si la tarification précède les alternatives ou si certaines catégories perçoivent une rupture d'égalité dans la compensation.",
+        "Le gain budgétaire annuel central reste conditionnel et les finances publiques supportent le déficit des premières années de déploiement."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.5215,
+        "depenses_central": 0.5509,
+        "depenses_max": 0.5819,
+        "recettes_min": 0.36,
+        "recettes_central": 0.66,
+        "recettes_max": 0.98,
+        "solde_net_central": 0.1091,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants en Md€ constants 2026 par an en 2032, APU consolidées, solde B.9 SEC 2010. Recette PL = 4/6/8 Md km potentiels × 75/80/85 % × 0,10 €, soit 0,300/0,480/0,680 Md€. Recette urbaine = 20/60/100 M passages payants × 3 €, soit 0,060/0,180/0,300 Md€. Dépenses centrales de fonctionnement : 4,8 Md km × 0,008 € + 60 M passages × 0,375 € + 0,020 Md€ de contrôle + 0,020 Md€ de gestion + 0,240 Md€ de bus express = 0,3409 Md€. Investissement public 2032 : 50 sites neufs × 0,20 M€ = 0,010 Md€, renouvellement à partir de 2033. Transferts : 500 000 × 400 € = 0,200 Md€. Soldes associés aux scénarios bas, central et haut de −0,1615/+0,1091/+0,3981 Md€. Les volumes sont des hypothèses conditionnelles à une microsimulation des comptages, catégories, prélèvements locaux, exemptions, détours et recouvrement avant le vote. Cumul central 2028–2032 de −0,272 Md€, point bas de −0,409 Md€ fin 2030. Soldes annuels de −0,130/−0,184/−0,095/+0,028/+0,109 Md€. Si le droit urbain est juridiquement impossible et les dépenses fixes maintenues, le solde central PL seul tombe à −0,0484 Md€/an. Le seuil d'équilibre urbain est alors d'environ 18,4 M de passages payants à 2,625 € nets de collecte. Intérêts illustratifs à 3 % sur le cumul final : 0,008 Md€/an. Les recettes urbaines sont affectées à la mobilité durable selon le dispositif proposé."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les gains de temps et de fiabilité peuvent améliorer la productivité, tandis que la taxation augmente les coûts de certains déplacements et transports de marchandises. L'effet net dépend des reports et de la fluidité effective."
+        },
+        "inflation": {
+          "tendance": "positif",
+          "explication": "Le renchérissement des transports routiers peut augmenter ponctuellement le prix des déplacements et des marchandises lorsque les transporteurs répercutent la taxe."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les bus express nécessitent environ 2 000 conducteurs réserve comprise. Les conséquences sur l'emploi routier et l'accès aux emplois des travailleurs captifs restent dépendantes des comportements."
+        },
+        "emissions_ges": {
+          "tendance": "negatif",
+          "explication": "Les réductions de circulation aux heures et lieux tarifés et le report vers les bus peuvent diminuer les émissions, sous réserve que les détours routiers ne compensent pas ces gains."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La compensation forfaitaire protège certains ménages contraints, mais les travailleurs aux horaires atypiques ou hors critères peuvent supporter une charge nette élevée relativement à leurs revenus."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "La taxe poids lourds doit respecter la directive Eurovignette 1999/62/CE consolidée, notamment la décomposition du tarif et les règles relatives à la pollution atmosphérique applicables depuis le 25 mars 2026.",
+          "L'articulation avec les prélèvements locaux prévus par le CIBS et la directive 2019/520 sur le télépéage doit être validée avant perception.",
+          "L'ancien article 1609 quater A du CGI a été abrogé en 2021. Une habilitation législative nouvelle est nécessaire pour le droit urbain, dans le respect des articles 34, 37-1, 72 et 72-2 de la Constitution.",
+          "Le fondement proposé à l'article 9 paragraphe 1 bis d'Eurovignette doit être juridiquement sécurisé. Le recours alternatif à l'article 7 quinquies bis impose une nouvelle définition du barème et des catégories concernées.",
+          "La compensation doit respecter la non-discrimination et l'arrêt CJUE C-591/17, Autriche contre Allemagne.",
+          "La lecture automatisée des plaques nécessite une conformité au RGPD, notamment à son article 35, aux exigences de la CNIL et à la jurisprudence européenne relative à la vie privée."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Créer les bases légales des prélèvements, financer le déficit initial de déploiement et intégrer les microsimulations fiscales sans double compte.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Définir les compétences de tarification locale, le partage des responsabilités de voirie et les mécanismes de coordination des zones de contournement.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Disposer d'alternatives de déplacement et de conditions d'accès aux emplois compatibles avec les périmètres urbains envisagés.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Garantir la fiabilité, la sécurité et la minimisation des données des systèmes de perception et de lecture des plaques.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "Une baisse de la circulation et de la congestion peut réduire les consommations de carburant si les détours et reports sont maîtrisés."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Les transporteurs et les chaînes de valeur intensives en fret routier peuvent supporter un renchérissement des coûts logistiques."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "synergie",
+          "description": "La tarification urbaine peut favoriser les localisations et les pratiques de mobilité compatibles avec les transports collectifs."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le solde positif conditionnel de 2032 ne couvre pas les déficits initiaux. Le cumul central reste négatif de 0,272 Md€ et les recettes urbaines sont affectées."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Les reports de circulation peuvent dégrader les conditions de vie dans les bourgs de contournement et modifier l'accessibilité de certaines destinations."
+        },
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "tension",
+          "description": "La répartition des recettes, des coûts de collecte et des nuisances entre collectivités crée des enjeux de coordination et de responsabilité."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'assiette de 10 milliards de kilomètres retenue dans le projet initial était insuffisamment démontrée. La nouvelle hypothèse centrale de 6 milliards de kilomètres potentiels demeure conditionnelle et exige une microsimulation sur microdonnées administratives avant le vote.",
+        "Les agrégats SDES de 36 milliards de poids lourds-kilomètres et ASFA de 15,2 milliards de véhicules-kilomètres lourds portent sur des champs distincts. Leur différence de 20,8 milliards sert uniquement de repère de dimensionnement avant harmonisation.",
+        "Les 60 millions de passages urbains payants correspondent à une hypothèse annuelle centrale, à vérifier par cordon, horaire, sens, catégorie, exemptions, plafonnements et réactions comportementales.",
+        "La base légale urbaine doit être recréée. Un instrument de rechange est identifié, avec recalcul obligatoire des recettes, et un scénario sans recette urbaine est chiffré.",
+        "L'échec historique d'Écomouv' justifie des marchés réversibles et une facturation à blanc d'au moins six mois, avec interruption locale en cas de détours dangereux.",
+        "Le solde annuel central devient positif en 2031, mais le cumul sur les cinq exercices demeure déficitaire. Les dépenses alternatives et de compensation sont maintenues dans le scénario de faibles recettes.",
+        "La compensation forfaitaire préserve l'incitation marginale à réduire les passages, tout en laissant subsister un risque distributif explicite pour les travailleurs captifs."
+      ]
+    },
+    {
+      "id": "acces-garanti",
+      "nom": "Garantir l’accès aux services essentiels par bassin de vie",
+      "axe_strategique": "Solidarité territoriale et commande publique d'une offre de mobilité accessible",
+      "vision_directrice": "Garantir aux habitants de chaque bassin de vie une possibilité effective d'aller et revenir vers les principaux pôles d'emploi, de santé et de formation, y compris sans voiture personnelle. Le programme combine cars réguliers, transport à la demande, tarifs sociaux et rabattement vers les réseaux structurants. Il assume une dépense publique récurrente élevée par voyageur dans les secteurs peu denses au nom de l'égalité d'accès aux services essentiels, avec un contrôle opérationnel des courses et des demandes non satisfaites.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contrats territoriaux de cars réguliers",
+          "description": "Commander 90 millions de cars-kilomètres annuels à un coût net central de 4,50 €/km, soit 0,405 Md€/an. Désigner un responsable contractuel pour chaque territoire et vérifier les possibilités de déplacement de porte à porte avant toute restructuration des lignes.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Transport à la demande et garantie de retour",
+          "description": "Financer 24 millions de trajets voyageurs par an, correspondant au centre à 16 millions de courses avec 1,5 voyageur par course et un coût net de 30 € par course, soit 0,480 Md€. Ajouter 200 000 retours de secours à 50 €, soit 0,010 Md€.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Pôles de rabattement accessibles",
+          "description": "Aménager 400 pôles distincts par an à 0,30 M€ chacun, soit 0,120 Md€/an, pour faciliter les correspondances, l'accessibilité piétonne et le rabattement vers les lignes structurantes. Les travaux fonciers ou ouvrages lourds sont évalués séparément.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Complément de tarification sociale",
+          "description": "Financer 800 000 usagers à hauteur de 200 € de droits supplémentaires effectivement consommés, soit 0,160 Md€/an, en complément des droits légaux existants. Vérifier les bénéficiaires uniques et déduire les sommes déjà réglées dans le coût net des services.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Centrales de réservation accessibles et coordination des bassins",
+          "description": "Financer 200 centrales territoriales à 0,40 M€ chacune, soit 0,080 Md€/an. Garantir une réservation téléphonique sans smartphone et la séparation des données de facturation et des destinations susceptibles de révéler des informations de santé.",
+          "instrument": "organisation_etat"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Pays-Bas",
+          "politique": "Intermodalité vélo-train et stationnement en gare",
+          "resultat_observe": "La proportion d'accès aux gares à vélo est passée de 36 % à 44 % entre 2005 et 2016, avec apparition de contraintes de saturation du stationnement.",
+          "condition_transposition_france": "Développer les rabattements vers les gares bénéficiant de fréquences suffisantes, des infrastructures cyclables et des aménagements adaptés. Les gares très faiblement desservies offrent un potentiel limité.",
+          "source": "KiM, The bicycle-train travellers in the Netherlands, 2019, p. 2",
+          "url": "https://www.kimnet.nl/binaries/kimnet/documenten/publicaties/2019/11/5/the-bicycle%E2%80%91train-travellers-in-the-netherlands/The%2Bbicycle%E2%80%91train%2Btravellers%2Bin%2Bthe%2BNetherlands.pdf#page=2"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Deutschlandticket et intégration des tarifs des transports collectifs",
+          "resultat_observe": "L'évaluation de 2024 attribue au dispositif une augmentation de 30,4 % des déplacements ferroviaires de plus de 30 km et une diminution de 7,6 % des déplacements routiers. Les effets sur les navettes autoroutières font toutefois l'objet de résultats plus faibles dans une étude ultérieure.",
+          "condition_transposition_france": "Simplifier les correspondances et les parcours tarifaires entre autorités organisatrices, en privilégiant une offre suffisante et une aide ciblée sur les ménages défavorisés.",
+          "source": "MCC/Ariadne, Évaluation du Deutschlandticket, 2024",
+          "url": "https://www.pik-potsdam.de/en/institute/departments/climate-economics-and-policy/mcc-archive/mcc-news-3240"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Billet national à 9 € de l'été 2022, contre-exemple",
+          "resultat_observe": "Les voyages ferroviaires ont augmenté de 35 %, mais la circulation automobile a diminué de seulement 1 à 5 %. La ponctualité a également été dégradée.",
+          "condition_transposition_france": "Conditionner les réductions tarifaires à la capacité de service disponible et préserver les financements permettant de garantir les fréquences et les retours.",
+          "source": "Journal of Public Economics, Almost fare free: Impact of a cheap public transport ticket, 2026",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047272726000915"
+        },
+        {
+          "pays": "Allemagne et Suède",
+          "politique": "Mise en concurrence de contrats ferroviaires conventionnés",
+          "resultat_observe": "Des économies d'exploitation de 20 à 30 % ont été relevées sur certains contrats, avec une incertitude sur les effets en coût complet lorsque les dépenses d'infrastructure évoluent simultanément.",
+          "condition_transposition_france": "Utiliser des contrats portant sur des obligations de service mesurables, en contrôlant les coûts consolidés et les risques de rupture de desserte.",
+          "source": "OCDE/Forum international des transports, Efficiency in Railway Operations and Infrastructure Management, 2019",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/07/efficiency-in-railway-operations-and-infrastructure-management_4677a2fb/914047c5-en.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : personnes sans voiture, ménages ne pouvant financer un second véhicule, jeunes, seniors et travailleurs aux horaires décalés.",
+        "Perdants : contribuables et usagers de communes dont certaines dessertes directes peuvent être remplacées par une offre avec correspondance ou sur réservation.",
+        "Le programme assume des coûts élevés par usager en faible densité afin de garantir l'accès aux services essentiels.",
+        "L'exploitation mobilise d'importantes ressources humaines, avec environ 2 250 conducteurs pour les cars réguliers, auxquels s'ajoutent les besoins du transport à la demande.",
+        "Le risque politique et social principal tient à une garantie de mobilité insuffisamment fiable en pratique, notamment en cas de retour impossible, de demandes refusées ou d'accès numérique difficile."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.013,
+        "depenses_central": 1.255,
+        "depenses_max": 1.55,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -1.255,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants en Md€ constants 2026 par an en 2032, APU consolidées, solde B.9 SEC 2010. Fonctionnement : 90 M cars-km × 4/4,5/5 € = 0,360/0,405/0,450 Md€ ; 24 M trajets voyageurs ÷ 2/1,5/1,2 voyageurs par course × 24/30/36 € = 0,288/0,480/0,720 Md€ ; 100 000/200 000/400 000 retours de secours × 50 € = 0,005/0,010/0,020 Md€ ; 200 centrales × 0,40 M€ = 0,080 Md€. Fonctionnement central total de 0,975 Md€. Investissements publics de 0,120 Md€ = 400 pôles × 0,30 M€. Transferts courants de 0,160 Md€ = 800 000 bénéficiaires × 200 € de droits additionnels consommés. Le rendement additionnel du versement mobilité régional et rural est fixé à zéro faute de simulation sur les données DSN, les taux territoriaux et les compensations internes aux APU. Cumul 2028–2032 de −3,865 Md€, avec soldes annuels de −0,275/−0,530/−0,785/−1,020/−1,255 Md€. Intérêts illustratifs de 0,116 Md€/an à 3 % sur le cumul emprunté final."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Un meilleur accès à l'emploi et à la formation peut accroître la participation économique et réduire certaines difficultés de recrutement territoriales. L'ampleur de l'effet reste incertaine."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Les aides réduisent les dépenses de transport de certains ménages, tandis que les besoins supplémentaires de conducteurs et d'exploitation peuvent exercer une pression sur les coûts locaux."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le développement des services crée des besoins directs de conducteurs et de coordination, et peut améliorer l'accès au marché du travail des personnes dépourvues de véhicule."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les déplacements groupés peuvent remplacer des trajets automobiles individuels. Un faible taux d'occupation des cars ou des véhicules à la demande peut réduire fortement le bénéfice environnemental."
+        },
+        "inegalites": {
+          "tendance": "fortement_negatif",
+          "explication": "L'amélioration de l'accès des ménages sans véhicule, des jeunes, des seniors et des personnes modestes réduit les inégalités territoriales et sociales de mobilité, sous réserve d'un service réellement utilisable."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les contrats territoriaux doivent identifier le responsable compétent conformément au Code des transports, notamment l'article L. 1215-2, et respecter la répartition des compétences des AOM.",
+          "Toute obligation nouvelle imposée aux collectivités nécessite un examen de la compensation financière au regard des articles 72 et 72-2 de la Constitution.",
+          "La passation des contrats de service doit respecter l'article L. 1221-3 du Code des transports, le cadre européen des services publics de transport et les conditions de compensation issues de l'arrêt Altmark C-280/00 lorsque celles-ci sont invoquées.",
+          "Le complément tarifaire doit s'ajouter aux droits existants prévus à l'article L. 1113-1 du Code des transports, notamment à la réduction minimale de 50 % applicable sous condition de ressources, conformément à la décision CE n° 423937.",
+          "Les centrales de réservation doivent respecter les articles 5, 9 et 35 du RGPD, notamment pour le traitement des informations pouvant révéler des données sensibles de santé."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Désigner un responsable contractuel par bassin de vie et établir un cadre stable de financement et de coopération entre régions, AOM et communes.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Assurer le financement pérenne de l'exploitation et de la péréquation territoriale, sans anticiper de rendement additionnel du versement mobilité non simulé.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Améliorer l'accessibilité piétonne et cyclable des arrêts, pôles de rabattement et services essentiels.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Coordonner les dessertes de soins avec les dispositifs de transport sanitaire et leurs critères de prise en charge afin d'éviter les doubles financements.",
+          "criticite": "moderee"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer de systèmes de réservation interopérables et accessibles par téléphone, avec une collecte de données proportionnée aux besoins du service.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "L'amélioration des déplacements vers les bassins d'emploi peut faciliter l'emploi des personnes sans voiture et des travailleurs aux horaires atypiques."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les garanties de déplacement aller-retour vers les établissements de soins peuvent faciliter l'accès aux consultations et l'autonomie des seniors."
+        },
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "Les dessertes vers les établissements de formation améliorent les possibilités de parcours scolaire et professionnel des jeunes ruraux."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "Le groupage des trajets peut diminuer les kilomètres automobiles individuels lorsque le taux d'occupation des services est suffisant."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La garantie territoriale augmente durablement le déficit public de 1,255 Md€/an au centre en 2032, principalement par des dépenses de fonctionnement."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Le développement des dessertes rurales peut concurrencer les besoins saisonniers du tourisme en autocars et conducteurs, sur un marché de ressources humaines contraint."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le coût du transport à la demande distingue les trajets de voyageurs des courses facturées aux opérateurs. L'hypothèse centrale de 1,5 voyageur par course conduit à 16 millions de courses annuelles pour 24 millions de trajets.",
+        "Une garantie de mobilité implique aussi un retour possible. Une enveloppe de 10 M€ au centre couvre 200 000 retours de secours à 50 € par intervention.",
+        "La tarification sociale existante constitue un droit légal. Le complément proposé est additionnel et son coût doit être rapproché des usages individuels et des recettes des opérateurs pour éviter les doubles comptes.",
+        "La réservation téléphonique est obligatoire afin de préserver l'accès des usagers sans smartphone. Les demandes refusées doivent faire l'objet d'un suivi public.",
+        "Aucune recette supplémentaire de versement mobilité régional et rural n'est anticipée avant simulation territorialisée sur les rémunérations réellement assujettissables.",
+        "La restructuration des lignes doit être précédée de tests de déplacement de porte à porte, et les services proposés doivent être coordonnés avec les transports sanitaires existants."
+      ]
+    },
+    {
+      "id": "kilometres-electrifies",
+      "nom": "Électrifier les kilomètres automobiles contraints",
+      "axe_strategique": "Incitations économiques ciblées pour décarboner la mobilité automobile dispersée",
+      "vision_directrice": "Préserver l'autonomie de déplacement des ménages modestes effectuant de nombreux kilomètres contraints et des professionnels dépendants de leur véhicule, tout en accélérant le remplacement des motorisations thermiques. La stratégie privilégie des aides plafonnées à l'achat, à la recharge résidentielle et à la conversion des utilitaires, complétées par des infrastructures dans les zones de carence. Elle assume la persistance de la congestion automobile et une diminution progressive des recettes d'accises. Son efficacité dépend de l'additionnalité des soutiens, de l'accès au stationnement et du respect du droit européen.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Aide ciblée à l'acquisition de véhicules électriques",
+          "description": "Financer au centre 100 000 véhicules par an à hauteur de 3 000 € additionnels, soit 0,300 Md€. Cibler les ressources et les usages contraints, déduire les aides déjà acquises et plafonner au reste à charge justifié. Utiliser une méthode de score environnemental inspirée du seuil de 60 points, avec accès effectif des véhicules importés et d'occasion à une preuve équivalente, sous réserve de compatibilité juridique.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Recharge résidentielle en copropriété et location",
+          "description": "Financer 50 000 installations supplémentaires par an à 800 € chacune, soit 0,040 Md€, en complément des dispositifs existants et sans cumul sur la même dépense. Faciliter l'accès à la recharge pour les ménages disposant d'une place de stationnement électrifiable.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Conversion des véhicules utilitaires légers",
+          "description": "Financer 20 000 conversions annuelles à 5 000 € chacune, soit 0,100 Md€ au centre. Appliquer le règlement de minimis jusqu'à son expiration fin 2030 sous réserve des conditions d'éligibilité et de cumul. Suspendre automatiquement les aides en 2031–2032 faute de base juridique européenne valide ou de notification approuvée.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Bornes publiques dans les zones de carence",
+          "description": "Installer 2 000 points annuels à 50 000 € raccordement compris, soit 0,100 Md€/an. Prévoir 0,018 Md€ d'exploitation pour 9 000 points-années et 0,017 Md€ de gestion pour 170 000 dossiers. Respecter le test de carence de l'offre et les obligations européennes d'infrastructure de recharge.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Conservation du barème de malus et microsimulation préalable",
+          "description": "Maintenir le barème de référence 2026–2027 et inscrire zéro produit additionnel de malus dans le financement central. Conditionner tout ajustement à une microsimulation sur les immatriculations, les comportements de substitution, la masse, les émissions, les exemptions et les règles de décote des véhicules importés.",
+          "instrument": "fiscalite"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Norvège",
+          "politique": "Différenciation fiscale des achats de véhicules électriques et incitations à leur usage",
+          "resultat_observe": "La part électrique des ventes neuves atteint 82,4 % en 2023 contre 64,5 % en 2021. Les exonérations ont contribué à cette progression, avec des conséquences sur les recettes publiques et des avantages bénéficiant également aux véhicules lourds.",
+          "condition_transposition_france": "Cibler les kilomètres effectivement contraints, les ménages modestes et les véhicules adaptés aux besoins. Maintenir une enveloppe budgétaire compatible avec l'érosion des recettes routières.",
+          "source": "OCDE, Pricing Greenhouse Gas Emissions 2024, chapitre consacré à la tarification des émissions",
+          "url": "https://www.oecd.org/en/publications/2024/11/pricing-greenhouse-gas-emissions-2024_173c47f4/full-report/component-5.html"
+        },
+        {
+          "pays": "Norvège",
+          "politique": "Évaluation économique des incitations à l'achat de véhicules électriques",
+          "resultat_observe": "L'évaluation attribue un rôle important aux incitations fiscales dans la diffusion du véhicule électrique. Les effets favorables aux véhicules lourds et la réduction des recettes routières soulignent les limites d'une défiscalisation durablement généralisée.",
+          "condition_transposition_france": "Mesurer l'additionnalité des aides, éviter les soutiens excessifs aux véhicules surdimensionnés et suivre les recettes d'accises par cohorte supplémentaire.",
+          "source": "Energy Economics, Evaluating Norway’s electric vehicle incentives, 2025",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0140988325003147"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Billet à 9 € et tentative de réduction rapide de l'usage automobile, contre-exemple",
+          "resultat_observe": "Malgré une augmentation de 35 % des voyages ferroviaires, la circulation automobile a diminué de seulement 1 à 5 % et la ponctualité ferroviaire s'est dégradée.",
+          "condition_transposition_france": "Reconnaître les limites des substitutions modales fondées sur les seuls tarifs et cibler l'électrification sur les déplacements difficilement transférables vers une offre collective adaptée.",
+          "source": "Journal of Public Economics, Almost fare free: Impact of a cheap public transport ticket, 2026",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047272726000915"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : ménages modestes gros rouleurs disposant d'un financement et d'un stationnement électrifiable, ainsi qu'artisans et professionnels éligibles à la conversion des utilitaires.",
+        "Perdants relatifs : ménages sans stationnement adapté, personnes exclues du crédit et acheteurs de véhicules lourds susceptibles d'être moins favorisés par les critères environnementaux ou une évolution ultérieure du malus.",
+        "Les contribuables financent les aides et supportent la diminution progressive des recettes liées aux carburants fossiles.",
+        "La stratégie conserve les coûts collectifs de la congestion, de l'occupation de l'espace routier et des particules d'abrasion.",
+        "Le risque politique principal tient au sentiment d'injustice entre ménages pouvant acquérir et recharger un véhicule électrique et ménages empêchés d'accéder au dispositif.",
+        "Le risque économique principal est l'effet d'aubaine dans un marché où l'électrification des ventes neuves progresse déjà rapidement."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.2875,
+        "depenses_central": 0.575,
+        "depenses_max": 0.8625,
+        "recettes_min": -0.0823,
+        "recettes_central": -0.0549,
+        "recettes_max": -0.0274,
+        "solde_net_central": -0.6299,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants en Md€ constants 2026 par an en 2032, APU consolidées, solde B.9 SEC 2010. Transferts centraux de 0,440 Md€ = 100 000 véhicules particuliers × 3 000 € + 50 000 recharges résidentielles × 800 € + 20 000 utilitaires × 5 000 €. Investissement public de 0,100 Md€ = 2 000 points de recharge × 50 000 €. Fonctionnement de 0,035 Md€ = 9 000 points-années × 2 000 € + 170 000 dossiers × 100 €. Le malus supplémentaire est fixé à zéro dans les trois scénarios. Érosion centrale des accises : 100 000 voitures électriques additionnelles en stock moyen × 338,86 € + 25 000 utilitaires additionnels × 840,25 € = −0,0549 Md€, sur la base d'une additionnalité hypothétique de 40 % pour les voitures et de 50 % pour les utilitaires. Les scénarios de volumes bas, central et haut correspondent respectivement à des recettes nettes de −0,0274, −0,0549 et −0,0823 Md€ et à des soldes de −0,3149, −0,6299 et −0,9448 Md€. Les bornes de recettes du manifeste sont ordonnées numériquement de −0,0823 à −0,0274 Md€, les pertes les plus fortes étant associées aux volumes de dépenses les plus élevés. Cumul 2028–2032 de −2,042 Md€, avec soldes annuels de −0,196/−0,298/−0,404/−0,515/−0,630 Md€. À flux constants, coût potentiel de 0,760 Md€/an en 2037, dont 0,1647 Md€ de pertes d'accises et 0,038 Md€ d'exploitation des bornes. Consommation électrique supplémentaire estimée à 0,34 TWh/an en 2032. Le scénario exploratoire de malus additionnel de 0,100 Md€ repose sur 100 000 véhicules × 1 500 € − 12 500 achats évités × 4 000 €, sans intégration au financement central. Intérêts illustratifs de 0,061 Md€/an à 3 % sur le cumul final. Les dépenses centrales supposent la compatibilité juridique de l'aide aux ménages et une base européenne valide pour les aides aux utilitaires après 2030."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La réduction des dépenses de carburants importés peut améliorer le revenu disponible et les coûts d'usage des entreprises. Le bilan dépend des importations de véhicules, des aides publiques et de leur additionnalité."
+        },
+        "inflation": {
+          "tendance": "negatif",
+          "explication": "La réduction des coûts énergétiques d'usage peut atténuer la sensibilité de certains ménages et professionnels aux chocs pétroliers, avec un effet agrégé probablement limité."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les installations de recharge et les nouvelles activités automobiles peuvent créer des emplois, tandis que la transition des chaînes thermiques et la provenance des véhicules modifient le bilan sectoriel."
+        },
+        "emissions_ges": {
+          "tendance": "negatif",
+          "explication": "Le remplacement de kilomètres thermiques par des kilomètres électriques additionnels réduit les émissions d'usage, avec un bilan de cycle de vie favorisé en France par le mix électrique bas-carbone."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Le ciblage des gros rouleurs modestes peut réduire leur vulnérabilité énergétique, mais les contraintes de crédit, de stationnement et d'accès à la recharge peuvent concentrer les bénéfices sur les ménages déjà équipables."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'aide aux ménages nécessite un texte d'attribution propre et des crédits dédiés. Le bonus budgétaire antérieur a été supprimé au 1er juillet 2025 par le décret n° 2025-606.",
+          "Le score environnemental de référence repose notamment sur les articles D. 251-1 et D. 251-1-A du Code de l'énergie et l'arrêté du 7 octobre 2023 consolidé. Le seuil de 60 points et la procédure ADEME constituent une référence méthodologique.",
+          "La compatibilité du score proposé avec les articles 34 à 36 TFUE exige une justification environnementale proportionnée, un accès effectif à la preuve pour les produits importés et des procédures de réexamen des valeurs par défaut. Les véhicules d'occasion ou sans score publié nécessitent une preuve équivalente accessible.",
+          "L'article 107 paragraphe 2 point a) TFUE encadre les aides sociales aux consommateurs individuels et exige l'absence de discrimination liée à l'origine des produits. Les avantages indirects sélectifs aux constructeurs, vendeurs et loueurs doivent être examinés séparément et éventuellement notifiés.",
+          "Le règlement 2023/2831 de minimis fixe notamment un plafond de 300 000 € par entreprise unique sur trois ans pendant sa période d'application. Pour les aides aux utilitaires, sa validité expire fin 2030 selon le dossier. Une base valide du RGEC 2026/2814 ou une notification approuvée est requise pour poursuivre en 2031–2032.",
+          "Toute modification ultérieure du malus doit respecter l'article 110 TFUE et l'arrêt CJUE Tatu C-402/09, notamment concernant les décotes applicables aux véhicules d'occasion importés.",
+          "Les bornes publiques doivent respecter le test de carence prévu par l'article L. 2224-37 du CGCT et les exigences du règlement AFIR 2023/1804, notamment son article 5."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Maintenir un système électrique bas-carbone et garantir les raccordements ainsi que les capacités locales de recharge, pour une consommation additionnelle estimée à 0,34 TWh/an en 2032.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Faciliter l'installation de bornes dans les copropriétés et logements locatifs disposant de places de stationnement, en mobilisant les mécanismes du droit à la prise.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Financer les enveloppes d'aides indépendamment du rendement du malus et intégrer la diminution cumulative des accises ainsi que les charges d'exploitation après 2032.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Sécuriser la compatibilité du ciblage environnemental et social avec le marché intérieur, ainsi que le régime d'aides applicable aux entreprises après 2030.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Coordonner l'identification des zones de carence de recharge, les responsabilités des collectivités et les programmes locaux d'infrastructure.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "L'électrification additionnelle des kilomètres contraints réduit les consommations de carburants fossiles tout en augmentant la demande électrique d'environ 0,34 TWh/an au centre en 2032."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les aides peuvent soutenir les filières de véhicules électriques et de recharge. La localisation effective des bénéfices industriels dépend des chaînes d'approvisionnement et du respect de la non-discrimination."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "tension",
+          "description": "L'accès inégal au stationnement électrifiable accentue l'importance des politiques de recharge résidentielle, des copropriétés et des logements locatifs."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le solde public se dégrade de 0,6299 Md€/an au centre en 2032. La moins-value d'accises augmente avec le stock de véhicules électriques additionnels après cette date."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Le déploiement des bornes doit intégrer les pointes touristiques et saisonnières qui peuvent saturer certaines infrastructures locales."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "tension",
+          "description": "La mise en oeuvre des aides environnementales et professionnelles nécessite une coordination avec le cadre européen du marché intérieur et des aides d'État."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le produit supplémentaire de malus de 1,2 Md€ initialement envisagé dépassait le produit total de 985 M€ rapporté pour 2025 par l'Assemblée nationale. Le scénario central retient désormais zéro recette supplémentaire de malus.",
+        "Les volumes d'acquisition aidés constituent des hypothèses de dimensionnement d'enveloppes plafonnées. L'additionnalité de 40 % pour les voitures et de 50 % pour les utilitaires reste hypothétique et doit être évaluée à partir des comportements effectifs.",
+        "Le calcul des pertes d'accises intègre les cohortes supplémentaires cumulées et leur présence moyenne dans l'année. L'érosion atteint 54,9 M€ en 2032 et potentiellement 164,7 M€ en 2037 à flux constants sans retrait.",
+        "Le coût d'exploitation des bornes repose sur 9 000 points-années en 2032 pour 10 000 points cumulés installés en fin d'année. Les charges augmentent ensuite avec le stock d'équipements.",
+        "L'utilisation du score environnemental français constitue un précédent méthodologique. La proportionnalité, l'accès des véhicules importés et d'occasion à une preuve équivalente, et le traitement des avantages indirects aux entreprises doivent être établis. Aucune validation européenne spécifique du nouveau dispositif n'est documentée.",
+        "Les aides aux utilitaires comportent une clause de suspension automatique après 2030 en l'absence de base européenne valide ou d'approbation d'une notification.",
+        "Un contrôle par identifiant VIN et par dépense éligible doit empêcher le cumul injustifié avec le leasing social, les CEE et les dispositifs de recharge existants.",
+        "Les recettes nettes négatives sont classées dans l'ordre numérique exigé par le schéma. Les associations économiques entre scénarios de dépenses et pertes d'accises sont conservées dans l'hypothèse de chiffrage."
+      ]
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 7 / 18 thèmes validés**
+**Progression globale : 8 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
 | 01 | `01-energie-climat` | Énergie et climat | `DONE` | 4 | OK (10718 mots, strict-urls) | 2026-12-21 |
 | 02 | `02-industrie-souverainete` | Industrie et souveraineté économique | `DONE` | 4 | OK (10689 mots) | 2026-12-21 |
 | 03 | `03-defense-armee` | Défense et armées | `DONE` | 4 | OK (8538 mots, strict-urls) | 2026-12-21 |
-| 04 | `04-transports-mobilites` | Transports et mobilités | `PENDING_REVIEW` | 4 | QG1 FAIL → QG2 diff FAIL (V2 assiettes, V4 D2) | 2026-12-21 |
+| 04 | `04-transports-mobilites` | Transports et mobilités | `DONE` | 4 | OK (9590 mots, strict-urls, D1_fix légal D2 + réserve O-D V2) | 2026-12-21 |
 | 05 | `05-logement-urbanisme` | Logement et urbanisme | `DONE` | 4 | OK (8204 mots) | 2026-12-21 |
 | 06 | `06-travail-retraites` | Travail et retraites | `PENDING_REVIEW` | 4 | QG1 FAIL → QG2 diff FAIL (V1/V2 micro-assiettes) | 2026-12-21 |
 | 07 | `07-education-recherche` | Éducation et recherche | `DONE` | 4 | OK (8682 mots, strict-urls, QG1 FAIL→QG2 diff PASS) | 2026-12-21 |
