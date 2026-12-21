@@ -1,0 +1,796 @@
+{
+  "theme_id": "07-education-recherche",
+  "titre": "Éducation et recherche",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France consacre des ressources importantes à l'éducation, mais leur répartition favorise le secondaire et le supérieur au détriment du primaire. Le recul des acquis mathématiques, la ségrégation scolaire, les difficultés localisées de fidélisation des enseignants et la fragmentation administrative de la recherche constituent les principaux verrous structurels. La baisse démographique scolaire projetée ouvre une possibilité de réallocation des moyens. Les évaluations disponibles soutiennent le tutorat intensif ciblé et certaines politiques de fidélisation, tandis que les bénéfices de l'autonomie généralisée et de la concentration scientifique demeurent hétérogènes. L'arbitrage normatif oppose la garantie des apprentissages fondamentaux, la concentration des capacités scientifiques, la continuité territoriale des parcours et la liberté de choix régulée des familles. Les dépenses universitaires de recherche figurant potentiellement à la fois dans la DIE et la DIRDA, leur addition directe introduirait un double compte.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Dépense intérieure d'éducation",
+        "valeur": "199,2 Md€, soit 6,7 % du PIB, donnée provisoire",
+        "annee": "2025",
+        "source": "DEPP, L'état de l'École 2026, fiche 9",
+        "url": "https://www.education.gouv.fr/sites/default/files/document/l-tat-de-l-cole-2026-523020.pdf#page=34"
+      },
+      {
+        "indicateur": "Dépense publique moyenne par élève ou étudiant, du primaire au supérieur",
+        "valeur": "13 787 USD PPA en France contre 13 601 dans l'OCDE",
+        "annee": "2023",
+        "source": "OCDE, Education at a Glance 2026, France",
+        "url": "https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/france_c75b2cc7-en.html"
+      },
+      {
+        "indicateur": "Dépense publique par élève du primaire",
+        "valeur": "11 565 USD PPA en France contre 12 893 dans l'OCDE",
+        "annee": "2023",
+        "source": "OCDE, Education at a Glance 2026, France",
+        "url": "https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/france_c75b2cc7-en.html"
+      },
+      {
+        "indicateur": "Effectifs du premier degré",
+        "valeur": "6,018 millions d'élèves, en baisse de 2,2 % sur un an",
+        "annee": "2026",
+        "source": "DEPP, Effectifs du premier degré à la rentrée 2026",
+        "url": "https://www.education.gouv.fr/depp/les-effectifs-dans-le-premier-degre-6018-millions-d-eleves-scolarises-la-rentree-2026-506982"
+      },
+      {
+        "indicateur": "Projection démographique des effectifs scolaires",
+        "valeur": "−14,2 % selon le scénario de référence entre 2025 et 2035",
+        "annee": "2025–2035",
+        "source": "DEPP, Projections d'effectifs scolaires à l'horizon 2035",
+        "url": "https://www.education.gouv.fr/depp/projections-d-effectifs-d-eleves-dans-les-premier-et-second-degres-horizon-2035-504275"
+      },
+      {
+        "indicateur": "Score TIMSS en mathématiques au CM1",
+        "valeur": "484 points contre 525 pour les pays participants de l'OCDE",
+        "annee": "2023",
+        "source": "DEPP, TIMSS 2023 en CM1",
+        "url": "https://www.education.gouv.fr/depp/timss-2023-en-cm1-analyse-de-questions-de-mathematiques-452625"
+      },
+      {
+        "indicateur": "Score PISA en mathématiques et proportion d'élèves sous le niveau 2",
+        "valeur": "458 points et 36 % des élèves sous le niveau 2",
+        "annee": "2025",
+        "source": "OCDE, PISA 2025, France",
+        "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/france_6d229453-en.html"
+      },
+      {
+        "indicateur": "Écart de performance mathématique entre quartiles sociaux extrêmes",
+        "valeur": "113 points en France contre 93 dans l'OCDE",
+        "annee": "2022",
+        "source": "OCDE, PISA 2022, France",
+        "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/france_8008535b-en.html"
+      },
+      {
+        "indicateur": "Salaire effectif des enseignants du primaire rapporté à celui des diplômés du supérieur",
+        "valeur": "74 % en France contre 83 % dans l'OCDE",
+        "annee": "2024",
+        "source": "OCDE, Education at a Glance 2025, France",
+        "url": "https://www.oecd.org/en/publications/2025/09/education-at-a-glance-2025-country-notes_9749f4ff/france_0639c7fb.html"
+      },
+      {
+        "indicateur": "Taux de couverture des postes au concours externe du premier degré",
+        "valeur": "98,5 %, avec rupture de série liée à la coexistence des concours bac+3 et bac+5",
+        "annee": "2026",
+        "source": "Ministère de l'Éducation nationale, Concours enseignants de la session 2026",
+        "url": "https://www.education.gouv.fr/concours-enseignants-de-la-session-2026-premiers-effets-de-la-reforme-de-la-formation-initiale-des-505268"
+      },
+      {
+        "indicateur": "Insertion salariée à six mois des sortants de CAP à BTS",
+        "valeur": "61 % des apprentis contre 38 % des élèves de la voie scolaire, écart brut soumis à un biais de sélection",
+        "annee": "2025",
+        "source": "DEPP–DARES, InserJeunes 2026",
+        "url": "https://www.education.gouv.fr/depp/inserjeunes-l-insertion-des-jeunes-apres-une-formation-en-voie-professionnelle-307956"
+      },
+      {
+        "indicateur": "Accès aux classes préparatoires selon l'origine sociale",
+        "valeur": "14,1 % des nouveaux bacheliers inscrits enfants de cadres contre 4,1 % des enfants d'ouvriers, parmi ceux dont l'origine sociale est renseignée",
+        "annee": "2024",
+        "source": "SIES, EESR 2026, L'accès à l'enseignement supérieur",
+        "url": "https://publication.enseignementsup-recherche.gouv.fr/eesr/FR/T943/l_acces_a_l_enseignement_superieur/"
+      },
+      {
+        "indicateur": "Dépense nationale pour l'enseignement supérieur",
+        "valeur": "44,9 Md€, soit 13 300 € par étudiant en moyenne, apprentissage inclus",
+        "annee": "2024",
+        "source": "SIES, EESR 2026, La dépense d'éducation pour l'enseignement supérieur",
+        "url": "https://publication.enseignementsup-recherche.gouv.fr/eesr/FR/T496/la_depense_d_education_pour_l_enseignement_superieur/"
+      },
+      {
+        "indicateur": "Dépense intérieure de recherche et développement des administrations",
+        "valeur": "22,1 Md€ sur une dépense intérieure totale de R&D de 64,1 Md€",
+        "annee": "2024",
+        "source": "SIES, Dépenses de R&D en 2024 et estimations 2025, novembre 2026",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/fr/depenses-de-recherche-et-developpement-experimental-en-france-resultats-detailles-pour-2024-et-104571"
+      },
+      {
+        "indicateur": "Part mondiale de la France dans les citations scientifiques",
+        "valeur": "2,7 % contre 4 % en 2010",
+        "annee": "2024",
+        "source": "SIES–OST, EESR 2026, Résumé bibliométrique",
+        "url": "https://publication.enseignementsup-recherche.gouv.fr/eesr/FR/Resume/"
+      },
+      {
+        "indicateur": "Proportion de collégiens boursiers selon le secteur",
+        "valeur": "30,3 % dans le public contre 10,3 % dans le privé, pour 880 777 boursiers au total",
+        "annee": "2024–2025",
+        "source": "DEPP, Repères et références statistiques 2025, p. 406",
+        "url": "https://www.education.gouv.fr/sites/default/files/2025-09/rers-2025-version-corrig-e-le-25-septembre-2025-441747.pdf#page=406"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "L'échec scolaire français s'explique uniquement par un manque global de moyens.",
+        "realite_empirique": "La dépense publique moyenne par élève ou étudiant est proche de la moyenne de l'OCDE, tandis que la dépense du primaire lui est inférieure. Le rendement des moyens supplémentaires dépend de leur affectation et des pratiques pédagogiques financées.",
+        "source": "OCDE, Education at a Glance 2026, https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/france_c75b2cc7-en.html"
+      },
+      {
+        "idee_recue": "Réduire la taille des classes ne produit aucun bénéfice scolaire.",
+        "realite_empirique": "Les effets internationaux moyens sont faibles. En France, les dédoublements en REP+ ont toutefois produit un gain mathématique persistant de 0,070 écart-type à l'entrée en sixième pour la troisième cohorte étudiée. Un effet durable significatif en français reste à établir.",
+        "source": "Filges et al., 2018, https://onlinelibrary.wiley.com/doi/10.4073/csr.2018.10 ; DEPP, 2026, https://www.education.gouv.fr/depp/les-effets-long-terme-de-la-reduction-de-la-taille-de-classe-en-education-prioritaire-sur-les-506212"
+      },
+      {
+        "idee_recue": "Les résultats du privé sous contrat démontrent une supériorité pédagogique intrinsèque.",
+        "realite_empirique": "En 2021, 55,4 % des élèves du privé sous contrat appartenaient aux catégories favorisées ou très favorisées, contre 32,3 % dans le public. Les résultats bruts incorporent d'importants effets de composition sociale et de sélection.",
+        "source": "Cour des comptes, L'enseignement privé sous contrat, 2023, https://www.ccomptes.fr/sites/default/files/2023-10/20230601-synthese-enseignement-prive-sous-contrat.pdf"
+      },
+      {
+        "idee_recue": "L'autonomie des établissements améliore systématiquement les apprentissages.",
+        "realite_empirique": "Certaines conversions anglaises en academies ont amélioré les résultats dans le secondaire. La généralisation de cette autonomie au primaire après 2010 n'a produit aucune amélioration détectable des acquis.",
+        "source": "Eyles et Machin, 2015, https://docs.iza.org/dp9276.pdf ; Eyles, Machin et McNally, 2017, https://doi.org/10.1016/j.jpubeco.2017.09.004"
+      },
+      {
+        "idee_recue": "Une augmentation générale des salaires enseignants suffit à améliorer les apprentissages.",
+        "realite_empirique": "Le doublement expérimental des salaires en Indonésie a amélioré la satisfaction financière sans gain scolaire détectable après deux à trois ans. Les compléments ciblés anglais en mathématiques et physique ont en revanche amélioré la fidélisation.",
+        "source": "De Ree et al., 2015–2016, https://www.nber.org/papers/w21806 ; Benhenda et Sims, 2022, https://discovery.ucl.ac.uk/id/eprint/10149734/"
+      },
+      {
+        "idee_recue": "L'apprentissage est intrinsèquement supérieur à la formation professionnelle scolaire.",
+        "realite_empirique": "L'écart brut d'insertion salariée à six mois, 61 % contre 38 %, reflète aussi les spécialités, les diplômes préparés, la sélection par les entreprises et l'embauche dans l'entreprise formatrice. Son interprétation causale exige des contrôles supplémentaires.",
+        "source": "DEPP–DARES, InserJeunes 2026, https://www.education.gouv.fr/depp/inserjeunes-l-insertion-des-jeunes-apres-une-formation-en-voie-professionnelle-307956"
+      },
+      {
+        "idee_recue": "Distribuer des équipements numériques améliore mécaniquement les apprentissages.",
+        "realite_empirique": "Au Pérou, le programme One Laptop per Child a amélioré les compétences informatiques sans gain général d'acquis scolaires sur le long terme. Une légère diminution de la probabilité d'achever les cycles à temps a également été observée.",
+        "source": "Cueto et al., Banque interaméricaine de développement, 2024, https://publications.iadb.org/en/laptops-long-run-evidence-one-laptop-child-program-rural-peru"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "socle-primaire-garanti",
+      "nom": "Un socle garanti dès le primaire",
+      "axe_strategique": "Allocation nationale et garantie prioritaire des apprentissages fondamentaux",
+      "vision_directrice": "Donner la priorité aux élèves qui éprouvent des difficultés en lecture et en calcul dès le primaire, indépendamment du classement de leur établissement en éducation prioritaire. L'État garantit un accès ciblé au tutorat intensif, stabilise les enseignants sur les postes difficiles et améliore les conditions matérielles du rattrapage. Dans le supérieur et la recherche, la priorité va aux passerelles et aux unités sous-équipées. Cette variante assume de différer la concentration supplémentaire des moyens scientifiques sur les grands pôles d'excellence.",
+      "mecanismes_concrets": [
+        {
+          "nom": "A1 — Tutorat intensif ciblé",
+          "description": "Organiser du CP au CM2 deux séances hebdomadaires de 45 minutes pendant 32 semaines, soit 48 heures par bénéficiaire et par an. Couvrir 300 000 à 700 000 élèves, avec une cible centrale de 500 000, en groupes de 3 à 4 élèves et au moyen d'intervenants habilités. Conditionner le paiement aux heures effectivement suivies.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "A2 — Fidélisation des enseignants sur les postes difficiles",
+          "description": "Créer par décret un complément annuel chargé de 4 000 €, garanti pendant trois rentrées, pour 30 000 à 70 000 postes identifiés à partir de la vacance durable et de la rotation effective des personnels. La cible centrale est de 50 000 postes.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "A3 — Aménagement de salles pédagogiques",
+          "description": "Financer par convention avec les communes 1 000 à 3 000 aménagements annuels de salles à 50 000 € par unité. Conditionner les travaux à l'identification préalable des équipes et à un calendrier d'occupation pédagogique.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "A4 — Passerelles scientifiques dans le supérieur",
+          "description": "Ouvrir 10 000 à 30 000 places annuelles dans des modules crédités de mathématiques et d'expression à 4 000 € par place, avec une reconnaissance conventionnelle lors des candidatures en écoles.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "A5 — Équipement des petites unités de recherche",
+          "description": "Financer 200 à 400 lots instrumentaux par an à 500 000 € l'unité, après vérification des possibilités de mutualisation avec les plateformes voisines. Prévoir une maintenance annuelle égale à 5 % du stock supplémentaire installé en début d'exercice.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "International",
+          "politique": "Tutorat intensif précoce et structuré",
+          "resultat_observe": "La méta-analyse d'expérimentations de terrain de 2024 estime un effet moyen de 0,288 écart-type sur les apprentissages. Ce rendement dépend de la régularité des séances, de leur organisation et de la formation des intervenants. Sa reproductibilité à grande échelle demeure incertaine.",
+          "condition_transposition_france": "Intégrer les séances au temps scolaire, garantir des groupes effectivement réduits, contrôler la présence des élèves et mesurer les acquis de cohortes complètes avant extension.",
+          "source": "Nickow, Oreopoulos et Quan, American Educational Research Journal, 2024",
+          "url": "https://doi.org/10.3102/00028312231208687"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre",
+          "politique": "Compléments salariaux ciblés en mathématiques et physique",
+          "resultat_observe": "Une prime de 8 % a amélioré la fidélisation des jeunes enseignants concernés, avec un coût par enseignant conservé inférieur de 32 % à celui de la formation d'un remplaçant. La preuve porte sur la rétention des personnels.",
+          "condition_transposition_france": "Fonder les compléments indemnitaires sur les départs et vacances réellement observés, tenir compte du statut enseignant et évaluer séparément fidélisation et résultats pédagogiques.",
+          "source": "Benhenda et Sims, University College London, 2022",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10149734/"
+        },
+        {
+          "pays": "Indonésie",
+          "politique": "Doublement permanent du salaire des enseignants en poste",
+          "resultat_observe": "Échec pédagogique documenté. Après deux à trois ans, l'expérimentation randomisée relève une amélioration de la satisfaction financière et une réduction des activités professionnelles secondaires, sans amélioration détectable des apprentissages.",
+          "condition_transposition_france": "Distinguer les objectifs de rémunération, de fidélisation et d'efficacité pédagogique. Accompagner les moyens salariaux de dispositifs d'enseignement évalués.",
+          "source": "De Ree et al., NBER Working Paper 21806, 2015–2016",
+          "url": "https://www.nber.org/papers/w21806"
+        },
+        {
+          "pays": "France",
+          "politique": "Dédoublement des classes de CP et CE1 en REP+",
+          "resultat_observe": "Les deuxième et troisième cohortes présentent respectivement des gains mathématiques de 0,036 et 0,070 écart-type à l'entrée en sixième. Un effet durable significatif en français reste à établir, et aucun effet résiduel significatif n'a été détecté pour la première cohorte.",
+          "condition_transposition_france": "Privilégier les élèves à besoins identifiés et comparer le rendement d'une heure de tutorat ciblé avec celui des réductions générales d'effectifs par classe.",
+          "source": "DEPP, Effets à long terme de la réduction de la taille de classe en éducation prioritaire, 2026",
+          "url": "https://www.education.gouv.fr/depp/les-effets-long-terme-de-la-reduction-de-la-taille-de-classe-en-education-prioritaire-sur-les-506212"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : élèves fragiles, notamment hors REP et REP+, enseignants affectés aux postes difficiles et petites unités mixtes de recherche sous-équipées.",
+        "Perdants : personnels situés juste sous les seuils indemnitaires et filières scientifiques très sélectives dont les investissements supplémentaires sont différés.",
+        "Risque social : les besoins massifs en heures de tutorat peuvent intensifier la charge des enseignants disponibles et fragiliser les remplacements ordinaires ainsi que les activités pédagogiques complémentaires.",
+        "Sacrifice normatif : consacrer l'enveloppe supplémentaire au rattrapage précoce réduit les ressources disponibles pour une stratégie de concentration scientifique internationale."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.55,
+        "depenses_central": 1.013,
+        "depenses_max": 1.641,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -1.013,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants additionnels annuels consolidés SEC 2010 en milliards d'euros constants 2026, exercice 2032. A1 : 300 000/500 000/700 000 élèves × 48 h ÷ 4/3,5/3 élèves par groupe × 60/65/75 € chargés par heure, plus 30 € de gestion par élève, soit 0,225/0,4607/0,861 Md€. A2 : 30 000/50 000/70 000 postes × 4 000 €, soit 0,120/0,200/0,280 Md€. A3 : 1 000/2 000/3 000 salles × 50 000 €, soit 0,050/0,100/0,150 Md€. A4 : 10 000/20 000/30 000 places × 4 000 €, soit 0,040/0,080/0,120 Md€. A5 : 200/300/400 lots × 0,5 M€, augmentés d'une maintenance égale à 5 % de trois années d'achats, soit 0,115/0,1725/0,230 Md€. Au central, fonctionnement 0,763 Md€, investissement 0,250 Md€, transferts nuls. Cumul central 2027–2032 sur six exercices : 4,012 Md€, selon les coefficients 10/30/60/100/100/100 % et une maintenance calculée sur le stock en début d'exercice. Aucune recette discrétionnaire ni aucun retour sociofiscal endogène comptabilisé. Le coût net doit être financé dans l'arbitrage macro-budgétaire. Les coûts employeurs complets et le régime social des primes restent à confirmer."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "L'amélioration des compétences fondamentales et des parcours scolaires devrait renforcer progressivement le capital humain et la productivité potentielle, principalement au-delà de 2032."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Le volume de dépenses supplémentaires demeure limité à l'échelle nationale. Des tensions salariales localisées peuvent apparaître sur le recrutement des intervenants pédagogiques."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le tutorat augmente la demande de travail pédagogique tandis que la fidélisation réduit les vacances de postes. Les pertes de disponibilité pour d'autres missions peuvent limiter l'effet net."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "Les aménagements et achats instrumentaux engendrent des émissions incorporées limitées à l'échelle nationale. Aucun effet climatique significatif n'est quantifié."
+        },
+        "inegalites": {
+          "tendance": "fortement_negatif",
+          "explication": "Le diagnostic individuel et le ciblage des élèves fragiles devraient réduire les écarts d'acquis liés à l'origine sociale, sous réserve d'une couverture et d'une participation effectives."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "reglementaire",
+        "blocages_identifies": [
+          "Le complément indemnitaire A2 nécessite un décret précisant les critères objectifs d'éligibilité, les cumuls autorisés et la garantie pendant trois rentrées.",
+          "L'extension du tutorat au privé sous contrat doit respecter l'article L.442-5 du Code de l'éducation. La première phase est réservée aux personnels légalement habilités et aux services conventionnés.",
+          "Le ciblage des élèves doit respecter le principe constitutionnel d'égal accès à l'instruction et l'article L.111-1 du Code de l'éducation.",
+          "Le suivi longitudinal des élèves mineurs exige une gestion des données conforme aux obligations de protection des données personnelles.",
+          "Les aménagements municipaux exigent une convention déterminant les compétences, financements et obligations respectifs de l'État et des communes."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Sécuriser le financement pluriannuel du tutorat, des primes triennales et de la maintenance instrumentale, en vérifiant le coût employeur complet.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer d'un outil de suivi des séances et des acquis garantissant la confidentialité des données des élèves mineurs.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Le volume de missions de tutorat mobilise une part importante du temps disponible des agents et peut entrer en concurrence avec les remplacements ou la formation continue."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "Le diagnostic précoce facilite l'accompagnement des élèves allophones si les difficultés linguistiques sont distinguées des autres difficultés d'apprentissage."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les fondamentaux mathématiques et les passerelles scientifiques peuvent élargir à long terme le vivier de techniciens, d'ingénieurs et de chercheurs."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le forfait initial de tutorat de 50 € chargés par heure sous-estimait le coût de mobilisation des personnels. Il est remplacé par une fourchette de 60 à 75 € chargés, avec des groupes effectifs de trois à quatre élèves et des frais de gestion individualisés.",
+        "Le scénario central exige environ 6,86 millions d'heures de tutorat, correspondant à 142 857 missions de 48 heures. La montée en charge doit être conditionnée à la capacité réelle de recrutement sans dégrader les remplacements.",
+        "La rémunération du tutorat doit suivre les heures réellement suivies par les élèves. L'évaluation indépendante inclut les abandons et mesure les résultats sur l'ensemble des bénéficiaires initialement affectés.",
+        "L'éligibilité aux primes doit être périodiquement révisée selon les départs et vacances pluriannuels, en préservant temporairement les droits déjà accordés.",
+        "Le coût récurrent de maintenance instrumentale est intégré et la qualification des investissements doit être réconciliée avec les dépenses existantes des unités de recherche."
+      ]
+    },
+    {
+      "id": "filieres-scientifiques-nationales",
+      "nom": "Des filières scientifiques nationales",
+      "axe_strategique": "Allocation nationale et concentration sélective des capacités scientifiques",
+      "vision_directrice": "Constituer des filières scientifiques de niveau international, reliant les lycées, les formations supérieures, les infrastructures instrumentales et les laboratoires publics autour d'un nombre limité de pôles. La masse critique scientifique et la maturation technologique priment sur l'homogénéité géographique des moyens. Les bourses de mobilité et les secondes voies d'entrée doivent limiter l'exclusion des étudiants modestes, tandis que les équipes scientifiques conservent leur indépendance dans les décisions académiques. La variante assume le risque d'une polarisation accrue des ressources.",
+      "mecanismes_concrets": [
+        {
+          "nom": "B1 — Ateliers scientifiques avancés",
+          "description": "Financer 400 à 800 réseaux de lycées généraux, technologiques et professionnels à 200 000 € par an. Ouvrir gratuitement des ateliers scientifiques avancés et prévoir une seconde possibilité d'admission pour limiter l'irréversibilité de la sélection initiale.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "B2 — Bourse de mobilité étudiante",
+          "description": "Attribuer 3 000 € annuels sous condition de ressources à 20 000 à 60 000 étudiants admis dans une formation exigeant un déménagement, avec 150 € de gestion par bénéficiaire. La cible centrale de 40 000 bénéficiaires doit être recalée sur les données administratives réelles.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "B3 — Plateformes instrumentales partagées",
+          "description": "Financer 20 à 40 nouvelles plateformes par an à 5 M€ par unité, sous réserve de documenter séparément les coûts d'immobilier lourd et de raccordement énergétique. Réserver des créneaux aux équipes extérieures et financer une maintenance annuelle de 5 % du stock initial.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "B4 — Consortiums scientifiques quinquennaux",
+          "description": "Sélectionner par expertise scientifique 30 à 70 consortiums simultanément actifs, financés à hauteur de 10 M€ par an pendant cinq ans. Limiter le scénario central à 50 consortiums actifs, soit 500 M€ de dépense annuelle, et suivre séparément les engagements futurs.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "B5 — Preuves de concept scientifiques et technologiques",
+          "description": "Financer 200 à 600 projets simultanément actifs à 250 000 € par an. Le scénario central comprend 300 projets de recherche publique indépendante à diffusion large et 100 collaborations soumises à une vérification du partage des risques, des résultats et de la propriété intellectuelle. Suspendre les aides nécessitant une notification jusqu'à la décision favorable de la Commission européenne.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Allemagne",
+          "politique": "Exzellenzstrategie et financement pluriannuel de pôles scientifiques",
+          "resultat_observe": "En mai 2025, 70 pôles ont été sélectionnés, dont 45 renouvellements et 25 nouveaux pôles, pour 539 M€ annuels sur sept ans à partir de 2026. Ce résultat documente l'échelle et la continuité du dispositif. Les effets scientifiques de la nouvelle cohorte restent à mesurer.",
+          "condition_transposition_france": "Construire des consortiums inter-tutelles à gestion coordonnée, préserver l'évaluation par les pairs et suivre les engagements pluriannuels. La pertinence d'une fusion administrative des organismes et universités demeure à démontrer.",
+          "source": "Deutsche Forschungsgemeinschaft, communiqué du 22 mai 2025",
+          "url": "https://www.dfg.de/en/service/press/press-releases/2025/press-release-no-10"
+        },
+        {
+          "pays": "France et Allemagne",
+          "politique": "Programmes de financement de l'excellence scientifique",
+          "resultat_observe": "Une évaluation par doubles différences associe chaque million d'euros de financement à 22,5 publications supplémentaires, dont 19 en collaboration internationale et 2,5 en collaboration industrielle. L'effet sur les publications les plus fortement citées apparaît moins net.",
+          "condition_transposition_france": "Évaluer les consortiums selon plusieurs dimensions de production scientifique, réserver l'accès instrumental aux équipes extérieures et surveiller les effets de concentration institutionnelle.",
+          "source": "Carayol et Maublanc, Research Policy, 2025",
+          "url": "https://doi.org/10.1016/j.respol.2024.105155"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Sélection compétitive des disciplines et établissements dans l'Exzellenzinitiative",
+          "resultat_observe": "Des biais disciplinaires ont été documentés dans la sélection des bénéficiaires. La concentration des financements comporte un risque de fragilisation des équipes périphériques et des disciplines moins adaptées aux critères dominants.",
+          "condition_transposition_france": "Adapter les critères d'évaluation aux disciplines, garantir l'expertise scientifique indépendante et organiser la mutualisation des plateformes au bénéfice des établissements extérieurs.",
+          "source": "Étude sur les biais disciplinaires de l'Exzellenzinitiative, PLOS ONE, 2024",
+          "url": "https://doi.org/10.1371/journal.pone.0300828"
+        },
+        {
+          "pays": "Corée du Sud",
+          "politique": "Égalisation scolaire et compétition pour les universités les plus prestigieuses",
+          "resultat_observe": "Contre-exemple partiel. La compétition scolaire demeure fortement associée aux titres universitaires de prestige. En 2024, les dépenses privées de soutien atteignent 29 200 milliards de wons, environ 1,1 % du PIB, avec des conséquences sur le coût familial et la pression scolaire.",
+          "condition_transposition_france": "Associer la sélection scientifique à des ateliers gratuits, à des secondes voies d'accès et à des aides de mobilité afin de réduire le risque de marchandisation privée de la préparation aux filières sélectives.",
+          "source": "OCDE, Exploring Korea's Fertility, Work and Family Policy Trends, 2026",
+          "url": "https://www.oecd.org/en/publications/exploring-korea-s-fertility-work-and-family-policy-trends_1155864e-en/full-report/policy-increasingly-supports-families-but-housing-and-private-education-costs-remain-barriers-to-having-more-children_b4f91dca.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : consortiums scientifiques inter-tutelles, disciplines nécessitant des équipements lourds, chercheurs bénéficiant d'infrastructures partagées et étudiants mobiles éligibles aux bourses.",
+        "Perdants : universités périphériques, étudiants dont la mobilité reste contrainte malgré les aides et disciplines dont la production scientifique s'inscrit dans des cycles longs.",
+        "Risque social : les filières avancées et les formations prestigieuses peuvent accentuer l'autocensure et les investissements privés des familles dans la préparation aux sélections.",
+        "Risque politique et budgétaire : les décisions de sélection engendrent des engagements quinquennaux et une concentration territoriale susceptibles de susciter l'opposition des établissements non retenus."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.608,
+        "depenses_central": 1.019,
+        "depenses_max": 1.429,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -1.019,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants additionnels annuels consolidés SEC 2010 en milliards d'euros constants 2026, exercice 2032. B1 : 400/600/800 réseaux × 0,2 M€, soit 0,080/0,120/0,160 Md€. B2 : 20 000/40 000/60 000 bénéficiaires × 3 150 € incluant la gestion, soit 0,063/0,126/0,189 Md€. B3 : 20/30/40 plateformes × 5 M€, plus maintenance de 5 % sur trois années d'achats, soit 0,115/0,1725/0,230 Md€. B4 : 30/50/70 consortiums actifs × 10 M€, soit 0,300/0,500/0,700 Md€, hors coûts B3 et B5. B5 : 200/400/600 projets actifs × 0,25 M€, soit 0,050/0,100/0,150 Md€. Au central, fonctionnement 0,1485 Md€, investissement et R&D présumée capitalisable 0,750 Md€, transferts 0,120 Md€. La qualification SEC 2010 définitive de la R&D exige une ventilation excluant enseignement, administration et maintenance ordinaire. Les coûts d'immobilier lourd et de raccordements supplémentaires restent à documenter. Cumul central 2027–2032 : 4,033 Md€ sur six exercices, avec montée en charge 10/30/60/100/100/100 % et maintenance sur stock initial. B4 représente 2,5 Md€ d'engagements pour une cohorte complète de 50 consortiums, 0,750 Md€ de reste à payer fin 2032 selon le phasage prévu et 1 Md€ en régime stationnaire lissé. Ces encours sont distincts du déficit de l'exercice. Aucune recette discrétionnaire ni aucun retour sociofiscal endogène comptabilisé."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La concentration des capacités scientifiques et la maturation technologique peuvent accroître la productivité potentielle et la diffusion des innovations, avec des effets principalement différés au-delà de cinq ans."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'effet macroéconomique sur les prix devrait rester limité. Les marchés des équipements scientifiques spécialisés et du logement étudiant peuvent connaître des tensions localisées."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Les consortiums et plateformes soutiennent la demande de chercheurs, de techniciens et d'ingénieurs. La pérennité de ces emplois dépend des renouvellements de financements et des débouchés industriels."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les installations instrumentales et les mobilités supplémentaires augmentent certaines consommations d'énergie, tandis que les innovations produites peuvent contribuer ultérieurement à la décarbonation."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Les ateliers gratuits et les bourses peuvent améliorer l'accès des étudiants modestes, mais la concentration territoriale et la sélection risquent d'accroître les écarts d'accès si les aides restent insuffisantes."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les financements des activités économiques de recherche doivent respecter les articles 107 et 108 du TFUE et l'encadrement européen RDI C(2022)7388.",
+          "Le seuil de 20 % de capacité annuelle d'usage économique accessoire ne constitue pas une franchise générale d'aide d'État.",
+          "En l'absence de régime d'exemption applicable, les collaborations concernées par B5 doivent être notifiées à la Commission européenne. Toute mise à exécution et tout versement sont suspendus jusqu'à une décision favorable.",
+          "Les bourses de mobilité doivent respecter le droit européen applicable, notamment la jurisprudence CJUE C-46/12 relative aux étudiants-travailleurs. Aucune exclusion générale par nationalité n'est prévue.",
+          "L'indépendance des enseignants-chercheurs et l'évaluation scientifique par les pairs doivent être garanties dans les recrutements, sélections et décisions de carrière.",
+          "La qualification de la recherche en investissement au sens du SEC 2010 exige une ventilation des coûts et la comptabilisation unique des rémunérations directement affectées à la production de R&D."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Garantir les crédits annuels et suivre les autorisations d'engagement, les restes à payer postérieurs à 2032 et les coûts complets des plateformes.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "17-immigration-integration",
+          "condition_requise": "Garantir des conditions administratives d'accueil et de fidélisation adaptées aux chercheurs et étudiants internationaux éligibles.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Coordonner les investissements instrumentaux et les besoins en capacités de calcul scientifique partagé afin d'éviter les infrastructures redondantes.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les preuves de concept et les plateformes partagées renforcent la maturation technologique et l'accès industriel aux connaissances scientifiques."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "incompatibilite_potentielle",
+          "description": "Les mêmes dépenses de recherche partenariale pourraient être inscrites dans les budgets scientifiques et industriels. Une délimitation des assiettes et des financeurs est indispensable."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "La concentration de financements quinquennaux pourrait multiplier les situations de fin de contrat et les besoins de reclassement des chercheurs et techniciens."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le plafond central correspond à 50 consortiums simultanément actifs. Un recrutement de 50 nouveaux consortiums chaque année porterait la dépense stationnaire de B4 à 2,5 Md€ par an et invaliderait le chiffrage.",
+        "Les engagements futurs sont suivis séparément de la dépense SEC 2010 de l'année. Le reste à payer de B4 est estimé à 0,750 Md€ fin 2032 et à 1 Md€ en régime stationnaire lissé.",
+        "Les preuves de concept sont scindées au central entre 0,075 Md€ de recherche indépendante à diffusion large et 0,025 Md€ de collaborations soumises à un contrôle du partage des risques et de la propriété intellectuelle.",
+        "Les coûts d'exploitation et d'administration doivent être distingués des dépenses de production de R&D capitalisables. Les rémunérations scientifiques sont imputées une seule fois.",
+        "Les plateformes réservent des créneaux aux équipes extérieures, tandis que les ateliers scientifiques gratuits et les bourses sous condition de ressources limitent les effets de concentration sociale et institutionnelle."
+      ]
+    },
+    {
+      "id": "garantie-territoriale-parcours",
+      "nom": "Une garantie territoriale de parcours",
+      "axe_strategique": "Allocation par bassin territorial et continuité effective des parcours éducatifs",
+      "vision_directrice": "Garantir à chaque jeune la possibilité concrète d'achever sa formation malgré son éloignement géographique, une absence prolongée d'enseignant ou une rupture d'apprentissage. Les bassins territoriaux coordonnent les personnels mobiles, les dessertes de transport, les passerelles professionnelles et les équipements mutualisés. Cette variante privilégie la continuité du service et l'accessibilité géographique, y compris pour les jeunes sans difficulté scolaire. Elle assume les coûts fixes de desserte et les contraintes de déplacement nécessaires au maintien d'une offre territoriale diversifiée.",
+      "mecanismes_concrets": [
+        {
+          "nom": "C1 — Conventions de bassin éducatif",
+          "description": "Mettre en place 100 à 200 conventions territoriales à 300 000 € annuels chacune, organisant la coordination des établissements, collectivités et partenaires locaux. Publier les heures disciplinaires perdues, les trajets réels et les indicateurs de poursuite d'études.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "C2 — Équipes mobiles et enseignements spécialisés",
+          "description": "Mobiliser 2 000 à 6 000 ETP de remplacement et de spécialités rares, avec un coût indicatif complet de 75 000 € par ETP incluant 10 000 € de mobilité et de coordination. Mesurer la disponibilité réelle devant élèves après déduction des déplacements.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "C3 — Dessertes contractuelles de transport",
+          "description": "Financer 500 à 1 500 circuits de 100 à 140 kilomètres quotidiens sur 180 jours, à 4 € par kilomètre et 8 000 € de forfait annuel par circuit. Organiser les dessertes par convention avec les autorités compétentes et distinguer les transports scolaires des dessertes du supérieur.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "C4 — Filet pratique après rupture d'apprentissage",
+          "description": "Financer des modules pratiques et des passerelles complémentaires aux droits existants. Au central, couvrir 32 000 jeunes à 2 000 € et 8 000 jeunes à 7 000 € pour des prises en charge renforcées. Les accueils extérieurs reposent sur un employeur principal et des conventions tripartites conformes au droit de l'apprentissage.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "C5 — Ateliers publics mutualisés",
+          "description": "Acquérir 50 à 150 lots annuels à 1 M€ par unité pour des ateliers ouverts aux lycées professionnels et aux laboratoires locaux. Financer une maintenance annuelle de 5 % du stock supplémentaire installé en début d'exercice.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suisse",
+          "politique": "Apprentissages courts et passerelles vers des diplômes professionnels plus longs",
+          "resultat_observe": "Parmi les diplômés des parcours courts de 2017, 40 % étaient en emploi et 37 % en formation après six mois. Environ 24 % avaient obtenu un diplôme professionnel de trois à quatre ans dans les 42 mois. Ce dernier taux concerne les diplômés et dépend de l'existence de places en entreprise.",
+          "condition_transposition_france": "Associer durablement les branches et les employeurs, former les maîtres d'apprentissage et établir des passerelles reconnues vers les diplômes professionnels plus longs. Suivre tous les entrants afin d'intégrer les ruptures et abandons.",
+          "source": "OCDE, EBA Apprenticeships — Switzerland, Youth Policy Toolkit, 2024",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/11/oecd-youth-policy-toolkit_7ae28a3d/eba-apprenticeships-switzerland_d3508ed2/45df973f-en.pdf"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Système dual de formation professionnelle et engagement des entreprises",
+          "resultat_observe": "Environ 58 % des élèves du secondaire supérieur suivent la voie duale en 2025. Un gain net moyen de 10 700 CHF par apprenti conservé est rapporté. La disponibilité des places dépend néanmoins de l'engagement des entreprises et de la conjoncture.",
+          "condition_transposition_france": "Établir des conventions de formation opposables avec les employeurs, garantir leur capacité d'encadrement et prévoir des solutions scolaires complémentaires lorsque les places en entreprise se contractent.",
+          "source": "OCDE, Economic Surveys: Switzerland 2026, Unlocking Broad-based Productivity Growth",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-switzerland-2026_48b03aff-en/full-report/unlocking-broad-based-productivity-growth_db9f946b.html"
+        },
+        {
+          "pays": "Pérou",
+          "politique": "One Laptop per Child dans les écoles rurales entre 2009 et 2019",
+          "resultat_observe": "Échec pédagogique documenté sur 531 écoles rurales. Les compétences informatiques ont progressé, tandis qu'aucun gain général d'acquis scolaires n'a été observé. La probabilité d'achever les cycles à temps a légèrement diminué.",
+          "condition_transposition_france": "Maintenir une présence pédagogique qualifiée et mesurer les heures d'enseignement effectivement dispensées. Toute substitution partielle par des outils numériques doit reposer sur un protocole pédagogique évalué.",
+          "source": "Cueto et al., Banque interaméricaine de développement, 2024",
+          "url": "https://publications.iadb.org/en/laptops-long-run-evidence-one-laptop-child-program-rural-peru"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : jeunes ruraux et périurbains, apprentis concernés par une rupture de contrat, élèves dépendant de spécialités rares et petites entreprises bénéficiant d'équipements mutualisés.",
+        "Perdants : communes perdant l'exclusivité d'un atelier ou d'une spécialité, établissements disposant auparavant d'équipements réservés et élèves dont les parcours nécessitent des déplacements supplémentaires.",
+        "Risque social : les équipes mobiles peuvent subir une intensification des déplacements et une fragmentation des collectifs de travail, tandis que les jeunes peuvent être exposés à des trajets excessifs.",
+        "Sacrifice normatif : maintenir une continuité territoriale de formation coûte davantage par bénéficiaire dans les zones peu denses et réduit les possibilités de concentration géographique des moyens."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.338,
+        "depenses_central": 0.674,
+        "depenses_max": 1.026,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.674,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants additionnels annuels consolidés SEC 2010 en milliards d'euros constants 2026, exercice 2032. C1 : 100/150/200 bassins × 0,3 M€, soit 0,030/0,045/0,060 Md€. C2 : 2 000/4 000/6 000 ETP × 75 000 €, soit 0,150/0,300/0,450 Md€. C3 : 500/1 000/1 500 circuits × (100/120/140 km × 180 jours × 4 € + 8 000 €), soit 0,040/0,0944/0,1632 Md€. C4 : 0,060/0,120/0,180 Md€, avec au central 32 000 jeunes × 2 000 € et 8 000 jeunes × 7 000 €, après exclusion des droits existants à l'enseignement théorique post-rupture. C5 : 50/100/150 lots × 1 M€, plus maintenance de 5 % sur trois années d'achats, soit 0,0575/0,115/0,1725 Md€. Au central, fonctionnement 0,5744 Md€, investissement 0,100 Md€, transferts nuls. Cumul central 2027–2032 : 2,670 Md€ sur six exercices, selon les coefficients de montée en charge 10/30/60/100/100/100 % et une maintenance calculée sur les stocks initiaux. Aucune recette discrétionnaire ni aucun retour sociofiscal endogène comptabilisé. Les coûts des marchés régionaux de transport et les disponibilités effectives des enseignants mobiles restent à vérifier."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La diminution des interruptions de formation et l'amélioration de l'accès aux qualifications peuvent renforcer le capital humain et la participation économique dans les territoires éloignés."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les dépenses supplémentaires restent limitées à l'échelle nationale. Des tensions locales sur les marchés de transport et les personnels spécialisés peuvent augmenter les coûts unitaires."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "La continuité des formations professionnelles et les passerelles après rupture peuvent améliorer l'insertion. Les équipes mobiles renforcent également la demande de personnels qualifiés."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les circuits collectifs peuvent remplacer certains trajets individuels, tandis que la mobilité supplémentaire des équipes et la mutualisation des sites peuvent accroître les distances parcourues. Le bilan dépend des modes de transport et des taux de remplissage."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La garantie territoriale des enseignements, des transports et des passerelles devrait réduire les inégalités d'accès liées au lieu de résidence et aux interruptions de parcours."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "L'article L.6222-18-2 du Code du travail garantit déjà six mois d'enseignement théorique après rupture d'un contrat d'apprentissage. C4 doit financer exclusivement les prestations supplémentaires.",
+          "Les articles R.6223-10 à R.6223-16 du Code du travail imposent un encadrement contractuel des accueils extérieurs. Le dispositif prévoit un employeur principal, au plus deux entreprises d'accueil sur le contrat et une durée extérieure cumulée inférieure ou égale à la moitié du temps de formation en entreprise, hors régime particulier des groupements d'employeurs.",
+          "Les services des enseignants mobiles du second degré doivent respecter les décharges prévues par l'article 4 du décret n° 2014-940. Une instruction dédiée est nécessaire pour le premier degré.",
+          "Les régions conservent leur compétence de principe en matière de transports scolaires, conformément à l'article L.3111-7 du Code des transports.",
+          "Les conventions territoriales doivent respecter la libre administration des collectivités et les règles de compensation des transferts de charges prévues par les articles 72 et 72-2 de la Constitution."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Identifier les droits et financements existants après rupture d'apprentissage et délimiter précisément les prestations complémentaires de C4.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Obtenir un engagement concret des branches et des PME dans l'accueil, l'encadrement des apprentis et l'utilisation des ateliers mutualisés.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Les équipes mobiles, circuits contractuels et équipements mutualisés créent des coûts fixes récurrents dans les bassins, qui doivent être intégrés à la trajectoire consolidée des finances publiques."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "tension",
+          "description": "La numérisation des cours de remplacement pourrait être utilisée comme solution de substitution aux enseignants mobiles malgré une efficacité pédagogique insuffisamment établie."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "Les passerelles professionnelles et la continuité de formation peuvent faciliter l'accès aux qualifications des jeunes nouvellement arrivés, sous réserve d'un accompagnement adapté."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "L'accès des petites entreprises aux ateliers partagés et la diminution des ruptures de formation peuvent soutenir les viviers territoriaux de compétences techniques."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le double compte du droit existant à six mois d'enseignement théorique après rupture est supprimé. C4 finance le surcroît pratique, le tutorat additionnel et les prises en charge renforcées, après vérification individuelle des financements existants.",
+        "Les rotations libres entre PME sont remplacées par un employeur principal unique, des accueils extérieurs limités conformément au droit et des conventions tripartites.",
+        "Au central, si les déplacements absorbent 20 % du temps de travail, les 4 000 ETP budgétaires correspondent à environ 3 200 ETP disponibles devant les élèves. La performance est mesurée en heures disciplinaires assurées.",
+        "Toute fermeture ou mutualisation entraînant un déplacement supplémentaire est conditionnée à un test réel du trajet aller-retour et à l'existence d'une desserte effective.",
+        "Les résultats des parcours professionnels sont suivis pour tous les entrants, afin d'éviter de reproduire une extrapolation du taux suisse de poursuite diplômante calculé parmi les seuls diplômés des formations initiales courtes."
+      ]
+    },
+    {
+      "id": "choix-regule-contrats-locaux",
+      "nom": "Un choix régulé et des contrats locaux",
+      "axe_strategique": "Allocation territoriale, liberté de choix encadrée et autonomie sur projet",
+      "vision_directrice": "Élargir les possibilités de choix des familles et la capacité des équipes éducatives à construire des projets différenciés, tout en attribuant davantage de ressources aux établissements accueillant les publics les plus fragiles. L'affectation publique reste garantie et les établissements privés ne participent qu'au moyen de places conventionnées volontaires. Les contrats locaux de redressement et les financements scientifiques exploratoires privilégient les initiatives évaluées. La variante assume une différenciation accrue des établissements et un risque résiduel de sélection sociale, qui conditionne la poursuite de son déploiement.",
+      "mecanismes_concrets": [
+        {
+          "nom": "D1 — Affectation régulée et recours humain",
+          "description": "Mettre en place dans 50 à 150 bassins une procédure commune de formulation des vœux pour les collèges publics des secteurs légalement partagés, avec accueil physique, plateforme auditable et recours humain avant la rentrée. Recueillir séparément les candidatures pour les places conventionnées volontaires du privé.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "D2 — Financement pondéré et mobilité",
+          "description": "Attribuer 600 € annuels d'heures de soutien directement rémunérées pour 100 000 à 300 000 élèves éligibles. Ajouter une aide de mobilité de 500 € par an versée aux ménages pour 20 % des élèves concernés. Le scénario central couvre 200 000 élèves.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "D3 — Contrats locaux de redressement",
+          "description": "Financer 100 à 300 collèges publics par des contrats de trois ans, à 500 000 € annuels par établissement, couvrant coordination, décharges et évaluation externe. Conditionner la pérennisation des dispositifs à des résultats mesurés sur la cohorte entière, départs inclus.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "D4 — Semestres partagés dans le supérieur",
+          "description": "Ouvrir 10 000 à 30 000 places-semestres annuelles à 2 000 € par place, au moyen de conventions associant licences, bachelors universitaires de technologie et écoles. Organiser la reconnaissance pédagogique des semestres partagés.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "D5 — Recherche exploratoire locale",
+          "description": "Financer 100 à 300 projets scientifiques simultanément actifs à 500 000 € par an, sur appel local avec expertise scientifique externe au bassin. Fixer un plafond de concentration par établissement pour préserver la diversité des équipes bénéficiaires.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suède",
+          "politique": "Libre choix scolaire et financement public des écoles indépendantes depuis 1992",
+          "resultat_observe": "Une augmentation de dix points de la part des écoles indépendantes est associée à environ deux points supplémentaires d'accès à l'université et à quatre semaines supplémentaires de scolarité. Les bénéfices observés restent modestes au regard de l'ampleur de la réforme.",
+          "condition_transposition_france": "Prévoir des procédures d'admission coordonnées, conserver le financement des coûts fixes publics et assurer des conditions matérielles de mobilité. Le financement municipal suédois et la possibilité d'opérateurs lucratifs ne sont pas repris dans cette variante.",
+          "source": "Böhlmark et Lindahl, IFAU Working Paper 2012:19",
+          "url": "https://www.ifau.se/globalassets/pdf/se/2012/wp12-19-independent-schools-and-long-run-educational-outcomes.pdf"
+        },
+        {
+          "pays": "Suède",
+          "politique": "Effets du choix scolaire sur la ségrégation des établissements",
+          "resultat_observe": "Les travaux de suivi documentent une augmentation supplémentaire modeste de la ségrégation scolaire associée au choix des familles, au-delà de la ségrégation résidentielle. Le libre choix représente donc un risque distributif mesurable.",
+          "condition_transposition_france": "Associer le choix à un financement pondéré, à une aide de mobilité et à des règles d'affectation transparentes. Suspendre toute extension en cas de hausse persistante de la ségrégation à l'échelle du bassin complet.",
+          "source": "Holmlund et al., IFAU, School Choice and Segregation, 2015",
+          "url": "https://www.ifau.se/en/Research/Publications/Working-papers/2015/School-choice-and-segregation-evidence-from-Sweden/"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre",
+          "politique": "Conversion d'anciennes écoles secondaires publiques en academies",
+          "resultat_observe": "L'évaluation de certaines conversions d'anciennes community schools relève une amélioration de 0,14 écart-type des résultats. Les effets sont hétérogènes et la composition sociale des établissements évolue également.",
+          "condition_transposition_france": "Cibler les établissements en difficulté au moyen de contrats pluriannuels de redressement, avec une équipe de direction identifiée, des marges organisationnelles compatibles avec les statuts et une évaluation de cohorte complète.",
+          "source": "Eyles et Machin, IZA Discussion Paper 9276, 2015",
+          "url": "https://docs.iza.org/dp9276.pdf"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre",
+          "politique": "Généralisation de la conversion des écoles primaires en academies après 2010",
+          "resultat_observe": "Échec documenté. La conversion au statut d'academy dans le primaire n'a produit aucune amélioration détectable des résultats scolaires dans l'évaluation disponible.",
+          "condition_transposition_france": "Limiter les délégations d'autonomie aux projets pédagogiques explicites, maintenir les garanties nationales et subordonner la généralisation des contrats à des résultats indépendamment évalués.",
+          "source": "Eyles, Machin et McNally, Journal of Public Economics, 2017",
+          "url": "https://doi.org/10.1016/j.jpubeco.2017.09.004"
+        },
+        {
+          "pays": "France",
+          "politique": "Objectifs déclaratifs de mixité sociale dans le privé sous contrat",
+          "resultat_observe": "La proportion d'élèves très favorisés dans le privé sous contrat a augmenté de 26,4 % en 2000 à 40,2 % en 2021. En 2021, la proportion de boursiers était de 11,8 % dans le privé contre 29,1 % dans le public. Cette évolution documente les limites des engagements déclaratifs de mixité.",
+          "condition_transposition_france": "Conditionner les financements supplémentaires conventionnels à des engagements vérifiables, publier les capacités et admissions et garantir une place dans le public à chaque élève indépendamment de la procédure privée.",
+          "source": "Cour des comptes, L'enseignement privé sous contrat, 2023",
+          "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20230601-synthese-enseignement-prive-sous-contrat.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : familles bénéficiant d'un choix scolaire élargi, élèves éligibles aux moyens pondérés, équipes porteuses de projets de redressement et laboratoires obtenant des financements exploratoires locaux.",
+        "Perdants : établissements très demandés dont les pratiques de sélection sont encadrées, équipes disposant de peu de capacités d'ingénierie de projet et établissements qui ne parviennent pas à attirer de nouveaux publics.",
+        "Risque social : les stratégies résidentielles, les frais résiduels et la maîtrise inégale des procédures peuvent maintenir ou accentuer la ségrégation malgré le financement pondéré.",
+        "Risque politique : les établissements privés les plus demandés peuvent refuser de conventionner certaines places, réduisant la portée du choix régulé.",
+        "Sacrifice normatif : l'autonomie sur projet et la différenciation locale produisent une diversité accrue des offres scolaires, avec des résultats potentiellement hétérogènes entre bassins."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.21,
+        "depenses_central": 0.42,
+        "depenses_max": 0.63,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.42,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants additionnels annuels consolidés SEC 2010 en milliards d'euros constants 2026, exercice 2032. D1 : 50/100/150 bassins × 0,4 M€, soit 0,020/0,040/0,060 Md€. D2 : 100 000/200 000/300 000 élèves × 600 €, plus 20 % des bénéficiaires × 500 € d'aide de mobilité, soit 0,070/0,140/0,210 Md€. D3 : 100/200/300 collèges × 0,5 M€, soit 0,050/0,100/0,150 Md€. D4 : 10 000/20 000/30 000 places-semestres × 2 000 €, soit 0,020/0,040/0,060 Md€. D5 : 100/200/300 projets actifs × 0,5 M€, soit 0,050/0,100/0,150 Md€. Au central, fonctionnement 0,300 Md€, investissement de R&D présumé capitalisable 0,100 Md€ et transferts aux ménages 0,020 Md€. La qualification SEC 2010 de D5 reste conditionnée à une ventilation des coûts réels de R&D. Cumul central 2027–2032 : 1,680 Md€ selon la montée en charge commune sur six exercices, ou 1,610 Md€ si D2 et son aide de mobilité suivent un déploiement retardé correspondant à 3,5 années équivalentes. Les coûts fixes du service public sont maintenus et aucune économie de fermeture n'est comptabilisée. Aucune recette discrétionnaire ni aucun retour sociofiscal endogène n'est inscrit."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les contrats de redressement et les projets locaux peuvent améliorer l'efficacité éducative et scientifique. Les évaluations étrangères montrent toutefois des résultats hétérogènes de l'autonomie et du choix scolaire."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe supplémentaire reste faible à l'échelle de l'économie. Les aides individuelles peuvent exercer des effets localisés sur les coûts de déplacement et les services éducatifs."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Les heures de soutien rémunérées, les contrats de redressement et les projets scientifiques créent des besoins supplémentaires en compétences pédagogiques et scientifiques, d'ampleur macroéconomique modeste."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Le choix élargi des établissements peut augmenter les déplacements scolaires. Le bilan dépend de la géographie des affectations et de l'utilisation des transports collectifs."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La pondération des financements et les aides de mobilité peuvent réduire les obstacles à l'accès scolaire. Les stratégies d'évitement et les différences de maîtrise des procédures peuvent parallèlement accentuer la ségrégation."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "La création des secteurs partagés relève du conseil départemental conformément à l'article L.213-1 du Code de l'éducation. L'autorité académique conserve la compétence d'affectation en application de l'article D.211-11-1.",
+          "La liberté d'enseignement et le caractère propre du privé sous contrat, protégés notamment par la décision constitutionnelle 77-87 DC, imposent de limiter sa participation aux places volontairement conventionnées.",
+          "Les candidatures privées sont traitées dans une procédure distincte et l'affectation publique reste garantie indépendamment du résultat de ces candidatures.",
+          "Les éventuelles dérogations expérimentales aux règles nationales doivent respecter les articles 37-1 et 72 de la Constitution.",
+          "La plateforme doit prévoir une intervention humaine effective et respecter les articles 22 et 35 du RGPD, notamment au moyen d'une analyse d'impact portant sur les données des mineurs.",
+          "Les critères d'affectation doivent faire l'objet d'un contrôle des discriminations indirectes conformément aux principes illustrés par la jurisprudence CEDH D.H. et autres c. République tchèque de 2007."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer d'une plateforme d'affectation auditable, sécurisée et conforme au RGPD, prévoyant une intervention humaine effective et des possibilités de recours.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Garantir simultanément le financement des coûts fixes du réseau public, des dotations pondérées et des aides de mobilité sans présumer d'économies liées aux changements d'effectifs.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "L'accueil physique, les recours humains et des procédures accessibles peuvent améliorer l'accès des familles allophones à l'offre scolaire diversifiée."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "tension",
+          "description": "Les écarts de maîtrise administrative et linguistique des procédures risquent de reproduire des phénomènes d'évitement scolaire et de ségrégation malgré les règles communes."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les appels exploratoires locaux peuvent élargir géographiquement les possibilités de partenariats scientifiques et de valorisation des connaissances."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Les contrats de redressement et la différenciation de l'offre peuvent accentuer les besoins de coordination, modifier les affectations enseignantes et soulever des tensions professionnelles."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'affectation commune obligatoire est limitée aux collèges publics des secteurs légalement constitués. Le privé participe par des places volontairement conventionnées et une procédure de candidature distincte.",
+        "L'aide de mobilité de 500 € pour 20 % des bénéficiaires est ajoutée au financement pondéré de 600 € par élève, afin de réduire l'écart entre liberté de choix formelle et accessibilité matérielle des établissements.",
+        "Les frais résiduels, capacités d'accueil et admissions doivent être publiés. Le contrôle porte sur l'ensemble du bassin, y compris les établissements privés non conventionnés.",
+        "La généralisation est suspendue lorsque les indicateurs documentent une augmentation persistante de la ségrégation scolaire à l'échelle du bassin.",
+        "Les contrats de redressement sont évalués extérieurement sur des cohortes complètes incluant les élèves ayant quitté l'établissement, pour limiter les biais liés aux modifications de composition sociale.",
+        "Le précédent anglais d'autonomie sans bénéfice détectable au primaire impose de conditionner l'extension des marges organisationnelles à l'existence de projets pédagogiques évaluables et à leurs résultats."
+      ]
+    }
+  ]
+}
