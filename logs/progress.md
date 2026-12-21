@@ -1,6 +1,6 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 6 / 18 thèmes validés**
+**Progression globale : 7 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 05 | `05-logement-urbanisme` | Logement et urbanisme | `DONE` | 4 | OK (8204 mots) | 2026-12-21 |
 | 06 | `06-travail-retraites` | Travail et retraites | `PENDING_REVIEW` | 4 | QG1 FAIL → QG2 diff FAIL (V1/V2 micro-assiettes) | 2026-12-21 |
 | 07 | `07-education-recherche` | Éducation et recherche | `DONE` | 4 | OK (8682 mots, strict-urls, QG1 FAIL→QG2 diff PASS) | 2026-12-21 |
-| 08 | `08-sante-autonomie` | Santé et autonomie | `TODO` | — | — | — |
+| 08 | `08-sante-autonomie` | Santé et autonomie | `DONE` | 4 | OK (7545 mots, strict-urls, QG1 FAIL→QG2 diff 3/4 + fongibilité V3) | 2026-12-21 |
 | 09 | `09-justice-prisons` | Justice et prisons | `TODO` | — | — | — |
 | 10 | `10-securite-maintien-ordre` | Sécurité et maintien de l'ordre | `TODO` | — | — | — |
 | 11 | `11-drogues-addictions` | Drogues et addictions | `DONE` | 4 | OK (9250 mots) | 2026-12-21 |
