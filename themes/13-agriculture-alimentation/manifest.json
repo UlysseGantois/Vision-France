@@ -1,0 +1,906 @@
+{
+  "theme_id": "13-agriculture-alimentation",
+  "titre": "Agriculture et alimentation",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France conserve une base agricole diversifiée et d'importantes capacités exportatrices, mais connaît une concentration des exploitations, un vieillissement des actifs, une dégradation de son solde commercial agroalimentaire et des dépendances critiques dans certaines filières. Les soutiens publics stabilisent la production sans garantir systématiquement la rémunération du travail agricole, la transmission des exploitations ou l'émergence de débouchés industriels. Les contraintes environnementales concernent particulièrement la consommation nette d'eau en période d'étiage, les risques phytosanitaires et le méthane d'élevage. L'insécurité alimentaire relève également de contraintes financières, matérielles et géographiques. Les données établissent ces déséquilibres, tandis que l'incidence économique des soutiens, les réactions aux instruments fiscaux et les effets des réformes sur les importations demeurent incertains. Les quatre variantes privilégient respectivement l'internalisation des dommages, la capacité industrielle, la protection des ressources territoriales et l'accès effectif à un repas préparé. Leurs budgets sont alternatifs et non cumulables, exprimés en milliards d'euros constants 2026 à l'horizon 2032.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Production agricole hors subventions",
+        "valeur": "93,8 Md€ en euros courants",
+        "annee": "2025",
+        "source": "Insee, compte provisoire de l'agriculture 2025, publication 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9019229?sommaire=9019233"
+      },
+      {
+        "indicateur": "Valeur ajoutée brute agricole au coût des facteurs",
+        "valeur": "44,4 Md€",
+        "annee": "2025",
+        "source": "Insee, tableau de bord de l'agriculture, 2026",
+        "url": "https://www.insee.fr/fr/outil-interactif/5367857/tableau/70_SAC/71_AGR"
+      },
+      {
+        "indicateur": "Concours publics européens et nationaux à la production agricole",
+        "valeur": "16,1 Md€",
+        "annee": "2024",
+        "source": "Cour des comptes, La mise en œuvre de la politique agricole commune par la France, 2026, p. 25",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-09/20260903-Mise-en-oeuvre-PAC-par-la-France_0.pdf#page=25"
+      },
+      {
+        "indicateur": "Nombre d'exploitations agricoles métropolitaines",
+        "valeur": "489 977 en 2010 et 389 779 en 2020",
+        "annee": "2010-2020",
+        "source": "Agreste, recensement agricole 2020",
+        "url": "https://draaf.paca.agriculture.gouv.fr/IMG/html/fts_ra2020_france_metropolitaine.html"
+      },
+      {
+        "indicateur": "Nombre d'exploitations agricoles métropolitaines",
+        "valeur": "Environ 350 000",
+        "annee": "2023",
+        "source": "Insee, tableau de bord de l'agriculture, 2026",
+        "url": "https://www.insee.fr/fr/outil-interactif/5367857/tableau/70_SAC/71_AGR"
+      },
+      {
+        "indicateur": "Surface agricole utilisée en métropole",
+        "valeur": "26,96 millions d'hectares en 2010 et 26,75 millions en 2020",
+        "annee": "2010-2020",
+        "source": "Agreste, recensement agricole 2020",
+        "url": "https://draaf.paca.agriculture.gouv.fr/IMG/html/fts_ra2020_france_metropolitaine.html"
+      },
+      {
+        "indicateur": "Part des exploitants agricoles âgés d'au moins 55 ans",
+        "valeur": "43 %, contre 36 % en 2010",
+        "annee": "2020",
+        "source": "Ministère de l'Agriculture, étude sur le renouvellement des exploitants, 2026",
+        "url": "https://agriculture.gouv.fr/telecharger/149681"
+      },
+      {
+        "indicateur": "Taux de pauvreté monétaire des exploitants agricoles",
+        "valeur": "17,7 %, contre 14,4 % pour l'ensemble de la population",
+        "annee": "2020",
+        "source": "Insee, étude sur la pauvreté monétaire des exploitants agricoles, 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8376591"
+      },
+      {
+        "indicateur": "Prix moyen des terres et prés libres non bâtis",
+        "valeur": "6 400 €/ha",
+        "annee": "2024",
+        "source": "SAFER-SSP, marché des terres et prés, édition 2025",
+        "url": "https://www.safer.fr/app/uploads/2025/05/2025-PDT2024-03-TerresPr%C3%A9s.pdf"
+      },
+      {
+        "indicateur": "Solde commercial agricole et agroalimentaire tous partenaires",
+        "valeur": "+181 M€, en recul de 4,8 Md€ sur un an",
+        "annee": "2025",
+        "source": "Ministère de l'Agriculture, performances commerciales des filières, 2026",
+        "url": "https://agriculture.gouv.fr/telecharger/156831"
+      },
+      {
+        "indicateur": "Taux d'auto-approvisionnement par produit",
+        "valeur": "182 % pour le blé tendre, 72 % pour le poulet et 50 % pour les graines de soja",
+        "annee": "2022-2024",
+        "source": "FranceAgriMer, bilans de souveraineté alimentaire, 2026, p. 3",
+        "url": "https://www.franceagrimer.fr/sites/default/files/2026-03/DIA-MUL-Souverainete_alimentaire-MAJ_2022-2024.pdf#page=3"
+      },
+      {
+        "indicateur": "Ventes de substances phytosanitaires",
+        "valeur": "70 100 tonnes, dont 16 % de substances classées CMR",
+        "annee": "2024",
+        "source": "SDES, ventes de substances phytosanitaires, juillet 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/infographies/9606"
+      },
+      {
+        "indicateur": "Indicateur harmonisé de risque phytosanitaire HRI1",
+        "valeur": "53, contre 50 en 2023, base 100 sur 2011-2013",
+        "annee": "2024",
+        "source": "Ministère de l'Agriculture, indicateurs de suivi de la stratégie Écophyto 2030, 2026",
+        "url": "https://agriculture.gouv.fr/les-indicateurs-de-suivi-de-la-strategie-ecophyto-2030"
+      },
+      {
+        "indicateur": "Prélèvements agricoles d'eau douce en métropole",
+        "valeur": "2,8 milliards de m³, soit 9,8 % des prélèvements",
+        "annee": "2023",
+        "source": "SDES, prélèvements d'eau douce par usage en 2023, publication 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?dossier=1028185&rubrique="
+      },
+      {
+        "indicateur": "Part agricole de la consommation nette d'eau douce",
+        "valeur": "61 %, dans le périmètre retenu après restitutions estimées",
+        "annee": "2023",
+        "source": "SDES, synthèse des connaissances sur l'eau, 2026, p. 39",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9280/download?inline=#page=39"
+      },
+      {
+        "indicateur": "Émissions territoriales de gaz à effet de serre de l'agriculture",
+        "valeur": "77,5 MtCO₂e, dont 43 MtCO₂e de méthane, hors usages des terres",
+        "annee": "2024",
+        "source": "Citepa, rapport Secten 2026",
+        "url": "https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026-1.pdf"
+      },
+      {
+        "indicateur": "Achats alimentaires et boissons non alcoolisées des ménages",
+        "valeur": "192,8 Md€, soit 12,5 % de leur dépense de consommation",
+        "annee": "2025",
+        "source": "Insee, comptes nationaux, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2830276"
+      },
+      {
+        "indicateur": "Nombre de personnes recourant à l'aide alimentaire en métropole",
+        "valeur": "Entre 2 et 4 millions de personnes",
+        "annee": "2021",
+        "source": "Stratégie nationale pour l'alimentation, la nutrition et le climat, 2026, p. 9",
+        "url": "https://draaf.grand-est.agriculture.gouv.fr/IMG/pdf/2602_snanc_2025_2030.pdf#page=9"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "Tous les agriculteurs sont pauvres.",
+        "realite_empirique": "En 2020, leur niveau de vie médian atteint 22 900 € contre 22 400 € pour l'ensemble de la population, avec une dispersion supérieure. La pauvreté du ménage et la viabilité économique de l'exploitation appellent des instruments distincts.",
+        "source": "Insee, pauvreté monétaire des exploitants agricoles, 2025 — https://www.insee.fr/fr/statistiques/8376591"
+      },
+      {
+        "idee_recue": "La marge des distributeurs explique intégralement l'écart entre prix agricole et prix en rayon.",
+        "realite_empirique": "Les marges brutes financent également le personnel, les pertes, la logistique et l'énergie. L'OFPM observe une absorption partielle des hausses de coûts en 2022 puis une reconstitution des marges brutes en 2023-2024. Le pouvoir de négociation doit être étudié par produit et sur les paiements nets.",
+        "source": "FranceAgriMer, rapports de l'OFPM, édition 2026 — https://www.franceagrimer.fr/index.php/chiffre-et-analyses-economiques/rapports-de-lobservatoire-de-la-formation-des-prix-et-des-marges-0"
+      },
+      {
+        "idee_recue": "Être le premier bénéficiaire de la PAC garantit des gains de parts de marché.",
+        "realite_empirique": "La France reçoit les montants bruts de PAC les plus élevés tout en connaissant une stagnation des volumes et un déficit des échanges agricoles intra-européens de 3,7 Md€ en 2024. Le soutien au revenu et la compétitivité répondent à des mécanismes différents.",
+        "source": "Cour des comptes, évaluation de la PAC, 2026 — https://www.ccomptes.fr/fr/publications/la-mise-en-oeuvre-de-la-politique-agricole-commune-pac-par-la-france"
+      },
+      {
+        "idee_recue": "Les excédents céréaliers garantissent l'autonomie alimentaire française.",
+        "realite_empirique": "Sur 2022-2024, le taux d'auto-approvisionnement atteint 182 % pour le blé tendre, 72 % pour le poulet et 50 % pour les graines de soja. Les dépendances protéiques doivent également intégrer la digestibilité, les tourteaux et la composition des rations.",
+        "source": "FranceAgriMer, bilans moyens 2022-2024, publication 2026 — https://www.franceagrimer.fr/sites/default/files/2026-03/DIA-MUL-Souverainete_alimentaire-MAJ_2022-2024.pdf#page=3"
+      },
+      {
+        "idee_recue": "Toute réduction des pesticides entraîne nécessairement une baisse des rendements.",
+        "realite_empirique": "Une étude observationnelle de 946 exploitations françaises identifie une réduction potentielle de 42 % de l'usage compatible avec le maintien de la productivité et de la rentabilité dans 59 % des exploitations étudiées. Des expérimentations plus poussées montrent cependant des pertes de rendement dans certains systèmes.",
+        "source": "Lechenet et al., Nature Plants, 2017 — https://www.nature.com/articles/nplants20178 ; INRAE, essais d'Estrées-Mons — https://www.inrae.fr/actualites/reduction-dusage-phytosanitaires-emissions-gaz-effet-serre-systemes-grande-culture"
+      },
+      {
+        "idee_recue": "L'agriculture exerce une faible pression sur l'eau puisqu'elle représente moins de 10 % des prélèvements.",
+        "realite_empirique": "En 2023, l'agriculture représente 9,8 % des prélèvements et 61 % de la consommation nette d'eau dans les périmètres publiés. La pression dépend des restitutions, de la saison et de la disponibilité de la ressource dans chaque bassin.",
+        "source": "SDES, prélèvements d'eau douce 2023 et consommation nette, publications 2026 — https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?dossier=1028185&rubrique= ; https://www.statistiques.developpement-durable.gouv.fr/media/9280/download?inline=#page=39"
+      },
+      {
+        "idee_recue": "Chaque tonne de méthane évitée en France représente automatiquement un gain climatique mondial équivalent.",
+        "realite_empirique": "La baisse du cheptel contribue à la réduction des émissions territoriales. L'effet mondial dépend également des importations de substitution, de l'évolution de la consommation et du devenir des prairies libérées.",
+        "source": "Citepa, inventaire Secten 2026 — https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026-1.pdf"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "fiscalite-dommages-agricoles",
+      "nom": "Faire payer les dommages et protéger les achats alimentaires",
+      "axe_strategique": "Fiscalité environnementale nationale et compensation alimentaire ciblée selon les ressources",
+      "vision_directrice": "Internaliser les dommages environnementaux dans les décisions de production tout en protégeant l'accès des ménages modestes aux aliments ciblés. Les exploitants conservent le choix de leurs adaptations techniques et productives. La collectivité accepte la dépréciation possible des activités les plus exposées et finance les droits alimentaires indépendamment du rendement décroissant des prélèvements écologiques. La taxation du méthane demeure conditionnelle à la fiabilité et à l'opposabilité des méthodes de mesure.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Majoration différenciée de la redevance pour pollutions diffuses",
+          "description": "Appliquer aux substances déclarées une majoration par kilogramme différenciée selon des catégories objectives de danger. Intégrer les substitutions, les achats transfrontaliers et l'érosion de la redevance existante dans le rendement fiscal net.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Campagnes expérimentales de liquidation du méthane",
+          "description": "Organiser deux campagnes à blanc fondées sur les effectifs, les périodes de présence, les systèmes alimentaires, le pâturage et les effluents. Garantir la contestabilité des références et différer toute recette ferme jusqu'à validation des assiettes.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Équipements de mesure et essais agronomiques comparatifs",
+          "description": "Acquérir des équipements publics permettant de calibrer les facteurs d'émission et de comparer rotations, variétés résistantes, biocontrôle et traitements localisés selon leurs effets environnementaux, économiques et agronomiques.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Remise alimentaire individuelle et contrats de conversion",
+          "description": "Financer une remise consommée jusqu'à 180 € par utilisateur appartenant à un foyer sous condition de ressources, dédiée aux fruits, légumes et légumineuses. Attribuer parallèlement des contrats temporaires de conversion agricole conformes aux règles européennes.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Coordination européenne des références et des échanges",
+          "description": "Harmoniser les méthodes de mesure des émissions et suivre les substitutions par des produits importés, les risques de fuite d'émissions et les déplacements de production, sans prélèvement discriminatoire unilatéral sur les importations.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Fiscalité phytosanitaire différenciée selon la charge sanitaire et environnementale depuis 2013",
+          "resultat_observe": "Le dispositif établit une différenciation des prix selon les caractéristiques des substances. La documentation retenue ne permet pas d'attribuer à la taxe seule une baisse pluriannuelle quantifiée des dommages. Les substitutions de produits peuvent intervenir sans diminution équivalente de la fréquence des traitements.",
+          "condition_transposition_france": "Disposer d'une assiette déclarative par substance, de catégories de danger objectivables et d'un suivi conjoint des substitutions, des risques et du rendement de la fiscalité préexistante.",
+          "source": "Agence danoise de protection de l'environnement, documentation de la taxe phytosanitaire instaurée en 2013",
+          "url": "https://eng.mst.dk/chemicals/pesticides/pesticide-tax"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Accord tripartite de 2024 relatif à la taxation des émissions animales",
+          "resultat_observe": "Le programme prévoit un taux marginal de 300 DKK/tCO₂e en 2030 puis 750 DKK en 2035, avec un abattement de référence de 60 %. Aucun effet observé de cette future taxation ne peut être établi en décembre 2026. La réévaluation climatique de 2026 signale un besoin possible de réductions supplémentaires pouvant atteindre 1,4 MtCO₂e.",
+          "condition_transposition_france": "Prévoir une période de mesure expérimentale, un calendrier fiscal prévisible, une référence contestable et une évaluation indépendante des hypothèses technologiques avant l'inscription des recettes.",
+          "source": "Conseil danois du climat, réévaluation de l'accord tripartite, 2026",
+          "url": "https://klimaraadet.dk/en/analysis/climate-target-green-tripartite-agreement"
+        },
+        {
+          "pays": "États-Unis",
+          "politique": "Healthy Incentives Pilot auprès des bénéficiaires de SNAP",
+          "resultat_observe": "Une expérimentation randomisée portant sur 7 500 ménages et proposant une incitation de 30 cents par dollar admissible a augmenté d'environ 26 % la consommation des fruits et légumes ciblés pendant un suivi de quatorze mois. La persistance des effets, les économies médicales et l'incidence d'une généralisation restent incertaines.",
+          "condition_transposition_france": "Construire une infrastructure de droits et de paiement accessible aux petites surfaces et aux marchés, mesurer le non-recours et tenir compte du plafond annuel de remboursement.",
+          "source": "USDA, Healthy Incentives Pilot, rapport final d'évaluation, 2014",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/ops/HIP-Final_Findings.pdf"
+        },
+        {
+          "pays": "France",
+          "politique": "Contre-exemple des premières générations du plan Écophyto",
+          "resultat_observe": "La Cour des comptes relève une augmentation de 12 % de l'usage entre 2009 et 2016, puis 126,2 millions de doses-unités vendues en 2019 contre un objectif de 73,4 millions. Les démonstrations agronomiques ont insuffisamment modifié les incitations et le risque économique des producteurs.",
+          "condition_transposition_france": "Associer le signal fiscal au conseil indépendant, à des solutions de substitution disponibles, à des débouchés adaptés et au partage temporaire du risque de conversion.",
+          "source": "Cour des comptes, bilan des plans Écophyto, 2020, et note sur la transition agroécologique, 2021",
+          "url": "https://www.ccomptes.fr/sites/default/files/2021-10/20211021-NS-Transition-agroecologique.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : ménages modestes utilisant la remise alimentaire et exploitants capables de substituer des pratiques moins dommageables à coût maîtrisé.",
+        "Perdants : producteurs et vendeurs de substances fortement majorées, exploitations dépourvues de solutions techniques accessibles et ménages situés immédiatement au-dessus du seuil d'éligibilité.",
+        "Le contribuable supporte le financement résiduel des droits alimentaires et de la conversion, indépendamment du rendement des prélèvements environnementaux.",
+        "Le risque politique majeur concerne la dégradation du revenu ou de la valeur de cession des élevages herbagers si de futurs coefficients méthane reflètent insuffisamment leurs conditions de production.",
+        "Une baisse des émissions territoriales accompagnée d'une augmentation des importations peut dégrader la cohérence climatique et industrielle du programme. Elle justifie le réexamen du calendrier et des instruments."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.56,
+        "depenses_central": 0.84,
+        "depenses_max": 1.12,
+        "recettes_min": 0.035,
+        "recettes_central": 0.08,
+        "recettes_max": 0.14,
+        "solde_net_central": -0.76,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an en 2032, administrations publiques consolidées, variation du solde B.9 SEC 2010. Dépenses min/central/max : fonctionnement 0,050/0,075/0,100, correspondant à 500/750/1 000 ETP à 85 600 € chargés et 2 % des remises en frais de paiement ; investissements publics 0,050/0,075/0,100, soit 50/75/100 lots de mesure à 1 M€ ; transferts alimentaires 0,360/0,540/0,720, soit 2/3/4 millions d'utilisateurs à 180 € ; transferts de conversion 0,100/0,150/0,200, soit 10 000/15 000/20 000 contrats à 10 000 €. Recettes phytosanitaires brutes de 0,040/0,090/0,160, correspondant à 20/30/40 millions de kg imposables après adaptation multipliés par 2/3/4 €/kg de majoration pondérée. Érosion de la fiscalité existante de 0,005/0,010/0,020, correspondant à 1/2/4 millions de kg déplacés à 5 €/kg. Recette ferme du méthane nulle. Après validation, une sensibilité distincte de 4/8/12 MtCO₂e taxables à 25 €/t générerait 0,100/0,200/0,300 de recettes supplémentaires, avec des soldes de -0,425/-0,560/-0,680. Le scénario central suppose quatre millions de personnes éligibles et 75 % de recours. Microsimulation administrative préalable nécessaire. Soldes des trois scénarios hors méthane : -0,525/-0,760/-0,980. Coût net central cumulé 2027-2032 de 2,290, incluant la préparation de 2027 à 0,010 puis un déploiement de 20 % à 100 % sur cinq exercices. Aucune opération financière nouvelle ni recette macroéconomique indirecte comptabilisée."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La substitution technique et les transferts alimentaires peuvent soutenir l'activité, tandis que les coûts imposés aux filières exposées et les adaptations productives peuvent réduire leur valeur ajoutée. L'effet agrégé demeure non quantifié."
+        },
+        "inflation": {
+          "tendance": "positif",
+          "explication": "Risque de hausse localisée des prix alimentaires lorsque les producteurs répercutent le surcoût des intrants taxés. La remise atténue la charge effective pour les bénéficiaires."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les besoins de mesure, de conseil et de substitution soutiennent certains emplois, mais la contraction d'activités agricoles fortement exposées peut entraîner des pertes dans les exploitations et les filières associées."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les contrats de conversion et l'amélioration des pratiques peuvent réduire les émissions territoriales. L'effet global dépend de la validation des méthodes méthane, du devenir des prairies et des importations de substitution."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La remise alimentaire sous condition de ressources réduit les contraintes budgétaires des ménages bénéficiaires, avec des risques d'effets de seuil et de pertes concentrées chez certains exploitants."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Une modification de la redevance pour pollutions diffuses relève de la loi et doit respecter l'article 34 de la Constitution ainsi que l'égalité devant les charges publiques.",
+          "Toute future fiscalité du méthane exige une assiette opposable, des modalités de rectification et des franchises objectivement justifiées. Des exemptions excessives pourraient compromettre la cohérence constitutionnelle du prélèvement.",
+          "Les contrats de conversion doivent satisfaire aux articles 107 et 108 TFUE lorsque le régime des aides d'État s'applique. Le standstill s'impose en cas de notification requise.",
+          "Le règlement agricole d'exemption 2022/2472 s'applique jusqu'au 31 décembre 2029. Les nouveaux engagements ultérieurs nécessitent une base juridique applicable à leur date.",
+          "Un prélèvement compensatoire discriminatoire sur les importations agricoles rencontrerait les contraintes des articles 34 et 110 TFUE."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Disposer de méthodes harmonisées de comptabilisation du méthane et empêcher le double crédit d'une même réduction d'émissions.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Définir les catégories nutritionnelles admissibles et les classifications toxicologiques mobilisées par la fiscalité.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Sécuriser la liquidation des prélèvements, les données d'éligibilité et le financement récurrent du besoin central de 0,760 Md€.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Prévoir l'interopérabilité des registres, l'auditabilité des calculs et des modalités de recours accessibles hors ligne.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Le renchérissement des substances les plus dommageables crée une demande pour le biocontrôle, les variétés résistantes et les équipements d'agriculture de précision."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "La dépréciation éventuelle des élevages exposés peut fragiliser les emplois ruraux, l'entretien des prairies et les paysages associés."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "tension",
+          "description": "Des charges nationales différenciées peuvent déplacer la production vers des fournisseurs étrangers et accroître les besoins de coordination fiscale européenne."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "La remise ciblée et la réduction des expositions phytosanitaires peuvent améliorer certains déterminants de santé, sans économie de soins inscrite au budget."
+        },
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "Les équipements de mesure et essais comparatifs enrichissent les connaissances agronomiques et la formation, sous réserve d'une comptabilisation unique des investissements publics."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'ancienne assiette phytosanitaire de 2 Md€ de ventes taxées à 10 % est abandonnée. Le rendement repose sur des masses imposables prospectives par substance et déduit explicitement la perte de recettes préexistantes.",
+        "Les 70 100 tonnes de substances vendues en 2024 ne constituent pas une assiette fiscalement homogène. La classification CMR ne permet pas de déduire directement les quantités soumises à la majoration.",
+        "La recette méthane est intégralement exclue du financement ferme. Les campagnes à blanc et les contrats de réduction vérifiée remplacent temporairement la taxation effective.",
+        "Les frais de paiement centraux de 10,8 M€ et les frais de personnel de 64,2 M€ sont intégrés dans la même enveloppe de fonctionnement de 75 M€.",
+        "La baisse du HRI1, des émissions territoriales ou des quantités vendues ne suffit pas à démontrer une réduction de l'empreinte globale. Le suivi couvre les substitutions, les rendements, les importations et les prairies.",
+        "Le maintien de droits alimentaires permanents impose un financement résiduel explicite, même si les recettes écologiques diminuent sous l'effet de la réussite comportementale du programme."
+      ]
+    },
+    {
+      "id": "transformation-proteines",
+      "nom": "Reconstruire les capacités de transformation et les débouchés protéiques",
+      "axe_strategique": "Politique industrielle agricole nationale ciblée sur les capacités additionnelles et les débouchés contractuels",
+      "vision_directrice": "Résoudre les défauts de coordination entre production agricole et transformation en finançant des capacités industrielles dont le besoin est démontré. La priorité porte sur la quantité de protéines effectivement utilisables, les coûts complets et la marge durable des fournisseurs. L'intervention publique assume une concentration géographique des investissements et un risque industriel partagé avec les investisseurs privés, avec arrêt des nouvelles admissions lorsque la capacité manquante est couverte.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Réduction fiscale non remboursable contingentée",
+          "description": "Réserver avant commande une réduction d'impôt de 20 % des coûts admissibles, liquidée après mise en service dans la limite de l'impôt effectivement imputable, sans remboursement ni report. Consolider les dossiers par entreprise économique et contrôler les cumuls.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Contrats fournisseurs vérifiables et signalements confidentiels",
+          "description": "Conditionner le concours public à des contrats précisant volumes, qualité, motifs de refus, frais de collecte, délais de paiement et révision des prix. Contrôler les factures effectivement acquittées et préserver la liberté commerciale des entreprises concurrentes.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Plateformes d'essai et cofinancement d'actifs additionnels",
+          "description": "Financer des plateformes publiques de comparaison des procédés et des transferts en capital vers les projets privés démontrant une capacité manquante, des débouchés engagés, un apport privé réel et une rentabilité sous hypothèse de collecte dégradée.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Sélection industrielle associée à la transmission des exploitations",
+          "description": "Confier à FranceAgriMer une sélection contrôlant les conflits d'intérêts, les prix de cession et les changements effectifs de contrôle. Attribuer aux repreneurs éligibles une aide affectée à leurs acquisitions d'actifs productifs.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Sécurisation européenne des régimes d'aide",
+          "description": "Distinguer les régimes applicables à la production primaire et à la transformation, vérifier les coûts admissibles, les intensités et l'effet incitatif, puis notifier les dispositifs hors exemption lorsque nécessaire avant tout nouvel engagement.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Pays-Bas",
+          "politique": "Pôles agro-industriels associant horticulture, recherche, équipementiers, commerce et logistique",
+          "resultat_observe": "Les exportations agricoles atteignent 128,9 Md€ en 2024, dont 83,4 Md€ d'origine néerlandaise et 45,5 Md€ de réexportations. La progression annuelle de 4,8 % en valeur reflète largement les prix. Ces performances bénéficient également de la densité logistique et du commerce de réexportation.",
+          "condition_transposition_france": "Identifier les capacités véritablement manquantes, la demande solvable et les infrastructures existantes. Reproduire les coopérations techniques en tenant compte des différences de densité économique et d'avantage portuaire.",
+          "source": "CBS et Wageningen, commerce agricole néerlandais, édition 2025",
+          "url": "https://www.cbs.nl/-/media/_pdf/2025/03/de-nederlandse-agrarische-sector-internationaal-2025.pdf"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Maîtrise énergétique et suivi des émissions des serres horticoles",
+          "resultat_observe": "Les émissions de CO₂ des serres, proches de 6 Mt avant 2022, s'établissent à 5,2 Mt en 2024 après deux années de remontée, de 5 % en 2023 puis 2,4 % en 2024. La maîtrise technique demeure dépendante du coût et de la disponibilité de la chaleur.",
+          "condition_transposition_france": "Éprouver les projets industriels sous plusieurs hypothèses de coût énergétique et vérifier la disponibilité effective de la chaleur avant l'engagement du financement public.",
+          "source": "Wageningen, suivi énergétique des serres, 2025",
+          "url": "https://edepot.wur.nl/702373"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Groceries Code Adjudicator et recours confidentiel des fournisseurs",
+          "resultat_observe": "La part des fournisseurs interrogés déclarant un problème relevant du code passe de 36 % en 2023 à 33 % en 2024, 30 % en 2025 puis 32 % en 2026. Les retards de paiement remontent en 2026. Les données déclaratives demeurent sensibles à la sélection des répondants et à la peur du signalement.",
+          "condition_transposition_france": "Protéger l'identité des fournisseurs, contrôler les retenues et les volumes refusés, et étendre l'observation économique aux relations entre exploitants, transformateurs et distributeurs.",
+          "source": "Groceries Code Adjudicator, enquête auprès des fournisseurs, 2026",
+          "url": "https://www.gov.uk/government/news/high-code-compliance-maintained-as-some-supplier-issues-increase"
+        },
+        {
+          "pays": "Union européenne",
+          "politique": "Contre-exemple des aides à l'installation fondées principalement sur le statut de jeune agriculteur",
+          "resultat_observe": "L'audit européen de 2017, incluant la France, identifie des objectifs insuffisamment précis et des critères de sélection parfois mal reliés aux contraintes réelles des nouveaux entrants. L'additionnalité des installations soutenues reste insuffisamment démontrée.",
+          "condition_transposition_france": "Conditionner les aides au contrôle effectif de l'exploitation, à l'acquisition d'actifs admissibles et à la viabilité de la reprise. Comparer les résultats à ceux d'exploitations similaires non bénéficiaires.",
+          "source": "Cour des comptes européenne, rapport spécial 10/2017 sur le soutien aux jeunes agriculteurs",
+          "url": "https://eca.europa.eu/Lists/ECADocuments/INSR17_10/INSR_YOUNG_FARMERS_EN.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : producteurs obtenant un nouveau débouché, repreneurs effectivement contraints en capital et salariés qualifiés des sites industriels sélectionnés.",
+        "Perdants : acheteurs dominants dont le pouvoir de négociation diminue, bassins trop dispersés pour alimenter les installations et entreprises exclues du contingent fiscal.",
+        "Le contribuable assume une fraction du risque de surinvestissement, de sous-utilisation des plateformes et de déplacement d'activité depuis des capacités existantes.",
+        "La concentration territoriale des investissements sacrifie une distribution uniforme des soutiens et peut accentuer les écarts entre bassins productifs.",
+        "L'aide de 25 000 € aux repreneurs facilite certaines acquisitions sans résoudre systématiquement le coût du foncier, la continuité des baux ou le financement de la retraite du cédant."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.29,
+        "depenses_central": 0.435,
+        "depenses_max": 0.58,
+        "recettes_min": -0.04,
+        "recettes_central": -0.03,
+        "recettes_max": -0.02,
+        "solde_net_central": -0.465,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an en 2032. Dépenses min/central/max : fonctionnement 0,040/0,060/0,080, soit 20/30/40 enveloppes d'équipe et d'entretien à 2 M€ ; investissement public 0,080/0,120/0,160, soit 4/6/8 plateformes équivalentes à 20 M€ ; transferts en capital industriels 0,120/0,180/0,240, soit 20/30/40 projets à 20 M€ admissibles avec 30 % de subvention ; transferts en capital aux repreneurs 0,050/0,075/0,100, soit 2 000/3 000/4 000 prises de contrôle avec acquisition d'actifs à 25 000 €. Moindres recettes de -0,020/-0,030/-0,040 dans les scénarios respectivement de faible, central et fort déploiement, soit 200/300/400 équipements de 0,5 M€ bénéficiant d'une réduction de 20 % effectivement imputable. Les bornes numériques des recettes sont donc -0,040 et -0,020. Soldes des scénarios appariés : -0,310/-0,465/-0,620. Au centre, les projets industriels représentent 600 M€ de travaux, dont 180 M€ subventionnés, et le portefeuille fiscal distinct représente 150 M€ d'équipements. La réduction fiscale non remboursable figure uniquement en moindres recettes. À fin 2032, 18 plateformes équivalentes cumulées représentent 360 M€ d'actifs, dont 10,8 M€ d'entretien courant annuel à 3 % du capital, déjà compris dans les 60 M€ de fonctionnement. Coût net central cumulé 2027-2032 de 1,405, incluant 0,010 de préparation puis cinq exercices à 20 %, 40 %, 60 %, 80 % et 100 % du déploiement. Aucun prêt, apport en capital, garantie nouvelle ou gain macroéconomique induit n'est inscrit."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Des capacités véritablement additionnelles peuvent augmenter la valeur ajoutée domestique, réduire certaines importations et améliorer les débouchés des producteurs. L'ampleur de l'effet dépend de l'utilisation des actifs et des déplacements d'activité."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "La concurrence entre acheteurs et l'amélioration des procédés peuvent réduire certains coûts unitaires, tandis que la rémunération accrue des fournisseurs et les coûts énergétiques peuvent relever les prix de transformation."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Les plateformes, les sites de transformation et les activités de maintenance soutiennent des emplois qualifiés et peuvent faciliter des reprises viables. Le bilan net dépend des pertes éventuelles dans les installations concurrentes."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La substitution de protéines importées et les rotations diversifiées peuvent réduire certaines pressions environnementales. Les besoins énergétiques, les transports supplémentaires et les usages des terres doivent entrer dans le bilan complet."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Les producteurs bénéficiant d'un débouché supplémentaire et les nouveaux installés peuvent améliorer leur situation économique, tandis que la sélection territoriale concentre les avantages et laisse d'autres bassins hors dispositif."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les aides fiscales et subventions sélectives doivent respecter les articles 107 et 108 TFUE, les plafonds d'intensité, l'effet incitatif, les catégories de bénéficiaires et les règles de cumul.",
+          "Le règlement 2022/2472 s'applique jusqu'au 31 décembre 2029. La poursuite des nouveaux engagements en 2030-2032 suppose une base juridique alors applicable.",
+          "Le montant central de 6 M€ par projet industriel reste inférieur au seuil individuel de 7,5 M€ évoqué pour l'article 17 du règlement examiné, mais cette condition ne suffit pas à établir l'éligibilité.",
+          "L'enveloppe industrielle centrale de 180 M€ justifie un examen spécifique des obligations d'évaluation liées aux seuils de 150 M€ annuels ou 750 M€ cumulés pour les régimes concernés. Les procédures nécessaires doivent être engagées suffisamment tôt.",
+          "Toute notification requise entraîne le respect du standstill prévu à l'article 108 §3 TFUE.",
+          "La transparence contractuelle et les mécanismes de rémunération doivent préserver l'autonomie commerciale des entreprises et respecter l'article 101 TFUE."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Disposer de compétences industrielles, d'équipementiers et de capacités de maintenance pour les procédés de transformation protéique, avec financement unique des actifs.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Garantir une visibilité suffisante sur les coûts et la disponibilité de la chaleur, de l'électricité et de l'eau nécessaires aux projets retenus.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Former et mobiliser les techniciens, les opérateurs industriels et les repreneurs nécessaires au fonctionnement durable des actifs.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Sécuriser la compatibilité des régimes d'aide, les procédures de notification et leur fondement juridique au-delà de 2029.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Vérifier l'imputabilité fiscale par groupe économique et financer le besoin public récurrent central de 0,465 Md€.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Mobiliser la recherche appliquée et les compétences nécessaires aux essais de procédés, de digestibilité et de qualité nutritionnelle.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "tension",
+          "description": "Les nouvelles capacités modifient les distances et flux de collecte, de livraison et de stockage, avec des effets potentiels sur les coûts logistiques et les émissions."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "La sélection de bassins viables concentre les investissements et les emplois industriels, au risque de fragiliser les territoires moins denses ou les capacités concurrentes."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les procédés de tri, de séchage et de transformation peuvent réduire certaines dépendances protéiques et renforcer les débouchés pour les équipementiers nationaux."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "Les projets viables peuvent faciliter la transmission d'exploitations contraintes en capital et créer des emplois industriels spécialisés."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Les transferts en capital, la réduction fiscale et l'entretien durable des plateformes nécessitent un financement explicite sans anticipation de recettes sociales ou fiscales induites."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La réduction fiscale est plafonnée par le contingent et l'impôt imputable. Les entreprises déficitaires ne peuvent convertir un droit théorique non imputable en versement budgétaire.",
+        "Les équipements bénéficiant de la réduction fiscale appartiennent à un portefeuille distinct des investissements subventionnés. Une facture séparée ne suffit pas à établir l'absence de double financement économique.",
+        "Les 180 M€ de subventions industrielles centrales correspondent à 600 M€ de travaux admissibles. L'investissement privé complémentaire et les débouchés doivent être démontrés avant engagement.",
+        "Le respect apparent d'un seuil individuel d'exemption ne dispense pas de contrôler les obligations d'évaluation du régime, l'effet incitatif, les intensités, les cumuls et les notifications nécessaires.",
+        "L'additionnalité industrielle doit intégrer l'utilisation des capacités voisines. Un nouvel atelier rempli par déplacement d'une activité existante peut justifier l'arrêt des admissions.",
+        "Le prix facial agricole est complété par l'observation des quantités acceptées, des frais de collecte, des déclassements et des paiements nets pour vérifier la rémunération réelle du fournisseur.",
+        "Les aides à la reprise exigent un changement effectif de contrôle et des actifs productifs admissibles, avec suivi des prix de cession, du fermage et de la dette pour limiter la capitalisation foncière.",
+        "L'entretien courant des plateformes est déjà compris dans le fonctionnement. Les remplacements lourds doivent être enregistrés séparément lorsqu'ils renouvellent un actif."
+      ]
+    },
+    {
+      "id": "contrats-ecologiques-bassin",
+      "nom": "Acheter des services écologiques sous plafond de bassin",
+      "axe_strategique": "Décentralisation hydrologique et rémunération contractuelle de services environnementaux additionnels sous contrainte physique",
+      "vision_directrice": "Faire de la capacité écologique d'un bassin le préalable à toute décision d'usage, puis rémunérer les prestations agricoles supplémentaires au-delà des obligations existantes. Les paiements varient selon le service fourni, la localisation et le coût admissible du changement de pratique. Cette orientation accepte la contraction de certaines productions irriguées afin de préserver les milieux, les usages en aval et la capacité future de production, avec une séparation institutionnelle entre fixation des références, attribution et contrôle.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Supplément saisonnier de redevance hydrique",
+          "description": "Définir législativement un supplément appliqué aux volumes estivaux mesurés dans les zones objectivement contraintes. Contrôler les plafonds légaux, les tarifs préexistants, les catégories de ressources et modifier la loi lorsque la marge disponible est insuffisante.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Plafond physique opposable préalable",
+          "description": "Établir la capacité de prélèvement du bassin à partir des besoins des milieux, des restitutions, de la recharge et de l'évapotranspiration. Faire respecter les obligations existantes et interdire qu'une économie subventionnée ouvre automatiquement un droit d'extension.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Réseau public de comptage et d'observation",
+          "description": "Installer des compteurs de référence, des piézomètres et des stations de qualité permettant d'évaluer les effets nets à l'échelle hydrologique. Publier les incertitudes instrumentales et permettre aux usagers de contester les volumes qui leur sont attribués.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Contrats écologiques de cinq ans",
+          "description": "Sélectionner les services additionnels selon des références indépendantes, les surcoûts, les pertes de revenu et les coûts de transaction admissibles. Combiner une part liée à l'engagement vérifié et une part variable liée au résultat, incluse dans l'enveloppe globale.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Registre des engagements et articulation européenne",
+          "description": "Identifier par parcelle, période et service les obligations et rémunérations déjà existantes. Vérifier la compatibilité avec la PAC et les aides d'État avant signature et renouveler le fondement juridique des cohortes postérieures à 2029.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Espagne",
+          "politique": "Modernisation des réseaux et techniques d'irrigation depuis 2002",
+          "resultat_observe": "Les volumes d'eau distribués aux exploitations diminuent de 1 403 hm³ entre 2000 et 2018, tandis que la surface irriguée augmente de 17 % entre 2002 et 2021. Ces fenêtres différentes empêchent une attribution causale nationale directe. L'amélioration de l'efficacité peut toutefois favoriser une extension des usages et réduire les restitutions.",
+          "condition_transposition_france": "Évaluer l'efficacité à l'échelle du bassin, tenir compte des restitutions préexistantes et fixer un plafond saisonnier empêchant la réutilisation automatique des économies d'eau.",
+          "source": "OCDE, Policies for the Future of Farming and Food in Spain, 2023",
+          "url": "https://www.oecd.org/en/publications/policies-for-the-future-of-farming-and-food-in-spain_a93d26be-en/full-report/component-5.html"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Contre-exemple du rebond des usages de l'eau dans le Guadalquivir",
+          "resultat_observe": "Les travaux examinés par l'OCDE documentent des extensions et intensifications agricoles absorbant une partie des gains techniques d'irrigation. La planification du Guadalquivir pour 2022-2027 comporte un moratoire sur l'extension des surfaces irriguées.",
+          "condition_transposition_france": "Réserver effectivement les économies au milieu dans les bassins déficitaires, contrôler les consommations nettes et différer l'achat de résultats lorsque la référence hydrologique demeure trop incertaine.",
+          "source": "OCDE, examen des résultats environnementaux de l'agriculture espagnole, 2023",
+          "url": "https://www.oecd.org/en/publications/policies-for-the-future-of-farming-and-food-in-spain_a93d26be-en/full-report/component-7.html"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Contre-exemple du programme PAS d'autorisation anticipée des dépôts azotés",
+          "resultat_observe": "Le programme lancé en 2015 permettait d'autoriser des activités en anticipant des réductions futures de dépôts. En 2019, le Conseil d'État néerlandais a jugé les garanties insuffisantes, affectant les projets agricoles et d'autres aménagements dépendant de ces autorisations.",
+          "condition_transposition_france": "Établir la capacité environnementale réellement disponible avant toute autorisation. Les promesses de réduction issues de futurs contrats doivent rester distinctes des capacités déjà acquises.",
+          "source": "RIVM, retour sur la crise de l'azote aux Pays-Bas, 2020",
+          "url": "https://www.rivm.nl/en/newsletter/content/2020/issue1/nitrogen-pfas-in-NL"
+        },
+        {
+          "pays": "Union européenne",
+          "politique": "Évaluation de la capitalisation foncière des paiements agricoles découplés",
+          "resultat_observe": "La revue du JRC recense des valeurs moyennes de capitalisation de 50,4 % dans les fermages et 39,6 % dans les prix des terres. Ces résultats portent sur deux marchés distincts et ne peuvent être additionnés. Leur ampleur dépend des institutions et des anticipations de réforme.",
+          "condition_transposition_france": "Surveiller l'évolution des fermages et prix de cession lors des renouvellements de baux et des transferts de contrats écologiques, en tenant compte du droit français du fermage.",
+          "source": "Commission européenne, Joint Research Centre, revue des estimations économétriques de capitalisation foncière, 2021",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC125220/jrc125220_land_capitalization.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : exploitants capables de fournir des services écologiques additionnels à coût modéré et usagers en aval bénéficiant d'une meilleure protection de la ressource.",
+        "Perdants : irrigants dépendants des cultures estivales, entreprises de transformation associées et propriétaires d'actifs dont la valeur dépend de capacités de prélèvement réduites.",
+        "Le programme assume une contraction possible des volumes agricoles dans les bassins les plus contraints en échange d'une meilleure disponibilité future de la ressource.",
+        "Les différences de rémunération entre exploitations et territoires peuvent provoquer des conflits distributifs ou une captation locale de la définition des références.",
+        "Les administrations doivent honorer les engagements contractuels déjà signés lorsqu'ils sont respectés, même si de nouvelles admissions sont suspendues."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.39,
+        "depenses_central": 0.585,
+        "depenses_max": 0.78,
+        "recettes_min": 0.003,
+        "recettes_central": 0.012,
+        "recettes_max": 0.024,
+        "solde_net_central": -0.573,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an en 2032. Fonctionnement min/central/max de 0,040/0,060/0,080, soit 40/60/80 unités territoriales de suivi à 1 M€. Investissement public de 0,050/0,075/0,100, soit 1 000/1 500/2 000 installations de référence à 50 000 €. Transferts de 0,300/0,450/0,600, soit 20 000/30 000/40 000 contrats actifs à 15 000 € annuels moyens admissibles, part variable comprise. Recettes de 0,003/0,012/0,024, soit 300/600/800 millions de m³ après adaptation multipliés par 0,01/0,02/0,03 €/m³. L'assiette centrale équivaut illustrativement à 15 000 points de 40 000 m³ estivaux et exige une microsimulation par ouvrage. Le tableau suppose une variation résiduelle nulle des anciennes recettes par rapport à une référence soumise au même plafond physique. Toute érosion constatée réduira les recettes nettes. Sans supplément légalement applicable, le solde central serait de -0,585. Soldes appariés des scénarios : -0,387/-0,573/-0,756. Coût net central cumulé 2027-2032 de 1,729, comprenant une préparation de 0,010 et cinq exercices de déploiement. Les cinq cohortes centrales de 6 000 contrats signées entre 2028 et 2032 engagent au total 2,250 Md€, dont 1,350 comptabilisé au titre des services rendus jusqu'en 2032. Sans renouvellement, les paiements contractuels résiduels totalisent 0,900 Md€, répartis à raison de 0,360 en 2033, 0,270 en 2034, 0,180 en 2035 et 0,090 en 2036. Ces engagements futurs suivent la réalisation des prestations en droits constatés. Aucune opération financière publique nouvelle."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La réduction des capacités de prélèvement peut diminuer localement la production agricole et industrielle, tandis que la préservation des ressources réduit le risque de restrictions brutales et protège des possibilités futures de production."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Des restrictions estivales et le supplément hydrique peuvent relever les coûts des produits exposés. L'effet agrégé dépend des substitutions, des rendements et de la réorganisation territoriale des productions."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les services de suivi écologique et les changements de pratiques créent certains besoins de travail. La contraction des cultures irriguées peut supprimer des emplois agricoles et industriels dans les territoires concernés."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les rotations et le maintien de prairies réellement menacées offrent des possibilités de réduction d'émissions. Le résultat net dépend du déplacement des cultures, de la consommation énergétique et du devenir des terres."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La protection de l'eau bénéficie aux usagers en aval et aux exploitants sobres, tandis que les pertes de revenu peuvent se concentrer sur les producteurs dépendants de l'irrigation et disposant de peu d'alternatives."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Le supplément hydrique relève de la loi. Les plafonds, catégories de ressources, indexations et tarifs existants prévus à l'article L. 213-10-9 du code de l'environnement doivent être vérifiés avant application.",
+          "L'arrêt Weser de la CJUE, C-461/13 du 1er juillet 2015, impose de tenir compte des risques de détérioration des masses d'eau et de compromission des objectifs de qualité, sous réserve des dérogations applicables.",
+          "Les paiements doivent distinguer les obligations réglementaires préexistantes des services environnementaux additionnels et respecter les règles d'admissibilité des surcoûts et pertes de revenu.",
+          "Les lignes directrices agricoles européennes de 2022 encadrent les engagements environnementaux, notamment les contrats à résultats et leur durée. Elles ne dispensent pas d'une notification requise.",
+          "Les nouveaux engagements après 2029 nécessitent un fondement juridique valide à leur date de signature. Toute notification nécessaire implique le standstill de l'article 108 §3 TFUE.",
+          "Le transfert éventuel de compétences ou l'extension d'obligations locales doit respecter la répartition légale des responsabilités et les exigences financières applicables."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Disposer de bilans hydrologiques saisonniers fiables, de scénarios climatiques et de méthodes communes d'évaluation des restitutions et consommations nettes.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Clarifier les responsabilités respectives des agences, collectivités, services instructeurs et autorités de contrôle des prélèvements et contrats.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Garantir l'articulation des paiements avec la PAC, le droit de l'eau et les régimes d'aide applicables après 2029.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Sécuriser légalement le supplément hydrique et financer le solde annuel ainsi que les engagements contractuels résiduels après 2032.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Mobiliser les compétences hydrologiques et agronomiques permettant de construire et contrôler les références indépendantes des services écologiques.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "La protection quantitative et qualitative de la ressource peut améliorer la sécurité des captages et limiter certaines expositions, sans économie sanitaire anticipée dans le budget."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "La baisse des volumes issus de cultures irriguées peut compromettre l'approvisionnement et le taux d'utilisation d'ateliers de transformation dépendants de ces bassins."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "synergie",
+          "description": "Les contrats peuvent favoriser la préservation des prairies et la reconversion productive des territoires lorsque des débouchés compatibles avec la contrainte hydrique existent."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Les cinq cohortes centrales créent 0,900 Md€ de prestations contractuelles résiduelles à financer après 2032, même en cas d'arrêt des nouvelles signatures."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "tension",
+          "description": "La contraction de certaines productions agricoles peut accroître les importations ou déplacer les consommations d'eau vers d'autres territoires."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le supplément hydrique central a été ramené de 0,20 à 0,02 €/m³, limitant la charge illustrative pour 40 000 m³ taxables à 800 € avant redevance existante. Sa conformité légale reste à vérifier.",
+        "Les 600 millions de m³ centraux constituent une assiette prospective qui doit être reconstruite à partir des volumes mensuels par ouvrage et des comptages collectifs.",
+        "Toute économie d'eau subventionnée est mesurée par rapport à une référence soumise aux mêmes obligations physiques et réglementaires. Les restitutions au milieu et le rebond des usages sont intégrés au suivi.",
+        "Le contrat environnemental ne permet aucune extension automatique des prélèvements et ne peut régulariser une détérioration incompatible avec le droit européen de l'eau.",
+        "Le paiement moyen de 15 000 € constitue un paramètre d'enveloppe comprenant la part variable. Son versement dépend des coûts admissibles et du service réellement additionnel.",
+        "Les références, l'instruction et le contrôle doivent relever de fonctions distinctes afin de limiter la captation locale et les paiements de prestations déjà rémunérées par la PAC.",
+        "Les engagements de cinq ans sont comptabilisés au rythme des services rendus. L'arrêt éventuel des nouveaux appels après trois étés ne supprime pas les obligations des contrats existants.",
+        "L'incidence des paiements sur le fermage, la valeur de cession et les possibilités de reprise doit être suivie afin d'identifier une éventuelle captation par les propriétaires fonciers."
+      ]
+    },
+    {
+      "id": "service-territorial-repas",
+      "nom": "Garantir un repas accessible par un service territorial",
+      "axe_strategique": "Investissement public territorial et restauration non marchande à tarification sociale",
+      "vision_directrice": "Garantir un accès concret à des repas préparés dans les territoires où l'insécurité alimentaire résulte simultanément de contraintes économiques et matérielles. Les collectivités volontaires organisent des cuisines, des horaires et des points de retrait accessibles avec une tarification tenant compte des ressources. Le programme assume les coûts fixes du service et une intervention collective sur les menus, tout en conditionnant les extensions à l'amélioration constatée de la sécurité alimentaire et à l'utilisation effective des équipements.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contribution fiscale sur les hauts revenus",
+          "description": "Instituer un prélèvement de 0,2 % sur l'excédent positif du revenu fiscal de référence de chaque foyer au-delà de 100 000 € multipliés par le nombre de parts. Affecter le financement à une péréquation territoriale selon les besoins et les distances.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Tarification sociale et accessibilité du service",
+          "description": "Moduler le tarif selon les ressources et la composition familiale, garantir un accès hors ligne et reconnaître des liens territoriaux liés au travail, à l'hébergement ou à l'usage effectif. Conclure des conventions avec les collectivités volontaires.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Adaptation progressive des cuisines et points de retrait",
+          "description": "Tester les horaires, tournées et capacités existantes avant de financer des travaux de légumerie, de froid, d'hygiène et de distribution. Conditionner la construction à un besoin démontré par la fréquentation et les contraintes d'accès.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Régie non marchande et évaluation comparative",
+          "description": "Exploiter les sites en régie, mesurer les repas consommés, les pertes, le recours des publics prioritaires et les effets sur les commerces. Organiser si possible une évaluation par vagues comparant la régie, la remise alimentaire et les services habituels à coût comparable.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Commande publique alimentaire ouverte et structurée",
+          "description": "Recourir à des lots, à la saisonnalité et à des spécifications liées à l'objet du marché pour faciliter l'accès des petites exploitations européennes. Intégrer les exigences légales d'approvisionnement et exclure les préférences géographiques discriminatoires.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "États-Unis",
+          "politique": "Healthy Incentives Pilot, expérimentation d'une remise ciblée sur les fruits et légumes",
+          "resultat_observe": "L'expérimentation randomisée auprès de 7 500 ménages bénéficiaires de SNAP rapporte une consommation des produits ciblés supérieure d'environ 26 % pendant quatorze mois avec une incitation de 30 cents par dollar admissible. L'étude ne compare pas une remise à un repas préparé et n'établit pas d'effet durable sur plusieurs années.",
+          "condition_transposition_france": "Utiliser les résultats pour construire une comparaison entre aide à l'achat et prestation en nature. Mesurer séparément le manque de revenu, l'impossibilité de cuisiner, l'accessibilité géographique et la fréquentation du service.",
+          "source": "USDA, Healthy Incentives Pilot, évaluation finale, 2014",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/ops/HIP-Final_Findings.pdf"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Groceries Code Adjudicator et suivi des pratiques commerciales envers les fournisseurs",
+          "resultat_observe": "Les problèmes déclarés par les fournisseurs passent de 36 % en 2023 à 30 % en 2025, puis remontent à 32 % en 2026. La persistance des retards de paiement et la possibilité de sous-déclaration limitent l'interprétation causale. Il s'agit d'une référence pour la relation de fourniture, sans résultat établi concernant la restauration publique territoriale.",
+          "condition_transposition_france": "Intégrer aux marchés alimentaires des volumes fermes financés, des préavis réalistes, des modalités de révision et un suivi des paiements nets aux producteurs et fournisseurs.",
+          "source": "Groceries Code Adjudicator, enquête auprès des fournisseurs, 2026",
+          "url": "https://www.gov.uk/government/news/high-code-compliance-maintained-as-some-supplier-issues-increase"
+        },
+        {
+          "pays": "France",
+          "politique": "Contre-exemple des premières générations d'Écophyto et insuffisance de débouchés pour les pratiques agricoles de substitution",
+          "resultat_observe": "La Cour des comptes relève une progression de 12 % de l'usage phytosanitaire entre 2009 et 2016 malgré les efforts de démonstration. La diffusion des pratiques est freinée par les risques de récolte et les conditions économiques des débouchés. Ce résultat concerne l'accompagnement agroécologique et non l'efficacité nutritionnelle d'un service de repas.",
+          "condition_transposition_france": "Construire des commandes publiques prévisibles, accepter des formats de produits compatibles avec les rotations et vérifier que les producteurs conservent une marge viable. Éviter de supposer qu'une commande limitée sécurise l'intégralité de la diversification agricole.",
+          "source": "Cour des comptes, transition agroécologique, 2021",
+          "url": "https://www.ccomptes.fr/sites/default/files/2021-10/20211021-NS-Transition-agroecologique.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : ménages confrontés au manque de revenu, à l'isolement ou à l'impossibilité de cuisiner, ainsi que fournisseurs agricoles disposant de commandes prévisibles.",
+        "Perdants : contribuables au-dessus du seuil fiscal retenu, restaurateurs et commerces concurrencés, collectivités exploitant des équipements sous-utilisés.",
+        "La fourniture collective d'un repas réduit la liberté de choix dont bénéficierait un transfert monétaire libre, en contrepartie d'une réponse aux contraintes de préparation et d'accès.",
+        "La collectivité assume des charges fixes importantes de personnel, d'équipement, de maintenance et de distribution même lorsque la fréquentation est inférieure aux prévisions.",
+        "Le risque social et territorial majeur est l'éviction d'un commerce existant parfois plus accessible aux habitants que le nouveau service public."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.425,
+        "depenses_central": 0.9,
+        "depenses_max": 1.5,
+        "recettes_min": 0.2,
+        "recettes_central": 0.35,
+        "recettes_max": 0.5,
+        "solde_net_central": -0.55,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an en 2032. Fonctionnement min/central/max de 0,375/0,800/1,350, soit 50/100/150 millions de repas effectivement consommés à 7,50/8/9 €. Investissement public de 0,050/0,100/0,150, soit 100/200/300 sites ou points aménagés dans l'exercice à 0,5 M€. Aucun transfert additionnel comptabilisé puisque la prestation est fournie en régie. Les ventes rapportent 0,100/0,200/0,300, soit 2 € encaissés par repas. La contribution fiscale rapporte 0,100/0,150/0,200, correspondant à des sommes d'excédents individuels de RFR de 50/75/100 Md€ taxées à 0,2 %, calcul à effectuer foyer par foyer avant agrégation sur microdonnées. Le pivot central de 75 Md€ demeure prospectif. À titre d'illustration, 150 000 foyers à une part et 300 000 foyers à deux parts, chacun avec 100 000 € d'excédent par part, produisent 15 + 60 = 75 Md€ d'assiette. Une majoration alternative de 5/7,5/10 % de la cotisation de CEHR, sur la référence historique de 1,98 Md€ en 2024, produirait 0,099/0,1485/0,198 de recettes fiscales, sans cumul avec la contribution principale. Sans recette fiscale nouvelle, le solde central serait de -0,700. Les soldes des scénarios principaux sont de -0,225/-0,550/-1,000. Au centre, les 8 € par repas comprennent 2,50 € de denrées, 3,50 € de personnel chargé et 2 € d'autres charges. Les coûts de personnel de 350 M€ correspondent à environ 7 800 ETP à 45 000 € chargés. Cent millions de repas correspondent à 500 000 usagers réguliers équivalents à 200 repas annuels. Avec 600 sites cumulés et 200 jours d'activité, la moyenne atteint 833 repas par site et par jour. Une fréquentation réduite à 70 millions de repas avec 0,450 Md€ de charges courantes fixes et 0,350 Md€ variables au volume central conduit à 0,695 Md€ de fonctionnement et 0,140 de ventes, soit un solde de -0,505 à investissements et contribution fiscale inchangés. Coût net central cumulé 2027-2032 de 1,510, incluant 0,010 de préparation, un déploiement de 20 % à 100 % des dépenses et des ventes sur 2028-2032 et une contribution fiscale centrale à partir de 2029. Aucun double compte de l'avantage en nature, des denrées ou des travaux immobilisés. Aucune économie médicale future ni opération financière nouvelle comptabilisée."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "L'emploi de restauration, les travaux publics et les commandes alimentaires soutiennent l'activité domestique. Le gain agrégé dépend du financement fiscal et de l'ampleur de l'activité privée éventuellement évincée."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "La tarification sociale réduit le prix effectivement payé par les bénéficiaires, tandis que l'augmentation des commandes et les contraintes de personnel peuvent exercer une pression sur certains coûts alimentaires et salariaux."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le scénario central mobilise environ 7 800 ETP de restauration et de distribution. L'effet net dépend des recrutements disponibles et des éventuelles pertes d'emplois dans les commerces concurrencés."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La préparation collective et les menus saisonniers offrent des possibilités de mutualisation énergétique et de réduction des pertes. Les travaux, les tournées et la composition effective des repas déterminent le bilan climatique."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La tarification sociale financée en partie par les hauts revenus favorise les ménages modestes confrontés à des obstacles matériels, sous réserve d'un recours effectif et d'une implantation accessible."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "La contribution sur les hauts revenus relève de la loi et exige la justification des seuils, du calcul par foyer, du traitement des revenus exceptionnels et de la charge fiscale cumulée au regard des exigences constitutionnelles.",
+          "L'article 147 de la loi du 29 juillet 1998 permet, pour les services publics administratifs facultatifs concernés, une modulation tarifaire selon les ressources et la composition du foyer.",
+          "Une généralisation obligatoire aux collectivités nécessiterait un examen des compétences et ressources au regard de l'article 72-2 de la Constitution. Le programme retient leur participation volontaire conventionnée.",
+          "Les spécifications, lots et critères d'attribution doivent respecter les articles 42, 46 et 67 de la directive 2014/24/UE. Une préférence géographique discriminatoire est exclue.",
+          "Les seuils d'approvisionnement fixés par l'article L. 230-5-1 du code rural applicable au service doivent être intégrés au coût des denrées, notamment les exigences relatives aux produits admissibles et biologiques ainsi que la catégorie complémentaire applicable.",
+          "Une compensation versée à un opérateur économique extérieur nécessiterait une qualification juridique spécifique au regard des aides d'État et, le cas échéant, un mandat de SIEG et un contrôle de surcompensation. La variante budgétée repose sur la régie non marchande."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Définir les exigences nutritionnelles, les publics prioritaires et les indicateurs d'évaluation de l'insécurité alimentaire.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Organiser la participation volontaire des collectivités, les conventions financières, les responsabilités de régie et la continuité des services retenus.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Microsimuler l'assiette du RFR, sécuriser la contribution retenue et financer durablement le solde central de 0,550 Md€.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Identifier les contraintes de déplacement et organiser des tournées et points de retrait compatibles avec les horaires et besoins des publics prioritaires.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Permettre l'interopérabilité des données d'éligibilité et des réservations tout en maintenant un accès au service sans obligation numérique.",
+          "criticite": "moderee"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Garantir la conformité des achats publics aux règles européennes de commande publique et qualifier séparément toute compensation à un opérateur économique extérieur.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Le recrutement central d'environ 7 800 ETP crée une demande supplémentaire de personnels de cuisine, de distribution et de gestion, dans des métiers pouvant connaître des contraintes de recrutement."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les commandes prévisibles peuvent soutenir les petites unités de première transformation, les légumeries et les fournisseurs capables d'accepter des contrats réguliers."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Les nouveaux points de restauration peuvent améliorer l'offre de proximité mais également évincer des commerces ou restaurants existants dans les centres-bourgs."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "L'accès effectif à des repas nutritionnellement adaptés peut réduire certaines formes d'insécurité alimentaire. Les effets sanitaires et les économies de soins restent à évaluer."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "Les tournées et points de retrait peuvent lever des obstacles de mobilité alimentaire en s'appuyant sur les services territoriaux existants, avec comptabilisation unique des coûts de transport."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le coût courant central a été corrigé à 8 € par repas effectivement consommé. Il comprend les denrées, le personnel chargé, l'énergie, les locaux, l'hygiène, la gestion, la distribution et les pertes.",
+        "L'assiette fiscale de 75 Md€ constitue une reconstruction illustrative. Les statistiques agrégées de RFR par part ne permettent pas de calculer directement la partie positive des excédents individuels de chaque foyer.",
+        "Une majoration de la cotisation de CEHR constitue une solution législative alternative de rendement indicatif voisin. Les deux instruments fiscaux sont exclusifs et nécessitent chacun une actualisation de leur assiette.",
+        "La prestation en nature, les denrées et les dépenses de personnel sont comptées dans le fonctionnement de la régie. Les travaux immobilisés figurent séparément en investissement, sans transfert supplémentaire aux ménages.",
+        "Une baisse de fréquentation peut améliorer légèrement le solde budgétaire tout en dégradant le coût unitaire et le service rendu. Le scénario à 70 millions de repas illustre cette divergence.",
+        "La capacité moyenne de 833 repas par site et par jour au centre exige de distinguer les grandes cuisines de production des petits points de retrait et de tester la logistique avant construction.",
+        "Les résultats américains de remise ciblée ne démontrent pas la supériorité d'une régie de repas. Une évaluation comparative par vagues doit examiner le recours des publics prioritaires et l'évolution de l'insécurité alimentaire.",
+        "Le recours aux marchés allotis, à la saisonnalité et aux spécifications fonctionnelles remplace toute préférence d'origine géographique. Le suivi examine la marge des fournisseurs et l'éviction éventuelle des commerces accessibles.",
+        "Le financement central privilégie la continuité du personnel, des denrées et des équipements utiles après 2032. Une extension des infrastructures exige des résultats suffisants sur l'accès alimentaire et la fréquentation."
+      ]
+    }
+  ]
+}
