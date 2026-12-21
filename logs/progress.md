@@ -1,6 +1,6 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 0 / 18 thèmes validés**
+**Progression globale : 1 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | 02 | `02-industrie-souverainete` | Industrie et souveraineté économique | `TODO` | — | — | — |
 | 03 | `03-defense-armee` | Défense et armées | `TODO` | — | — | — |
 | 04 | `04-transports-mobilites` | Transports et mobilités | `TODO` | — | — | — |
-| 05 | `05-logement-urbanisme` | Logement et urbanisme | `TODO` | — | — | — |
+| 05 | `05-logement-urbanisme` | Logement et urbanisme | `DONE` | 4 | OK (8204 mots) | 2026-12-21 |
 | 06 | `06-travail-retraites` | Travail et retraites | `TODO` | — | — | — |
 | 07 | `07-education-recherche` | Éducation et recherche | `TODO` | — | — | — |
 | 08 | `08-sante-autonomie` | Santé et autonomie | `TODO` | — | — | — |

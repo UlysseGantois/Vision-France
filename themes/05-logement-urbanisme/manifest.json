@@ -1,0 +1,685 @@
+{
+  "theme_id": "05-logement-urbanisme",
+  "titre": "Logement et urbanisme",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "Avec 38,6 millions de logements (550 à 560 pour 1 000 habitants), la France ne souffre pas d'une pénurie globale mais d'un déséquilibre spatial aigu entre métropoles tendues et zones détendues, aggravé par le desserrement démographique (2,14 personnes/ménage), la chute de la construction neuve post-taux (274 611 mises en chantier en 2025), la fracture insiders/outsiders et le stop-and-go fiscal. La ligne de base juridique fin 2026 intègre la loi n° 2026-1072 (encadrement prorogé jusqu'en novembre 2028), le dispositif Jeanbrun (PLF 2026), la TVLH 2027, le report d'ETS2 à 2028, celui de la RVLLH à 2031 et la décision CC n° 2026-903 DC.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Parc total de logements et part des propriétaires accédants",
+        "valeur": "38,6 M logements (57,3 % propriétaires, dont 19,8 % accédants ; 7,6 % vacants = 2,9 M)",
+        "annee": "2026",
+        "source": "INSEE (Estimations annuelles du parc)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyZOOFAjGfzMOk1HD3aP9CJ0ft7UwPYRExVou0xlko6UkUyUeoIB5S5wcml0-SHGLb53LDoUmWQEVnJbV2IL_EwxELSn1vTWCIDd1xuj4GB8BI8uwV7ajF87I_ug0-kCHF"
+      },
+      {
+        "indicateur": "Aides publiques au logement et dépense nationale",
+        "valeur": "45,9 Md€ d'aides (~1,5 % PIB : 22,9 Md€ occupants, 23,0 Md€ producteurs) ; dépense totale 621 Md€ (21,2 % PIB)",
+        "annee": "2025",
+        "source": "SDES (Compte du logement 2025)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJqj-mIHd6G6lO20QLBRa7JEZZaG8t4YHtQFQQnMYrmoNVmBmoxefuQBp2UPV5KnrfLg5x9kWaCp2bwK4IOLo4qBZAI-ow7d8YoYi8KnsCEErAx0LEpItIqdvvBMgEA1d3k0KzqUFdYviQ7vc-BgHlanj8ZJ9fgb65wIAHbWDNRKUNm6l02ZdBUsM4a1lZkxUb6HZpNAqJyzD3j4="
+      },
+      {
+        "indicateur": "Construction neuve (autorisations et mises en chantier)",
+        "valeur": "379 222 autorisés (-8,8 % vs moy. 5 ans) ; 274 611 commencés (-21,3 %)",
+        "annee": "2025",
+        "source": "SDES (Sitadel3)"
+      },
+      {
+        "indicateur": "Parc locatif social (HLM) et taux de rotation",
+        "valeur": "5,40 M logements RPLS (loyer moy. 6,76 €/m²/mois ; rotation 7,12 %) ; ~2,8 M demandes",
+        "annee": "2025-2026",
+        "source": "USH (RPLS) et Cour des comptes (RPA 2026)"
+      },
+      {
+        "indicateur": "Passoires thermiques (DPE F et G)",
+        "valeur": "3,1 M résidences principales (10,0 %) ; 88 % de la baisse annuelle liée au coeff. électricité 2,3 -> 1,9",
+        "annee": "2026",
+        "source": "ONRE / SDES"
+      },
+      {
+        "indicateur": "Sans-abrisme et coût unitaire des nuitées d'hôtel BOP 177",
+        "valeur": "~350 000 sans-domicile ; BOP 177 ~3,1 Md€ ; nuitée hôtel 22,10 €/j (8 067 €/an/personne)",
+        "annee": "2025-2026",
+        "source": "Fondation pour le Logement et IGF-IGAS-IGA (2025)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNTNhL30BSFME3mFx5xQGCy98pSA5ddZ7ShJHlLawYK28K9UhJL6L9-xSmjPmcwRu07wjG_h4jWOrxrSaE2iUDkT46X3osZk7z_IzsUmBqXwhbZHpdsbH7PKd1QeYwYpEhbjPGUEkK_-tGwxrQRv2hHOLwRoqXIoxtLm4ViKTlMeKMKAeHB54ubPF10dJhXexkYpb9jrY"
+      },
+      {
+        "indicateur": "Coût de la dépense fiscale TVA 10 % travaux (art. 279-0 bis CGI)",
+        "valeur": "~2,46 à 2,47 Md€ par an",
+        "annee": "2026",
+        "source": "Sénat (Voies et Moyens tome II, PLF 2026)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExE2nKT37573yX-dh7DdfbIukEL8Xp67-Mv_AboGqxvL1ezVMxJQPW8rLMwMMSMjKDYaF-TDt2LFJMEFjeuLDnyAtSGR9bh2PENyJQFxrLdfhcCICjErfWK0Zd92a54oWzso1PSc1JXv3f2wK6"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "Mobiliser les logements vacants et interdire les meublés touristiques suffirait à résoudre la crise.",
+        "realite_empirique": "Sur 2,9 M de logements vacants (INSEE 2026), la vacance structurelle >2 ans (~1,35 M selon LOVAC/Cerema) est concentrée en zones détendues ou dégradées, et sa hausse récente intègre la rupture statistique GMBI. L'impact d'Airbnb reste localisé.",
+        "source": "INSEE (2026) et Cerema / LOVAC (2025)"
+      },
+      {
+        "idee_recue": "L'encadrement des loyers modère massivement les loyers sans coût public ou détruit mécaniquement le marché.",
+        "realite_empirique": "L'encadrement modéré français baisse les loyers de 2 % à 4 % (~5 % à Paris selon APUR), transférant 600–700 M€/an dont ~1/3 payé par l'État et la Sécurité sociale via de moindres impôts fonciers. La rupture FIDELI empêche d'établir causalement un effondrement de l'offre.",
+        "source": "Rapport Fack-Chapelle (mai 2026), APUR (2025) et Cour des comptes (octobre 2026)"
+      },
+      {
+        "idee_recue": "La pénurie de HLM vient principalement des ménages aisés occupant le parc social.",
+        "realite_empirique": "Moins de 3 % des locataires HLM sont assujettis au surloyer SLS (+20 % au-dessus des plafonds), alors que ~70 % des ménages sont éligibles aux plafonds PLS. Les libérer ne réduirait que marginalement une attente de ~2,8 M de demandes.",
+        "source": "DHUP et Cour des comptes (RPA 2026)"
+      },
+      {
+        "idee_recue": "Les normes environnementales (RE2020, ZAN) expliquent à elles seules la chute de la construction neuve.",
+        "realite_empirique": "Le surcoût RE2020 (+5 à +12 %) rigidifie l'offre mais la chute de 2022–2025 résulte d'abord du choc de taux (crédit neuf -41 % en 2023 depuis un indice Friggit record à 1,84), partagé par l'Allemagne, la Suède et le Royaume-Uni.",
+        "source": "Banque de France (2025) et SDES / Sitadel3 (2026)"
+      },
+      {
+        "idee_recue": "Les APL et défiscalisations profitent intégralement aux ménages modestes et à la construction neuve.",
+        "realite_empirique": "En offre rigide, jusqu'à 78 centimes par euro d'APL supplémentaire peuvent se capitaliser dans les loyers privés. Le Pinel (7,3 Md€ cumulés) a bénéficié à ~70 % au dernier décile et n'a produit que ~4 % de logements en zone A bis.",
+        "source": "Fack (2006, Labour Economics) et Cour des comptes (Pinel, septembre 2024)"
+      },
+      {
+        "idee_recue": "La rénovation énergétique baisse la facture proportionnellement au gain d'étiquette DPE.",
+        "realite_empirique": "Les consommations réelles augmentent de ×4 entre A/B et G contre ×6 dans le modèle 3CL : deux tiers de l'écart proviennent de la sobriété subie et de l'effet rebond (confort thermique accru). En maison isolée, la baisse réelle mesurée est de ~5 % (électricité) à ~6,6 % (gaz).",
+        "source": "CAE Focus n°107 (2024) et INSEE / ONRE (2025)"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "choc_offre_georgiste",
+      "nom": "Choc d'offre libéral-géorgiste",
+      "axe_strategique": "Marché concurrentiel, signal-prix foncier et centralisation régalienne des droits à bâtir",
+      "vision_directrice": "Lever la rareté réglementaire du sol dans les bassins d'emploi tendus en autorisant de plein droit la densification douce autour des gares et en substituant progressivement à la fiscalité pénalisant les transactions et le bâti (DMTO, part bâti TFPB) une taxe annuelle sur la valeur de la terre nue. L'élasticité de l'offre privée déclenche un filtering rapide (3 à 5 ans) réduisant les loyers sans plafonds ni niches coûteuses, tandis que le sans-abrisme bascule vers Un Chez-Soi d'Abord.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Upzoning national et grey belt autour des gares",
+          "description": "Densification douce de plein droit (R+3/R+4, divisions parcellaires, surélévations) à 800 m-1 km des gares tendues avec filet de 30 % de pleine terre et délais de recours abrégés (art. R.600-6 étendu).",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Taxe sur la valeur de la terre nue (TVF) en deux temps",
+          "description": "Phase 1 (2027-2030) : surtaxe simple sur les terrains nus constructibles au PLUi hors RP ; Phase 2 (synchronisée sur la RVLLH 2031) : bascule progressive DMTO et part bâti TFPB (~33,4 Md€) avec report fiscal garanti au décès pour les déciles 1 à 6.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Abrogation de la loi n° 2026-1072 et désindexation partielle APL",
+          "description": "Abrogation législative explicite de l'encadrement des loyers prorogé jusqu'en novembre 2028 au profit de l'IRL seul, extinction du PTZ neuf et désindexation partielle APL en zone tendue avec filet transitoire renforcé.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Transition énergétique sécurisée vers ETS2 (2028-2029)",
+          "description": "Maintien d'un ciblage anti-passoires G/F jusqu'à l'entrée effective d'EU ETS2 (2028, restitution 2029), puis recentrage de MaPrimeRénov' sur les ménages très modestes avec relais CEE P6 (8 à 9 Md€/an).",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Dotation d'infrastructure et Un Chez-Soi d'Abord",
+          "description": "Versement automatique de 15 000 € par logement net livré en zone d'upzoning pour financer écoles et réseaux, plus création de 25 000 places Un Chez-Soi d'Abord (15 000 €/an/place) remplaçant les nuitées hôtelières.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Nouvelle-Zélande",
+          "politique": "Auckland Unitary Plan (upzoning de 75 % des sols résidentiels, 2016)",
+          "resultat_observe": "+21 808 permis de construire additionnels en 5 ans et modération nette des loyers.",
+          "condition_transposition_france": "Exige des dotations automatiques d'infrastructure (écoles, eau) pour lever l'opposition des 35 000 communes.",
+          "source": "Greenaway-McGrevy & Phillips (2023), Journal of Urban Economics",
+          "url": "https://doi.org/10.1016/j.jue.2023.103555"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Réforme NPPF décembre 2024 (cibles obligatoires et Grey Belt)",
+          "resultat_observe": "+170 000 logements nets d'ici 2029-30 et +0,2 % de PIB potentiel (+0,4 % à 10 ans) sans dépense directe.",
+          "condition_transposition_france": "Adapter aux PLU/PLUi déjà réglementaires en ciblant les friches ferrées et les délais de recours.",
+          "source": "OBR (mars 2025), Economic and fiscal outlook",
+          "url": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2025/"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Contre-exemple Berlin : gel des loyers Mietendeckel (2020-2021)",
+          "resultat_observe": "Effondrement des annonces locatives, ventes définitives et report des loyers sur Potsdam avant annulation constitutionnelle.",
+          "condition_transposition_france": "Justifie le refus des gels durs rétroactifs sous le loyer d'équilibre.",
+          "source": "Hahn, Kholodilin, Waltl & Fongoni (2024), Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.4775"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Propriétaires fonciers et retraités riches en patrimoine mais pauvres en liquidités (assujettis à la TVF sans flux de trésorerie, nécessitant un report garanti au décès).",
+        "Riverains pavillonnaires proches gares perdant l'exclusivité esthétique et maires privés d'une partie de leur veto sur le PLU.",
+        "Locataires en place bénéficiant jusqu'ici de l'encadrement des loyers ou de la pleine indexation des APL en zone tendue."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.6,
+        "depenses_central": 2.38,
+        "depenses_max": 3.5,
+        "recettes_min": 3.05,
+        "recettes_central": 4.74,
+        "recettes_max": 6.82,
+        "solde_net_central": 2.36,
+        "type_depense": "mixte",
+        "horizon_effet": "long_terme_5plus",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "Écart annuel net vs tendanciel 2026 (bascule neutre TVF ~33,4 Md€ pour mémoire post-RVLLH 2031). Dépenses : dotation upzoning 1,20 (80k x 15k€) + UCSD 0,38 (25k x 15k€) + SIG/DGFiP/juges 0,35 + aide transitoire 0,45. Recettes : PTZ 0,87 + recentrage MPR post-2028 1,50 + désindexation APL 1,00 + surtaxe terrains nus PLUi 1,00 + fin perte fiscale encadrement 0,22 + hôtel BOP 177 0,15."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "fortement_positif",
+          "explication": "Gains durables de productivité, mobilité géographique du travail et baisse de la rente foncière (comparable aux +0,2 à +0,4 % de PIB chiffrés par l'OBR)."
+        },
+        "inflation": {
+          "tendance": "negatif",
+          "explication": "Détente progressive des loyers et des prix d'achat à horizon 4-8 ans par le filtering, malgré une possible répercussion transitoire à court terme."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Relance de l'activité BTP et meilleur appariement entre bassins d'emplois tendus et travailleurs mobiles."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Densité près des gares favorable au bilan transport, mais risque d'imperméabilisation et d'îlots de chaleur sans filet strict de 30 % de pleine terre."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Favorable aux jeunes actifs entrants et locataires futurs ; choc patrimonial immédiat sur les propriétaires âgés et baisse partielle des APL compensée en partie."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "constitutionnel",
+        "blocages_identifies": [
+          "Art. 13 DDHC (caractère confiscatoire et égalité devant les charges publiques) sur la taxe terre nue pour les ménages peu liquides.",
+          "Art. 72 Constitution et CC n° 2000-436 DC (libre administration des collectivités) sur le retrait partiel du permis communal.",
+          "Abrogation législative explicite requise pour mettre fin à la loi n° 2026-1072 prorogeant l'encadrement jusqu'en novembre 2028."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Refonte cadastrale synchronisée avec la RVLLH 2031 et compensation départementale des DMTO.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Limitation législative encadrée du veto communal sur le PLU dans les pôles d'upzoning.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Carte stabilisée des gares ferrées et projets de RER métropolitains éligibles à l'upzoning.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Mise en œuvre effective d'EU ETS2 en 2028-2029 et déploiement de la 6e période CEE.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "Meilleure mobilité géographique des actifs vers les métropoles créatrices d'emplois."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Risque d'imperméabilisation des jardins privés et de vide climatique transitoire 2027-2029 sans garde-fou."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Baisse des hospitalisations psychiatriques grâce aux 25 000 places Un Chez-Soi d'Abord."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Transformation architecturale des quartiers pavillonnaires et accentuation de la polarisation métropolitaine."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Risque confiscatoire art. 13 DDHC et fronde des retraités : report fiscal garanti de droit (hypothèque publique sans intérêt jusqu'à vente/succession) pour les déciles 1 à 6.",
+        "Impossibilité DGFiP à 5 ans (RVLLH reportée à 2031) : bascule scindée en Phase 1 (surtaxe simple terrains nus PLUi) et Phase 2 calée sur RVLLH 2031, avec budget SIG porté à 0,35 Md€.",
+        "Vide climatique 2027-2029 dû au report ETS2 à 2028 : maintien du ciblage anti-passoires G/F jusqu'à l'entrée effective d'ETS2 et obligation de 30 % de pleine terre contre les îlots de chaleur.",
+        "Sous-estimation UCSD et choc social APL : coût unitaire relevé à 15 000 €/an/place et filet transitoire locataires précaires porté à 0,45 Md€/an ; abrogation explicite de la loi n° 2026-1072 prévue."
+      ]
+    },
+    {
+      "id": "service_public_foncier",
+      "nom": "Service public foncier et coopératif unifié",
+      "axe_strategique": "Démarchandisation durable du sol neuf et gouvernance métropolitaine unifiée",
+      "vision_directrice": "Soustraire durablement une masse critique de foncier neuf et de logements à la spéculation privée grâce à des Offices Fonciers Publics Métropolitains cédant le sol en baux emphytéotiques (Baurecht) à des bailleurs HLM et coopératives à loyer coûtant. Ce recentrage exclusif sur la production neuve dé-marchandisée vise à discipliner le marché local par la concurrence non lucrative (modèles viennois et zurichois) tout en supprimant le stop-and-go financier des bailleurs.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Offices Fonciers Publics Métropolitains (Wohnfonds français)",
+          "description": "Fusion progressive en deux phases des EPF, OFS et aménageurs en métropole tendue avec test préalable SEC 2010 Eurostat/INSEE ; terrains conservés en baux emphytéotiques de 60 à 99 ans.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Zonage 50 % abordable indemnisé et SRU renforcée",
+          "description": "Obligation de 50 % de logements abordables sur opérations >5 000 m² adossée à une acquisition foncière préalable (conforme art. 17 DDHC), transfert du permis en carence SRU et zéro condition d'ancienneté de résidence.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Suppression de la RLS contre pacte quinquennal +45 000 log./an",
+          "description": "Fin de la ponction RLS (0,90 Md€/an) échangée contre un contrat État-USH indexé sur les capacités régionales BTP/RGE et imposant une provision d'amortissement obligatoire de 1,5 %/an.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Cloisonnement juridique SIEG / non-SIEG et grille modérée",
+          "description": "Séparation stricte conforme à E 2/2005 : aides d'État réservées aux plafonds PLUS/PLAI ; segment intermédiaire et coopératif (Kostenmiete) autofinancé en filiale dédiée avec prêt CDC à 0 % sur parts sociales des déciles 1-3.",
+          "instrument": "diplomatie_ue"
+        },
+        {
+          "nom": "Service public Logement d'abord et plus-values de zonage",
+          "description": "Déploiement de 30 000 places Un Chez-Soi d'Abord / pensions de famille sur contingents publics et taxation ciblée des plus-values de changement de zonage agricole vers urbain.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Autriche",
+          "politique": "Wohnfonds Wien (baux Baurecht) et zonage Geförderter Wohnbau 2/3 (2018)",
+          "resultat_observe": "40-43 % du parc social/subventionné, loyers 25-30 % sous le marché et mixité élevée (80 % éligibles).",
+          "condition_transposition_france": "L'absence de Land-ville unifié, la règle viennoise de 2 ans de résidence et le plafond foncier sans indemnisation ne sont pas transposables tels quels.",
+          "source": "OCDE (2021), Brick by Brick",
+          "url": "https://doi.org/10.1787/b453b043-en"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Suppression de la verhuurderheffing (2023) contre accords Aedes ; contre-point Wet betaalbare huur (2024)",
+          "resultat_observe": "Marge d'investissement libérée pour les corporations sociales, mais exode massif des bailleurs privés sur l'intermédiaire en 2024-2025.",
+          "condition_transposition_france": "Impose de limiter toute grille de loyers au seul parc modéré et de respecter le cantonnement SIEG (E 2/2005).",
+          "source": "Aedes, Nationale Prestatieafspraken",
+          "url": "https://aedes.nl/nationale-prestatieafspraken"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Coopératives zurichoises à loyer coûtant (Kostenmiete) sur baux de superficie",
+          "resultat_observe": "Loyers 20 à 40 % inférieurs au marché durablement avec forte qualité architecturale.",
+          "condition_transposition_france": "Nécessite des prêts à 0 % sur les parts sociales initiales pour éviter d'exclure les ménages précaires.",
+          "source": "BWO (Suisse) et OCDE Economic Surveys"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Promoteurs privés et vendeurs fonciers privés subissant la compression de la rente et des marges en zone tendue.",
+        "Contribuables et trajectoire budgétaire publique supportant 6,06 Md€/an de déficit direct plus le risque de consolidation de la dette foncière CDC.",
+        "Communes carencées SRU perdant le contrôle du permis et ménages redevables de l'IFI majoré."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 6.25,
+        "depenses_central": 8.49,
+        "depenses_max": 11.75,
+        "recettes_min": 1.57,
+        "recettes_central": 2.43,
+        "recettes_max": 3.65,
+        "solde_net_central": -6.06,
+        "type_depense": "investissement_productif",
+        "horizon_effet": "long_terme_5plus",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "Déficit d'investissement patrimonial (hors consolidation potentielle SEC 2010 de 10-14 Md€/an de dette foncière CDC). Dépenses : Offices fonciers 3,50 + pierre (+45k x 48k€ pondéré A bis) 2,16 + fin RLS 0,90 + maintenance/rénov. 1,30 + UCSD 0,45 (30k x 15k€) + contrôle/ANCOLS 0,18. Recettes : PTZ vers BRS 0,65 + IFI/plus-values zonage 1,30 + redevances Baurecht 0,30 + hôtel BOP 177 0,18."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Commande publique contracyclique soutenant le BTP et la filière hors-site, tempérée par le coût de financement de la dette publique."
+        },
+        "inflation": {
+          "tendance": "negatif",
+          "explication": "Modération structurelle des loyers dans les métropoles à long terme, sous réserve d'éviter un choc d'inflation des devis RGE/BTP."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Soutien durable aux emplois du bâtiment et des métiers d'entretien patrimonial, contraint par le goulot RGE."
+        },
+        "emissions_ges": {
+          "tendance": "positif",
+          "explication": "Industrialisation de la rénovation énergétique sur grands parcs HLM et densité des opérations ZAC."
+        },
+        "inegalites": {
+          "tendance": "fortement_positif",
+          "explication": "Accès pérenne au logement abordable pour les ménages populaires et moyens et recul massif du sans-abrisme."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Art. 106 §2 TFUE et décision Commission E 2/2005 / Stichting Woonlinie : interdiction d'aider publiquement un logement social universel hors plafonds SIEG stricts.",
+          "Risque de requalification APU / dette Maastricht (SEC 2010 Eurostat) des prêts CDC portés par les Offices Fonciers.",
+          "Art. 2, 4 et 17 DDHC (CC n° 2000-436 DC) sur le zonage de mixité sans indemnisation foncière préalable et interdiction de toute clause de résidence locale (égalité / libre circulation UE)."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Soutien budgétaire de 6,06 Md€/an et intégration comptable transparente SEC 2010 dans la trajectoire européenne.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Création législative des Offices Fonciers Métropolitains et transfert encadré du permis en carence SRU.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Sécurisation juridique du cloisonnement SIEG/non-SIEG auprès de la Commission européenne.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Programmation conjointe des ZAC publiques et des lignes de transport lourd façon By & Havn.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Alourdissement immédiat du déficit public et risque d'accroissement fort de la dette Maastricht si les Offices sont classés APU."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Carnet de commandes pluriannuel stable pour la construction hors-site et bas-carbone française."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "tension",
+          "description": "Arbitrage d'attribution tendu en parc public massif en l'absence légale de critère d'ancienneté de résidence ou d'origine (CJUE C-417/23)."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "Rénovation thermique industrialisée facilitée par la détention publique concentrée."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Angle mort Maastricht / SEC 2010 : test préalable Eurostat/INSEE obligatoire et affichage transparent de la dette foncière CDC potentiellement consolidée (10-14 Md€/an).",
+        "Contentieux aides d'État SIEG (E 2/2005 / Stichting Woonlinie) : cloisonnement juridique strict réservant les aides directes aux plafonds PLUS/PLAI et isolant le segment intermédiaire/coopératif en filiale autofinancée.",
+        "Sous-estimation des coûts A bis et de maintenance : subvention unitaire relevée de 35k€ à 48k€/log., provision obligatoire de 1,5 %/an (1,30 Md€) et refus de toute exigence de 2 ans de résidence.",
+        "Goulot BTP/RGE (~58-62k entreprises) et fusion paralysante : lancements lissés à +45k log./an, fusion en 2 phases et prêt CDC à 0 % sur les parts sociales coopératives des déciles 1-3."
+      ]
+    },
+    {
+      "id": "subsidiarite_incitative",
+      "nom": "Subsidiarité incitative et stabilité réglementaire",
+      "axe_strategique": "Incitation contractuelle aux communes et stabilité pluriannuelle du bailleur privé",
+      "vision_directrice": "Réconcilier les acteurs sans étatiser le sol ni déposséder les maires en rémunérant de façon strictement incrémentale les coûts marginaux d'accueil des communes bâtisseuses, en pérennisant et recentrant le statut du bailleur privé (dispositif Jeanbrun déjà voté au PLF 2026) et en pilotant la rénovation énergétique sur la performance réelle mesurée via un fonds pluriannuel préservé du stop-and-go.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Dotation Maires Bâtisseurs strictement incrémentale",
+          "description": "Bonus de 10 000 à 18 000 € par logement additionnel déclenché uniquement au-delà de la moyenne 2019-2024 de la commune (zéro effet d'aubaine), complété par un Fonds friches dédié hors Fonds vert.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Pérennisation et recentrage du dispositif Jeanbrun",
+          "description": "Prolongation post-2028 et recentrage géographique sur les zones tendues de l'amortissement bailleur privé déjà instauré au PLF 2026 (location nue ≥9 ans), avec sortie anticipée encadrée de la loi n° 2026-1072 si PLH dépassé.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Fonds pluriannuel MaPrimeRénov' piloté au résultat réel",
+          "description": "Fonds dédié à 4,0 Md€/an (+0,40 Md€ vs PLF 2026) avec reste à charge plancher de 10-20 % anti-Superbonus et échantillon pilote Linky/Gazpar corrigé du climat avant révision des interdictions DPE (alignée sur ETS2 2028-2029).",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Rationalisation TVA conforme à la directive (UE) 2022/542",
+          "description": "Abandon du taux à 15 % (illégal UE) : bascule vers le taux normal 20 % des seuls travaux non énergétiques (assiette art. 279-0 bis CGI ~2,47 Md€), maintien du 5,5 % thermique et chèque ciblé Anah copropriétés/handicap.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Automatisation SLS et intermédiation locative privée",
+          "description": "API DGFiP/bailleurs sociaux pour fiabiliser le recouvrement du SLS, élargissement de la garantie Visale et création de 15 000 places Un Chez-Soi d'Abord (15 000 €/an/place).",
+          "instrument": "organisation_etat"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Italie",
+          "politique": "Contre-exemple Superbonus 110 % (2020-2025)",
+          "resultat_observe": "Dérapage de 131,5 à ~219 Md€ (~10 % PIB), déficit 2023 à 7,4 % et forte inflation des devis.",
+          "condition_transposition_france": "Fonde le plafond annuel strict du fonds MaPrimeRénov' et le reste à charge obligatoire de 10-20 %.",
+          "source": "MEF Italie et Fitch Ratings (2024)"
+        },
+        {
+          "pays": "France",
+          "politique": "Évaluation du dispositif Pinel (2014-2024) et du pilotage DPE",
+          "resultat_observe": "7,3 Md€ cumulés (70 % dernier décile, 4 % A bis) pour le Pinel ; consommation réelle ×4 vs ×6 théorique entre A/B et G.",
+          "condition_transposition_france": "Motive le recentrage géographique de Jeanbrun et l'expérimentation Linky/Gazpar avant réforme du DPE.",
+          "source": "Cour des comptes (2024) et CAE Focus n°107 (2024)",
+          "url": "https://cae-eco.fr/efficacite-et-effets-distributifs-des-politiques-de-renovation-energetique"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Ménages réalisant des travaux d'embellissement/confort non thermiques (hausse de TVA de 10 % à 20 %) et artisans du second œuvre exposés au travail dissimulé.",
+        "Propriétaires de meublés touristiques de courte durée (durcissement fiscal aligné sur la loi Le Meur).",
+        "Communes aisées refusant de dépasser leur moyenne constructive même contre une dotation incrémentale de 10 000-18 000 €."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.65,
+        "depenses_central": 2.63,
+        "depenses_max": 4.0,
+        "recettes_min": 1.21,
+        "recettes_central": 1.92,
+        "recettes_max": 2.79,
+        "solde_net_central": -0.71,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "moyen_extrapolation",
+        "hypothese_chiffrage": "Écart annuel net vs tendanciel 2026 (Jeanbrun ~1,2 Md€ déjà inclus dans la base PLF 2026). Dépenses : prime incrémentale 1,00 (80k x 12,5k€) + écart net prolongation/recentrage Jeanbrun 0,40 + MPR 0,40 + Fonds friches 0,40 + UCSD/chèque copros 0,43. Recettes : TVA 10->20 % hors thermique nette fraude 0,85 + LMNP Le Meur 0,45 + API SLS 0,28 + baisse aubaine Jeanbrun 0,25 + hôtel BOP 177 0,09."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Visibilité pluriannuelle relançant graduellement l'investissement locatif privé et l'activité des PME du bâtiment."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Reste à charge 10-20 % limitant l'inflation des devis rénovation, mais hausse ponctuelle des prix TTC des travaux non thermiques."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Lissage d'activité pour la filière artisanale, tempéré par un risque de déplacement partiel vers le travail dissimulé sur l'entretien."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Rénovation plus réaliste mais risque de ralentissement si le pilote Linky/Gazpar conduit à assouplir trop tôt la norme DPE avant ETS2."
+        },
+        "inegalites": {
+          "tendance": "neutre",
+          "explication": "Chèque ciblé copropriétés/handicap et maintien de l'encadrement protègent les modestes, mais la rente foncière demeure peu attaquée."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Directive TVA (UE) 2022/542 art. 98(1) : interdiction d'un troisième taux réduit à 15 % (seuls 5,5 % et 10 % existent en France).",
+          "Principe d'annualité budgétaire limitant la force contraignante d'une programmation pluriannuelle sans fonds dédié.",
+          "Articulation législative avec la loi n° 2026-1072 (sortie anticipée d'encadrement soumise à critères PLH)."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Vote d'un fonds pluriannuel MaPrimeRénov' et arbitrage TVA 20 % hors thermique conforme au droit UE.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Gouvernance contractuelle stable des PLUi/PLH et transparence statistique des permis 2019-2024.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "15-culture-tourisme-amenagement",
+          "condition_requise": "Application territoriale harmonisée de la loi Le Meur sur les meublés touristiques.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Risque d'essor du travail non déclaré dans le second œuvre (secteur concentrant déjà 55-62 % des redressements URSSAF) suite à la TVA à 20 %."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Fin du stop-and-go pour les fabricants français d'isolants, fenêtres et pompes à chaleur."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Décalage éventuel de gains CO₂ si la transition DPE vers consommation réelle s'accompagne du report ETS2 à 2028."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Illégalité UE du taux à 15 % (directive TVA 2022/542) et erreur d'assiette : abandon du 15 %, bascule ciblée vers le taux normal 20 % (hors 5,5 % thermique) et recette ramenée de 1,80 à 0,85 Md€ après fuite au noir/5,5 %.",
+        "Double compte du dispositif Jeanbrun (déjà voté au PLF 2026) : recalage strict en écart marginal post-2028/recentrage tendu (0,40 Md€ au lieu de 1,30 Md€).",
+        "Effet d'aubaine de la prime maires de 8 000 € : déclenchement exclusivement incrémental au-delà de la moyenne 2019-2024 et modulation à 10 000-18 000 € selon le coût d'infrastructure.",
+        "Non-crédibilité de la sanctuarisation verbale et tension interne avec D : création d'un fonds pluriannuel fléché avec pilote Linky/Gazpar et suppression du durcissement TVLH redondant."
+      ]
+    },
+    {
+      "id": "sobriete_reallocation",
+      "nom": "Sobriété foncière et réallocation du stock existant",
+      "axe_strategique": "Régulation de la sous-utilisation du déjà-bâti sous contrainte ZAN 2050 stricte",
+      "vision_directrice": "Considérant le stock français élevé (550-560 logements/1 000 habitants) et la contrainte climatique du ZAN 2050, cette variante renonce à l'expansion périphérique et à la création d'un nouveau parc HLM massif pour réallouer le bâti existant : fiscalité ciblée sur la sous-utilisation, allègement des DMTO sur la résidence principale, reconversion sélective des bureaux à trame fine et sauvetage prioritaire des copropriétés très dégradées.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Sanctuarisation ZAN par loi dédiée et bureaux trame fine",
+          "description": "Vote d'une loi autonome ZAN (évitant la censure cavalier CC n° 2026-903 DC) avec quota neuf dense pour les bassins industriels dynamiques, et fonds bureaux->logements ciblé trame fine (≤12-14 m) subventionné à 45 000-60 000 €/log.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Fiscalité sous-utilisation et plus-values résidences secondaires",
+          "description": "Majoration THRS plafonnée en zone tendue, TVLH 2027 (art. 1406 bis CGI) soumise à un diagnostic d'habitabilité conforme à CC n° 2012-662 DC, et réduction des abattements sur plus-values de résidences secondaires comme recette pérenne.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Allègement DMTO RP (-20 %) et prime mobilité seniors",
+          "description": "Réduction de 20 % des DMTO départementaux sur la résidence principale (compensée par la recette pérenne plus-values), bourse d'échange et prime de 3 500 € vers un logement adapté de plain-pied.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "SLS à +10 % lissé respectant l'art. L.442-3-1 CCH",
+          "description": "Abaissement progressif du seuil SLS à +10 % (lissé anti-trappe à inactivité) avec maintien absolu de l'exemption des >65 ans, handicapés, perte d'autonomie et QPV ; surloyer sous-occupation réservé aux seuls <65 ans.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Plan urgence 25 000 copropriétés et Logement d'abord diffus",
+          "description": "Concentration de 1,20 Md€/an sur les 25 000 copropriétés les plus dégradées (ORCOD-IN) au lieu de diluer sur 110 000, et 25 000 places Logement d'abord/IML via baux à réhabilitation sur stock vacant.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Contre-exemple Parallelsamfund (quotas et critère origine non occidentale >50 %)",
+          "resultat_observe": "Déplacement de la pauvreté, réduction du parc abordable et arrêt CJUE Grande Chambre C-417/23 du 18 déc. 2025 qualifiant le risque de discrimination directe/indirecte.",
+          "condition_transposition_france": "Tout critère ethnique ou d'origine est absolument proscrit (art. 1er Constitution et directive 2000/43/CE).",
+          "source": "CJUE Grande Chambre (18 déc. 2025), aff. C-417/23 Slagelse / Mjølnerparken",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETmt_-IVOte_TtyyqYfBU1Pf9ENS2zM5w-iiY5sPJ7W89F6TNqFEvQcrRxMRKdVB6S6muxImgRSaeqJ6xXaqmYBssBxy9pqzvMmw_PqwKdTorLb4UW-cz20fC4uozh--7bQSr-zSfyHg3mpVimFz_SqzS6hAQL4_EbQ=="
+        },
+        {
+          "pays": "Suède",
+          "politique": "Contre-exemple Stockholm (Bruksvärdesprincipen sans offre neuve suffisante)",
+          "resultat_observe": "Files d'attente de 8 à 9 ans (15-20+ ans au centre), >800 000 inscrits et marché noir freinant la mobilité.",
+          "condition_transposition_france": "Illustre le risque de rationnement aigu si le frein au neuf métropolitain n'est pas compensé par la fluidité du stock.",
+          "source": "OCDE (2025), Economic Surveys: Sweden",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-sweden-2025_75e94b2f-en.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Propriétaires de résidences secondaires tendues et investisseurs de meublés touristiques subissant hausse THRS et baisse des abattements plus-values.",
+        "Ménages aspirant à la maison individuelle périurbaine neuve et filière de construction neuve (volume réduit).",
+        "Locataires HLM de moins de 65 ans dépassant +10 % des plafonds ou en sous-occupation avérée."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 3.8,
+        "depenses_central": 5.33,
+        "depenses_max": 7.15,
+        "recettes_min": 2.77,
+        "recettes_central": 4.26,
+        "recettes_max": 6.22,
+        "solde_net_central": -1.07,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "Écart annuel net vs tendanciel 2026. Dépenses : bureaux trame fine 1,00 (20k x 50k€) + 25k copros prioritaires 1,20 + prime seniors 0,28 + Logement d'abord/IML 0,45 + compensation DMTO RP -20 % 2,40. Recettes : THRS/meublés 1,15 + abattements PV rés. sec. (pérenne) 0,85 + TVLH 2027 conforme CC 2012-662 0,40 + PTZ/ENAF 1,25 + SLS +10 % <65 ans 0,45 + hôtel BOP 177 0,16."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "negatif",
+          "explication": "Contraction probable de la construction neuve et frein potentiel à l'expansion résidentielle des métropoles très dynamiques."
+        },
+        "inflation": {
+          "tendance": "positif",
+          "explication": "Rareté accrue du neuf métropolitain susceptible d'alimenter la hausse des prix de l'ancien détenu par les insiders."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Transfert d'emplois du neuf vers la réhabilitation lourde, mais risque de trappe à inactivité lié au SLS +10 % et moindre BTP neuf."
+        },
+        "emissions_ges": {
+          "tendance": "fortement_positif",
+          "explication": "Empreinte carbone construction minimale grâce à la priorité absolue au déjà-bâti et à la préservation des sols."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Favorable aux occupants de copros sauvées et mobiles DMTO, mais risque d'inflation patrimoniale pénalisant les jeunes entrants métropolitains."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "constitutionnel",
+        "blocages_identifies": [
+          "CC n° 2012-662 DC : interdiction de taxer un logement vacant nécessitant des travaux importants ou faisant l'objet de diligences de mise en location.",
+          "Art. L.442-3-1 CCH : protection légale des locataires HLM >65 ans, handicapés, en perte d'autonomie ou en QPV contre la perte du droit au maintien.",
+          "CC n° 2026-903 DC (cavaliers législatifs ZAN) et art. 72-2 / art. 13 DDHC sur le plafonnement des surtaxes THRS."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "15-culture-tourisme-amenagement",
+          "condition_requise": "Stratégie d'attractivité des villes moyennes et gestion coordonnée des résidences secondaires littorales.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Réforme pérenne des abattements sur plus-values de résidences secondaires et fiabilisation GMBI.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Loi autonome ZAN et délégation opérationnelle aux EPCI des outils de préemption/copropriétés.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "Empreinte carbone minimale et préservation maximale des sols perméables et puits de carbone."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Contraction du BTP neuf et besoin d'un quota dérogatoire de neuf dense pour loger les salariés des usines réindustrialisées."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Baisse potentielle d'activité touristique domestique et de taxes de séjour dans les stations littorales très exposées."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "tension",
+          "description": "Capacité limitée du seul stock existant en déprise rurale à absorber une croissance démographique métropolitaine."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Paradoxe d'érosion fiscale (surtaxes THRS/TVLH s'épuisant face à des DMTO -20 % pérennes) : adossement à la réduction pérenne des abattements sur plus-values de résidences secondaires.",
+        "Violation art. L.442-3-1 CCH (>65 ans) et réserves CC n° 2012-662 DC : zéro résiliation/surloyer sous-occupation pour >65 ans et diagnostic d'habitabilité obligatoire avant TVLH.",
+        "Sous-estimation du coût bureaux (1 200-2 000 € HT/m²) et dilution copros : subvention relevée à 45-60k€/log. sur trame fine ≤12-14 m et plan concentré sur 25 000 copros prioritaires.",
+        "Inadéquation spatiale (vacants ruraux vs emplois métropolitains) et censure ZAN CC n° 2026-903 DC : loi autonome ZAN intégrant un quota dérogatoire de neuf dense pour les bassins industriels."
+      ]
+    }
+  ]
+}
