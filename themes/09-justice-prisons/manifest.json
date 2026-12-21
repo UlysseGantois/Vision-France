@@ -1,0 +1,927 @@
+{
+  "theme_id": "09-justice-prisons",
+  "titre": "Justice et prisons",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La justice française cumule trois contraintes structurelles : une accumulation des affaires civiles et administratives, une capacité opérationnelle limitée par les complémentarités entre métiers judiciaires et une saturation majeure des établissements pénitentiaires. En novembre 2026, 91 511 détenus occupent 63 434 places opérationnelles, avec une densité de 179,5 % dans les maisons d'arrêt. Les délais de jugement, de notification et de commencement effectif des sanctions constituent des problèmes distincts. Les alternatives à l'incarcération exigent des capacités de probation, de tutorat et d'hébergement réellement disponibles. Les connaissances causales permettent de contester une supériorité générale de la prison sur le milieu ouvert en matière de prévention de la récidive, mais les effets français des réformes envisagées restent incertains. L'arbitrage normatif oppose quatre priorités exclusives : la capacité d'exécution pénale, la substitution aux courtes incarcérations, le traitement des stocks contentieux anciens et la continuité éducative ou professionnelle. Les chiffrages prospectifs sont différentiels par rapport à la programmation existante, consolidés pour les administrations publiques et exprimés en milliards d'euros constants 2026 pour l'exercice 2032, avant intérêts.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Crédits de paiement initiaux de la mission Justice, pensions comprises",
+        "valeur": "12,7 Md€ courants",
+        "annee": "2025",
+        "source": "Cour des comptes, note d'exécution budgétaire de la mission Justice, 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Justice.pdf#page=12"
+      },
+      {
+        "indicateur": "Crédits de paiement initiaux du Conseil d'État et des autres juridictions administratives",
+        "valeur": "599 M€ courants",
+        "annee": "2025",
+        "source": "Direction du Budget, rapport annuel de performances",
+        "url": "https://www.budget.gouv.fr/documentation/file-download/32470#page=32"
+      },
+      {
+        "indicateur": "Écart entre plafond et consommation d'emplois de la mission Justice",
+        "valeur": "2 543 ETPT",
+        "annee": "2025",
+        "source": "Cour des comptes, note d'exécution budgétaire, 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Justice.pdf#page=24"
+      },
+      {
+        "indicateur": "Juges professionnels pour 100 000 habitants",
+        "valeur": "11,8",
+        "annee": "2025",
+        "source": "Conseil de l'Europe, CEPEJ, profil France",
+        "url": "https://www.coe.int/fr/web/cepej-report/france"
+      },
+      {
+        "indicateur": "Procureurs pour 100 000 habitants",
+        "valeur": "3,4",
+        "annee": "2025",
+        "source": "Conseil de l'Europe, CEPEJ, profil France",
+        "url": "https://www.coe.int/en/web/cepej-report/france"
+      },
+      {
+        "indicateur": "Affaires civiles nouvelles et terminées devant les tribunaux judiciaires, périmètre de la fiche statistique",
+        "valeur": "1 435 889 nouvelles et 1 380 333 terminées, soit un écart brut de 55 556 affaires",
+        "annee": "2024",
+        "source": "Ministère de la Justice, Références statistiques Justice 2025, chapitre 4",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20chapitre%204.pdf#page=2"
+      },
+      {
+        "indicateur": "Stock d'affaires civiles devant les tribunaux judiciaires",
+        "valeur": "Environ 1 076 500 affaires",
+        "annee": "Fin 2024",
+        "source": "Ministère de la Justice, Références statistiques Justice 2025",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20ouvrage%20complet.pdf#page=19"
+      },
+      {
+        "indicateur": "Durée moyenne des affaires civiles terminées devant les tribunaux judiciaires",
+        "valeur": "7,9 mois",
+        "annee": "2024",
+        "source": "Ministère de la Justice, Références statistiques Justice 2025",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20ouvrage%20complet.pdf#page=19"
+      },
+      {
+        "indicateur": "Durée moyenne en appel civil",
+        "valeur": "13,5 mois",
+        "annee": "2025",
+        "source": "Ministère de la Justice, Références statistiques Justice 2026, fiche 4.7",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-06/RSJ2026%204_7.pdf"
+      },
+      {
+        "indicateur": "Affaires enregistrées et jugées devant les tribunaux administratifs",
+        "valeur": "334 706 enregistrées et 283 136 jugées, soit un écart de 51 570 affaires",
+        "annee": "2025",
+        "source": "Conseil d'État, chiffres clés de la justice administrative pour 2025",
+        "url": "https://conseil-etat.fr/publications-colloques/rapports-d-activite/les-chiffres-cles-de-la-justice-administrative-pour-l-annee-2025"
+      },
+      {
+        "indicateur": "Durée moyenne devant les tribunaux administratifs",
+        "valeur": "9 mois et 19 jours",
+        "annee": "2025",
+        "source": "Conseil d'État, chiffres clés de la justice administrative pour 2025",
+        "url": "https://conseil-etat.fr/publications-colloques/rapports-d-activite/les-chiffres-cles-de-la-justice-administrative-pour-l-annee-2025"
+      },
+      {
+        "indicateur": "Mise à exécution des peines correctionnelles fermes des majeurs, cohortes de la fiche",
+        "valeur": "57 % immédiatement et 79 % dans l'année",
+        "annee": "2024",
+        "source": "Ministère de la Justice, Références statistiques Justice 2025, fiche 12.1",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20ouvrage%20complet.pdf#page=65"
+      },
+      {
+        "indicateur": "Mise à exécution immédiate des peines fermes de six mois ou moins",
+        "valeur": "45 %",
+        "annee": "2024",
+        "source": "Ministère de la Justice, Références statistiques Justice 2025, fiche 12.1",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20ouvrage%20complet.pdf#page=65"
+      },
+      {
+        "indicateur": "Détenus hébergés et places pénitentiaires opérationnelles",
+        "valeur": "91 511 détenus pour 63 434 places",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération au 1er novembre 2026",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf#page=1"
+      },
+      {
+        "indicateur": "Densité carcérale nationale et densité dans les maisons d'arrêt et quartiers assimilés",
+        "valeur": "144,3 % et 179,5 %",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf#page=1"
+      },
+      {
+        "indicateur": "Détenus en surnombre dans les structures surchargées et places libres ailleurs",
+        "valeur": "29 656 détenus en surnombre et 1 579 places libres",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf#page=1"
+      },
+      {
+        "indicateur": "Matelas au sol en détention",
+        "valeur": "9 297",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf#page=1"
+      },
+      {
+        "indicateur": "Prévenus parmi les personnes détenues",
+        "valeur": "24 853",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+      },
+      {
+        "indicateur": "Personnes écrouées en détention à domicile sous surveillance électronique",
+        "valeur": "16 778",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+      },
+      {
+        "indicateur": "Nouvelle infraction à un an selon le protocole de suivi au casier des sortants de prison",
+        "valeur": "34,2 %",
+        "annee": "Cohorte des sortants de 2021",
+        "source": "Ministère de la Justice, Infos rapides Justice nº 37, 2026",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-04/Infos_Rapides_Justice_n37.pdf"
+      },
+      {
+        "indicateur": "Bénéficiaires et dépense effective de l'aide juridictionnelle",
+        "valeur": "Environ 718 200 bénéficiaires et 704 M€ courants",
+        "annee": "2025",
+        "source": "Ministère de la Justice, Références statistiques Justice 2026, fiche 2.2",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-06/RSJ2026%202_2.pdf"
+      },
+      {
+        "indicateur": "Mineurs détenus",
+        "valeur": "811",
+        "annee": "2026-11-01",
+        "source": "Ministère de la Justice, mesure mensuelle de l'incarcération",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "La justice est lente parce que ses moyens diminuent.",
+        "realite_empirique": "Les crédits initiaux de la mission augmentent nominalement de 12,2 à 12,7 Md€ entre 2024 et 2025, tandis que des postes autorisés restent vacants. L'évolution des charges, les recrutements effectivement réalisés et les complémentarités entre métiers déterminent la capacité supplémentaire.",
+        "source": "Cour des comptes, note d'exécution budgétaire 2026 — https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Justice.pdf"
+      },
+      {
+        "idee_recue": "La densité carcérale mesure directement la sévérité des juges.",
+        "realite_empirique": "La densité dépend également des durées de séjour, de la détention provisoire, des sorties et des places effectivement disponibles. La France compte notamment 24 853 prévenus détenus en novembre 2026.",
+        "source": "Ministère de la Justice, mesure mensuelle de novembre 2026 — https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+      },
+      {
+        "idee_recue": "La majorité des peines fermes ne sont jamais exécutées.",
+        "realite_empirique": "Sur le périmètre correctionnel adulte suivi, 79 % des peines sont mises à exécution dans l'année et 90 % à cinq ans pour les peines exécutoires en 2019. Les cohortes et modalités d'exécution doivent être distinguées.",
+        "source": "Ministère de la Justice, Références statistiques Justice 2025 — https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20ouvrage%20complet.pdf#page=65"
+      },
+      {
+        "idee_recue": "Une peine de prison plus longue prévient toujours davantage la récidive.",
+        "realite_empirique": "Une méta-analyse de 116 études situe l'effet moyen des sanctions carcérales sur la récidive près de zéro ou légèrement défavorable. Les études ne permettent pas d'identifier uniformément l'effet marginal de chaque mois supplémentaire de détention. La neutralisation immédiate et la récidive après libération demandent des évaluations distinctes.",
+        "source": "Petrich et al., 2021 — https://www.journals.uchicago.edu/doi/abs/10.1086/715100"
+      },
+      {
+        "idee_recue": "Chaque bracelet électronique supplémentaire économise une place de prison.",
+        "realite_empirique": "La substitution dépend de la peine qui aurait été exécutée autrement. Une mesure peut remplacer une sanction moins restrictive et accroître le nombre de personnes contrôlées. Même une journée de détention évitée ne produit une économie budgétaire que si une dépense marginale disparaît effectivement.",
+        "source": "Cour des comptes, évaluation du TIG et de la DDSE, 2025 — https://ccomptes.fr/fr/publications/evaluation-de-deux-peines-alternatives-lincarceration"
+      },
+      {
+        "idee_recue": "La justice des mineurs laisse systématiquement les faits graves sans réponse.",
+        "realite_empirique": "La justice spécialisée recourt effectivement aux mesures coercitives et à la détention. Le ministère recense 811 mineurs détenus en novembre 2026. La gravité de la réponse, sa rapidité et ses effets éducatifs constituent trois dimensions distinctes.",
+        "source": "Ministère de la Justice, mesure mensuelle de novembre 2026 — https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+      },
+      {
+        "idee_recue": "Le ministre de la Justice peut ordonner au parquet d'abandonner une affaire particulière.",
+        "realite_empirique": "L'article 30 du Code de procédure pénale interdit les instructions individuelles depuis 2013. Le ministre conserve la faculté d'adresser des instructions générales de politique pénale. L'avis du CSM sur les nominations au parquet demeure consultatif.",
+        "source": "Code de procédure pénale, article 30 — https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000027753870/2023-06-23 ; Constitution, article 65 — https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241083/2026-05-22"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "execution-penale",
+      "nom": "Exécuter les décisions pénales et garantir des places utilisables",
+      "axe_strategique": "Programmation nationale des capacités judiciaires et pénitentiaires",
+      "vision_directrice": "Donner la priorité à l'exécution effective et rapide des décisions pénales, dans la modalité déterminée par le juge. Financer des équipes complètes, renforcer les notifications différées, réduire l'attente des prévenus avant jugement et ouvrir des places pénitentiaires réellement dotées en personnel. La variante privilégie la protection immédiate, la lisibilité des sanctions et la dignité matérielle, au prix d'une mobilisation importante des ressources publiques et d'une priorité moindre accordée aux stocks civils.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Équipes d'audience et dossiers en détention provisoire",
+          "description": "Constituer 100 à 200 équipes comprenant un magistrat, deux agents de greffe et un agent d'appui. Au scénario central, affecter 40 des 150 équipes aux affaires concernant des prévenus détenus. Suivre les délais et motifs de renvoi sans fixer de quotas individuels de décisions.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Renforcement des bureaux d'exécution des peines",
+          "description": "Étendre les horaires et financer 300 agents supplémentaires au scénario central, notamment pour les notifications difficiles. Suivre séparément notification, caractère exécutoire, commencement matériel, interruption et achèvement de la peine, sur le fondement des bureaux existants et sous réserve de concordance des textes recodifiés.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Extensions pénitentiaires nettes",
+          "description": "Programmer des extensions sur des sites identifiés avec foncier, calendrier technique et fermetures éventuelles documentés. Le scénario central prévoit 2 400 places nettes ouvertes à l'issue de 2032, avec 600 équivalents-places de travaux réalisés pendant 2032.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Financement de l'exploitation des places supplémentaires",
+          "description": "Inscrire les crédits de personnel et d'entretien au budget général. Conditionner chaque ouverture à un roulement soutenable, à la disponibilité effective des agents et à un diagnostic indépendant des conditions de détention. Le coût central est de 50 000 € par place-année.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Formation qualifiante en détention avec relais extérieur",
+          "description": "Acheter 3 000 parcours annuels au scénario central, à 4 000 € chacun, auprès d'opérateurs sélectionnés sur des critères de qualité et de continuité compatibles avec la libre prestation de services. Mesurer la qualification acquise et la participation effective après libération.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Belgique",
+          "politique": "Masterplans de construction et de rénovation pénitentiaires",
+          "resultat_observe": "Malgré les ouvertures de nouvelles capacités, la surpopulation passe de 8,8 % en moyenne en 2021 à environ 19,2 % lors du constat du 27 janvier 2026. Le maintien temporaire de l'ancien parc entraîne des charges d'exploitation concomitantes. Ce contre-exemple documente le risque d'absorption des capacités supplémentaires par la croissance des besoins.",
+          "condition_transposition_france": "Suivre simultanément entrées, sorties, durées de séjour, places nettes disponibles, fermetures et effectifs recrutés. Évaluer les coûts de maintien des anciens bâtiments en cas de retard.",
+          "source": "Gouvernement belge, Masterplan infrastructure actualisé, 2026",
+          "url": "https://verlinden.belgium.be/fr/actualites/le-conseil-des-ministres-approuve-le-masterplan-infrastructure-presente-par-les"
+        },
+        {
+          "pays": "Norvège",
+          "politique": "Détention comportant une forte composante de qualification et de préparation à l'emploi",
+          "resultat_observe": "L'étude quasi expérimentale estime une diminution de 29 points de la probabilité de nouvelle infraction sur cinq ans chez les personnes à la marge de l'incarcération. Les bénéfices professionnels se concentrent sur les personnes initialement éloignées de l'emploi, tandis que celles qui travaillaient subissent une dégradation de leur situation professionnelle.",
+          "condition_transposition_france": "Disposer d'une offre qualifiante réellement accessible en détention et d'un relais extérieur. Tenir compte des différences pénitentiaires et professionnelles. L'effet causal norvégien ne constitue pas une prévision française.",
+          "source": "Bhuller, Dahl, Løken et Mogstad, 2020, Incarceration, Recidivism, and Employment",
+          "url": "https://www.nber.org/papers/w22648"
+        },
+        {
+          "pays": "France",
+          "politique": "Plan de construction de 15 000 places de prison",
+          "resultat_observe": "La Cour des comptes recense 5 411 places nettes livrées après sept ans pour 15 471 prévues et un coût de programme de 5,7 Md€. L'achèvement est repoussé vers 2031–2032, illustrant les difficultés foncières, immobilières et humaines du programme.",
+          "condition_transposition_france": "Identifier les opérations nouvelles individuellement et exclure de leur bilan les livraisons de la programmation antérieure. Subordonner les ouvertures à la disponibilité des personnels et des crédits d'exploitation.",
+          "source": "Cour des comptes, audit du plan de 15 000 places, 2025",
+          "url": "https://www.ccomptes.fr/fr/publications/le-plan-15000-places-de-prison-une-ambition-forte-une-concretisation-laborieuse"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants prioritaires : victimes et parties attendant une notification ou une mise à exécution, prévenus dont le jugement tarde, détenus et personnels bénéficiant de conditions matérielles améliorées.",
+        "Perdants : condamnés soumis plus rapidement à leurs obligations, juridictions civiles concurrencées pour les recrutements, territoires supportant les contraintes foncières et contribuables finançant des charges durables.",
+        "Le risque politique majeur est d'accélérer les entrées en détention alors que les nouvelles places restent insuffisantes ou que leur ouverture est retardée.",
+        "La priorité pénale mobilise des ressources professionnelles et immobilières qui auraient pu réduire les stocks civils ou financer davantage de probation. Une partie de l'engagement immobilier est irréversible."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.244,
+        "depenses_central": 0.411,
+        "depenses_max": 0.608,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.411,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, dépenses additionnelles de 2032. Fonctionnement : 100/150/200 équipes × 400 000 €, 200/300/400 agents de bureau × 80 000 €, 1 200/1 800/2 400 places-années × 50 000 €, et 2 000/3 000/4 000 parcours de formation × 4 000 €. Investissement : 400/600/800 équivalents-places de travaux × 300 000/375 000/450 000 €. Ventilation centrale : 0,186 Md€ de fonctionnement conventionnel, 0,225 Md€ d'investissement et zéro transfert identifié. Cumul central 2027–2032 : 1,338 Md€, avec montée en charge différenciée des travaux et ouvertures. Après achèvement, 0,216 Md€ annuels en 2033–2037 pour 2 400 places exploitées en année pleine et les autres dispositifs maintenus. Aucun rendement fiscal ni économie supposée. Les emplois et opérations existants sont exclus de la dépense additionnelle. Euros constants 2026, solde B.9 indicatif avant intérêts, à consolider et vérifier sur microdonnées de paie, de recrutement et de coûts par site. Les surcoûts éventuels de première installation et de formation statutaire longue restent à intégrer lors de leur engagement."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les travaux et recrutements accroissent directement l'activité des secteurs concernés. Les effets nets à long terme dépendent du financement, de la réallocation des ressources et de l'efficacité judiciaire, sans multiplicateur français documenté."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe nationale demeure limitée au regard de l'économie française, malgré des tensions locales possibles sur les coûts de construction et les métiers spécialisés."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le scénario central mobilise environ 1 800 ETPT additionnels en 2032 sous réserve de recrutements effectifs. L'exploitation en année pleine exige une vérification complémentaire des effectifs. Le gain net national dépend des évictions éventuelles."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les constructions et le fonctionnement d'une capacité carcérale accrue génèrent des émissions additionnelles potentielles. Leur ampleur nette dépend des bâtiments, des transports, des matériaux et du scénario de référence."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Le recul de l'attente des prévenus et l'amélioration matérielle de la détention bénéficient à des publics vulnérables. L'accélération des contraintes pénales et l'éviction éventuelle des moyens civils peuvent produire des effets distributifs opposés."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Respect de l'indépendance du siège, de l'individualisation des peines et de l'interdiction des instructions ministérielles individuelles au parquet.",
+          "L'accélération de l'exécution et les ouvertures de places doivent respecter les exigences de dignité et de recours effectif issues de la CEDH et de la jurisprudence constitutionnelle.",
+          "L'adaptation des bureaux d'exécution nécessite de vérifier la concordance de l'article 709-1 du CPP et des textes applicables après recodification.",
+          "Les marchés de construction, d'entretien et de formation sont soumis aux règles nationales et européennes de commande publique et, lorsqu'elles s'appliquent, aux règles relatives aux aides d'État.",
+          "Une évolution vers un avis conforme du CSM pour les nominations au parquet nécessiterait une révision constitutionnelle. Le démarrage de la variante demeure indépendant de cette évolution."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "10-securite-maintien-ordre",
+          "condition_requise": "Assurer la qualité des procédures transmises, les notifications aux absents et la capacité de présentation des personnes devant les juridictions.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer d'un suivi interopérable, horodaté et sécurisé des décisions, notifications et actes matériels d'exécution.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Garantir une programmation pluriannuelle des investissements et des charges récurrentes, incluant la consolidation SEC 2010 et le financement après achèvement.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Identifier les emprises foncières et obtenir les autorisations nécessaires aux extensions nettes des établissements sélectionnés.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "tension",
+          "description": "L'accélération des audiences et des décisions peut augmenter les besoins de présentation, de transport et de transfert des personnes détenues ou condamnées."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "tension",
+          "description": "Les places ouvertes et effectivement utilisées nécessitent une capacité de prise en charge somatique et psychiatrique cohérente avec les besoins des personnes détenues."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "tension",
+          "description": "L'accroissement de la capacité utilisée implique des besoins supplémentaires de traitement des addictions et de préparation des relais sanitaires extérieurs."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La variante crée une dépense centrale additionnelle de 0,411 Md€ en 2032 et une charge de 0,216 Md€ annuels après achèvement, avant intérêts."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Les nouvelles places ne suffisent pas à résoudre la surpopulation nationale. À population détenue inchangée, 1 800 places simultanément utilisables ramèneraient la densité à environ 140,3 %. Ce test statique ne prédit pas l'évolution des entrées.",
+        "Le programme immobilier existant a connu des retards majeurs. Les opérations additionnelles disposent d'identifiants propres, de calendriers de livraison et d'un plan de recrutement afin d'éviter les doubles comptes et les ouvertures fictives.",
+        "L'accélération des décisions peut aggraver temporairement la promiscuité. La priorité à certains dossiers de prévenus, le suivi des matelas au sol et les diagnostics indépendants de détention limitent ce risque.",
+        "Une tranche d'ouverture est différée lorsque son fonctionnement dépend d'heures supplémentaires durablement insoutenables ou lorsque les conditions matérielles et les équipes nécessaires demeurent insuffisantes.",
+        "La formation en détention reprend un mécanisme étudié en Norvège sans extrapoler aux cohortes françaises les effets causaux norvégiens sur la récidive ou l'emploi."
+      ]
+    },
+    {
+      "id": "courtes-peines-milieu-ouvert",
+      "nom": "Présenter au juge une sanction immédiatement réalisable",
+      "axe_strategique": "Programmation nationale d'alternatives opérationnelles aux courtes incarcérations",
+      "vision_directrice": "Rendre disponibles au moment du jugement des sanctions en milieu ouvert effectivement exécutables, notamment pour les personnes dont le logement ou les horaires constituent un obstacle. Investir dans l'enquête préalable, la probation publique, le tutorat, la surveillance électronique et l'hébergement sécurisé. Cette variante privilégie la préservation des attaches professionnelles et familiales lorsque la détention peut être évitée, tout en assumant le risque résiduel pour la sécurité des tiers et en préservant la décision individualisée du juge.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Enquête contradictoire de faisabilité",
+          "description": "Financer jusqu'à 30 000 enquêtes annuelles au scénario central afin de documenter logement, emploi, obligations horaires et sécurité des tiers avant décision. Appliquer les règles existantes d'aménagement des courtes peines et préserver les garanties de refus du TIG.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Référent public et permanence SPIP",
+          "description": "Créer une capacité centrale de 750 ETPT pour le suivi des obligations, les remplacements, l'encadrement et le traitement humain des alertes. Qualifier les incidents et saisir le juge compétent lorsque nécessaire. Financer séparément les enquêtes préalables.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Achat de capacité de tutorat TIG",
+          "description": "Financer sur crédits généraux 12 000 lots annuels de tutorat au scénario central, à 1 000 € par lot. Le contrat porte sur la disponibilité réelle, les heures de tutorat et une première date de travail, avec contrôle de la facturation des heures communes.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Location des dispositifs de surveillance électronique",
+          "description": "Contractualiser la pose, le retrait, le renouvellement, la maintenance et la transmission d'alertes pour 6 000 mesures annuelles au scénario central. Les équipements restent la propriété du prestataire, ce qui conduit à comptabiliser la dépense comme fonctionnement courant.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Hébergement temporaire compatible avec la sanction",
+          "description": "Réserver 500 places-années au scénario central par marchés ouverts, selon des critères de sécurité, de distance aux obligations et de continuité. Vérifier séparément la situation des cohabitants et prévoir une adresse distincte lorsque la protection des victimes l'exige.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Pays-Bas",
+          "politique": "Développement du travail d'intérêt général comme sanction autonome et réduction des séjours carcéraux",
+          "resultat_observe": "Le taux de détention diminue de 94 à 53 pour 100 000 habitants entre 2005 et 2015. Entre 2005 et 2014, les entrées diminuent de 274 à 254 pour 100 000 habitants et la durée moyenne des séjours de 4,2 à 2,9 mois. Plusieurs facteurs contribuent à cette évolution.",
+          "condition_transposition_france": "Disposer de tuteurs, d'horaires et de dates d'affectation utilisables dès l'audience. Vérifier la substitution aux incarcérations et prévoir les capacités pénitentiaires selon les flux réels.",
+          "source": "Conseil de l'Europe et Université de Lausanne, série SPACE Pays-Bas, 2018",
+          "url": "https://wp.unil.ch/space/files/2018/12/Netherlands.pdf"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Évaluation comparative du TIG et des courtes peines de prison",
+          "resultat_observe": "Une étude par appariement de 4 246 condamnés met en évidence une récidive inférieure après TIG chez les personnes comparées. Des facteurs de sélection inobservés peuvent subsister.",
+          "condition_transposition_france": "Évaluer des groupes dont les deux sanctions sont plausibles, suivre les échecs et les nouvelles infractions, et conserver les cas refusés dans le périmètre d'observation.",
+          "source": "Wermink et al., 2010",
+          "url": "https://link.springer.com/content/pdf/10.1007/s11292-010-9097-1.pdf"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Extensions de la surveillance électronique à domicile",
+          "resultat_observe": "Les comparaisons entre cohortes bénéficiant des extensions successives indiquent une diminution de la dépendance ultérieure aux prestations, principalement chez les jeunes bénéficiaires. L'effet est moins marqué chez les personnes plus âgées.",
+          "condition_transposition_france": "Identifier les courtes incarcérations effectivement substituables, préserver les attaches professionnelles et vérifier les différences de protection sociale, de logement et de capacité de suivi.",
+          "source": "Andersen et Andersen, 2014",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/1745-9133.12087"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Surveillance électronique et maintien des attaches familiales",
+          "resultat_observe": "Une étude portant sur 2 664 hommes observe une meilleure préservation des unions et de la cohabitation. La mesure fait également peser sur le foyer des contraintes de présence et d'organisation.",
+          "condition_transposition_france": "Consulter séparément les occupants du domicile, vérifier l'absence de danger pour les victimes et disposer d'hébergements alternatifs accessibles.",
+          "source": "Andersen et Fallesen, 2015, Rockwool Foundation",
+          "url": "https://en.rockwoolfonden.dk/publications/explaining-the-consequences-of-imprisonment-for-union-formation-and-dissolution-in-denmark/"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Transforming Rehabilitation et contractualisation d'une partie de la probation",
+          "resultat_observe": "Seules six des 21 structures de réhabilitation atteignent régulièrement leurs objectifs. Entre 2011 et mars 2017, la proportion globale de personnes récidivant baisse de 2,5 points alors que le nombre moyen de nouvelles infractions par récidiviste augmente de 22 %. Les contrats sont interrompus prématurément.",
+          "condition_transposition_france": "Maintenir un référent public responsable du suivi, rémunérer les prestations vérifiables et suivre la fréquence ainsi que la gravité des nouvelles infractions.",
+          "source": "National Audit Office, Transforming Rehabilitation: progress review, 2019",
+          "url": "https://www.nao.org.uk/reports/transforming-rehabilitation-progress-review/"
+        },
+        {
+          "pays": "France",
+          "politique": "Développement du TIG et de la détention à domicile sous surveillance électronique après la réforme de 2019",
+          "resultat_observe": "La Cour des comptes constate des délais d'exécution importants du TIG et une utilisation de la DDSE essentiellement comme aménagement. La hausse de ces dispositifs coexiste avec la croissance de la population incarcérée.",
+          "condition_transposition_france": "Suivre toute la distribution des sanctions, les jours d'incarcération effectivement évités, les révocations et les mesures remplaçant des sanctions plus légères.",
+          "source": "Cour des comptes, évaluation de deux peines alternatives à l'incarcération, 2025",
+          "url": "https://www.ccomptes.fr/sites/default/files/2025-03/20250304-Evaluation-2-peines-alternatives-a-l-incarceration.pdf#page=61"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : condamnés dont l'activité, les liens familiaux ou le logement peuvent être préservés, personnes précédemment exclues de l'aménagement faute d'adresse compatible, et détenus bénéficiant éventuellement d'une pression carcérale moindre.",
+        "Perdants potentiels : cohabitants soumis à des contraintes quotidiennes, victimes exposées à une protection insuffisante, tuteurs et professionnels supportant une charge de suivi accrue.",
+        "Le risque politique assumé est celui d'une infraction grave commise pendant une mesure en milieu ouvert malgré le dispositif de surveillance.",
+        "La coexistence entre capacité carcérale et milieu ouvert augmente les dépenses à moyen terme. Les fermetures de places et économies pénitentiaires éventuelles restent conditionnelles à une substitution démontrée.",
+        "La variante renonce à faire de la construction pénitentiaire supplémentaire sa priorité et accepte une disponibilité territoriale variable pendant le déploiement."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.071,
+        "depenses_central": 0.108,
+        "depenses_max": 0.145,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.108,
+        "type_depense": "fonctionnement",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, dépenses additionnelles de 2032. 20 000/30 000/40 000 enquêtes × 400 € ; 500/750/1 000 ETPT SPIP × 80 000 € ; 8 000/12 000/16 000 lots de tutorat × 1 000 € ; 4 000/6 000/8 000 mesures techniques × 1 500 € ; 300/500/700 places-années d'hébergement × 30 000 €. Ventilation centrale de programmation : 0,108 Md€ de fonctionnement, zéro investissement et zéro transfert distinct. L'hébergement individualisable peut nécessiter un reclassement SEC en transfert social en nature sans double compte. La location des bracelets demeure une charge courante. Cumul central 2027–2032 : 0,324 Md€ selon la montée en charge de 20 % à 100 % entre 2028 et 2032. Dépense récurrente après 2032 : 0,108 Md€ par an. Les 30 000 enquêtes désignent une capacité de production, dont l'adéquation à la population réellement éligible exige une microsimulation avant le vote. Aucun gain fiscal, aucune fermeture de prison et aucune économie liée aux journées de détention évitées ne sont inscrits. Solde B.9 indicatif consolidé avant intérêts."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La substitution effective à de courtes incarcérations peut faciliter la continuité professionnelle et familiale. Le bénéfice macroéconomique net demeure conditionnel et son ampleur française ne peut être quantifiée avec les données du dossier."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Le coût annuel reste limité à l'échelle macroéconomique, avec des tensions tarifaires locales possibles sur les hébergements compatibles et les prestations de tutorat."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le recrutement de personnels de probation et l'exécution des sanctions compatibles avec une activité existante peuvent soutenir l'emploi. L'effet national net dépend des substitutions réalisées et des réallocations de main-d'œuvre."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les contrôles, déplacements et hébergements supplémentaires modifient les consommations de ressources. Les gains potentiels liés aux incarcérations évitées demeurent incertains tant que les capacités carcérales restent exploitées."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "L'offre d'hébergement et l'enquête de faisabilité peuvent réduire les désavantages des personnes privées de domicile compatible. Ce bénéfice est conditionné à la protection des proches et à l'absence d'extension du contrôle aux publics auparavant moins contraints."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Respect des articles 132-19 et 132-25 du Code pénal concernant les courtes peines et leur aménagement, avec appréciation individuelle des impossibilités et prise en compte du reliquat après détention provisoire.",
+          "Respect des garanties de refus du TIG prévues par l'article 131-8 du Code pénal, y compris les règles concernant les personnes absentes lors du prononcé.",
+          "Les enquêtes et traitements d'alertes doivent respecter la directive 2016/680, notamment la finalité, la licéité, la nécessité et la protection des données sensibles.",
+          "Le contradictoire doit être organisé en préservant les adresses protégées et les informations médicales non nécessaires à la décision.",
+          "La contractualisation des prestations techniques, du tutorat et de l'hébergement doit respecter le droit européen de la commande publique et des aides d'État. Le suivi coercitif et la saisine du juge demeurent sous responsabilité publique."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Disposer d'une offre d'hébergement temporaire compatible avec les obligations judiciaires, les distances professionnelles et la protection des victimes.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "11-drogues-addictions",
+          "condition_requise": "Fournir des rendez-vous de soins accessibles pendant l'exécution des sanctions et organiser la continuité thérapeutique en milieu ouvert.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Garantir la disponibilité technique des dispositifs, la transmission des alertes et la protection des données nécessaires au suivi.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "10-securite-maintien-ordre",
+          "condition_requise": "Assurer une réponse opérationnelle aux incidents graves et une articulation claire entre SPIP, forces de sécurité et juge compétent.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Disposer d'employeurs et d'organismes d'accueil capables de proposer des horaires compatibles avec les obligations judiciaires.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "synergie",
+          "description": "Les collectivités et organismes territoriaux d'accueil peuvent développer une capacité de tutorat et d'accompagnement, sous réserve de coordination des responsabilités et des prestations."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le financement récurrent de 0,108 Md€ au scénario central coexiste avec celui du parc carcéral. Une économie carcérale future nécessite l'identification d'une dépense réellement supprimée."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "tension",
+          "description": "La réservation de 500 places-années centrales peut accroître la demande locale de logements et d'hébergements adaptés, notamment près des emplois et des services de suivi."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "Les sanctions réellement substituées à l'incarcération peuvent préserver des emplois et faciliter la continuité professionnelle, sans recettes fiscales anticipées dans le budget."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "synergie",
+          "description": "Une exécution compatible avec des rendez-vous réguliers peut favoriser la continuité des soins lorsque les services de traitement sont effectivement disponibles."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le nombre de courtes peines prononcées surestime le nombre de détentions évitables. La microsimulation doit isoler les aménagements déjà acquis, les dossiers imposant une protection en détention et les obstacles que le dispositif peut réellement lever.",
+        "Une hausse de la DDSE et du TIG peut étendre le contrôle pénal à des personnes qui auraient reçu des sanctions plus légères. Suspendre les extensions territoriales lorsque l'évaluation ne démontre pas une substitution aux incarcérations.",
+        "Le manque de logement limite la portée du dispositif. L'offre centrale est portée à 500 places-années, représentant environ 1 149 séjours de 135 jours avec une occupation de 85 %, sous réserve des contraintes locales.",
+        "Les cohabitants et victimes peuvent subir des contraintes ou un danger. Organiser une consultation séparée des occupants, la protection des adresses sensibles et l'offre d'un hébergement distinct lorsque nécessaire.",
+        "L'échec britannique de la probation contractualisée conduit à conserver un responsable public du suivi et à rémunérer les tâches vérifiables, en observant également la gravité et la fréquence des infractions."
+      ]
+    },
+    {
+      "id": "stocks-anciens-acces-local",
+      "nom": "Traiter les affaires anciennes en préservant le recours de proximité",
+      "axe_strategique": "Spécialisation territorialisée des capacités de jugement et garantie matérielle d'accès au droit",
+      "vision_directrice": "Concentrer les moyens supplémentaires sur les stocks civils et administratifs anciens dont l'attente compromet des droits ou des décisions économiques. Confier aux ressorts la sélection des matières et des équipes spécialisées tout en préservant les compétences et budgets de chacun des deux ordres. Garantir l'accès physique, l'assistance procédurale et la prise en charge des déplacements imposés par la spécialisation. La variante privilégie un service judiciaire accessible et prévisible, au prix d'une absence de réponse carcérale additionnelle spécifique.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Équipes spécialisées sur des stocks sélectionnés",
+          "description": "Financer 60 équipes au scénario central, dont 45 judiciaires et 15 administratives, dotées de magistrats, de greffe et d'appui spécialisé. Sélectionner des portefeuilles précis selon leur ancienneté, les tâches nécessaires et les causes de renvoi, en préservant le contradictoire et l'indépendance du juge.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Guichets physiques de proximité",
+          "description": "Aménager 75 sites cumulés sur cinq ans au scénario central, soit 15 par exercice. Fournir des locaux pour le dépôt assisté, l'orientation et la consultation confidentielle. Garantir l'horodatage et la transmission juridiquement valables des requêtes.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Audiences judiciaires foraines et permanences administratives",
+          "description": "Programmer au scénario central 1 200 séances judiciaires foraines dans le cadre réglementaire existant et 300 permanences administratives d'assistance procédurale. Préserver la compétence de la formation administrative de jugement et prévoir un fondement distinct pour toute audience administrative délocalisée.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Aide au déplacement sous condition de ressources",
+          "description": "Verser un remboursement ou une avance sur justificatif pour les déplacements imposés par la spécialisation, après déduction des droits existants. L'hypothèse centrale couvre 15 000 déplacements à 200 € moyens, avec critères d'éligibilité et voies de contestation à définir.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Mesure territoriale de l'accès et comparaison des résultats",
+          "description": "Financer 150 agents d'accueil au scénario central. Suivre les saisines par habitant et par matière selon la distance au service, ainsi que l'âge des stocks. Utiliser les indicateurs harmonisés de la CEPEJ et appliquer les règles européennes de commande publique aux aménagements et équipements.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Italie",
+          "politique": "Fusion de petites juridictions et spécialisation de la carte judiciaire en 2013–2014",
+          "resultat_observe": "L'évaluation estime un gain de 3,8 % de capacité de résolution à volume de saisines contrôlé et une baisse de 6,4 % des nouvelles affaires. La part de la population située à plus de vingt kilomètres de son implantation passe de 9 % à 21 %. Cinq kilomètres supplémentaires sont associés à environ 6 % de recours en moins.",
+          "condition_transposition_france": "Installer un accès local effectif avant tout transfert d'activité. Suivre les petites demandes, les communes éloignées et les personnes sans avocat. La baisse des saisines doit être examinée comme un risque d'accès au droit.",
+          "source": "Mocetti, Pesenti et Roma, Banque d'Italie, étude nº 914, 2025",
+          "url": "https://www.bancaditalia.it/pubblicazioni/qef/2025-0914/index.html?com.dotmarketing.htmlpage.language=1"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Administration territorialisée des juridictions et organisation des ressources par les Länder",
+          "resultat_observe": "En 2025, l'Allemagne compte environ 25 juges professionnels pour 100 000 habitants. Son délai théorique civil contentieux de première instance atteint 228 jours, contre 183 en 2012 et 241 en 2022. Les données pénales et administratives illustrent des performances variables selon les matières.",
+          "condition_transposition_france": "Reprendre les méthodes territoriales de mesure des charges et les équipes d'appui en tenant compte des différences de compétences, d'organisation des métiers et de procédures. Préserver l'autonomie de traitement des affaires.",
+          "source": "Conseil de l'Europe, CEPEJ, profil Allemagne 2026, données 2025",
+          "url": "https://rm.coe.int/germany/48802f1b9d"
+        },
+        {
+          "pays": "Italie",
+          "politique": "Évaluation de l'incidence économique des délais judiciaires civils",
+          "resultat_observe": "L'étude de communes proches situées de part et d'autre des frontières judiciaires associe une réduction de 10 % de la durée des procédures à une augmentation d'environ 2 % de la taille moyenne des entreprises locales. Des déplacements géographiques d'activité peuvent contribuer au résultat.",
+          "condition_transposition_france": "Identifier les contentieux dont l'attente immobilise effectivement des créances ou des projets. Évaluer les effets privés et territoriaux sans convertir directement l'estimation italienne en croissance nationale du PIB français.",
+          "source": "Giacomelli et Menon, 2017, Journal of Economic Geography",
+          "url": "https://academic.oup.com/joeg/article-abstract/17/6/1251/2930622"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : familles, entreprises et requérants administratifs dont les dossiers anciens attendent une décision ou une compétence spécialisée, notamment les personnes bénéficiant d'un guichet accessible ou d'une aide au déplacement.",
+        "Perdants : petits barreaux, personnels et territoires perdant une activité juridictionnelle spécialisée, ainsi qu'usagers peu mobiles supportant un temps de déplacement supplémentaire malgré le remboursement.",
+        "Le risque politique réside dans une réduction de l'accès au juge dans les territoires éloignés, masquée par une amélioration des indicateurs de productivité.",
+        "La pression carcérale et les besoins supplémentaires d'exécution pénale restent traités par la programmation de référence. Aucun crédit carcéral additionnel spécifique n'est prévu.",
+        "La variante assume des coûts de maintien de services de proximité afin de préserver l'exercice effectif des droits, même lorsque leur concentration serait administrativement plus productive."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.036,
+        "depenses_central": 0.054,
+        "depenses_max": 0.072,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.054,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, dépenses additionnelles de 2032. 40/60/80 équipes × 500 000 €, 10/15/20 aménagements annuels × 400 000 €, 1 000/1 500/2 000 séances × 2 000 €, 10 000/15 000/20 000 déplacements × 200 €, et 100/150/200 agents d'accueil × 80 000 €. Le forfait d'équipe comprend 160 000 € de magistrat, 180 000 € de greffe et 160 000 € d'appui. Ventilation centrale : 0,045 Md€ de fonctionnement, 0,006 Md€ d'investissement et 0,003 Md€ de transferts. Les 75 sites centraux sont cumulés sur cinq ans. Cumul 2027–2032 : 75 × 400 000 € + 3 × 48 M€, soit 0,174 Md€. Après achèvement des aménagements, 0,048 Md€ annuels de fonctionnement et de transferts. Évaluation préalable des coûts par local, des effectifs réellement additionnels et des trajets des justiciables sur microdonnées. Les gains de trésorerie privés et les effets potentiels sur l'activité ne sont pas comptabilisés comme recettes publiques. Solde B.9 indicatif avant intérêts."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La réduction des délais pour certains litiges peut améliorer la prévisibilité des droits, le recouvrement et les décisions d'investissement. L'ampleur du gain français demeure inconnue et la spécialisation peut déplacer une partie de l'activité."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les montants d'investissement et de recrutement restent faibles à l'échelle nationale. Les éventuels gains d'efficacité contractuelle concernent principalement les coûts supportés par certains agents."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le scénario central correspond indicativement à 450 postes d'équipe et d'accueil. Une meilleure résolution de certains litiges économiques peut faciliter l'activité des entreprises, sous réserve de l'efficacité du déploiement."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La concentration des compétences peut allonger certains trajets, tandis que les guichets locaux et audiences foraines peuvent réduire les déplacements. Le bilan dépend du maillage concret des implantations."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "Les guichets, l'assistance et les aides sous condition de ressources peuvent améliorer l'accès des ménages modestes et des personnes éloignées. Cet effet dépend du maintien effectif des petites saisines et de la couverture territoriale."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Chaque ordre juridictionnel conserve ses compétences, son autorité d'affectation, ses crédits et ses règles de procédure.",
+          "Les audiences judiciaires foraines reposent sur l'article R.124-2 du Code de l'organisation judiciaire et les modalités fixées par le premier président après avis du procureur général.",
+          "Les permanences administratives assurent une assistance procédurale. Toute organisation spécifique d'audiences administratives délocalisées nécessiterait un fondement juridique propre.",
+          "Les procédures de spécialisation doivent respecter les garanties de contradictoire, d'accès à un tribunal et de délai raisonnable prévues notamment par l'article 6 de la CEDH.",
+          "L'aide au déplacement exige un texte définissant bénéficiaires, justificatifs, plafonds et contestation. Les achats d'aménagements et d'équipements respectent la réglementation européenne applicable."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Garantir le dépôt assisté, l'horodatage juridiquement opposable, la transmission sécurisée des pièces et un accès physique aux services.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Identifier les trajets réels et maintenir une desserte compatible avec les audiences, les permanences et les obligations des justiciables.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Organiser les conventions d'implantation et d'accueil territorial tout en préservant la compétence et l'indépendance de chacun des deux ordres juridictionnels.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Garantir les enveloppes distinctes par programme et déduire les droits existants avant le versement des aides nouvelles.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "tension",
+          "description": "La spécialisation et le redéploiement d'activité juridictionnelle peuvent susciter des conflits d'implantation, de maintien des services et de mobilisation des personnels dans les territoires concernés."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "tension",
+          "description": "Les changements de localisation des services et audiences modifient les trajets des justiciables, avocats et personnels, ainsi que les besoins de desserte et d'avance de frais."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Le traitement de certains dossiers commerciaux ou civils anciens peut améliorer la prévisibilité contractuelle et la trésorerie des entreprises concernées."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Les moyens supplémentaires représentent 0,054 Md€ en 2032 puis 0,048 Md€ annuels. Leur affectation prioritaire aux stocks anciens réduit les crédits disponibles pour d'autres interventions."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Les 60 équipes centrales ne disposent d'aucun rendement établi permettant de promettre la résorption des stocks nationaux. La variante limite ses objectifs aux matières et ressorts sélectionnés et documente les volumes effectivement traités.",
+        "La réforme italienne montre qu'un gain de productivité peut coexister avec une diminution de l'accès au droit. La concentration est réexaminée lorsque les petites saisines des territoires éloignés reculent.",
+        "Une baisse de la durée moyenne des affaires terminées peut masquer la persistance des dossiers les plus anciens. Suivre la distribution de l'âge des stocks, les radiations, réinscriptions, appels, infirmations et suites d'exécution.",
+        "Deux agents par guichet offrent une couverture fragile pendant les congés et formations. Un calendrier mutualisé et des permanences de remplacement doivent garantir les horaires annoncés.",
+        "Les éventuels gains macroéconomiques italiens ne sont pas convertis en hausse anticipée du PIB français. Les gains privés et effets territoriaux nécessitent une évaluation indépendante."
+      ]
+    },
+    {
+      "id": "continuite-educative-sortie",
+      "nom": "Assurer la continuité éducative et le relais après la détention",
+      "axe_strategique": "Responsabilité territoriale des parcours individualisés et prévention des ruptures",
+      "vision_directrice": "Concentrer les moyens sur les transitions où la responsabilité institutionnelle change et où les personnes risquent de perdre leur accès à l'éducation, à l'emploi, aux soins ou au logement. Acheter des prestations effectivement réalisées pour des cohortes ciblées de mineurs et d'adultes sortant de détention. Maintenir un référent public durant le mandat et organiser un relais volontaire à son extinction. Cette variante privilégie la continuité des parcours et la prévention durable, avec une montée en charge territoriale différenciée et des effets causaux à établir.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Référents publics de continuité",
+          "description": "Financer au scénario central 60 référents PJJ pour 1 500 parcours mineurs et 90 référents SPIP pour 6 000 adultes chaque année. Documenter les premières prises en charge, refus, interruptions, reprises et changements de ressort, avec organisation des remplacements.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Accueil éducatif intensif individualisé",
+          "description": "Acheter 100 journées effectives par parcours mineur, associant scolarité, encadrement éducatif et travail familial. Préserver la spécialisation et l'individualisation judiciaires, y compris pour les faits graves, et examiner les risques du regroupement ainsi que la protection des pairs.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Qualification commencée en détention et poursuivie après libération",
+          "description": "Acheter pour 6 000 adultes au scénario central une prestation de qualification à 4 000 € par parcours, comprenant indicativement 30 heures en détention et 50 heures à l'extérieur. Réserver la première séance avant libération. Cette dépense de service est comptabilisée en fonctionnement.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Aide individuelle complémentaire de transition",
+          "description": "Attribuer une aide immédiate moyenne de 1 000 € pour 6 000 bénéficiaires annuels au scénario central, couvrant le reste à charge vérifié de transport, de documents ou d'hébergement très bref. Fixer les règles d'attribution avant déploiement et déduire les prestations déjà financées.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Permanences indépendantes d'accueil des victimes",
+          "description": "Acheter 150 permanences annuelles au scénario central, à 60 000 € chacune. Organiser l'accueil confidentiel, l'orientation et la réponse aux signalements urgents. Séparer la gouvernance, l'accès aux dossiers et le financement du suivi des auteurs, et respecter les règles européennes de commande publique.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Norvège",
+          "politique": "Formation, activité et préparation professionnelle au cours de l'incarcération",
+          "resultat_observe": "L'étude sur cinq ans par affectation aux juges estime une réduction de 29 points de la probabilité de nouvelle infraction et environ onze chefs d'accusation ultérieurs en moins pour la population étudiée à la marge de l'incarcération. Les effets professionnels sont hétérogènes selon la situation initiale d'emploi.",
+          "condition_transposition_france": "Préparer la participation aux prestations avant la sortie, garantir l'accessibilité du relais et distinguer les profils initialement employés ou éloignés de l'emploi. Évaluer les effets français indépendamment des résultats norvégiens.",
+          "source": "Bhuller, Dahl, Løken et Mogstad, 2020",
+          "url": "https://www.nber.org/papers/w22648"
+        },
+        {
+          "pays": "Norvège",
+          "politique": "Évaluation des conséquences intergénérationnelles de l'incarcération des pères",
+          "resultat_observe": "L'étude complémentaire constate un effet défavorable sur l'emploi des pères concernés et ne détecte pas d'effet significatif sur les indicateurs scolaires ou criminels des enfants étudiés.",
+          "condition_transposition_france": "Évaluer séparément les conséquences professionnelles, familiales et éducatives. Mesurer les ruptures et la continuité effective des parcours sans inscrire de bénéfices intergénérationnels supposés.",
+          "source": "Bhuller et al., effets intergénérationnels de l'incarcération, 2018",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fpandp.20181005"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Évaluation des différences de pratiques entre agents de probation à Copenhague",
+          "resultat_observe": "L'organisation par affectation rotative entre 2002 et 2009 permet d'estimer des écarts entre agents d'environ 30 points pour la récidive et 10 points pour la dépendance aux prestations. Le revenu professionnel ne présente pas d'effet comparable.",
+          "condition_transposition_france": "Mesurer la qualité des pratiques, la disponibilité des référents et leurs réponses aux incidents. Éviter de déduire un effet uniforme de chaque recrutement supplémentaire.",
+          "source": "Andersen et Wildeman, 2015",
+          "url": "https://link.springer.com/article/10.1007/s10940-014-9243-4"
+        },
+        {
+          "pays": "États-Unis",
+          "politique": "Évaluation quasi expérimentale de l'incarcération des mineurs et de leurs trajectoires éducatives",
+          "resultat_observe": "L'analyse de plus de 35 000 jeunes dans un grand comté américain, exploitant l'affectation aux juges, indique que l'incarcération à la marge dégrade l'achèvement des études secondaires et augmente l'incarcération à l'âge adulte.",
+          "condition_transposition_france": "Tenir compte des différences de droit des mineurs, de système scolaire et de populations. Garantir une activité éducative et préparer le retour scolaire y compris lorsqu'un placement demeure indispensable pour des raisons de protection.",
+          "source": "Aizer et Doyle, 2015",
+          "url": "https://www.nber.org/papers/w19102"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Externalisation partielle de la probation avec rémunération liée aux résultats",
+          "resultat_observe": "La fragmentation des responsabilités et l'insuffisance des volumes fragilisent les opérateurs de Transforming Rehabilitation. Seules six structures atteignent régulièrement les objectifs. La fréquence des nouvelles infractions chez les récidivistes augmente de 22 % entre 2011 et mars 2017 malgré la baisse de leur proportion globale.",
+          "condition_transposition_france": "Conserver une responsabilité publique pendant le mandat, rémunérer les prestations réalisées, documenter les interruptions et maintenir une permanence dédiée aux victimes.",
+          "source": "National Audit Office, Transforming Rehabilitation: progress review, 2019",
+          "url": "https://www.nao.org.uk/reports/transforming-rehabilitation-progress-review/"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : mineurs déscolarisés ou risquant une rupture éducative, adultes libérés sans relais effectif et victimes isolées nécessitant un accès indépendant à l'accompagnement.",
+        "Perdants potentiels : territoires dépourvus de structures disponibles lors du premier déploiement, personnes aux dossiers les plus complexes confrontées à des refus d'admission et organismes devant réorganiser leurs prestations pour garantir la continuité.",
+        "La variante concentre les moyens sur des cohortes plafonnées et renonce à une généralisation immédiate. Les gains de couverture universelle et de réduction rapide de la surpopulation restent limités.",
+        "Le risque politique est de financer une action dont les effets durables sur la récidive nécessitent plusieurs années d'observation, alors qu'une nouvelle infraction grave peut intervenir immédiatement.",
+        "L'extinction du mandat met fin au contrôle judiciaire et implique d'accepter les refus de poursuite volontaire du parcours, sans prolongation administrative de la contrainte."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.05,
+        "depenses_central": 0.084,
+        "depenses_max": 0.128,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.084,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, dépenses additionnelles de 2032. 100/150/200 référents × 80 000 € ; 1 000/1 500/2 000 parcours mineurs × 100 jours × 160/220/300 € ; 4 000/6 000/8 000 parcours adultes × 4 000 € ; 4 000/6 000/8 000 bénéficiaires d'aides × 1 000 € ; 100/150/200 permanences annuelles pour les victimes × 60 000 €. Ventilation centrale de programmation : 0,078 Md€ de fonctionnement, zéro investissement immobilier et 0,006 Md€ de transferts monétaires. Les prestations individualisables peuvent nécessiter un reclassement en transferts sociaux en nature D.632, sans double compte. Le scénario central suppose des locaux existants et au moins 853 places éducatives théoriques pour 150 000 journées, sur 220 jours d'ouverture et à 80 % de fréquentation. Les travaux lourds éventuels demandent un budget distinct. Cumul 2027–2032 : 0,252 Md€, selon la montée en charge de 20 % à 100 % entre 2028 et 2032. Dépense récurrente après 2032 : 0,084 Md€ annuels. Les services existants, les enseignants déjà rémunérés et les aides acquises restent dans le scénario de référence. Aucun rendement fiscal ou gain causal sur les dépenses publiques futures n'est inscrit. Solde B.9 indicatif avant intérêts."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La continuité scolaire et professionnelle peut favoriser l'accumulation de compétences et l'activité future des bénéficiaires. Cet effet est conditionnel à la participation effective et demeure non quantifié pour les cohortes françaises proposées."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les volumes nationaux restent limités, malgré une pression possible sur les prix et les disponibilités des éducateurs, formateurs et structures d'accueil dans certains bassins."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Les postes de référents et les prestations éducatives et professionnelles soutiennent directement certains emplois. Le maintien du parcours et la reprise d'activité des bénéficiaires restent à mesurer par cohorte."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "La variante repose principalement sur des services humains et l'utilisation de locaux existants. Aucun effet climatique significatif à l'échelle nationale n'est établi dans le dossier."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "Le ciblage des ruptures éducatives, des sorties sans relais et des victimes isolées vise des publics particulièrement vulnérables. Le résultat distributif dépend de l'admission des dossiers complexes et de la progression de la couverture des territoires insuffisamment dotés."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Respect de la spécialisation de la justice des mineurs, du principe de relèvement éducatif et moral et de l'individualisation des sanctions et mesures éducatives, notamment au regard de la décision constitutionnelle 2025-886 DC.",
+          "Une classification administrative de dangerosité ne peut déclencher automatiquement une mesure coercitive ou modifier la durée du mandat judiciaire.",
+          "Les traitements de données pénales et sensibles doivent respecter la directive 2016/680, les règles de finalité et de nécessité ainsi que le droit au respect de la vie privée protégé par l'article 8 de la CEDH.",
+          "Après extinction du mandat, le relais devient volontaire et repose sur un fondement juridique distinct, avec accès limité aux informations nécessaires et séparation des données concernant les victimes.",
+          "L'aide complémentaire exige un texte définissant ses conditions et voies de recours. Une expérimentation dérogatoire éventuelle doit respecter l'article 37-1 de la Constitution.",
+          "Les achats de prestations éducatives, professionnelles et d'accompagnement des victimes doivent respecter le droit national et européen de commande publique et, le cas échéant, les règles relatives aux aides d'État."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Garantir une activité scolaire accessible durant les mesures éducatives, la disponibilité des enseignants et le retour effectif vers un établissement scolaire ou de formation.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Prévoir des relais en santé somatique et mentale, avec capacité de rendez-vous compatible avec les parcours et respect du secret médical.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Disposer de formations qualifiantes et d'employeurs accessibles, permettant une poursuite effective des parcours commencés pendant la détention.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Assurer des solutions résidentielles ou d'hébergement temporaire permettant de maintenir les premiers rendez-vous et démarches après la sortie.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "11-drogues-addictions",
+          "condition_requise": "Organiser des relais thérapeutiques effectifs avant et après libération, avec une prise en charge compatible avec les autres obligations.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Conclure des conventions territoriales identifiant les responsabilités, capacités disponibles et engagements financiers des services et partenaires.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Permettre les transmissions nécessaires entre intervenants dans un cadre licite, en séparant données pénales, médicales et informations relatives aux victimes.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "Le suivi de la première journée d'activité et de la réintégration scolaire peut améliorer la continuité éducative des mineurs, en mobilisant les capacités scolaires déjà financées."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "La qualification commencée en détention et poursuivie à l'extérieur peut améliorer l'accès à l'emploi des sortants, sous réserve de participation effective et d'évaluation des trajectoires."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "tension",
+          "description": "Le passage vers des soins extérieurs mobilise des capacités supplémentaires de rendez-vous et nécessite une coordination avec les services somatiques et psychiatriques."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "synergie",
+          "description": "La préparation des relais peut favoriser la continuité des traitements à la libération, particulièrement pour les personnes exposées à des ruptures thérapeutiques."
+        },
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "synergie",
+          "description": "Les permanences indépendantes d'accueil des victimes et les protocoles de signalement peuvent faciliter la transmission des incidents urgents aux services compétents."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La variante crée une dépense récurrente centrale de 0,084 Md€ annuels. Les aides, formations et prestations doivent être rapprochées des dispositifs existants pour prévenir tout double financement."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le volume central d'accueil éducatif représente 150 000 journées annuelles. Avec 220 jours d'ouverture et une fréquentation de 80 %, il faut au moins 853 places entières ou 72 unités de douze places. La disponibilité des locaux et des personnels doit être établie avant engagement.",
+        "Les résultats favorables peuvent provenir d'une sélection des bénéficiaires les plus faciles à suivre. L'évaluation inclut toutes les personnes orientées, les refus, les interruptions et les reprises, avec des résultats ventilés selon les profils.",
+        "La liaison après extinction du mandat peut devenir une surveillance sans fondement légal. Le relais volontaire repose sur une base propre et la transmission des données est limitée aux besoins licites du service.",
+        "Les dispositifs existants comportent déjà des financements de formation, d'enseignement, de soins et d'hébergement. La dépense additionnelle exige un rapprochement par personne, heure de prestation, nuitée et exercice.",
+        "Les territoires disposant déjà de professionnels pourraient capter les premières extensions. Une montée en charge initiale sur les capacités utilisables doit être suivie d'un effort ciblé vers les bassins insuffisamment couverts.",
+        "Les effets sur la récidive et l'emploi demeurent incertains. Les résultats étrangers orientent la conception des prestations, tandis que les nouvelles condamnations à un et trois ans, les journées réalisées et la sécurité des victimes fournissent les critères d'évaluation français."
+      ]
+    }
+  ]
+}
