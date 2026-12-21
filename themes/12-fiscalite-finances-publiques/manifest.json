@@ -1,0 +1,899 @@
+{
+  "theme_id": "12-fiscalite-finances-publiques",
+  "titre": "Fiscalité et finances publiques",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France combine un niveau élevé de prélèvements obligatoires, une forte redistribution sociale et un déséquilibre budgétaire persistant. En 2025, les dépenses publiques représentent 57,3 % du PIB et le déficit atteint 5,1 % du PIB. La dette brute atteint 119,6 % du PIB au troisième trimestre 2026. La protection sociale et la santé absorbent ensemble plus de la moitié des dépenses publiques, ce qui limite la portée des économies administratives isolées. Les principaux verrous structurels sont la rigidité des engagements pluriannuels, les transferts de charges entre administrations, la reconduction insuffisamment évaluée des dérogations fiscales, les réactions comportementales aux changements d'assiette et la faiblesse des mécanismes de correction budgétaire. Les quatre variantes constituent des alternatives exclusives et non cumulables, privilégiant respectivement la maîtrise des dépenses, la réorientation de la fiscalité économique, l'investissement public par redéploiement et la progressivité des grandes transmissions patrimoniales. Leurs rendements prospectifs restent conditionnés par des microsimulations sur données administratives non publiques. Aucune variante ne suffit isolément à rétablir un déficit inférieur à 3 % du PIB. Les données et références sont extraites du dossier arrêté au 21 décembre 2026. Les chiffrages prospectifs sont exprimés en milliards d'euros constants 2026 par an en 2032.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Dépenses publiques consolidées",
+        "valeur": "1 714,1 Md€, soit 57,3 % du PIB",
+        "annee": "2025",
+        "source": "INSEE, comptes des administrations publiques, publication 2026",
+        "url": "https://www.insee.fr/fr/statistiques/8997691"
+      },
+      {
+        "indicateur": "Recettes publiques consolidées",
+        "valeur": "52,2 % du PIB",
+        "annee": "2025",
+        "source": "INSEE, dépenses et recettes publiques, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381414"
+      },
+      {
+        "indicateur": "Déficit public",
+        "valeur": "152,5 Md€, soit 5,1 % du PIB",
+        "annee": "2025",
+        "source": "INSEE, comptes des administrations publiques, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/8997691"
+      },
+      {
+        "indicateur": "Déficit public avant la pandémie",
+        "valeur": "2,4 % du PIB",
+        "annee": "2019",
+        "source": "INSEE, série rétrospective publiée en 2026",
+        "url": "https://www.insee.fr/fr/statistiques/8997691"
+      },
+      {
+        "indicateur": "Dette publique brute de Maastricht en fin d'année",
+        "valeur": "115,7 % du PIB",
+        "annee": "2025",
+        "source": "INSEE, dépenses et recettes publiques, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381414"
+      },
+      {
+        "indicateur": "Dette publique brute au troisième trimestre",
+        "valeur": "3 631,2 Md€, soit 119,6 % du PIB",
+        "annee": "2026",
+        "source": "INSEE, dette trimestrielle, décembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9203481"
+      },
+      {
+        "indicateur": "Charge d'intérêts de la dette publique",
+        "valeur": "64,7 Md€",
+        "annee": "2025",
+        "source": "INSEE, dépenses publiques par administration, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381404"
+      },
+      {
+        "indicateur": "Maturité de la dette négociable de l'État",
+        "valeur": "8 ans et 184 jours",
+        "annee": "2025",
+        "source": "Agence France Trésor, rapport d'activité 2025 publié en 2026",
+        "url": "https://www.aft.gouv.fr/fr/publications/communiques-presse/07072026-lagence-france-tresor-publie-son-rapport-dactivite-2025"
+      },
+      {
+        "indicateur": "Taux moyen pondéré des émissions de dette de l'État à moyen et long terme",
+        "valeur": "3,14 %",
+        "annee": "2025",
+        "source": "Agence France Trésor, rapport d'activité 2025 publié en 2026",
+        "url": "https://www.aft.gouv.fr/fr/publications/communiques-presse/07072026-lagence-france-tresor-publie-son-rapport-dactivite-2025"
+      },
+      {
+        "indicateur": "Prélèvements obligatoires au sens national",
+        "valeur": "43,6 % du PIB",
+        "annee": "2025",
+        "source": "INSEE, prélèvements obligatoires, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381412"
+      },
+      {
+        "indicateur": "Impôts et cotisations selon la définition OCDE",
+        "valeur": "44,2 % du PIB en France contre 34,2 % en moyenne OCDE",
+        "annee": "2025",
+        "source": "OCDE, Revenue Statistics 2026, France",
+        "url": "https://www.oecd.org/en/publications/revenue-statistics-2026_fa604a27-en/france_16c4e18c-en.html"
+      },
+      {
+        "indicateur": "Coin fiscal du célibataire rémunéré au salaire moyen",
+        "valeur": "47,2 % du coût du travail",
+        "annee": "2025",
+        "source": "OCDE, Taxing Wages 2026",
+        "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html"
+      },
+      {
+        "indicateur": "Consommations intermédiaires publiques",
+        "valeur": "163,5 Md€ pour toutes les administrations, dont 36,1 Md€ pour l'État",
+        "annee": "2025",
+        "source": "INSEE, dépenses publiques par administration, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381404"
+      },
+      {
+        "indicateur": "Formation brute de capital fixe publique",
+        "valeur": "132,2 Md€, dont 70,7 Md€ réalisés par les administrations locales",
+        "annee": "2025",
+        "source": "INSEE, dépenses publiques par administration, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381404"
+      },
+      {
+        "indicateur": "Dépenses de protection sociale hors santé et de santé",
+        "valeur": "Respectivement 715,0 et 267,6 Md€, soit 982,6 Md€ au total",
+        "annee": "2025",
+        "source": "INSEE, dépenses publiques par fonction, décembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9164148"
+      },
+      {
+        "indicateur": "Dépenses fiscales recensées",
+        "valeur": "474 dispositifs représentant 105,6 Md€",
+        "annee": "2025",
+        "source": "Cour des comptes, note thématique sur les dépenses fiscales, 2026",
+        "url": "https://www.ccomptes.fr/fr/publications/note-thematique-les-depenses-fiscales"
+      },
+      {
+        "indicateur": "Allègements généraux de cotisations patronales",
+        "valeur": "77,3 Md€",
+        "annee": "2024",
+        "source": "Cour des comptes, rapport sur les allègements généraux, 2025",
+        "url": "https://www.ccomptes.fr/fr/documents/75397"
+      },
+      {
+        "indicateur": "Produit local de cotisation foncière des entreprises",
+        "valeur": "8,381 Md€",
+        "annee": "2025",
+        "source": "DGFiP, analyse de la fiscalité directe locale publiée en 2026",
+        "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Taux%20de%20fiscalit%C3%A9%20directe%20locale%20vot%C3%A9s%20par%20les%20collectivit%C3%A9s/2025/Note%20analyse%20REI_2025.pdf#page=4"
+      },
+      {
+        "indicateur": "Produit des droits de mutation à titre gratuit",
+        "valeur": "21,2 Md€",
+        "annee": "2025",
+        "source": "Sénat, rapport sur le projet de loi de finances pour 2027, 2026",
+        "url": "https://www.senat.fr/fileadmin/Commissions/Finances/2026-2027/PLF_2027/Divers_PLF_2027/Rapport_provisoire_Tome_I.pdf#page=133"
+      },
+      {
+        "indicateur": "Indice de Gini avant et après redistribution monétaire",
+        "valeur": "Réduction de 0,378 à 0,302",
+        "annee": "2024",
+        "source": "INSEE, finances publiques et redistribution, décembre 2026",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8996963/insee_debat2027_20261207.pdf"
+      },
+      {
+        "indicateur": "Satisfaction des usagers envers les services administratifs",
+        "valeur": "52 % en 2023 et 59 % en 2025",
+        "annee": "2023-2025",
+        "source": "OCDE, Survey on Drivers of Trust in Public Institutions, résultats 2026",
+        "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_c88c8869-en/france_c2fbb84d-en.html"
+      },
+      {
+        "indicateur": "Prestations et fournitures générales achetées par les ministères",
+        "valeur": "4,6 Md€",
+        "annee": "2025",
+        "source": "Direction des achats de l'État, rapport d'activité 2025 publié en 2026",
+        "url": "https://www.economie.gouv.fr/files/files/directions_services/dae/media-document/Rapport_activite_2025_en_telechargement.pdf#page=9"
+      },
+      {
+        "indicateur": "Prévision de croissance réelle du PIB français",
+        "valeur": "0,4 % en 2026 et 0,6 % en 2027",
+        "annee": "2026-2027",
+        "source": "Commission européenne, prévisions économiques de novembre 2026",
+        "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages/france/economic-forecast-france_en"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "Avec 57 % du PIB de dépenses publiques, tous les services publics devraient fonctionner parfaitement.",
+        "realite_empirique": "La protection sociale et la santé absorbent 982,6 Md€ en 2025. Le financement des revenus de remplacement et la qualité opérationnelle des services répondent à des objectifs distincts. La satisfaction concernant les urgences recule de 59 % en 2014 à 46 % en 2025 malgré le niveau global élevé des dépenses publiques.",
+        "source": "INSEE, dépenses par fonction et qualité des services publics, 2026 — https://www.insee.fr/fr/statistiques/9164148 et https://www.insee.fr/fr/statistiques/9032268"
+      },
+      {
+        "idee_recue": "Supprimer les niches fiscales et sociales suffirait à équilibrer le budget.",
+        "realite_empirique": "Les 105,6 Md€ de dépenses fiscales en 2025 et les 77,3 Md€ d'allègements généraux en 2024 reposent sur des références différentes. Leur suppression modifierait les prix, l'emploi et les autres recettes publiques. Le rendement net effectivement récupérable demeure inconnu.",
+        "source": "Cour des comptes, dépenses fiscales, 2026 — https://www.ccomptes.fr/fr/publications/note-thematique-les-depenses-fiscales ; allègements généraux, 2025 — https://www.ccomptes.fr/fr/documents/75397"
+      },
+      {
+        "idee_recue": "La fraude fiscale estimée permet de financer immédiatement des dépenses permanentes.",
+        "realite_empirique": "Les estimations de manque à gagner de TVA recensées par la Cour des comptes vont de 6 à 10 Md€ pour la DGFiP et de 20 à 25 Md€ dans le travail de l'INSEE publié en 2022. Les différences méthodologiques, les contestations et les insolvabilités empêchent d'assimiler ces montants aux recouvrements supplémentaires durables.",
+        "source": "Cour des comptes, lutte contre la fraude fiscale, 2025 — https://www.ccomptes.fr/sites/default/files/2025-12/20251216-Lutte-contre-la-fraude-fiscale.pdf"
+      },
+      {
+        "idee_recue": "Une baisse de la fiscalité du capital entraîne automatiquement une hausse de l'investissement productif.",
+        "realite_empirique": "Les évaluations françaises des réformes intervenues à partir de 2018 identifient des réactions importantes de distribution des dividendes. L'effet productif général demeure plus difficile à établir et exige le suivi des actifs acquis, des créations d'entreprises et de l'emploi.",
+        "source": "France Stratégie, rapport final sur les réformes de la fiscalité du capital, 2023 — https://www.strategie.gouv.fr/files/files/Publications/Rapport/fs-2023-rapport-isf-quatrieme_rapport_complet_17octobre_2.pdf"
+      },
+      {
+        "idee_recue": "Une augmentation de dix points de TVA provoque mécaniquement une hausse de 10 % du prix TTC.",
+        "realite_empirique": "À prix hors taxe constant, le passage de 10 % à 20 % augmente le prix TTC de 9,09 %. Les évaluations de la restauration française révèlent en outre une transmission partielle et asymétrique des variations de TVA aux consommateurs, salariés et propriétaires.",
+        "source": "Benzarti et Carloni, IPP, 2018 — https://www.ipp.eu/note-ipp-n32-qui-a-beneficie-de-la-baisse-de-la-tva-dans-la-restauration-en-2009/"
+      },
+      {
+        "idee_recue": "Le niveau agrégé des impôts patrimoniaux suffit à mesurer l'équité successorale.",
+        "realite_empirique": "Les 99,1 Md€ d'impôts patrimoniaux français recensés par l'OCDE en 2024 regroupent des prélèvements différents. Les évaluations du CAE documentent des disparités d'imposition effective selon les actifs et les modes de transmission.",
+        "source": "OCDE, Revenue Statistics 2026 — https://www.oecd.org/en/publications/revenue-statistics-2026_fa604a27-en/france_16c4e18c-en.html ; CAE, Repenser l'héritage, 2021 — https://cae-eco.fr/static/pdf/cae-note069s.pdf"
+      },
+      {
+        "idee_recue": "Un investissement public qualifié de productif se finance automatiquement par ses retombées économiques.",
+        "realite_empirique": "L'expérience portugaise documente des sous-exécutions récurrentes de l'investissement public. Les multiplicateurs dépendent de la conjoncture, des capacités de production et de la qualité des projets. Les bénéfices sociaux et économiques anticipés peuvent être distincts des recettes fiscales effectivement perçues.",
+        "source": "OCDE, études économiques du Portugal, 2026 — https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en/full-report/strengthening-fiscal-policy-and-long-term-growth_0e777c26.html ; FMI, revue de littérature, 2023 — https://www.elibrary.imf.org/view/journals/001/2023/063/article-A001-en.xml"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "plafond-depense-achats",
+      "nom": "Plafonner la dépense et soumettre les écarts au Parlement",
+      "axe_strategique": "Consolidation budgétaire par maîtrise des engagements, renouvellement des achats et extinction de conventions",
+      "vision_directrice": "Donner la priorité à l'amélioration du solde public en déterminant les enveloppes disponibles avant les arbitrages ministériels. Concentrer les économies sur des achats renouvelables et des conventions externes identifiées, avec mesure du niveau de service et obligation publique d'expliquer les écarts. Réserver au Parlement la décision annuelle sur les dépenses. Accepter la disparition de certaines prestations et un coût initial de contrôle en contrepartie d'une discipline durable des engagements.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Plafond triennal glissant",
+          "description": "Fixer un plafond sur les crédits pilotables de l'État et des opérateurs couverts, avec réserve intégrée. Publier les écarts, leurs causes et les options de correction soumises au vote annuel du Parlement.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Renouvellement des achats et revue des conventions",
+          "description": "Regrouper les besoins comparables lors des renouvellements, mesurer les coûts complets à qualité constante et certifier les économies additionnelles. Examiner les conventions externes échues et les obligations résiduelles.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Encadrement des avantages fiscaux de substitution",
+          "description": "Soumettre au vote chiffré et à une date d'extinction tout avantage fiscal destiné à remplacer un soutien abandonné. Déduire son coût du rendement de la suppression.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Registre des marchés et des actifs",
+          "description": "Financer les composants logiciels durables reliant marchés, lots, factures, quantités, actifs, niveaux de service et échéances de maintenance afin de mesurer les économies réellement obtenues.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Rapprochement avec la trajectoire européenne",
+          "description": "Réconcilier chaque année le plafond national avec l'agrégat européen de dépenses nettes, identifier les administrations hors périmètre et présenter les écarts et leur calendrier de correction.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suède",
+          "politique": "Plafonds nominaux triennaux de dépenses et objectif de solde sur le cycle",
+          "resultat_observe": "La dette brute est passée d'environ 70 % du PIB au milieu des années 1990 à environ 43 % en 2015. La croissance et les soldes successifs ont également contribué au désendettement. Le dispositif a suscité des débats sur les investissements différés.",
+          "condition_transposition_france": "Délimiter les crédits effectivement pilotables, préserver le vote annuel et intégrer un suivi des besoins de maintenance et des investissements reportés.",
+          "source": "OCDE, Études économiques de la Suède, 2017",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/02/oecd-economic-surveys-sweden-2017_g1g75450/eco_surveys-swe-2017-en.pdf"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Frein fédéral à l'endettement corrigé du cycle économique depuis 2003",
+          "resultat_observe": "La dette fédérale nette est passée de 25,3 % du PIB en 2003 à 13,5 % en 2019, puis à 15,6 % en 2022 et 16,1 % en 2025. La pandémie a nécessité des aménagements des modalités d'amortissement des dépenses extraordinaires.",
+          "condition_transposition_france": "Adapter le compte public des écarts aux institutions françaises et européennes. Tenir compte du périmètre fédéral suisse, de l'autonomie monétaire et de la différence entre dette nette et dette brute.",
+          "source": "Département fédéral des finances, dette fédérale, données jusqu'en 2025",
+          "url": "https://www.efd.admin.ch/en/federal-debt"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Évaluation des programmes politiques par le CPB sur un scénario macroéconomique commun",
+          "resultat_observe": "L'exercice 2025-2028 a évalué les propositions de huit formations ou ensembles politiques participants, en explicitant les effets budgétaires, le calendrier et les conséquences distributives. Les résultats restent sensibles aux hypothèses économiques et administratives.",
+          "condition_transposition_france": "Donner aux évaluateurs un accès sécurisé aux données, rendre publiques les hypothèses contradictoires et conserver la possibilité d'arbitrages politiques explicites.",
+          "source": "CPB, Charted Choices 2025-2028, 2023",
+          "url": "https://www.cpb.nl/sites/default/files/omnidownload/Charted%20Choices%202025-2028.pdf"
+        },
+        {
+          "pays": "Portugal",
+          "politique": "Consolidation budgétaire accompagnée de sous-exécutions récurrentes de l'investissement public",
+          "resultat_observe": "Le déficit de 5,8 % du PIB en 2020 a laissé place à des excédents de 1,3 % en 2023 et de 0,5 % en 2024. Les retards d'investissement ont toutefois contribué à améliorer certains résultats financiers immédiats au prix d'engagements physiques différés.",
+          "condition_transposition_france": "Publier les réceptions, les retards, les abandons de projets et les besoins d'entretien en parallèle des économies budgétaires certifiées.",
+          "source": "OCDE, Études économiques du Portugal, 2026",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en/full-report/strengthening-fiscal-policy-and-long-term-growth_0e777c26.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Les services prioritaires gagnent en prévisibilité budgétaire. Les contribuables futurs bénéficient d'une amélioration du solde conditionnée à la persistance des économies nettes.",
+        "Les fournisseurs évincés, leurs salariés et les bénéficiaires locaux des conventions supprimées subissent les effets immédiats de l'ajustement.",
+        "Le regroupement des marchés peut réduire l'accès des PME à la commande publique et favoriser la concentration des fournisseurs.",
+        "Le coût initial des contrôles et des logiciels mobilise des crédits pendant plusieurs années avant l'apparition d'économies nettes.",
+        "La réduction des quantités achetées ou la disparition d'un service peut dégrader l'accessibilité et transférer des charges vers les collectivités ou les ménages."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": -0.31,
+        "depenses_central": -0.04,
+        "depenses_max": 0.11,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": 0.04,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Économies d'achat de 0,040 / 0,090 / 0,160 Md€ calculées sur 2 / 3 / 4 Md€ de lots admissibles avec 2 / 3 / 4 % de gains additionnels. Extinction de 0 / 500 / 1 500 conventions externes de 1 M€ avec abandon de 20 %, soit 0 / 0,100 / 0,300 Md€ d'économies de transferts. Fonctionnement supplémentaire de 0,100 Md€ pour 1 000 ETP à 100 000 € et investissement logiciel de 0,050 Md€ pour dix lots à 5 M€. Au centre, fonctionnement net +0,010 Md€, investissements +0,050 Md€ et transferts -0,100 Md€. Les dépenses nettes sont ordonnées numériquement de -0,310 à +0,110 Md€, conformément au schéma. Les scénarios du dossier donnent des soldes défavorable, central et favorable de -0,110 / +0,040 / +0,310 Md€. La référence exclut les économies DAE déjà programmées. Les coûts courent dès 2028 et les gains montent à 20 / 40 / 60 / 80 / 100 % jusqu'en 2032. Avec 0,030 Md€ de préparation en 2027, le cumul central 2027-2032 atteint -0,210 Md€. Une microsimulation des lots et des conventions est indispensable avant inscription ferme."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La maîtrise des coûts peut améliorer l'allocation des ressources à terme. Les coûts de transition, les suppressions de prestations et les réactions des fournisseurs rendent le bilan productif incertain."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les montants concernés sont trop faibles pour entraîner un effet significatif sur le niveau général des prix. Des réductions de prix peuvent intervenir sur certains marchés publics."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les recrutements dans les fonctions d'achat et de contrôle coexistent avec les pertes potentielles d'emploi chez les prestataires et organismes dont les conventions sont abandonnées."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les effets dépendent des prestations supprimées, des caractéristiques des nouveaux marchés et des déplacements éventuellement transférés aux usagers."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La distribution des économies dépend de l'identité des bénéficiaires des conventions et des services supprimés. Les ménages disposant de peu de solutions de remplacement peuvent être davantage exposés."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "Les articles 20 et 34 de la Constitution et la décision 2012-658 DC préservent les pouvoirs d'appréciation du Gouvernement et du Parlement. Le plafond impose une procédure de correction documentée compatible avec le vote financier annuel.",
+          "Les articles L. 2113-10 et L. 2113-11 du code de la commande publique encadrent l'allotissement et les exceptions. Les regroupements doivent préserver les conditions d'accès des fournisseurs.",
+          "L'extinction des conventions suppose de respecter les obligations contractuelles, les prestations exécutées et les missions légalement imposées.",
+          "Le rapprochement avec le règlement européen 2024/1263 exige une conversion en euros courants et la prise en compte du périmètre consolidé des dépenses nettes."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer d'identifiants communs pour les marchés, conventions, factures et actifs, avec suivi des coûts et fonctionnalités de rectification.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Identifier les charges déplacées vers les administrations locales et établir leur coût consolidé avant certification des économies.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "L'extinction de conventions externes peut réduire les prestations associatives et les services territoriaux."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Le regroupement des commandes peut concentrer les fournisseurs et fragiliser les PME dépendantes des marchés publics."
+        },
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "tension",
+          "description": "Les achats spécialisés des établissements doivent être isolés des familles banalisées et leurs niveaux de service contrôlés."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "tension",
+          "description": "Une réduction d'achat affectant la continuité des soins peut générer des coûts ultérieurs supérieurs aux économies immédiates."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "synergie",
+          "description": "Le suivi documenté du plafond facilite le rapprochement avec les engagements budgétaires européens."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'assiette initiale de 25 Md€ d'achats généraux était excessive. Elle est ramenée à 3 Md€ au centre à partir du rapprochement avec les 4,6 Md€ de prestations et fournitures générales ministérielles recensées par la DAE.",
+        "Les gains d'achat déjà déclarés appartiennent à la référence et sont exclus du rendement supplémentaire. Chaque gain doit être certifié sur un lot identifié.",
+        "Les coûts annuels de contrôle et d'investissement de 0,150 Md€ sont explicitement déduits des économies brutes centrales de 0,190 Md€.",
+        "Le solde annuel central de +0,040 Md€ coexiste avec un coût cumulé de 0,210 Md€ sur 2027-2032. Même cinq années supplémentaires à rendement constant laissent un cumul légèrement négatif fin 2037.",
+        "Les économies doivent intégrer les avenants, les coûts de changement de fournisseur, la maintenance différée et les charges reprises par d'autres administrations.",
+        "Le plafond repose sur une obligation d'explication et de correction parlementaire compatible avec l'annualité budgétaire."
+      ]
+    },
+    {
+      "id": "tva-hebergement-cfe",
+      "nom": "Déplacer une part de la CFE vers la consommation d'hébergement",
+      "axe_strategique": "Réorientation de l'imposition vers la consommation avec compensation ciblée et réduction des coûts fixes des entreprises",
+      "vision_directrice": "Élargir l'application du taux normal de TVA à une catégorie cohérente d'hébergement marchand et employer le produit supplémentaire à une compensation ciblée des ménages ainsi qu'à un dégrèvement général de cotisation foncière des entreprises. Assumer une hausse potentielle des prix touristiques et une contraction des marges ou de l'activité des hébergeurs en contrepartie d'une réduction de la fiscalité foncière économique. Conditionner le dégrèvement au produit fiscal constaté et protéger les ménages éligibles dès l'entrée en vigueur.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Normalisation de la TVA sur l'hébergement",
+          "description": "Appliquer le taux normal de 20 % à la catégorie validée d'hébergement marchand métropolitain actuellement soumise au taux de 10 %. Instituer un dégrèvement général de CFE proportionnel à la cotisation effectivement due.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Compensation ciblée des ménages",
+          "description": "Verser une allocation avant ou simultanément à la hausse de TVA selon le revenu par unité de consommation. Retenir une enveloppe correspondant à 2,5 millions de ménages équivalents à 200 €, avec sortie progressive du dispositif.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Infrastructure informatique de compensation",
+          "description": "Développer les composants durables permettant d'apparier foyers fiscaux, ménages et avis de CFE, de rectifier les données familiales et de permettre le traitement des recours.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Liquidation annuelle du dégrèvement de CFE",
+          "description": "Confier à la DGFiP le calcul du coefficient national de dégrèvement à partir du produit de TVA disponible après compensation et frais. Publier les effets et les compensations par collectivité.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Conformité de la réforme au droit européen",
+          "description": "Valider le périmètre de TVA et la neutralité entre prestations concurrentes, examiner le caractère général du dégrèvement et intégrer les modifications de recettes à la surveillance budgétaire européenne.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "TVA à taux normal de 25 % depuis 1992 et assiette relativement large",
+          "resultat_observe": "Le ratio de rendement de la TVA est passé de 0,55 en 1995 à 0,65 en 2021 puis 0,66 en 2022, contre 0,58 en moyenne OCDE. La composition de la consommation et la conformité fiscale influencent également ces résultats.",
+          "condition_transposition_france": "Identifier les ménages exposés, verser la compensation avant la hausse des prix et tenir compte des différences entre les systèmes de protection sociale et de financement public.",
+          "source": "OCDE, Consumption Tax Trends, Danemark, 2024",
+          "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/consumption-tax-trends/consumption-tax-trends-denmark.pdf"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Fiscalité communale de l'entreprise et incidence sur la rémunération des salariés",
+          "resultat_observe": "Une étude exploitant environ 6 800 modifications locales d'imposition sur vingt ans estime qu'environ la moitié du surcroît d'impôt étudié est supportée par les salariés. Les effets varient entre entreprises et travailleurs.",
+          "condition_transposition_france": "Apparier les établissements, les rôles fiscaux et les données salariales. La Gewerbesteuer allemande et la CFE française reposent sur des assiettes différentes, ce qui limite la transposition quantitative.",
+          "source": "Fuest, Peichl et Siegloch, American Economic Review, 2018",
+          "url": "https://doi.org/10.1257/aer.20130570"
+        },
+        {
+          "pays": "France",
+          "politique": "Réduction sectorielle de la TVA dans la restauration en 2009, contre-exemple documenté",
+          "resultat_observe": "Environ trente mois après le passage de 19,6 % à 5,5 %, les prix avaient diminué de 1,9 %, les coûts salariaux augmenté de 4,1 %, les fournitures de 5 % et les bénéfices des propriétaires d'environ 24 %. La transmission aux consommateurs est restée limitée.",
+          "condition_transposition_france": "Estimer séparément les effets sur les prix, les marges, les fournisseurs et l'emploi. Tenir compte de l'asymétrie observée entre hausses et baisses de TVA.",
+          "source": "Benzarti et Carloni, IPP, 2018",
+          "url": "https://www.ipp.eu/note-ipp-n32-qui-a-beneficie-de-la-baisse-de-la-tva-dans-la-restauration-en-2009/"
+        },
+        {
+          "pays": "Suède",
+          "politique": "Réforme fiscale de 1991 et sous-financement initial des réductions de taux",
+          "resultat_observe": "Les baisses de taux ont produit rapidement leurs effets tandis que les élargissements d'assiette ont rapporté moins qu'attendu dans un contexte de crise économique et bancaire. Le FMI documente le déséquilibre initial de la réforme.",
+          "condition_transposition_france": "Déclencher le dégrèvement de CFE après constat du premier produit de TVA et documenter les conséquences budgétaires de toute anticipation.",
+          "source": "FMI, évaluation rétrospective de la réforme fiscale suédoise, 2001",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2001/169/article-A001-en.xml"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Les établissements redevables de CFE bénéficient d'une réduction de leurs coûts fixes, dont l'effet sur les marges, les salaires, les loyers et les implantations demeure à mesurer.",
+        "Les ménages dont l'allocation dépasse la hausse de TVA effectivement supportée gagnent du pouvoir d'achat. Les voyageurs non compensés supportent une charge supplémentaire.",
+        "Les hébergeurs à faible marge et les établissements déjà exonérés de CFE peuvent subir une baisse de réservations sans bénéficier du dégrèvement.",
+        "Les travailleurs saisonniers sont exposés à une baisse de l'activité touristique dans les territoires où la demande est sensible aux prix.",
+        "Les collectivités peuvent perdre une partie de leur autonomie fiscale malgré une compensation financière nationale mobilisant les recettes de TVA."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.65,
+        "depenses_central": 0.65,
+        "depenses_max": 0.65,
+        "recettes_min": 0.65,
+        "recettes_central": 0.65,
+        "recettes_max": 0.65,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Assiette finale HT simulée de 10 / 14 / 18 Md€, correspondant à 100 / 140 / 180 millions de nuitées-prestations équivalentes à 100 € HT. Application de dix points supplémentaires de TVA avec 70 / 75 / 80 % de rendement conservé, soit 0,700 / 1,050 / 1,440 Md€ de recettes supplémentaires. Dégrèvement non remboursable au-delà de la CFE effectivement due, ajusté à 0,050 / 0,400 / 0,790 Md€. Recettes fiscales nettes de 0,650 Md€ dans les trois scénarios. Dépenses annuelles de 0,500 Md€ de transferts pour 2,5 millions de ménages équivalents à 200 €, 0,100 Md€ de fonctionnement pour un million d'interventions à 100 € et 0,050 Md€ d'investissements pour cinq lots logiciels à 10 M€. Compensation des flux entre administrations neutralisée en consolidation. Neutralité annuelle conditionnelle au fait que la TVA supplémentaire couvre au moins 0,650 Md€. La CFE centrale abandonnée représente environ 4,8 % du produit historique de 2025. Préparation de 0,050 Md€ en 2027, application de la TVA et versement de l'allocation en 2028, dégrèvement à partir de 2029. Cumul central 2027-2032 de +0,350 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La réduction de CFE peut favoriser le maintien d'établissements et certains investissements. La hausse de TVA peut simultanément réduire l'activité touristique. Le bilan agrégé dépend des élasticités et de l'incidence effective."
+        },
+        "inflation": {
+          "tendance": "positif",
+          "explication": "La hausse de TVA peut produire une augmentation ponctuelle des prix de l'hébergement. La hausse TTC serait de 9,09 % à répercussion intégrale et prix HT constant, avec un effet agrégé limité."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "La réduction d'un impôt fixe des entreprises peut préserver certains emplois. Le recul potentiel des nuitées et des marges expose les salariés de l'hébergement, particulièrement les saisonniers."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les émissions peuvent évoluer avec le volume des séjours, les destinations choisies, les modes de transport et les activités favorisées par le dégrèvement."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La compensation améliore la situation relative de certains ménages modestes. La répartition finale dépend du non-recours, des dépenses d'hébergement et des effets sur les revenus salariaux."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article 98 de la directive TVA limite à deux les taux réduits ordinaires. La variante applique le taux normal existant de 20 % à la catégorie retenue.",
+          "La neutralité fiscale entre prestations concurrentes, le traitement des offres mixtes et les régimes territoriaux particuliers doivent être vérifiés avant le vote.",
+          "L'article 72-2 de la Constitution impose d'examiner la part déterminante des ressources propres des collectivités. Une compensation budgétaire intégrale ne suffit pas nécessairement à résoudre la question de l'autonomie financière.",
+          "Le dégrèvement repose sur une règle générale. Toute variante sélective doit être évaluée au regard des articles 107 et 108 du TFUE et suspendue si une notification préalable est nécessaire.",
+          "Les critères de l'allocation et ses modalités de recours doivent respecter l'égalité devant les charges publiques.",
+          "La qualification comptable du dégrèvement dépendra du texte voté et de son plafonnement à l'impôt effectivement dû."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer d'un système opérationnel d'identification, de paiement et de recours permettant la compensation effective des ménages avant la hausse de TVA.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Connaître les rôles de CFE et établir les mécanismes de compensation et les ratios de ressources propres de chaque catégorie de collectivités.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Valider la conformité du périmètre de TVA, du dégrèvement général et de son traitement dans la trajectoire budgétaire européenne.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "La hausse de TVA modifie les prix, la fréquentation, les marges des hébergeurs et l'attractivité relative des destinations françaises."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Les réactions de l'emploi saisonnier et l'incidence salariale du dégrèvement doivent être mesurées à partir des données DSN."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Le dégrèvement réduit conditionnellement les coûts fixes des établissements redevables de CFE, avec des effets potentiels sur le maintien des implantations."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Les seuils d'éligibilité des compensations fiscales et énergétiques doivent être rapprochés pour limiter les effets cumulés de sortie des dispositifs."
+        },
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "tension",
+          "description": "La réforme modifie la composition des ressources fiscales locales et peut affaiblir les incitations territoriales liées à l'accueil d'entreprises."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La création d'un taux sectoriel intermédiaire de 15 % est écartée en raison des limites imposées par la directive TVA. La catégorie retenue passe au taux normal de 20 %.",
+        "Les dépenses fiscales d'hébergement figurant dans le PLF correspondent à une fraction du coût de TVA supportée par l'État. L'assiette est reconstruite par unités de consommation finale admissibles.",
+        "Le coefficient de rendement conservé intègre la contraction des ventes, les pertes de TVA au taux antérieur, les modifications de composition et les difficultés résiduelles de recouvrement, avec une seule déduction de ces effets.",
+        "La compensation initialement envisagée pour six millions de ménages créerait un déficit de 0,300 Md€ avant dégrèvement. L'enveloppe révisée correspond à 2,5 millions de ménages équivalents à 200 €.",
+        "Le dégrèvement général est ajusté au produit constaté et commence en 2029. Si les recettes deviennent inférieures aux charges incompressibles, le dégrèvement est annulé et le déficit résiduel comptabilisé.",
+        "L'impossibilité opérationnelle de verser la compensation à temps impose de différer la réforme pour l'ensemble de la catégorie concernée.",
+        "Les compensations financières entre l'État et les collectivités sont neutralisées dans le solde public consolidé."
+      ]
+    },
+    {
+      "id": "renovation-par-redeploiement",
+      "nom": "Convertir des aides courantes en actifs publics entretenus",
+      "axe_strategique": "Redéploiement budgétaire à solde constant vers des investissements publics durables",
+      "vision_directrice": "Réorienter des transferts courants effectivement supprimables vers la rénovation de bâtiments publics existants, en privilégiant la continuité des missions, les années d'usage supplémentaires et l'accessibilité territoriale. Subordonner les nouveaux travaux à l'extinction certifiée des conventions et au financement préalable de l'exploitation des équipements déjà rénovés. Assumer la disparition de certains services de promotion et de conseil aux entreprises pour améliorer durablement les conditions d'utilisation du patrimoine public.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Certification des crédits externes libérés",
+          "description": "Recenser les conventions de promotion et de conseil, distinguer les prestations marchandes des transferts externes, vérifier les obligations contractuelles restantes et certifier les crédits libérés avant tout nouvel engagement.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Sélection des projets en coût complet",
+          "description": "Exiger un diagnostic contradictoire du bâtiment, deux solutions techniques et un coût intégrant les fermetures, les besoins de relogement, les aléas et l'entretien futur. Publier les arbitrages territoriaux.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Travaux de rénovation par tranches",
+          "description": "Financer les améliorations durables prolongeant la durée d'usage des actifs publics. Comptabiliser les travaux exécutés, suivre leur réception physique et mesurer les interruptions de service évitées avec le propriétaire.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Contrôle des aides fiscales de remplacement",
+          "description": "Identifier toute substitution fiscale à une convention supprimée et réduire l'enveloppe de rénovation du coût consolidé correspondant, après qualification comptable du dispositif.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Qualification européenne des investissements",
+          "description": "Intégrer les travaux nationaux à la trajectoire de dépenses nettes européennes et examiner les usages économiques susceptibles de constituer des aides d'État. Le chiffrage repose exclusivement sur des financements nationaux.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Portugal",
+          "politique": "Consolidation des finances publiques avec difficultés d'exécution de l'investissement",
+          "resultat_observe": "Le Portugal a ramené sa dette à 93,6 % du PIB en 2024 après une baisse d'environ quarante points depuis 2020. L'OCDE relève parallèlement des sous-exécutions récurrentes de dépenses d'investissement susceptibles de dégrader les actifs futurs.",
+          "condition_transposition_france": "Conditionner le suivi financier aux travaux effectivement réalisés, aux réceptions et à la prise en compte des coûts de retard et d'exploitation.",
+          "source": "OCDE, Études économiques du Portugal, 2026",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en/full-report/strengthening-fiscal-policy-and-long-term-growth_0e777c26.html"
+        },
+        {
+          "pays": "Suède",
+          "politique": "Cadre d'excédent budgétaire et réexamen des objectifs face aux besoins d'investissement",
+          "resultat_observe": "Après plusieurs années de discipline budgétaire et de désendettement, la Suède a débattu du coût des excédents durables pour l'investissement. L'OCDE rapporte en 2025 un accord visant l'équilibre budgétaire sur le cycle à partir de 2027.",
+          "condition_transposition_france": "Assurer une visibilité pluriannuelle aux projets tout en préservant le financement de l'entretien et la capacité effective des maîtres d'ouvrage.",
+          "source": "OCDE, Études économiques de la Suède, 2025",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-sweden-2025_75e94b2f-en/full-report/the-swedish-economy-faces-headwinds_aa0d5d3d.html"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Frein à l'endettement et correction des dépenses fédérales extraordinaires",
+          "resultat_observe": "La pandémie a conduit à modifier le calendrier d'amortissement des dépenses extraordinaires. Le déficit du compte correspondant atteignait encore 26,3 milliards de francs à la fin de 2025, illustrant les contraintes de correction des engagements budgétaires.",
+          "condition_transposition_france": "Rendre visibles les coûts futurs et les engagements restant à financer, en particulier les charges d'exploitation et de maintenance des équipements livrés.",
+          "source": "Administration fédérale des finances, suivi du respect du frein à l'endettement, documentation arrêtée en 2026",
+          "url": "https://www.efv.admin.ch/en/compliance-with-the-debt-brake"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Les usagers et les agents des équipements rénovés gagnent en continuité des services, en accessibilité et en qualité des conditions d'accueil.",
+        "Les entreprises de travaux bénéficient des chantiers. Les entreprises privées de prestations mutualisées de promotion ou de conseil et leurs fournisseurs supportent les suppressions.",
+        "Les petites collectivités risquent d'être défavorisées par leur moindre capacité à préparer des projets techniques et des dossiers administratifs.",
+        "Les arbitrages territoriaux peuvent conduire à financer des bâtiments à coût unitaire élevé lorsque leur fermeture imposerait des déplacements importants aux usagers.",
+        "L'augmentation progressive des frais d'exploitation réduit, à enveloppe constante, la capacité à lancer de nouveaux chantiers après 2032."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0,
+        "depenses_central": 0,
+        "depenses_max": 0,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Extinction de 24 / 48 / 72 conventions externes distinctes à 0,5 M€, libérant 0,012 / 0,024 / 0,036 Md€ de transferts. Investissements de 0,010 / 0,020 / 0,030 Md€ pour 1 / 2 / 3 équivalents-chantiers à 10 M€. Expertises de 0,0005 / 0,0010 / 0,0015 Md€ pour 2 / 4 / 6 interventions à 0,25 M€. Exploitation différentielle de 0,0015 / 0,0030 / 0,0045 Md€ pour 3 / 6 / 9 sites à 0,5 M€ par an. Fonctionnement central +0,004 Md€, investissements +0,020 Md€, transferts -0,024 Md€. Neutralité annuelle conditionnelle à la certification des crédits et à la calibration des travaux. Quatre diagnostics préparatoires de 0,25 M€ en 2027 produisent un coût cumulé central 2027-2032 de 0,001 Md€. Deux chantiers annuels à partir de 2029 conduisent à six sites entretenus en 2032 et huit en 2033. À enveloppe de 0,024 Md€ maintenue en 2033, le budget de travaux est ramené à 0,019 Md€ après exploitation et expertises. Les dépassements éventuels sont enregistrés en dépense dans l'exercice concerné."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "De meilleurs actifs publics peuvent préserver la continuité de services utiles à l'activité économique et mobiliser les entreprises de travaux. L'effet agrégé attendu demeure modeste et dépend de la valeur des prestations supprimées."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe limitée et le redéploiement de dépenses existantes réduisent l'effet sur les prix agrégés. Des tensions sectorielles restent possibles lorsque la capacité des entreprises de travaux est insuffisante."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les chantiers soutiennent l'emploi dans le bâtiment, tandis que la suppression des conventions réduit l'activité des prestataires de conseil et de promotion."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les rénovations peuvent améliorer la performance énergétique et limiter certaines mobilités contraintes. Le bilan dépend des travaux retenus, des usages futurs et de leur empreinte de réalisation."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "La préservation d'équipements publics accessibles peut améliorer les conditions de vie des populations disposant de peu d'alternatives, sous réserve d'une sélection territoriale adéquate."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les conventions en cours, les contreparties déjà exécutées et les missions légalement obligatoires doivent être respectées lors de la suppression des soutiens.",
+          "L'autorisation des crédits relève du vote financier annuel et les maîtres d'ouvrage conservent leurs compétences et obligations contractuelles.",
+          "Le SEC 2010 implique une classification distincte des améliorations durables, des expertises génériques et de l'entretien courant. Les dotations entre administrations sont neutralisées en consolidation.",
+          "Les bâtiments utilisés pour une activité économique peuvent présenter un avantage sélectif au sens du droit des aides d'État.",
+          "L'article 108 paragraphe 3 du TFUE impose de suspendre l'exécution des aides nouvelles soumises à notification jusqu'à leur autorisation, sauf exemption applicable et démontrée.",
+          "Les travaux financés nationalement sont intégrés à l'agrégat européen pertinent de dépenses nettes."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Identifier le propriétaire, le maître d'ouvrage compétent, les engagements contractuels et le financement de l'entretien sur la durée de vie de chaque projet.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Utiliser des hypothèses énergétiques communes et rattacher les économies constatées à un identifiant unique de bâtiment et de projet.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Mettre à disposition les diagnostics des bâtiments éducatifs concernés, les contraintes d'accueil et les calendriers de fermeture possibles.",
+          "criticite": "moderee"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Établir les exigences de continuité du service et les coûts différentiels liés aux travaux sur les éventuels bâtiments sanitaires retenus.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "Les rénovations peuvent prolonger la durée d'usage des bâtiments éducatifs et préserver des jours d'enseignement. Les dépenses sont comptées une seule fois."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les travaux peuvent réduire les interruptions liées à la dégradation des bâtiments de soins et d'accueil, sous réserve d'un calendrier compatible avec les activités."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "synergie",
+          "description": "Le maintien d'équipements publics de proximité peut améliorer l'accessibilité des services dans les territoires faiblement dotés."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "L'extinction des conventions de promotion et de conseil peut retirer des prestations utiles aux entreprises bénéficiaires."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Certaines exploitations peuvent perdre l'accès à des prestations de conseil mutualisées financées par les conventions supprimées."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "Les rénovations retenues peuvent dégager des économies énergétiques mesurables, attribuées une seule fois après constat."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'assiette initiale de 800 M€ de promotion dépassait très largement la subvention prévue pour Business France sur le programme 134 en 2026. Le nouveau scénario retient 48 conventions externes de 0,5 M€ au centre, sous réserve d'identification.",
+        "Les crédits sont libérés uniquement après vérification de leur caractère externe, de l'extinction effective des obligations et de l'absence de double compte avec d'autres dispositifs.",
+        "Les travaux sont budgétés à partir de leur réalisation effective selon le SEC 2010. Les expertises génériques et l'entretien courant sont classés en fonctionnement.",
+        "Les frais d'exploitation de 0,003 Md€ pour six sites sont intégrés en 2032. Les coûts des cohortes livrées augmentent ensuite et réduisent automatiquement les crédits disponibles pour de nouveaux travaux.",
+        "À partir de 2033, une enveloppe constante de 0,024 Md€ ne permet plus de financer deux chantiers complets à 10 M€ par an après entretien et expertises.",
+        "En l'absence de conventions certifiées, l'enveloppe de nouveaux engagements est nulle. L'exploitation des actifs déjà livrés demeure financée et les dépassements sont comptabilisés.",
+        "Les projets dont la qualification au regard des aides d'État demeure incertaine peuvent être remplacés par des bâtiments affectés à des usages publics non économiques, après expertise."
+      ]
+    },
+    {
+      "id": "contribution-transmissions-cumulees",
+      "nom": "Faire contribuer les grandes transmissions reçues par un même bénéficiaire",
+      "axe_strategique": "Progressivité patrimoniale fondée sur le cumul individuel des transmissions et amélioration du solde",
+      "vision_directrice": "Introduire une contribution additionnelle de 5 % sur la fraction nouvelle des transmissions dépassant un cumul individuel d'un million d'euros constants 2026, tous donateurs compris dans le champ légal à partir de 2028. Maintenir les droits ordinaires et affecter les recettes supplémentaires à l'amélioration du solde public. Privilégier l'équité entre bénéficiaires selon le patrimoine effectivement reçu, avec un plafonnement de la contribution et des possibilités de paiement différé pour les actifs illiquides. Assumer les contraintes nouvelles sur la transmission familiale et les coûts de valorisation et de contrôle.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contribution marginale sur les transmissions cumulées",
+          "description": "Taxer à 5 % la fraction nouvelle des transmissions franchissant ou dépassant le seuil cumulé individuel de 1 M€ constants 2026 depuis 2028, après dettes justifiées. Définir les actifs compris, le démembrement et l'exclusion proposée des transmissions au décès entre conjoints ou partenaires de PACS.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Plafonnement et paiement différé",
+          "description": "Limiter la contribution au reliquat positif entre 50 % de la valeur nette de la mutation et les droits ordinaires déjà dus. Autoriser un paiement rémunéré sur cinq ans au maximum en cas d'illiquidité démontrée, avec sûretés proportionnées et recours.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Registre prospectif individuel des transmissions",
+          "description": "Créer une infrastructure durable enregistrant par bénéficiaire les valeurs, dates, fractions déjà soumises à contribution, décisions rectificatives et échéances, avec des droits d'accès et de correction des données.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Contrôle des valorisations et suivi du recouvrement",
+          "description": "Apparier les actes notariés, les dons déclarés et les informations relatives aux actifs particuliers. Publier par cohorte les droits bruts, décotes, imputations, pertes de droits ordinaires, irrécouvrables et encaissements.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Territorialité et coordination fiscale internationale",
+          "description": "Appliquer des critères symétriques aux actifs comparables, définir la territorialité et organiser l'imputation des impôts étrangers comparables dans les limites prévues par la loi et les conventions, avec procédure de preuve accessible.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Réduction puis suppression de l'impôt sur la fortune entre 1989 et 1997",
+          "resultat_observe": "L'étude sur données administratives identifie des réactions des patrimoines déclarés, particulièrement au sommet de leur distribution. Ces réponses associent des changements d'épargne, de composition des actifs et de valorisation.",
+          "condition_transposition_france": "Distinguer les réponses d'accumulation patrimoniale et les changements de qualification fiscale des comportements de transmission. Une taxe successorale événementielle exige ses propres paramètres d'incidence.",
+          "source": "Jakobsen et coauteurs, étude publiée en 2020, NBER Working Paper 24371",
+          "url": "https://www.nber.org/papers/w24371"
+        },
+        {
+          "pays": "Danemark et Suède",
+          "politique": "Étude des effets migratoires des variations de fiscalité annuelle des grandes fortunes dans les pays scandinaves",
+          "resultat_observe": "Une hausse d'un point du taux supérieur annuel est associée, dans l'étude, à une réduction d'environ 2 % du nombre de contribuables fortunés présents. Les pertes agrégées estimées par ce canal atteignent 0,02 % pour l'emploi et 0,10 % pour la valeur ajoutée.",
+          "condition_transposition_france": "Traiter ces résultats comme une indication des mécanismes de mobilité. La fréquence, l'assiette et le fait générateur de la contribution successorale française diffèrent de ceux d'un impôt annuel sur la fortune.",
+          "source": "Jakobsen et coauteurs, NBER Working Paper 32153, révision 2026",
+          "url": "https://www.nber.org/papers/w32153"
+        },
+        {
+          "pays": "Pays de l'OCDE",
+          "politique": "Fiscalité des transmissions, régimes préférentiels et taxation fondée sur le bénéficiaire",
+          "resultat_observe": "L'analyse comparative documente l'érosion des assiettes liée aux régimes propres à certains actifs et aux différences de traitement des donations. Une taxation cumulée permet d'améliorer la cohérence entre bénéficiaires recevant des montants comparables.",
+          "condition_transposition_france": "Disposer d'un registre individuel durable, de méthodes cohérentes de valorisation et de possibilités de paiement différé pour les actifs illiquides, avec contrôle du coût fiscal des dérogations.",
+          "source": "OCDE, Inheritance Taxation in OECD Countries, 2021",
+          "url": "https://www.oecd.org/en/publications/inheritance-taxation-in-oecd-countries_e2879a7d-en/full-report/component-6.html"
+        },
+        {
+          "pays": "France",
+          "politique": "Réformes de la fiscalité du capital et modification des comportements déclaratifs",
+          "resultat_observe": "Les évaluations des réformes engagées à partir de 2018 documentent des réactions importantes de distribution des dividendes. Elles mettent en évidence la nécessité de distinguer les modifications de forme de revenu, de calendrier et d'investissement réel.",
+          "condition_transposition_france": "Mesurer les anticipations de donations, les modifications des modes de détention, les pertes de droits ordinaires et les éventuelles cessions réelles d'actifs à partir des données individuelles.",
+          "source": "France Stratégie, rapport final sur les réformes de la fiscalité du capital, 2023",
+          "url": "https://www.strategie.gouv.fr/files/files/Publications/Rapport/fs-2023-rapport-isf-quatrieme_rapport_complet_17octobre_2.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Les bénéficiaires de transmissions modestes gagnent en égalité relative devant l'impôt. La variante ne prévoit aucun transfert monétaire en leur faveur.",
+        "Les grands héritiers dépassant le seuil supportent un prélèvement additionnel et des obligations nouvelles de déclaration et de valorisation.",
+        "Les repreneurs familiaux, agriculteurs et cohéritiers en indivision peuvent rencontrer des difficultés de liquidité malgré la valeur économique des biens transmis.",
+        "Le paiement différé peut limiter les ventes contraintes, mais crée des coûts de garantie et un décalage entre l'amélioration du solde comptable et les encaissements.",
+        "Les stratégies d'anticipation, de répartition familiale des transmissions, de changement de détention ou de résidence peuvent réduire le rendement attendu et accroître les coûts de contrôle."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.08,
+        "depenses_central": 0.1,
+        "depenses_max": 0.12,
+        "recettes_min": 0.035,
+        "recettes_central": 0.125,
+        "recettes_max": 0.5,
+        "solde_net_central": 0.025,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Produit théorique de 0,100 / 0,250 / 0,750 Md€, calculé sur 2 500 / 5 000 / 10 000 bénéficiaires recevant une fraction nouvelle taxable de 0,8 / 1,0 / 1,5 M€ au taux de 5 %. Après conservation de 60 / 70 / 80 % du produit pour tenir compte des comportements, du plafond, des imputations internationales et des irrécouvrables, recettes nouvelles de 0,060 / 0,175 / 0,600 Md€. Érosion distincte des droits ordinaires à hauteur de 10 000 € par bénéficiaire, soit 0,025 / 0,050 / 0,100 Md€. Recettes nettes de 0,035 / 0,125 / 0,500 Md€. Fonctionnement de 0,060 / 0,080 / 0,100 Md€ pour 600 / 800 / 1 000 ETP à 100 000 €, plus 0,020 Md€ d'investissement pour quatre lots logiciels à 5 M€. Soldes de -0,045 / +0,025 / +0,380 Md€. Préparation de 0,020 Md€ en 2027, coûts récurrents dès 2028, montée en charge du produit net de 20 / 40 / 60 / 80 / 100 % entre 2028 et 2032. Cumul central 2027-2032 de -0,145 Md€. Avec 25 % de la contribution recouvrable différés et remboursés sur cinq ans, la hausse centrale des créances financières atteint 0,02625 Md€ en 2032. La variation de trésorerie est ainsi de -0,00125 Md€ au centre, hors intérêts et autres décalages. La fourchette de trésorerie correspondante est -0,054 / -0,00125 / +0,290 Md€. Les créances recouvrables différées sont distinguées du solde SEC 2010."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La modification de l'imposition peut influencer les comportements de transmission, l'allocation du capital et la continuité des entreprises familiales. Les effets macroéconomiques de cette contribution de taille limitée demeurent incertains."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "La contribution concerne des mutations patrimoniales spécifiques et son rendement est modeste relativement à l'économie française. Un effet significatif sur les prix de consommation paraît peu probable."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les recrutements de contrôle coexistent avec des risques de difficultés pour certaines transmissions d'entreprises. Les facilités de paiement peuvent atténuer les conséquences sur la continuité d'exploitation."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "La contribution ne cible directement aucune activité selon son intensité carbone. Les éventuels changements de détention d'actifs rendent les effets indirects difficiles à identifier."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "Le prélèvement supplémentaire sur les grandes transmissions renforce la progressivité effective entre bénéficiaires. L'ampleur de la réduction des inégalités patrimoniales dépend des comportements et du rendement réellement recouvré."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article 34 de la Constitution exige que les éléments essentiels de la contribution, notamment le fait générateur, l'assiette et le taux, soient définis par le législateur.",
+          "L'égalité devant les charges publiques et le contrôle de proportionnalité imposent d'examiner les charges individuelles excessives, les différences de traitement et les modalités de valorisation.",
+          "Le plafond de 50 % de la valeur nette de la mutation constitue un choix politique applicable à la contribution supplémentaire. Sa constitutionnalité exige une justification propre au dispositif.",
+          "Le rappel fiscal des donations prévu par l'article 784 du CGI et les barèmes des droits ordinaires de l'article 777 doivent conserver leur calcul distinct.",
+          "Le droit européen de libre circulation des capitaux et la jurisprudence CJUE C-670/21 imposent de justifier les différences de traitement relatives aux actifs étrangers et aux situations internationales.",
+          "La protection conventionnelle du droit au respect des biens impose un contrôle de proportionnalité du prélèvement et des modalités de recouvrement.",
+          "Le SEC 2010 classe les droits de mutation concernés parmi les impôts en capital D.91 et impose de distinguer les droits recouvrables, les irrécouvrables et les variations d'actifs financiers."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Créer un historique individuel prospectif sécurisé, rectifiable et compatible avec l'appariement des données fiscales, notariales et patrimoniales.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Documenter les conventions applicables, la territorialité des transmissions, les imputations d'impôts étrangers et la conformité à la libre circulation des capitaux.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Disposer de données permettant de valoriser les droits immobiliers transmis et d'identifier les situations d'indivision ou d'illiquidité.",
+          "criticite": "moderee"
+        },
+        {
+          "theme_cible": "13-agriculture-alimentation",
+          "condition_requise": "Documenter les valorisations et les besoins de liquidité des exploitations faisant l'objet de transmissions familiales.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Les transmissions d'entreprises peuvent nécessiter des liquidités supplémentaires et des sûretés susceptibles d'affecter la continuité des reprises familiales."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "La taxation additionnelle des transmissions de biens agricoles peut accroître les contraintes de financement des repreneurs et le risque de cession d'actifs."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "tension",
+          "description": "Les héritiers de biens immobiliers illiquides ou en indivision peuvent être incités à vendre. Les délais de paiement et les garanties doivent être évalués."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "Le registre prospectif améliore la traçabilité des droits reçus, sous réserve de financer ses composants spécifiques et d'organiser les procédures de rectification."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La base taxable est uniquement la fraction nouvelle franchissant ou dépassant le seuil individuel depuis 2028. Formellement, B = max(0, S + X - K) - max(0, S - K), avec S le cumul antérieur, X la transmission nouvelle nette et K le seuil indexé.",
+        "Le stock de patrimoine enregistré, les plus-values sans nouvelle mutation, les droits ordinaires globaux et le coût théorique des exonérations ne constituent pas des bases annuelles directement taxables.",
+        "L'assiette initialement supposée de 10 000 bénéficiaires recevant chacun 2 M€ nouvellement taxables est remplacée par une simulation décomposant explicitement les effectifs et les fractions nouvelles. Les hypothèses centrales correspondent à 5 000 bénéficiaires et 1 M€ de fraction nouvelle.",
+        "La contribution avant imputation internationale est bornée par min(0,05 × B, max(0, 0,50 × V - D)), avec V la valeur nette nouvelle et D les droits ordinaires de la même mutation.",
+        "Les pertes de droits ordinaires figurent séparément de la décote appliquée à la nouvelle contribution. Une microsimulation individuelle doit écarter les doubles comptes comportementaux.",
+        "Le paiement différé rémunéré sur cinq ans, les sûretés proportionnées et l'expertise contradictoire répondent aux difficultés de liquidité des repreneurs et cohéritiers.",
+        "Les coûts de contrôle et de registre sont engagés dès 2028, entraînant un coût cumulé de 0,145 Md€ sur 2027-2032 malgré un rendement annuel central positif en 2032.",
+        "La comptabilisation des créances recouvrables est distinguée de leur encaissement. Le gain annuel central de 25 M€ en SEC 2010 coexiste avec une variation de trésorerie de -1,25 M€ sous le calendrier de différé retenu.",
+        "Les coefficients empiriques observés pour les impôts annuels sur la fortune dans les pays scandinaves ne sont appliqués à aucune assiette successorale française."
+      ]
+    }
+  ]
+}
