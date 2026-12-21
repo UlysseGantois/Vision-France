@@ -1,6 +1,6 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 13 / 18 thèmes validés**
+**Progression globale : 14 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | 11 | `11-drogues-addictions` | Drogues et addictions | `DONE` | 4 | OK (9250 mots) | 2026-12-21 |
 | 12 | `12-fiscalite-finances-publiques` | Fiscalité et finances publiques | `DONE` | 4 | OK (14938 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
 | 13 | `13-agriculture-alimentation` | Agriculture et alimentation | `DONE` | 4 | OK (14685 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
-| 14 | `14-numerique-ia` | Numérique et intelligence artificielle | `TODO` | — | — | — |
+| 14 | `14-numerique-ia` | Numérique et intelligence artificielle | `DONE` | 4 | OK (15797 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
 | 15 | `15-culture-tourisme-amenagement` | Culture, tourisme et aménagement | `TODO` | — | — | — |
 | 16 | `16-institutions-decentralisation` | Institutions et décentralisation | `TODO` | — | — | — |
 | 17 | `17-immigration-integration` | Immigration et intégration | `TODO` | — | — | — |

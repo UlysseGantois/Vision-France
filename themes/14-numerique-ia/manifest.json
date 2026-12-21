@@ -1,0 +1,877 @@
+{
+  "theme_id": "14-numerique-ia",
+  "titre": "Numérique et intelligence artificielle",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France dispose d'une infrastructure numérique largement déployée et d'une base scientifique significative en intelligence artificielle. Les principaux verrous structurels concernent désormais la qualité effective des raccordements, la dépendance aux fournisseurs de cloud, les coûts fixes d'intégration de l'IA dans les PME, la fragmentation des responsabilités administratives et l'insuffisance des capacités de continuité numérique. La diffusion de l'IA reste fortement corrélée à la taille des entreprises, tandis que l'illectronisme compromet l'accès effectif de certains citoyens aux droits. Les expériences scientifiques établissent des gains de productivité sur certaines tâches et des dégradations sur d'autres, sans permettre une extrapolation robuste au PIB ou à l'emploi national. Les arbitrages normatifs opposent la maîtrise publique des capacités stratégiques, la liberté de sélection des usages par les entreprises, l'accessibilité des services publics et la résilience territoriale. Les quatre variantes sont exclusives et non cumulables. Certains millésimes récents du corpus n'ont pas été indépendamment revérifiés lors de l'audit contradictoire. Aucun rendement budgétaire automatique ne leur est attribué.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Locaux raccordables à la fibre optique",
+        "valeur": "43,3 millions de locaux, soit 95,7 %",
+        "annee": "T3 2026",
+        "source": "Arcep, observatoire du marché du haut et du très haut débit fixe, décembre 2026",
+        "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-101226.html"
+      },
+      {
+        "indicateur": "Investissements annuels des opérateurs télécoms hors achats de fréquences",
+        "valeur": "10,3 Md€",
+        "annee": "2025",
+        "source": "Arcep, marché français des télécoms, 2026",
+        "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-francais-des-telecoms-280526.html"
+      },
+      {
+        "indicateur": "Cartes SIM actives sur les réseaux 5G",
+        "valeur": "33 millions, soit 39 % des cartes SIM",
+        "annee": "2025",
+        "source": "Arcep, marché des communications électroniques en France, résultats définitifs 2025",
+        "url": "https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/observatoire-des-marches-des-communications-electroniques-en-france/marche-communications-electroniques-france-2025-resultats-definitifs.html"
+      },
+      {
+        "indicateur": "Parts de revenus des principaux fournisseurs de cloud IaaS et PaaS sur le périmètre français étudié",
+        "valeur": "Amazon 46 %, Microsoft 17 %",
+        "annee": "2021",
+        "source": "Autorité de la concurrence, avis sur le fonctionnement concurrentiel du secteur du cloud, 2023",
+        "url": "https://www.autoritedelaconcurrence.fr/sites/default/files/2023-06/Re%CC%81sume%CC%81_Avis_Cloud_0.pdf"
+      },
+      {
+        "indicateur": "Consommation électrique annuelle des centres de données français",
+        "valeur": "Environ 5 TWh",
+        "annee": "2025",
+        "source": "RTE, chiffres clés sur les centres de données, 2026",
+        "url": "https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france"
+      },
+      {
+        "indicateur": "Prélèvements directs d'eau des centres de données couverts par l'enquête environnementale",
+        "valeur": "575 000 m³ avant restitution éventuelle",
+        "annee": "2024",
+        "source": "Arcep, enquête annuelle pour un numérique soutenable, édition 2026, page 33",
+        "url": "https://www.arcep.fr/fileadmin/user_upload/observatoire/enquete-pns/edition-2026/enquete-annuelle-pour-un-numerique-soutenable_edition2026_mai2026.pdf#page=33"
+      },
+      {
+        "indicateur": "Entreprises d'au moins dix salariés utilisant une technologie d'intelligence artificielle dans les secteurs enquêtés",
+        "valeur": "6 % en 2023, 10 % en 2024 et 18 % en 2025",
+        "annee": "2023-2025",
+        "source": "Insee, enquête TIC 2025 publiée en 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9025878"
+      },
+      {
+        "indicateur": "Adoption de l'IA selon la taille de l'entreprise",
+        "valeur": "15 % pour 10 à 49 salariés, 31 % pour 50 à 249 salariés, 58 % à partir de 250 salariés",
+        "annee": "2025",
+        "source": "Insee, enquête TIC 2025 publiée en 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9025878"
+      },
+      {
+        "indicateur": "Base scientifique et entrepreneuriale française en intelligence artificielle",
+        "valeur": "Plus de 4 000 chercheurs et plus de 1 000 startups",
+        "annee": "2025",
+        "source": "Cour des comptes, rapport d'activité 2025 publié en 2026, page 36",
+        "url": "https://program-evaluation.ccomptes.fr/sites/default/files/2026-06/202606_RA2025_WEB.pdf#page=36"
+      },
+      {
+        "indicateur": "Illectronisme dans la population de quinze ans ou plus vivant en logement ordinaire, France hors Mayotte",
+        "valeur": "15,7 % de l'ensemble de la population étudiée et 62,2 % des personnes âgées de 75 ans ou plus",
+        "annee": "2023",
+        "source": "Insee, compétences numériques de la population, 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8616801"
+      },
+      {
+        "indicateur": "Connexions annuelles à FranceConnect",
+        "valeur": "500 millions de connexions, connexions répétées comprises",
+        "annee": "2025",
+        "source": "DINUM, rapport annuel 2025",
+        "url": "https://www.numerique.gouv.fr/documents/276/Rapport_annuel_DINUM_2025.pdf"
+      },
+      {
+        "indicateur": "Événements de sécurité traités par l'ANSSI",
+        "valeur": "3 586 événements, dont 1 366 incidents",
+        "annee": "2025",
+        "source": "ANSSI, panorama de la cybermenace 2025 publié en 2026",
+        "url": "https://cyber.gouv.fr/nous-connaitre/publications/panoramas-de-la-cybermenace/panorama-de-la-cybermenace-2025/"
+      },
+      {
+        "indicateur": "Attaques par rançongiciel connues de l'ANSSI",
+        "valeur": "141 en 2024 et 128 en 2025",
+        "annee": "2024-2025",
+        "source": "ANSSI, panorama détaillé de la cybermenace, 2026, page 9",
+        "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf#page=9"
+      },
+      {
+        "indicateur": "Répartition des victimes identifiées de rançongiciels",
+        "valeur": "37 % de TPE, PME et ETI et 17 % de collectivités territoriales",
+        "annee": "2024",
+        "source": "ANSSI, panorama de la cybermenace 2024 publié en 2025",
+        "url": "https://cyber.gouv.fr/actualites/panorama-de-la-cybermenace-2024-mobilisation-et-vigilance-face-aux-attaquants/"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "Le retard numérique français résulte principalement d'une insuffisance des infrastructures de réseau.",
+        "realite_empirique": "La fibre couvre 95,7 % des locaux raccordables au sens de l'indicateur de couverture, tandis que l'adoption de l'IA présente un écart de 43 points entre les entreprises de 10 à 49 salariés et celles d'au moins 250 salariés. Les compétences d'intégration, la qualité du raccordement effectif et l'organisation du travail constituent des contraintes distinctes.",
+        "source": "Arcep, observatoire du fixe, T3 2026 ; Insee, enquête TIC 2025, https://www.insee.fr/fr/statistiques/9025878"
+      },
+      {
+        "idee_recue": "La formation de davantage de chercheurs suffit à faire émerger des entreprises technologiques mondiales.",
+        "realite_empirique": "La Cour des comptes identifie déjà plus de 4 000 chercheurs et plus de 1 000 startups en IA. Le passage à l'échelle dépend également des débouchés commerciaux, du capital disponible, des compétences de maintenance et des capacités de déploiement.",
+        "source": "Cour des comptes, stratégie nationale IA, 2025, https://www.ccomptes.fr/sites/default/files/2025-11/20251119-Strat%C3%A9gie-nationale-IA.pdf#page=62"
+      },
+      {
+        "idee_recue": "L'hébergement des données en France garantit la souveraineté numérique.",
+        "realite_empirique": "La localisation physique répond seulement à une partie du problème. Les licences, les accès administrateurs, les interfaces propriétaires et la disponibilité des équipes conditionnent également la capacité de reprendre un service après une rupture contractuelle.",
+        "source": "ANSSI, référentiel SecNumCloud 3.2, 2022, https://cyber.gouv.fr/sites/default/files/document/secnumcloud-referentiel-exigences-v3.2.pdf ; CMA, enquête cloud, 2025"
+      },
+      {
+        "idee_recue": "La réglementation numérique européenne favorise nécessairement les entreprises dominantes.",
+        "realite_empirique": "Les coûts fixes de conformité peuvent favoriser les entreprises établies. Les obligations spécifiques du DMA et les règles de changement de fournisseur du Data Act peuvent simultanément améliorer la contestabilité des marchés. Le bilan empirique net demeure indéterminé.",
+        "source": "Union européenne, DMA, 2022, https://eur-lex.europa.eu/eli/reg/2022/1925/oj/fra ; Data Act, 2023, https://eur-lex.europa.eu/eli/reg/2023/2854/oj?locale=fr"
+      },
+      {
+        "idee_recue": "La dématérialisation d'une démarche administrative permet mécaniquement de supprimer son coût d'accueil.",
+        "realite_empirique": "Les connexions à FranceConnect mesurent l'utilisation d'une fonction numérique. Le Défenseur des droits documente des démarches bloquées nécessitant plusieurs interventions. Les économies budgétaires dépendent des crédits effectivement libérés après prise en compte des corrections, des recours et de l'assistance.",
+        "source": "Défenseur des droits, rapport sur la dématérialisation, 2022, https://www.defenseurdesdroits.fr/sites/default/files/2023-07/ddd_rapport_dematerialisation-2022_20220307.pdf"
+      },
+      {
+        "idee_recue": "Un gain de productivité de 15 % sur une activité implique la suppression de 15 % des emplois correspondants.",
+        "realite_empirique": "L'étude sur le support client mesure un gain de productivité horaire d'environ 15 % dans une activité particulière. L'étude danoise observe des transformations des tâches sans variation moyenne significative des heures enregistrées et des rémunérations sur les deux premières années.",
+        "source": "Brynjolfsson, Li et Raymond, Quarterly Journal of Economics, 2025, https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf ; Humlum et Vestergaard, NBER, 2025, révision 2026, https://www.nber.org/papers/w33777"
+      },
+      {
+        "idee_recue": "Les petites organisations présentent trop peu d'intérêt pour les cyberattaquants pour justifier une capacité de secours.",
+        "realite_empirique": "Les TPE, PME, ETI et collectivités représentent ensemble 54 % des victimes identifiées de rançongiciels par l'ANSSI en 2024. Cette répartition établit leur exposition effective, tandis que l'absence de dénominateur exhaustif empêche de calculer leur probabilité individuelle d'attaque.",
+        "source": "ANSSI, panorama de la cybermenace 2024, publié en 2025, https://cyber.gouv.fr/actualites/panorama-de-la-cybermenace-2024-mobilisation-et-vigilance-face-aux-attaquants/"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "calcul-strategique-public",
+      "nom": "Calcul stratégique public",
+      "axe_strategique": "Constitution centralisée d'une capacité publique stratégique de calcul et de continuité",
+      "vision_directrice": "L'État investit dans une capacité nationale de calcul et de secours destinée à une liste restreinte de charges civiles critiques. La maîtrise stratégique s'apprécie par la capacité effective de reprendre un service sur un second site avec des équipes autorisées, des données disponibles et des licences utilisables. Cette assurance justifie des capacités réservées parfois sous-utilisées et un financement budgétaire durable. L'État assume les coûts d'obsolescence, les contraintes énergétiques et la persistance de dépendances technologiques résiduelles. Les coopérations européennes peuvent réduire les acquisitions nationales lorsque leur contribution à la continuité est effectivement démontrée.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Financement budgétaire de droit commun",
+          "description": "Financer les acquisitions et l'exploitation par des crédits votés annuellement. Retirer la surtaxe d'IS envisagée et comptabiliser séparément les éventuelles ventes externes réellement exécutées après satisfaction des besoins prioritaires de secours.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Qualification fonctionnelle des charges critiques",
+          "description": "Classer les services selon leur délai maximal d'interruption, la sensibilité de leurs données et leurs dépendances techniques. Exiger des garanties proportionnées, accepter les preuves équivalentes et conditionner la réception à un exercice de reprise autonome.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Acquisition publique par paires de sites",
+          "description": "Acquérir des accélérateurs, du stockage, des logiciels durables et des raccordements dédiés sur des sites distincts. Limiter le parc central à six sites et documenter pour chaque tranche les heures utiles, la puissance totale et les contraintes locales d'eau.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Exploitant public et allocation contrôlée du calcul",
+          "description": "Réserver prioritairement les capacités de secours, puis attribuer les créneaux disponibles aux laboratoires. Instituer une revue indépendante des réservations, de l'utilisation et des prolongations, avec comptabilité séparée des activités économiques et tarification conforme au marché.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Accords européens de reprise réciproque",
+          "description": "Conclure des accords avec des opérateurs européens précisant les capacités, les équipes autorisées et les catégories de données admissibles. Conditionner la réduction des commandes nationales à des exercices bilatéraux concluants, y compris face aux incidents communs.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni",
+          "politique": "AI Security Institute et expertise publique indépendante des modèles avancés",
+          "resultat_observe": "Les évaluations situent la réussite à certaines tâches élémentaires de sécurité informatique d'un peu plus de 10 % début 2024 à environ 50 % pour les modèles récents testés. Cette progression porte sur un protocole particulier et implique une actualisation fréquente des évaluations.",
+          "condition_transposition_france": "Disposer d'équipes d'évaluation indépendantes, articuler les capacités françaises avec les dispositifs européens et éviter d'assimiler les résultats expérimentaux à une démonstration de rentabilité des infrastructures.",
+          "source": "AI Security Institute, Frontier AI Trends Report, corpus 2026",
+          "url": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+        },
+        {
+          "pays": "Irlande",
+          "politique": "Développement des centres de données et encadrement de leur raccordement électrique",
+          "resultat_observe": "La consommation électrique mesurée des centres de données passe de 1,24 TWh en 2015 à environ 7,66 TWh en 2025, soit une progression de 5 % à 23 % de l'électricité relevée aux compteurs. Le régulateur instaure en décembre 2025 de nouvelles conditions de raccordement dont les effets durables restent inconnus.",
+          "condition_transposition_france": "Instruire les implantations poste électrique par poste électrique, intégrer les usages industriels concurrents, les possibilités d'effacement et les besoins locaux en eau. Le poids irlandais des centres de données ne constitue pas un seuil applicable à la France.",
+          "source": "Central Statistics Office Ireland, Data Centres Metered Electricity Consumption 2025",
+          "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Enquête concurrentielle sur les services cloud et les obstacles au changement de fournisseur",
+          "resultat_observe": "L'enquête finale documente des dépendances contractuelles, techniques et tarifaires qui compliquent la migration entre fournisseurs de cloud. Elle illustre les limites d'une autonomie fondée exclusivement sur le contrôle des infrastructures physiques.",
+          "condition_transposition_france": "Évaluer la réversibilité de chaque charge critique sur ses données, ses licences, ses interfaces et les compétences disponibles. Prévoir des exercices techniques avant tout renouvellement important.",
+          "source": "Competition and Markets Authority, décision finale sur le cloud, 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/688b8891fdde2b8f73469544/final_decision_report.pdf"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Continuité informatique du NHS lors de l'attaque WannaCry, contre-exemple documenté",
+          "resultat_observe": "Le National Audit Office identifie 6 912 rendez-vous annulés en 2017, tandis que le NHS estime que le nombre total dépasse probablement 19 000. Les alertes préalables n'ont pas suffi à garantir l'exécution des opérations de maintenance et la continuité des soins.",
+          "condition_transposition_france": "Conditionner les investissements à des exercices de restauration impliquant les équipes opérationnelles et les utilisateurs des services critiques. Budgéter les compétences de maintenance et de reprise en complément des équipements.",
+          "source": "National Audit Office, Investigation: WannaCry cyber attack and the NHS, 2017",
+          "url": "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : administrations responsables de charges critiques et laboratoires scientifiques capables d'utiliser des créneaux de calcul différables.",
+        "Perdants : administrations contraintes de réécrire des applications incompatibles avec les exigences de reprise et fournisseurs dont les offres présentent des dépendances techniques excessives.",
+        "Les contribuables supportent le coût fixe d'une assurance de continuité, y compris pendant les périodes de faible utilisation, ainsi que l'obsolescence rapide des équipements.",
+        "Les industriels et autres usagers locaux du réseau peuvent subir des délais supplémentaires de raccordement électrique ou des tensions sur les ressources en eau.",
+        "Risque politique et social : maintien ou extension de sites insuffisamment utilisés sous la pression des intérêts industriels, territoriaux et des emplois associés."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.392,
+        "depenses_central": 0.478,
+        "depenses_max": 0.564,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.478,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, supplément annuel consolidé des administrations publiques en 2032. Fonctionnement de 4/6/8 sites à 43 M€ chacun, soit 0,172/0,258/0,344 Md€. Le coût unitaire comprend 15 M€ d'énergie et refroidissement, 15 M€ d'exploitation et maintenance, 10 M€ d'équipes et gestion et 3 M€ de qualification et exercices. Investissement de renouvellement de deux sites de la cohorte 2028 à 110 M€ chacun, soit 0,220 Md€ en 2032. Aucun transfert externe. Aucune recette fiscale ou commerciale nouvelle ferme. Les crédits ordinaires et émissions de dette sont exclus des recettes SEC 2010. Au centre, deux sites sont livrés en 2028, deux en 2030 et deux en 2031 à 150 M€ chacun. Coût net cumulé 2027-2032 de 1,985 Md€, puis 1,950 Md€ à titre illustratif sur 2033-2037. Une hausse de 50 % du poste énergie et refroidissement ajoute 0,045 Md€ par an. Les inventaires, devis, besoins électriques et conditions de recrutement doivent être vérifiés avant engagement."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La continuité des services critiques et l'accès au calcul scientifique peuvent préserver ou accroître la production potentielle. Les coûts fixes, les dépendances importées et l'éviction d'autres investissements rendent indéterminé le gain net de PIB."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe demeure limitée à l'échelle macroéconomique, mais des tensions sectorielles peuvent affecter les prix des équipements, des compétences spécialisées et des raccordements."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les besoins d'exploitation, de maintenance et de recherche soutiennent certains emplois qualifiés, avec un risque de déplacement de spécialistes déjà employés dans d'autres secteurs."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les équipements, le refroidissement et la demande électrique supplémentaire créent une pression environnementale dont le bilan dépend du mix électrique marginal, des matériels importés et des usages substitués."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La continuité des services critiques peut protéger leurs usagers, tandis que l'accès sélectif au calcul et les contraintes territoriales de raccordement concentrent certains bénéfices et coûts."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les articles 18 et 42 de la directive 2014/24/UE et l'article 56 TFUE imposent des exigences de marché proportionnées et ouvertes aux preuves équivalentes. Une préférence générale fondée sur la nationalité du fournisseur serait juridiquement contestable.",
+          "La réservation gratuite ou sous-tarifée de calcul aux entreprises peut constituer une aide d'État au sens de l'article 107 §1 TFUE. Les activités économiques exigent une tarification de marché ou un fondement d'aide valide et, lorsque nécessaire, le respect du standstill prévu à l'article 108 §3 TFUE.",
+          "La qualification SecNumCloud doit être vérifiée pour le périmètre précis des prestations retenues. Les accords de reprise restent soumis aux règles de protection des données applicables.",
+          "Les responsabilités respectives du fournisseur et du déployeur doivent être établies au regard de l'AI Act et des échéances applicables après l'AI Omnibus.",
+          "Le classement SEC 2010 de l'exploitant et des actifs doit être confirmé. Une activité marchande relevant d'un autre secteur institutionnel imposerait de reconstruire le compte public."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Garantir la puissance disponible localement, les raccordements dédiés et les conditions environnementales des implantations, avec prise en compte des besoins concurrents et des possibilités d'effacement.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Sécuriser l'accès aux accélérateurs, composants, prestataires de maintenance et logiciels indispensables, en distinguant capacités publiques et soutien industriel.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Disposer de chercheurs, ingénieurs et exploitants qualifiés et organiser une allocation scientifique du calcul compatible avec les réservations de secours.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Coordonner les capacités européennes de calcul, les conditions d'accès transfrontalier et les accords de reprise dans le respect du marché intérieur.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Inscrire les dépenses d'exploitation et les acquisitions par cohorte dans une programmation soutenable, après confirmation du classement SEC 2010.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "tension",
+          "description": "Les infrastructures civiles peuvent accroître la concurrence pour les ingénieurs, spécialistes cyber et équipements duals nécessaires aux capacités militaires."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Les besoins de refroidissement peuvent accentuer la concurrence locale pour les ressources hydriques, particulièrement pendant les périodes sèches."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le programme crée une charge centrale de 0,478 Md€ en 2032 sans recette nouvelle et requiert des crédits récurrents de maintenance et de renouvellement."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les achats publics et les exercices de réversibilité peuvent soutenir les capacités industrielles d'intégration et d'exploitation de moyens de calcul stratégiques."
+        },
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "L'allocation de créneaux disponibles aux laboratoires peut améliorer leur accès à des équipements coûteux, sous réserve de préserver leur disponibilité pour le secours."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La surtaxe d'IS initialement envisagée est retirée. Les agrégats d'IS établi et d'encaissements nets ne permettent pas de reconstituer les fractions de cotisation excédant 1 M€ par groupe. Le coût central est intégralement financé par crédits ordinaires.",
+        "Les recettes commerciales hypothétiques sont exclues du scénario central. Une même heure de calcul ne peut garantir simultanément une recette commerciale certaine et une disponibilité prioritaire de secours.",
+        "Les acquisitions initiales, les remplacements d'équipements et les travaux durables sont suivis par cohortes afin d'éviter de répéter artificiellement la construction du parc dans le budget annuel.",
+        "L'extension du parc est subordonnée à une reprise autonome démontrée sur les deux premiers sites. Deux revues annuelles de sous-utilisation conduisent à réduire la commande suivante.",
+        "La maîtrise des risques juridiques et techniques repose sur la proportionnalité des prestations, la maîtrise des dépendances et la séparation comptable des activités économiques.",
+        "Les plafonds énergétiques issus du budget constituent des tests de sensibilité. La consommation réelle et la puissance ferme nécessaire exigent des devis et une instruction locale."
+      ]
+    },
+    {
+      "id": "diffusion-ia-par-les-metiers",
+      "nom": "Diffusion de l'IA par les métiers",
+      "axe_strategique": "Diffusion décentralisée par les PME, les salariés et les centres techniques sectoriels",
+      "vision_directrice": "La priorité est d'identifier les usages de l'IA qui apportent une valeur économique réelle dans les métiers. Les entreprises et leurs salariés sélectionnent les tâches, confrontent les solutions aux contraintes de production et conservent la liberté d'abandonner les essais décevants. L'État prend en charge une fraction du coût initial d'apprentissage et mutualise les capacités d'évaluation dans des centres techniques publics. Cette approche assume le recours à des fournisseurs internationaux, le risque d'effets d'aubaine et la difficulté d'atteindre les entreprises incapables de dégager un reste à charge ou du temps de formation. Le succès se mesure à l'additionnalité des projets et à la qualité des résultats après vérification.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Bon budgétaire unique d'expérimentation",
+          "description": "Accorder aux entreprises éligibles un bon couvrant 50 % d'une dépense plafonnée à 5 000 €, soit 2 500 € au maximum par projet. Le dispositif est indépendant du bénéfice imposable et interdit le financement multiple d'une même facture.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Conditions de réversibilité et d'éligibilité des dépenses",
+          "description": "Exiger une description des données, des licences, des capacités d'export et de reprise du travail sans l'outil. Exclure les renouvellements ordinaires de licences, les frais de changement interdits et les usages de surveillance individuelle du rendement.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Équipement de centres techniques publics",
+          "description": "Équiper progressivement les centres techniques existants en bancs d'essai permettant de comparer les solutions sur des tâches représentatives, selon leur coût complet, leur qualité, leur réversibilité et leurs besoins de supervision humaine.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Collèges de métiers et évaluation indépendante",
+          "description": "Associer entreprises et salariés à l'instruction des projets, contrôler les conflits d'intérêts des conseillers et rémunérer les essais documentés, même abandonnés. Tirer au sort l'ordre d'accès entre demandes comparables et mesurer les résultats à douze mois.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Méthodes européennes communes d'évaluation et de migration",
+          "description": "Promouvoir des protocoles européens communs d'essai de migration et de description des dépendances. Transmettre aux autorités compétentes les obstacles de licence et les pratiques des contrôleurs d'accès susceptibles de limiter la concurrence.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Allemagne",
+          "politique": "Accompagnement sectoriel des PME et diffusion numérique du Mittelstand",
+          "resultat_observe": "Les dépenses de projets numériques des PME passent de 29,3 Md€ en 2022 à 31,9 Md€ en 2023. Sur 2021-2023, 35 % des PME ont achevé un projet. Les entreprises d'au moins 50 salariés représentent environ 2 % des PME et 41 % de leurs dépenses numériques en 2023. Ces résultats incluent les investissements réalisés indépendamment des centres Mittelstand-Digital.",
+          "condition_transposition_france": "Utiliser les centres techniques existants, inclure les métiers du commerce et des services, maintenir la concurrence entre intégrateurs et évaluer l'additionnalité auprès d'entreprises comparables encore en attente.",
+          "source": "KfW, SME Digitalisation Report 2024, publié en 2025",
+          "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Digitalisierungsbericht-Mittelstand/KfW-Digitalisierungsbericht-EN/KfW-SME-Digitalisation-Report-2024.pdf"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Observation de la diffusion des assistants d'IA sur le marché du travail",
+          "resultat_observe": "Sur les deux premières années étudiées, les tâches évoluent sans variation moyenne significative des heures enregistrées et des rémunérations. La précision annoncée permet d'écarter certains effets moyens supérieurs à 2 % dans le champ étudié.",
+          "condition_transposition_france": "Relier les données d'usage aux trajectoires d'emploi, de formation et de rémunération, tout en tenant compte des différences institutionnelles et de la sélection des professions exposées.",
+          "source": "Humlum et Vestergaard, NBER Working Paper 33777, 2025, révision 2026",
+          "url": "https://www.nber.org/papers/w33777"
+        },
+        {
+          "pays": "États-Unis",
+          "politique": "Déploiement échelonné d'un assistant génératif dans un service client",
+          "resultat_observe": "La publication finale étudie 5 172 agents et rapporte environ 15 % de productivité horaire supplémentaire, avec des gains particulièrement sensibles pour les travailleurs moins expérimentés. Le résultat concerne une activité spécifique et les hypothèses du déploiement étudié.",
+          "condition_transposition_france": "Évaluer chaque usage dans son environnement professionnel réel, mesurer les erreurs et les coûts de supervision et suivre la transmission des compétences aux salariés débutants.",
+          "source": "Brynjolfsson, Li et Raymond, Generative AI at Work, Quarterly Journal of Economics, 2025",
+          "url": "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"
+        },
+        {
+          "pays": "Expérience internationale auprès de consultants",
+          "politique": "Déploiement expérimental d'une assistance générative sur des tâches professionnelles hétérogènes, contre-exemple documenté",
+          "resultat_observe": "L'expérience auprès de 758 consultants observe des gains de vitesse et de production sur des tâches adaptées à l'IA. Sur une tâche analytique mal adaptée, la probabilité d'une réponse correcte diminue de 19 points.",
+          "condition_transposition_france": "Autoriser l'abandon d'un usage après expérimentation, réserver du temps à la vérification et apprécier les résultats à partir de la qualité finale et des erreurs coûteuses.",
+          "source": "Dell'Acqua et al., Harvard Business School Working Paper 24-013, 2023",
+          "url": "https://www.hbs.edu/ris/download.aspx?name=24-013.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : PME disposant d'un projet d'intégration pertinent, salariés formés aux nouveaux outils et intégrateurs capables de fournir des solutions réversibles.",
+        "Perdants : entreprises incapables de financer le reste à charge ou de consacrer du temps à l'intégration, ainsi que prestataires dont le modèle commercial repose sur le verrouillage technique.",
+        "Les salariés peuvent bénéficier d'une autonomie accrue ou subir une intensification des cadences et une appropriation des gains de productivité par l'employeur.",
+        "Le recours aux fournisseurs internationaux peut transférer une fraction de la demande subventionnée vers les acteurs étrangers et prolonger certaines dépendances technologiques.",
+        "Risque politique et social : distribution d'aides à des projets qui auraient été réalisés spontanément et fragilisation des parcours professionnels juniors par réduction des tâches d'apprentissage."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.188,
+        "depenses_central": 0.307,
+        "depenses_max": 0.426,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.307,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, supplément annuel consolidé en 2032, sous condition d'un fondement européen applicable aux aides. Fonctionnement de 40/60/80 centres à 2 M€ chacun, soit 0,080/0,120/0,160 Md€. Investissement de 8/12/16 centres équipés annuellement à 1 M€, soit 0,008/0,012/0,016 Md€. Transferts de 40 000/70 000/100 000 projets à 5 000 € de dépenses éligibles financées à 50 %, soit 0,100/0,175/0,250 Md€. Aucune recette nouvelle et aucune dépense fiscale. Au centre, 70 000 projets à vingt heures de conseil mobilisent 1 000 conseillers à 1 400 heures productives, dont le coût chargé de 0,090 Md€ est inclus dans le fonctionnement. Le cumul net 2027-2032 atteint 0,950 Md€ et le maintien illustratif 2033-2037 représente 1,535 Md€. Si 60 % des projets auraient été entrepris spontanément, le coût public complet est d'environ 10 964 € par projet additionnel. Sans base d'aide valide après 2030, les 0,175 Md€ de bons centraux doivent être suspendus et les 0,132 Md€ restants réinstruits selon la nature économique des prestations."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La réduction des coûts fixes d'expérimentation peut faciliter des gains de productivité et de qualité dans les PME. L'amplitude du gain agrégé demeure incertaine en raison des effets d'aubaine et des coûts de supervision."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Les usages rentables peuvent réduire les coûts unitaires, tandis que la demande supplémentaire d'intégrateurs et de spécialistes peut accroître temporairement leurs prix. La transmission aux prix finaux reste indéterminée."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les nouvelles tâches d'intégration et de vérification peuvent soutenir l'emploi, tandis que l'automatisation modifie certaines activités et les parcours d'entrée dans les métiers. Aucun effet net robuste à cinq ans n'est établi."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La diffusion des usages peut augmenter la consommation de calcul. Des gains d'efficacité opérationnelle peuvent compenser une partie de cette hausse, selon les tâches et les infrastructures mobilisées."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Le bon unique réduit l'inégalité d'accès liée au bénéfice imposable, tandis que le reste à charge, les ressources organisationnelles et la distribution salariale des gains peuvent maintenir ou accentuer d'autres écarts."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Le règlement général de minimis 2023/2831 prévoit sous conditions un plafond de 300 000 € sur trois ans au niveau de l'entreprise unique et un enregistrement central à compter du 1er janvier 2026.",
+          "Le fondement actuel du règlement général de minimis expire le 31 décembre 2030. Les engagements des cohortes ultérieures requièrent un texte successeur applicable, une exemption documentée ou une décision autorisant le régime après notification.",
+          "Le cumul doit inclure les prestations gratuites valorisables des centres et tenir compte des entreprises liées, des activités exclues et des régimes distincts concernant notamment la production agricole primaire et certaines activités de pêche.",
+          "L'article 29 du Data Act supprime à compter du 12 janvier 2027 les frais de changement relevant de son dispositif. Le bon finance uniquement des prestations éligibles distinctes de ces frais interdits.",
+          "Les usages de gestion des travailleurs et de recrutement nécessitent une qualification juridique au titre de l'AI Act et des règles relatives aux données personnelles.",
+          "L'égalité d'accès aux aides exige des critères de projet publiés, une vérification des cumuls et une sélection indépendante du régime fiscal du dirigeant."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Mobiliser un tissu concurrentiel d'intégrateurs et de centres techniques existants capables de proposer des essais représentatifs des métiers et de maintenir les équipements.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Former et recruter les conseillers et techniciens nécessaires, avec des compétences d'évaluation, d'intégration et de supervision humaine des outils.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Financer le bon budgétaire unique et les centres publics, contrôler les dépenses éligibles et éviter les doubles financements avec les dispositifs économiques existants.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Disposer pour les engagements postérieurs à 2030 d'un fondement juridique européen valide applicable aux aides et prestations économiques du programme.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Le programme modifie les tâches, les cadences, la répartition des gains de productivité et les modalités d'apprentissage des débutants. Les financements de formation doivent être consolidés par facture."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "synergie",
+          "description": "Des usages sectoriels peuvent améliorer certains processus agricoles et agroalimentaires, sous réserve de distinguer les bénéficiaires soumis aux différents régimes d'aides d'État."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "La diffusion des usages peut accroître la demande de calcul et de services cloud, dont la consommation énergétique dépend des infrastructures et des tâches effectivement utilisées."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Le programme peut créer des débouchés pour les intégrateurs et fournisseurs de solutions professionnelles, avec une sélection fondée sur les performances et la réversibilité."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le programme mobilise 0,307 Md€ de dépenses centrales en 2032 sans recette supplémentaire certaine ni économie publique anticipée."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La réduction d'impôt et le bon initialement réservés à deux populations sont remplacés par un transfert budgétaire unique, afin d'éviter une discontinuité de soutien liée à l'impôt disponible et les doubles financements.",
+        "Les engagements après 2030 sont expressément conditionnés à un fondement d'aide valide. À défaut, le guichet suspend les engagements et les activités générales ou non économiques sont examinées séparément.",
+        "Le calcul de l'additionnalité repose sur un ordre d'accès aléatoire entre demandes comparables, un suivi à douze mois et une estimation du coût complet par projet supplémentaire.",
+        "Les essais aboutissant à un abandon rationnel restent éligibles, afin de réduire l'incitation des centres et intégrateurs à prolonger artificiellement les usages décevants.",
+        "La vérification comprend les erreurs, les coûts complets, la réversibilité et les transformations des tâches juniors. Les gains constatés dans une expérience isolée ne sont pas convertis en prévision d'emploi national.",
+        "Le recrutement et le coût complet des conseillers, le registre des aides et les populations éligibles nécessitent une instruction sur données administratives et une vérification des capacités disponibles."
+      ]
+    },
+    {
+      "id": "etat-acheteur-services-accessibles",
+      "nom": "État acheteur de services accessibles",
+      "axe_strategique": "Transformation centralisée de la commande publique autour de l'accès effectif aux droits",
+      "vision_directrice": "L'État fait de l'aboutissement correct, compréhensible et contestable des démarches administratives son objectif principal. Les règles et pièces demandées sont simplifiées avant leur informatisation. Chaque chaîne administrative possède un responsable capable d'obtenir la correction des données sources, d'organiser un dépôt alternatif et de remettre en concurrence les composants techniques. Le canal humain et le mandat révocable sont intégrés au coût normal du service public. La variante assume le financement durable d'agents d'accueil, la réduction de l'autonomie informatique de certaines administrations et la possibilité d'une augmentation des dépenses lorsque des droits auparavant inaccessibles deviennent effectifs. Une contribution additionnelle sur certaines cotisations élevées d'impôt sur le revenu couvre une partie du coût.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contribution additionnelle sur l'impôt sur le revenu",
+          "description": "Instaurer en loi de finances une contribution de 0,30 % sur la seule fraction positive d'impôt sur le revenu net excédant 5 000 € par foyer fiscal. Affecter la recette au budget général et préserver la gratuité de l'accès, du dépôt et du recours.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Droit effectif au dépôt alternatif et au réexamen",
+          "description": "Garantir pour les démarches retenues une solution de dépôt alternative opposable, une preuve immédiate de date, un mandat révocable et un réexamen humain effectif. Donner aux agents la possibilité de suspendre une décision erronée et de corriger les données sources.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Modernisation des chaînes administratives complètes",
+          "description": "Moderniser les chaînes métiers par cohortes, en intégrant les interfaces, le mandat, les échanges de données, la maintenance et les solutions de continuité. Séparer les lots techniques afin de faciliter le remplacement des prestataires.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Responsable unique de démarche et contrôle indépendant",
+          "description": "Attribuer à chaque démarche un responsable doté d'un budget couvrant accueil et instruction. Mesurer les délais depuis la première tentative jusqu'à la notification, les abandons, les corrections, les réouvertures et les décisions réformées.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Coopération européenne sur les droits des utilisateurs de plateformes",
+          "description": "Porter auprès des coordinateurs du DSA et de la Commission des méthodes d'évaluation des preuves d'âge minimisant les données et des recours contre la modération. Suivre l'exposition des mineurs, les refus erronés et les déplacements d'usage.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Digital Post, identité numérique, exemptions et assistance aux usagers",
+          "resultat_observe": "Au second semestre 2026, 95,6 % des citoyens concernés sont inscrits à Digital Post et 225 120 personnes en sont exemptées. Les inscriptions établissent l'usage du canal et la coexistence d'exemptions, avec des populations et définitions propres au Danemark.",
+          "condition_transposition_france": "Associer le canal numérique à un mandat révocable, une traçabilité des actions du mandataire et une capacité d'accueil financée. Dimensionner cette dernière à partir des besoins français.",
+          "source": "Digitaliseringsstyrelsen, statistiques Digital Post, 2026",
+          "url": "https://digst.dk/it-loesninger/digital-post/om-loesningen/tal-og-statistik/"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Service national d'assistance aux démarches numériques",
+          "resultat_observe": "Les sollicitations passent de 910 690 en 2022 à 528 845 en 2025. Cette baisse peut refléter une amélioration des interfaces ou un transfert d'assistance vers les proches.",
+          "condition_transposition_france": "Mesurer simultanément les abandons, les démarches abouties, les prises en charge par les aidants et les coûts d'assistance sur l'ensemble des canaux.",
+          "source": "Digitaliseringsstyrelsen, évolution des besoins d'assistance, 2026",
+          "url": "https://digst.dk/nyheder/nyhedsarkiv/2026/oktober/supportbehov-i-bvs/"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Onlinezugangsgesetz et objectif national de numérisation des démarches, échec documenté",
+          "resultat_observe": "À la fin de 2022, seulement 4 % des prestations numérisables respectaient les exigences fixées et 15 % supplémentaires étaient disponibles sous une forme moins complète, malgré une enveloppe fédérale prévue de 3,5 Md€. La coordination entre niveaux administratifs demeurait insuffisante.",
+          "condition_transposition_france": "Financer des chaînes intégrées depuis le premier dépôt jusqu'à la notification, avec un responsable doté d'un pouvoir effectif sur les services instructeurs et les détenteurs des données sources.",
+          "source": "Bundesrechnungshof, audit de la mise en œuvre de l'Onlinezugangsgesetz, 2023",
+          "url": "https://bundesrechnungshof.de/berichte/umsetzung-des-onlinezugangsgesetzes-steuerung-und-koordinierung"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Ciblage administratif des contrôles d'allocations de garde d'enfants, échec documenté",
+          "resultat_observe": "L'autorité de protection des données sanctionne en 2021 l'administration fiscale à hauteur de 2,75 M€ pour des traitements illicites et discriminatoires, notamment liés à l'usage de la nationalité. Les pratiques de ciblage ont affecté les familles contrôlées.",
+          "condition_transposition_france": "Établir la pertinence juridique de chaque variable, contrôler les faux positifs, permettre une contestation accessible et réexaminer les dossiers affectés avant que les erreurs produisent des conséquences irréversibles.",
+          "source": "Autoriteit Persoonsgegevens, décision relative aux traitements discriminatoires de données de l'administration fiscale, 2021",
+          "url": "https://autoriteitpersoonsgegevens.nl/en/current/tax-administration-fined-for-discriminatory-and-unlawful-data-processing"
+        },
+        {
+          "pays": "Corée du Sud",
+          "politique": "Intégration des services numériques et normalisation des échanges administratifs",
+          "resultat_observe": "L'indice de gouvernement numérique de l'OCDE atteint 0,95 dans l'édition 2025. Un incendie de centre gouvernemental perturbe plusieurs services en 2025, illustrant le risque de défaillance commune associé à certaines concentrations techniques.",
+          "condition_transposition_france": "Reprendre les standards d'échange et les démarches organisées autour des événements de vie, tout en conservant des solutions de reprise et en tenant compte de la diversité des organismes sociaux et des compétences territoriales.",
+          "source": "OCDE, Digital Government Outlook 2026, étude de la Corée",
+          "url": "https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/korea_b1d86283-en.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : personnes âgées, personnes handicapées, usagers confrontés à des dossiers atypiques, aidants mandatés et entreprises devant aujourd'hui fournir plusieurs fois les mêmes justificatifs.",
+        "Perdants : foyers dont l'impôt sur le revenu net excède 5 000 €, prestataires d'interfaces fermées et directions administratives perdant la maîtrise exclusive de leur calendrier informatique.",
+        "L'État accepte un coût durable d'accueil et de correction des dossiers, ainsi qu'une possible hausse des dépenses liée à une amélioration de l'accès effectif aux droits.",
+        "Les administrations doivent partager certaines informations de gestion dans un cadre légal limité et accepter des responsables de démarche disposant de capacités d'arbitrage transversales.",
+        "Risque politique et social : opposition à la contribution fiscale supplémentaire, sélection des dossiers faciles pour améliorer les indicateurs et restrictions excessives d'accès aux plateformes si les dispositifs de protection des mineurs sont mal calibrés."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.214,
+        "depenses_central": 0.336,
+        "depenses_max": 0.458,
+        "recettes_min": 0.141,
+        "recettes_central": 0.156,
+        "recettes_max": 0.18,
+        "solde_net_central": -0.18,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, supplément annuel consolidé en 2032. Fonctionnement : 3/5/7 millions de dossiers supplémentaires à 40 €, soit 0,120/0,200/0,280 Md€ ; exploitation, recours et correction de 20/30/40 chaînes à 3 M€, soit 0,060/0,090/0,120 Md€ ; contrôle indépendant de cinq lots à 2 M€, soit 0,010 Md€. Investissement de 4/6/8 nouvelles chaînes à 6 M€, soit 0,024/0,036/0,048 Md€. Aucun transfert externe supplémentaire. Recette égale à 0,30 % de la somme des fractions positives d'IR net excédant 5 000 € par foyer. L'assiette centrale conventionnelle de 52 Md€ produit 0,156 Md€. Les sensibilités fiscales indépendantes reposent sur 47/52/60 Md€, soit 0,141/0,156/0,180 Md€. Le tableau des trois tailles de programme retient une recette identique de 0,156 Md€. Les extrêmes croisés de coût net sont 0,034 et 0,317 Md€. Le scénario central suppose environ 2 679 ETP pour l'accueil de cinq millions de dossiers. La recette est progressivement introduite de 2028 à 2032. Le coût net cumulé 2027-2032 est de 0,637 Md€ et la prolongation illustrative 2033-2037 atteint 0,900 Md€. Une microsimulation fiscale sur microdonnées administratives non publiques est requise avant vote. Aucune économie de personnel ou de contentieux n'est intégrée."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La simplification administrative, la réduction des démarches répétées et l'amélioration de l'accès aux droits peuvent diminuer les coûts de transaction. Le gain agrégé dépend des résultats effectifs et du financement fiscal."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "La contribution fiscale et les dépenses supplémentaires sont limitées à l'échelle macroéconomique. Les besoins de recrutement peuvent exercer des tensions localisées sur certains métiers administratifs et informatiques."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le financement durable des fonctions d'accueil, de réexamen et de maintenance crée des besoins directs de travail. Le scénario central estime à environ 2 679 ETP les capacités requises pour l'accueil, sans établir le nombre net de créations d'emplois."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Des démarches simplifiées peuvent éviter certains déplacements et traitements répétés. Le maintien de canaux physiques et la modernisation des systèmes mobilisent simultanément des ressources dont le bilan environnemental complet reste inconnu."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La variante vise une diminution des écarts d'accès aux droits liés à l'âge, au handicap et aux compétences numériques. Son financement sollicite davantage les foyers à impôt élevé, sous réserve de l'incidence fiscale effective et de la qualité de l'accueil."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "La contribution additionnelle sur l'IR exige une loi de finances définissant précisément le redevable, l'assiette nette, les crédits imputables, les modalités de liquidation et de recouvrement, dans le respect de l'article 34 de la Constitution et de l'égalité devant les charges publiques.",
+          "Le principe de solution de substitution issu notamment de la décision du Conseil d'État 452798 du 3 juin 2022 concerne certaines démarches de titres de séjour. Son extension à d'autres démarches nécessite des dispositions adaptées à leurs régimes juridiques.",
+          "L'article 22 du RGPD encadre les décisions exclusivement automatisées produisant des effets juridiques ou comparables. L'administration doit conserver une maîtrise effective du traitement et un réexamen humain réel.",
+          "Les marchés de modernisation doivent respecter la directive 2014/24/UE, l'égalité de traitement des candidats et la proportionnalité des spécifications.",
+          "Les obligations européennes de protection des mineurs et les mesures de vérification d'âge doivent respecter la minimisation des données, la proportionnalité et les voies de recours. Les restrictions d'accès et de contenus demeurent soumises aux garanties de liberté d'expression.",
+          "Le partage de données entre administrations doit reposer sur des habilitations et finalités déterminées, avec possibilité de corriger les données sources et d'établir la preuve de dépôt."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Organiser les responsabilités entre administrations, opérateurs sociaux et collectivités, rendre les détenteurs de données sources responsables de leur correction et assurer une répartition claire des crédits et agents supplémentaires.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Articuler les preuves de dépôt, le réexamen administratif, les voies de recours et l'accès au juge, notamment lorsque le compte numérique de l'usager est indisponible.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Réaliser la microsimulation de la contribution sur l'IR, définir légalement l'assiette et intégrer une seule fois les recettes nouvelles dans la trajectoire fiscale consolidée.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Coordonner avec les autorités européennes l'application du DSA, les exigences de protection des données, la maîtrise des traitements d'IA et les mécanismes de recours des utilisateurs.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "Le dépôt alternatif opposable et la preuve de date peuvent sécuriser les démarches préfectorales lorsque les téléservices sont indisponibles ou inaccessibles."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les mandats révocables et les voies d'accueil assisté peuvent faciliter les démarches des personnes en perte d'autonomie, de leurs aidants et des personnes confrontées à des difficultés numériques."
+        },
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "tension",
+          "description": "La consolidation de fonctions d'identité et les dispositifs de protection des mineurs exigent une limitation des accès aux données et des garanties effectives de protection des libertés."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "synergie",
+          "description": "L'évaluation de l'exposition dommageable aux plateformes peut éclairer la prévention des usages problématiques, tandis que la prise en charge clinique et ses dépenses restent imputées à la politique compétente."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Les dépenses centrales de 0,336 Md€ dépassent les 0,156 Md€ de recettes supplémentaires attendues en 2032, pour une dégradation centrale du solde de 0,180 Md€."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "La simplification des démarches et l'implantation accessible des points d'accueil peuvent réduire les déplacements répétés nécessaires à la résolution de certains dossiers."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le taux initial de contribution de 1 % est ramené à 0,30 %. Les données de la DGFiP établissent pour le dernier décile un repère historique d'assiette d'au moins environ 46,925 Md€, incompatible avec le plafond initial de rendement de 0,200 Md€ au taux de 1 %.",
+        "La recette centrale de 0,156 Md€ repose sur une assiette conventionnelle de 52 Md€ et exige une microsimulation avant vote. Les sensibilités fiscales sont indépendantes des trois tailles du programme.",
+        "Les économies de personnel, de contentieux et de temps des usagers ne sont pas comptabilisées comme recettes. L'amélioration de l'accès aux droits peut augmenter la dépense administrative effective.",
+        "Les trente chaînes centrales sont livrées en cinq cohortes de six. Les investissements sont imputés lors des livraisons et renouvellements éligibles, tandis que les corrections ordinaires figurent dans les dépenses de fonctionnement.",
+        "Une baisse du délai moyen accompagnée d'une hausse des abandons suspend l'extension. L'évaluation indépendante couvre les dossiers atypiques, les refus erronés, les corrections et les personnes privées d'accès à leur compte.",
+        "La protection des mineurs sur les plateformes doit être appréciée selon l'exposition dommageable effectivement évitée, les refus erronés et les déplacements d'usage, avec protection des données et liberté d'expression."
+      ]
+    },
+    {
+      "id": "continuite-numerique-territoriale",
+      "nom": "Coopérations publiques de continuité numérique",
+      "axe_strategique": "Mutualisation territoriale des capacités publiques de secours et de continuité des services essentiels",
+      "vision_directrice": "Les collectivités, établissements publics et services essentiels d'un même bassin organisent conjointement leurs moyens de secours numérique. Ils déterminent les fonctions prioritaires, financent des permanences partagées et vérifient avec les agents de métier la capacité de poursuivre les activités essentielles puis de restaurer les systèmes. Le programme privilégie les petites structures isolées dont les besoins de continuité dépassent les capacités propres. La mutualisation repose sur des groupements de commandes et des conventions d'exploitation préservant les compétences des membres. L'État finance une péréquation initiale destinée aux bassins les plus vulnérables. Cette stratégie assume les coûts durables de redondance, la concurrence entre services pour les spécialistes et la possibilité de défaillances communes lorsque les secours sont insuffisamment indépendants.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Péréquation budgétaire et participation des adhérents",
+          "description": "Remplacer la majoration de CFE envisagée par une dotation budgétaire de péréquation et des crédits des membres publics. Répartir le soutien initial selon l'isolement, les besoins des services essentiels et les capacités disponibles localement.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Conventions de continuité et obligations de restauration",
+          "description": "Définir contractuellement les services prioritaires, les délais de reprise, les responsabilités, les astreintes et les exercices annuels. Adapter les exigences de disponibilité, de protection des données et de preuve de restauration à chaque service.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Acquisition mutualisée de capacités de secours indépendantes",
+          "description": "Acheter conjointement des équipements de remplacement, des sauvegardes isolées, des accès fixes ou mobiles de secours et des capacités de restauration sur un site distinct. Vérifier l'indépendance effective des alimentations, fourreaux et prestataires.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Groupements de commandes et permanences partagées",
+          "description": "Organiser des groupements de commandes sous la responsabilité d'un coordonnateur public. Définir les droits de propriété et les responsabilités de chaque membre, puis répartir les personnels, astreintes et spécialistes rares au moyen de conventions d'exploitation.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Exercices et coopérations transfrontalières de secours",
+          "description": "Préparer des accords avec les partenaires européens voisins pour les services et données autorisés. Intégrer une capacité étrangère au dispositif uniquement après un exercice concluant et une vérification des conditions contractuelles et juridiques d'hébergement.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Cyber Essentials et intégration de garanties élémentaires de cybersécurité dans certains marchés",
+          "resultat_observe": "L'évaluation publiée en 2024 rapporte qu'à contrat d'assurance comparable les organisations certifiées présentaient environ 80 % de demandes d'indemnisation en moins dans une comparaison portant sur 2022. Les données disponibles ne permettent pas d'isoler un effet causal pluriannuel de la certification.",
+          "condition_transposition_france": "Accepter les preuves équivalentes proportionnées aux services achetés, associer la certification aux exercices de restauration et éviter d'utiliser la baisse des sinistres observée comme économie budgétaire certaine.",
+          "source": "Department for Science, Innovation and Technology, Cyber Essentials Impact Evaluation, 2024",
+          "url": "https://www.gov.uk/government/publications/cyber-essentials-scheme-impact-evaluation/cyber-essentials-impact-evaluation"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Organisation de la continuité des soins face à WannaCry, échec documenté",
+          "resultat_observe": "Le National Audit Office identifie 6 912 rendez-vous annulés en 2017. Le NHS estime le total probablement supérieur à 19 000. Les alertes nationales n'ont pas suffi en présence de difficultés locales d'inventaire, de maintenance et de mobilisation des personnels.",
+          "condition_transposition_france": "Associer les équipes hospitalières et les soignants aux exercices de reprise, maintenir les systèmes principaux et vérifier le fonctionnement réel des modes dégradés avant d'admettre un établissement dans le dispositif.",
+          "source": "National Audit Office, Investigation: WannaCry cyber attack and the NHS, 2017",
+          "url": "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS.pdf"
+        },
+        {
+          "pays": "Corée du Sud",
+          "politique": "Gouvernement numérique intégré et continuité des infrastructures administratives",
+          "resultat_observe": "L'OCDE rapporte qu'un incendie d'un centre gouvernemental a perturbé plusieurs services en 2025 malgré une maturité élevée du gouvernement numérique coréen. L'événement documente la possibilité de défaillances communes, sans mesure de leur fréquence.",
+          "condition_transposition_france": "Vérifier l'indépendance physique des capacités de secours et leur disponibilité lors d'incidents simultanés. Adapter l'organisation aux compétences distinctes des collectivités et établissements hospitaliers français.",
+          "source": "OCDE, Digital Government Outlook 2026, étude de la Corée",
+          "url": "https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/korea_b1d86283-en.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : petites communes, services hospitaliers isolés, associations de proximité et populations dépendantes de services essentiels disposant actuellement de moyens de secours insuffisants.",
+        "Perdants : établissements déjà bien dotés devant partager la disponibilité de leurs techniciens et prestataires susceptibles de perdre des contrats informatiques séparés.",
+        "Les collectivités et établissements adhérents assument une participation financière durable pouvant réduire les crédits disponibles pour d'autres missions locales.",
+        "La redondance des liaisons et équipements et le maintien d'équipes mobilisables représentent des dépenses récurrentes, même lorsque les incidents graves sont rares.",
+        "Risque politique et social : sélection initiale des bassins les mieux organisés, concurrence pour les compétences rares et concentration de dépendances sur des prestataires ou infrastructures de secours communs."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.21,
+        "depenses_central": 0.315,
+        "depenses_max": 0.42,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.315,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026, supplément annuel consolidé en 2032. Fonctionnement de 50/75/100 bassins à 3 M€, dont 2 M€ pour les équipes et astreintes et 1 M€ pour les liaisons, l'exploitation et les exercices, soit 0,150/0,225/0,300 Md€. Investissement de 10/15/20 bassins équipés dans l'année à 4 M€, dont 2,5 M€ de matériels et 1,5 M€ de sites et accès durables, soit 0,040/0,060/0,080 Md€. Transferts à 2 000/3 000/4 000 associations hors administrations publiques à 20 000 € de dépenses financées à 50 %, soit 0,020/0,030/0,040 Md€, sous réserve d'éligibilité juridique. Au centre, 0,210 Md€ sont financés par l'État et 0,105 Md€ par les membres. Les dotations et contributions entre administrations sont neutralisées à la consolidation. Aucune majoration de CFE et aucune recette nouvelle. Les cohortes centrales 2029-2032 comprennent 15, 15, 30 et 15 bassins. Le coût net cumulé 2027-2032 atteint 0,917 Md€, puis 1,4625 Md€ sur 2033-2037 à titre illustratif avec renouvellement quinquennal du seul matériel. Une hausse de 30 % du poste équipes ajoute 0,045 Md€ annuels. Les inventaires d'actifs, la disponibilité des personnels et les obligations déjà financées doivent être vérifiés avant engagement."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "La réduction des interruptions de services essentiels peut préserver l'activité économique locale et la continuité des soins. Le gain net demeure incertain car la fréquence des sinistres évités et le coût des capacités mobilisées restent à établir."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe est limitée à l'échelle nationale. Des tensions sur les rémunérations de spécialistes, les marchés de maintenance et les équipements de secours peuvent néanmoins apparaître dans certains territoires."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les besoins d'astreinte et de maintenance soutiennent la demande de compétences techniques, mais une partie correspond potentiellement à des redéploiements de personnels existants entre établissements et bassins."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les équipements de redondance et les alimentations de secours mobilisent de l'énergie et des ressources matérielles. La mutualisation peut réduire certains achats dupliqués selon les infrastructures retenues."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La péréquation et le partage des capacités de secours doivent réduire les écarts territoriaux de continuité des services essentiels, sous réserve que les bassins vulnérables accèdent effectivement au programme."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Le scénario repose sur des groupements de commandes entre membres publics compétents et sur des marchés concurrentiels. Les conventions doivent préciser pour chaque lot l'acheteur, le propriétaire, le responsable de traitement, l'exploitant et l'autorité de reprise.",
+          "L'attribution directe de prestations à une entité distincte exige la satisfaction intégrale des conditions pertinentes de l'article 12 de la directive 2014/24/UE. La quasi-régie conjointe suppose notamment un contrôle analogue conjoint et plus de 80 % d'activité dans les missions confiées par les pouvoirs adjudicateurs concernés.",
+          "La libre administration des collectivités et les exigences de l'article 72-2 de la Constitution encadrent la péréquation, les ressources et les éventuelles extensions de compétences. Le scénario central repose sur des adhésions volontaires.",
+          "L'hébergement externalisé des données de santé doit respecter les exigences HDS applicables, notamment celles relatives au stockage dans l'Espace économique européen et aux informations concernant les accès extraterritoriaux.",
+          "L'état précis de la transposition française de NIS2 en décembre 2026 demeure insuffisamment établi dans le corpus. Les obligations existantes et leurs financements doivent être inventoriés avant octroi de moyens supplémentaires.",
+          "Les aides aux associations exerçant une activité économique nécessitent un fondement d'aide valide, y compris après 2030. La qualification de service d'intérêt économique général exige un mandat et une compensation juridiquement encadrés.",
+          "Les décisions cliniques, d'état civil et autres compétences institutionnelles demeurent exercées par les autorités légalement compétentes."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Autoriser et organiser des conventions entre adhérents publics, répartir clairement les compétences, les propriétés d'actifs, les responsabilités opérationnelles et les engagements financiers.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Identifier les fonctions cliniques prioritaires, inventorier les équipements et personnels déjà financés et associer les soignants aux exercices de continuité et de restauration des dossiers.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "15-culture-tourisme-amenagement",
+          "condition_requise": "Identifier les services isolés, les bassins prioritaires et les variations saisonnières de fréquentation afin de dimensionner les permanences et les liaisons de secours.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Organiser la péréquation de l'État et les participations des membres, garantir le financement du fonctionnement et neutraliser les flux internes aux administrations dans le compte consolidé.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Sécuriser les accords transfrontaliers et le fondement juridique européen des aides aux associations économiques, notamment pour les engagements postérieurs à 2030.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "tension",
+          "description": "Les permanences territoriales accroissent les besoins en techniciens, ingénieurs et spécialistes cyber. L'offre de formation et la disponibilité des compétences conditionnent la soutenabilité des recrutements."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "tension",
+          "description": "La mutualisation territoriale des spécialistes cyber et réseau peut renforcer la concurrence pour certaines compétences duales recherchées par les administrations civiles et militaires."
+        },
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "synergie",
+          "description": "Des procédures de communication et de reprise coordonnées améliorent potentiellement la gestion des incidents affectant les populations, avec une séparation des responsabilités entre continuité civile et enquêtes."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Les alimentations indépendantes et les capacités électriques de secours mobilisent des infrastructures supplémentaires dont les coûts, l'autonomie et les impacts environnementaux doivent être évalués."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les exercices associant les soignants et les équipes techniques peuvent améliorer la poursuite des soins essentiels et la cohérence des dossiers après restauration informatique."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le coût central consolidé de 0,315 Md€ en 2032 nécessite des arbitrages budgétaires nationaux et locaux, sans recette fiscale supplémentaire certaine."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La majoration de CFE initialement envisagée est abandonnée, son rendement étant limité et son assiette après franchise insuffisamment documentée. Le financement central repose sur 0,210 Md€ de crédits de l'État et 0,105 Md€ de crédits des membres.",
+        "Le véhicule institutionnel de base est un groupement de commandes assorti de conventions d'exploitation. Les attributions directes à une structure distincte requièrent une instruction juridique spécifique.",
+        "Les dotations entre administrations sont consolidées et seule la dépense finale est comptabilisée. Les aides aux associations extérieures sont distinguées des flux internes aux administrations.",
+        "La programmation distingue les matériels renouvelables après cinq ans et les sites ou accès durables nécessitant une durée de vie propre, afin d'éviter la reconstruction comptable annuelle du parc.",
+        "La cible de vingt ETP au maximum par bassin pour une enveloppe de 2 M€ à 100 000 € de coût complet exige une organisation réaliste des astreintes. Un poste continu représente environ 5,84 ETP avant aléas et spécialisation.",
+        "Les secours ne sont admis qu'après vérification de leur indépendance réelle et exercice associant les agents de métier. Les systèmes principaux et obligations de maintenance existantes demeurent intégrés à l'évaluation.",
+        "Les bassins vulnérables reçoivent un soutien au premier recrutement avant sélection sur résultats. Deux échecs répétés déclenchent une revue de l'organisation et l'instruction d'un rapprochement avec un bassin voisin.",
+        "Les résultats britanniques de Cyber Essentials ne sont pas transposés en économies d'assurance ou en baisse causale des sinistres. Aucun rendement financier automatique de la certification n'entre dans le budget."
+      ]
+    }
+  ]
+}
