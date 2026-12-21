@@ -5,7 +5,7 @@
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
 | 01 | `01-energie-climat` | Énergie et climat | `TODO` | — | — | — |
-| 02 | `02-industrie-souverainete` | Industrie et souveraineté économique | `DONE` | 4 | OK (5434 mots) | 2026-12-21 |
+| 02 | `02-industrie-souverainete` | Industrie et souveraineté économique | `DONE` | 4 | OK (10689 mots) | 2026-12-21 |
 | 03 | `03-defense-armee` | Défense et armées | `TODO` | — | — | — |
 | 04 | `04-transports-mobilites` | Transports et mobilités | `TODO` | — | — | — |
 | 05 | `05-logement-urbanisme` | Logement et urbanisme | `DONE` | 4 | OK (8204 mots) | 2026-12-21 |
