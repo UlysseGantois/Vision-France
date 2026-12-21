@@ -1,0 +1,878 @@
+{
+  "theme_id": "17-immigration-integration",
+  "titre": "Immigration et intégration",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La politique migratoire française repose sur plusieurs régimes d'admission juridiquement distincts et sur une chaîne administrative fragmentée. La population immigrée représente 11,6 % de la population en 2025, mais les recrutements salariés depuis l'étranger constituent une fraction limitée des premières délivrances de titres. Les principaux obstacles structurels concernent l'accès effectif à l'emploi des résidents, la reconnaissance des qualifications, la disponibilité des logements, des formations et des solutions de garde, ainsi que l'exécution des décisions de retour. Les performances administratives doivent être appréciées par cohortes et destinations effectives. Les conséquences budgétaires dépendent des trajectoires professionnelles, de la composition des ménages et des capacités locales. Les faits établis permettent d'identifier ces contraintes, tandis que les effets comportementaux et les coûts marginaux restent incertains. Le volume souhaitable d'admissions et la priorité accordée aux différentes catégories de résidents constituent des arbitrages normatifs.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Population immigrée",
+        "valeur": "7,970 millions de personnes, soit 11,6 % de la population, estimation provisoire",
+        "annee": "2025",
+        "source": "Insee, L'essentiel sur les immigrés et les étrangers, publication 2026",
+        "url": "https://www.insee.fr/fr/statistiques/3633212"
+      },
+      {
+        "indicateur": "Part historique de la population immigrée",
+        "valeur": "8,1 %, avec réserves liées au champ géographique et aux ruptures de série",
+        "annee": "2006",
+        "source": "Insee, séries historiques actualisées en 2026",
+        "url": "https://www.insee.fr/fr/statistiques/3633212"
+      },
+      {
+        "indicateur": "Population étrangère",
+        "valeur": "Environ 6,3 millions de personnes, soit 9,1 % de la population",
+        "annee": "2025",
+        "source": "Insee, publication 2026",
+        "url": "https://www.insee.fr/fr/statistiques/3633212"
+      },
+      {
+        "indicateur": "Premiers titres de séjour tous motifs confondus",
+        "valeur": "384 230",
+        "annee": "2025",
+        "source": "DGEF, rapport au Parlement sur 2025, publication 2026",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+      },
+      {
+        "indicateur": "Premiers titres économiques",
+        "valeur": "51 190, dont 32 660 salariés, incluant des personnes déjà présentes en France",
+        "annee": "2025",
+        "source": "DGEF, rapport au Parlement, 2026",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+      },
+      {
+        "indicateur": "Visas professionnels classés salarié",
+        "valeur": "19 808, dont 4 017 visas talent",
+        "annee": "2025",
+        "source": "DGEF, rapport au Parlement, 2026",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+      },
+      {
+        "indicateur": "Premiers titres pour études, famille et motif humanitaire",
+        "valeur": "Respectivement 116 835, 90 959 et 88 001 selon la série provisoire de juin 2026",
+        "annee": "2025",
+        "source": "DGEF, publication statistique de juin 2026",
+        "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html"
+      },
+      {
+        "indicateur": "Admissions exceptionnelles au séjour pour travail",
+        "valeur": "9 696, avec changement de périmètre statistique à considérer",
+        "annee": "2025",
+        "source": "DGEF, publication statistique de juin 2026",
+        "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html"
+      },
+      {
+        "indicateur": "Demandes et décisions de protection internationale",
+        "valeur": "145 270 demandes et 156 509 décisions portant potentiellement sur des cohortes différentes",
+        "annee": "2025",
+        "source": "Ofpra, rapport d'activité 2025, publication 2026",
+        "url": "https://www.ofpra.gouv.fr/actualites/lofpra-publie-son-rapport-dactivite-2025-a-loccasion-des-75-ans-de-la-convention-de"
+      },
+      {
+        "indicateur": "Délai moyen et taux de reconnaissance en première instance",
+        "valeur": "163 jours et 41,2 %",
+        "annee": "2025",
+        "source": "Ofpra, rapport d'activité 2025, publication 2026",
+        "url": "https://www.ofpra.gouv.fr/actualites/lofpra-publie-son-rapport-dactivite-2025-a-loccasion-des-75-ans-de-la-convention-de"
+      },
+      {
+        "indicateur": "Mesures d'éloignement et éloignements forcés en métropole",
+        "valeur": "156 180 mesures et 15 253 éloignements forcés. Le quotient de 9,8 % rapproche des flux annuels de cohortes différentes.",
+        "annee": "2025",
+        "source": "DGEF, rapport au Parlement, 2026, page 65",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf#page=65"
+      },
+      {
+        "indicateur": "Retours forcés de ressortissants de pays tiers vers des pays tiers",
+        "valeur": "6 180 contre 6 513 en 2024, malgré une augmentation du total des éloignements forcés",
+        "annee": "2025",
+        "source": "DGEF, rapport au Parlement, 2026, page 65",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf#page=65"
+      },
+      {
+        "indicateur": "Éloignements aidés en métropole",
+        "valeur": "4 564",
+        "annee": "2025",
+        "source": "DGEF, rapport au Parlement, 2026, page 65",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf#page=65"
+      },
+      {
+        "indicateur": "Taux d'emploi des femmes âgées de 15 à 64 ans",
+        "valeur": "54 % pour les immigrées et 69 % pour les non-immigrées, France hors Mayotte",
+        "annee": "2025",
+        "source": "Insee, enquête Emploi 2025, publication 2026",
+        "url": "https://www.insee.fr/fr/statistiques/3633212"
+      },
+      {
+        "indicateur": "Taux d'emploi des primo-détenteurs de titres suivis par ELIPA 2",
+        "valeur": "93 % pour le motif économique, 63 % pour les réfugiés et 51 % pour les femmes. Les catégories se recouvrent.",
+        "annee": "2022",
+        "source": "DGEF, enquête longitudinale ELIPA 2, résultats 2023-2024",
+        "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/enquete-longitudinale-sur-lintegration-des-primo-arrivants-2-elipa-2.html"
+      },
+      {
+        "indicateur": "Discrimination à l'embauche mesurée par testing",
+        "valeur": "Écart relatif de rappel de −31,5 % pour une candidature à identité supposée maghrébine dans les professions étudiées",
+        "annee": "2021",
+        "source": "IPP, DARES et ISM Corum, étude expérimentale, 2021",
+        "url": "https://www.ipp.eu/publication/discrimination-a-lembauche-des-personnes-dorigine-supposee-maghrebine-quels-enseignements-dune-grande-etude-par-testing/"
+      },
+      {
+        "indicateur": "Contrats d'intégration républicaine signés",
+        "valeur": "Environ 102 800 en 2025 et 65 200 au premier semestre 2026",
+        "annee": "2025-2026",
+        "source": "Sénat, commission des finances, PLF 2027, pages 37-39",
+        "url": "https://www.senat.fr/fileadmin/cru-1794475262/Commissions/Finances/2026-2027/PLF_2027/NP/Note_de_presentation_Immigration_PLF_27.pdf#page=37"
+      },
+      {
+        "indicateur": "Crédits de paiement de la mission Immigration, asile et intégration",
+        "valeur": "2,0581 Md€ exécutés en 2025 et 2,1306 Md€ en LFI 2026",
+        "annee": "2025-2026",
+        "source": "Sénat, commission des finances, PLF 2027, page 14",
+        "url": "https://www.senat.fr/fileadmin/cru-1794475262/Commissions/Finances/2026-2027/PLF_2027/NP/Note_de_presentation_Immigration_PLF_27.pdf#page=14"
+      },
+      {
+        "indicateur": "Contribution nette aux finances publiques des personnes nées à l'étranger",
+        "valeur": "Entre −0,85 % et +0,25 % du PIB selon les conventions d'imputation des biens publics",
+        "annee": "2006-2018",
+        "source": "OCDE, Perspectives des migrations internationales 2021, tableau 4.A.3",
+        "url": "https://www.oecd.org/en/publications/international-migration-outlook-2021_29f23e9d-en/full-report/component-8.html"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "L'immigration a peu changé depuis vingt ans.",
+        "realite_empirique": "La population immigrée est passée de 5,136 millions en 2006 à 7,970 millions en 2025. Sa part est passée de 8,1 % à 11,6 %, avec des réserves relatives aux ruptures de série et au champ géographique.",
+        "source": "Insee, 2026, https://www.insee.fr/fr/statistiques/3633212"
+      },
+      {
+        "idee_recue": "L'immigration explique l'essentiel du déficit public.",
+        "realite_empirique": "Les évaluations comptables historiques situent la contribution nette à un niveau relativement limité à l'échelle du PIB. Son signe dépend des périodes et des conventions d'imputation des biens publics. Les effets budgétaires marginaux d'une réforme nécessitent un calcul distinct.",
+        "source": "CEPII, 2018, https://www.cepii.fr/PDF_PUB/lettre/2018/let394.pdf ; OCDE, 2021, https://www.oecd.org/en/publications/international-migration-outlook-2021_29f23e9d-en/full-report/component-8.html"
+      },
+      {
+        "idee_recue": "L'immigration fait baisser tous les salaires.",
+        "realite_empirique": "Les effets salariaux moyens sont hétérogènes et dépendent des complémentarités, des possibilités de substitution entre travailleurs et des réactions des entreprises. En France, les ajustements peuvent également concerner l'emploi et les heures travaillées.",
+        "source": "Labour Economics, méta-analyse 2025, https://www.sciencedirect.com/science/article/pii/S0927537125001393 ; CEPII, 2014, https://www.cepii.fr/PDF_PUB/lettre/2014/let347.pdf"
+      },
+      {
+        "idee_recue": "La justice explique à elle seule les OQTF inexécutées.",
+        "realite_empirique": "L'exécution dépend de la validité juridique de la décision, de l'identification, de la localisation, des documents consulaires et de la logistique. Une mesure longitudinale des obstacles est nécessaire pour déterminer les moyens utiles.",
+        "source": "Cour des comptes, 2024, https://www.ccomptes.fr/sites/default/files/2024-01/20240104-Politique-lutte-contre-immigration-irreguliere.pdf"
+      },
+      {
+        "idee_recue": "Tout étranger a immédiatement droit à toutes les prestations sociales.",
+        "realite_empirique": "Pour de nombreux ressortissants de pays tiers, le RSA suppose notamment cinq ans de détention d'un titre autorisant le travail, sous réserve d'exceptions. L'aide médicale de l'État obéit à des conditions spécifiques de ressources et de résidence, avec des garanties particulières pour les mineurs.",
+        "source": "Service Public, règles applicables en 2026, https://www.service-public.gouv.fr/particuliers/vosdroits/F19778 ; https://www.service-public.gouv.fr/particuliers/vosdroits/F3079"
+      },
+      {
+        "idee_recue": "Réduire les prestations assure une insertion professionnelle durable.",
+        "realite_empirique": "L'expérience danoise documente des effets initiaux sur l'emploi qui s'atténuent, avec une augmentation de la pauvreté et de certaines infractions économiques. Une autre évaluation identifie un effet sur les choix migratoires.",
+        "source": "Dustmann, Landersø et Andersen, 2024, https://www.aeaweb.org/articles?id=10.1257/pol.20220062 ; Agersnap, Jensen et Kleven, 2020, https://www.aeaweb.org/articles?id=10.1257/aeri.20190510"
+      },
+      {
+        "idee_recue": "La deuxième génération efface automatiquement les écarts d'intégration.",
+        "realite_empirique": "Les gains éducatifs intergénérationnels sont documentés, tandis que des expérimentations de recrutement mettent en évidence une pénalité liée à l'origine supposée. Ces résultats portent sur des populations distinctes et ne permettent pas d'attribuer l'ensemble des écarts professionnels à une cause unique.",
+        "source": "Insee, 2023, https://www.insee.fr/fr/statistiques/6793314 ; IPP–DARES, 2021, https://www.ipp.eu/publication/discrimination-a-lembauche-des-personnes-dorigine-supposee-maghrebine-quels-enseignements-dune-grande-etude-par-testing/"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "plafond-professionnel-national",
+      "nom": "Plafond professionnel et décisions exécutables",
+      "axe_strategique": "Pilotage national restrictif des admissions professionnelles contingentables et renforcement de la capacité régalienne",
+      "vision_directrice": "L'État fixe une limite opposable à certains recrutements professionnels depuis des pays tiers et accepte que des postes demeurent vacants lorsque le contingent est atteint. Il renforce parallèlement la qualité de l'instruction administrative, du conseil juridique et du suivi des décisions de séjour et de retour. La maîtrise des admissions professionnelles et l'exécution des décisions d'éloignement constituent deux objectifs indépendants, évalués avec des indicateurs distincts.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Maintien des taxes ordinaires et financement explicite",
+          "description": "Estimer les pertes de recettes fiscales associées aux recrutements effectivement empêchés, en tenant compte des exemptions, de la durée contractuelle et des prises de poste. Financer les renforts administratifs par des crédits identifiés.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Contingent professionnel national",
+          "description": "Tester un plafond correspondant à 90 % de la moyenne triennale du périmètre juridiquement contingentable, avec répartition infra-annuelle, critères objectifs de classement, dérogations publiées et voies de recours.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Aménagement des capacités d'instruction",
+          "description": "Livrer au centre vingt sites annuels permettant des entretiens confidentiels, un accès au conseil indépendant et à l'interprétariat. Conditionner les tranches supplémentaires à l'occupation effective et aux délais des dossiers complexes.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Instruction et suivi longitudinal des décisions",
+          "description": "Mobiliser au centre 1 000 ETP supplémentaires, financer 30 000 dossiers de conseil et d'interprétariat et 1 000 départs volontaires aidés avec transport. Suivre séparément annulations, empêchements, départs vers pays tiers, transferts européens et situations inconnues.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Coopération consulaire et européenne",
+          "description": "Mutualiser les démarches documentaires et négocier des modalités de réponse consulaires pour les éloignements juridiquement envisageables. Distinguer identité établie, document reçu et départ effectué, avec protection des informations sensibles.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suisse",
+          "politique": "Réorganisation des procédures d'asile en 2019 avec circuits différenciés et assistance juridique précoce.",
+          "resultat_observe": "Les procédures accélérées ont duré en moyenne 49 jours en 2019, puis 103 jours en 2024. En 2024, les procédures étendues atteignaient 430,7 jours. Cette évolution révèle la persistance de contraintes de capacité pour les dossiers difficiles.",
+          "condition_transposition_france": "Garantir la disponibilité des interprètes, du conseil indépendant et des juridictions, puis comparer des étapes procédurales harmonisées. Suivre la file complexe avant tout investissement supplémentaire.",
+          "source": "Secrétariat d'État suisse aux migrations, suivi du système d'asile 2024",
+          "url": "https://www.sem.admin.ch/dam/sem/de/data/publiservice/berichte/monitoring-asyl/monitoring-asylsystem-2024.pdf.download.pdf/monitoring-asylsystem-2024-d.pdf"
+        },
+        {
+          "pays": "Canada",
+          "politique": "Sélection économique des candidats par le système Express Entry depuis 2015.",
+          "resultat_observe": "Les analyses longitudinales à cinq ou six ans constatent des résultats professionnels généralement plus favorables chez les candidats sélectionnés que chez les autres immigrés économiques étudiés. Une partie de l'avantage tient à la sélection initiale. Ces résultats ne démontrent pas l'efficacité économique d'une réduction des volumes d'admission.",
+          "condition_transposition_france": "Limiter les critères de sélection aux admissions professionnelles pilotables, vérifier les qualifications et distinguer l'effet prédictif des critères de l'effet causal du contingent.",
+          "source": "IRCC, résultats professionnels longitudinaux d'Express Entry, 2026",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/research/express-entry-labour-market-outcomes-economic-immigrants.html"
+        },
+        {
+          "pays": "France",
+          "politique": "Pilotage administratif des éloignements par la production de décisions.",
+          "resultat_observe": "Échec documenté du pilotage par le nombre d'actes. La Cour des comptes constate que la production de décisions excède la capacité de suivi et d'exécution. Elle rapporte une estimation de 12 % d'exécution des OQTF réputées exécutoires sur son champ historique.",
+          "condition_transposition_france": "Financer les fonctions correspondant aux obstacles effectivement rencontrés, améliorer la préparation des actes et mesurer les suites des décisions par cohortes.",
+          "source": "Cour des comptes, La politique de lutte contre l'immigration irrégulière, 2024",
+          "url": "https://www.ccomptes.fr/sites/default/files/2024-01/20240104-Politique-lutte-contre-immigration-irreguliere.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants potentiels : usagers de l'administration et juridictions bénéficiant de dossiers mieux préparés, ainsi que travailleurs résidents lorsque les employeurs améliorent effectivement leurs offres.",
+        "Perdants directs : candidats étrangers évincés par le contingent, entreprises dont les besoins arrivent tardivement et usagers de services confrontés à des pénuries de qualifications.",
+        "Sacrifice politique assumé : accepter des vacances de postes malgré une demande solvable et financer les capacités administratives sans rendement budgétaire garanti.",
+        "Risque social et politique : contournements entre statuts, multiplication des dérogations sectorielles et pression croissante sur les PME lorsque les grands employeurs maîtrisent mieux les procédures de recrutement."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.0695,
+        "depenses_central": 0.118,
+        "depenses_max": 0.1665,
+        "recettes_min": -0.0028,
+        "recettes_central": -0.0014,
+        "recettes_max": 0,
+        "solde_net_central": -0.1194,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Montants additionnels annuels en Md€ constants 2026, à pleine capacité en 2032. Fonctionnement : 600/1 000/1 400 ETP × 80 000 €, 20 000/30 000/40 000 dossiers × 500 € et 500/1 000/1 500 transports volontaires × 1 000 €, soit 0,0585/0,0960/0,1335 Md€. Investissement : 10/20/30 sites × 1 M€, soit 0,010/0,020/0,030 Md€. Transferts : 500/1 000/1 500 aides × 2 000 €, soit 0,001/0,002/0,003 Md€. Les pertes de recettes correspondent à 0/1 000/2 000 admissions taxables évitées × 1 400 €, dont 1 100 € de taxe employeur et 300 € de taxe individuelle. Les bornes de recettes sont classées par ordre numérique croissant. Le timbre éventuel de 50 € est traité en sensibilité. Aucune économie de prestations, d'hébergement ou d'éloignement n'est créditée. Préparation ponctuelle de 0,002 Md€ en 2027, puis déploiement à 20/40/60/80/100 % de 2028 à 2032. Coût net cumulé central de 0,3602 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Le contingent peut limiter la production dans les métiers en tension, tandis que la substitution par la formation, l'automatisation ou l'amélioration des offres peut compenser une partie des pertes. Le résultat dépend de son caractère effectivement contraignant."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Des pénuries de main-d'œuvre peuvent renchérir certains services. Un moindre nombre d'admissions peut réduire certaines pressions sur la demande locale. L'incidence agrégée demeure incertaine."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Des résidents peuvent accéder à certains postes grâce à l'ajustement des offres, tandis que des vacances prolongées et des réductions d'activité peuvent dégrader l'emploi dans les secteurs exposés."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les conséquences dépendent des substitutions productives, des déplacements d'activité, du lieu de résidence et des mobilités. Le dossier ne fournit aucun chiffrage climatique."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La meilleure instruction peut réduire certaines inégalités d'accès administratif, tandis que le contingent crée un rationnement des admissions et des avantages potentiels pour certains travailleurs déjà présents."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article 79 §5 TFUE borne le champ contingentable aux admissions professionnelles relevant de la compétence des États membres. La libre circulation des travailleurs européens demeure garantie par l'article 45.",
+          "L'asile, la vie familiale, les études, les renouvellements et les changements de statut exigent un traitement juridique propre et ne peuvent être agrégés dans un plafond général.",
+          "Une loi ordinaire doit fixer le champ, les garanties et les critères objectifs du contingent. Sa mise en œuvre respecte les prérogatives constitutionnelles du Parlement et les situations déjà engagées.",
+          "La directive 2024/1233 prévoit un délai ordinaire maximal de 90 jours après dépôt d'un dossier complet, sous réserve des prolongations exceptionnelles prévues.",
+          "Le règlement européen 2026/2280 comporte une application échelonnée entre octobre 2026 et octobre 2027. Les procédures françaises doivent intégrer cette transition.",
+          "Le non-refoulement, l'examen individuel, la protection de la vie familiale et l'effectivité des recours empêchent toute exécution automatique fondée sur une cible quantitative."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Disposer de capacités juridictionnelles et de conseil suffisantes pour garantir des recours effectifs et traiter les dossiers complexes.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "10-securite-maintien-ordre",
+          "condition_requise": "Coordonner les moyens de police aux frontières et les concours opérationnels légalement requis, après déduction des effectifs déjà financés.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Organiser des données interadministratives fiables permettant le suivi par cohorte, destination, étape et motif d'empêchement.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Obtenir une coopération consulaire effective et respecter les mécanismes européens de retour et de réadmission applicables.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Les entreprises peuvent devoir améliorer les salaires, les horaires et la formation des résidents, avec un risque de vacance prolongée et de pertes d'activité."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "incompatibilite_potentielle",
+          "description": "Un contingent contraignant peut compromettre les objectifs de recrutement de professionnels à qualification rare en l'absence de solutions de formation ou d'exceptions appropriées."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Les besoins saisonniers et les contrats temporaires exigent une analyse juridique et fiscale spécifique. Une restriction peut modifier les calendriers et les coûts agricoles."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "synergie",
+          "description": "Une réduction effective de certains recrutements peut diminuer marginalement la demande résidentielle locale, sans garantir la libération de logements sociaux."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Prévoir le financement des dépenses supplémentaires et des moindres taxes, sans anticiper d'économies résultant de départs hypothétiques."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le plafond indicatif de 16 935 visas salariés hors talent, obtenu à partir de la moyenne 2023-2025, dépasse les 15 791 visas correspondants de 2025. Il pourrait donc être inopérant. La simulation centrale ne retient que 1 000 admissions taxables évitées.",
+        "Délimiter précisément l'assiette légale en retirant les situations non contingentables et en rapprochant les doubles événements administratifs, les visas et les prises de poste effectives.",
+        "Le total des éloignements forcés masque les différences entre destinations. Évaluer les retours vers pays tiers séparément des réadmissions ou transferts européens.",
+        "Si l'obstacle déterminant est consulaire, suspendre les nouveaux investissements immobiliers et concentrer les moyens sur les démarches documentaires.",
+        "Les renforts déjà prévus pour le Pacte européen restent dans la référence budgétaire. Toute extension des opérations forcées nécessite un chiffrage distinct des escortes, de la rétention éventuelle, du conseil et du transport.",
+        "Les projections budgétaires n'attribuent aucun gain automatique de cotisations, de prestations ou de charges publiques au contingent. Une microsimulation administrative est requise avant fixation définitive."
+      ]
+    },
+    {
+      "id": "recrutement-engagement-territorial",
+      "nom": "Recrutement sur engagement territorial",
+      "axe_strategique": "Réallocation territoriale des recrutements professionnels selon les capacités économiques et résidentielles vérifiées",
+      "vision_directrice": "La priorité de traitement des recrutements extérieurs revient aux bassins d'emploi capables de démontrer conjointement l'existence d'un poste convenable, d'un logement disponible et d'un trajet réalisable. L'État conserve la décision individuelle de séjour. Le dispositif expérimente une réallocation à volume national constant et accepte que les bassins moins équipés obtiennent moins de priorités. Les employeurs doivent documenter les conditions concrètes de recrutement et les possibilités préalables de mobilisation des travailleurs résidents.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Guichet prioritaire gratuit",
+          "description": "Maintenir les taxes ordinaires et financer le dispositif sur crédits budgétaires explicites. Les employeurs supportent leurs propres frais de recrutement et de vérification interne, sans les refacturer aux salariés.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Critères vérifiables de priorité",
+          "description": "Exiger une publicité préalable de l'offre, un examen motivé des candidatures résidentes et une comparaison des salaires, primes, temps et horaires de travail. Publier les critères de classement et les refus anonymisés.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Réhabilitation de logements vacants",
+          "description": "Rénover au centre 500 logements annuels appartenant à des unités publiques, avec attribution selon des critères généraux de ressources, besoin et mobilité. Le bail demeure indépendant du contrat de travail.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Instruction mutualisée par bassin d'emploi",
+          "description": "Associer préfectures, régions et France Travail pour vérifier 5 000 prises de poste annuelles au centre. Accompagner les PME, contrôler les trajets réels et suspendre les priorités lorsque les solutions résidentielles deviennent indisponibles.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Authentification internationale des qualifications",
+          "description": "Établir des protocoles avec les pays partenaires pour vérifier les diplômes et préparer les reconnaissances nécessaires. Les filières sanitaires supposent un partenaire volontaire, une capacité de formation documentée et des compléments de qualification financés.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Canada",
+          "politique": "Sélection économique Express Entry et évaluation longitudinale des trajectoires professionnelles.",
+          "resultat_observe": "Les candidats sélectionnés selon les critères économiques étudiés connaissent généralement de meilleurs résultats professionnels à cinq ou six ans. La sélection initiale explique une partie de cet avantage. L'évaluation ne démontre aucun effet propre d'un classement territorial des offres.",
+          "condition_transposition_france": "Utiliser les données de qualification et d'expérience pour éclairer l'appariement professionnel. Vérifier séparément la disponibilité des logements, les trajets et la possibilité de changer d'employeur.",
+          "source": "IRCC, Express Entry Labour Market Outcomes, 2026",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/research/express-entry-labour-market-outcomes-economic-immigrants.html"
+        },
+        {
+          "pays": "Suède",
+          "politique": "Dispersion géographique des nouveaux arrivants vers des territoires disposant de logements.",
+          "resultat_observe": "Échec documenté des affectations dans certains territoires peu dynamiques. Des pertes de revenus persistent après l'installation lorsque les débouchés professionnels sont insuffisants.",
+          "condition_transposition_france": "Vérifier l'accessibilité de plusieurs employeurs, les perspectives d'emploi du conjoint et la liberté de mobilité. Conditionner les priorités à un logement effectivement disponible et aux débouchés locaux.",
+          "source": "Edin, Fredriksson et Åslund, Settlement Policies and the Economic Success of Immigrants, 2000",
+          "url": "https://www.econstor.eu/bitstream/10419/82946/1/wp2000-022.pdf"
+        },
+        {
+          "pays": "Canada",
+          "politique": "Révision de la planification migratoire en réponse aux tensions sur le logement.",
+          "resultat_observe": "Le gouvernement canadien a révisé ses objectifs dans un contexte de pénurie résidentielle et annoncé en 2024 une cible concernant les résidents temporaires. La réalisation effective de cette cible demeure distincte de son annonce.",
+          "condition_transposition_france": "Mesurer les capacités immobilières et la rotation du parc avant d'accorder des priorités. Ne pas assimiler une annonce de construction à une disponibilité effective.",
+          "source": "IRCC, documentation parlementaire relative aux pénuries de logements, 2024",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/ollo-november-4-2024/housing-shortages.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : entreprises disposant de postes convenables et de capacités locales documentées, candidats bénéficiant d'une meilleure préparation, collectivités capables de coordonner emploi et logement.",
+        "Perdants : bassins sans solutions de logement ou de transport, petites entreprises insuffisamment outillées malgré la mutualisation, et ménages locaux susceptibles de subir une concurrence pour le parc disponible.",
+        "Arbitrage assumé : réserver les moyens supplémentaires aux recrutements présentant les conditions d'installation les plus solides, même lorsque d'autres bassins connaissent des pénuries professionnelles importantes.",
+        "Risque politique et social : captation des priorités par quelques grands employeurs, concentration géographique des capacités et dépendance résidentielle indirecte des travailleurs."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.01575,
+        "depenses_central": 0.0315,
+        "depenses_max": 0.04725,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.0315,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément de la référence. Fonctionnement : 2 500/5 000/7 500 prises de poste × (1,5 dossier candidat × 600 € + 900 € de suivi), soit 0,00450/0,00900/0,01350 Md€. Investissement : 250/500/750 logements publics × 40 000 €, soit 0,010/0,020/0,030 Md€. Transferts : 1 250/2 500/3 750 ménages × 1 000 € d'installation, soit 0,00125/0,00250/0,00375 Md€. La réorientation à volume national constant implique zéro recette fiscale additionnelle. La taxe de priorité de 1 000 € envisagée antérieurement est supprimée. Les éventuelles subventions à des propriétaires extérieurs au périmètre des administrations publiques sont reclassées en transferts en capital selon les règles SEC 2010. Préparation ponctuelle de 0,002 Md€ en 2027 et déploiement progressif de 2028 à 2032. Coût net cumulé central de 0,0965 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Un meilleur appariement entre qualifications, postes et conditions d'installation peut réduire les vacances de postes et améliorer la productivité à volume national de recrutement constant."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "L'amélioration de l'offre de travail et la rénovation de logements peuvent atténuer certaines tensions locales, mais la concentration de la demande résidentielle peut accroître les prix dans les bassins sélectionnés."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "La vérification des offres et des qualifications peut améliorer les prises de poste et le maintien en emploi. Le nombre d'emplois additionnels nets dépend toutefois des substitutions entre établissements."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La rénovation du parc vacant et la vérification des trajets peuvent réduire certains besoins de déplacements et de construction. Le bilan climatique net dépend des travaux et des mobilités effectivement générées."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La mutualisation des démarches peut améliorer l'accès des PME et la mobilité des salariés, tandis que la priorité territoriale risque d'accentuer les écarts entre bassins bien équipés et territoires moins dotés."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "La décision de séjour reste une compétence de l'État. Les collectivités territoriales ne disposent pas d'un pouvoir autonome d'admission.",
+          "Les critères territoriaux doivent être publics, objectifs et compatibles avec l'égalité de traitement. La capacité de la voie ordinaire et les délais applicables doivent être préservés.",
+          "Les articles 10 et 11 de la directive 2024/1233 imposent de respecter les droits des titulaires et les conditions de changement d'employeur.",
+          "L'attribution d'un logement ne peut être rendue dépendante du maintien chez un employeur particulier. Les modalités de mobilité doivent respecter le titre de séjour concerné.",
+          "Chaque opération immobilière doit être examinée au regard des articles 107 et 108 TFUE. Une aide d'État éventuelle nécessite un fondement de compatibilité et, en l'absence de dispense, une notification préalable avec obligation de suspension de sa mise en œuvre.",
+          "L'authentification internationale des qualifications ne dispense pas de l'autorisation délivrée par l'autorité compétente pour les professions réglementées."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Vérifier la faisabilité des trajets aux horaires effectivement travaillés et identifier le financement de toute desserte supplémentaire nécessaire.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Disposer d'un inventaire fiable des logements disponibles, de leur occupation, de leur rotation et des opérations immobilières déjà financées.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Contrôler les conditions salariales, les candidatures résidentes, les horaires et la réalité des pénuries professionnelles.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Permettre l'examen des qualifications et disposer de capacités identifiées de formation ou d'acquisition des compétences complémentaires.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Organiser la coordination entre préfectures, régions, intercommunalités et opérateurs de l'emploi, avec accès des PME aux capacités mutualisées.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Établir des modalités de coopération avec les pays partenaires pour authentifier les diplômes et préparer les recrutements internationaux.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les filières dont les conditions de qualification, de logement et de formation sont satisfaites peuvent améliorer le recrutement de personnels sanitaires."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le guichet gratuit impose 0,0315 Md€ de financement annuel central sans recettes additionnelles. Les dépenses induites de desserte et de formation restent à consolider."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "synergie",
+          "description": "Une meilleure vérification des conditions d'emploi, de logement et de transport peut sécuriser les recrutements agricoles dans les bassins éligibles."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "tension",
+          "description": "La mobilisation de logements peut accentuer les tensions d'attribution locales. Chaque rénovation doit être identifiée pour éviter un double financement sectoriel."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La cible initiale excessive est ramenée à 5 000 prises de poste annuelles au centre, à comparer aux 19 808 visas salariés observés en 2025, dont les visas talent.",
+        "La taxe de priorité est abandonnée faute de fondement fiscal et de proportionnalité établis. Le guichet gratuit remplace cet instrument avec une dépense de fonctionnement centrale de 0,009 Md€.",
+        "Les 500 logements rénovés annuellement ne couvrent qu'une fraction des besoins potentiels. L'attribution de chaque priorité suppose une solution résidentielle distincte et vérifiée.",
+        "Les rénovations ne doivent être comptabilisées comme investissement public direct que lorsque l'actif appartient à une unité des administrations publiques. Le reclassement éventuel en transfert en capital conserve la dépense totale.",
+        "Mesurer la concentration des priorités par employeur, les refus par taille d'entreprise, les salaires réellement versés et la mobilité à douze mois pour détecter les phénomènes de captation.",
+        "L'échec suédois de la dispersion résidentielle justifie de suspendre toute priorité lorsque l'accès concret à l'emploi ou la possibilité de mobilité disparaissent."
+      ]
+    },
+    {
+      "id": "garantie-nationale-formation",
+      "nom": "Garantie nationale de formation linguistique et civique",
+      "axe_strategique": "Obligation nationale d'offre accessible et investissement dans les compétences des résidents",
+      "vision_directrice": "L'État assume une obligation d'accès effectif à la formation lorsqu'il impose des exigences linguistiques et civiques. La priorité revient aux personnes dont l'insertion est entravée par la langue, l'absence de garde, les contraintes horaires ou un faible niveau scolaire. Des parcours différenciés et l'alternance permettent de concilier apprentissage et activité professionnelle. Le programme accepte une dépense immédiate et des bénéfices professionnels différés, dont l'ampleur doit être établie par une évaluation indépendante.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Dégrèvement fiscal sous condition de ressources",
+          "description": "Proposer un dégrèvement plafonné à 100 € sur les premières délivrances concernées, dans la limite du montant effectivement dû après exonérations. Le bénéfice demeure indépendant du résultat obtenu à l'examen.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Garantie de formation accessible sous trois mois",
+          "description": "Prévoir une proposition de parcours matériellement accessible dans les trois mois suivant le diagnostic, avec alphabétisation, français professionnel, alternance et apprentissage civique. Examiner individuellement les empêchements de participation.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Adaptation des locaux de formation",
+          "description": "Aménager au centre 100 salles publiques par an pour l'enseignement oral, l'accessibilité et les horaires décalés. Subordonner les travaux à l'existence d'un besoin établi et à la disponibilité des formateurs.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Achat de parcours et suppression des obstacles matériels",
+          "description": "Confier à l'OFII l'achat de 50 000 parcours supplémentaires annuels au centre, représentant en moyenne 200 heures chacun. Financer le suivi individuel, la garde intégrale des heures de cours pour 10 000 participants et une aide de mobilité ciblée.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Évaluation comparative européenne",
+          "description": "Établir des comparaisons avec les administrations partenaires sur les niveaux linguistiques initiaux, la progression, les rémunérations et le maintien en emploi à deux et cinq ans. Documenter les abandons et pertes de suivi.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Renforcement de la formation linguistique des réfugiés lors de la réforme de 1999.",
+          "resultat_observe": "Les évaluations identifient des gains professionnels et salariaux après le temps de formation, ainsi qu'un accès à des tâches plus complexes. Une entrée plus tardive dans l'emploi peut accompagner la phase intensive d'apprentissage.",
+          "condition_transposition_france": "Différencier les parcours selon les niveaux initiaux et les contraintes professionnelles. Mesurer les effets sur plusieurs années, avec possibilité d'alternance pour les personnes déjà employables.",
+          "source": "Arendt et al., étude de la réforme danoise, 2020, révisée en 2021",
+          "url": "https://www.nber.org/papers/w26834"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Formation linguistique, formation professionnelle et accès aux entreprises pour la cohorte humanitaire de 2015.",
+          "resultat_observe": "Le suivi à dix ans publié en 2026 estime à 67 % la part en emploi en 2025 de la cohorte humanitaire étudiée. Les résultats relèvent d'une trajectoire d'insertion longue et ne constituent pas une estimation causale propre à la formation linguistique.",
+          "condition_transposition_france": "Mobiliser les centres de formation, France Travail et les branches professionnelles en adaptant les parcours aux contraintes familiales. Suivre la quotité travaillée, les rémunérations et les différences selon le sexe.",
+          "source": "IAB, suivi longitudinal à dix ans, 2026",
+          "url": "https://iab.de/en/publications/publication/?id=15916616"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Marché individualisé de la formation civique et linguistique instauré en 2013.",
+          "resultat_observe": "Échec documenté par l'audit de 2017, qui relève une information insuffisante des participants, une baisse des réussites dans les délais et une connaissance lacunaire des prêts et remises de dette.",
+          "condition_transposition_france": "Rendre un opérateur identifiable responsable de l'orientation et de la qualité des prestations. Suivre les abandons et éviter de transférer intégralement les risques financiers et informationnels vers les apprenants.",
+          "source": "Cour des comptes néerlandaise, Civic Integration, 2017",
+          "url": "https://english.rekenkamer.nl/documents/2017/01/24/civic-integration"
+        },
+        {
+          "pays": "Pays-Bas",
+          "politique": "Réintroduction d'une responsabilité municipale d'orientation depuis 2022.",
+          "resultat_observe": "Sur environ 25 900 personnes de la cohorte 2022 soumises à l'obligation, environ 1 100 l'avaient satisfaite et 1 200 bénéficiaient d'une dispense, exemption ou extinction dans les données de 2024. Le suivi demeure intermédiaire et l'effet professionnel durable reste à établir.",
+          "condition_transposition_france": "Attribuer à des référents la capacité de corriger les orientations, de documenter les obstacles et d'évaluer l'offre réellement accessible.",
+          "source": "CBS, statistiques d'intégration civique 2024, publication 2025",
+          "url": "https://www.cbs.nl//nl-nl/longread/rapportages/2025/statistiek-wet-inburgering--swi---2024/english-summary"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : adultes peu scolarisés, réfugiés, parents empêchés par l'absence de garde et résidents dont les compétences professionnelles restent sous-utilisées.",
+        "Perdants et coûts immédiats : contribuables, apprenants qui doivent réduire temporairement leur activité rémunérée et employeurs confrontés aux contraintes horaires de formation.",
+        "Arbitrage assumé : privilégier l'acquisition durable de compétences et l'accessibilité des services malgré un coût public immédiat et une insertion professionnelle éventuellement retardée.",
+        "Risque social et politique : saturation de la garde d'enfants, éviction de publics déjà inscrits, sélection des participants les plus faciles à former par les prestataires et résultats décevants auprès des publics ayant besoin de parcours longs."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.09,
+        "depenses_central": 0.18,
+        "depenses_max": 0.27,
+        "recettes_min": -0.006,
+        "recettes_central": -0.004,
+        "recettes_max": -0.002,
+        "solde_net_central": -0.184,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement : 25 000/50 000/75 000 parcours supplémentaires × (200 h × 12 € + 400 € de suivi + 20 % × 200 h de garde × 10 €), soit 0,080/0,160/0,240 Md€. Investissement : 50/100/150 salles × 100 000 €, soit 0,005/0,010/0,015 Md€. Transferts : 40 % des participants × 500 € de mobilité, soit 0,005/0,010/0,015 Md€. Pertes fiscales : 40 000/80 000/120 000 premières délivrances sur un champ à préciser × 50 % d'éligibilité × 100 €, soit −0,002/−0,004/−0,006 Md€. Les bornes de recettes sont classées par ordre numérique croissant. Les formations, heures et places de garde déjà financées sont déduites. Le dégrèvement peut être remplacé par une aide justificative équivalente si son ciblage est insuffisant, avec maintien du solde central à −0,184 Md€. Préparation ponctuelle de 0,002 Md€ en 2027 et montée en charge à 20/40/60/80/100 % de 2028 à 2032. Coût net cumulé central de 0,5540 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "L'amélioration progressive des compétences linguistiques et de leur utilisation professionnelle peut accroître le PIB potentiel. Les bénéfices sont différés et leur amplitude dépend de la qualité des formations et de l'accès à l'emploi."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'échelle budgétaire du programme demeure limitée. Des tensions sectorielles peuvent affecter les prix de la formation et de la garde sans conséquence agrégée significative établie."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le programme vise une augmentation différée de l'emploi et de l'accès aux postes qualifiés, particulièrement chez les personnes confrontées à des obstacles linguistiques ou familiaux. Une réduction temporaire du temps travaillé reste possible."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les déplacements vers les formations, l'adaptation des locaux et les évolutions ultérieures de mobilité professionnelle peuvent modifier les émissions, sans effet net chiffrable dans le dossier."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La prise en charge ciblée de la formation, de la garde et de la mobilité vise à réduire les écarts de ressources, de compétences et d'accès à l'emploi pour les personnes les plus empêchées."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article 35 du règlement 2024/1347 encadre l'accessibilité et la gratuité de principe des mesures obligatoires d'intégration pour les bénéficiaires de protection internationale.",
+          "Les éventuelles contributions financières doivent respecter les conditions de ressources et de charge raisonnable prévues par le cadre européen.",
+          "Les empêchements indépendants de la volonté des intéressés excluent les sanctions correspondantes. L'arrêt Keren du 4 février 2025 encadre les sanctions systématiques et la récupération des frais.",
+          "La liberté de conscience, l'égalité et la laïcité permettent d'évaluer les connaissances civiques et juridiques. L'examen ne peut porter sur les convictions intimes ou la pratique religieuse.",
+          "Les conditions linguistiques A2 et B1 et les exigences civiques applicables depuis 2026 doivent être articulées avec les adaptations, exemptions et règles propres à chaque titre.",
+          "Le dégrèvement fiscal nécessite une base légale et une définition objective des personnes éligibles."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Permettre un accès effectif aux sites de formation aux horaires proposés et distinguer les aides individuelles des investissements de desserte.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Coordonner les horaires avec les employeurs et France Travail, développer l'alternance et suivre les trajectoires salariales sans double financement des formations.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Disposer de formateurs spécialisés, d'outils de diagnostic pédagogique et de capacités d'évaluation des niveaux linguistiques initiaux et finaux.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Prendre en compte les situations de handicap, les problèmes de santé et les empêchements nécessitant des parcours adaptés.",
+          "criticite": "moderee"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Coordonner les locaux, les opérateurs territoriaux et l'offre effective de garde, sans évincer les familles déjà inscrites.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "L'amélioration de la maîtrise linguistique des parents peut faciliter les échanges avec les établissements scolaires. Le dispositif accroît parallèlement la demande de formateurs qualifiés."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le coût annuel central certain atteint 0,184 Md€ en net direct. Les éventuels suppléments futurs de cotisations ou économies de prestations restent hors financement initial."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "Les outils numériques peuvent compléter les parcours adaptés et faciliter le suivi pédagogique, sous réserve de mesurer les compétences acquises et l'accessibilité réelle."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "L'amélioration différée des qualifications et de la communication peut accroître la mobilité professionnelle et l'accès à des postes correspondant aux compétences des résidents."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La cible centrale est ramenée à 50 000 parcours supplémentaires. Les parcours existants et les heures financées par l'OFII, les employeurs, les régions ou le compte personnel de formation sont retirés de l'assiette.",
+        "Les données budgétaires sur le coût d'un parcours présentiel et d'une licence numérique correspondent à des prestations différentes. Leur comparaison ne permet pas de supposer une efficacité pédagogique identique.",
+        "Le scénario central exige 10 millions d'heures-participants, environ 834 ETP pédagogiques sur l'hypothèse de 1 000 heures annuelles d'enseignement direct et 2 millions d'heures de garde. Les capacités doivent être établies avant engagement.",
+        "Une augmentation du tarif pédagogique de 2 € par heure-participant ajoute 0,020 Md€ annuels. Si 10 000 participants nécessitent 400 heures supplémentaires, le surcoût pédagogique atteint 0,048 Md€ hors garde.",
+        "Le dégrèvement repose sur une assiette fiscale autonome. Si le ciblage est insuffisant, une aide aux frais effectifs distincts de la garde et de la mobilité peut lui être substituée à enveloppe constante.",
+        "Les évaluations doivent suivre les abandons, la progression à niveau initial comparable et les effets sur le temps travaillé. Les gains étrangers d'emploi ne sont pas transformés en recettes françaises garanties."
+      ]
+    },
+    {
+      "id": "formalisation-travail-resident",
+      "nom": "Formalisation du travail résident",
+      "axe_strategique": "Sécurisation légale des relations de travail existantes et déploiement territorial des contrôles",
+      "vision_directrice": "L'État ouvre une voie de demande individuelle aux travailleurs durablement présents qui satisfont à des critères nationaux explicites. La procédure vise à réduire la dépendance envers les employeurs abusifs, faciliter la mobilité professionnelle et soumettre les rémunérations aux règles communes de déclaration. Le programme assume les admissions au séjour correspondantes, les dépenses de contrôle et l'éventualité d'effets d'anticipation ou de déplacement du travail dissimulé. Sa justification sociale demeure valable même si les recettes additionnelles sont faibles.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Prélèvements ordinaires sur les rémunérations nouvellement déclarées",
+          "description": "Appliquer les contributions et cotisations ordinaires aux rémunérations véritablement additionnelles, après retrait des revenus déjà déclarés et prise en compte des allègements, du recouvrement et des emplois déplacés.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Voie légale de demande individuelle",
+          "description": "Instituer après examen du droit applicable une procédure reposant notamment sur trois années de présence et douze mois d'activité au cours des vingt-quatre précédents, avec champ professionnel défini, preuves diversifiées, décision préfectorale motivée et recours.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Équipement sécurisé des guichets",
+          "description": "Équiper au centre quarante guichets annuels pour assurer la conservation des pièces, la traçabilité des consultations et la séparation des accès aux données d'instruction du séjour et de contrôle des employeurs.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Permanences et inspection du travail",
+          "description": "Instruire au centre 20 000 dossiers par an avec conseil indépendant et mobiliser 200 ETP de contrôle distincts. Examiner les représailles, les chaînes de sous-traitance, la mobilité professionnelle et les pratiques des donneurs d'ordre.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Coopération européenne des inspections",
+          "description": "Coordonner les contrôles des chaînes de sous-traitance transfrontalières et identifier le régime national compétent pour les prélèvements sociaux. Exclure des recettes françaises les contributions relevant d'un autre État.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Espagne",
+          "politique": "Régularisation exceptionnelle de 2005 concernant près de 600 000 ressortissants extracommunautaires déjà présents.",
+          "resultat_observe": "L'évaluation exploitant l'exposition territoriale à la réforme identifie une progression des prélèvements sur les salaires, accompagnée de déplacements de travailleurs et d'activité. Les résultats unitaires varient selon les spécifications et ne constituent pas des paramètres français.",
+          "condition_transposition_france": "Mesurer les salaires déjà déclarés, les substitutions entre travailleurs, les allègements et l'ouverture effective des droits sociaux. Distinguer les effets d'une mesure ponctuelle de ceux d'une procédure récurrente.",
+          "source": "Monras, Vázquez-Grenno et Elias, étude originale, 2017",
+          "url": "https://docs.iza.org/dp10687.pdf"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Évaluation des conséquences migratoires de l'opération de régularisation de 2005.",
+          "resultat_observe": "Les auteurs ne détectent pas d'augmentation significative du flux migratoire net attribuable à l'opération étudiée. Ce résultat porte sur une régularisation historique ponctuelle et ne résout pas la question des anticipations liées à une voie permanente.",
+          "condition_transposition_france": "Mettre en place une observation pluriannuelle des demandes, des dates d'arrivée, des preuves d'activité et des changements de comportement des employeurs et candidats.",
+          "source": "Monras, Vázquez-Grenno et Elias, analyse des flux, 2021",
+          "url": "https://elobservatoriosocial.fundacionlacaixa.org/en/-/regularising-the-situation-of-the-immigrant-population-does-not-result-in-a-call-ef-fect-"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Modification de la durée d'interdiction initiale d'accès au travail pour les réfugiés.",
+          "resultat_observe": "L'expérience naturelle documente des conséquences professionnelles persistantes lorsque l'accès initial au travail est retardé. Le résultat concerne les réfugiés et ne mesure pas directement l'effet d'une régularisation de travailleurs déjà actifs.",
+          "condition_transposition_france": "Évaluer la durée des entraves administratives à l'activité déclarée et la continuité professionnelle, tout en distinguant les statuts juridiques et les populations étudiées.",
+          "source": "Marbach, Hainmueller et Hangartner, 2018",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155022/"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Réduction des prestations sociales par le dispositif Start Aid.",
+          "resultat_observe": "Échec documenté de l'objectif d'insertion durable par les seules incitations financières. L'effet initial sur l'emploi s'atténue, tandis que la pauvreté et certaines infractions économiques augmentent.",
+          "condition_transposition_france": "Mesurer conjointement l'emploi déclaré, les conditions matérielles des ménages et les effets sur les services publics. Éviter de supposer qu'une variation des prestations entraîne mécaniquement une progression durable de l'activité.",
+          "source": "Dustmann, Landersø et Andersen, 2024",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20220062"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : travailleurs pouvant quitter un employeur abusif, entreprises respectant les obligations sociales et salariés bénéficiant d'une concurrence moins dépendante du travail dissimulé.",
+        "Perdants : employeurs et donneurs d'ordre dont les marges reposent sur la sous-déclaration, demandeurs déboutés exposés à des conséquences professionnelles ou administratives défavorables, consommateurs si les coûts sont répercutés dans les prix.",
+        "Arbitrage assumé : ouvrir une voie légale d'admission au séjour pour reconnaître une activité déjà fournie, tout en acceptant de financer le dispositif même si la déclaration supplémentaire de rémunérations reste limitée.",
+        "Risques sociaux et politiques : fabrication de preuves, intermédiaires payants, représailles contre les salariés, attente du seuil d'éligibilité et déplacement du travail dissimulé vers d'autres sous-traitants."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.0270875,
+        "depenses_central": 0.054175,
+        "depenses_max": 0.0812625,
+        "recettes_min": 0.01063125,
+        "recettes_central": 0.0212625,
+        "recettes_max": 0.03189375,
+        "solde_net_central": -0.0329125,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement : 10 000/20 000/30 000 dossiers × 1 000 € et 100/200/300 ETP de contrôle × 80 000 €, soit 0,018/0,036/0,054 Md€. Investissement : 20/40/60 guichets × 100 000 €, soit 0,002/0,004/0,006 Md€. Au centre, 60 % de décisions favorables et 50 % d'additionnalité produisent 6 000 admissions additionnelles annuelles à pleine capacité. Les cohortes antérieures représentent 6 000 × (0,2 + 0,4 + 0,6 + 0,8) × 80 % = 9 600 personnes-années en 2032, auxquelles s'ajoutent 3 000 personnes-années de la cohorte courante. Les transferts correspondent à 6 300/12 600/18 900 personnes-années × 90 % après dédoublonnage des ménages × 1 250 € de droits différentiels moyens, soit 0,0070875/0,014175/0,0212625 Md€. Au centre, les 12 600 personnes-années sont multipliées par 50 % de rémunérations auparavant non déclarées, 75 % de quotité travaillée et 80 % restant après substitution, soit 3 780 ETP. Les recettes conditionnelles correspondent à 1 890/3 780/5 670 ETP × 22 500 € de salaire annuel × 25 % de prélèvements effectifs après allègements, avec hypothèse de recouvrement intégral, soit 0,01063125/0,0212625/0,03189375 Md€. Financement prudent sans recettes conditionnelles : 0,054175 Md€ annuels au centre. Stress central avec 4 000 € de droits différentiels par ménage et zéro recette : 0,08536 Md€. Aucune économie d'AME ou d'éloignement, amende, recette de croissance ou taxe de séjour supplémentaire n'est incluse. La préparation de 2027 coûte 0,002 Md€. Les capacités administratives progressent à 20/40/60/80/100 % de 2028 à 2032, tandis que les droits et recettes dépendent de l'empilement des cohortes. Coût net cumulé central 2027-2032 de 0,1061375 Md€ sous hypothèse de recettes et de 0,153725 Md€ sans recettes."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Une meilleure mobilité professionnelle et une allocation plus efficace des compétences peuvent accroître la productivité réelle. La formalisation statistique d'une activité existante ne garantit pas une augmentation équivalente de la production."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "L'application des coûts salariaux ordinaires peut augmenter les prix dans certains secteurs utilisateurs de travail dissimulé. L'ampleur dépend des marges, de la productivité et des réactions des donneurs d'ordre."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le programme devrait accroître l'emploi déclaré et faciliter les changements d'employeur. L'effet sur l'emploi total reste dépendant de la substitution entre travailleurs et de la réaction des entreprises aux coûts de conformité."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les effets environnementaux dépendent des changements de secteurs, de lieux de travail, de résidence et de mobilité. Aucun bilan climatique net ne peut être déduit des volumes de dossiers instruits."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La possibilité de quitter un employeur abusif, d'obtenir une rémunération déclarée et d'accéder aux droits applicables peut réduire les inégalités de pouvoir de négociation et de protection sociale."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article L. 435-4 du CESEDA, dans le texte retenu par le dossier, arrive à échéance le 31 décembre 2026. Vérifier toute prorogation avant de définir par une nouvelle loi la continuation ou l'extension du dispositif.",
+          "Les critères nationaux doivent préciser les professions concernées, les durées de présence et d'activité, les preuves recevables et l'articulation avec les autres procédures d'admission exceptionnelle au séjour.",
+          "Le règlement européen 2026/2280 impose d'encadrer juridiquement les effets du dépôt sur le séjour, l'autorisation provisoire éventuelle et les décisions de retour existantes.",
+          "La décision individuelle relève de l'autorité compétente de l'État. Les permanences locales ne peuvent garantir une protection générale contre les mesures de retour.",
+          "Les différences territoriales de moyens doivent respecter l'égalité d'accès à la procédure et le droit à un recours effectif.",
+          "La séparation des finalités de contrôle du travail et d'instruction du séjour exige une base légale, des transmissions encadrées, des habilitations et une information précise des intéressés.",
+          "Les droits sociaux ouverts après admission doivent être calculés selon les conditions propres à chaque prestation, notamment les règles de durée du séjour, les ressources et les exceptions applicables."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Assurer l'accès aux données de déclaration sociale, aux règles d'allègement, aux capacités d'inspection et à la mesure des droits à retraite acquis.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Garantir l'effectivité des recours, le conseil indépendant, la protection contre les représailles et le traitement des litiges de travail et de séjour.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Mettre en place des rapprochements de données juridiquement autorisés avec habilitations distinctes pour le séjour, l'inspection et le recouvrement.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Assurer la conformité avec le régime européen des retours et organiser les contrôles des chaînes transfrontalières de sous-traitance.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "tension",
+          "description": "La stabilisation du séjour peut modifier les droits et comportements résidentiels des ménages et accroître certaines demandes de logement, selon les conditions d'éligibilité et la disponibilité locale."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "La formalisation peut faciliter l'accès régulier aux soins. Les changements de dispositif de prise en charge doivent être mesurés pour les mêmes personnes et intégrés au coût différentiel."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Les 0,0212625 Md€ de recettes sociales centrales restent conditionnelles. Le financement prudent couvre la totalité des 0,054175 Md€ de dépenses annuelles centrales et anticipe l'évolution future des droits."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "La formalisation peut accroître les coûts de certains circuits de sous-traitance agricole et améliorer la concurrence des exploitations conformes. Les effets sur les prix et les calendriers restent incertains."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "La déclaration additionnelle des rémunérations peut accroître les contributions sociales et améliorer la protection des salariés, avec acquisition corrélative de droits futurs à retraite."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le contrefactuel juridique doit intégrer l'échéance de l'article L. 435-4 et les admissions qui auraient été obtenues par les autres procédures. Le scénario central suppose seulement 50 % d'additionnalité parmi les décisions favorables.",
+        "Les recettes sont calculées sur la rémunération nouvellement déclarée, après prise en compte du travail antérieurement déclaré, de la quotité travaillée et de la substitution. Le gain unitaire espagnol n'est pas transféré à la France.",
+        "Le taux effectif de prélèvement de 25 % est une hypothèse non légale décomposée en 20 points de prélèvements salariaux et contributions sociales sans doublon et 5 points de prélèvements patronaux résiduels après allègements. Il nécessite une microsimulation.",
+        "Les transferts sont estimés au niveau des ménages dédoublonnés. Le coût différentiel moyen de 1 250 € repose sur trois catégories exclusives : 30 % à 3 000 €, 20 % à 1 750 € et 50 % sans supplément.",
+        "Le calcul repose sur des personnes-années par cohorte. Les cotisations et droits ne suivent donc pas directement les coefficients de déploiement administratif. La reconduction après 2032 nécessite une projection des droits sociaux et de retraite.",
+        "Le budget doit pouvoir être intégralement financé sans recettes comportementales. Avec 11 340 ménages-années, 4 000 € de droits différentiels moyens et aucune recette additionnelle, le coût annuel central atteint 0,08536 Md€.",
+        "La régularisation peut déplacer le travail dissimulé ou susciter des déclarations et preuves fictives. Les contrôles portent sur les donneurs d'ordre, les entreprises liées, les rémunérations nettes additionnelles et les représailles.",
+        "Les éventuels droits de visa de régularisation, les arriérés, les amendes et les économies sanitaires restent exclus du budget tant que leur additionnalité et leur assiette ne sont pas établies."
+      ]
+    }
+  ]
+}

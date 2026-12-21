@@ -1,6 +1,6 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 16 / 18 thèmes validés**
+**Progression globale : 17 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | 14 | `14-numerique-ia` | Numérique et intelligence artificielle | `DONE` | 4 | OK (15797 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
 | 15 | `15-culture-tourisme-amenagement` | Culture, tourisme et aménagement | `DONE` | 4 | OK (15709 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
 | 16 | `16-institutions-decentralisation` | Institutions et décentralisation | `DONE` | 4 | OK (15550 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
-| 17 | `17-immigration-integration` | Immigration et intégration | `TODO` | — | — | — |
+| 17 | `17-immigration-integration` | Immigration et intégration | `DONE` | 4 | OK (14566 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
 | 18 | `18-europe-politique-etrangere` | Europe et politique étrangère | `TODO` | — | — | — |
 
 ## Étape 2 — Synthèse macro-cohérente
