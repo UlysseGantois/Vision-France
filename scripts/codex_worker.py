@@ -121,6 +121,7 @@ class CodexWorkerResult:
     duration_sec: float = 0.0
     stderr_log: str | None = None
     stdout_log: str | None = None
+    usage: dict[str, Any] | None = None
     message: str = ""
 
 
@@ -548,6 +549,26 @@ def detect_rate_limit(text: str) -> bool:
     return any(pat.search(text) for pat in RATE_LIMIT_PATTERNS)
 
 
+def parse_codex_jsonl_usage(stdout_text: str) -> dict[str, Any] | None:
+    """Agrège les compteurs `usage` vérifiés dans les événements `turn.completed` de `codex exec --json`."""
+    totals: dict[str, int] = {}
+    found = False
+    for line in stdout_text.splitlines():
+        line = line.strip()
+        if not line.startswith("{"):
+            continue
+        try:
+            evt = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(evt, dict) and evt.get("type") == "turn.completed" and isinstance(evt.get("usage"), dict):
+            found = True
+            for k, v in evt["usage"].items():
+                if isinstance(v, (int, float)) and not isinstance(v, bool):
+                    totals[k] = totals.get(k, 0) + int(v)
+    return totals if found else None
+
+
 def run_codex_worker(
     *,
     role: str,
@@ -729,6 +750,7 @@ def run_codex_worker(
     cmd.extend([
         "exec",
         "--ephemeral",
+        "--json",
         "--color", "never",
         "-C", str(REPO_ROOT),
         "-s", "workspace-write" if chosen_write else "read-only",
@@ -798,6 +820,7 @@ def run_codex_worker(
     duration = round(time.monotonic() - start, 2)
     stdout_log.write_text(raw_stdout, encoding="utf-8")
     stderr_log.write_text(raw_stderr, encoding="utf-8")
+    usage = parse_codex_jsonl_usage(raw_stdout)
 
     # 4. Détection rate-limit / quota (sans corrompre aucun fichier)
     combined_diag = raw_stderr + "\n" + raw_stdout
@@ -950,6 +973,7 @@ def run_codex_worker(
             "effort": chosen_effort,
             "escalated": escalated,
             "duration_sec": duration,
+            "usage": usage,
             "stderr_log": str(stderr_log),
         },
         state_file=state_p,
@@ -965,6 +989,7 @@ def run_codex_worker(
         duration_sec=duration,
         stderr_log=str(stderr_log),
         stdout_log=str(stdout_log),
+        usage=usage,
         message="Succès et validation OK.",
     )
 
