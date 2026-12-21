@@ -1,0 +1,886 @@
+{
+  "theme_id": "03-defense-armee",
+  "titre": "Défense et armées",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France possède une armée professionnelle à spectre complet, une dissuasion nucléaire indépendante et une base industrielle et technologique de défense compétitive. La LPM actualisée par la loi n° 2026-791 porte les crédits de la mission Défense hors pensions à 75,7 Md€ courants en 2030, mais les reports de charges, les difficultés de recrutement, la concentration industrielle et les divergences entre partenaires européens fragilisent son exécution. Les stocks physiques, l'endurance opérationnelle et les coûts complets actualisés des grands programmes demeurent partiellement inconnus. Le choix normatif porte sur l'allocation des ressources supplémentaires entre autonomie décisionnelle nationale, spécialisation alliée, disponibilité humaine et résilience civile et militaire. Les quatre variantes sont conçues en supplément de la LPM actualisée, avec une reconduction conventionnelle de 69,94 Md€ constants 2026 en 2031-2032. Toutes préservent la décision nucléaire nationale. Les données factuelles et les références sont extraites du dossier source fourni, sans nouvelle vérification externe. Les chiffrages prospectifs et les impacts macroéconomiques restent des estimations conditionnelles.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Crédits de paiement de la mission Défense hors pensions",
+        "valeur": "50,5 Md€ hors pensions, environ 60 Md€ pensions comprises",
+        "annee": "2025",
+        "source": "Ministère des Armées, Chiffres clés de la Défense 2025",
+        "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2025_FR.pdf"
+      },
+      {
+        "indicateur": "Effort militaire harmonisé au sens de l'OTAN",
+        "valeur": "2,05 % du PIB, contre 1,82 % en 2014. Hausse réelle des dépenses de 27,6 % sur la période 2014-2025.",
+        "annee": "2025",
+        "source": "OTAN, Defence Expenditure 2025",
+        "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf"
+      },
+      {
+        "indicateur": "Dépenses consacrées à la dissuasion nucléaire",
+        "valeur": "6,89 Md€, soit environ 13,6 % du budget de la mission Défense hors pensions",
+        "annee": "2025",
+        "source": "Ministère des Armées, Chiffres clés de la Défense 2025",
+        "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2025_FR.pdf"
+      },
+      {
+        "indicateur": "Crédits prévus pour la dissuasion nucléaire",
+        "valeur": "Environ 7,92 Md€",
+        "annee": "2027",
+        "source": "Sénat, avis sur le PLF 2027, équipement des forces",
+        "url": "https://www.senat.fr/rap/a26-158-7/a26-158-7_mono.html"
+      },
+      {
+        "indicateur": "Effectifs permanents et recrutements",
+        "valeur": "Environ 200 000 militaires, 64 000 civils et 27 000 recrutements annuels, civils compris",
+        "annee": "2025",
+        "source": "Ministère des Armées, Actualisation de la LPM 2024-2030, avril 2026",
+        "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Actualisation%20de%20la%20LPM%202024-2030%20-%20Avril%202026.pdf"
+      },
+      {
+        "indicateur": "Réserve opérationnelle sous contrat",
+        "valeur": "44 400 réservistes, pour une cible de 80 000 en 2030",
+        "annee": "2025",
+        "source": "Cour des comptes, Note thématique sur les moyens de la politique de défense, décembre 2026",
+        "url": "https://ccomptes.fr/fr/publications/note-thematique-les-moyens-de-la-politique-de-defense"
+      },
+      {
+        "indicateur": "Évolution des crédits de la réserve opérationnelle",
+        "valeur": "318,8 M€ à 277,4 M€ selon les crédits examinés au Sénat",
+        "annee": "2026-2027",
+        "source": "Sénat, avis sur le PLF 2027, page 10",
+        "url": "https://www.senat.fr/rap/a26-158-6/a26-158-6-syn.pdf#page=10"
+      },
+      {
+        "indicateur": "Dépenses de munitions et montée en cadence industrielle",
+        "valeur": "2,4 Md€ en 2026, plus de 4 Md€ envisagés en 2027. Production de CAESAR passée de 2 à 6 unités mensuelles en 2024.",
+        "annee": "2024-2027",
+        "source": "Sénat, audition du 26 octobre 2026",
+        "url": "https://www.senat.fr/compte-rendu-commissions/20261026/etra.html"
+      },
+      {
+        "indicateur": "Emplois de la base industrielle et technologique de défense",
+        "valeur": "Environ 220 000 emplois directs et indirects",
+        "annee": "2025",
+        "source": "Ministère des Armées, Rapport au Parlement 2025 sur les exportations d'armement",
+        "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Rapport%20au%20Parlement%202025%20sur%20les%20exportations%20d%E2%80%99armement%20de%20la%20France%20%28V122025%29.pdf"
+      },
+      {
+        "indicateur": "Concentration du chiffre d'affaires militaire chez les intégrateurs",
+        "valeur": "44,7 % du chiffre d'affaires militaire étudié",
+        "annee": "2026",
+        "source": "Ministère des Armées, EcoDef Statistiques n° 279, juin 2026",
+        "url": "https://www.defense.gouv.fr/ssm/actualites/ecodef-statistiques-ndeg-279-ensembliers-systemiers-integrateurs-dominent-chaine-valeur-entreprises"
+      },
+      {
+        "indicateur": "Part française des transferts internationaux d'armement",
+        "valeur": "9,8 %, deuxième rang mondial, avec une hausse de 21 % en volume par rapport à 2016-2020",
+        "annee": "2021-2025",
+        "source": "SIPRI, Trends in International Arms Transfers 2025, mars 2026",
+        "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025"
+      },
+      {
+        "indicateur": "État des programmes SCAF et MGCS",
+        "valeur": "SCAF réorienté après le retrait allemand de juin 2026, 557,8 M€ de crédits de paiement en 2027. Capacité intermédiaire de remplacement du char Leclerc étudiée pour 2037.",
+        "annee": "2026-2027",
+        "source": "Sénat, rapport sur le PLF 2027, mission Défense",
+        "url": "https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html"
+      },
+      {
+        "indicateur": "Grands programmes aéronavals et nucléaires",
+        "valeur": "Porte-avions de nouvelle génération attendu en 2038, programme SNLE-3G engagé. Coûts complets actualisés non consolidés publiquement.",
+        "annee": "2026",
+        "source": "Sénat, avis sur le PLF 2027, équipement des forces",
+        "url": "https://www.senat.fr/rap/a26-158-7/a26-158-7_mono.html"
+      },
+      {
+        "indicateur": "Crédits prévus pour l'espace militaire et la cyberdéfense",
+        "valeur": "Plus de 1 Md€ pour l'espace et l'alerte avancée, plus de 0,5 Md€ pour le cyber",
+        "annee": "2027",
+        "source": "Sénat, synthèse de l'avis sur le PLF 2027, équipement des forces",
+        "url": "https://www.senat.fr/rap/a26-158-7/a26-158-7-syn.pdf"
+      },
+      {
+        "indicateur": "Report de charges de la mission Défense",
+        "valeur": "8,08 Md€ fin 2025 contre 3,88 Md€ fin 2022, avec 64,2 M€ d'intérêts moratoires",
+        "annee": "2025",
+        "source": "Cour des comptes, Note thématique sur les moyens de la politique de défense, décembre 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Moyens-politique-de-Defense.pdf#page=17"
+      },
+      {
+        "indicateur": "Produit intérieur brut français",
+        "valeur": "2 991,1 Md€",
+        "annee": "2025",
+        "source": "Insee, comptes nationaux 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8988793?sommaire=8988934"
+      },
+      {
+        "indicateur": "Déficit et dette publics",
+        "valeur": "Déficit de 5,1 % du PIB et dette de 115,7 % du PIB",
+        "annee": "2025",
+        "source": "Insee, dépenses et recettes publiques, août 2026",
+        "url": "https://www.insee.fr/fr/statistiques/2381414"
+      },
+      {
+        "indicateur": "Assiette observée de l'impôt sur le revenu",
+        "valeur": "20,1 millions de foyers imposés et 92,6 Md€ d'impôt net sur les revenus 2025",
+        "annee": "2026",
+        "source": "DGFiP, Statistiques n° 53, novembre 2026",
+        "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf"
+      },
+      {
+        "indicateur": "Trajectoire légale actualisée de la mission Défense hors pensions",
+        "valeur": "57,1 Md€ en 2026, 63,3 en 2027, 69,5 en 2028, 72,6 en 2029 et 75,7 en 2030, en euros courants. Total légal de 435,7 Md€ sur 2024-2030.",
+        "annee": "2026-2030",
+        "source": "Loi n° 2026-791 du 16 août 2026, article 3",
+        "url": "https://www.legifrance.gouv.fr/eli/loi/2026/8/16/ARMD2602476L/jo/texte"
+      },
+      {
+        "indicateur": "Engagement de dépenses de défense de l'OTAN à horizon 2035",
+        "valeur": "3,5 % du PIB de dépenses militaires et 1,5 % de dépenses connexes, soit 5 % au total",
+        "annee": "2025-2035",
+        "source": "OTAN, Déclaration du sommet de La Haye, 25 juin 2025",
+        "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+      },
+      {
+        "indicateur": "Montant maximal du prêt européen SAFE approuvé pour la France",
+        "valeur": "Environ 15,09 Md€, dont 2,26 Md€ de préfinancement. Le principal constitue un financement par dette.",
+        "annee": "2026",
+        "source": "Conseil de l'Union européenne, décision du 10 avril 2026",
+        "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/04/10/safe-final-green-light-for-financial-assistance-to-czechia-and-france/"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "La France dépense déjà trop pour ses armées.",
+        "realite_empirique": "L'effort militaire français est estimé à 2,05 % du PIB en 2025 dans l'édition Defence Expenditure 2025. Plusieurs partenaires européens consacrent une part supérieure de leur PIB à la défense. Les différences de millésime et de périmètre entre publications OTAN doivent être réconciliées avant classement. Le niveau optimal de dépenses relève d'un arbitrage entre menaces, dette publique et usages civils des ressources.",
+        "source": "OTAN, Defence Expenditure 2025 et rapport annuel 2025, p. 26. Insee, comptes publics 2025."
+      },
+      {
+        "idee_recue": "Supprimer la dissuasion financerait une armée conventionnelle de masse.",
+        "realite_empirique": "La dissuasion représente 6,89 Md€ en 2025, soit environ 13,6 % du budget hors pensions. Les obligations contractuelles et les coûts de démantèlement limiteraient les économies immédiatement disponibles. La France renoncerait simultanément à une garantie stratégique fondamentale.",
+        "source": "Ministère des Armées, Chiffres clés de la Défense 2025."
+      },
+      {
+        "idee_recue": "Le deuxième rang mondial des exportations françaises d'armement démontre la capacité à soutenir une guerre longue.",
+        "realite_empirique": "La France représente 9,8 % des transferts internationaux d'armement en 2021-2025, en hausse de 21 % en volume. Cet indicateur mesure des flux commerciaux et laisse inconnus les stocks nationaux disponibles, les capacités de production mobilisables et les besoins de remplacement des pertes.",
+        "source": "SIPRI, Trends in International Arms Transfers 2025, mars 2026."
+      },
+      {
+        "idee_recue": "Le réarmement s'autofinance systématiquement grâce aux emplois et aux exportations.",
+        "realite_empirique": "Le FMI observe en moyenne une augmentation du déficit de 2,6 points de PIB et de la dette de 7 points sur les trois premières années des épisodes de réarmement étudiés. Les retombées productives dépendent notamment du contenu en importations, des capacités industrielles disponibles et des arbitrages avec les activités civiles.",
+        "source": "FMI, World Economic Outlook, avril 2026, chapitre 2."
+      },
+      {
+        "idee_recue": "Les drones bon marché rendent obsolètes les chars, les avions et les navires.",
+        "realite_empirique": "Les enseignements ukrainiens confirment l'importance des drones et de la guerre électronique. Leur efficacité en environnement contesté dépend aussi des défenses antiaériennes, du brouillage, des soutiens logistiques et des plateformes lourdes protégées.",
+        "source": "Sénat, rapport sur la guerre des drones, juillet 2026."
+      },
+      {
+        "idee_recue": "Doubler le nombre de contrats de réserve double la force militaire disponible.",
+        "realite_empirique": "La disponibilité opérationnelle dépend des journées effectivement réalisées, de l'entraînement, de l'encadrement et des autorisations d'absence. La garde territoriale suédoise a enregistré 2 532 entrées et 2 403 sorties en 2024, soit seulement 129 entrées nettes.",
+        "source": "Cour des comptes, décembre 2026. Forces armées suédoises, rapport annuel RH 2024, p. 11."
+      },
+      {
+        "idee_recue": "L'appartenance à l'OTAN dispense la France de maintenir des capacités militaires nationales.",
+        "realite_empirique": "Les engagements de La Haye prévoient un effort national de chaque allié de 3,5 % du PIB pour les dépenses militaires et de 1,5 % pour les dépenses connexes d'ici 2035. La crédibilité de l'alliance repose sur des contributions nationales effectivement mobilisables.",
+        "source": "OTAN, Déclaration du sommet de La Haye, 25 juin 2025."
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "autonomie-nationale",
+      "nom": "Autonomie nationale et maîtrise publique des capacités",
+      "axe_strategique": "Décision nationale, actifs productifs durables et compétences techniques souveraines",
+      "vision_directrice": "Investir dans la capacité de l'État à choisir, évaluer, maintenir et faire évoluer ses équipements indépendamment de leurs fournisseurs historiques. La souveraineté conventionnelle repose sur une ingénierie publique capable de vérifier les offres, d'organiser la réversibilité des contrats et de conduire des essais indépendants. Cette philosophie accepte une fiscalité supplémentaire plus élevée et une concurrence accrue avec les employeurs civils pour préserver la liberté de décision française. La dissuasion nucléaire demeure strictement nationale.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Gouvernance parlementaire du coût complet",
+          "description": "Imposer avant chaque phase majeure une fiche de coût complet sur quinze ans, distinguant les deux composantes nucléaires, les capacités conventionnelles, le maintien en condition opérationnelle et l'entretien futur des bâtiments rénovés.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Renforcement de l'ingénierie publique",
+          "description": "Recruter progressivement 2 400 à 3 600 ingénieurs, acheteurs et contrôleurs de contrats, avec une cible de 3 000 ETP à 100 000 € chargés. Coût annuel central de 0,30 Md€.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Qualifications professionnelles certifiées",
+          "description": "Acheter 24 000 à 36 000 parcours annuels de qualification et de reconversion à 10 000 € par parcours, ciblant notamment les PME de la BITD. Conditionner le paiement final à la certification et à l'insertion. Coût central de 0,30 Md€ par an.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Ateliers publics, équipements durables et maintenance",
+          "description": "Rénover 16 à 24 ensembles publics par an à 30 M€ par lot. Prévoir 0,15 Md€ de FBCF complémentaire pour l'équipement durable et les systèmes d'information, ainsi que 0,15 Md€ de fonctionnement central, dont 0,05 Md€ d'habilitations et 0,10 Md€ de MCO patrimonial. Le stock phasé de rénovations atteint 2,16 Md€ fin 2032, soit un taux de MCO de 4,6 %. Réallouer progressivement les crédits de rénovation vers l'entretien après constitution du parc cible.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Réversibilité contractuelle et documentation testée",
+          "description": "Financer 24 à 36 périmètres contractuels à 10 M€ par an, avec démonstration effective de reprise par un tiers habilité avant paiement intégral. Encadrer les exigences des nouveaux marchés et rémunérer les licences préexistantes. Coût central de 0,30 Md€ par an.",
+          "instrument": "reglementation"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Programme Ajax et transfert contractuel des risques industriels",
+          "resultat_observe": "Échec documenté. Le contrat à prix ferme de 5,522 Md£ pour 589 véhicules n'avait abouti qu'à 26 livraisons fin 2021. Les problèmes graves de bruit et de vibrations ont retardé la capacité opérationnelle initialement attendue en 2020.",
+          "condition_transposition_france": "Disposer d'une expertise technique publique, d'essais indépendants et de jalons de réception opposables, même lorsque le risque financier est contractuellement confié à l'industriel.",
+          "source": "National Audit Office, The Ajax programme, 2022",
+          "url": "https://www.nao.org.uk/reports/the-ajax-programme/"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Audit indépendant du plan décennal d'équipement militaire",
+          "resultat_observe": "Le NAO identifie une impasse de financement de 16,9 Md£ dans le plan d'équipement 2023-2033. Les engagements capacitaires dépassent les moyens disponibles.",
+          "condition_transposition_france": "Instituer un examen indépendant des coûts complets à long terme adapté aux deux composantes de la dissuasion française et aux obligations ultramarines.",
+          "source": "National Audit Office, Equipment Plan 2023 to 2033, 2023",
+          "url": "https://www.nao.org.uk/reports/equipment-plan-2023-to-2033/"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Fonds spécial de réarmement de 100 Md€",
+          "resultat_observe": "La Cour fédérale des comptes a identifié des problèmes de transparence financière et de prise en compte des charges récurrentes associées aux équipements financés par des fonds spéciaux.",
+          "condition_transposition_france": "Inclure le fonctionnement, la maintenance et les coûts futurs dans les crédits ordinaires et financer les dépenses permanentes par une assiette fiscale pérenne.",
+          "source": "Bundesrechnungshof, rapport sur les fonds spéciaux fédéraux, 2023",
+          "url": "https://bundesrechnungshof.de/berichte/sondervermoegen-des-bundes-und-die-damit-verbundenen-auswirkungen-auf-die-haushaltstransparenz-sowie-die-funktionsfaehigkeit-der-schuldenregel"
+        },
+        {
+          "pays": "Pologne",
+          "politique": "Acquisition accélérée de chars K2 sud-coréens",
+          "resultat_observe": "180 chars K2 ont été livrés fin 2025, avec de premières livraisons quatre mois après la commande. Cette accélération implique une dépendance aux chaînes de pièces, à la formation et au soutien des matériels importés.",
+          "condition_transposition_france": "Réserver les achats sur étagère aux ruptures de capacité urgentes et protéger les compétences industrielles nationales nécessaires aux fonctions militaires critiques.",
+          "source": "Ministère polonais de la Défense nationale, programme K2, 2025",
+          "url": "https://www.gov.pl/web/obrona-narodowa/czolgi-k2"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants. Les PME capables de reprendre des activités de maintenance, les bassins d'emploi des ateliers publics et les services étatiques d'expertise technique bénéficient directement du programme.",
+        "Perdants. Les fournisseurs historiques subissent une diminution potentielle de leurs rentes de dépendance à mesure que les contrats deviennent réversibles.",
+        "Perdants. Les foyers fiscalement imposés supportent une majoration de 2 % de leur cotisation positive d'impôt sur le revenu, soit 90 € annuels pour une cotisation de 4 500 €.",
+        "Risques sociaux et industriels. Les recrutements publics peuvent déplacer des ingénieurs actuellement employés dans l'industrie civile, l'énergie nucléaire et la BITD.",
+        "Arbitrage stratégique. Le maintien de compétences nationales autonomes justifie une dépense supplémentaire supérieure à celle des autres variantes et peut ralentir certains achats urgents."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.44,
+        "depenses_central": 1.8,
+        "depenses_max": 2.16,
+        "recettes_min": 1.6,
+        "recettes_central": 1.8,
+        "recettes_max": 2,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière SEC 2010 en 2032, en supplément de la LPM actualisée par la loi n° 2026-791. Fonctionnement min/central/max de 0,84/1,05/1,26 Md€, investissement de 0,60/0,75/0,90 Md€. Au central, fonctionnement = 3 000 ETP × 100 k€ + 30 000 qualifications × 10 k€ + 30 prestations de réversibilité × 10 M€ + 0,05 Md€ d'habilitations + 0,10 Md€ de MCO. Investissement = 20 ateliers × 30 M€ + 20 lots d'équipement durable et SI × 7,5 M€. Le stock phasé de rénovations atteint 0,60 × (0,10 + 0,25 + 0,50 + 0,75 + 1 + 1) = 2,16 Md€ fin 2032. Le MCO de 0,10 Md€ représente environ 4,6 % de ce stock. En cas de poursuite du programme sans plafonnement du parc, le stock atteindrait 5,16 Md€ fin 2037 et un taux de MCO de 3,3 % exigerait environ 0,17 Md€, financé par réallocation graduelle des rénovations. Les recettes proviennent d'une majoration de 2 % de la cotisation positive d'IR appliquée à une assiette simulée de 80/90/100 Md€, représentant 20 millions de foyers × 4 000/4 500/5 000 €. Phasage 2027-2032 de 10/25/50/75/100/100 % et cumul brut 2027-2030 de 2,88 Md€. Solde central nul, scénarios croisés défavorable et favorable de -0,56 et +0,56 Md€. Aucun produit du principal SAFE ni aucune marge NEC inscrits en recette."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les équipements durables, les qualifications et l'amélioration de la maîtrise contractuelle peuvent accroître la productivité à long terme. Les prélèvements supplémentaires et l'éviction d'ingénieurs civils peuvent compenser une partie de ces gains."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "La demande supplémentaire de compétences rares et d'équipements spécialisés peut provoquer des tensions sectorielles. La majoration d'IR réduit parallèlement le revenu disponible des ménages imposés."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le dispositif crée une demande directe pour 3 000 ETP publics au central et finance des parcours de qualification. L'effet agrégé dépend du nombre de personnes effectivement reconverties et des déplacements d'emplois civils."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les rénovations et la production d'équipements génèrent des émissions incorporées. Les effets éventuels d'une maintenance améliorée ou d'une rénovation énergétique nécessitent une évaluation spécifique."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La majoration proportionnelle aux cotisations positives d'IR concentre l'effort fiscal sur les foyers imposés. Les bénéfices professionnels et territoriaux du programme peuvent rester concentrés dans les bassins industriels spécialisés."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article 346 TFUE exige une justification liée aux intérêts essentiels de sécurité pour les dérogations applicables aux marchés de défense.",
+          "Les articles 22 et 23 de la directive 2009/81/CE encadrent les exigences de sécurité de l'information et d'approvisionnement.",
+          "La réversibilité doit être organisée dans les nouveaux contrats et respecter les droits de propriété intellectuelle préexistants, avec rémunération explicite des licences nécessaires.",
+          "La majoration d'IR requiert une loi de finances et une microsimulation vérifiant la proportionnalité, les effets de seuil et l'égalité devant les charges publiques.",
+          "Les obligations parlementaires de documentation doivent préserver les informations relevant du secret de la défense nationale."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Accroître les capacités de formation technique, d'ingénierie et de reconversion avant les recrutements publics supplémentaires.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Valider l'assiette positive de l'IR, autoriser la majoration de 2 % et assurer le suivi des charges induites dans la trajectoire SEC 2010.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer de moyens sécurisés de documentation, de portabilité logicielle et d'archivage des dossiers industriels classifiés.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Concurrence accrue pour les ingénieurs nucléaires et les techniciens de maintenance nécessaires aux investissements énergétiques."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les qualifications professionnelles et les possibilités de reprise de contrats améliorent l'accès des PME compétentes aux marchés de maintenance."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Les recrutements publics peuvent réduire temporairement les effectifs qualifiés disponibles chez les producteurs industriels et leurs sous-traitants."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "Le développement de standards de documentation et de réversibilité favorise la maîtrise des systèmes numériques critiques."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La majoration permanente de 2 % de l'IR positif réduit la marge disponible pour financer d'autres priorités par cette même assiette fiscale."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Les coûts induits initialement omis ont été réintégrés par réallocation de 0,30 Md€ de rénovations vers l'équipement, les systèmes d'information, les habilitations et le MCO patrimonial.",
+        "Le MCO est calculé sur un stock cumulé phasé de 2,16 Md€ fin 2032. Une réallocation progressive des investissements doit couvrir sa croissance après 2032.",
+        "La réversibilité repose sur des exigences contractuelles testables et des licences rémunérées, avec préservation des droits industriels préexistants.",
+        "Les formations précèdent les recrutements publics supplémentaires, lesquels sont conditionnés à une diminution vérifiable de la dépendance contractuelle.",
+        "Une revue indépendante du coût complet sur quinze ans et des essais réels de reprise avant paiement intégral limitent les risques de dépenses improductives."
+      ]
+    },
+    {
+      "id": "specialisation-alliee",
+      "nom": "Spécialisation alliée et mutualisation réciproque",
+      "axe_strategique": "Engagements réciproques européens, actifs de soutien mutualisés et spécialisation fonctionnelle",
+      "vision_directrice": "Concentrer les moyens français sur les fonctions militaires stratégiques indispensables et partager certains services conventionnels de soutien, d'entraînement et de certification avec des partenaires européens. Les accords définissent les droits d'accès, les compétences conservées, les responsabilités industrielles et les conditions de sortie avant les investissements. Cette variante accepte une dépendance opérationnelle partielle envers les alliés et une exposition des sites français à la concurrence. La dissuasion nucléaire reste sous décision nationale.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Accords intergouvernementaux opposables",
+          "description": "Fixer avant engagement le chef de file, les quotes-parts, la priorité d'accès en crise, les modalités d'arbitrage et le coût de sortie. Soumettre les accords engageant les finances publiques aux procédures parlementaires applicables.",
+          "instrument": "diplomatie_ue"
+        },
+        {
+          "nom": "Identification du service national substitué",
+          "description": "Conditionner chaque programme commun à la désignation préalable du service national remplacé et à une évaluation de son coût complet. Tester la continuité d'accès en cas de demandes simultanées des partenaires.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Administration conjointe de programme",
+          "description": "Financer 1 440 à 2 160 postes spécialisés dans les achats, la traduction technique, le contrôle des factures et les litiges, avec une cible de 1 800 ETP à 100 000 € chargés et un coût central de 0,18 Md€ par an.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Installations durables partagées",
+          "description": "Financer douze tranches annuelles françaises de 24 à 36 M€ dans des installations communes de formation et de contrôle. Le coût central est de 0,36 Md€ par an et les droits sont qualifiés en SEC 2010 selon le contrôle économique effectif.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Certification commune indépendante",
+          "description": "Acheter 90 prestations annuelles de sécurité et de conformité à un coût unitaire central de 2 M€, soit 0,18 Md€ par an. Vérifier les conditions juridiques de chaque marché et financer les prestations sans anticiper de subventions EDIP après 2027.",
+          "instrument": "reglementation"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Spécialisation aérienne alliée et transition vers le F-35",
+          "resultat_observe": "Les premiers F-35 sont arrivés en septembre 2023, marquant le début du renouvellement de la flotte danoise. Cette organisation renforce l'intégration alliée et introduit des dépendances technologiques et opérationnelles.",
+          "condition_transposition_france": "Mutualiser certaines formations et infrastructures de soutien pour des fonctions conventionnelles délimitées. Préserver les compétences nécessaires aux missions nucléaires et ultramarines françaises.",
+          "source": "Forces armées danoises, Danmarks F-35 er landet, septembre 2023",
+          "url": "https://www.forsvaret.dk/da/nyheder/2023/danmarks-f-35-er-landet/"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Achèvement de la transition de la flotte F-16 vers le F-35",
+          "resultat_observe": "Le retrait des F-16 en janvier 2026 confirme une transition engagée depuis les premières livraisons de F-35 de septembre 2023. Le renouvellement suppose une migration pluriannuelle des personnels et des fonctions de soutien.",
+          "condition_transposition_france": "Budgéter explicitement les coûts de migration et programmer l'extinction des services remplacés après validation de la capacité commune.",
+          "source": "Forces armées danoises, Efter årtiers tro tjeneste F-16 takker af, janvier 2026",
+          "url": "https://www.forsvaret.dk/da/nyheder/2026/efter-artiers-tro-tjeneste-f-16-takker-af/"
+        },
+        {
+          "pays": "France et Allemagne",
+          "politique": "Coopération aéronautique SCAF",
+          "resultat_observe": "Échec documenté de la coopération initiale. Les conflits sur la maîtrise d'œuvre, le partage industriel et les droits de propriété intellectuelle ont abouti au retrait allemand de juin 2026 et à la réorientation du programme.",
+          "condition_transposition_france": "Conclure avant les engagements lourds des accords juridiquement robustes sur la gouvernance industrielle, les exportations, les droits de propriété intellectuelle et les conditions de sortie.",
+          "source": "Sénat, rapport sur le PLF 2027, mission Défense",
+          "url": "https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html"
+        },
+        {
+          "pays": "Union européenne",
+          "politique": "Financement de la mobilité militaire transfrontalière",
+          "resultat_observe": "L'enveloppe de 1,7 Md€ a été épuisée après trois appels à projets couvrant 95 opérations dans 21 pays, alors que des goulets logistiques majeurs subsistaient.",
+          "condition_transposition_france": "Sélectionner les infrastructures et les prestations conjointes selon des objectifs de continuité opérationnelle de bout en bout, avec attribution claire des responsabilités et des droits d'accès.",
+          "source": "Cour des comptes européenne, rapport spécial 04/2025",
+          "url": "https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2025-04/en/body.html"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants. Les fournisseurs européens compétitifs accèdent à un marché de soutien et de certification élargi.",
+        "Gagnants. Les forces françaises bénéficient potentiellement de capacités partagées et d'une meilleure interopérabilité.",
+        "Perdants. Les sites français dépendants de commandes nationales garanties peuvent perdre des marchés et subir des reconversions professionnelles.",
+        "Perdants. Les foyers imposés supportent une majoration d'IR de 0,8 %, soit 36 € par an pour une cotisation de 4 500 €, auxquels s'ajoutent 9 € pendant la transition 2028-2031.",
+        "Arbitrage stratégique et risque politique. La France accepte qu'un partenaire puisse contraindre un calendrier conventionnel. Une crise simultanée ou un retrait politique peut compromettre l'accès aux installations mutualisées.",
+        "Risque budgétaire. La coexistence prolongée des anciens et des nouveaux services ferait augmenter les coûts permanents au-delà de l'enveloppe programmée."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.576,
+        "depenses_central": 0.72,
+        "depenses_max": 0.864,
+        "recettes_min": 0.64,
+        "recettes_central": 0.72,
+        "recettes_max": 0.8,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime permanent SEC 2010 en 2032, en supplément de la LPM actualisée par la loi n° 2026-791. Fonctionnement min/central/max de 0,288/0,360/0,432 Md€ et investissement de 0,288/0,360/0,432 Md€. Au central, fonctionnement = 1 800 ETP × 100 k€ + 90 certifications × 2 M€, investissement = 12 tranches françaises × 30 M€. Recettes permanentes issues de la majoration d'IR positif de 0,8 % appliquée à une assiette simulée de 80/90/100 Md€, soit 20 millions de foyers × 4 000/4 500/5 000 €. Une migration temporaire de 18 lots × 10 M€, soit 0,180 Md€ par an de 2028 à 2031, est financée par une majoration temporaire supplémentaire d'IR de 0,2 %. La migration coûte 0,720 Md€ au total et s'éteint intégralement fin 2031. Le cumul brut 2027-2030 est de 1,692 Md€, composé de 0,720 × 1,6 = 1,152 Md€ de dépenses permanentes phasées et de 3 × 0,180 = 0,540 Md€ de migration. La dernière tranche temporaire de 0,180 Md€ intervient en 2031. En 2032, solde central nul et soldes croisés défavorable et favorable de -0,224 et +0,224 Md€. Aucune économie anticipée de fermeture de sites, subvention EDIP post-2027, recette de principal SAFE ou marge NEC comptabilisée."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les économies d'échelle et la spécialisation peuvent améliorer la productivité des fonctions de soutien. La France peut perdre une partie de la valeur ajoutée des services remplacés et aucune économie de fermeture de sites n'est anticipée dans le chiffrage."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Une concurrence élargie pourrait réduire certains coûts unitaires à terme, tandis que les coûts de migration et la demande de compétences spécialisées peuvent exercer des tensions transitoires."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les administrations communes et les infrastructures partagées créent des besoins de recrutement, tandis que des services français remplacés peuvent perdre des emplois. Le solde national dépend de la localisation des activités mutualisées."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La mutualisation des infrastructures peut réduire les duplications d'actifs, mais les transferts transfrontaliers et la concentration géographique des services peuvent accroître les besoins de transport."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "L'effort fiscal porte sur les cotisations positives d'IR, tandis que les reconversions industrielles peuvent concentrer les pertes économiques dans certains bassins d'emploi français."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "L'article 53 de la Constitution impose les autorisations législatives applicables aux accords internationaux engageant les finances de l'État.",
+          "Les compétences parlementaires relatives aux opérations extérieures prévues par l'article 35 de la Constitution doivent être préservées.",
+          "Les exclusions des règles de passation des marchés de défense prévues par l'article 13 de la directive 2009/81/CE nécessitent une qualification juridique propre à chaque opération.",
+          "Les installations multinationales doivent faire l'objet d'une qualification comptable en SEC 2010 fondée sur le contrôle économique effectif.",
+          "L'enveloppe initiale EDIP relevant du règlement 2025/2643 s'arrête en 2027. Son prolongement ne peut constituer une recette acquise dans le budget 2032."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Négocier des accords intergouvernementaux opposables comportant accès en crise, responsabilité de chaque partenaire, mécanisme d'arbitrage et clause de sortie chiffrée.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Autoriser la majoration permanente de 0,8 % de l'IR positif et programmer l'extinction automatique de la surtaxe temporaire de 0,2 % fin 2031.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Organiser les reconversions des personnels des services nationaux remplacés et des bassins industriels exposés.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Garantir la portabilité des systèmes, des données techniques et des habilitations entre les États participants.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "L'ouverture des marchés de soutien mutualisés expose les établissements français historiquement protégés à une concurrence européenne plus étendue."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "Les installations communes peuvent soutenir la mobilité logistique transfrontalière si chaque ouvrage dispose d'un propriétaire budgétaire clairement désigné."
+        },
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "La substitution de fonctions nationales par des services communs accroît les besoins de mobilité professionnelle et de reconversion."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "La mutualisation stimule les standards techniques communs, l'interopérabilité et les dispositifs sécurisés de portabilité logicielle."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le financement exige une assiette d'IR réservée au dispositif et la maîtrise des coûts transitoires jusqu'à leur extinction complète."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "synergie",
+          "description": "Les accords réciproques sur des fonctions de soutien renforcent l'interdépendance stratégique et les engagements opérationnels entre partenaires européens."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Les dépenses permanentes de 0,720 Md€ et les dépenses de migration de 0,180 Md€ sont distinguées, avec extinction simultanée des coûts temporaires et de leur surtaxe au 1er janvier 2032.",
+        "La désignation du service national remplacé et l'évaluation de son coût complet deviennent des conditions préalables à chaque engagement commun.",
+        "Un exercice de demande simultanée en crise, une clause de sortie chiffrée et un mécanisme d'arbitrage doivent être établis avant signature.",
+        "Aucune économie anticipée découlant de fermetures de sites français et aucune subvention européenne EDIP postérieure à 2027 ne sont comptabilisées.",
+        "Les accords financiers contraignants restent soumis aux procédures parlementaires constitutionnelles et la décision nucléaire demeure nationale."
+      ]
+    },
+    {
+      "id": "reserve-territoriale",
+      "nom": "Réserve territoriale et disponibilité opérationnelle",
+      "axe_strategique": "Décision nationale, disponibilité humaine effective et fidélisation des volontaires",
+      "vision_directrice": "Renforcer la capacité de mobilisation militaire en achetant des journées de réserve effectivement réalisées, encadrées et compatibles avec les contraintes des employeurs civils. La progression du nombre de volontaires dépend de la capacité réelle de formation, d'instruction et de remplacement professionnel. Cette philosophie privilégie la fidélisation à deux ans et une réserve territoriale utilisable. Elle accepte une montée en effectifs plus lente et une charge résiduelle pour les services civils absorbant les absences.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contrats pluriannuels de disponibilité",
+          "description": "Fixer avec le réserviste et son employeur un calendrier annuel d'engagement respectant la durée légale d'absence, le préavis applicable et les obligations de motivation des refus au-delà du socle légal.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Rémunération des journées additionnelles",
+          "description": "Financer 50 000 volontaires réalisant chacun 15 journées supplémentaires au tendanciel LPM reconstruit, soit 750 000 journées annuelles à 160, 200 ou 240 € chargés. Coût central de 0,15 Md€ par an.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Remboursement des remplacements dans les PME",
+          "description": "Indemniser sur justificatif jusqu'à 250 000 journées de remplacement, soit un tiers des 750 000 journées additionnelles, à un coût unitaire central de 200 €. Limiter le remboursement au coût justifié, déduction faite des autres aides publiques. Coût central de 0,05 Md€.",
+          "instrument": "incitation_marche"
+        },
+        {
+          "nom": "Encadrement, instruction et aptitude médicale",
+          "description": "Créer 800 à 1 200 postes dédiés à l'encadrement des réservistes, à la formation et aux visites médicales. Au central, 1 000 ETP à 100 000 € chargés représentent 0,10 Md€ par an. Suspendre localement les recrutements supplémentaires en cas de saturation.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Locaux territoriaux mutualisables",
+          "description": "Rénover annuellement 40 à 60 locaux de proximité destinés à l'accueil et à l'entraînement, à 3 M€ par opération. Le coût central de 0,15 Md€ correspond à 50 locaux pouvant accueillir des activités civiles compatibles.",
+          "instrument": "investissement_public"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Suède",
+          "politique": "Fidélisation et recrutement de la garde territoriale Hemvärnet",
+          "resultat_observe": "En 2024, la garde territoriale a enregistré 2 532 entrées pour 2 403 sorties, soit une progression nette de seulement 129 personnes. Les flux de recrutement élevés peuvent être absorbés presque intégralement par les départs.",
+          "condition_transposition_france": "Suivre simultanément les entrées, les sorties, la fidélisation à deux ans et les journées réalisées. Adapter la disponibilité aux contraintes professionnelles françaises et aux différences de perception de la menace.",
+          "source": "Forces armées suédoises, rapport annuel RH 2024, page 11",
+          "url": "https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/arsredovisningar/2024/forsvarsmaktens-arsredovisning-2024-bilaga-1-2-och-5.pdf#page=11"
+        },
+        {
+          "pays": "Finlande",
+          "politique": "Réserve de masse et affectation des personnels aux fonctions militaires",
+          "resultat_observe": "Les forces finlandaises disposent d'un vivier d'environ 900 000 réservistes pour un format de guerre de 280 000 personnels. Le modèle impose également des contraintes durables aux activités civiles et la contribution causale propre de la réserve à la dissuasion reste incertaine.",
+          "condition_transposition_france": "Transposer la préparation par fonction, l'affectation territoriale et la planification de la mobilisation. Le modèle de conscription de masse finlandais supposerait des choix institutionnels et économiques français distincts.",
+          "source": "Forces armées finlandaises, présentation de la défense nationale, édition 2020",
+          "url": "https://puolustusvoimat.fi/documents/1948673/56967541/SST_PV_Maanpuolustus_taskuesite_1220_ENG_v3.pdf/a4b6e550-6ded-27e5-48a7-43b37ee7f420/SST_PV_Maanpuolustus_taskuesite_1220_ENG_v3.pdf#page=3"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Renforcement des effectifs dans le cadre du réarmement",
+          "resultat_observe": "Les forces armées comptaient 181 174 militaires fin 2024, tandis que la cible de 203 000 personnels était reportée à 2031. L'âge moyen était passé de 32,4 à 34 ans. La montée des moyens financiers demeure confrontée à une contrainte humaine.",
+          "condition_transposition_france": "Dimensionner les recrutements selon les capacités d'instruction, les taux de fidélisation, les aptitudes médicales et la concurrence des professions civiles.",
+          "source": "Bundestag, rapport de la commissaire parlementaire aux forces armées, mars 2025",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1056778"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants. Les réservistes volontaires bénéficient d'une rémunération supplémentaire, d'une meilleure prévisibilité des engagements et d'infrastructures de proximité.",
+        "Gagnants. Les PME éligibles disposent d'une indemnisation des coûts effectifs de remplacement sur une partie des journées de réserve.",
+        "Perdants. Les services civils et les entreprises absorbant des absences sans remplacement peuvent subir une désorganisation ou une intensification du travail des personnels présents.",
+        "Perdants. Les foyers imposés supportent une majoration de 0,5 % de leur cotisation positive d'IR, soit 22,50 € annuels pour une cotisation de 4 500 €.",
+        "Arbitrage humain. La croissance des effectifs sous contrat est subordonnée à la disponibilité effective et aux moyens d'encadrement, ce qui peut ralentir l'atteinte des objectifs nominaux.",
+        "Risque social. La mobilisation de soignants, d'artisans et de spécialistes énergétiques peut perturber localement des fonctions civiles essentielles."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.36,
+        "depenses_central": 0.45,
+        "depenses_max": 0.54,
+        "recettes_min": 0.4,
+        "recettes_central": 0.45,
+        "recettes_max": 0.5,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière SEC 2010 en 2032, en supplément de la LPM actualisée par la loi n° 2026-791. Fonctionnement min/central/max de 0,20/0,25/0,30 Md€, transferts courants de 0,04/0,05/0,06 Md€ et investissement de 0,12/0,15/0,18 Md€. Au central, fonctionnement = 750 000 journées supplémentaires × 200 € + 1 000 ETP × 100 k€. Transferts = 250 000 journées de remplacement justifiées dans les PME × 200 €. Les 500 000 journées restantes correspondent à des jours non travaillés ou à des absences absorbées sans remplacement. Investissement = 50 locaux × 3 M€. Les 750 000 journées sont additionnelles au tendanciel reconstruit et correspondent à 50 000 volontaires × 15 jours. Les coûts annexes de transport et d'équipement doivent être suivis dans la LPM existante. Recettes issues d'une majoration de 0,5 % de l'IR positif sur une assiette simulée de 80/90/100 Md€, soit 20 millions de foyers × 4 000/4 500/5 000 €. Phasage 2027-2032 de 10/25/50/75/100/100 % et cumul brut 2027-2030 de 0,72 Md€. Le tendanciel doit être reconstruit préalablement compte tenu du passage des crédits de réserve de 318,8 à 277,4 M€ signalé par le Sénat. Solde central nul et scénarios croisés défavorable et favorable de -0,14 et +0,14 Md€. Aucun principal SAFE ni marge NEC comptabilisés."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La rémunération et la formation supplémentaires peuvent soutenir la demande et les compétences. Les absences professionnelles et les remplacements imposent parallèlement des coûts de production aux activités civiles."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe supplémentaire est limitée et financée par l'IR. Des tensions salariales ponctuelles restent possibles dans les secteurs où les personnels mobilisables sont rares."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Le dispositif crée des emplois d'encadrement et des besoins de remplacement temporaire. Son effet sur l'emploi civil agrégé dépend de la capacité des employeurs à absorber les absences."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les entraînements et déplacements supplémentaires génèrent des émissions. Les infrastructures de proximité peuvent limiter une partie des trajets, sans estimation consolidée du bilan."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "La rémunération des volontaires et le remboursement des remplacements facilitent l'accès à la réserve pour certains salariés de PME. Les différences de disponibilité professionnelle peuvent maintenir des inégalités d'accès."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les articles L. 3142-89 et suivants du Code du travail encadrent le socle légal d'absence, dont dix jours ouvrés en droit commun et cinq jours dans certaines entreprises de moins de cinquante salariés.",
+          "L'article L. 3142-92 du Code du travail prévoit le préavis applicable, notamment le délai supplétif d'un mois.",
+          "L'article L. 4221-4 du Code de la défense encadre le refus de l'employeur au-delà du socle légal et sa motivation sous quinze jours.",
+          "Les indemnités de remplacement versées aux entreprises doivent respecter les articles 107 et 108 TFUE, ainsi que les plafonds de minimis ou les dispositions d'un régime d'aide approuvé.",
+          "La majoration de 0,5 % de l'IR positif et les crédits additionnels doivent être autorisés en loi de finances."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Organiser les conventions de disponibilité, les calendriers d'absence et les remplacements justifiés avec les employeurs civils.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Établir des calendriers compatibles avec les besoins des services de santé et protéger la continuité des soins lors des mobilisations.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Valider la majoration de 0,5 % de l'IR positif et vérifier l'additionnalité des dépenses par rapport au tendanciel de réserve reconstruit.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Les absences additionnelles entraînent des besoins de remplacement et de réorganisation du travail, notamment pour les petites entreprises."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "La disponibilité des compétences industrielles rares peut diminuer pendant les périodes d'entraînement et de mobilisation des réservistes."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "incompatibilite_potentielle",
+          "description": "Un même soignant ne peut être considéré simultanément disponible pour une réserve militaire et un dispositif civil de continuité sanitaire en situation de crise."
+        },
+        {
+          "theme_affecte": "10-securite-maintien-ordre",
+          "nature": "incompatibilite_potentielle",
+          "description": "Les viviers communs aux réserves de la Défense et de l'Intérieur nécessitent une affectation unique des personnels mobilisés au même moment."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "La mobilisation de spécialistes de maintenance et de crise peut compromettre la continuité d'exploitation de certaines infrastructures énergétiques."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La majoration fiscale et les remboursements aux employeurs doivent être consolidés avec les autres prélèvements et dispositifs publics d'indemnisation."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le nombre de journées supplémentaires est mesuré par rapport à un tendanciel LPM reconstruit, compte tenu des divergences constatées dans les crédits de réserve.",
+        "La couverture des remplacements est explicitement limitée à 250 000 journées sur les 750 000 additionnelles, soit un tiers. Un remboursement fondé sur les justificatifs exclut les doubles financements.",
+        "Un registre national unique doit empêcher l'affectation simultanée d'un même spécialiste aux réserves militaires, aux forces de sécurité intérieure et aux dispositifs civils essentiels.",
+        "La fidélisation à deux ans est évaluée par comparaison avec une cohorte témoin et les recrutements locaux sont suspendus en cas de saturation de l'instruction ou des visites médicales.",
+        "Les aides aux employeurs sont plafonnées aux coûts de remplacement justifiés et soumises aux dispositions européennes relatives aux aides d'État.",
+        "Le dispositif prévoit un gel local en cas de dégradation d'un service civil essentiel et un suivi des coûts annexes de transport et d'équipement dans la LPM existante."
+      ]
+    },
+    {
+      "id": "continuite-civile-militaire",
+      "nom": "Continuité civile et militaire des infrastructures essentielles",
+      "axe_strategique": "Engagements territoriaux réciproques, résilience duale et continuité des services essentiels",
+      "vision_directrice": "Renforcer conjointement les capacités civiles et militaires de continuité des réseaux énergétiques, numériques et logistiques, notamment dans les territoires exposés et ultramarins. L'État et les partenaires territoriaux contractualisent les responsabilités de propriété, d'exploitation et de financement récurrent pour chaque projet. La variante privilégie des chaînes de services complètes et mesurables. Elle assume un format initial plus restreint, entièrement couvert au central par une recette fiscale dédiée, avec zéro économie immobilière fictive pré-comptée.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contrats territoriaux de responsabilité",
+          "description": "Désigner avant chaque opération le propriétaire de l'infrastructure, l'exploitant, le payeur des charges récurrentes et le niveau de continuité exigé pendant les travaux. Organiser une contractualisation volontaire avec les collectivités territoriales.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Investissements duals par corridor",
+          "description": "Financer huit à douze tranches annuelles de 20 M€ dans des infrastructures à usage civil et militaire, avec une cible centrale de dix tranches, soit 0,20 Md€. Consolider les dépenses après élimination des transferts internes aux administrations publiques et examiner les besoins ultramarins projet par projet.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Marchés de continuité et de rétablissement",
+          "description": "Financer 40 à 60 prestations annuelles à 2 M€ pour améliorer les délais de rétablissement des services et publier les durées réelles d'interruption. Le coût central est de 0,10 Md€, dans le respect des règles applicables aux marchés mixtes.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Ingénierie territoriale et évaluation indépendante",
+          "description": "Financer 800 à 1 200 postes de maîtrise d'ouvrage à 100 000 € chargés, prioritairement dans les collectivités peu dotées, et 20 à 30 campagnes d'évaluation à 2 M€. Au central, les coûts s'établissent à 0,10 et 0,05 Md€ par an.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Extension conditionnée à des économies certifiées",
+          "description": "Limiter le programme initial à 0,45 Md€ annuels au central. Subordonner une éventuelle extension vers 0,90 Md€ à un inventaire immobilier contradictoire certifié et à une autorisation parlementaire. Exclure les simples reports de dépenses et les travaux obligatoires de sécurité ou d'accessibilité des économies récupérables.",
+          "instrument": "reglementation"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Finlande",
+          "politique": "Sécurité globale et coordination de la continuité des fonctions vitales",
+          "resultat_observe": "La stratégie de sécurité globale publiée en janvier 2025 formalise la coordination entre autorités publiques, forces armées, entreprises et société civile. Le dossier ne fournit pas d'estimation causale isolée des interruptions de service évitées grâce à ce modèle.",
+          "condition_transposition_france": "Adapter la coordination par fonction aux compétences des collectivités, aux opérateurs privés de réseaux et aux particularités ultramarines. Définir les responsabilités et les obligations financières de chaque participant.",
+          "source": "Gouvernement finlandais, Security Strategy for Society, janvier 2025",
+          "url": "https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/aff0ba13-4037-43e8-8b85-e138215ce3ac/content"
+        },
+        {
+          "pays": "Union européenne",
+          "politique": "Investissements européens dans la mobilité militaire",
+          "resultat_observe": "Échec documenté de la continuité par corridor. Une enveloppe de 1,7 Md€ a été épuisée après trois appels à projets couvrant 95 opérations dans 21 pays, sans suppression des principaux goulets d'étranglement logistiques.",
+          "condition_transposition_france": "Évaluer la continuité d'usage de bout en bout, concentrer les investissements sur les chaînes réellement bloquantes et éviter la dispersion de crédits entre projets insuffisamment coordonnés.",
+          "source": "Cour des comptes européenne, rapport spécial 04/2025 sur la mobilité militaire",
+          "url": "https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2025-04/en/body.html"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Financement exceptionnel des investissements de défense",
+          "resultat_observe": "L'audit des fonds spéciaux a identifié des insuffisances de transparence et de prise en compte des coûts permanents. La disponibilité d'un financement initial ne garantit pas la couverture ultérieure des charges récurrentes.",
+          "condition_transposition_france": "Identifier l'exploitant et le financeur de l'entretien de chaque actif dual avant engagement, avec inscription explicite des coûts récurrents dans les budgets concernés.",
+          "source": "Bundesrechnungshof, rapport sur le plan économique du fonds spécial de la Bundeswehr, octobre 2022",
+          "url": "https://bundesrechnungshof.de/berichte/entwurf-des-wirtschaftsplans-des-sondervermoegens-bundeswehr-fuer-das-jahr-2023-1"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants. Les habitants des territoires exposés aux interruptions de réseaux, notamment ultramarins, bénéficient d'une meilleure capacité de rétablissement des services essentiels.",
+        "Gagnants. Les petites collectivités disposent de moyens d'ingénierie supplémentaires pour conduire les projets de résilience et de continuité.",
+        "Perdants. Les foyers imposés supportent une majoration de 0,5 % de leur cotisation positive d'IR, soit 22,50 € annuels pour une cotisation de 4 500 €.",
+        "Arbitrage budgétaire. Le format initial reste limité à 0,45 Md€ par an au central tant que des économies immobilières supplémentaires n'ont pas été certifiées. Le rythme d'investissement est réduit par rapport au format initialement envisagé de 0,90 Md€.",
+        "Risque administratif. Des opérations de rénovation ordinaires peuvent être présentées comme des projets duals prioritaires, ce qui détournerait les crédits des véritables goulets de continuité.",
+        "Risque territorial et politique. Les collectivités et les opérateurs peuvent diverger sur la propriété des ouvrages, les responsabilités de maintenance et la répartition des bénéfices civils et militaires."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.36,
+        "depenses_central": 0.45,
+        "depenses_max": 0.54,
+        "recettes_min": 0.4,
+        "recettes_central": 0.45,
+        "recettes_max": 0.5,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière SEC 2010 en 2032, en supplément de la LPM actualisée par la loi n° 2026-791. Fonctionnement min/central/max de 0,20/0,25/0,30 Md€ et investissement de 0,16/0,20/0,24 Md€. Au central, fonctionnement = 50 prestations de continuité × 2 M€ + 1 000 ETP de maîtrise d'ouvrage × 100 k€ + 25 campagnes indépendantes d'évaluation × 2 M€. Investissement = 10 tranches de projets duals × 20 M€, après consolidation des transferts internes aux administrations publiques. Le format initial autofinancé certifié comporte exactement 0,00 Md€ d'économies immobilières pré-comptées dans les trois scénarios. Les évaluations ont été rationalisées de 100 à 25 campagnes au central. Recettes issues de la majoration de 0,5 % de l'IR positif appliquée à une assiette simulée de 80/90/100 Md€, représentant 20 millions de foyers × 4 000/4 500/5 000 €. Phasage 2027-2032 de 10/25/50/75/100/100 % et cumul brut 2027-2030 de 0,72 Md€. Solde central nul, scénario croisé défavorable de -0,14 Md€ et favorable de +0,14 Md€. Toute extension vers 0,90 Md€ exige des économies certifiées ou un financement additionnel autorisé. Aucun principal SAFE ni marge NEC comptabilisés."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Les infrastructures durables et les capacités de rétablissement peuvent réduire les pertes d'activité liées aux interruptions des services essentiels. L'ampleur du gain dépend de l'exposition effective aux crises et des goulets supprimés."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "La dépense additionnelle de 0,45 Md€ au central est modeste et intégralement couverte par la fiscalité simulée. Des tensions ponctuelles demeurent possibles sur les métiers de maîtrise d'ouvrage et du bâtiment."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le programme finance 1 000 ETP de maîtrise d'ouvrage au central, des prestations techniques et des opérations de travaux. L'effet net dépend de la disponibilité des personnels et entreprises concernés."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La construction et la rénovation génèrent des émissions incorporées. Des gains d'efficacité énergétique et une diminution des interruptions peuvent améliorer le bilan de certains projets, sous réserve d'évaluations individuelles."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "Le ciblage des petites collectivités et des territoires exposés, notamment ultramarins, peut réduire les disparités territoriales d'accès aux services essentiels. La majoration d'IR concerne les foyers ayant une cotisation positive."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les articles 72 et 72-2 de la Constitution imposent le respect de la libre administration des collectivités territoriales et des règles de compensation financière applicables.",
+          "Les responsabilités de propriété, d'exploitation et d'entretien doivent être définies par des conventions volontaires entre les acteurs concernés.",
+          "L'article 16 de la directive 2014/24/UE encadre les marchés mixtes comportant des aspects civils et de défense. Chaque dérogation éventuelle doit être juridiquement justifiée.",
+          "Les investissements bénéficiant à un exploitant concurrentiel peuvent nécessiter un examen au regard des règles européennes relatives aux aides d'État.",
+          "Une extension budgétaire fondée sur des économies immobilières doit être précédée d'une certification contradictoire et d'une autorisation parlementaire.",
+          "La majoration de 0,5 % de l'IR positif requiert une autorisation législative en loi de finances."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Établir des conventions volontaires attribuant clairement la maîtrise d'ouvrage, la propriété, l'exploitation et le financement de l'entretien des infrastructures.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Autoriser la majoration d'IR positif de 0,5 %, consolider les dépenses des administrations publiques et exclure les économies immobilières non certifiées.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Définir les exigences de continuité cyber, de redondance des télécommunications et de rétablissement des services numériques critiques.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "La résilience des réseaux électriques partagés et des installations critiques améliore leur disponibilité pour les usagers civils et militaires."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "Les investissements par corridor peuvent supprimer des goulets logistiques communs aux transports civils et aux mouvements militaires."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les dispositifs de continuité énergétique, numérique et logistique peuvent réduire la vulnérabilité opérationnelle des établissements de santé."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "Les infrastructures partagées renforcent la redondance des télécommunications, la continuité cyber et les capacités de récupération des services numériques."
+        },
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "synergie",
+          "description": "Le renforcement de l'ingénierie des petites collectivités améliore leur capacité à conduire et entretenir les projets territoriaux complexes."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "incompatibilite_potentielle",
+          "description": "Les investissements duals peuvent être comptabilisés à plusieurs reprises dans les budgets sectoriels de l'énergie, des transports, de la santé et du numérique en l'absence de propriétaire budgétaire unique."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Les 0,45 Md€ d'économies immobilières initialement envisagées ont été supprimés du chiffrage après audit. Le format initial de 0,45 Md€ est intégralement financé au central par la majoration d'IR.",
+        "Le nombre de campagnes d'évaluation est réduit de 100 à 25 au central, soit une réduction de 75 %, pour limiter la charge administrative.",
+        "Toute extension future vers 0,90 Md€ exige un inventaire immobilier certifié excluant les dépenses obligatoires de sécurité, d'accessibilité et les reports vers 2033.",
+        "Les marchés mixtes respectent l'article 16 de la directive 2014/24/UE et les conventions territoriales préservent la libre administration des collectivités.",
+        "Un propriétaire budgétaire unique est désigné pour chaque investissement afin d'exclure les doubles comptes entre les budgets de défense, d'énergie, de transports, de santé et de numérique.",
+        "La réception effective des ouvrages repose sur des tests de continuité de bout en bout, des mesures d'interruption observées et un examen des coûts futurs d'exploitation."
+      ]
+    }
+  ]
+}
