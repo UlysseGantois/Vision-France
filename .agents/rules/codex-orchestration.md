@@ -9,8 +9,10 @@ trigger: always_on
    - **`agy` (Gemini natif)** : orchestration, micro-correctifs triviaux de validation (`E`) et rédaction native de **`D1` (`dossier.md`)** au gabarit complet (`05`/`11`).
 2. **Ordre strict par thème (ne JAMAIS lancer `D2` en parallèle du `quality_gate`) :**
    `A1` + `A2` → `B` → `C` → `D1` (Gemini) → contrôles déterministes → `quality_gate` (Codex `--no-search`) → `[1 seule passe de correction max + 2e quality_gate si FAIL]` → `D2` (`--no-search`, `--output-schema`) → `validate_manifests.py --strict-urls` → commit dédié.
-3. **Plafond Quality Gate & critères bloquants :**
+3. **Plafond Quality Gate, mode différentiel & critères bloquants :**
    - **1 seule passe de correction max** (2 appels `quality_gate` au total par thème).
+   - **Passe 1** : audit adversarial complet selon la grille compacte `logs/codex/prompts/quality_gate_rubric.md` (sans injecter `05`/`11`).
+   - **Passe 2 (mode différentiel strict)** : injecte explicitement la liste JSON des `blocking_issues` de Passe 1 et l'extrait/diff corrigé ; vérifie **uniquement** (a) la résolution effective de chaque `blocking_issue` de Passe 1 et (b) l'absence de nouvelle régression arithmétique ou juridique introduite par le correctif (zéro nouveau point secondaire bloquant ; remarques mineures dans `warnings`).
    - **Bloquants uniquement** : double compte budgétaire, incohérence de phasage/horizon, confusion besoin de financement vs déficit SEC 2010, instrument juridique illégal ou non étayé, assiette non décomposée, URL invalide ou proxy (`vertexaisearch` / racine générique). Remarques stylistiques = non bloquantes.
    - Si le 2e `quality_gate` renvoie encore `FAIL` : ne pas committer, laisser en attente (`PENDING_REVIEW`) dans `logs/progress.md` et poursuivre.
 4. **Chevauchement & garde-fou quota ChatGPT Pro 100 (réserve ~20 %) :**
