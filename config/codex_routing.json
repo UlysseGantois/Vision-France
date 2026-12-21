@@ -4,14 +4,19 @@
   "default_timeout_sec": 1200,
   "effort_timeouts_sec": {
     "low": 300,
-    "medium": 600,
-    "high": 900,
-    "xhigh": 1200,
-    "max": 1500,
-    "ultra": 1800,
+    "medium": 900,
+    "high": 1200,
+    "xhigh": 1800,
+    "max": 2000,
+    "ultra": 2300,
     "persistent": 3600
   },
   "ignore_user_config": true,
+  "hybrid_ownership": {
+    "codex_roles": ["A1_etat_des_lieux", "A2_benchmarks", "B_architecte_variantes", "C_critique", "D2_extraction_manifest", "complement_search", "quality_gate", "synthese_macro"],
+    "agy_roles": ["orchestration", "D1_redaction_dossier_md", "E_micro_correctifs_validation"],
+    "overlap_policy": "Rédiger D1 (agy/Gemini) pour le thème N pendant que Codex exécute A1/A2/B/C ou D2 sur le thème N+1, sans dépasser max_concurrency: 2 côté Codex."
+  },
   "retry_escalation": {
     "escalate_after_validation_failures": 2,
     "effort_ladder": [
@@ -93,12 +98,19 @@
       "search": true,
       "description": "Crash-test contradictoire (effets pervers, chiffrage, droit UE/Constitution, transposabilité)."
     },
+    "quality_gate": {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": false,
+      "description": "Audit critique indépendant inter-modèles d'un dossier final face aux références."
+    },
     "redaction_dossier": {
       "model": "gpt-6.2-astra",
       "effort": "medium",
       "write_access": false,
       "search": true,
-      "description": "Consolidation du dossier final complet et vérifications web des sources signalées faibles."
+      "description": "Fallback optionnel si D1 devait être délégué (mode hybride : D1 est assuré nativement par agy/Gemini)."
     },
     "synthese_macro": {
       "model": "gpt-6.3-astra",
