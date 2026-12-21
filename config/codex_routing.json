@@ -13,9 +13,9 @@
   },
   "ignore_user_config": true,
   "hybrid_ownership": {
-    "codex_roles": ["A1_etat_des_lieux", "A2_benchmarks", "B_architecte_variantes", "C_critique", "D2_extraction_manifest", "complement_search", "quality_gate", "synthese_macro"],
-    "agy_roles": ["orchestration", "D1_redaction_dossier_md", "E_micro_correctifs_validation"],
-    "overlap_policy": "Rédiger D1 (agy/Gemini) pour le thème N pendant que Codex exécute A1/A2/B/C ou D2 sur le thème N+1, sans dépasser max_concurrency: 2 côté Codex."
+    "codex_roles": ["A1_etat_des_lieux", "A2_benchmarks", "B_architecte_variantes", "C_critique", "D1_redaction_dossier_md", "D1_fix_dossier_md", "quality_gate", "D2_extraction_manifest", "complement_search", "synthese_macro"],
+    "agy_roles": ["orchestration", "deterministic_checks_json", "git_checkpoints"],
+    "overlap_policy": "Exécuter toute la production lourde sur Codex (max_concurrency: 2, read-only via -o) en chevauchant les thèmes distincts ; ne jamais charger notes/*.md ni dossier.md complets dans agy."
   },
   "retry_escalation": {
     "escalate_after_validation_failures": 2,
@@ -107,10 +107,17 @@
     },
     "redaction_dossier": {
       "model": "gpt-6.2-astra",
-      "effort": "medium",
+      "effort": "high",
       "write_access": false,
-      "search": true,
-      "description": "Fallback optionnel si D1 devait être délégué (mode hybride : D1 est assuré nativement par agy/Gemini)."
+      "search": false,
+      "description": "Rédaction complète D1 (dossier.md, ~7 500–10 500 mots) au gabarit complet avec anti-surcorrection et URLs directes."
+    },
+    "fix_dossier": {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": false,
+      "description": "Correction chirurgicale D1_fix du dossier.md à partir des blocking_issues du quality_gate (sans compression)."
     },
     "synthese_macro": {
       "model": "gpt-6.3-astra",
