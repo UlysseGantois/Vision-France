@@ -88,14 +88,15 @@ def _parse_central_triple_or_single(cells: list[str]) -> float | None:
             v = _parse_num(parts[1])
             if v is not None:
                 return v
-    # Otherwise inspect trailing numeric cells
+    # Otherwise inspect numeric cells (stop at non-numeric trailing columns like 'Confiance' / 'Convention du §5.1')
     nums: list[float] = []
     for c in cleaned[1:]:
-        v = _parse_num(c)
-        if v is not None:
-            nums.append(v)
+        if re.match(r"^\s*\*\*?\s*[+-]?\d+(?:[.,]\d+)?\s*(?:Md€|M€|%)?\s*\*\*?\s*$", c.replace("\u202f", "").replace("\xa0", "").replace(" ", "").replace("−", "-").replace("–", "-")):
+            v = _parse_num(c)
+            if v is not None:
+                nums.append(v)
     if len(nums) >= 3:
-        return nums[-2]
+        return nums[1]
     if len(nums) == 1:
         return nums[0]
     if len(nums) == 2:
