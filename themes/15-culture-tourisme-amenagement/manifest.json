@@ -1,0 +1,806 @@
+{
+  "theme_id": "15-culture-tourisme-amenagement",
+  "titre": "Culture, tourisme et aménagement",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La France dispose d'une filière culturelle structurée, d'un patrimoine exceptionnel et d'une activité touristique fortement excédentaire. Ces actifs coexistent avec des inégalités persistantes d'accès aux œuvres et aux services, une discontinuité de l'emploi culturel et saisonnier, des tensions résidentielles localisées et des besoins importants de conservation patrimoniale. Les collectivités assurent une part déterminante du fonctionnement des équipements culturels dans un contexte de contraction réelle de leurs dépenses. La fréquentation brute, le nombre de projets financés ou les arrivées touristiques renseignent imparfaitement sur les bénéfices durables pour les habitants. Les incertitudes concernent principalement l'additionnalité des soutiens publics, les comportements fiscaux, la reconversion effective des meublés et la capacité administrative à exécuter les investissements. Quatre orientations normatives exclusives sont proposées pour 2027–2037, privilégiant respectivement l'accès universel effectif, le travail de création, l'habitabilité des destinations et les rémunérations annuelles dans les bassins touristiques. Les données et références sont extraites du dossier arrêté au 21 décembre 2026.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Valeur ajoutée culturelle directe",
+        "valeur": "49,5 Md€, soit 2 % de la valeur ajoutée",
+        "annee": "2023",
+        "source": "Ministère de la Culture, DEPS, Le poids économique direct de la culture en 2023, 2025",
+        "url": "https://www.culture.gouv.fr/es/espace-documentation/service-statistique-ministeriel-deps/publications/collections-de-synthese/culture-chiffres-2007-2026/le-poids-economique-direct-de-la-culture-en-2023-cc-2025-2"
+      },
+      {
+        "indicateur": "Dépenses culturelles des collectivités territoriales sur le champ statistique du DEPS",
+        "valeur": "10,0 Md€, dont 7,7 Md€ de fonctionnement et 2,3 Md€ d'investissement",
+        "annee": "2024",
+        "source": "DEPS, Tableau de bord des dépenses culturelles des collectivités territoriales 2019–2024, 2026",
+        "url": "https://www.culture.gouv.fr/espace-documentation/departement-des-etudes-de-la-prospective-des-statistiques-et-de-la-documentation-deps/statistiques-culturelles/tableau-de-bord-des-depenses-culturelles-des-collectivites-territoriales-2019-2024"
+      },
+      {
+        "indicateur": "Évolution réelle des dépenses culturelles locales",
+        "valeur": "−8 % en euros constants",
+        "annee": "2019–2024",
+        "source": "DEPS, Tableau de bord des dépenses culturelles des collectivités territoriales 2019–2024, 2026",
+        "url": "https://www.culture.gouv.fr/espace-documentation/departement-des-etudes-de-la-prospective-des-statistiques-et-de-la-documentation-deps/statistiques-culturelles/tableau-de-bord-des-depenses-culturelles-des-collectivites-territoriales-2019-2024"
+      },
+      {
+        "indicateur": "Consommation culturelle directe des ménages",
+        "valeur": "38,6 Md€",
+        "annee": "2024",
+        "source": "DEPS, Chiffres clés de la culture et de la communication, référence 2026 du dossier",
+        "url": "https://www.culture.gouv.fr/espace-documentation/departement-des-etudes-de-la-prospective-des-statistiques-et-de-la-documentation-deps/publications/chiffres-cles-2025-de-la-culture-et-de-la-communication"
+      },
+      {
+        "indicateur": "Dotations publiques de l'audiovisuel",
+        "valeur": "4,027 Md€ en 2024 et 3,949 Md€ en 2025, en euros courants",
+        "annee": "2024–2025",
+        "source": "Arcom, L'audiovisuel public en France, données 2025",
+        "url": "https://www.arcom.fr/nous-connaitre/notre-institution/laudiovisuel-public-en-france"
+      },
+      {
+        "indicateur": "Fréquentation cinématographique et part de marché des films français",
+        "valeur": "156,2 millions d'entrées, dont 37,9 % pour les films français, sur 6 401 écrans",
+        "annee": "2025",
+        "source": "CNC, Bilan 2025, publié en 2026",
+        "url": "https://www.cnc.fr/professionnels/etudes-et-rapports/bilans/bilan-2025-du-cnc_2589800"
+      },
+      {
+        "indicateur": "Prestations et contributions des intermittents du spectacle",
+        "valeur": "1,890 Md€ de prestations et 0,472 Md€ de contributions, soit un différentiel comptable de 1,418 Md€",
+        "annee": "2025",
+        "source": "Unédic, Les intermittents du spectacle couverts par l'assurance chômage en 2025, 2026",
+        "url": "https://www.unedic.org/publications/les-intermittents-du-spectacle-couverts-par-lassurance-chomage-en-2025"
+      },
+      {
+        "indicateur": "Ratio prestations sur contributions de l'intermittence selon le périmètre",
+        "valeur": "3,90 sur le régime étudié et 2,60 en intégrant les emplois permanents de la filière culturelle",
+        "annee": "2024",
+        "source": "Cour des comptes, L'indemnisation des intermittents du spectacle, 2026",
+        "url": "https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle"
+      },
+      {
+        "indicateur": "Utilisation et prolongement des pratiques du pass Culture historique",
+        "valeur": "84 % des jeunes de 18 ans utilisateurs en août 2024. Parmi les utilisateurs interrogés, 38 % déclarent poursuivre les activités découvertes après expiration ou épuisement du crédit.",
+        "annee": "2024",
+        "source": "Cour des comptes, Premier bilan du pass Culture, 2024",
+        "url": "https://www.ccomptes.fr/fr/publications/premier-bilan-du-pass-culture"
+      },
+      {
+        "indicateur": "Marché de la vidéo par abonnement",
+        "valeur": "1,3884 Md€ au premier semestre 2026",
+        "annee": "2026",
+        "source": "CNC, Baromètre trimestriel de la vidéo, premier semestre 2026",
+        "url": "https://www.cnc.fr/professionnels/etudes-et-rapports/statistiques/barometre-trimestriel-de-la-video--annee-2026_2611492"
+      },
+      {
+        "indicateur": "Arrivées touristiques internationales",
+        "valeur": "Environ 102 millions d'arrivées, avec possibilité de plusieurs séjours par personne",
+        "annee": "2025",
+        "source": "Atout France, Bilan touristique de l'année 2025, 2026",
+        "url": "https://www.atout-france.fr/fr/actualites/bilan-touristique-de-lannee-2025-avec-102-millions-de-visiteurs-la-france-pays-le-plus?trk=public_profile__reactions-text"
+      },
+      {
+        "indicateur": "Poste voyages de la balance des paiements",
+        "valeur": "77,491 Md€ de recettes, 57,480 Md€ de dépenses et un excédent de 20,011 Md€",
+        "annee": "2025",
+        "source": "Banque de France, Rapport annuel de la balance des paiements 2025, 2026",
+        "url": "https://www.banque-france.fr/index.php/system/files/2026-07/BDP2025_web.pdf#page=56"
+      },
+      {
+        "indicateur": "Nuitées-personnes en hébergements collectifs",
+        "valeur": "465,4 millions, dont 220,2 millions en hôtel et 147,6 millions en camping",
+        "annee": "2025",
+        "source": "Insee, Statistiques de fréquentation des hébergements touristiques, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/7653005"
+      },
+      {
+        "indicateur": "Nuitées-personnes réservées sur les grandes plateformes",
+        "valeur": "Environ 213 millions en France",
+        "annee": "2025",
+        "source": "Eurostat, Statistiques du tourisme, édition 2026",
+        "url": "https://ec.europa.eu/eurostat/documents/15216629/23732306/KS-01-26-010-EN-N.pdf/d1f4be4f-4b8a-f150-2d4d-13918a3e16ee#page=80"
+      },
+      {
+        "indicateur": "Croissance démographique annuelle moyenne des espaces ruraux et urbains",
+        "valeur": "+0,2 % dans le rural et +0,5 % dans l'urbain",
+        "annee": "2017–2023",
+        "source": "Insee, Vivre, travailler et habiter dans les territoires, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/8996946?sommaire=8996963"
+      },
+      {
+        "indicateur": "Part des habitants de plus de 60 ans selon le territoire",
+        "valeur": "34 % dans le rural non périurbain, 28 % dans le rural périurbain et 25 % dans l'urbain",
+        "annee": "2022",
+        "source": "Insee, Vivre, travailler et habiter dans les territoires, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/8996946?sommaire=8996963"
+      },
+      {
+        "indicateur": "État sanitaire du patrimoine monumental évalué",
+        "valeur": "8 316 immeubles en mauvais état ou en péril sur 36 512 évalués, soit 22,8 %",
+        "annee": "2019–2024",
+        "source": "Ministère de la Culture, Bilan de l'état de conservation des monuments historiques immeubles, 2025",
+        "url": "https://www.culture.gouv.fr/content/download/372748/pdf_file/MHI_EtatConservation_2019-2024_BL_20250527.pdf#page=15"
+      },
+      {
+        "indicateur": "Demandes accompagnées par France services",
+        "valeur": "Près de 9 millions de demandes, dont environ 82 % traitées directement sur place",
+        "annee": "2023",
+        "source": "Cour des comptes, Programme France services 2020–2023, 2024",
+        "url": "https://www.ccomptes.fr/fr/publications/programme-france-services-2020-2023"
+      },
+      {
+        "indicateur": "Impôt net sur les revenus 2025",
+        "valeur": "92,6 Md€ pour 20,1 millions de foyers imposés",
+        "annee": "2025",
+        "source": "DGFiP, Statistiques de l'impôt sur le revenu 2025, 2026",
+        "url": "https://www.impots.gouv.fr/dgfip-statistiques-limpot-sur-le-revenu-2025-une-progression-de-10-comparable-linflation-09"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "Plus d'arrivées touristiques signifie nécessairement une meilleure performance économique.",
+        "realite_empirique": "La France approche 102 millions d'arrivées internationales en 2025, tandis que les recettes harmonisées de voyages de 2024 atteignent environ 98 Md€ en Espagne contre 71 Md€ en France. La durée des séjours, les dépenses, les rémunérations locales et les coûts collectifs doivent compléter la mesure des arrivées.",
+        "source": "Atout France, bilan 2025, 2026. Eurostat, Tourism statistics, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Tourism_statistics"
+      },
+      {
+        "idee_recue": "La gratuité des musées suffit à égaliser leur fréquentation sociale.",
+        "realite_empirique": "En Angleterre, malgré la gratuité étendue des collections nationales, 30 % des adultes des territoires les plus défavorisés fréquentent physiquement les musées et galeries, contre 49 % dans les moins défavorisés en 2024–2025. Le transport, les horaires et les pratiques initiales constituent également des obstacles. Cet écart territorial ne mesure pas l'effet causal propre de la gratuité.",
+        "source": "DCMS, Participation Survey 2024–2025, 2025, https://www.gov.uk/government/statistics/participation-survey-2024-25-annual-publication/main-report-for-the-participation-survey-april-2024-to-march-2025"
+      },
+      {
+        "idee_recue": "L'activation du pass Culture démontre une transformation durable des pratiques.",
+        "realite_empirique": "L'utilisation atteignait 84 % chez les jeunes de 18 ans en août 2024, mais 38 % seulement des utilisateurs interrogés déclaraient poursuivre les activités découvertes après la fin des crédits. Ces indicateurs ont des dénominateurs différents et ne permettent pas d'identifier un effet causal individuel.",
+        "source": "Cour des comptes, Premier bilan du pass Culture, 2024, https://www.ccomptes.fr/fr/publications/premier-bilan-du-pass-culture"
+      },
+      {
+        "idee_recue": "Supprimer le différentiel comptable de l'intermittence rapporterait automatiquement 1,418 Md€ par an.",
+        "realite_empirique": "Ce différentiel correspond aux prestations diminuées des contributions recensées en 2025. Une réforme modifierait les contrats, les productions, les contributions et les droits ouverts dans les autres régimes. Le ratio prestations sur contributions varie également selon le périmètre professionnel retenu.",
+        "source": "Unédic, données 2025, 2026, https://www.unedic.org/publications/les-intermittents-du-spectacle-couverts-par-lassurance-chomage-en-2025. Cour des comptes, 2026, https://www.ccomptes.fr/fr/publications/lindemnisation-des-intermittents-du-spectacle"
+      },
+      {
+        "idee_recue": "Les œuvres françaises soutenues ont perdu leur public.",
+        "realite_empirique": "Les films français représentent 37,9 % des entrées en salle en 2025. Cette part de marché agrégée peut dépendre de quelques succès et ne démontre ni l'efficacité marginale de chaque aide ni une répartition équilibrée des publics entre les œuvres.",
+        "source": "CNC, Bilan 2025, 2026, https://www.cnc.fr/professionnels/etudes-et-rapports/bilans/bilan-2025-du-cnc_2589800"
+      },
+      {
+        "idee_recue": "Chaque annonce de location touristique supprimée rend un logement disponible à l'année.",
+        "realite_empirique": "À Berlin, les estimations associent une annonce commerciale supplémentaire à la disparition de 0,23 à 0,37 logement locatif. Les restrictions visant les usages occasionnels produisent des effets plus faibles. Une annonce retirée peut aussi correspondre à une vente, une résidence secondaire ou un report hors plateforme.",
+        "source": "Duso, Michelsen, Schaefer et Tran, 2024, https://www.sciencedirect.com/science/article/pii/S0166046224000310"
+      },
+      {
+        "idee_recue": "La rénovation d'un centre-ville suffit à inverser la métropolisation.",
+        "realite_empirique": "Action cœur de ville mobilise des partenaires et des financements importants. Les créations nettes d'emploi et les évolutions démographiques restent dépendantes du marché du travail, des débouchés et de la mobilité. Une amélioration de l'accès aux services constitue un résultat distinct.",
+        "source": "Cour des comptes, Action cœur de ville, 2022, https://www.ccomptes.fr/fr/publications/le-programme-action-coeur-de-ville. ANCT, analyse des résultats, 2026, https://anct.gouv.fr/ressources/publications/comprendre-rapport-d-analyse-des-resultats-du-programme-action-coeur-de"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "garantie-nationale-acces",
+      "nom": "Garantir un accès effectif aux œuvres et aux services",
+      "axe_strategique": "Critères nationaux de solidarité, péréquation territoriale et accès effectif des habitants",
+      "vision_directrice": "L'État garantit une possibilité praticable de participation culturelle et de recours aux services publics, y compris lorsque son coût unitaire est supérieur dans les territoires peu denses. La priorité va aux habitants éloignés des équipements et des guichets, avec un accompagnement initial, un trajet retour et une possibilité de renouveler la pratique. Les infrastructures existantes et la sauvegarde patrimoniale urgente priment dans l'allocation des crédits. Le succès se mesure au retour autonome et aux démarches effectivement résolues. Cette variante constitue un choix de solidarité territoriale assumant une redistribution fiscale nationale.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Supplément progressif d'impôt sur le revenu",
+          "description": "Instituer en loi de finances un supplément de 1 % sur la seule fraction de cotisation nette d'impôt sur le revenu dépassant 10 000 € par foyer, en euros constants 2026. Affecter la recette au budget général et soumettre les crédits à un vote annuel.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Créneaux accessibles de découverte et de retour",
+          "description": "Contractualiser avec les établissements volontaires des créneaux réservables par téléphone et au guichet pour une première visite et un retour autonome. Remettre en vente les places inutilisées avant la séance afin de limiter les pertes de billetterie.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Adaptation des équipements publics existants",
+          "description": "Financer les travaux d'accessibilité, les adaptations économisant du temps de déplacement et les interventions conservatoires durables sur les édifices publics en péril. Conditionner la programmation pluriannuelle à la couverture des charges futures d'entretien.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Sorties accompagnées et renforcement de France services",
+          "description": "Confier aux DRAC l'achat de sorties complètes, incluant la médiation et le trajet retour, et financer des permanences France services disposant d'un accès aux agents de second niveau. Identifier chaque prestation pour éliminer les doubles financements avec le pass collectif, les transports scolaires et les tournées associatives.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Licences européennes de diffusion culturelle accessible",
+          "description": "Négocier des licences non exclusives précisant les territoires, les langues, les supports et les usages collectifs, notamment pour le sous-titrage et l'audiodescription. Intégrer le prix des droits externes au forfait de séance.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Gratuité des collections permanentes des musées nationaux soutenus par le DCMS depuis 2001",
+          "resultat_observe": "Les visites sont passées de 33 millions en 2004–2005 à 41 millions en 2010–2011 puis 49,5 millions en 2018–2019. Les rénovations, l'offre culturelle et le tourisme contribuent également à cette progression, dont l'effet causal propre à la gratuité reste incertain.",
+          "condition_transposition_france": "Associer l'accès financier à des créneaux disponibles, une réservation non numérique, un accompagnement initial et une desserte retour. Tenir compte de la saturation des sites et des recettes payantes potentiellement évincées.",
+          "source": "DCMS, Sponsored Museum Visit Trends, 2020",
+          "url": "https://assets.publishing.service.gov.uk/media/5f69e3d9e90e073fda9bbf9b/DCMS_Sponsored_Museum_Visit_Trends_Main_Report.pdf"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Programmation patrimoniale pluriannuelle par le National Lottery Heritage Fund",
+          "resultat_observe": "En trente ans, le fonds a consacré 8,6 milliards de livres à plus de 47 000 projets. Les financements attestent une capacité de programmation durable, avec une exposition aux fluctuations de recettes et des charges d'exploitation après restauration.",
+          "condition_transposition_france": "Transposer la programmation sanitaire, l'ingénierie et la transparence des engagements. Identifier le propriétaire et les moyens d'entretien de chaque actif avant les travaux. Une ressource issue des jeux supposerait un arbitrage fiscal distinct.",
+          "source": "National Lottery Heritage Fund, bilan de trente ans, 2024",
+          "url": "https://www.heritagefund.org.uk/index.php/stories/30-projects-across-30-years"
+        },
+        {
+          "pays": "France",
+          "politique": "Pass Culture individuel dans son paramétrage historique",
+          "resultat_observe": "Échec partiel au regard de la diversification durable des pratiques. Le crédit a atteint 84 % des jeunes de 18 ans en août 2024, avec 38 % de poursuite déclarée des découvertes parmi les utilisateurs interrogés. Certains achats prolongent des pratiques préexistantes.",
+          "condition_transposition_france": "Évaluer les pratiques initiales, les renoncements et le retour autonome à douze mois sur l'ensemble des habitants invités. Les résultats du dispositif historique ne doivent pas être attribués à ses paramètres ultérieurs.",
+          "source": "Cour des comptes, Premier bilan du pass Culture, 2024",
+          "url": "https://www.ccomptes.fr/fr/publications/premier-bilan-du-pass-culture"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants prioritaires : jeunes dépourvus de moyen de transport retour, personnes âgées éloignées des guichets, ménages peu familiers des pratiques culturelles et habitants des bassins peu denses.",
+        "Perdants directs : foyers dont la cotisation nette d'impôt sur le revenu dépasse le seuil de 10 000 €, ainsi que certains habitués des établissements saturés dont les créneaux sont réalloués.",
+        "Les collectivités souhaitant construire de nouveaux équipements peuvent voir leurs projets différés au profit de l'ouverture, de l'adaptation et de l'entretien du parc existant.",
+        "Le coût par participant supplémentaire peut rester élevé dans les territoires les moins denses. La variante assume cette péréquation et le risque politique associé à un supplément fiscal national.",
+        "Le programme peut favoriser les collectivités et les groupes scolaires les mieux organisés. L'ingénierie et l'évaluation sur l'ensemble des personnes invitées doivent limiter ce biais."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.1912,
+        "depenses_central": 0.2598,
+        "depenses_max": 0.3284,
+        "recettes_min": 0.19856,
+        "recettes_central": 0.2582,
+        "recettes_max": 0.31784,
+        "solde_net_central": -0.0016,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en écart au tendanciel des administrations publiques consolidées selon le SEC 2010. Dépenses centrales de fonctionnement : 0,1248, comprenant 1 million de participations × 60 €, 400 bassins × 150 000 € et 60 ETP × 80 000 €. Investissement : 0,1050, soit 175 opérations × 0,6 M€. Transferts : 0,0300, soit 600 conventions × 50 000 €. Les bornes utilisent 0,8/1,2 million de participations, 300/500 bassins, 40/80 ETP, 125/225 opérations et 400/800 conventions. Recette fiscale brute : 1 million de foyers-équivalents × fraction excédentaire moyenne de 20 000/26 000/32 000 € × 1 %, soit 0,200/0,260/0,320. Déduire 15 % des participations × 12 € de billetterie publique évincée, soit 0,00144/0,00180/0,00216. Une microsimulation DGFiP est indispensable avant le vote. Le déficit central annuel est de 1,6 M€. Préparation 2027 de 0,001 Md€ sans recette nouvelle, puis montée en charge à 20/40/60/80/100 % entre 2028 et 2032. Solde central cumulé 2027–2032 de −0,0058 Md€. Aucune retombée fiscale induite ni économie hypothétique comptabilisée."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Les achats de prestations et les adaptations d'actifs soutiennent modestement l'activité. Le gain net après prélèvement fiscal reste incertain, avec une ampleur macroéconomique limitée."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les volumes de dépenses sont faibles à l'échelle nationale. Des tensions ponctuelles peuvent apparaître sur les transports, les prestataires culturels et les travaux patrimoniaux spécialisés."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Les besoins de médiation, de transport, de permanence administrative, d'entretien et de restauration peuvent soutenir l'emploi de proximité. L'additionnalité nette reste à mesurer."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La réutilisation des bâtiments et la mutualisation des déplacements peuvent limiter les émissions, tandis que les sorties supplémentaires engendrent de nouveaux trajets."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "Effet attendu de réduction des inégalités de revenu disponible et d'accès aux œuvres et services grâce au ciblage territorial et au supplément progressif d'impôt."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Une loi de finances doit fixer l'assiette, le seuil, les modalités de calcul et le recouvrement du supplément d'IR, conformément à l'article 34 de la Constitution et à l'égalité devant les charges publiques.",
+          "Le traitement des réductions et crédits d'impôt, des revenus forfaitaires et des contributions sur les hauts revenus doit être déterminé avant le vote.",
+          "Les achats publics de prestations et les subventions à des initiatives autonomes doivent recevoir leur qualification juridique respective, avec contrôle du cumul.",
+          "Les projections et services d'accessibilité nécessitent l'acquisition préalable des droits des œuvres.",
+          "Les aides à des activités économiques doivent être examinées au regard des articles 107 et 108 TFUE et du régime européen applicable en 2027. Une notification et le respect du standstill sont requis en l'absence de couverture démontrée.",
+          "La programmation des équipements doit respecter les compétences des propriétaires, des collectivités et des opérateurs administratifs concernés."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Disposer de dessertes retour effectivement compatibles avec les horaires culturels et distinguer leurs coûts marginaux des services de transport déjà financés.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Coordonner les horaires scolaires, les sorties financées par la part collective du pass et les pratiques initiales des élèves afin d'écarter les doubles financements.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Obtenir une microsimulation DGFiP des fractions excédentaires d'impôt net par foyer, sécuriser le supplément fiscal et ajuster les crédits aux recettes confirmées.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Les équipements accessibles et les permanences de proximité peuvent améliorer l'autonomie des habitants âgés ou handicapés. Les adaptations communes nécessitent un devis et une comptabilisation uniques."
+        },
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "tension",
+          "description": "Les garanties nationales dépendent des engagements volontaires d'ouverture, de maintenance et de traitement des demandes par les propriétaires locaux et les opérateurs compétents."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le rendement initialement envisagé ne pouvait être déduit du produit national d'IR. L'assiette est reconstruite à partir de la fraction excédentaire par foyer et l'enveloppe centrale passe de 0,405 à 0,2598 Md€.",
+        "La réservation de créneaux peut évincer des entrées payantes. Le scénario central déduit explicitement 1,8 M€ de recettes publiques de billetterie et prévoit la remise en vente des places non utilisées.",
+        "Le coût complet des permanences interdit de promettre systématiquement deux postes à temps plein par bassin. Le service doit être adapté à l'enveloppe disponible et aux moyens des opérateurs de second niveau.",
+        "Les aides à la découverte peuvent financer des sorties que les bénéficiaires auraient réalisées spontanément. L'évaluation compare les pratiques initiales, les renoncements et les retours autonomes à douze mois.",
+        "Si les recettes centrales sont insuffisantes, trois adaptations moyennes non encore engagées peuvent être différées, libérant 1,8 M€ sur l'exercice. Les obligations contractuelles déjà constituées doivent être honorées."
+      ]
+    },
+    {
+      "id": "creation-travail-diffusion",
+      "nom": "Financer la création et le travail jusqu'à la diffusion",
+      "axe_strategique": "Mutualisation nationale du risque créatif et priorité au travail rémunéré et aux débouchés artistiques",
+      "vision_directrice": "La politique culturelle soutient la capacité à créer des œuvres dont le succès commercial est incertain, rémunère les étapes de préparation et assure une possibilité concrète de diffusion. Elle privilégie les professionnels en activité et les infrastructures mutualisées de production. Une première sélection artistique précède la recherche d'un engagement de diffusion afin d'ouvrir l'accès aux producteurs disposant de peu de relations commerciales. La variante accepte des échecs artistiques ou commerciaux lorsque du travail supplémentaire a été rémunéré et qu'une diffusion effective a eu lieu. Elle préserve l'autonomie éditoriale des diffuseurs publics.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contributions additionnelles sur le cinéma et la vidéo payante",
+          "description": "Instituer deux prélèvements supplémentaires de 1 % sur les ventes finales de billets de cinéma hors taxes et sur les recettes françaises éligibles de vidéo payante hors taxes. Isoler la composante vidéo des offres groupées. Réserver intégralement cette seconde recette aux œuvres audiovisuelles européennes éligibles.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Conditionnalité des aides à la rémunération et à la diffusion",
+          "description": "Exiger un budget de préparation rémunérée, un engagement crédible de diffusion et un bilan des contrats par fonction. Demander une proposition d'emploi continu ou une justification liée au cycle de production pour les besoins récurrents, dans le respect des droits individuels à l'assurance chômage.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Ateliers publics mutualisés",
+          "description": "Équiper des ateliers de répétition et de postproduction à partir des réservations prévisionnelles de plusieurs équipes indépendantes. Autoriser la DRAC à prioriser une sauvegarde patrimoniale durable urgente dans le plafond des travaux publics.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Registre des financements par œuvre et contrôle des bénéficiaires",
+          "description": "Confier au CNC et aux DRAC un suivi des financements par œuvre, bénéficiaire économique et poste de coût, incluant les sociétés liées, les préachats et les conflits d'intérêts. Préserver la décision éditoriale des diffuseurs publics dans leurs crédits votés.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Circulation européenne et traduction des œuvres",
+          "description": "Négocier des fenêtres réciproques de diffusion et des partages de frais de traduction précisant les droits territoriaux, les durées de disponibilité et les usages agrégés. Comptabiliser les concours européens après attribution et contrôle du cumul.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Financement de la BBC par une redevance audiovisuelle dédiée",
+          "resultat_observe": "Échec partiel de la stabilisation financière. Les recettes réelles ont reculé de 26 % entre 2016–2017 et 2025–2026 sous l'effet combiné des décisions tarifaires, des exonérations, de l'évolution des usages et du recouvrement. Le taux de non-paiement estimé atteint 12,52 % en 2024–2025.",
+          "condition_transposition_france": "Publier les hypothèses relatives aux assiettes sectorielles et organiser leur réexamen pluriannuel. Adapter les nouvelles vagues de financement aux recettes réellement sécurisées et préserver l'autonomie éditoriale.",
+          "source": "National Audit Office, BBC savings and reinvestment, 2026",
+          "url": "https://www.nao.org.uk/reports/bbc-savings-and-reinvestment/"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Nouvelle politique régionale associant investissements collectifs, accompagnement et prêts",
+          "resultat_observe": "Entre 2016 et 2023, 540 millions de francs de moyens fédéraux sont associés à 2,9 milliards de francs d'investissements. Ce rapport de mobilisation financière englobe des prêts et des investissements potentiellement préexistants. Le ciblage des territoires périphériques reste difficile.",
+          "condition_transposition_france": "Pour les ateliers collectifs, vérifier les réservations indépendantes, le propriétaire, les besoins techniques et les coûts de maintenance. Utiliser cet enseignement organisationnel sans extrapoler un multiplicateur au secteur culturel.",
+          "source": "SECO, bilan du financement de la Nouvelle politique régionale, période 2016–2023",
+          "url": "https://www.seco.admin.ch/de/nrp-projektfoerderung"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Financement pluriannuel d'actifs patrimoniaux par le National Lottery Heritage Fund",
+          "resultat_observe": "Après trois décennies de soutien patrimonial, environ quatre projets aidés sur cinq comportent une dimension de protection du patrimoine menacé dans le bilan 2024–2025. Des coûts récurrents subsistent après restauration et les engagements doivent être suivis dans la durée.",
+          "condition_transposition_france": "Programmer les investissements productifs et patrimoniaux selon les besoins techniques réels, la disponibilité partagée des équipements et la couverture de leur entretien. Le benchmark établit une capacité institutionnelle de programmation, avec une portée causale limitée pour l'emploi créatif.",
+          "source": "National Lottery Heritage Fund, Heritage 2033, bilan 2024–2025",
+          "url": "https://www.heritagefund.org.uk/about/insight/evaluation/heritage-2033-our-impact-year-one-2024-2025"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants prioritaires : artistes, techniciens, producteurs nouvellement sélectionnés et exploitants bénéficiant d'œuvres originales effectivement diffusées.",
+        "Perdants potentiels : abonnés, spectateurs, plateformes et exploitants de salles supportant l'incidence du point de prélèvement additionnel selon leur pouvoir de marché.",
+        "Les producteurs habitués aux concours peuvent perdre en part relative lorsque l'accès aux financements et aux ateliers s'élargit.",
+        "Les aides peuvent financer des œuvres rencontrant un public limité. La variante assume ce risque lorsque la production, la rémunération et la diffusion satisfont les objectifs contractuels.",
+        "L'obligation de diffusion peut renforcer le pouvoir de quelques distributeurs. La sélection artistique préalable et le contrôle des liens économiques cherchent à réduire cette concentration."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.027,
+        "depenses_central": 0.0332,
+        "depenses_max": 0.0394,
+        "recettes_min": 0.027,
+        "recettes_central": 0.0332,
+        "recettes_max": 0.0394,
+        "solde_net_central": 0,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en écart au tendanciel des administrations publiques consolidées selon le SEC 2010. Fonctionnement : 4/6/8 unités de service × 0,5 M€, soit 0,002/0,003/0,004. Investissement : 2 lots × 2 M€ dans chaque scénario, soit 0,004. Transferts audiovisuels : 99/121/143 projets × 0,2 M€, soit 0,0198/0,0242/0,0286. Autres transferts : 6/10/14 projets × 0,2 M€, soit 0,0012/0,0020/0,0028. Recettes de billetterie : 100/125/150 millions d'entrées taxables × 7,20 € HT × 1 %, soit 0,0072/0,0090/0,0108. Recettes vidéo : 18/22/26 millions d'équivalents annuels éligibles × 110 € HT × 1 %, soit 0,0198/0,0242/0,0286, intégralement réservés aux transferts audiovisuels admissibles. L'assiette nécessite une microsimulation fiscale et une qualification européenne. Aucune recette historique du CNC, suppression hypothétique de concours, économie d'assurance chômage ou recette européenne non attribuée n'est inscrite. Préparation 2027 de 0,001 Md€ sans recette nouvelle, puis montée en charge à 20/40/60/80/100 % entre 2028 et 2032. Solde central cumulé 2027–2032 de −0,001 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La production et la circulation d'œuvres supplémentaires peuvent soutenir la valeur ajoutée culturelle, avec des effets nets dépendant de l'additionnalité des aides et de l'incidence des prélèvements."
+        },
+        "inflation": {
+          "tendance": "positif",
+          "explication": "L'augmentation des prélèvements sur les billets et les abonnements peut entraîner une hausse ponctuelle de leurs prix. L'impact sur l'indice général des prix devrait rester très limité."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "La rémunération de la préparation et l'utilisation d'ateliers partagés peuvent augmenter les journées payées. Les déplacements d'activité entre projets et les droits sociaux supplémentaires doivent être mesurés."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les équipements mutualisés peuvent améliorer l'utilisation des actifs, mais la production supplémentaire occasionne des consommations d'énergie, des déplacements et des besoins de stockage numérique."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Les nouveaux créateurs et les professionnels précaires peuvent gagner en revenus. La répercussion des prélèvements sur les consommateurs et la concentration éventuelle des aides rendent l'incidence distributive globale incertaine."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les deux contributions supplémentaires requièrent une intervention législative définissant les ventes finales taxables, la territorialité des recettes, les offres groupées et les exclusions applicables.",
+          "L'article 13 de la directive sur les services de médias audiovisuels encadre les contributions des fournisseurs transfrontaliers et impose notamment proportionnalité, non-discrimination et protections liées au faible chiffre d'affaires ou à la faible audience.",
+          "La composante transfrontalière vidéo doit financer les œuvres audiovisuelles européennes éligibles et respecter les conditions applicables au lien entre prélèvement et soutien public.",
+          "Chaque nouvelle aide économique nécessite la vérification des articles 107 et 108 TFUE, du régime d'exemption applicable en 2027, des coûts admissibles, des intensités et des cumuls. À défaut, notification et standstill.",
+          "Les obligations relatives à la continuité d'emploi doivent respecter le droit du travail, les conventions collectives et les droits constitués au titre de l'assurance chômage.",
+          "Les financeurs publics doivent préserver l'indépendance éditoriale, la prévention des conflits d'intérêts et les droits territoriaux de diffusion."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Mobiliser la DSN et les données interrégimes pour mesurer les journées rémunérées par personne, les contrats récurrents et les conséquences sur les droits sociaux.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Reconstituer les ventes finales effectivement taxables hors taxes, décomposer les offres vidéo groupées et distinguer le nouveau point de taxe des recettes déjà prévues dans le tendanciel.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Sécuriser la contribution audiovisuelle transfrontalière et son affectation, les nouveaux régimes d'aides d'État et les accords de circulation des œuvres.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "tension",
+          "description": "Les fournisseurs numériques doivent distinguer chiffre d'affaires territorial, offres groupées et exposition effective des œuvres, dans le cadre des obligations de confidentialité et de protection des données."
+        },
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "synergie",
+          "description": "Les ateliers publics peuvent accueillir des activités de formation à capacité disponible, avec une comptabilisation distincte des heures de production déjà financées."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'enveloppe initiale de 0,105 Md€ reposait sur une assiette vidéo surestimée et des économies insuffisamment établies. La base centrale révisée est de 2,42 Md€ HT de vidéo éligible et le programme est ramené à 0,0332 Md€.",
+        "Aucune économie d'assurance chômage, suppression supposée de concours existants ou recette sectorielle déjà incluse dans le tendanciel n'est attribuée au programme.",
+        "Une baisse de 10 % de l'assiette vidéo centrale réduit les recettes annuelles de 0,00242 Md€. Le plafond de la prochaine vague de projets est ajusté en conséquence, après déduction des engagements déjà constitués.",
+        "Si la composante vidéo transfrontalière reste juridiquement bloquée, une première enveloppe autonome de 0,009 Md€ peut être ouverte sur la contribution billetterie, sous réserve de sa propre légalité et de son vote.",
+        "La condition de diffusion pourrait avantager les producteurs déjà intégrés aux réseaux commerciaux. La présélection artistique, les déclarations de sociétés liées et le suivi de la concentration économique réduisent ce risque."
+      ]
+    },
+    {
+      "id": "priorite-usages-residents",
+      "nom": "Protéger le logement permanent et les usages quotidiens",
+      "axe_strategique": "Régulation territoriale des externalités touristiques et priorité à l'habitabilité permanente",
+      "vision_directrice": "Les autorités locales compétentes peuvent privilégier le logement à l'année et l'accès quotidien aux sites lorsque la fréquentation touristique provoque une saturation documentée. La régulation cible les logements entiers durablement commercialisés et les périodes où les capacités physiques sont réellement contraintes. Une contribution saisonnière finance les charges touristiques autorisées, tandis que le contrôle résidentiel relève d'un budget général distinct. La variante accepte une diminution éventuelle du chiffre d'affaires touristique et de la valeur de certains biens pour améliorer les conditions de résidence et de travail permanentes.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contribution saisonnière de destination",
+          "description": "Créer par la loi une contribution facultative plafonnée à 2 € par nuitée-personne éligible en période de pointe. Définir les exemptions, le traitement des forfaits, les catégories d'hébergement, le cumul avec les taxes additionnelles et les dépenses de destination admissibles.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Zonage proportionné des meublés et des sites saturés",
+          "description": "Motiver les autorisations de changement d'usage par une pénurie résidentielle locale documentée et cibler prioritairement les logements entiers durablement commercialisés. Réguler les sites saturés par des créneaux gratuits réservables également au guichet, avec recours et réexamen après deux saisons.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Investissements ciblés sur les points de saturation",
+          "description": "Financer les travaux publics améliorant la capacité sanitaire, les cheminements et la conservation des édifices relevant légalement de la destination. Orienter les diagnostics patrimoniaux sans lien touristique vers l'enveloppe générale appropriée.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Instruction mutualisée et séparation comptable des missions",
+          "description": "Mutualiser entre collectivités compétentes les services d'instruction, les comptages et les procédures contradictoires. Tenir des comptes analytiques distincts pour les dépenses de destination et le contrôle résidentiel. Soutenir les programmations associatives compatibles avec l'affectation légale des recettes.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Coopération transfrontalière sur les reports touristiques",
+          "description": "Échanger des calendriers de groupes et des observations mensuelles agrégées entre destinations frontalières volontaires, notamment sur les excursions à la journée et les reports géographiques. Maintenir les décisions immobilières sous la responsabilité de chaque autorité compétente.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Allemagne",
+          "politique": "Restrictions berlinoises des meublés touristiques en 2016 et 2018",
+          "resultat_observe": "Les effets sur l'offre locative résidentielle sont principalement associés aux restrictions touchant les exploitations commerciales. Une annonce commerciale supplémentaire correspond à la disparition estimée de 0,23 à 0,37 logement locatif. Les restrictions concernant surtout les locations occasionnelles ont produit des effets plus faibles.",
+          "condition_transposition_france": "Documenter la tension résidentielle et l'usage antérieur des biens, cibler les exploitations commerciales et suivre les baux, les ventes, la vacance et les reports géographiques. Les coefficients berlinois ne constituent pas une estimation nationale française.",
+          "source": "Duso, Michelsen, Schaefer et Tran, 2024",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0166046224000310"
+        },
+        {
+          "pays": "Portugal",
+          "politique": "Gel de nouveaux enregistrements de locations touristiques à Lisbonne en 2018",
+          "resultat_observe": "L'étude quasi expérimentale estime une baisse moyenne d'environ 9 % des prix de transaction dans le périmètre concerné. Cette baisse peut refléter la perte d'une option de commercialisation touristique, avant une éventuelle reconversion résidentielle.",
+          "condition_transposition_france": "Identifier les zones réellement tendues, respecter la proportionnalité des restrictions et distinguer l'évolution de la valeur des biens de leur retour effectif à la location annuelle.",
+          "source": "Gonçalves, Peralta et Pereira dos Santos, étude IZA, 2022",
+          "url": "https://docs.iza.org/dp15706.pdf"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Taxe de tourisme durable des Baléares",
+          "resultat_observe": "La programmation 2024–2025 couvre 79 projets pour près de 377 M€, dont environ 247 M€ pour l'environnement et le cycle de l'eau. Le dispositif rend visibles les dépenses collectives de destination. Les crédits programmés ne permettent pas d'établir à eux seuls les travaux livrés ou une diminution causale de la saturation.",
+          "condition_transposition_france": "Relier chaque prélèvement à des dépenses légalement admissibles, identifier le maître d'ouvrage et publier les crédits, l'exécution et les effets physiques. Prévoir des conventions intercommunales pour les destinations où le lieu d'hébergement diffère du lieu de visite.",
+          "source": "Gouvernement des Baléares, programmation du fonds de tourisme durable 2024–2025, 2024",
+          "url": "https://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/dos-de-cada-tres-euros-del-impuesto-del-turismo-sostenible-se-destinaran-a-proyectos-medioambientales-y-del-ciclo-del-agua"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Exécution des investissements financés par la taxe de tourisme durable aux Baléares",
+          "resultat_observe": "Le dossier rapporte environ 334 M€ de crédits disponibles pour 30 M€ comptabilisés en 2024 sur le chapitre des transferts en capital. Ce contre-exemple illustre un risque de décalage entre programmation et exécution. La pièce détaillée n'a pas été récupérée à nouveau lors de l'audit et le périmètre inclut des reports pluriannuels.",
+          "condition_transposition_france": "Conditionner les nouvelles tranches à des études achevées, des devis crédibles, une maîtrise d'ouvrage compétente et des délais de livraison suivis. La portée du ratio de liquidation doit rester limitée au périmètre documenté.",
+          "source": "Agence touristique des Baléares, liquidation 2024, référence documentaire assortie d'une réserve de vérification dans le dossier",
+          "url": "https://www.caib.es/sites/intervencioadjuntadauditories/f/515808"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants potentiels : locataires permanents, salariés saisonniers ayant besoin d'un logement local, habitants des quartiers saturés et usagers quotidiens des sites.",
+        "Perdants potentiels : propriétaires exploitant commercialement des logements entiers, investisseurs valorisant l'option touristique et hébergeurs exposés à la concurrence des destinations voisines.",
+        "Les visiteurs sensibles aux prix peuvent payer davantage ou déplacer leur séjour. Les professionnels peuvent absorber une partie du prélèvement selon la concurrence locale.",
+        "Les commerces dépendant d'un volume élevé de visiteurs peuvent subir une contraction d'activité. La variante accepte ce risque lorsque l'habitabilité s'améliore effectivement.",
+        "Les collectivités peu dotées en personnel peuvent rencontrer davantage de difficultés d'instruction, de contrôle contradictoire et de suivi des reports."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.04,
+        "depenses_central": 0.06,
+        "depenses_max": 0.08,
+        "recettes_min": 0.036,
+        "recettes_central": 0.054,
+        "recettes_max": 0.072,
+        "solde_net_central": -0.006,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en écart au tendanciel des administrations publiques consolidées selon le SEC 2010. Pour 40/60/80 bassins : fonctionnement de destination de 0,4 M€ par bassin, investissement public de 0,4 M€, transferts de destination de 0,1 M€ et fonctionnement sur budget général de 0,1 M€. Décomposition centrale : 0,030 Md€ de fonctionnement, dont 0,006 de missions générales, 0,024 d'investissement et 0,006 de transferts. Assiette indicative de 600 000 nuitées-personnes déclarées en pointe × 80 % d'éligibilité × 93,75 % de maintien et recouvrabilité, soit 450 000 unités par bassin. Recettes : 40/60/80 bassins × 450 000 nuitées × 2 € = 0,036/0,054/0,072 Md€. Le solde central de −0,006 Md€ correspond au crédit général nécessaire au contrôle résidentiel, à l'évaluation autonome et aux diagnostics urgents. Assiette et plafonds soumis à une loi préalable et à une microsimulation des déclarations locales. Aucune recette d'amendes, taxe existante réaffectée ou retombée induite. Préparation 2027 de 0,001 Md€ sans recette nouvelle, puis montée en charge à 20/40/60/80/100 % entre 2028 et 2032. Solde central cumulé 2027–2032 de −0,019 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La modération des flux peut réduire les recettes touristiques, tandis que la disponibilité résidentielle et la baisse de congestion peuvent soutenir l'activité permanente. Le résultat varie selon la destination."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Le prélèvement peut augmenter les prix des séjours et la restriction de l'offre touristique peut renchérir certains hébergements. Un retour significatif de logements à l'année pourrait modérer les loyers locaux."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "L'emploi touristique de pointe peut diminuer. Une meilleure disponibilité résidentielle peut faciliter le recrutement des employeurs permanents et des activités dont les salariés connaissent actuellement des difficultés de logement."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Une baisse de fréquentation et de congestion peut réduire les émissions locales, avec un résultat global dépendant des déplacements vers d'autres sites, des distances parcourues et des modes de transport."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "Réduction attendue des inégalités d'accès au logement permanent et aux usages quotidiens des sites si le ciblage permet une reconversion effective du parc. La répartition des pertes de revenus touristiques reste incertaine."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Une loi préalable doit habiliter les collectivités à instaurer la contribution saisonnière, fixer ses catégories et exemptions et définir précisément les dépenses admissibles.",
+          "L'affectation de la taxe de séjour existante est régie par l'article L. 2333-27 du CGCT. Les missions générales de police du logement doivent relever du crédit général distinct.",
+          "Les restrictions des changements d'usage et des résidences principales doivent respecter la loi du 19 novembre 2024, le Code du tourisme, la nécessité et la proportionnalité appréciées localement, notamment au regard de l'arrêt Cali Apartments.",
+          "L'enregistrement national et les autorisations de changement d'usage constituent des procédures distinctes. Les titres existants et les recours doivent être traités contradictoirement.",
+          "Le règlement (UE) 2024/1028 impose dans son champ une limite de conservation de dix-huit mois pour les données d'activité. Le suivi ultérieur exige des agrégats véritablement anonymes ou des sources disposant d'une base légale propre.",
+          "Les aides économiques de destination exigent un contrôle préalable au regard des articles 107 et 108 TFUE et des régimes applicables à partir de 2027."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Disposer de données légalement accessibles sur l'usage antérieur des biens, les logements vacants, les ventes, les baux annuels et la tension résidentielle réelle dans chaque zone.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Voter l'habilitation fiscale et reconstituer les nuitées-personnes de pointe imposables par catégorie, régime, exemption et niveau de recouvrabilité.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Identifier les autorités compétentes pour les délibérations fiscales, le changement d'usage, la gestion des sites et la maîtrise d'ouvrage, avec mutualisation conventionnelle de l'instruction.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "tension",
+          "description": "La régulation des sites et des séjours peut déplacer les excursions vers les communes voisines ou d'autres horaires. Des comptages origine-destination sont nécessaires pour mesurer la congestion nette."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Les gîtes agricoles et les producteurs dépendant des fréquentations de pointe peuvent subir des effets de report ou de baisse de clientèle. Les catégories d'exploitation doivent être examinées précisément."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "La diminution des pointes touristiques et les investissements sur les points de saturation peuvent améliorer la gestion de l'eau et des ressources naturelles, sous réserve de mesurer les reports géographiques et temporels."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "L'assiette initiale de 750 000 nuitées taxables par bassin est remplacée par une reconstruction à 450 000 unités après prise en compte indicative des exclusions, des comportements et du recouvrement. L'enveloppe centrale totale est ramenée de 0,090 à 0,060 Md€.",
+        "Les recettes touristiques ne sont pas assimilées à une ressource générale de police résidentielle. Le contrôle, l'évaluation autonome et certains diagnostics urgents disposent d'une enveloppe générale distincte de 0,006 Md€ au centre.",
+        "Le retrait d'annonces peut conduire à des ventes, à de la vacance ou à un usage secondaire. Le maintien du zonage dépend du retour résidentiel observé, avec suivi des communes voisines et réexamen après deux saisons.",
+        "Les données individuelles ne peuvent être conservées au-delà de leur durée légale par simple pseudonymisation. Le suivi à deux ans repose sur des agrégats véritablement anonymes et des sources distinctes légalement accessibles.",
+        "Le contre-exemple baléare souligne le risque d'accumuler des recettes sans capacité immédiate de travaux. Les engagements nouveaux sont liés à des devis, des responsables identifiés et des dates crédibles de livraison."
+      ]
+    },
+    {
+      "id": "destinations-emploi-annuel",
+      "nom": "Construire des débouchés qui prolongent le travail à l'année",
+      "axe_strategique": "Contractualisation économique des bassins de destination et priorité à la rémunération annuelle du travail",
+      "vision_directrice": "Les collectivités soutiennent la coordination commerciale et les investissements partagés permettant à des entreprises, des producteurs agricoles et des acteurs culturels de prolonger leur activité au-delà des périodes de pointe. Les projets sont sélectionnés selon leurs débouchés, leurs effets sur les rémunérations annuelles des habitants et leur viabilité hydrique et énergétique. Les aides de lancement s'éteignent progressivement et les prêts professionnels relèvent d'établissements habilités supportant le risque. Une enveloppe de solidarité finance des interventions limitées dans les bassins dont la fréquentation est insuffisante, notamment pour la sauvegarde patrimoniale urgente.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Contribution de destination et enveloppe de solidarité",
+          "description": "Instituer par la loi une contribution facultative plafonnée à 1 € par nuitée-personne éligible pendant la saison établie, en définissant les dépenses de diversification admissibles et les exemptions. Financer séparément une enveloppe générale destinée aux bassins insuffisamment fréquentés.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Conditionnalité économique et environnementale des aides",
+          "description": "Exiger des engagements commerciaux signés, un calendrier de travail et un bilan annuel eau-énergie compatible avec les ressources disponibles. Prévoir l'extinction des aides et leur récupération contractuelle en cas d'inexécution ou de fausse déclaration.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Réemploi des actifs publics et accès indépendant au crédit",
+          "description": "Réutiliser les halles, ateliers et bâtiments publics en fonction de débouchés identifiés, avec une priorité de solidarité aux sauvegardes patrimoniales urgentes. Permettre séparément aux actifs marchands privés d'obtenir un crédit aux conditions de marché auprès d'un établissement habilité hors APU portant intégralement le risque.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Contrats de bassin et aides dégressives",
+          "description": "Formaliser une convention entre région et intercommunalités avec un responsable unique, des achats prévisionnels, un calendrier d'ouverture et un payeur identifié pour l'entretien. Plafonner les aides de lancement pour l'ensemble des cohortes actives et les éteindre après leur seconde annuité.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Itinéraires culturels et gastronomiques transfrontaliers",
+          "description": "Conclure des accords de coopération sur les calendriers et les itinéraires commerciaux, en répartissant les frais selon les engagements signés et en ouvrant l'accès aux petits opérateurs. Permettre aux projets français viables de démarrer avant la conclusion d'accords internationaux.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Autriche",
+          "politique": "Diversification annuelle des destinations alpines dans le cadre du Plan T",
+          "resultat_observe": "Les nuitées nationales sont passées d'environ 152 millions en 2019 à 154 millions en 2024 puis 157,3 millions en 2025. Les dépenses quotidiennes hors transport atteignent 238 € en hiver 2024–2025 et 193 € en été 2025. Ces séries nationales ne permettent pas d'isoler l'effet du Plan T. Environ trois quarts des visiteurs arrivent en voiture et une seconde saison peut accroître la consommation annuelle de ressources.",
+          "condition_transposition_france": "Exiger un calendrier commercial signé par plusieurs opérateurs, des solutions de transport hors saison, un bilan hydrique et énergétique annuel et une mesure des revenus du travail. Écarter les projets dépendant d'une ressource durablement indisponible.",
+          "source": "Ministère autrichien du tourisme, données nationales 2025–2026",
+          "url": "https://www.bmwet.gv.at/en/Topics/tourism/tourism-statistics/national-data.html"
+        },
+        {
+          "pays": "Suisse",
+          "politique": "Nouvelle politique régionale engagée en 2008, associant Confédération et cantons",
+          "resultat_observe": "Entre 2016 et 2023, 540 millions de francs fédéraux ont été associés à 2,9 milliards de francs d'investissements. Le rapport d'environ 5,4 mesure la mobilisation financière autour des projets, avec une additionnalité incertaine et la présence de prêts. Les régions très périphériques rencontrent davantage de difficultés à satisfaire les critères productifs.",
+          "condition_transposition_france": "Désigner un porteur juridiquement compétent, vérifier l'utilisation collective des équipements et identifier le payeur de leur entretien. Prévoir une enveloppe distincte pour les bassins disposant de perspectives commerciales insuffisantes.",
+          "source": "SECO, financement et bilan de la Nouvelle politique régionale 2016–2023",
+          "url": "https://www.seco.admin.ch/de/nrp-projektfoerderung"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Zones économiques aidées et exonérations territorialisées",
+          "resultat_observe": "La revue de 2025 relève moins d'un cinquième d'études relatives à l'emploi concluant à un effet positif dans les zones étudiées. Certaines politiques ont déplacé des établissements, capitalisé les avantages dans les loyers ou produit peu d'emplois supplémentaires.",
+          "condition_transposition_france": "Éviter les exonérations générales reconduites automatiquement. Mesurer les rémunérations des résidents, les transferts d'activité entre bassins et la survie des projets après extinction des aides.",
+          "source": "What Works Centre, revue des initiatives économiques territorialisées, 2025",
+          "url": "https://whatworksgrowth.org/resource-library/area-based-initiatives/"
+        },
+        {
+          "pays": "France",
+          "politique": "Premières zones franches urbaines et aides territoriales aux implantations",
+          "resultat_observe": "L'évaluation distingue les nouvelles implantations, les déplacements d'établissements et les effets sur les emplois des résidents. L'attractivité d'une adresse ne suffit pas à démontrer une création nette d'activité dans le bassin.",
+          "condition_transposition_france": "Limiter les aides de lancement dans le temps et mesurer les rémunérations annuelles nettes des déplacements d'activité, en intégrant les communes limitrophes.",
+          "source": "Insee, évaluation des zones franches urbaines, 2012",
+          "url": "https://www.insee.fr/fr/statistiques/1380934"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants prioritaires : salariés passant d'une seule saison à une durée annuelle d'emploi supérieure, artistes accueillis en résidence, producteurs agricoles disposant de débouchés hors saison et entreprises utilisant des actifs collectifs.",
+        "Les visiteurs et les hébergeurs supportent économiquement la nouvelle contribution selon son incidence. Les exploitants ouverts uniquement en haute saison peuvent financer des équipements profitant à de nouveaux concurrents.",
+        "Les territoires sans demande solvable et les destinations confrontées à des contraintes hydriques incompatibles avec une activité prolongée restent désavantagés par les critères productifs.",
+        "Le budget général finance une solidarité récurrente explicitement chiffrée, même pour certains bassins incapables de lever une contribution touristique suffisante.",
+        "L'aide peut déplacer des ventes d'une période à une autre ou d'une vallée vers sa voisine. Le programme assume la fermeture des dispositifs dont le gain salarial annuel net demeure insuffisant."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.035,
+        "depenses_central": 0.055,
+        "depenses_max": 0.075,
+        "recettes_min": 0.03,
+        "recettes_central": 0.045,
+        "recettes_max": 0.06,
+        "solde_net_central": -0.01,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en écart au tendanciel des administrations publiques consolidées selon le SEC 2010. Pour 40/60/80 bassins contributeurs : 0,25 M€ par bassin en fonctionnement, 0,25 M€ en investissement exécuté et 0,25 M€ en transferts de lancement pour toutes les cohortes actives. Ajouter 10/20/30 bassins de solidarité à 0,25 M€ de fonctionnement et 0,25 M€ d'investissement chacun. Décomposition centrale : 0,020 Md€ de fonctionnement, 0,020 d'investissement et 0,015 de transferts. Recettes : 40/60/80 bassins × 1 million de nuitées déclarées × 80 % d'éligibilité × 93,75 % de maintien et recouvrabilité × 1 €, soit 0,030/0,045/0,060 Md€. Le déficit central de 0,010 Md€ finance les 20 bassins de solidarité. Le crédit professionnel annuel illustratif de 0,020/0,030/0,040 Md€, avec encours respectif de 0,060/0,090/0,120 Md€ à fin 2032, relève intégralement d'un prêteur hors APU sur ses propres ressources et à ses risques, sans garantie ni avance publique. Principal, encours et remboursements sont exclus du budget public. Le scénario exige une microsimulation des nuitées, des comptes des exploitants et des rémunérations, ainsi que la vérification du classement du prêteur. Préparation 2027 de 0,001 Md€ sans recette nouvelle, puis montée en charge publique à 20/40/60/80/100 % entre 2028 et 2032. Solde central cumulé 2027–2032 de −0,031 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "positif",
+          "explication": "Une activité supplémentaire hors saison, des investissements partagés et une meilleure utilisation des actifs peuvent augmenter la valeur ajoutée des bassins. L'ampleur nette dépend des débouchés et des déplacements d'activité."
+        },
+        "inflation": {
+          "tendance": "positif",
+          "explication": "La contribution peut renchérir ponctuellement les nuitées de la saison établie. La pression sur certains loyers, services ou intrants locaux peut également augmenter, avec un effet macroéconomique national limité."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le principal effet recherché est l'augmentation des semaines travaillées et des rémunérations annuelles des résidents, avec maintien des activités après extinction des aides."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La réutilisation des infrastructures peut limiter certains investissements neufs, tandis que l'allongement des saisons peut augmenter les déplacements et les consommations cumulées de ressources."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Les salariés saisonniers peuvent bénéficier de revenus plus stables. La sélection commerciale peut également favoriser les bassins déjà attractifs, malgré l'enveloppe de solidarité territoriale."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Une loi préalable doit définir la contribution de destination, ses exonérations, son articulation avec les taxes de séjour existantes et les dépenses de diversification autorisées.",
+          "Les aides économiques doivent respecter la répartition des compétences issue notamment de l'article L. 1511-2 du CGCT. La coordination statistique à l'échelle du bassin requiert une autorité juridique identifiée.",
+          "L'établissement de crédit doit être habilité, classé hors APU et supporter effectivement le risque, sans garantie publique, avance publique ou obligation de reprise des impayés.",
+          "Les conditions financières des crédits doivent être comparables à celles du marché pour des risques, des maturités et des sûretés similaires.",
+          "Les aides publiques économiques nécessitent la vérification préalable des articles 107 et 108 TFUE, des exemptions applicables en 2027 et des règles de cumul. À défaut de couverture démontrée, notification et standstill.",
+          "Les travaux patrimoniaux et les engagements pluriannuels doivent respecter les compétences des propriétaires, les règles de commande publique et les autorisations budgétaires correspondantes."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Garantir des dessertes hors saison adaptées aux calendriers commerciaux, avec un coût marginal documenté et des comptages origine-destination.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "13-agriculture-alimentation",
+          "condition_requise": "Obtenir des engagements crédibles d'approvisionnement, des débouchés pour les productions locales et une vérification des disponibilités hydriques des exploitations.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Établir des bilans annuels eau-énergie et des scénarios climatiques compatibles avec toute la durée d'exploitation des projets et des actifs.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Sécuriser l'habilitation fiscale, l'assiette des nuitées recouvrables, le financement de la solidarité et le classement institutionnel du prêteur hors APU.",
+          "criticite": "bloquante"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "synergie",
+          "description": "L'allongement des périodes de travail peut stabiliser les carrières saisonnières et accroître les rémunérations annuelles. Les effets sur les cotisations et les droits sociaux doivent être évalués séparément."
+        },
+        {
+          "theme_affecte": "05-logement-urbanisme",
+          "nature": "tension",
+          "description": "Une activité touristique prolongée peut accroître la durée d'occupation des logements saisonniers et les besoins résidentiels des salariés, nécessitant une coordination avec la politique du logement."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "synergie",
+          "description": "Les itinéraires culturels et gastronomiques transfrontaliers peuvent développer des débouchés communs et mutualiser des dépenses de promotion ou de coordination dans un cadre juridiquement sécurisé."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La base centrale est ramenée de 75 à 45 millions de nuitées taxables annuelles. Les dépenses des bassins contributeurs sont ajustées à 0,045 Md€, auxquels s'ajoutent 0,010 Md€ explicitement financés sur budget général pour la solidarité.",
+        "La compétence économique locale ne confère pas une habilitation générale au crédit commercial. Le montage confie les prêts à un établissement habilité hors APU et portant intégralement le risque. Le volet crédit cesse en l'absence d'un prêteur acceptant ces conditions.",
+        "Le principal des prêts professionnels, leurs remboursements et leur encours n'entrent pas dans le solde public. Le scénario central de 0,090 Md€ d'encours en 2032 constitue une exposition du prêteur privé à suivre séparément.",
+        "Le plafonnement des aides dégressives couvre simultanément toutes les cohortes actives. L'exemple central par bassin combine 150 000 € pour une nouvelle cohorte et 100 000 € pour la précédente, soit 250 000 € annuels sans accumulation indéfinie.",
+        "Une deuxième saison peut déplacer les ventes et aggraver la pression annuelle sur l'eau. L'admission de nouveaux projets est suspendue lorsque les gains salariaux nets ou la compatibilité hydrique font défaut.",
+        "Deux ans après le dernier transfert, l'évaluation mesure les rémunérations annuelles des résidents, les semaines travaillées, les achats locaux, la survie des activités et les jours de restriction hydrique, en recherchant les déplacements entre périodes et bassins."
+      ]
+    }
+  ]
+}
