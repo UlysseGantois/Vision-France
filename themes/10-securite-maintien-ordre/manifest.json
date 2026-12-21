@@ -1,0 +1,917 @@
+{
+  "theme_id": "10-securite-maintien-ordre",
+  "titre": "Sécurité et maintien de l'ordre",
+  "date_generation": "2026-12-21",
+  "diagnostic_france": {
+    "constat_synthetique": "La sécurité française repose sur deux forces nationales dont les dépenses sont principalement constituées de charges de personnel, complétées par des services municipaux inégalement répartis et des prestataires privés aux compétences limitées. Les principaux verrous structurels sont la conversion des effectifs budgétaires en heures de service utiles, l'inadaptation partielle des ressorts territoriaux, les disparités de ressources communales, la capacité à conduire les investigations complexes jusqu'à leur issue judiciaire et l'accessibilité des recours. Les évolutions de la délinquance divergent fortement selon les catégories d'infractions et les territoires. Les statistiques enregistrées doivent être rapprochées des enquêtes de victimation. Les effets favorables de certaines interventions policières ciblées sont documentés, tandis que leur reproductibilité à grande échelle, leur rendement budgétaire et leurs conséquences durables sur la confiance restent incertains. L'arbitrage politique porte sur quatre usages concurrents des moyens supplémentaires entre présence nationale, prévention locale, investigation patrimoniale et contrôle indépendant.",
+    "chiffres_cles": [
+      {
+        "indicateur": "Personnels de la police nationale et de la gendarmerie nationale",
+        "valeur": "252 300, dont 151 400 policiers et 100 900 gendarmes",
+        "annee": "2024",
+        "source": "Cour des comptes, rapport public annuel 2026, adaptation de l'organisation de la sécurité du quotidien",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-II-5-Adapter-l-organisation-de-la-securite_0.pdf"
+      },
+      {
+        "indicateur": "Dépenses des deux forces nationales",
+        "valeur": "24,4 Md€, dont environ 86 % de dépenses de personnel",
+        "annee": "2024",
+        "source": "Cour des comptes, rapport public annuel 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-II-5-Adapter-l-organisation-de-la-securite_0.pdf#page=5"
+      },
+      {
+        "indicateur": "Part de l'activité consacrée à la voie publique",
+        "valeur": "Police nationale : 32,4 % contre 29,7 % en 2023 ; gendarmerie : 44 % contre 41 %, selon les conventions de mesure propres à chaque force",
+        "annee": "2024",
+        "source": "Sénat, rapport sur l'exécution budgétaire 2024, publié en 2025",
+        "url": "https://www.senat.fr/rap/l24-743-229-1/l24-743-229-1_mono.html"
+      },
+      {
+        "indicateur": "Présence policière sur la voie publique à Marseille",
+        "valeur": "31,6 % du temps de sécurité publique, contre 30,3 % en 2020 ; patrouilles pédestres : 0,4 % du temps disponible",
+        "annee": "2023",
+        "source": "Cour des comptes, Les forces de police à Marseille, 2024, p. 95",
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-10/20241021-S2024-1107-Forces-de-police-a-Marseille.pdf#page=95"
+      },
+      {
+        "indicateur": "Dépenses de fonctionnement des polices municipales et intercommunales",
+        "valeur": "2,28 Md€, dont environ 90 % de dépenses de personnel",
+        "annee": "2024",
+        "source": "Observatoire des finances et de la gestion publique locales, 2025",
+        "url": "https://www.collectivites-locales.gouv.fr/actualites/cap-sur-les-enjeux-financiers-des-polices-municipales-nouveaux-eclairages-de-lofgl"
+      },
+      {
+        "indicateur": "Disparités d'équipement en police municipale parmi les communes métropolitaines de 3 500 à 5 000 habitants",
+        "valeur": "55 % des communes dont le potentiel financier est inférieur à 1 000 € par habitant, contre 91 % au-dessus de 2 000 € par habitant",
+        "annee": "2026 (publication)",
+        "source": "Cour des comptes, rapport public annuel 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-03/20260325-RPA-2026-II-5-Adapter-l-organisation-de-la-securite_0.pdf#page=14"
+      },
+      {
+        "indicateur": "Victimes d'homicide",
+        "valeur": "975, stable sur un an",
+        "annee": "2025",
+        "source": "SSMSI, Chiffres clés insécurité et délinquance, édition 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/chiffres-cles-insecurite-et-delinquance-edition-2026"
+      },
+      {
+        "indicateur": "Victimes de tentatives d'homicide",
+        "valeur": "4 477, +4 % sur un an et +8 % par an en moyenne depuis 2016",
+        "annee": "2025",
+        "source": "SSMSI, Chiffres clés insécurité et délinquance, édition 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/chiffres-cles-insecurite-et-delinquance-edition-2026"
+      },
+      {
+        "indicateur": "Victimes de violences physiques enregistrées",
+        "valeur": "472 400, +5 % sur un an",
+        "annee": "2025",
+        "source": "SSMSI, Chiffres clés insécurité et délinquance, édition 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/chiffres-cles-insecurite-et-delinquance-edition-2026"
+      },
+      {
+        "indicateur": "Victimes de violences sexuelles enregistrées",
+        "valeur": "132 100, +8 % sur un an",
+        "annee": "2025",
+        "source": "SSMSI, Insécurité et délinquance en 2025, bilan statistique et atlas départemental, 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental"
+      },
+      {
+        "indicateur": "Vols violents sans arme enregistrés",
+        "valeur": "49 200 infractions, +2 % sur un an, −7 % par an en moyenne depuis 2016",
+        "annee": "2025",
+        "source": "SSMSI, Chiffres clés insécurité et délinquance, édition 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/chiffres-cles-insecurite-et-delinquance-edition-2026"
+      },
+      {
+        "indicateur": "Vols de véhicules",
+        "valeur": "124 800 véhicules, −9 % sur un an",
+        "annee": "2025",
+        "source": "SSMSI, Chiffres clés insécurité et délinquance, édition 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/chiffres-cles-insecurite-et-delinquance-edition-2026"
+      },
+      {
+        "indicateur": "Satisfaction envers l'action nationale des forces de sécurité",
+        "valeur": "56 % de satisfaits, 30 % d'insatisfaits, 14 % sans opinion",
+        "annee": "2024",
+        "source": "Insee et SSMSI, Services publics, édition 2026",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-11/Services%20publics%20-%20Insee%20r%C3%A9f%C3%A9rences.pdf#page=189"
+      },
+      {
+        "indicateur": "Déclarations de soupçon reçues par Tracfin",
+        "valeur": "278 484, +32 % sur un an, dont 258 470 provenant du secteur financier",
+        "annee": "2025",
+        "source": "Tracfin, rapport d'activité et d'impact 2025, publié en 2026",
+        "url": "https://www.economie.gouv.fr/tracfin/tracfin-publie-son-rapport-dactivite-et-dimpact-2025"
+      },
+      {
+        "indicateur": "Saisies, confiscations et versements au budget général",
+        "valeur": "1,44 Md€ saisis, 212 M€ confisqués et 145 M€ versés au budget général, correspondant à des stades, cohortes et affectations distincts",
+        "annee": "2025",
+        "source": "Ministère de la Justice, bilan AGRASC 2025, publié le 29 janvier 2026",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-01/CP%20-%20GD%20dresse%20le%20bilan%202025%20de%20l%27AGRASC%20-%2029.01.2026.pdf"
+      },
+      {
+        "indicateur": "Enquêtes judiciaires confiées à l'IGPN",
+        "valeur": "914, contre 943 en 2023",
+        "annee": "2024",
+        "source": "IGPN, rapport annuel 2024, publié en 2025, p. 19",
+        "url": "https://www.police-nationale.interieur.gouv.fr/sites/policenationale/files/medias/documents/2025-10/Rapport%20annuel%20de%20l%27IGPN%20-%202024.pdf#page=19"
+      },
+      {
+        "indicateur": "Agressions verbales ou physiques signalées contre les gendarmes",
+        "valeur": "9 475, +55 % depuis 2015",
+        "annee": "2024",
+        "source": "IGGN, rapport annuel 2024, publié en 2025",
+        "url": "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2025/rapport-2024-de-l-inspection-generale-de-la-gendarmerie-nationale"
+      },
+      {
+        "indicateur": "Sentiment de confiance ou de sécurité en présence des forces, selon l'expérience des contrôles",
+        "valeur": "50 % des personnes interrogées, contre 17 % de celles déclarant une discrimination lors d'un contrôle",
+        "annee": "2025 (publication)",
+        "source": "Défenseur des droits, enquête police-population, 2025",
+        "url": "https://www.defenseurdesdroits.fr/la-confiance-police-population-les-enseignements-dune-enquete-en-population-generale-au-prisme-des"
+      },
+      {
+        "indicateur": "Crédits de paiement exécutés de la mission Sécurités",
+        "valeur": "25,8 Md€, sur un périmètre plus large que les seules forces nationales",
+        "annee": "2025",
+        "source": "Sénat, rapport sur l'exécution budgétaire 2025",
+        "url": "https://www.senat.fr/rap/l25-736-229-1/l25-736-229-10.html"
+      },
+      {
+        "indicateur": "Crédits proposés pour les deux forces nationales dans le PLF 2027",
+        "valeur": "25,46 Md€, soit +567 M€ sur 2026 ; 700 emplois supplémentaires annoncés dans la filière investigation policière, sous réserve d'adoption et d'exécution",
+        "annee": "2027 (projet)",
+        "source": "Sénat, avis budgétaire sur les programmes 176 et 152, 2026",
+        "url": "https://www.senat.fr/rap/a26-162-12/a26-162-12_mono.html"
+      }
+    ],
+    "idees_recues_debunkees": [
+      {
+        "idee_recue": "La délinquance augmente partout de la même façon.",
+        "realite_empirique": "En 2025, les tentatives d'homicide progressent de 4 %, les homicides consommés sont stables et les vols de véhicules reculent de 9 %. Les besoins opérationnels doivent être évalués par gravité, catégorie d'atteinte et territoire.",
+        "source": "SSMSI, bilan statistique de l'année 2025, 2026"
+      },
+      {
+        "idee_recue": "La hausse des violences enregistrées mesure directement la hausse des violences subies.",
+        "realite_empirique": "Les violences sexuelles enregistrées augmentent de 8 % en 2025. Les enquêtes de victimation portant sur les faits subis en 2024 indiquent une stabilisation de plusieurs atteintes après les hausses antérieures. Le recours à la plainte, l'accueil, les qualifications et les différences de période influencent les comparaisons.",
+        "source": "SSMSI, bilan statistique 2025 et enquête Vécu et ressenti en matière de sécurité, publiée en octobre 2026"
+      },
+      {
+        "idee_recue": "Recruter suffit à augmenter la présence visible.",
+        "realite_empirique": "À Marseille, la part du temps consacrée à la voie publique passe de 30,3 % en 2020 à 31,6 % en 2023. Le rendement des recrutements dépend des tâches attribuées, des habilitations, des cycles de service et du matériel disponible. Cette observation locale ne permet pas d'isoler l'effet causal des recrutements.",
+        "source": "Cour des comptes, Les forces de police à Marseille, 2024"
+      },
+      {
+        "idee_recue": "Une police municipale remplace un service national à due concurrence.",
+        "realite_empirique": "Les compétences légales diffèrent et la Cour des comptes ne relève pas de relation communale simple entre les évolutions d'effectifs municipaux et de délinquance sur 2016–2023. Les recrutements peuvent répondre à une dégradation antérieure de la situation.",
+        "source": "Cour des comptes, rapport public annuel 2026, adaptation de l'organisation de la sécurité du quotidien"
+      },
+      {
+        "idee_recue": "Une caméra supplémentaire évite une proportion connue de délits.",
+        "realite_empirique": "La recherche établit des effets préventifs moyens modestes et dépendants des configurations, notamment pour certaines atteintes aux véhicules. Les évaluations françaises de détection algorithmique montrent des résultats différents selon les événements recherchés. Les coûts de vérification humaine et l'utilité probatoire doivent être mesurés séparément.",
+        "source": "Piza et al., méta-analyse de 2019 ; comité français d'évaluation de l'expérimentation des caméras augmentées, 2025"
+      },
+      {
+        "idee_recue": "Moins de plaintes contre les agents signifie moins de violences.",
+        "realite_empirique": "La revue systématique de Lum et collaborateurs trouve une diminution relative moyenne d'environ 17 % des plaintes associée aux caméras individuelles, avec des résultats plus hétérogènes concernant l'usage de la force. L'accès au recours et les comportements des personnes filmées peuvent également évoluer.",
+        "source": "Lum et al., revue systématique Campbell, 2020"
+      },
+      {
+        "idee_recue": "Plus d'arrestations et de saisies implique moins de criminalité organisée et davantage de recettes publiques.",
+        "realite_empirique": "Les arrestations, saisies, confiscations définitives et versements budgétaires décrivent des opérations et des cohortes différentes. Les 145 M€ versés au budget général français en 2025 font partie des résultats patrimoniaux présentés. Leur addition aux saisies et aux confiscations créerait des doubles comptes.",
+        "source": "Gouvernement belge, bilan douanier 2024 publié en 2025 ; ministère de la Justice, bilan AGRASC 2025 publié en 2026"
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "presence-nationale-ciblee",
+      "nom": "Présence nationale ciblée",
+      "axe_strategique": "Allocation nationale des moyens en amont des incidents, concentration territoriale fondée sur l'exposition aux atteintes et l'accessibilité du service",
+      "vision_directrice": "Garantir une présence policière et gendarmique effective dans les secteurs les plus exposés, indépendamment de la richesse des collectivités. La progression recherchée porte sur les heures de service réellement assurées, la protection des victimes et la disponibilité opérationnelle. Le commandement territorial accepte une réduction de sa liberté de réaffectation des équipes, tandis que les habitants des zones prioritaires bénéficient de garanties contre les contrôles irréguliers et excessivement répétés. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Allocation territoriale fondée sur les besoins",
+          "description": "Mobiliser 400 ETP centraux pour rapprocher gravité des faits, victimation, fréquentation et temps d'accès aux secours. Publier les arbitrages sur données agrégées et documenter les conséquences pour les unités qui cèdent des heures.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Substitution civile des tâches transférables",
+          "description": "Recruter 2 000 civils additionnels en central pour la gestion, les rendez-vous et la logistique. Mesurer les heures réellement récupérées après déduction du tutorat et des reprises par les agents habilités. La conversion médiane envisagée de 50 % représente 1,5 million d'heures-agents annuelles.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Relève permanente des vacations protégées",
+          "description": "Créer 500 ETP de relève en central et définir les conditions de rappel, les obligations de repos et les motifs de réaffectation. Avec 1 400 heures opérationnelles par emploi, la capacité attendue atteint 700 000 heures-agents annuelles.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Renforcement du parc mobile",
+          "description": "Livrer 400 véhicules supplémentaires par an pendant cinq ans pour constituer un parc additionnel de 2 000 véhicules en central. Affecter les livraisons aux unités dont les immobilisations compromettent les vacations et financer explicitement l'exploitation puis le renouvellement.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Évaluation extérieure et protection de la qualité du service",
+          "description": "Financer 100 évaluations annuelles en central, avec des secteurs comparables, un suivi de la victimation, des délais d'urgence dans les zones voisines, de l'accueil et des expériences de contrôles répétés. Conditionner la poursuite des vagues aux résultats observés.",
+          "instrument": "organisation_etat"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Programme Grip de patrouilles concentrées sur les lieux fortement exposés aux violences",
+          "resultat_observe": "Pour l'exercice clos en mars 2022, la diminution initialement estimée à 7 % des violences et vols avec violence a été révisée à 5,2 %. L'exercice suivant présente une estimation centrale de +0,9 %, avec un intervalle de −1,6 % à +3,5 %. La perte d'effet statistiquement identifiable constitue un échec documenté du changement d'échelle, dont les causes précises demeurent incertaines.",
+          "condition_transposition_france": "Garantir les heures effectivement réalisées, comparer les territoires avant et après intervention, éviter les biais de sélection et mesurer les conséquences des redéploiements sur les délais voisins. Adapter les expérimentations aux configurations urbaines, intermédiaires et rurales.",
+          "source": "Home Office, évaluation pluriannuelle de Grip et des programmes de hot spot policing, 2025",
+          "url": "https://www.gov.uk/government/publications/hot-spot-policing-in-england-and-wales-year-ending-march-2023/hot-spot-policing-in-england-and-wales-year-ending-march-2023-evaluation-of-grip-and-bespoke-funded-hot-spot-policing"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Affectation de policiers et de personnels de soutien communautaire aux fonctions de proximité",
+          "resultat_observe": "17 175 ETP affectés aux fonctions de proximité en mars 2025, contre 16 961 en mars 2024. Le total de 2025 comprend 11 104 policiers et 6 071 personnels de soutien communautaire. Ces données établissent la faisabilité organisationnelle d'une spécialisation des tâches. Son effet causal sur la sécurité demeure indéterminé.",
+          "condition_transposition_france": "Définir les tâches civiles légalement transférables, les habilitations éventuelles et le temps de supervision. Vérifier les gains nets de disponibilité opérationnelle.",
+          "source": "Home Office, Police Workforce, England and Wales, 31 March 2025",
+          "url": "https://www.gov.uk/government/statistics/police-workforce-england-and-wales-31-march-2025/police-workforce-england-and-wales-31-march-2025"
+        },
+        {
+          "pays": "Plusieurs pays, littérature internationale",
+          "politique": "Interventions policières ciblées sur des lieux à forte concentration d'atteintes",
+          "resultat_observe": "La revue systématique de 2019 relève une diminution moyenne des atteintes dans les lieux traités et un déplacement limité vers les zones immédiatement voisines. Les effets concernent des interventions, des lieux et des périodes déterminés.",
+          "condition_transposition_france": "Sélectionner les zones avant le déploiement, vérifier les tendances antérieures, conserver des groupes de comparaison et mesurer la capacité de service perdue dans les zones qui fournissent les renforts.",
+          "source": "Braga et al., Hot Spots Policing and Crime Reduction, revue systématique et méta-analyse, 2019",
+          "url": "https://www.ojp.gov/library/publications/hot-spots-policing-and-crime-reduction-update-ongoing-systematic-review-and"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : victimes d'atteintes répétées, habitants des secteurs fortement exposés, commerçants et communes disposant d'un faible potentiel financier.",
+        "Perdants : directions territoriales dont la liberté de réaffectation est réduite et services d'accueil ou d'enquête qui risquent de perdre des heures disponibles.",
+        "Les habitants soumis aux contrôles les plus fréquents supportent un risque accru d'interventions répétées ou discriminatoires, dont la mesure doit être individualisable en cas de recours.",
+        "La priorité donnée à la présence absorbe des crédits qui auraient pu soutenir les investigations financières, la prévention locale ou le contrôle indépendant.",
+        "L'extension doit être suspendue lorsque les délais d'urgence, l'accueil ou les stocks d'affaires des secteurs voisins se dégradent durablement."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.114,
+        "depenses_central": 0.228,
+        "depenses_max": 0.342,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.228,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière 2032. Fonctionnement central : 400 ETP × 80 000 € + 2 000 civils × 60 000 € + 500 ETP de relève × 80 000 € + 2 000 véhicules × 5 000 € + 100 évaluations × 100 000 € = 212 M€. Investissement : 400 véhicules × 40 000 € = 16 M€. Aucun transfert hors APU. Bornes obtenues en appliquant 50 % et 150 % aux volumes centraux. Préparation sur moyens existants en 2027, puis cinq cohortes de 2028 à 2032. Installation ponctuelle de 2 000 civils × 3 000 € = 6 M€ cumulés. Cumul central 2027–2032 : 722 M€, dont 229,2 M€ en 2032 de déploiement et 228 M€ en annuité stabilisée. Recettes conventionnelles nulles avant correction des retours sociaux et fiscaux directs. Une microsimulation sur microdonnées de paie, fiscales et interrégimes est nécessaire pour déterminer le véritable B.9. Seuls les moyens supplémentaires par rapport aux crédits existants sont retenus."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La réduction des atteintes et des interruptions d'activité pourrait soutenir l'économie locale. Le rendement national et le coût d'opportunité des ressources supplémentaires demeurent indéterminés."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe demeure trop limitée pour produire un effet macroéconomique significatif sur les prix à la consommation."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le scénario central prévoit 2 900 ETP additionnels dans les fonctions d'analyse, de soutien civil et de relève, sous réserve des recrutements nets et des mobilités."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les 2 000 véhicules supplémentaires peuvent accroître les émissions liées aux déplacements. Les effets dépendent des motorisations, des kilomètres parcourus et du remplacement effectif du parc."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "L'allocation selon l'exposition et les besoins tend à réduire les disparités territoriales d'accès à la protection. Les contrôles disproportionnés et la dégradation des services voisins pourraient contrarier cet effet."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "reglementaire",
+        "blocages_identifies": [
+          "Les contrôles individuels doivent conserver un fondement procédural applicable. La concentration territoriale des moyens ne crée aucune habilitation supplémentaire.",
+          "L'article 78-2 du CPP documenté dans sa version de 2026 comporte une échéance de recodification au 1er janvier 2029. La correspondance avec les dispositions successives doit être établie avant leur application.",
+          "Respect de la liberté individuelle, de l'égalité devant la loi et des exigences découlant notamment des articles 8 et 14 de la CEDH et de l'arrêt Seydi et autres c. France de 2025.",
+          "Les transferts de tâches civiles demeurent limités aux compétences légalement attribuables aux personnels concernés.",
+          "Respect des cycles de service, des repos et des garanties applicables aux différents statuts.",
+          "Exclusion des scores prédictifs individuels et respect des règles régissant les données et la commande publique. Les recrutements et crédits supplémentaires nécessitent les autorisations budgétaires correspondantes."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Disposer d'indicateurs fiables d'activité, de victimation et de fréquentation, avec des données agrégées et des garanties de contrôle des accès.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Coordonner les horaires et les responsabilités des forces nationales et municipales, en préservant les compétences propres de chaque autorité.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "17-immigration-integration",
+          "condition_requise": "Intégrer les sollicitations frontalières et leurs conséquences sur la disponibilité des personnels nationaux.",
+          "criticite": "moderee"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Ouvrir les crédits additionnels dans une trajectoire soutenable et microsimuler les retours sociaux et fiscaux des recrutements.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Obtenir les données de fréquentation des gares et des réseaux nécessaires à l'évaluation territoriale des besoins.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "tension",
+          "description": "La concentration des patrouilles peut accroître les signalements et les procédures, tout en réduisant la disponibilité de certains enquêteurs. La capacité judiciaire et les stocks d'affaires doivent être suivis."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "tension",
+          "description": "Les interventions sur des lieux de trafic peuvent déplacer les nuisances et les marchés vers les secteurs voisins. Le pilotage doit porter sur les dommages globaux."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "tension",
+          "description": "Une moindre souplesse de redéploiement des forces nationales peut accroître les demandes de renforts militaires exceptionnels, dont les coûts restent distincts."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "L'annuité brute centrale de 228 M€ mobilise durablement des ressources publiques. Les retours fiscaux et sociaux directs nécessitent une estimation spécifique."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le passage à grande échelle peut supprimer les effets observés localement, comme dans Grip. Chaque vague doit donc être évaluée avant généralisation.",
+        "La substitution civile centrale ne garantit pas mécaniquement 1,5 million d'heures récupérées. Avec des taux de conversion de 25 %, 50 % et 75 %, le rendement varie entre 0,75, 1,50 et 2,25 millions d'heures-agents.",
+        "L'hypothèse initiale d'un million d'heures de relève a été ramenée à 700 000 heures, sur la base de 500 emplois disposant chacun de 1 400 heures opérationnelles.",
+        "Les heures issues de la substitution et de la relève sont additionnables uniquement lorsque les plannings démontrent qu'elles correspondent à des temps distincts. Une heure en binôme consomme deux heures-agents.",
+        "Le parc de 2 000 véhicules suppose 400 livraisons annuelles pendant cinq ans. Les remplacements ordinaires et les rattrapages de sous-investissement doivent rester dans la référence budgétaire.",
+        "La baisse des faits enregistrés ne suffit pas à démontrer une amélioration. Les évaluations intègrent victimation, accessibilité de l'accueil, délais voisins et régularité des interventions."
+      ]
+    },
+    {
+      "id": "prevention-par-bassin",
+      "nom": "Prévention par bassin de vie",
+      "axe_strategique": "Autonomie territoriale et résolution préventive des problèmes locaux, soutenues par la péréquation nationale",
+      "vision_directrice": "Permettre aux communes volontaires, aux habitants et aux gestionnaires d'espaces publics de résoudre les problèmes récurrents à l'échelle de leur bassin de vie. L'État conserve la responsabilité nationale de l'urgence et garantit une solidarité financière suffisante pour permettre la participation des territoires pauvres. Les différences de priorités entre bassins sont assumées, avec une mesure indépendante des résultats, des déplacements de nuisances et des conséquences pour les usagers les moins représentés. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Conventions de responsabilité territoriale",
+          "description": "Organiser 200 bassins en central en distinguant coordination légale, mutualisation des personnels et contrat financier. Désigner pour chaque problème un responsable identifiable et le service national ou judiciaire compétent pour les transmissions nécessaires.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Péréquation des ressources et recrutement net",
+          "description": "Financer 1 000 ETP supplémentaires en central ainsi que leurs frais de fonctionnement. Moduler le concours de l'État selon les besoins et le potentiel financier, avec une couverture complémentaire de la coordination et des travaux pour 100 bassins prioritaires. Mobiliser les ressources fiscales existantes.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Aménagement préventif des espaces publics",
+          "description": "Financer 200 chantiers annuels en central à maturité, sur la base de diagnostics locaux. Prévoir l'entretien des 600 sites constitués entre 2028 et 2032, étudier leur fréquentation et les atteintes voisines, puis maintenir le plafond de sites actifs sauf financement explicite de leur extension.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Médiation locale et orientation des usagers",
+          "description": "Soutenir 200 projets annuels en central, portés de manière autonome par des associations lorsque la subvention est juridiquement adaptée. Recourir aux marchés publics pour les prestations commandées. Les médiateurs orientent les usagers sans exercer de prérogative de contrainte.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Évaluation indépendante et compte rendu territorial",
+          "description": "Réaliser 200 enquêtes annuelles en central, intégrant les personnes habituellement absentes des consultations publiques. Publier les demandes traitées, les refus motivés, le reste à charge, les usages perdus et les éventuels déplacements de nuisances.",
+          "instrument": "organisation_etat"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Belgique",
+          "politique": "Police intégrée organisée entre niveau local et niveau fédéral",
+          "resultat_observe": "Le système issu de la réforme de 1998 associe durablement deux niveaux autonomes et complémentaires. La police locale belge exerce cependant des fonctions plus étendues que la police municipale française. La source établit l'organisation institutionnelle et ne fournit pas d'estimation causale de son efficacité.",
+          "condition_transposition_france": "Reproduire la clarification des responsabilités et l'accès à l'appui spécialisé, dans les limites des pouvoirs du maire et sous les garanties judiciaires françaises.",
+          "source": "Police fédérale belge, présentation officielle de la police intégrée",
+          "url": "https://www.police.be/5998/fr/a-propos/police-integree/presentation"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Police de quartier associant présence visible, engagement des habitants et résolution des problèmes",
+          "resultat_observe": "La synthèse institutionnelle souligne la complémentarité entre contact régulier, compréhension des difficultés locales et capacité à les résoudre. Une amélioration déterminée de la confiance ou de la délinquance française ne peut être extrapolée de ces résultats.",
+          "condition_transposition_france": "Donner au responsable local des moyens effectifs d'action ou de transmission, établir la continuité des interlocuteurs et évaluer les réponses apportées aux populations peu représentées.",
+          "source": "College of Policing, What Works in Implementing Neighbourhood Policing, 2025",
+          "url": "https://www.college.police.uk/guidance/improving-public-confidence-police/what-works-implementing-neighbourhood-policing"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Organisation territorialisée des compétences policières au niveau des Länder",
+          "resultat_observe": "Les infractions enregistrées passent de 5 940 667 en 2023 à 5 837 445 en 2024, tandis que les infractions violentes augmentent de 214 099 à 217 277. Ces évolutions divergentes ne permettent pas d'attribuer un effet causal à l'architecture fédérale.",
+          "condition_transposition_france": "S'appuyer sur les compétences locales existantes et mutualiser les expertises rares. Le transfert intégral des compétences fédérales allemandes supposerait une transformation institutionnelle distincte.",
+          "source": "Bundeskriminalamt, Police Crime Statistics 2024",
+          "url": "https://www.bka.de/SharedDocs/Downloads/EN/Publications/PoliceCrimeStatistics/2024/pks2024FlyerEnglish.pdf?__blob=publicationFile&v=3"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Diffusion de programmes territorialisés de prévention policière dans le cadre de Grip",
+          "resultat_observe": "L'effet estimé de −5,2 % lors du premier exercice évalué disparaît statistiquement l'année suivante. La diversité des mises en œuvre constitue une explication plausible, sans identification causale définitive.",
+          "condition_transposition_france": "Préserver des exigences communes d'évaluation tout en autorisant des choix locaux différents. Vérifier la réalisation concrète des actions et leurs effets au-delà du bassin bénéficiaire.",
+          "source": "Home Office, évaluation de Grip, 2025",
+          "url": "https://www.gov.uk/government/publications/hot-spot-policing-in-england-and-wales-year-ending-march-2023/hot-spot-policing-in-england-and-wales-year-ending-march-2023-evaluation-of-grip-and-bespoke-funded-hot-spot-policing"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : petites communes volontaires, collectivités disposant d'un faible potentiel financier et habitants confrontés à des problèmes locaux récurrents insuffisamment traités.",
+        "Les collectivités participantes supportent un reste à charge consolidé de 60,4 M€ annuels en central, tandis que l'État apporte 65,6 M€ de concours.",
+        "Les élus acceptent une obligation accrue de justification publique et une comparaison des résultats entre bassins.",
+        "Les habitants peuvent bénéficier de services différents selon les choix locaux, y compris lorsque leur exposition aux atteintes est comparable.",
+        "Les jeunes, les personnes sans domicile et certains autres usagers de l'espace public risquent de subir des exclusions de fait ou des déplacements de nuisances.",
+        "Les communes peu dotées en ingénierie administrative restent susceptibles d'être exclues si la péréquation ne couvre pas suffisamment les coûts fixes."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.063,
+        "depenses_central": 0.126,
+        "depenses_max": 0.189,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.126,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière 2032. Fonctionnement central : 200 bassins × 120 000 € + 1 000 ETP × 60 000 € + 1 000 agents × 5 000 € + 600 sites × 5 000 € d'entretien + 200 enquêtes × 20 000 € = 96 M€. Investissement : 200 chantiers × 100 000 € = 20 M€. Transferts hors APU : 200 projets associatifs × 50 000 € = 10 M€. Les prestations commandées sont reclassées en fonctionnement à dépense totale constante. Concours de l'État : 60 M€ × 80 % + 100 bassins × (120 000 € + 100 000 €) × 80 % = 65,6 M€. Charge locale nette : 60,4 M€. Les concours internes aux APU sont éliminés en consolidation. Bornes égales à 50 % et 150 % des volumes centraux. Cinq cohortes entre 2028 et 2032, cumul central de 376 M€, incluant l'entretien progressif du stock de sites. Après 2032, maintien du plafond de 600 sites actifs. Recettes conventionnelles nulles avant retours directs. Une microsimulation des rémunérations, des cotisations et de la situation antérieure des recrues doit précéder le vote."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La résolution de problèmes locaux et l'amélioration de certains espaces publics pourraient favoriser leur fréquentation et l'activité économique. L'effet agrégé demeure non quantifié."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les recrutements et commandes locales sont d'une ampleur limitée à l'échelle nationale. Un effet significatif sur l'inflation générale paraît peu probable."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le programme prévoit 1 000 ETP supplémentaires en central et soutient des prestations de médiation et d'aménagement, sous réserve de créations nettes à l'échelle des bassins."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les émissions dépendent de la nature des aménagements, des matériaux, de l'entretien et des éventuelles modifications de déplacements. Le dossier ne permet pas de déterminer leur évolution nette."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La péréquation des salaires et des coûts fixes vise à réduire les inégalités territoriales d'accès au programme. L'efficacité redistributive dépend de la participation effective des communes pauvres."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "Respect de la libre administration et des ressources des collectivités, protégées par les articles 72 et 72-2 de la Constitution.",
+          "Respect des compétences propres des maires, des conventions légales de coordination et des modalités de mutualisation prévues par le code de la sécurité intérieure.",
+          "La décision constitutionnelle 2021-817 DC limite les extensions de prérogatives judiciaires insuffisamment soumises au contrôle direct et effectif du procureur.",
+          "Les médiateurs associatifs ne peuvent exercer de pouvoirs généraux de police ou de contrainte.",
+          "La qualification de subvention ou de marché dépend de l'initiative et des obligations contractuelles réelles.",
+          "Respect des articles 49, 56, 107 et 108 du TFUE. Les aides nouvelles soumises à notification restent suspendues jusqu'à la décision de la Commission, sauf exemption applicable et documentée.",
+          "Les modalités de péréquation et d'ouverture des crédits nécessitent une autorisation législative et budgétaire appropriée."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Définir les conventions de coopération, les responsabilités locales, les modalités de mutualisation et les critères de péréquation.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Mettre à disposition des données locales fiables et compatibles avec les protections des données personnelles pour évaluer les usages et les impacts.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Financer la contribution nationale et les restes à charge locaux, en éliminant les concours internes aux administrations lors de la consolidation.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Associer les gestionnaires de gares et de réseaux aux diagnostics et aux interventions concernant les espaces de transport.",
+          "criticite": "moderee"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "tension",
+          "description": "Une meilleure orientation des habitants peut accroître les signalements recevables et les transmissions aux autorités judiciaires."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "synergie",
+          "description": "La résolution territoriale des problèmes facilite la coordination des interventions de médiation et des services compétents en matière d'addictions."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "Les enquêtes auprès des publics peu représentés peuvent améliorer l'accessibilité des services et identifier les conséquences différenciées des pratiques locales."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "Les aménagements de gares et espaces connexes peuvent améliorer les usages et la sécurité des déplacements. Les actifs financés doivent être imputés une seule fois."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La contribution nationale de 65,6 M€ et le reste à charge local de 60,4 M€ représentent ensemble 126 M€ de dépenses finales annuelles, après consolidation."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La péréquation des seuls salaires laisserait subsister des barrières financières importantes. Le dispositif couvre également une partie de la coordination et des investissements des bassins prioritaires.",
+        "Les cinq postes moyens par bassin dans le scénario central ne permettent pas d'assurer une couverture nocturne continue. Le service national d'urgence demeure indispensable.",
+        "Les recrutements sont mesurés en créations nettes à l'échelle du bassin et tiennent compte des communes dont proviennent les agents mutés.",
+        "La hausse du taux de cotisation employeur CNRACL doit être intégrée aux assiettes pensionnables pertinentes. Une sensibilité de six points sur 1 000 titulaires disposant chacun de 30 000 € d'assiette représente 1,8 M€ de dépense employeur annuelle supplémentaire.",
+        "Les aides aux associations doivent recevoir leur qualification juridique adéquate. Une dépense reclassée en marché est simultanément retirée des transferts pour prévenir tout double compte.",
+        "La poursuite de 200 créations annuelles de sites au-delà de 2032 augmenterait progressivement les dépenses d'entretien. Le programme limite donc le stock à 600 sites actifs en l'absence de financement supplémentaire.",
+        "Une baisse des plaintes des riverains peut résulter de l'exclusion de certains usagers ou du déplacement des nuisances. Les évaluations mesurent aussi ces conséquences."
+      ]
+    },
+    {
+      "id": "enquetes-patrimoniales-nationales",
+      "nom": "Enquêtes patrimoniales nationales",
+      "axe_strategique": "Concentration nationale de l'expertise d'investigation après signalement, ciblant les fonctions économiques de la criminalité organisée",
+      "vision_directrice": "Consacrer les moyens supplémentaires aux affaires graves dont les dimensions comptables, financières, documentaires ou internationales dépassent la capacité d'un ressort ordinaire. Le programme vise à réduire durablement les capacités économiques des réseaux criminels en conduisant des affaires jusqu'à leur issue judiciaire, tout en garantissant les droits de la défense, les restitutions et la protection des tiers. Le choix accepte des résultats tardifs et une faible progression de la présence visible. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Vivier national de spécialistes",
+          "description": "Recruter ou spécialiser 1 000 personnels additionnels en central, après déduction des moyens déjà programmés. Mettre les compétences comptables et techniques à disposition des ressorts sous la direction de l'autorité judiciaire, avec des tâches civiles strictement encadrées.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Liaisons opérationnelles territoriales",
+          "description": "Déployer 200 ETP de liaison et 20 sites spécialisés supplémentaires en central, notamment dans les espaces portuaires et logistiques. Identifier un responsable par affaire et organiser les transmissions régulières entre police, gendarmerie, douanes et justice.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Entraide judiciaire et expertise transfrontière",
+          "description": "Financer 200 dossiers annuels en central pour des prestations distinctes de celles des agents salariés, notamment traduction, expertise externe et appui transfrontière. Utiliser les instruments de coopération judiciaire et les équipes communes applicables.",
+          "instrument": "diplomatie_ue"
+        },
+        {
+          "nom": "Espaces documentaires sécurisés par affaire",
+          "description": "Installer quatre lots annuels d'un million d'euros pendant cinq ans pour équiper 20 unités. Tracer l'origine des pièces, les restrictions de transmission, les consultations, les habilitations et les finalités des traitements. Financer séparément l'exploitation annuelle.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Suivi des issues judiciaires, des restitutions et des tiers",
+          "description": "Réaliser 60 revues annuelles en central afin de suivre les cohortes d'affaires jusqu'aux décisions, recouvrements, indemnisations ou restitutions. Documenter les situations inconnues et les immobilisations prolongées, avec des garanties contre la surveillance nominative dépourvue de fondement légal.",
+          "instrument": "reglementation"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Pays-Bas et partenaires européens, dont la France",
+          "politique": "Coopération transfrontière dans les investigations EncroChat",
+          "resultat_observe": "Le bilan international de 2023 fait état, sur trois ans, de 6 558 arrestations, de 739,7 M€ en numéraire saisis et de 154,1 M€ d'avoirs et comptes gelés. Ces résultats attestent la capacité de coopération opérationnelle, avec des contraintes de traitement judiciaire et de contestation des preuves.",
+          "condition_transposition_france": "Conserver l'accès des ressorts à une expertise nationale spécialisée, garantir les équipes communes et documenter la provenance, la licéité et la possibilité de discussion des éléments transmis. Les montants saisis ne peuvent être inscrits comme recettes marginales annuelles.",
+          "source": "Europol, bilan international EncroChat, 2023",
+          "url": "https://www.europol.europa.eu/media-press/newsroom/news/dismantling-encrypted-criminal-encrochat-communications-leads-to-over-6-500-arrests-and-close-to-eur-900-million-seized"
+        },
+        {
+          "pays": "Belgique",
+          "politique": "Coopération policière et douanière dans la lutte contre le trafic de cocaïne au port d'Anvers",
+          "resultat_observe": "Le nombre de saisies de cocaïne passe de 123 en 2023 à 134 en 2024, tandis que les saisies supérieures à deux tonnes passent de treize à deux. Ces évolutions sont sensibles aux routes d'acheminement, aux interceptions dans d'autres pays et à l'activité des services.",
+          "condition_transposition_france": "Relier les constatations portuaires aux investigations financières et à la coopération internationale. Évaluer les dommages et les issues judiciaires sur plusieurs années, en tenant compte des déplacements de flux.",
+          "source": "Gouvernement belge, bilan douanier de l'année 2024, publié en 2025",
+          "url": "https://news.belgium.be/fr/moins-de-cocaine-saisie-dans-le-port-danvers-plus-de-saisies-en-amerique-latine"
+        },
+        {
+          "pays": "Belgique",
+          "politique": "Développement du cadre juridique des confiscations et de la lutte contre le blanchiment",
+          "resultat_observe": "L'évaluation du GAFI de 2025 documente des résultats de confiscation insuffisants au regard de l'exposition au blanchiment. Les contraintes portent notamment sur la priorité donnée à l'infraction principale, les ressources d'enquête financière et la récupération d'avoirs à l'étranger. Ce cas constitue un échec documenté de la traduction des pouvoirs juridiques en résultats effectifs.",
+          "condition_transposition_france": "Dimensionner conjointement les enquêtes, l'entraide, les recours, la restitution et le recouvrement. Reporter les extensions lorsque la capacité judiciaire ou celle de traitement des biens devient insuffisante.",
+          "source": "GAFI, Mutual Evaluation Report of Belgium, 2025, chapitre sur la confiscation",
+          "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/mer/Mutual-Evaluation-Belgium-2025.pdf.coredownload.inline.pdf#page=173"
+        },
+        {
+          "pays": "Union européenne",
+          "politique": "Cartographie des réseaux criminels les plus menaçants",
+          "resultat_observe": "Parmi 821 réseaux sélectionnés pour leur dangerosité et regroupant plus de 25 000 personnes, 86 % utilisent des structures économiques légales. Le mode de sélection limite l'extrapolation statistique à l'ensemble des entreprises et de la criminalité.",
+          "condition_transposition_france": "Orienter l'expertise vers les dimensions économiques des affaires graves à partir de faits et de bases légales. Préserver les droits des entreprises et des tiers de bonne foi.",
+          "source": "Europol, Decoding the EU's Most Threatening Criminal Networks, 2024",
+          "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EN_Decoding%20Report%20%E2%80%94%20Executive%20Summary.pdf"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : victimes d'intimidation, entreprises exposées à la criminalité organisée et petits ressorts accédant à une expertise spécialisée nationale.",
+        "Les responsables des réseaux criminels et leurs intermédiaires économiques sont exposés à la perte de capacités financières et patrimoniales.",
+        "Les tiers de bonne foi peuvent subir des immobilisations prolongées, même lorsqu'une décision finale ordonne une restitution.",
+        "Les services de sécurité quotidienne renoncent à l'usage alternatif des crédits supplémentaires et les résultats deviennent parfois observables après plus de cinq ans.",
+        "Les administrations doivent accepter le coût d'affaires complexes dont l'issue demeure incertaine, y compris lorsque l'accusation échoue.",
+        "La priorité donnée à la gravité des dommages exclut une sélection des dossiers fondée principalement sur la valeur des actifs susceptibles d'être saisis."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.069,
+        "depenses_central": 0.138,
+        "depenses_max": 0.207,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.138,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière 2032. Fonctionnement central : 1 000 spécialistes × 90 000 € + 200 ETP de liaison × 80 000 € + 20 sites × 400 000 € + 200 dossiers × 50 000 € + 20 unités × 200 000 € d'exploitation documentaire + 60 revues × 100 000 € = 134 M€. Investissement : quatre lots annuels × 1 M€ = 4 M€, permettant d'équiper 20 unités en cinq ans. Aucun transfert hors APU. Bornes égales à 50 % et 150 % des volumes centraux. Installation initiale : 1 200 personnes × 10 000 € = 12 M€ cumulés. Cinq cohortes de 2028 à 2032, cumul central de 434 M€, avec 140,4 M€ en 2032 de déploiement et 138 M€ en régime stabilisé. Recettes conventionnelles nulles, sans rendement marginal supposé des confiscations. Les capacités déjà inscrites, notamment dans la filière investigation du PLF 2027, doivent être déduites. Le besoin judiciaire conditionnel additionnel de 200 dossiers × 50 journées / 200 journées utiles × 100 000 € = 5 M€ annuels relève exclusivement du thème 09-justice-prisons. Coût combiné central conditionnel : 143 M€. Microsimulation préalable nécessaire pour les retours directs et le B.9 définitif."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "La désorganisation durable de réseaux criminels pourrait diminuer les coûts d'intimidation et les distorsions économiques. L'ampleur et la persistance de ces effets restent indéterminées."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "Les crédits supplémentaires d'investigation ont une incidence macroéconomique trop limitée pour établir un effet significatif sur le niveau général des prix."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le scénario central mobilise 1 200 emplois additionnels de spécialistes et de liaison, auxquels peut s'ajouter une capacité judiciaire financée séparément. La disponibilité des profils limite le rythme de recrutement."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "Les moyens documentaires, humains et logistiques supplémentaires ne présentent pas de mécanisme macroéconomique identifié de modification significative des émissions nationales."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "L'accès des petits ressorts à une expertise nationale pourrait réduire certaines inégalités de protection. Les immobilisations patrimoniales irrégulières ou prolongées peuvent cependant imposer des coûts importants aux tiers."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les prérogatives d'enquête sont réservées aux personnels habilités et exercées sous la direction de l'autorité judiciaire compétente.",
+          "Protection constitutionnelle de la propriété, droits de la défense, nécessité du contradictoire et protection des tiers de bonne foi.",
+          "Respect de l'article 82 TFUE relatif à la coopération judiciaire pénale.",
+          "L'article 33 du règlement UE 2018/1805 organise les recours concernant la reconnaissance et l'exécution des décisions de gel et de confiscation.",
+          "Les conditions de transmission et de contestation des preuves doivent respecter l'arrêt M.N., C-670/22, de la CJUE du 30 avril 2024.",
+          "La directive UE 2016/680, notamment son article 25, impose des garanties de finalité, d'habilitation et de journalisation applicables aux traitements concernés.",
+          "Le suivi postérieur à la clôture d'une affaire privilégie les agrégats. Toute surveillance nominative prolongée nécessite un fondement juridique autonome.",
+          "Les fonds détenus pour compte de tiers, les saisies provisoires et les restitutions suivent des traitements comptables et patrimoniaux distincts des recettes publiques définitives."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Garantir la capacité des autorités judiciaires à diriger les enquêtes, traiter les recours, prononcer les décisions patrimoniales et permettre leur exécution. Financer séparément les besoins additionnels effectivement identifiés.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Déployer des environnements documentaires sécurisés avec traçabilité des pièces, contrôle des habilitations et maîtrise des durées légales de conservation.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Disposer de mécanismes opérationnels d'entraide judiciaire, de coopération internationale et de traitement des preuves transfrontières.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Garantir le financement ordinaire du programme sans anticiper de rendement marginal des confiscations et vérifier le traitement SEC 2010 des opérations patrimoniales.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "tension",
+          "description": "La spécialisation financière crée une charge additionnelle potentielle de 10 000 journées judiciaires annuelles, correspondant à 50 emplois-années et 5 M€ sous les hypothèses centrales."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "synergie",
+          "description": "L'investigation patrimoniale peut atteindre les fonctions financières et logistiques des réseaux de trafic. Les adaptations des marchés et la reprise d'activité nécessitent un suivi distinct."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "L'expertise spécialisée peut contribuer au traitement des dimensions financières de réseaux transnationaux relevant du champ pénal, à partir de faits individualisés."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "synergie",
+          "description": "La clarification des responsabilités dans les infrastructures portuaires et logistiques peut soutenir la protection de sites à responsabilité partagée."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "synergie",
+          "description": "La multiplication des dossiers communs renforce la coopération judiciaire européenne et l'apprentissage en matière de transmission des preuves et de recouvrement transfrontalier."
+        },
+        {
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "Le programme mobilise 138 M€ annuels en central. Les montants saisis ou gelés et les fonds de tiers sont exclus des recettes récurrentes prévues."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Les saisies, confiscations définitives et versements budgétaires correspondent à des flux distincts. Leur addition serait erronée et aucune recette de confiscation marginale pérenne n'est inscrite.",
+        "Les résultats d'EncroChat attestent une capacité opérationnelle transnationale, avec une attribution partagée entre partenaires et sans coefficient de rendement extrapolable aux recrutements français.",
+        "Les 700 emplois d'investigation annoncés au PLF 2027 sont intégrés à la référence selon leur adoption et leur exécution. Seul un coût effectivement additionnel peut être imputé au programme.",
+        "L'équipement de vingt unités sur cinq ans implique quatre lots annuels d'un million d'euros. Le coût d'investissement annuel est donc corrigé à 4 M€, avec renouvellement indicatif des cohortes à partir de 2033.",
+        "L'exploitation documentaire de 200 000 € par unité comprend 70 000 € de licences et mises à jour, 60 000 € d'hébergement et conservation, 45 000 € d'assistance et 25 000 € de gestion et vérification des accès. Les besoins physiques sont financés séparément.",
+        "Un surcoût salarial de 20 000 € pour chacun des 1 000 spécialistes centraux porterait l'annuité brute à 158 M€. Les tensions de recrutement constituent ainsi une incertitude budgétaire majeure.",
+        "L'extension des moyens d'investigation doit être conditionnée à la capacité judiciaire et de traitement des recours, afin d'éviter l'accumulation de biens immobilisés et d'affaires inachevées.",
+        "Une personne doit pouvoir discuter utilement les preuves déterminantes. Les transmissions et réutilisations de données sont subordonnées aux garanties applicables, y compris lorsque leur respect impose d'écarter une pièce."
+      ]
+    },
+    {
+      "id": "recours-et-controle-independant",
+      "nom": "Recours de proximité et contrôle indépendant",
+      "axe_strategique": "Accessibilité territoriale du recours après intervention, sous garantie nationale d'instruction indépendante et de correction des pratiques",
+      "vision_directrice": "Garantir à toute personne qui conteste une intervention des forces de sécurité un accès effectif à un interlocuteur extérieur, une transmission rapide des demandes relatives aux preuves et une réponse motivée. Les agents mis en cause bénéficient également d'une instruction experte, contradictoire et suffisamment rapide. L'accueil est organisé localement, tandis que la décision sur les affaires individuelles demeure indépendante des élus et du service examiné. Le programme réserve des moyens à l'exécution et à l'évaluation des corrections professionnelles. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Permanences indépendantes de proximité",
+          "description": "Créer 200 permanences civiles en central, accessibles y compris lorsque les élus locaux refusent de participer. Remettre un accusé de réception, expliquer les voies de recours, orienter rapidement les demandes et assurer le suivi des transmissions.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Renforcement de l'instruction indépendante",
+          "description": "Mobiliser 200 ETP d'instruction en central dans le cadre des compétences existantes du Défenseur des droits. Prévoir le véhicule organique nécessaire aux extensions éventuelles de pouvoirs, avec des critères de saisine, des garanties contradictoires et des règles d'incompatibilité.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Préservation juridiquement encadrée des pièces",
+          "description": "Équiper 200 sites au moyen de 40 lots annuels durant cinq ans. Transmettre immédiatement les demandes de préservation aux autorités habilitées, enregistrer leurs décisions et documenter la disponibilité, l'absence ou l'effacement des pièces, avec les restrictions d'accès nécessaires.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Retours d'expérience sous présidence extérieure",
+          "description": "Organiser 500 revues annuelles en central, lorsque les procédures en cours le permettent. Examiner avec les participants volontaires et les professionnels les blessures, l'accès aux secours, les informations délivrées et les décisions prises. Identifier les responsables de l'exécution des corrections.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Formation corrective et observation en service",
+          "description": "Financer 8 000 journées annuelles de formation ciblée et de relève en central, correspondant par exemple à 4 000 agents formés deux jours. Vérifier les pratiques après formation et déduire les remplacements déjà financés par d'autres dispositifs.",
+          "instrument": "organisation_etat"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Independent Office for Police Conduct, autorité dotée de moyens d'enquête propres depuis 2018",
+          "resultat_observe": "Les demandes de réexamen passent de 2 455 en 2024–2025 à 3 051 en 2025–2026. Les réexamens achevés passent de 2 169 à 3 500. En 2025–2026, 244 enquêtes indépendantes principales sont achevées, dont 73 % en moins de douze mois et 32 % en moins de six mois. Les changements de définition des délais et la résorption de stocks anciens limitent les comparaisons.",
+          "condition_transposition_france": "Organiser des circuits distincts pour orientation, réexamen et enquête complète. Préserver les prérogatives du parquet, du Défenseur des droits et de l'autorité disciplinaire, avec publication de délais adaptés à la complexité des affaires.",
+          "source": "IOPC, Annual Report and Accounts 2025–26",
+          "url": "https://www.policeconduct.gov.uk/sites/default/files/documents/ENGLISH-IOPC-Annual-Report-and-Accounts-2025-26.pdf"
+        },
+        {
+          "pays": "Royaume-Uni — Angleterre et pays de Galles",
+          "politique": "Équipes de liaison avec les manifestants et intégration du dialogue dans la doctrine opérationnelle",
+          "resultat_observe": "Les observations de terrain publiées en 2013 documentent des situations où le dialogue améliore la compréhension des décisions et des situations où sa crédibilité est compromise par des décisions ultérieures du commandement. La doctrine de 2023 confirme la continuité institutionnelle du dispositif. Les effets causaux pluriannuels sur les blessures et destructions restent indéterminés.",
+          "condition_transposition_france": "Inscrire les agents de liaison dans la chaîne de commandement, garantir l'actualisation des informations et l'accès au dialogue pour les participants sans interlocuteur désigné. Protéger les témoins et la liberté de manifester.",
+          "source": "College of Policing, National Protest Operational Advice, 2023",
+          "url": "https://assets.college.police.uk/s3fs-public/2023-06/National-protest-operational-advice.pdf"
+        },
+        {
+          "pays": "États-Unis",
+          "politique": "Formation intensive à la justice procédurale évaluée par essai randomisé multisite",
+          "resultat_observe": "L'évaluation publiée en 2022 relève une amélioration des comportements professionnels dans les sites étudiés après une formation intensive. La persistance des effets dépend des conditions d'application et demeure incertaine dans le contexte français.",
+          "condition_transposition_france": "Prévoir des exercices ciblés sur des situations professionnelles concrètes, observer les pratiques en service et financer les remplacements nécessaires.",
+          "source": "Weisburd et al., essai randomisé multisite, 2022",
+          "url": "https://doi.org/10.1073/pnas.2118780119"
+        },
+        {
+          "pays": "Royaume-Uni — pays de Galles",
+          "politique": "Déploiement policier de reconnaissance faciale et contentieux Bridges",
+          "resultat_observe": "En 2020, la Cour d'appel juge illégales certaines modalités du dispositif en raison notamment de la latitude excessive concernant les lieux et les personnes visées, de l'analyse d'impact insuffisante et des garanties inadéquates contre la discrimination. Le cas documente un échec juridique malgré la disponibilité technique de l'outil.",
+          "condition_transposition_france": "Limiter les dispositifs à la préservation et à l'examen de pièces constituées légalement, avec finalités, délais, habilitations et garanties de recours clairement établis. Le programme exclut l'identification biométrique générale du public.",
+          "source": "Biometrics Commissioner, rapport officiel sur le contentieux Bridges, décembre 2020",
+          "url": "https://assets.publishing.service.gov.uk/media/5fcf961be90e07562318fc8d/Commissioner_for_the_retention_and_use_of_biometric_material_-_Interim_Report_December_2020__002_.pdf"
+        },
+        {
+          "pays": "Plusieurs pays, littérature internationale",
+          "politique": "Déploiement de caméras individuelles dans les forces de police",
+          "resultat_observe": "La revue systématique Campbell portant sur 30 études et 116 tailles d'effet observe une diminution relative moyenne des plaintes d'environ 17 %, avec des résultats plus hétérogènes sur le recours à la force, les agressions et les arrestations. La promesse d'une amélioration comportementale générale par le seul équipement reste insuffisamment étayée.",
+          "condition_transposition_france": "Évaluer la disponibilité légale et l'utilité probatoire des séquences, préserver le contradictoire et mesurer séparément l'évolution des blessures, de l'accès au recours et des pratiques professionnelles.",
+          "source": "Lum et al., revue systématique Campbell, 2020",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/cl2.1112"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants : personnes contestant une intervention, victimes de pratiques irrégulières et agents injustement mis en cause qui bénéficient d'une instruction extérieure plus accessible.",
+        "Les directions des services perdent une partie de leur maîtrise de l'examen administratif et doivent rendre compte de l'exécution des corrections.",
+        "Les équipes opérationnelles consacrent du temps à la formation et aux retours d'expérience, avec une mobilisation additionnelle des moyens de relève.",
+        "Les autres missions de sécurité disposent de moins de crédits supplémentaires en raison de la priorité donnée au recours et à la correction des pratiques.",
+        "Une hausse initiale des signalements et des délais dans les affaires complexes peut être politiquement difficile à assumer, y compris lorsque l'accès au recours s'améliore.",
+        "Les personnes filmées et les témoins supportent des risques d'atteinte à la vie privée qui exigent des garanties de conservation, d'accès et de divulgation."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 0.0372,
+        "depenses_central": 0.0744,
+        "depenses_max": 0.1116,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -0.0744,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, régime de croisière 2032. Fonctionnement central : 200 permanences × 160 000 € + 200 ETP d'instruction × 90 000 € + 200 sites × 20 000 € d'exploitation + 500 revues × 20 000 € + 8 000 journées × (450 € de formation et suivi + 550 € de remplacement) = 72 M€. Investissement : 40 lots × 60 000 € = 2,4 M€ par an, pour équiper 200 sites en cinq ans. Aucun transfert hors APU. Fourchettes obtenues avec 50 % et 150 % des volumes centraux. Préparation en 2027 puis cinq cohortes entre 2028 et 2032, sous réserve des compétences juridiquement disponibles. Cumul central 2027–2032 : 228 M€. Recettes conventionnelles nulles avant retours directs et aucune économie contentieuse présumée. Si 2 500 affaires recevables nécessitent vingt journées chacune, 334 enquêteurs sont nécessaires, contre 200 en central. Les 134 emplois supplémentaires coûtent 12,06 M€ annuels, portant cette sensibilité à 86,46 M€ hors autres ajustements. Renouvellement indicatif des équipements à partir de 2033. Microsimulation nécessaire avant détermination du B.9 définitif."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Une amélioration de la confiance institutionnelle et de la résolution des litiges pourrait produire des bénéfices économiques indirects. Leur ampleur et leur rendement budgétaire demeurent inconnus."
+        },
+        "inflation": {
+          "tendance": "neutre",
+          "explication": "L'enveloppe annuelle envisagée est trop faible pour identifier une incidence significative sur le niveau général des prix."
+        },
+        "emploi": {
+          "tendance": "positif",
+          "explication": "Le programme finance 200 ETP d'instruction en central, les personnels des permanences et des besoins spécifiques de formation et de relève. Le volume net total d'emplois reste à préciser."
+        },
+        "emissions_ges": {
+          "tendance": "neutre",
+          "explication": "Les activités d'instruction, de formation et de conservation documentaire n'impliquent pas de mécanisme significatif identifié de variation des émissions nationales."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "L'accès territorial au recours et l'indépendance de l'examen peuvent réduire les inégalités de traitement des personnes disposant de ressources juridiques ou administratives différentes."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "L'article 71-1 de la Constitution réserve à la loi organique les attributions et modalités d'intervention du Défenseur des droits. Toute extension de pouvoirs propres nécessite ce véhicule normatif.",
+          "L'article 23 de la loi organique nº 2011-333 prévoit l'accord préalable de l'autorité judiciaire pour certains actes liés à des procédures pénales en cours.",
+          "L'article 29 de la même loi organise la saisine disciplinaire et les suites données par l'autorité compétente. Les pouvoirs de décision judiciaire et disciplinaire demeurent attribués à leurs titulaires légaux.",
+          "Les élus locaux peuvent solliciter l'examen de pratiques collectives, sans déterminer l'enquêteur ni l'issue d'un dossier individuel.",
+          "Pour les caméras individuelles relevant de l'article L. 241-1 CSI, le délai d'effacement est d'un mois, sauf utilisation dans une procédure judiciaire, administrative ou disciplinaire. Une simple demande reçue en permanence ne déclenche pas automatiquement une conservation prolongée.",
+          "Respect des articles 8, 10 et 11 de la CEDH concernant la vie privée, la liberté d'expression et la liberté de réunion.",
+          "Respect des règles de traitement, de journalisation, de sécurité et d'accès aux données propres aux différentes finalités.",
+          "Les mesures applicables dans le cadre organique existant peuvent être engagées avant la réforme. Les extensions conditionnelles de pouvoirs restent suspendues à l'entrée en vigueur des dispositions appropriées."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Définir les protocoles de transmission, d'articulation des enquêtes administratives et judiciaires, de préservation des preuves et de traitement des faits graves.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Garantir la traçabilité des demandes, l'intégrité des pièces, le contrôle des accès et le respect des durées légales de conservation pour chaque catégorie de données.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Organiser l'accès territorial aux permanences avec une solution nationale couvrant aussi les collectivités non participantes, et préserver l'indépendance des dossiers individuels.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Financer les moyens permanents d'instruction, de relève et de conservation sans assimiler d'éventuelles économies contentieuses à des recettes certaines.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "tension",
+          "description": "L'amélioration de l'accès au recours peut accroître les transmissions judiciaires et les besoins de traitement de faits graves. Les circuits de compétence et les capacités correspondantes doivent être coordonnés."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "L'accès impartial aux recours et l'examen des traitements différenciés peuvent améliorer les garanties des personnes déclarant subir des contrôles discriminatoires."
+        },
+        {
+          "theme_affecte": "11-drogues-addictions",
+          "nature": "synergie",
+          "description": "Les retours d'expérience peuvent identifier des pratiques problématiques lors d'interventions liées aux usages de drogues et faciliter l'orientation vers les services compétents."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "synergie",
+          "description": "Les retours d'expérience contribuent à clarifier les responsabilités et les voies de recours lors d'interventions impliquant plusieurs forces, selon les régimes juridiques propres à chacune."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "tension",
+          "description": "Les besoins de conservation probatoire augmentent les exigences de stockage sécurisé, de contrôle des habilitations et de respect des échéances d'effacement."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le nombre futur d'enquêtes administratives recevables ne peut être déduit des 914 saisines judiciaires de l'IGPN en 2024. Les demandes d'orientation, les réexamens et les enquêtes complètes alimentent des files distinctes.",
+        "Avec 200 enquêteurs disposant chacun de 150 journées utiles, la capacité annuelle représente 30 000 journées, soit 3 000 affaires de dix jours, 1 500 de vingt jours ou 750 de quarante jours.",
+        "Si 2 500 affaires exigent vingt journées chacune, la capacité nécessaire atteint 334 enquêteurs. Les 134 emplois supplémentaires représentent 12,06 M€ annuels.",
+        "Le coût d'exploitation documentaire de 20 000 € par site est décomposé en 7 000 € de stockage sécurisé, 4 000 € de consultation, 4 000 € d'assistance, 3 000 € d'administration des habilitations et 2 000 € de contrôle des accès.",
+        "Les demandes de préservation des pièces doivent être transmises immédiatement à une autorité légalement habilitée, compte tenu des délais d'effacement. La permanence civile ne dispose pas automatiquement d'un pouvoir de conservation.",
+        "La baisse du nombre de plaintes ne constitue pas un indicateur suffisant de réduction des violences. Le programme suit l'accessibilité des recours, les blessures, la motivation des décisions et les pratiques effectives.",
+        "La formation de 4 000 agents pendant deux jours représente seulement environ 1,6 % des effectifs nationaux de 2024. Une extension à 20 000 agents pendant deux jours coûterait 40 M€, soit 32 M€ supplémentaires par rapport au mécanisme central.",
+        "Les journées de remplacement rémunérées doivent correspondre à un besoin réellement additionnel. Une relève déjà financée ailleurs est déduite.",
+        "Les institutions publient également l'ancienneté des dossiers ouverts et les délais des affaires complexes, afin de limiter les incitations à privilégier la clôture des dossiers simples.",
+        "L'expertise opérationnelle des inspections doit demeurer mobilisable, avec des garanties d'indépendance et de respect du contradictoire définies selon les compétences de chaque autorité."
+      ]
+    }
+  ]
+}

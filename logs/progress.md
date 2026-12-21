@@ -1,6 +1,6 @@
 # Suivi d'avancement — Programme Présidentiel 2027
 
-**Progression globale : 10 / 18 thèmes validés**
+**Progression globale : 11 / 18 thèmes validés**
 
 | # | Theme ID | Titre | Statut | Variantes | Validation | Dernière MAJ |
 |---:|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 07 | `07-education-recherche` | Éducation et recherche | `DONE` | 4 | OK (8682 mots, strict-urls, QG1 FAIL→QG2 diff PASS) | 2026-12-21 |
 | 08 | `08-sante-autonomie` | Santé et autonomie | `DONE` | 4 | OK (7545 mots, strict-urls, QG1 FAIL→QG2 diff 3/4 + fongibilité V3) | 2026-12-21 |
 | 09 | `09-justice-prisons` | Justice et prisons | `DONE` | 4 | OK (15393 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
-| 10 | `10-securite-maintien-ordre` | Sécurité et maintien de l'ordre | `TODO` | — | — | — |
+| 10 | `10-securite-maintien-ordre` | Sécurité et maintien de l'ordre | `DONE` | 4 | OK (15694 mots, strict-urls, D1 Codex + QG1 PASS) | 2026-12-21 |
 | 11 | `11-drogues-addictions` | Drogues et addictions | `DONE` | 4 | OK (9250 mots) | 2026-12-21 |
 | 12 | `12-fiscalite-finances-publiques` | Fiscalité et finances publiques | `TODO` | — | — | — |
 | 13 | `13-agriculture-alimentation` | Agriculture et alimentation | `TODO` | — | — | — |
