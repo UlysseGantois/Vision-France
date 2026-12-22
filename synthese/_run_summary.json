@@ -1,0 +1,222 @@
+{
+  "started_at": "2026-12-22T12:05:30+00:00",
+  "status": "failed",
+  "force": false,
+  "steps": [
+    {
+      "stage": 0,
+      "name": "audit",
+      "status": "ok",
+      "usage": null,
+      "duration_sec": 0.169
+    },
+    {
+      "stage": 1,
+      "name": "matrice-dependances.json",
+      "status": "skipped",
+      "usage": null,
+      "agent": "auditeur-interdependances",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "search": false,
+      "prompt_bytes": 185020,
+      "request_sha256": "564911b98ea0d3005bb4de3e71b0a1d33361f2bc0e55e91eef5edffc64a5eb22",
+      "variantes_ecartees": [],
+      "themes_a_choix_unique": {},
+      "conflits_bloquants": 0,
+      "sha256": "a32382620e2d6fbc3aee216105683f19a167b435f6b06c13835218544803032f",
+      "duration_sec": 0.102
+    },
+    {
+      "stage": 1,
+      "name": "rapport-interdependances.md",
+      "status": "skipped",
+      "usage": null,
+      "agent": "auditeur-interdependances",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "search": false,
+      "prompt_bytes": 172104,
+      "request_sha256": "e64280e719d67fc2867a76431afdf2347cb3949c2522868bc92a8eb95ac69051",
+      "sha256": "b34da143355511b61c224996f44fd456b119c969ac1b47223aecd80ba00bd8d1",
+      "duration_sec": 0.026
+    },
+    {
+      "stage": 2,
+      "name": "modele-macro.json",
+      "status": "skipped",
+      "usage": null,
+      "agent": "economiste-macro",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "search": true,
+      "prompt_bytes": 330626,
+      "request_sha256": "b26faad75b96e3b5bf45501ecb74996ed45b82015d4f859760997b6bbcaad7ef",
+      "requetes_declarees": 20,
+      "sha256": "92d8836651b8eade7d51e80deb78ff3e70e0d3e4a0c2f81429789b87c8927ec6",
+      "duration_sec": 0.036
+    },
+    {
+      "stage": 2,
+      "name": "coherence-budgetaire.md",
+      "status": "skipped",
+      "usage": null,
+      "agent": "economiste-macro",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "search": false,
+      "prompt_bytes": 206928,
+      "request_sha256": "dca2234f943f3d247a877307095b26bb8b6a70754f089bf38fbc16121a00970e",
+      "sha256": "f5f6750fdd9751dababdc50dac94f98a5c831ff07bc8ba923c4de3fa0895b9c8",
+      "duration_sec": 0.034
+    },
+    {
+      "stage": 3,
+      "name": "scenarios-globaux.json",
+      "status": "skipped",
+      "usage": null,
+      "agent": "assembleur-programmes",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "search": false,
+      "prompt_bytes": 365795,
+      "request_sha256": "2bdba9a2b4fff72fec07ea67b94f6c58b1e9b104f8dc90a1850b4fe8d5d3447f",
+      "conditions_par_programme": {
+        "capacites-essentielles": 25,
+        "liberte-entree-transitions": 23,
+        "bassins-emploi-services": 22,
+        "sobriete-resilience-territoires": 29
+      },
+      "sha256": "886d1a952e096eb39841b93d4b2d635a0b3904655e75f39d837985eb651c519d",
+      "duration_sec": 0.058
+    },
+    {
+      "stage": 3,
+      "name": "scenarios-globaux.md",
+      "status": "ok",
+      "usage": {
+        "input_tokens": 102815,
+        "cached_input_tokens": 9728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 29157,
+        "reasoning_output_tokens": 3670
+      },
+      "agent": "assembleur-programmes",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "search": false,
+      "prompt_bytes": 364985,
+      "request_sha256": "9f4f4aeca545ab6465a87294d4775861716e6de67432650407912857a38d197b",
+      "worker_duration_sec": 639.06,
+      "sha256": "3b76469387c3004253822b872e484be28f0c9c4965ba2f2cd9b5b0b8646a956e",
+      "duration_sec": 640.362
+    },
+    {
+      "stage": 3,
+      "name": "check_synthese",
+      "status": "ok",
+      "usage": null,
+      "duration_sec": 0.492
+    },
+    {
+      "stage": 4,
+      "name": "critique-finale.json",
+      "status": "ok",
+      "usage": {
+        "input_tokens": 214023,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24126,
+        "reasoning_output_tokens": 10726
+      },
+      "agent": "avocat-du-diable",
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "search": false,
+      "prompt_bytes": 814016,
+      "request_sha256": "3ca766ca0a076aa24b3f768f8e9ed22cff206d0e4da89abe9b7f3a5f60d8bf70",
+      "worker_duration_sec": 519.68,
+      "sha256": "774d3cceba4109e56fc53a9b0f7cb2386368ecbf097a8f3df2dfac79ad4cda75",
+      "duration_sec": 521.11
+    },
+    {
+      "stage": 4,
+      "name": "correction-differentielle.json",
+      "status": "ok",
+      "usage": {
+        "input_tokens": 201896,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22358,
+        "reasoning_output_tokens": 2547
+      },
+      "agent": "assembleur-programmes",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "search": false,
+      "prompt_bytes": 782335,
+      "request_sha256": "81a55ae451ea4e3b00bf2de7ffe922a0503edea7aa85f8175b7979e3615f90b1",
+      "worker_duration_sec": 456.08,
+      "sha256": "7d010143eefe786a60d04a44ae3e8b9302e463a42dfc6219bb322c4689dbeec0",
+      "duration_sec": 457.955
+    },
+    {
+      "stage": 4,
+      "name": "check_synthese_final",
+      "status": "failed",
+      "usage": null,
+      "error": "Non résolus : ['B01 — Le tendanciel national détaillé, les assiettes fiscales et les crédits effectivement annulables manquent pour démontrer le redressement primaire. Les trajectoires corrigées restent conditionnelles.', 'B02 — Le calendrier de la première paire est rétabli. Les échéanciers détaillés des autres équipements et les coûts d’exploitation par site ne figurent pas dans les extraits.', 'B03 — Les assiettes et barèmes des trois produits contestés restent insuffisamment documentés. Le financement prudent les exclut.', 'B04 — Aucun inventaire des aides effectivement supprimables ne permet de certifier les annulations. La suppression de C3S reste suspendue à leur constatation.', 'B05 — La ventilation annuelle du CIR et des exonérations reste à établir. La série proposée réconcilie le cumul sectoriel sous une convention explicite.', 'B08 — Les volumes par catégorie, les deux tarifs du vin et les assiettes de bière, prémix et jeux restent inconnus. Le financement prudent exclut leurs produits.', 'B09 — Les délibérations locales, les dépenses facultatives supprimables et les coûts de remplacement restent inconnus.', 'B10 — La perte d’amendes incluse dans le produit associatif net ne peut être isolée. Le besoin prudent demeure un minimum.', 'B11 — La portée juridique de l’exception applicable aux activités collectives ne peut être établie sur les seules pièces. L’expérimentation reste suspendue.', 'B12 — Les dépenses et recettes propres à la première phase du monopole ne sont pas ventilées. Son coût net demeure une variable explicite.', 'B13 — Les assiettes financières effectivement recouvrables après franchise et arbitrages restent inconnues. Les simulations proposées sont des tests de seuil.', 'B14 — Les puissances, durées d’utilisation, tarifs et coûts par réseau ne permettent pas de certifier les ventes de chaleur et la couverture des exploitants.']",
+      "duration_sec": 0.028
+    }
+  ],
+  "usage": {
+    "input_tokens": 518734,
+    "cached_input_tokens": 9728,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75641,
+    "reasoning_output_tokens": 16943
+  },
+  "duration_sec": 1620.408,
+  "fingerprint": "21c98df5ead03daf6ea5ed43eed6e21a040a7c9417affd323d5d07172769ea5a",
+  "references_sans_url": [
+    {
+      "theme_id": "05-logement-urbanisme",
+      "champ": "diagnostic_france.chiffres_cles[2]",
+      "source": "SDES (Sitadel3)"
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "champ": "diagnostic_france.chiffres_cles[3]",
+      "source": "USH (RPLS) et Cour des comptes (RPA 2026)"
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "champ": "diagnostic_france.chiffres_cles[4]",
+      "source": "ONRE / SDES"
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "champ": "service_public_foncier.benchmarks_references[2]",
+      "source": "BWO (Suisse) et OCDE Economic Surveys"
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "champ": "subsidiarite_incitative.benchmarks_references[0]",
+      "source": "MEF Italie et Fitch Ratings (2024)"
+    }
+  ],
+  "audit_sha256": "9234bedef11e10881c4139eff42b6498918391ffcc657bcdc2a933551b24e690",
+  "workdir": "run-e8cc4e47c16f4ddfa2ffb6ad902be45a",
+  "previous_usage": {
+    "input_tokens": 6252119,
+    "cached_input_tokens": 5920271,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129679,
+    "reasoning_output_tokens": 23226
+  },
+  "blocking_issues": 14,
+  "warnings": 22,
+  "exit_code": 1,
+  "error": "Non résolus : ['B01 — Le tendanciel national détaillé, les assiettes fiscales et les crédits effectivement annulables manquent pour démontrer le redressement primaire. Les trajectoires corrigées restent conditionnelles.', 'B02 — Le calendrier de la première paire est rétabli. Les échéanciers détaillés des autres équipements et les coûts d’exploitation par site ne figurent pas dans les extraits.', 'B03 — Les assiettes et barèmes des trois produits contestés restent insuffisamment documentés. Le financement prudent les exclut.', 'B04 — Aucun inventaire des aides effectivement supprimables ne permet de certifier les annulations. La suppression de C3S reste suspendue à leur constatation.', 'B05 — La ventilation annuelle du CIR et des exonérations reste à établir. La série proposée réconcilie le cumul sectoriel sous une convention explicite.', 'B08 — Les volumes par catégorie, les deux tarifs du vin et les assiettes de bière, prémix et jeux restent inconnus. Le financement prudent exclut leurs produits.', 'B09 — Les délibérations locales, les dépenses facultatives supprimables et les coûts de remplacement restent inconnus.', 'B10 — La perte d’amendes incluse dans le produit associatif net ne peut être isolée. Le besoin prudent demeure un minimum.', 'B11 — La portée juridique de l’exception applicable aux activités collectives ne peut être établie sur les seules pièces. L’expérimentation reste suspendue.', 'B12 — Les dépenses et recettes propres à la première phase du monopole ne sont pas ventilées. Son coût net demeure une variable explicite.', 'B13 — Les assiettes financières effectivement recouvrables après franchise et arbitrages restent inconnues. Les simulations proposées sont des tests de seuil.', 'B14 — Les puissances, durées d’utilisation, tarifs et coûts par réseau ne permettent pas de certifier les ventes de chaleur et la couverture des exploitants.']",
+  "finished_at": "2026-12-22T12:32:30+00:00"
+}
