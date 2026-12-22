@@ -1,0 +1,45 @@
+# Vision France · Programme 2027–2037
+
+L’application web permet de comparer 72 variantes, de lire 18 dossiers avec leur critique et de composer un programme à partir de quatre scénarios. Le [rapport d’audit](synthese/rapport-audit.md) classe les dossiers du plus fragile au plus solide.
+
+## Ouvrir l’application
+
+Depuis la racine du dépôt, avec Node.js 22.12 ou ultérieur, npm et uv, lancer dans PowerShell cette commande unique.
+
+```powershell
+npm.cmd --prefix web run launch
+```
+
+Elle installe les dépendances web, régénère les données locales et ouvre le navigateur. Sur macOS ou Linux, utiliser `npm` à la place de `npm.cmd`. Pour initialiser l’environnement Python sur une nouvelle machine, utiliser `uv sync --locked` avant le premier démarrage. Une fois les dépendances installées, `npm.cmd --prefix web run dev` suffit. Arrêter Vite avec Ctrl+C.
+
+## Lire les résultats
+
+- Les badges évaluent la qualité documentaire selon [cinq axes](scripts/jury_editorial.md). Le [fichier d’audit](synthese/audit-qualite.json) regroupe les mesures, les motifs des notes et les réserves du jury sur la cohérence globale.
+- Un taux de liens **non mesuré** signale une vérification réseau incomplète. Les codes HTTP et les erreurs DNS figurent dans l’onglet *Idées reçues & sources* de chaque thème. L’accessibilité d’une URL ne valide pas l’affirmation citée.
+- La synthèse employée pour cette édition est **provisoire**. L’[instantané de l’audit](synthese/instantane-audit/) conserve les pièces nécessaires pour reproduire les calculs dans un clone. Le [suivi de la synthèse](synthese/_resume.md) précise les réserves en cours.
+- Les montants représentent des Md€ constants 2026 par an, à cinq ans. Les bornes croisées sont calculées hors corrélations. Le solde sectoriel ajusté des doubles comptes ne suffit pas à estimer le déficit public au sens du SEC 2010.
+
+## Actualiser l’audit HTTP
+
+Depuis une machine avec accès réseau, exécuter les deux premières commandes pour contrôler les sources puis agréger les résultats. La troisième régénère les données et ouvre l’application.
+
+```powershell
+uv run --no-sync python scripts/audit_deterministe.py
+uv run --no-sync python scripts/aggregate_audit.py
+npm.cmd --prefix web run dev
+```
+
+Le contrôle réseau traite au plus deux requêtes simultanées par hôte. Il conserve les diagnostics et retourne un code non nul si la mesure reste incomplète. Vérifier la sortie avant l’agrégation. Si les dossiers ou la synthèse ont changé, il faut actualiser les évaluations concernées et leurs empreintes. L’agrégation refuse de reporter automatiquement les anciennes notes.
+
+## Vérifier la livraison
+
+```powershell
+uv run --no-sync pytest -q
+npm.cmd --prefix web test
+npm.cmd --prefix web run build
+npm.cmd --prefix web run qa
+```
+
+La commande de recette démarre la prévisualisation Vite sur le port 4173, parcourt les cinq vues dans Playwright, écrit les captures 1440 × 900 et 390 × 844 et le bilan dans [web/qa-screenshots](web/qa-screenshots/), puis ferme le navigateur et le serveur. Elle utilise Edge sous Windows. Sur les autres systèmes, installer Chromium depuis `web/` avec `npx playwright install chromium`. La variable `PW_CHANNEL` permet de choisir un autre canal disponible.
+
+L’[architecture éditoriale](web/DESIGN_SPEC.md) décrit les parcours et conventions. Les données compilées dans `web/src/generated/` et `web/public/data/` sont régénérables et exclues de Git.

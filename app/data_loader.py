@@ -34,13 +34,16 @@ def _synthesis(root: Path) -> Path:
     """Ne pas mélanger deux versions ni choisir arbitrairement un ancien run."""
     published = root / "synthese"
     resume = published / "_resume.md"
-    if any((published / f).exists() for f in (SCENARIOS, MATRIX, MODEL)) or not resume.is_file():
+    if any((published / f).exists() for f in (SCENARIOS, MATRIX, MODEL)):
         return published
-    active = re.search(r"`(logs/\.steps/synthese/run-[\w-]+)`", read(resume))
+    active = re.search(r"`(logs/\.steps/synthese/run-[\w-]+)`", read(resume)) if resume.is_file() else None
     if active:
         folder = root / active[1] / "final"
         if all((folder / f).is_file() for f in (SCENARIOS, MATRIX, MODEL)):
             return folder
+    snapshot = published / "instantane-audit"
+    if all((snapshot / f).is_file() for f in (SCENARIOS, MATRIX, MODEL, *DOCUMENTS[:2])):
+        return snapshot
     return published
 
 

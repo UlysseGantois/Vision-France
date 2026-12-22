@@ -1,0 +1,122 @@
+"""Compile les seuls champs publics nécessaires. Les textes longs sont chargés à la demande."""
+
+import sys
+from dataclasses import asdict
+from pathlib import Path
+
+WEB = Path(__file__).resolve().parents[1]
+ROOT = WEB.parent
+sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
+
+from app.engine import Engine, IMPACT, KINDS, choices
+from audit_deterministe import SYNTHESIS_FILES, THEME_FILES, fingerprints, resource, synthesis
+from audit_manifests import atomic_write, encode_json, read_json
+from check_synthese import MATRIX, MACRO, SCENARIOS, check_book
+
+# Pôles de navigation demandés pour cette édition, sans changer taxonomy.json.
+POLES = {
+    "Économie & Travail": (2, 6, 12, 14),
+    "Écologie & Territoires": (1, 4, 5, 13, 15),
+    "Régalien & Institutions": (3, 9, 10, 16, 17, 18),
+    "Social & Savoir": (7, 8, 11),
+}
+POLE = {n: title for title, numbers in POLES.items() for n in numbers}
+KINDS_UI = dict(zip(KINDS, ("conflit", "tension", "synergie")))
+PUBLIC = WEB / "public" / "data"
+GENERATED = WEB / "src" / "generated"
+
+
+def emit(path, value):
+    data = encode_json(value)
+    if not path.exists() or path.read_bytes() != data:
+        atomic_write(path, data)
+
+
+def edge(row):
+    return {**asdict(row), "kind": KINDS_UI[row.kind]}
+
+
+def compile_data():
+    base = ROOT / "themes"
+    taxonomy = read_json(base / "taxonomy.json")["themes"]
+    manifests = {t["id"]: read_json(base / t["id"] / "manifest.json") for t in taxonomy}
+    audit = read_json(ROOT / "synthese" / "audit-qualite.json")
+    grades = {t["theme_id"]: t for t in audit["themes"]}
+    if len(grades) != 18 or grades.keys() != manifests.keys():
+        raise ValueError("Le référentiel et l’audit des 18 thèmes divergent.")
+    source = synthesis()
+    ready = all((source / name).is_file() for name in SYNTHESIS_FILES)
+    if ready and fingerprints(source, SYNTHESIS_FILES) != audit["synthese"]["pieces_sha256"]:
+        raise ValueError("La synthèse a changé depuis le dernier audit. Actualiser la revue globale.")
+    matrix, scenarios, model = ([read_json(source / f) for f in (MATRIX, SCENARIOS, MACRO)]
+                                if ready else ({}, {}, {}))
+    engine = Engine(manifests, matrix, model)
+    cards = []
+    for theme in taxonomy:
+        tid = theme["id"]
+        grade = grades[tid]
+        folder = base / tid
+        if fingerprints(folder, THEME_FILES) != grade["pieces_sha256"]:
+            raise ValueError(f"{tid} a changé depuis la notation.")
+        manifest = manifests[tid]
+        options = []
+        for v in manifest["variantes"]:
+            amounts = v[IMPACT]
+            options.append({
+                "id": v["id"], "name": v["nom"], "axis": v["axe_strategique"],
+                "budget": {k: val for k, val in amounts.items() if k != "hypothese_chiffrage"},
+                "macro": {k: val["tendance"] for k, val in v["impacts_macro"].items()},
+            })
+        cards.append({
+            "id": tid, "title": theme["titre"], "pole": POLE[int(tid[:2])],
+            "options": options, "audit": {k: grade[k] for k in (
+                "moyenne", "verdict", "mots", "http", "sources_uniques", "notes", "confiance")},
+        })
+        references = {url: audit["liens"][resource(url)] for url in grade["urls"]}
+        emit(PUBLIC / f"{tid}.json", {
+            "diagnostic": manifest["diagnostic_france"], "variants": manifest["variantes"],
+            "dossier": (folder / "dossier.md").read_text(encoding="utf-8-sig"),
+            "critique": (folder / "notes/04_critique.md").read_text(encoding="utf-8-sig"),
+            "axes": grade["axes"], "defects": grade["defauts_majeurs"], "sources": references,
+        })
+    programs = []
+    for program in scenarios.get("programmes", []):
+        selection = choices(program)
+        result = engine.calculate(selection)
+        if (len(selection) != 18 or result.alerts[KINDS[0]] or result.adjusted != program["budget"]
+                or [r["id"] for r in result.corrections] != program["corrections_appliquees"]):
+            raise ValueError(f"Programme divergent — {program['id']}")
+        programs.append({
+            "id": program["id"], "name": program["nom"], "selection": selection,
+            "gates": len(program["conditions_suspensives"]), "budget": program["budget"],
+            "expectedAlerts": {KINDS_UI[k]: len(v) for k, v in result.alerts.items()},
+        })
+    emit(GENERATED / "catalog.json", {
+        "themes": cards, "poles": list(POLES), "programs": programs, "draft": source != ROOT / "synthese",
+        "date": audit["date_utc"], "http": audit["http"], "ready": ready,
+    })
+    emit(PUBLIC / "relations.json", {
+        "edges": [edge(e) for e in engine.edges], "required": [edge(e) for e in engine.required],
+        "corrections": model.get("corrections", []),
+    })
+    book = source / "scenarios-globaux.md"
+    has_book = ready and book.is_file()
+    if has_book:
+        markdown = book.read_text(encoding="utf-8-sig")
+        check_book(markdown, scenarios)
+        emit(PUBLIC / "book.json", {"markdown": markdown})
+    emit(PUBLIC / "comparison.json", {
+        "hasBook": has_book,
+        "programs": scenarios.get("programmes", []),
+        "review": audit["revue_globale"]["constats"],
+        "oat": model.get("charge_oat_et_spread", ""),
+        "coherence": (source / "coherence-budgetaire.md").read_text(encoding="utf-8-sig")
+        if ready else "",
+    })
+    print(f"{len(cards)} thèmes · {len(programs)} scénarios · {len(engine.edges)} relations")
+    if not ready:
+        print("Synthèse absente. Comparaison et consolidation partiellement indisponibles.")
+
+
+if __name__ == "__main__":
+    compile_data()
