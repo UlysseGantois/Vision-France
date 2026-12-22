@@ -1,0 +1,33 @@
+{
+  "theme_id": "14-numerique-ia",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les § 2.2 et 3.1 précisent les populations, distinguent les deux versions de l’étude sur le support client et séparent gains sur une tâche et emploi agrégé. Le § 6.3 distingue les incertitudes des priorités politiques. Le manifeste perd cette prudence quand il code une croissance du PIB positive pour D alors que sa propre explication dit le gain net incertain. Évaluation limitée aux trois pièces, sans vérification externe."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "La matrice du § 5.1 se traduit dans les décisions. B laisse la PME choisir et abandonner un essai, C engage un responsable public sur le dépôt et le recours. A réserve du calcul national et D partage des astreintes locales. Ces deux dernières variantes réutilisent toutefois le même mécanisme européen de secours après essai. Les crédits de A et la dotation de D, classés en fiscalité aux § 5.2 et 5.5, ne constituent pas deux leviers fiscaux distincts."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les § 3.2 et 3.3 distinguent les exemptions danoises de l’illectronisme français et tirent de l’échec allemand l’exigence d’une chaîne complète. Le § 5.5 précise qui conserve les compétences cliniques et municipales. En C, le § 5.4 finance la correction des données, mais laisse ouverte la procédure d’arbitrage si l’administration détentrice refuse de corriger, difficulté soulevée par la critique 04 au § 5.6."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "La critique 04 (§ 5.2) montre que le dernier décile seul aurait produit environ 0,469 Md€ à 1 %, au-delà du maximum annoncé de 0,200 Md€. Le § 5.4 refait le calcul et ramène le taux à 0,30 %. Le § 5.3 prévoit aussi de suspendre les bons sans fondement européen après 2030, conformément à 04 (§ 2.3). L’exigence de 04 (§ 9) reste partielle en C, où la suspension pour erreur grave est possible sans seuil publié ni taille d’échantillon."
+    },
+    "credibilite_chiffrage": {
+      "note": 4,
+      "justification": "Les quatre soldes centraux du manifeste et les cumuls du § 5.1 se recalculent. En C (§ 5.4), 52 Md€ × 0,30 % donnent 0,156 Md€ pour 0,336 Md€ de dépenses, soit −0,180 Md€ en 2032. En D (§ 5.5), les 0,210 Md€ de l’État et 0,105 Md€ des membres couvrent une même dépense finale, sans double compte ni recette consolidée. La couverture des soldes reste à arbitrer. En A, les 110 M€ par site demeurent sans quantité de machines ni devis comparable."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "En A (§ 5.2 et critique 04, § 10.1), chiffrer la première paire de sites à partir de charges à reprendre, des délais exigés et des heures de calcul réservées. Relier ces besoins au nombre d’accélérateurs, aux licences, à la puissance disponible et à un devis comparable.",
+    "En C (§ 5.4 et critique 04, § 5.6 et § 9), désigner l’autorité qui tranche un refus de correction, fixer le délai de réponse et publier avant déploiement les seuils de suspension et la taille de l’échantillon d’abandons par canal.",
+    "Dans le manifeste, revoir les tendances de PIB de B, C et D et d’emploi de C à la lumière du § 6.3. Coder les effets nets incertains comme tels et distinguer les 2 679 ETP nécessaires à l’accueil des créations nettes d’emploi."
+  ]
+}

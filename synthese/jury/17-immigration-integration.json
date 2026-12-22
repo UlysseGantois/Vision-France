@@ -1,0 +1,33 @@
+{
+  "theme_id": "17-immigration-integration",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les § 2.2 et 2.3 distinguent les millésimes des premiers titres, les visas et les prises de poste. Le quotient annuel de 9,8 % est correctement séparé du suivi individuel des éloignements. Le § 6.3 distingue observations, incertitudes et choix de société. Le manifeste perd une partie de cette prudence en qualifiant de « certain » le coût central de la variante 3 dans son effet sur le thème 12, alors que le § 5.4 chiffre la sensibilité aux tarifs et aux durées."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "Les § 5.1 à 5.5 opposent quatre décisions identifiables. La variante 1 accepte des postes vacants, la 2 réoriente les recrutements à volume constant, la 3 garantit une formation accessible et la 4 ouvre une voie de régularisation. La distinction territoriale est moins nette pour la 4, où seuls les moyens de contrôle et d’accueil varient localement. Les rubriques fiscales des variantes 1, 2 et 4 reconduisent les prélèvements ordinaires et décrivent surtout leur comptabilisation."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les § 3.2 et 5.3 expliquent pourquoi la sélection canadienne des candidats ne valide pas le classement français des postes. Le bail indépendant et le contrôle des trajets répondent au risque d’isolement documenté en Suède au § 3.3. Le § 5.4 traduit les cours en 834 équivalents temps plein pédagogiques et deux millions d’heures de garde. Les capacités locales restent à démontrer, notamment les solutions résidentielles disponibles pour 5 000 prises de poste avec 500 rénovations par an."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "À l’objection du § 4.2 de la critique sur la proportionnalité du supplément de 1 000 €, le § 5.3 répond par un guichet gratuit, 5 000 prises de poste au lieu de 20 000 et zéro recette nouvelle. Le § 5.4 corrige aussi la demi-couverture de garde relevée au § 5.2 de la critique. En revanche, la ventilation demandée au § 6.2 de la critique reste incomplète. Le § 5.5 isole l’inspection mais regroupe dans un même coût d’instruction la reconduction du dispositif temporaire et son élargissement."
+    },
+    "credibilite_chiffrage": {
+      "note": 4,
+      "justification": "Au § 5.5, 3 780 équivalents temps plein × 22 500 € × 25 % donnent 0,0212625 Md€ de recettes conditionnelles. Après 0,054175 Md€ de dépenses, le solde direct des administrations publiques consolidées est bien de −0,0329125 Md€ en 2032. Le cumul prudent de 0,153725 Md€ au § 6.1 inclut la préparation et suit les cohortes. Le financement général reste à arbitrer. Au § 5.2, la perte fiscale centrale dépend de 1 000 admissions évitées sans scénario de demande montrant quand le plafond devient contraignant."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "Variante 1, § 5.2. Relier la perte fiscale à une demande sans réforme par catégorie de titre. Sur le périmètre indicatif et si chaque admission évitée est taxable, il faudrait 17 935 admissions potentielles pour en écarter 1 000 avec un plafond de 16 935, contre 15 791 visas observés en 2025. Tester aussi les exemptions et reports entre statuts.",
+    "Variante 2, § 5.3. Établir pour un bassin pilote un bilan annuel des ménages déjà logés, des logements réellement libres, des rotations et des trajets compatibles. En déduire le volume de priorités réalisable et la règle de suspension si les disponibilités baissent.",
+    "Variante 4, § 5.5 et critique § 6.2. Chiffrer séparément les dossiers relevant de la poursuite du régime temporaire, ceux ajoutés par l’élargissement et les coûts d’inspection. Pour chaque groupe, déduire les décisions et frais d’instruction qui auraient déjà relevé des autres voies d’admission."
+  ]
+}

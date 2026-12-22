@@ -1,0 +1,33 @@
+{
+  "theme_id": "18-europe-politique-etrangere",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les §§ 2.2, 3.1 et 6.3 distinguent exécution et prévision budgétaires, gains modélisés du marché unique et choix de réciprocité. Le § 3.3 précise pourquoi les décaissements en Afrique subsaharienne ne permettent pas d’isoler un effet au Sahel. Le manifeste va plus loin que les preuves présentées en B. Il classe l’effet sur le PIB et l’emploi comme positif alors que la fréquence des pannes, la disponibilité réelle et les dépenses évincées restent inconnues."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "La matrice du § 5.1 et les sacrifices du § 6.1 distinguent l’accès réciproque des prestataires en A, le choix local de l’exploitant en C et deux réponses à la pénurie. B et D partagent les essais et le contrôle des fournisseurs, mais le dernier équipement revient à l’allocataire européen en B et reste sous décision française en D. Les mécanismes « fiscalite » du manifeste reprennent la même ressource RNB en A et B et désignent des dépenses directes en C et D. Cette rubrique apporte peu de différenciation supplémentaire."
+    },
+    "transposabilite_france": {
+      "note": 3,
+      "justification": "Les §§ 3.2 et 5.2 circonscrivent le précédent néerlandais et proposent de comparer des professions proches déployées à des dates différentes. Pour B, l’exception tarifaire ibérique et les jalons espagnols renseignent sur la négociation et le paiement. Aucun des deux cas ne mesure la livraison physique lors de pannes simultanées. Le § 5.3 prévoit un exercice, mais laisse à définir le décideur, le départage et le délai maximal pour un équipement précis."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "La critique 04 (§§ 5.2 et 6.2) récuse 0,100 Md€ d’économies sans contrat identifié en C et une imputation fiscale intégrale en D. Les §§ 5.4 et 5.5 retirent l’économie, incluent la formation locale dans le don et remplacent le crédit de 0,050 Md€ par 0,020 Md€ d’essais collectifs. Le manifeste reprend ces corrections. En A, le § 5.2 énumère les fonctions concernées sans répartir les 200 ETPT comme le demandait la critique au § 3.5."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "En B (§ 5.3), 10 lots × 20 M€ × 16,2 % de financement RNB donnent 32,4 M€ de contribution française. Avec 20 M€ de fonctionnement et 50 M€ de réception, le solde français atteint −102,4 M€ hors activation, conforme au manifeste. Aucun double compte du programme européen ni de la formation locale en C. Le financement national reste à arbitrer au § 5.1. En C, les conventions actives du § 5.4 expliquent 60 M€ de fonctionnement cumulé sur les 80 M€ du profil commun."
+    }
+  },
+  "verdict": "A_RENFORCER",
+  "defauts_majeurs": [
+    "Réconcilier les §§ 5.1, 5.4, 6.1 et le manifeste de C. De 2028 à 2032, (2 + 4 + 6 + 8 + 10) conventions actives × 2 M€ donnent 60 M€. Avec 600 M€ de dons et 30 M€ d’ateliers, le cumul atteint 690 M€. Pour conserver les 710 M€ affichés, détailler par exercice les 20 M€ supplémentaires de préparation ou de coûts fixes.",
+    "Soumettre B et D (§§ 5.3 et 5.5) à la même panne simultanée sur un réseau français et un réseau voisin. Désigner l’autorité d’affectation, simuler le départage et comparer les délais de transport et de remise en service au seuil d’interruption admissible, en incluant les coûts privés de D.",
+    "Revoir les tendances de PIB et d’emploi dans impacts_macro de B. À partir du § 6.3, documenter la fréquence des interruptions, la production préservée et l’activité évincée par le financement. Classer le signe net comme incertain tant que ces effets ne sont pas comparés."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "theme_id": "12-fiscalite-finances-publiques",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Le § 2.2 distingue comptes annuels, dette trimestrielle et prévisions, ainsi que les périmètres français et OCDE des prélèvements. Les § 3.1 et 3.3 explicitent les limites causales des comparaisons et l’asymétrie des variations de TVA. Le § 6.3 sépare faits, incertitudes et valeurs. En revanche, aucun résultat présenté ne permet de calibrer les 70 à 80 % de rendement conservé sur l’hébergement au § 5.3."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "La matrice du § 5.1 sépare la source des fonds de leur emploi. La baisse de CFE financée par les séjours et la contribution sur les transmissions modifient des assiettes distinctes. Les variantes 1 et 3 arbitrent entre solde et patrimoine public, mais reprennent toutes deux l’extinction de conventions et le contrôle de leur remplacement fiscal. Au § 5.2, ces conventions fournissent 100 des 190 M€ de gains bruts centraux. Le chevauchement signalé en 04 § 7.1 reste donc substantiel, même si les variantes sont exclusives."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les § 3.2 et 5.2 retiennent du frein suisse le suivi des écarts en préservant le vote annuel français. Le dossier distingue aussi l’assiette allemande de la CFE et refuse d’appliquer aux successions les coefficients nordiques sur la fortune. Au § 5.3, le paiement préalable et les recours sont prévus, mais le barème de sortie de l’allocation et les ratios de ressources propres par catégorie de collectivités restent à établir."
+    },
+    "integration_avocat_du_diable": {
+      "note": 5,
+      "justification": "À l’objection de 04 § 3.4 sur le taux de TVA de 15 %, le § 5.3 répond par un passage direct de 10 à 20 % limité à l’hébergement éligible, avec compensation recalibrée et dégrèvement différé. Le § 5.4 répond à 04 § 4.2 en comptant huit sites début 2033 et 24 − 4 − 1 = 19 M€ disponibles pour les travaux. Le § 5.5 reconstruit les remboursements réclamés en 04 § 5.5 et explique le passage de +25 M€ en solde public à −1,25 M€ en trésorerie."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "Les quatre soldes centraux du manifeste concordent avec les § 5.2 à 5.5. Au § 5.3, 14 Md€ HT de ventes finales admissibles × 10 points × 75 % donnent 1,050 Md€. Après 0,400 Md€ de moindre CFE et 0,650 Md€ de dépenses, le solde consolidé est nul, sans doubler la compensation interne. Cette égalité suppose un produit stable puisque le dégrèvement dépend de l’année précédente. Les portefeuilles de conventions et les 5 000 bénéficiaires du § 5.5 restent hypothétiques, avec un effet décisif sur le signe des soldes."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "Aux § 5.2 et 5.4, établir un inventaire commun des conventions par bénéficiaire, échéance, obligation résiduelle et montant externe net. Isoler les conventions communes aux deux options et publier le solde de la variante 1 sans extinction, soit −60 M€ en 2032 à achats et coûts centraux inchangés.",
+    "Au § 5.3 et dans l’hypothèse budgétaire du manifeste, simuler le décalage d’un an de la CFE. Si la TVA supplémentaire passe de 1,050 à 0,700 Md€, le dégrèvement déjà fixé à 0,400 Md€ et les dépenses de 0,650 Md€ créent un déficit de 0,350 Md€ cette année-là. Afficher la correction de l’exercice suivant.",
+    "Au § 5.5, simuler conjointement les droits ordinaires et la contribution par bénéficiaire. Ventiler les pertes dues au plafond, aux imputations, aux comportements et aux irrécouvrables. À effectif et coûts centraux, conserver 60 % des 250 M€ théoriques au lieu de 70 % suffit à annuler le gain de 25 M€."
+  ]
+}

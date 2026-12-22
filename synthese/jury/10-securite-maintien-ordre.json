@@ -1,0 +1,33 @@
+{
+  "theme_id": "10-securite-maintien-ordre",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Le §2.2 distingue victimes, infractions et activité des services. Le §3.2 restitue la révision de Grip à −5,2 % puis l’estimation de +0,9 % dont l’intervalle inclut zéro. Le §6.3 sépare ces résultats des effets nationaux incertains et des choix de priorité. Au §4, idée reçue 2, le rapprochement des enregistrements de 2025 et de la victimation de 2024 laisse toutefois la divergence entre les séries sans mesure comparable."
+    },
+    "differenciation_variantes": {
+      "note": 5,
+      "justification": "Les §§5.1 à 5.5 et le manifeste identifient quatre décisions distinctes. A2 et A3 libèrent des heures sous commandement national, B2 et B3 financent des priorités communales, C1 et C3 mutualisent l’expertise judiciaire et D2 confie l’examen extérieur au Défenseur des droits. D reste accessible sans accord du maire. Le §6.1 explicite les sacrifices et le §6.2 repère les remplacements et locaux potentiellement communs. A5, B5 et D4 examinent respectivement les effets du redéploiement, les usages locaux et les suites d’incidents."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Le §3.2 distingue les compétences de la police locale belge de celles des maires français. B1 traduit cette limite en conventions distinctes avec participation du procureur. D2 et D3 adaptent le précédent britannique aux pouvoirs du Défenseur des droits et aux délais de conservation. En revanche, la continuité de la liaison britannique en manifestation entre 2013 et 2023 renseigne peu sur les blessures évitées et D4 précise surtout la revue après incident."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "Face à l’objection de 04 §2.2, A3 remplace le million d’heures promis par 500 emplois × 1 400 heures, soit 700 000 heures-agents. C4 et D3 reprennent les corrections de 04 §§4.2 et 5.2 avec quatre et quarante lots par an sur cinq ans. D2 suit l’ancienneté des affaires, mais le contrôle de l’exhaustivité des transmissions demandé en 04 §5.1 reste sans procédure. Les incidents omis échappent à cet indicateur."
+    },
+    "credibilite_chiffrage": {
+      "note": 4,
+      "justification": "Les quatre fourchettes du manifeste concordent avec les volumes des §§5.2 à 5.5. Pour B, 0,096 de fonctionnement + 0,020 d’investissement + 0,010 de transferts donnent 0,126 Md€ 2026 par an, répartis entre État (0,0656) et collectivités (0,0604) sans double compte. Les 0,005 Md€ judiciaires conditionnels de C relèvent du thème 09. Le §5.1 exclut les saisies des recettes et réserve le calcul du B.9 définitif. Les crédits ordinaires à arbitrer restent sans redéploiement identifié et les coûts employeurs par statut à établir."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "Au §4, idée reçue 2, comparer sur deux millésimes communs la même atteinte, la même population et les taux de plainte VRS révisés. Si les séries ne le permettent pas, préciser quelle comparaison manque.",
+    "En B2 (§5.3), publier le barème de péréquation et tester le reste à charge selon le potentiel financier. [Estimation ordre de grandeur] Même avec les salaires intégralement couverts, un bassin prioritaire de cinq agents et trois sites conserverait 0,000154 Md€ 2026 par an à payer, soit 20 % × (120 000 + 100 000) + 5 × 5 000 + 3 × 5 000 + 50 000 + 20 000 €.",
+    "En D2 à D4 (§5.5), préciser les incidents graves à transmettre, désigner un contrôleur extérieur habilité et prévoir un rapprochement entre incidents consignés et saisines reçues. Fixer un délai de relance compatible avec l’effacement des images et publier les écarts inexpliqués."
+  ]
+}

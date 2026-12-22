@@ -1,0 +1,33 @@
+{
+  "theme_id": "01-energie-climat",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les § 2.2 et 6.3 distinguent émissions territoriales, empreinte importée, incertitudes de coût et choix de répartition du risque. Le § 3.2 précise la limite du contrefactuel suédois. Un écart reste inexpliqué dans les indicateurs 1 et 4, repris au manifeste. À périmètre identique, 547,5 TWh × 19,6 gCO₂e/kWh donnent 10,73 Mt, contre 10,9 annoncées."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "La matrice du § 5 distingue qui investit et qui absorbe une perte. La garantie souveraine de V1, le dividende de V2, le risque commercial privé de V3 et la mutualisation locale de V4 impliquent des arbitrages différents. La majoration de la même accise gaz en V1, V3 et V4 (mécanisme 5) et les contrats industriels en V1 et V3 réduisent toutefois la diversité des instruments."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les § 3.2–3.3 débouchent sur des conditions concrètes. Les faillites britanniques motivent la garantie de remplacement de V3 et le cas danois conduit V4 à exiger une demande dense, 70 % de souscriptions et une source de secours. Le manifeste identifie les collectivités responsables. Le passage à 70 lots opérationnels en 2032 reste hypothétique faute de recensement des bassins français réunissant ces conditions."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "En réponse au § 2.2 de la critique, V1 remplace le prêt direct à 4 % par le prêt garanti du Fonds d’épargne et inscrit 10 Md€ × 3 % de bonification, faisant passer le solde de +0,31 à −0,09 Md€. V4 répond au § 5.2 en séparant les comptes marchands et en ajoutant 15 €/MWh de renouvellement et secours. La couverture des pertes thermiques et de la dette résiduelle reste à démontrer dans le tarif de 40 €/MWh."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "Les quatre soldes centraux du § 6.1 concordent avec le manifeste. V3 déduit bien les 0,20 Md€ d’aide des 0,60 Md€ investis pour isoler 0,40 Md€ privés hors solde public. En V2, après restitution intégrale du carbone, 8 milliards de litres × 0,045 €/L financent exactement 0,075 Md€ de gestion, 0,015 d’intérêts et 0,270 de baisse électrique. Cette égalité tient au recalibrage. Les 15 millions d’opérations ne sont toujours pas reliées aux versements trimestriels, objection du § 3.2 de la critique."
+    }
+  },
+  "verdict": "A_RENFORCER",
+  "defauts_majeurs": [
+    "V1, réponse au § 2.2 et objections du manifeste. À 100 TWh, ajouter 1,9 €/MWh rapporte 0,19 Md€ et laisse 0,10 Md€ de déficit annuel. Préciser le déficit accepté ou porter le correctif à 2,9 €/MWh à volume constant pour équilibrer le compte.",
+    "V2, mécanismes 1 à 3 et tableau SEC. Définir la trajectoire du prix cible et la référence de départ en 2028 faute de douze mois antérieurs d’enchères documentés. Distinguer dossiers, virements trimestriels et coûts fixes du système informatique, puis recalculer la baisse électrique finançable selon les volumes constatés.",
+    "§ 6.1 et champs impacts_macro.emissions_ges du manifeste. Les quatre variantes annoncent une baisse sans comparaison chiffrée commune. Estimer les émissions évitées en 2032 et 2037 face à une même trajectoire de référence en distinguant disponibilité du parc existant, substitutions, effacements nets du rebond et chaleur effectivement livrée. Exclure toute production EPR2 à ces échéances."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "theme_id": "15-culture-tourisme-amenagement",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les § 2.2 et 4 distinguent bien les jeunes ayant utilisé le pass des utilisateurs interrogés sur la poursuite de leurs pratiques. Le § 3.1 sépare aussi la baisse des prix à Lisbonne du retour au bail. Le § 6.3 explicite les choix de valeur. En revanche, le manifeste de D classe l’effet sur l’emploi comme positif en invoquant l’objectif du programme, alors que le § 3.2 ne permet d’attribuer ni les nuitées autrichiennes ni les investissements suisses à un gain d’emploi."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "Pour un même bâtiment au § 5.1, A privilégie le retour des scolaires, B un atelier de production, C les créneaux des habitants et D les débouchés hors saison. Le zonage de C et les aides dégressives de D traduisent des arbitrages opposés sur les flux. Les § 5.4 et 5.5 réutilisent toutefois la même contribution facultative par nuitée et les mêmes conventions de bassin. Changer la saison et le tarif différencie peu le financement."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les § 3.2 et 5.4 tirent de Berlin un ciblage des exploitations commerciales, subordonné en France à la preuve locale de pénurie, avec recours et suivi des communes voisines. Le coefficient berlinois reste local. Pour B, les comparaisons du manifeste avec la BBC, la politique régionale suisse et le fonds patrimonial britannique éclairent peu l’effet des aides sur les journées payées. Les § 5.1 et 5.3 conditionnent justement le lancement à la qualification européenne des aides."
+    },
+    "integration_avocat_du_diable": {
+      "note": 5,
+      "justification": "La critique 04 (§ 4.3 et 4.5) contestait les économies liées à 275 aides échues et le financement du spectacle vivant par la vidéo transfrontalière. Le § 5.3 supprime cette économie, réserve les 0,0242 Md€ de vidéo à 121 œuvres éligibles et chiffre à 0,009 Md€ le repli sur la billetterie. Le § 5.4 répond au conflit entre conservation de dix-huit mois et suivi à deux ans (04, § 5.4) par des agrégats anonymes puis des sources autonomes. Le § 5.5 transfère le risque de crédit au prêteur hors APU et prévoit l’arrêt du volet sans prêteur, conformément au § 6.4 de 04."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "Les soldes centraux du manifeste concordent avec le § 6.1, préparation de 2027 incluse dans les cumuls. En C (§ 5.4), 60 × 600 000 × 80 % × 93,75 % × 2 € donnent 0,054 Md€ par an pour 0,060 Md€ de dépenses consolidées en 2032. Les 0,006 Md€ de missions générales restent à couvrir. En D, les 0,090 Md€ d’encours du prêteur restent hors comptes publics, sans double compte. Les mêmes taux d’éligibilité et de recouvrement servent aux deux saisons sans observation locale. En A, le million de foyers-équivalents ne découle pas des bornes historiques du § 5.2."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "A (§ 5.2) — Croiser les recettes basses et les engagements centraux avant de limiter l’ajustement à trois chantiers. [Estimation ordre de grandeur] En Md€ constants 2026 par an, 0,200 d’impôt brut − 0,0018 de ventes évincées − 0,2598 de dépenses donnent un solde de −0,0616. Publier la distribution fiscale simulée et les tranches encore révocables à ce niveau de recettes.",
+    "C et D (§ 5.4 et 5.5) — Reconstituer séparément les nuitées de pointe et de saison établie par collectivité et régime. Distinguer exemptions, reports et impayés, puis chiffrer les travaux à différer si la contribution votée reste sous le plafond.",
+    "D (§ 5.5 et manifeste, impacts_macro.emploi) — Classer l’effet net sur l’emploi comme incertain. Comparer les trajectoires salariales des résidents avec celles de bassins semblables non aidés avant et après le programme, en isolant les reports entre vallées et entre saisons."
+  ]
+}

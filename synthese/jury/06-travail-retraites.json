@@ -1,0 +1,33 @@
+{
+  "theme_id": "06-travail-retraites",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les § 2.2, 3.1 à 3.3 et 6.3 distinguent les millésimes des observations, les résultats des évaluations et les choix de redistribution. Le contre-exemple danois nuance utilement les effets des entretiens précoces. Au § 4, la hausse de 8,2 points de l’emploi des 60–64 ans en France ne suffit pas à isoler l’effet du recul de l’âge. L’idée reçue n° 7 compare les retraités aux actifs, alors que le taux de référence porte sur toute la population. Le manifeste reformule cette affirmation."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "Au § 5, V1 assure le revenu après rupture et V3 fait garantir la paie entre missions par les employeurs. Les deux financent des formations, mais V3 les subordonne au CDI garanti. V2 transfère une partie des pensions élevées aux salariés exposés, V4 fait porter le risque financier aux épargnants. La case « rester dans l’emploi occupé » décrit mal V4, dont les droits sont portables et dont seul le compte épargne-temps organise directement la fin de carrière."
+    },
+    "transposabilite_france": {
+      "note": 3,
+      "justification": "Les § 3.2 et 5 traduisent l’expérience danoise en besoins de conseillers et la leçon espagnole en garantie de paie mensuelle. La capacité locale reste à établir. V3 prévoit 5 000 salariés formés dans 100 groupements, soit 50 par structure en un an, face à un stock moyen historique d’environ 28 salariés par structure au § 2.2. La critique C2.1 et C3 demandait de distinguer recrutements, salariés déjà présents et renouvellements de formation, puis de vérifier la solvabilité des employeurs français."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "Le § 5 et les objections intégrées au manifeste reprennent les corrections majeures. Après A2 et A7, V1 remplace l’assiette de 225 Md€ par une estimation centrale de 102,4 Md€ et réduit les volumes à 40 %. Après C2.3 et C7, V3 retire toute économie non certifiée. V4 corrige le calendrier des cohortes et supprime la redevance contestée en D2.4. Deux objections du § 9 de la critique restent ouvertes, le montant résiduel de V2 après les droits existants et la classification des fonds de V4 hors administrations publiques."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "Les calculs centraux du § 5 concordent avec le manifeste. En V1, 0,40 % de 102,3504 Md€ moins 0,368 Md€ donne +0,041 Md€ avant incidence sur l’IS et environ −0,010 Md€ après le test. En V2, 2 % de 24 Md€ moins 0,036 Md€ de pertes sociales et 0,332 Md€ de dépenses donne +0,112 Md€. Avec l’assiette basse de 15 Md€ à charges centrales inchangées, le solde tombe à −0,068 Md€. Les scénarios appariés du § 6.1 masquent ce risque. La ventilation hypothétique des pensions ne valide pas le rendement. Le dossier sépare correctement la réserve privée de V3 du coût public annuel et laisse le déficit général des retraites hors des soldes."
+    }
+  },
+  "verdict": "A_RENFORCER",
+  "defauts_majeurs": [
+    "V2, § 1 et § 5, mécanismes 1 à 3. Trancher entre diagnostic universel et accès limité aux expositions graves. Simuler les 4 800 € résiduels après retraite progressive, C2P et indemnités, expliquer pourquoi 15 000 des 40 000 bénéficiaires entraînent une perte de cotisations et publier le solde à dépenses constantes pour chaque assiette.",
+    "V3, § 5, mécanismes 2 et 4. Séparer le flux annuel de personnes formées du stock de CDI garantis. Recalculer les trois mois de réserve sur la masse salariale réellement couverte et tester la perte du premier client à partir des comptes des groupements pilotes, comme demandé en C2.2 et C3.",
+    "V4, § 5 et manifeste, impact budgétaire. Conditionner explicitement le classement hors administrations publiques des 0,540 Md€ de versements à l’analyse de la gouvernance, du contrôle et des risques supportés par les affiliés. Demander l’avis de classement prévu en D7 et au § 9 de la critique avant toute consolidation."
+  ]
+}

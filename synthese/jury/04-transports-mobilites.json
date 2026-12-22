@@ -1,0 +1,33 @@
+{
+  "theme_id": "04-transports-mobilites",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Le §2.2 distingue le parc électrique des ventes d’un mois et signale les deux chiffres du malus 2025. Le §3.2 confronte les estimations allemandes du report modal. Le §6.3 sépare observations, hypothèses et choix de solidarité. Au §4, idée reçue 4, un trafic inférieur de 24 % aux prévisions sur six LGV ne suffit toutefois à établir ni leur rentabilité moyenne ni leur bilan carbone."
+    },
+    "differenciation_variantes": {
+      "note": 5,
+      "justification": "La matrice du §5 et les sacrifices du §6.1 distinguent quatre décisions concrètes. V1 concentre les travaux sur les corridors, V3 finance un aller-retour même en faible densité. V2 renchérit le passage en pointe, V4 subventionne le changement de motorisation en acceptant la congestion. Les cars servent à remplacer des trains pendant les travaux en A4, à offrir une alternative avant péage en B4 et à desservir des pôles essentiels en C1. Ces usages justifient le recours au même moyen."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Le §3.2 limite la portée du fret transalpin suisse et des prix espagnols de grande vitesse pour les TER. Il relie le contraste Stockholm–Göteborg aux possibilités de substitution. V2 B2 et B5 prévoient une loi nouvelle et des marchés réversibles après Écomouv’. Pour V3, les exemples vélo-train et tarifaires du manifeste éclairent le rabattement mais renseignent peu sur la capacité à assurer 16 millions de courses à la demande en France."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "À l’objection de la critique D.2 sur les 1,2 Md€ de malus supplémentaires, V4 D1 et le manifeste répondent par zéro recette acquise et une simulation déduisant le malus perdu sur les achats évités. V3 C2 corrige aussi la confusion entre trajet et course relevée en C.2 et ajoute 10 M€ de secours. La demande du §12 C reste partiellement traitée, faute de délais de retour contractuels et d’indicateur de coût par aller-retour réussi."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "Les quatre soldes centraux du manifeste concordent avec le §5. En V2, 6 Md de km × 80 % × 0,10 € et 60 M de passages × 3 € donnent 0,660 Md€. Après 0,5509 Md€ de dépenses, le solde B.9 des administrations publiques atteint +0,1091 Md€ en 2032, mais le cumul reste à −0,272 Md€. Les assiettes restent hypothétiques et le financement initial est renvoyé au thème 12. En V1, SNCF Réseau est inclus dans le périmètre, mais les 24 € nets par train-km ne détaillent pas les péages et loyers. Le risque de double compte signalé au §2.2 de la critique reste donc invérifiable."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "V1 A4 et critique §8.1. Rapprocher sur un contrat régional la compensation brute, les péages supplémentaires reçus par SNCF Réseau, la maintenance et les loyers. Préciser dans quel cas ajouter les 0,400 Md€ ponctuels de rames et vérifier que les cars de substitution ne sont facturés qu’une fois.",
+    "V2 B1–B5. Tester un tronçon et un cordon pilotes avec comptages par catégorie, exclusions locales et hypothèses de détour distinctes. La facturation à blanc ne mesure pas à elle seule la réaction au prix. Prévoir un suivi après mise en paiement, un seuil public de suspension et un échéancier de trésorerie pour le démarrage.",
+    "V3 C1–C2 et critique C.5. Chiffrer par bassin les moyens du transport à la demande en plus des 2 250 conducteurs de cars. La critique estime déjà la charge à environ 5 700 équivalents temps plein avant les trajets d’approche. Fixer les destinations et créneaux garantis, le délai de secours et le coût par aller-retour réussi."
+  ]
+}

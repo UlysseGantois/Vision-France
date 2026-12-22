@@ -1,0 +1,31 @@
+{
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "constats": [
+    {
+      "titre": "Les quatre soldes se recalculent, mais les tests du modèle portent sur d’autres programmes",
+      "preuve": "Dans final/scenarios-globaux.json, P1 à P4 désignent, dans l’ordre, Capacités essentielles, Offre et transitions, Bassins de vie et Sobriété. Chaque programme retient un choix par thème et les quatre utilisent les 72 variantes une fois chacune. [Estimation ordre de grandeur] Somme des recettes moins les dépenses des 18 manifest.json, après application unique des corrections pertinentes C001 à C014 de final/modele-macro.json. Les soldes centraux de 2032 sont de −15,45025, −3,6065, −8,567 et −8,9007125 Md€ constants 2026/an (critique-finale.json, W01).",
+      "limite": "En comparant les identifiants de variantes de choix et de stress_tests, le test le plus proche de chaque programme partage respectivement 14, 7, 8 et 6 choix sur 18. Il faut rejouer les chocs sur les sélections réelles avant de comparer leur résistance. Les bornes croisées de W01 ne donnent aucune probabilité d’excédent."
+    },
+    {
+      "titre": "La baisse de la dette dépend surtout d’un effort national encore à financer",
+      "preuve": "Les champs passage_sec_tresorerie et calendrier de final/scenarios-globaux.json retiennent tous une croissance nominale de 3,02 % et les mêmes taux apparents. [Estimation ordre de grandeur] En 2032, les efforts primaires arrondis de 3,45, 4,14, 3,58 et 3,76 points, multipliés par le PIB conventionnel de 3 221,6 Md€ puis divisés par 100, exigent respectivement 111,15, 133,37, 115,33 et 121,13 Md€ constants 2026/an (critique-finale.json, B01 et W04).",
+      "limite": "Cet effort national H est distinct du coût G des politiques nouvelles. P2 sollicite les aides économiques pour les deux objectifs sans inventaire des paiements annulables (B04). Les cibles de déficit relèvent d’un choix politique. Leur réalisation exige des mesures annuelles distinctes pour H et G, un contrôle des dépenses nettes et une trajectoire après 2032. B01 reste dans correction-differentielle.json, non_resolus."
+    },
+    {
+      "titre": "Le montant à voter et la trésorerie ne se déduisent pas du seul solde",
+      "preuve": "Dans P1, la condition D029 de final/scenarios-globaux.json conserve 6,06 Md€ pour le foncier. [Estimation ordre de grandeur] Après retrait du gage PTZ par C005, le soutien central atteint 6,06 + 0,65 = 6,71 Md€ constants 2026/an. C006 laisse ce solde inchangé. Pour le programme entier, les acquisitions financières industrielles de D016 portent le besoin de trésorerie avant couverture à 15,45025 + 2,50 = 17,95025 Md€ en 2032 (final/modele-macro.json, corrections et besoin_financement, critique-finale.json, W08).",
+      "limite": "Aligner D029 sur le montant corrigé sans retirer deux fois le PTZ. Un reclassement des acquisitions en transferts dégraderait le solde SEC à décaissement égal. Pour P2 et P4, seule la variation annuelle des avances ou créances entre dans le passage à la trésorerie. Le profil de P4 reste à rapprocher des cohortes fiscales (W15)."
+    },
+    {
+      "titre": "Les dates de démarrage modifient les dépenses et les livraisons de 2032",
+      "preuve": "Le calendrier de final/scenarios-globaux.json place en 2029 la première commande de calcul de P1 et les premiers contrats écologiques de P2. [Estimation ordre de grandeur] Le manifeste calcul-strategique-public prévoit déjà deux livraisons en 2028 et leur renouvellement en 2032 pour 2 × 0,110 = 0,220 Md€. À 6 000 signatures par an, quatre cohortes de contrats-ecologiques-bassin donnent 24 000 × 15 000 € = 0,360 Md€ constants 2026/an en 2032, contre 0,450 pour cinq (critique-finale.json, B02 et B06).",
+      "limite": "Dans P4, les 70 lots de chaleur en service supposent des engagements dès 2028 et un délai de 24 mois, alors que le déploiement figure en 2030 (B14). Les corrections proposées restent distinctes des calendriers du dossier final. Vérifier les marchés et les dates de réception avant de retenir les volumes, puis reporter les paiements résiduels jusqu’à extinction."
+    },
+    {
+      "titre": "Des recettes sous condition réduisent déjà le besoin affiché des programmes territoriaux",
+      "preuve": "P3 exclut le produit associatif des ressources permanentes dans choix, thème 11, mais budget le conserve. [Estimation ordre de grandeur] Sa neutralisation porte le besoin à 8,567 + 0,180 = 8,747 Md€ constants 2026/an, dont 40 % × 8,747 = 3,4988 à dégager localement. Dans P4, si D060 reste ouverte, remplacer le solde commercial par le coût net C1 de la préparation donne 8,9007125 + 0,470 + C1 = 9,3707125 + C1, avant tout autre ajustement (final/scenarios-globaux.json, financement et conditions_suspensives, critique-finale.json, B09 à B13).",
+      "limite": "Les économies locales et C1 restent à établir. Publier séparément le budget réalisable avant autorisation et celui de pleine exécution. Le contrôle des seules listes structurées laisserait aussi de côté D058 dans P2. La matrice juge le logement compatible, mais le calendrier de 2030 exige encore de vérifier les logements livrés et l’accompagnement disponible (final/matrice-dependances.json, D058 et critique-finale.json, W02)."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "theme_id": "16-institutions-decentralisation",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Le § 2.2 distingue les périmètres Insee et DGCL et précise le dénominateur des démarches difficiles. Le § 3.1 explicite l’hypothèse des tendances parallèles pour les fusions danoises et le biais de sélection du panel suisse. Le § 6.3 distingue ces constats des choix de représentation. Les chiffres cantonaux préparatoires et la communication de l’AIReF restent des appuis limités, comme le reconnaissent les § 3.2 et 3.3. Les références externes n’ont pas été revérifiées par le jury."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "Les § 5.1 et 6.1 distinguent quatre pouvoirs effectifs, du suivi ministériel d’un dossier à l’investiture parlementaire, à la signature intercommunale et au refus local d’un équipement. Les variantes 3 et 4 partagent volontariat et levier foncier. Leur différence s’amenuise lorsque la collectivité écarte le référendum. Au § 5.5, la publication du dossier d’investissement et l’examen de la saisine décrivent deux étapes de la même procédure, sous deux étiquettes du manifeste."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Le § 5.4 limite l’analogie danoise en séparant instruction, délégation de signature et transfert permanent. Le § 5.5 distingue les statuts ultramarins, le quorum local et les conditions européennes à la date d’octroi. Pour le scrutin inspiré de l’Allemagne, le § 5.3 privilégie le plafond de 577 sièges et la proportionnalité, mais laisse à la future loi le classement des victoires locales et le traitement des indépendants. Les évictions restent impossibles à reproduire."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "En réponse au § 3.2 de la critique 04, le § 5.2 réserve 635 postes du renfort initial en plus des 750 spécialistes pour couvrir 1 385 équivalents temps plein et reconnaît la saturation à 20 % de reprises. Le § 5.3 traite les deux impasses du § 4.4 de la critique par une investiture subsidiaire et un budget provisoire après rejet explicite. Le garde-fou électoral du § 9 reste partiel, car le dossier et le manifeste annoncent les simulations sans en présenter les résultats."
+    },
+    "credibilite_chiffrage": {
+      "note": 4,
+      "justification": "Les quatre cumuls du § 5.1 se recalculent et les soldes 2032 concordent avec le manifeste. Au § 5.4, 200 bassins × (300 000 € de service + 40 000 € d’harmonisation + 200 000 € d’actifs) donnent 0,108 Md€. Ni les salaires déjà versés ni les compensations internes aux APU ne sont comptés deux fois. Au § 5.5, 20 × 200 M€ × 50 % × 0,005 donnent 0,010 Md€ conditionnels. Le solde prudent reste de −0,0225 Md€ et les crédits permanents à arbitrer ne sont pas identifiés."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "Au § 5.3, fixer la règle de classement des élus territoriaux et le traitement des indépendants et des sièges ultramarins. Publier un calcul complet des 577 sièges avec listes sous le seuil de 4 % et victoires excédentaires.",
+    "Au § 5.5, préciser le sort d’un projet dépassant 5 % des recettes réelles de fonctionnement lorsque l’exécutif écarte la saisine ou que le quorum manque. Publier ces deux cas séparément et mesurer aussi les projets fractionnés ou retirés avant le vote.",
+    "Aux § 5.1 et 5.5, répartir entre financeurs le besoin annuel des pactes de 0,0225 Md€ sans hausse fiscale et le reliquat de 0,0125 Md€ en cas de vote sur la demi-assiette. Désigner les crédits à ouvrir ou à redéployer et les dépenses facultatives à reporter si la couverture manque."
+  ]
+}

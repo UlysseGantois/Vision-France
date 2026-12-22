@@ -1,0 +1,425 @@
+{
+  "requetes": [
+    "site:hcfp.fr PLF 2027 France PIB nominal prélèvements obligatoires dépenses publiques charge intérêts 2026 2027 avis octobre 2026",
+    "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf#page=1",
+    "open https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf#page=1 ligne 1210",
+    "site:assemblee-nationale.fr décembre 2026 PLF 2027 article liminaire 49.3 dépense publique en milliards prélèvements obligatoires 122,0 2027",
+    "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf#page=3",
+    "site:aft.gouv.fr taux TEC 10 21 décembre 2026 OAT 10 ans 18 décembre 2026",
+    "site:bundesbank.de 18.12.2026 Rendite Bundeswertpapiere 10 Jahre Bundesanleihen 18 Dezember 2026 börsennotierte Bundeswertpapiere",
+    "https://www.bundesbank.de/resource/blob/650724/30a8f7528e0c871dd42ae8a5aa36dde3/472B63F073F071307366337C94F8C870/zsbwp-data.pdf#page=1",
+    "https://www.aft.gouv.fr/fr/tec-10-du-jour",
+    "site:eur-lex.europa.eu France recommandation Conseil mettre fin déficit excessif dépenses nettes 2029 2028 1,2 2025 France 3 %",
+    "site:ec.europa.eu/eurostat manual on government deficit and debt 2022 capital injections guarantees standardised one-off ESA 2010 financial assets government loans pdf",
+    "site:tresor.economie.gouv.fr Mésange multiplicateur investissement public consommation publique impôt revenu transferts importations PIB variantes France modèle",
+    "site:insee.fr contenu en importations investissement consommation administrations publiques ménages demande finale France made in France importé",
+    "site:aft.gouv.fr programme indicatif financement État pour 2027 décembre 2026 besoin financement amortissement émissions OAT",
+    "site:banque-france.fr balance des paiements France octobre 2026 solde biens services 12 mois décembre 2026",
+    "site:legifrance.gouv.fr loi 2024-1039 Le Meur meublés tourisme article 7 revenus 2025 abattement 30 % loueurs",
+    "site:legifrance.gouv.fr loi finances 2026 taxe vacance locaux habitation 2027 TVLH 1406 bis article taxe logements vacants 1er janvier 2027",
+    "site:legifrance.gouv.fr prêt à taux zéro « offres de prêts » 31 décembre 2027 prorogation 244 quater V 2026 loi finances 2030 acquisition première propriété",
+    "site:legifrance.gouv.fr article L441-3 supplément de loyer de solidarité organismes HLM versent produit bailleurs 2026",
+    "site:tresor.economie.gouv.fr « investissement public » Mésange « PIB » « importations » 1 an 2 ans multiplicateur investissement public 1, Mésange 2017 tableau variante"
+  ],
+  "sources": [
+    {
+      "institution": "S01 — Assemblée nationale, projet de loi de finances pour 2027, texte adopté en nouvelle lecture n° 410 du 16 décembre, article liminaire, pages 3 et 4",
+      "annee": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf#page=3"
+    },
+    {
+      "institution": "S02 — Haut Conseil des finances publiques, avis 2026-7 du 17 décembre sur les prévisions révisées, tableaux 6 et 7, annexes 1 et 2",
+      "annee": "2026",
+      "url": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf#page=1"
+    },
+    {
+      "institution": "S03 — Agence France Trésor, indice TEC 10 et historique quotidien de décembre",
+      "annee": "2026",
+      "url": "https://www.aft.gouv.fr/fr/tec-10-du-jour"
+    },
+    {
+      "institution": "S04 — Deutsche Bundesbank, Kapitalmarktstatistik du 21 décembre, courbe des taux fédéraux et rendements à coupons annuels, page 1",
+      "annee": "2026",
+      "url": "https://www.bundesbank.de/resource/blob/650724/3955f9496f5a793f45ab8c1363e6bbf5/472B63F073F071307366337C94F8C870/zsbwp-data.pdf"
+    },
+    {
+      "institution": "S05 — Agence France Trésor, programme indicatif de financement de l’État pour 2026",
+      "annee": "2026",
+      "url": "https://www.aft.gouv.fr/fr/programme-indicatif-financement-letat"
+    },
+    {
+      "institution": "S06 — Agence France Trésor, budget de l’État, présentation initiale du financement 2027",
+      "annee": "2026",
+      "url": "https://www.aft.gouv.fr/fr/budget-etat?trk=article-ssr-frontend-pulse_little-text-block"
+    },
+    {
+      "institution": "S07 — Conseil de l’Union européenne, recommandation du 21 janvier approuvant le plan français, annexe I",
+      "annee": "2025",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ%3AC_202500659#page=16"
+    },
+    {
+      "institution": "S08 — Commission européenne, communication COM(2025) 951, suivi de la procédure de déficit excessif française",
+      "annee": "2025",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A52025DC0951"
+    },
+    {
+      "institution": "S09 — Eurostat, National accounts — an overview, critères de déficit et de dette, consultation 2026",
+      "annee": "2026",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_-_an_overview"
+    },
+    {
+      "institution": "S10 — Eurostat, procédure concernant les déficits excessifs, définitions du B.9 et de la dette consolidée, notification d’octobre",
+      "annee": "2026",
+      "url": "https://ec.europa.eu/eurostat/web/government-finance-statistics/excessive-deficit-procedure"
+    },
+    {
+      "institution": "S11 — Eurostat, Manual on Government Deficit and Debt, édition 2022, chapitre 3.2 sur les injections de capital",
+      "annee": "2022",
+      "url": "https://ec.europa.eu/eurostat/documents/3859598/16029761/KS-GQ-23-002-EN-N.pdf#page=167"
+    },
+    {
+      "institution": "S12 — Eurostat, SEC 2010, chapitre 20, comptes des administrations publiques, notamment paragraphes 20.255 à 20.257, consultation 2026",
+      "annee": "2026",
+      "url": "https://ec.europa.eu/eurostat/esa2010/chapter/view/20/"
+    },
+    {
+      "institution": "S13 — Direction générale du Trésor et Insee, modèle Mésange réestimé, document de travail 2017/04, variante investissement public",
+      "annee": "2017",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/6a2dad15-9ce3-4cdd-986d-857cb6dfb75c/files/1905c60b-391d-4389-a1b5-ee103895cb73#page=104"
+    },
+    {
+      "institution": "S14 — Direction générale du Trésor et Insee, modèle Mésange réestimé, document de travail 2017/04, variante composite de dépense publique",
+      "annee": "2017",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/6a2dad15-9ce3-4cdd-986d-857cb6dfb75c/files/1905c60b-391d-4389-a1b5-ee103895cb73#page=107"
+    },
+    {
+      "institution": "S15 — Direction générale du Trésor, présentation du module Mésange Vert, investissement générique et émissions induites",
+      "annee": "2024",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/7b1004b8-1182-4ec9-b01d-3c386e6be026/files/a1ce02b3-f58e-470b-8506-e55ae6616647#page=27"
+    },
+    {
+      "institution": "S16 — Insee, Insee Première n° 1756, contenu en valeur ajoutée française et importée de la consommation des ménages, figure 1",
+      "annee": "2019",
+      "url": "https://www.insee.fr/fr/statistiques/4166056?sommaire=4167500"
+    },
+    {
+      "institution": "S17 — Insee, Note de conjoncture de juin, décomposition du contenu direct et indirect en importations, annexe méthodologique",
+      "annee": "2018",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/3567845/062018_ndc.pdf#page=56"
+    },
+    {
+      "institution": "S18 — Banque de France, Stat Info, balance des paiements française d’octobre, publication de décembre",
+      "annee": "2026",
+      "url": "https://www.banque-france.fr/system/files/webstats/Balance_des_paiements_202610_20261207/FR_Stat_Info_Balance_des_paiements_de_la_France_202610.pdf#page=1"
+    },
+    {
+      "institution": "S19 — Banque de France, balance des paiements de la France, octobre",
+      "annee": "2026",
+      "url": "https://www.banque-france.fr/index.php/fr/statistiques/balance-des-paiements/balance-des-paiements-de-la-france-2026-10"
+    },
+    {
+      "institution": "S20 — Légifrance, loi n° 2024-1039 du 19 novembre, article 7 sur les meublés de tourisme",
+      "annee": "2024",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050613957/"
+    },
+    {
+      "institution": "S21 — Légifrance, CGI, article 1406 bis créé par l’article 108 de la loi de finances pour 2026, taxe sur la vacance des locaux d’habitation",
+      "annee": "2026",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053536221/2026-03-08"
+    },
+    {
+      "institution": "S22 — Légifrance, décret n° 2024-304 du 2 avril, notice sur la prorogation du prêt à taux zéro",
+      "annee": "2024",
+      "url": "https://www.legifrance.gouv.fr/eli/decret/2024/4/2/TREL2403702D/jo/texte"
+    },
+    {
+      "institution": "S23 — Légifrance, décret n° 2025-299 du 29 mars, extension du prêt à taux zéro et échéance des conditions élargies",
+      "annee": "2025",
+      "url": "https://www.legifrance.gouv.fr/eli/decret/2025/3/29/ATDL2504489D/jo/texte"
+    },
+    {
+      "institution": "S24 — Légifrance, code de la construction et de l’habitation, article L441-3, bénéficiaire du supplément de loyer de solidarité, version applicable depuis juillet 2024",
+      "annee": "2024",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048853505"
+    }
+  ],
+  "base_2026_2027": {
+    "pib_nominal": "Base arrêtée au 22 décembre 2026. [Estimation ordre de grandeur] PIB courant de 3 049 Md€ en 2026 et 3 130 Md€ en 2027, obtenu par 1 744 / 0,572 et 1 787 / 0,571 à partir de l’article liminaire de l’Assemblée nationale, 2026 [S01]. Les ratios publiés sont arrondis. Le HCFP, 2026 [S02, annexe 1], rapporte une croissance nominale corrigée des jours ouvrables de 1,9 % puis 2,7 %, une croissance réelle de 0,2 % puis 0,5 % et un déflateur du PIB de 1,7 % puis 2,1 %. Un point de PIB représente environ 30,49 puis 31,30 Md€ courants. Les montants sectoriels restent en euros constants 2026.",
+    "depenses": "Prévisions des administrations publiques hors crédits d’impôt de 1 744 Md€ courants en 2026, soit 57,2 % du PIB, puis 1 787 Md€ en 2027, soit 57,1 %. Progression en volume de 0,7 % puis 0,1 %. Assemblée nationale, 2026 [S01]. Ces agrégats constituent le cadrage budgétaire publié. Une réconciliation des crédits d’impôt et des opérations entre administrations est nécessaire pour passer aux dépenses SEC détaillées.",
+    "prelevements": "43,9 % du PIB en 2026 et 44,4 % en 2027, Union européenne comprise et crédits d’impôt déduits, selon l’Assemblée nationale, 2026 [S01]. [Estimation ordre de grandeur] Environ 1 338,5 et 1 389,5 Md€ courants par multiplication des PIB implicites par ces taux. Les ventes publiques, revenus patrimoniaux et autres recettes hors prélèvements doivent être ajoutés séparément pour reconstituer les ressources totales.",
+    "deficit": "Solde effectif des administrations publiques prévu à −5,4 % en 2026 et −5,0 % du PIB en 2027. Montants publiés de −166,2 et −159,9 Md€ courants, Assemblée nationale, 2026 [S01]. Ces montants rapportés aux PIB implicites donnent −5,45 % et −5,11 %. Conserver cet écart de rapprochement, particulièrement en 2027, sans fabriquer une série parfaitement concordante. Solde structurel annoncé de −5,0 % puis −4,3 % du PIB potentiel et composante conjoncturelle de −0,4 puis −0,8 point. Le HCFP, 2026 [S02], situe le déficit révisé 2027 avant ajustements complémentaires à 5,15 %, puis autour de 5,05 % après ajustements, avec des risques principalement défavorables. Le texte [S01] est une nouvelle lecture provisoire, sans valeur d’exécution définitive.",
+    "dette_pib": "Dette brute consolidée de Maastricht prévue à 119,5 % du PIB fin 2026 et 122,0 % fin 2027, Assemblée nationale, 2026 [S01]. [Estimation ordre de grandeur] Encours de 3 643,5 et 3 818,1 Md€ courants par multiplication des ratios et des PIB implicites. Le HCFP, 2026 [S02, paragraphes 113 à 115], relève un déficit primaire encore proche de 2,1 points en 2027 et des ajustements stock-flux positifs liés notamment aux décotes et au financement nucléaire. La dette de départ laisse une faible marge pour absorber une nouvelle hausse durable des taux.",
+    "charge_interets": "Charge des administrations publiques rapportée au PIB de 2,7 % en 2026 et 3,0 % en 2027, HCFP, 2026 [S02, tableau 6]. [Estimation ordre de grandeur] Environ 82,3 et 93,9 Md€ courants, calculés par PIB × ratio. La charge budgétaire de l’État seul figurait à 72,9 Md€ dans le projet initial 2027 de l’Agence France Trésor, 2026 [S06]. Périmètres et millésimes différents. Ne jamais additionner ces deux charges.",
+    "oat_10_ans": "Dernière observation commune vérifiée au 21 décembre 2026. TEC 10 français de 4,54 % selon l’Agence France Trésor, 2026 [S03]. Rendement fédéral allemand à dix ans avec coupon annuel de 3,25 % selon la Deutsche Bundesbank, 2026 [S04]. Écart indicatif de 129 points de base par 100 × (4,54 − 3,25). La courbe allemande zéro coupon donne 3,28 %, soit 126 points de base avec cette convention différente. Il s’agit d’un rapprochement de références de maturité constante. L’hypothèse gouvernementale révisée pour fin 2027 atteint 4,8 % selon le HCFP, 2026 [S02, paragraphe 16]."
+  },
+  "multiplicateurs": "Faits établis. La simulation Mésange de la DG Trésor et de l’Insee, 2017 [S13], pour une augmentation permanente non gagée de l’investissement public de 1 point de PIB, donne des écarts de PIB réel de 1,31 / 1,38 / 1,22 / 0,93 / 0,57 point à un, deux, trois, cinq et dix ans. La simulation composite de dépenses publiques [S14] donne 0,78 / 1,06 / 1,03 / 0,86 / 0,53. Ces simulations incorporent déjà les comportements de consommation, les importations et les effets de prix. La DG Trésor, 2024 [S15], précise les limites d’une simulation générique sans gain de productivité du capital public.\n\n[Estimation ordre de grandeur] Modèle réduit pour comparer les assemblages. Tous les chiffrages sectoriels ci-après proviennent des 72 variantes fournies, corrigées seulement par les règles du tableau corrections. D est la dépense additionnelle, R la recette additionnelle, S = R − D. Ventiler D en fonctionnement F, investissement public identifiable I, transferts T et reliquat mixte U. Les réductions de dépenses sont signées négativement. Les intérêts déjà incorporés, les transferts à l’étranger, les provisions et les recapitalisations sans commande identifiée ne génèrent aucun multiplicateur automatique. T* et U* désignent les montants restant après ces exclusions. La demande additionnelle à un an équivalent est ΔY = mF × F + mI × I + mT × (T* − R + α × U*). La symétrie retenue pour R est une approximation à remplacer par instrument fiscal dès que les incidences sont connues. Le paramètre α vaut 0 / 0,5 / 1 selon que la dépense mixte produit peu, partiellement ou entièrement une demande supplémentaire. Les trois calibrages bas / central / haut utilisent une disponibilité productive q de 0,50 / 0,80 / 1. Les multiplicateurs nets sont mF = 1,25 × q × (1 − μF), soit 0,50 / 0,90 / 1,1875, mI = 1,31 × q × (1 − μI) / 0,80, soit 0,4503 / 1,048 / 1,4738, et mT = 1,25 × q × (1 − s) × (1 − μC), soit 0,1422 / 0,48 / 0,85. Le facteur 1,25 correspond à 1 / (1 − 0,20) de redépense intérieure résiduelle hypothétique. Le coefficient d’investissement ajuste le résultat Mésange relativement à une fuite de référence conventionnelle de 20 %. Les coefficients constituent des sensibilités du modèle, sans statut d’estimations économétriques nouvelles. Ne jamais réappliquer les fuites aux multiplicateurs nets.\n\nLe retour budgétaire illustratif vaut τ × ΔY avec τ = 0,30 / 0,40 / 0,50. Pour les quatre tests, τ central vaut 0,40. Le solde après activité est S + τΔY, avant intérêts. Aucun retour n’est affecté à la couverture ferme des engagements. Éviter le cumul avec un rendement fiscal sectoriel déjà attribuable à la même activité. Pour un prélèvement sur profits, une subvention d’équipement privée ou une garantie, remplacer la convention moyenne par l’investissement réellement additionnel, sa provenance et sa date de commande.\n\nPhasage. Privilégier les échéanciers des manifestes. À défaut, [Estimation ordre de grandeur] retenir 20 / 40 / 60 / 80 / 100 % de 2028 à 2032, soit trois annuités équivalentes, avec préparation 2027 isolée. Pour un choc permanent d’investissement, appliquer les réponses Mésange aux variations annuelles de la dépense réelle exécutée. Par exemple, pour une montée linéaire en cinq tranches, l’effet 2032 de 1 Md€ annuel d’investissement générique mobilise 0,20 × (1,31 + 1,38 + 1,22 + 1,075 + 0,93) = 1,183 Md€ avant ajustement sectoriel, avec interpolation linéaire à quatre ans. Les résultats des tests sont des équivalents de choc à un an sur l’annuité entière, distincts de cette simulation dynamique. Après 2032, calculer le capital utile K(t) = (1 − δ)K(t−1) + I livré et le gain potentiel = rendement social productif × K utile. Tester 0 / 3 / 6 % de rendement annuel et 2 / 4 / 8 % de dépréciation selon l’actif, hypothèses normatives de sensibilité. N’accorder aucune hausse du potentiel aux dépenses sans preuve de livraison, d’usage additionnel et d’entretien.",
+  "importations": "Faits établis. En octobre 2026, la Banque de France [S18, S19] mesure un solde des biens de −7,7 Md€, dont −5,3 Md€ pour l’énergie et −2,4 Md€ hors énergie, un excédent de services de 6,2 Md€ et un déficit courant de 3,4 Md€, sur données mensuelles corrigées. Le solde des biens et services ressort donc à −1,5 Md€. Ces flux mensuels ne sont pas annualisés. L’Insee, 2019 [S16], estime à 18,7 % le contenu importé de la consommation effective des ménages pour 2015. La part française des biens manufacturés est nettement inférieure à celle des services. L’Insee, 2018 [S17], fournit la méthode pour intégrer les consommations intermédiaires importées.\n\n[Estimation ordre de grandeur] Fuites marginales bas de multiplicateur / central / haut de multiplicateur de 20 / 10 / 5 % pour le fonctionnement μF, 45 / 20 / 10 % pour l’investissement μI, 35 / 20 / 15 % pour la consommation μC. Au premier tour, ΔM = μF × F + μI × I + μC × (1 − s) × (T* − R + αU*). La variation du solde extérieur vaut ΔX − ΔM, avec ΔX nul par prudence initiale. Un résultat négatif de ΔM peut traduire la compression de consommation provoquée par les prélèvements. Refaire le calcul par nomenclature d’achat pour les processeurs, véhicules, équipements électriques, combustibles, machines, matériaux et prestations étrangères. Pour chaque lot, distinguer provenance finale, intrants importés, assemblage national et contenu en valeur ajoutée. Les 0,34 TWh supplémentaires de kilometres-electrifies ne réduisent la facture pétrolière qu’à hauteur des kilomètres thermiques effectivement remplacés. Les substitutions de souverainete-ue et de transformation-proteines ne deviennent des économies de devises qu’après qualification, production et ventes. Les transferts méditerranéens de 0,200 Md€ au centre sont intégralement sortis de la demande française tant qu’une commande nationale additionnelle n’est pas constatée. Les recettes douanières européennes, les commandes privées déplacées et les exportations espérées restent hors financement public.",
+  "epargne": "Le HCFP, 2026 [S02, annexe 1], rapporte des taux d’épargne des ménages prévus à 17,6 % puis 17,4 % du revenu disponible brut en 2026 et 2027. Ces moyennes ne déterminent pas le comportement marginal des ménages bénéficiaires. [Estimation ordre de grandeur] Le modèle teste une épargne marginale s de 65 / 40 / 20 % selon les scénarios de faible à forte transmission, soit une consommation supplémentaire de 0,35 / 0,60 / 0,80 € par euro net. Au centre, 1 Md€ de transfert monétaire génère au premier tour 0,60 Md€ de consommation, dont 0,12 Md€ importé et 0,48 Md€ de demande intérieure. Un ménage contraint en liquidités peut consommer davantage. Une aide patrimoniale, un désendettement ou un transfert à un ménage aisé peuvent avoir un effet plus faible. Pour fiscalite-dividende, sommer séparément les pertes de revenu dues aux accises et les gains du dividende par décile et par mobilité. Un solde public nul autorise un effet distributif réel. Pour pacte-retraite-branche, 0,540 Md€ de flux privés supplémentaires en 2032 peuvent déplacer une épargne préexistante. [Estimation ordre de grandeur] Avec 0 / 50 / 100 % d’épargne réellement additionnelle, la réduction maximale de consommation contemporaine est de 0 / 0,270 / 0,540 Md€, avant effets de portefeuille. Ne jamais transformer les cotisations privées, les réserves des groupements d’employeurs ou les actifs accumulés en recettes APU.",
+  "offre_inflation": "Faits établis. Le cadrage révisé du HCFP, 2026 [S02, annexe 1], retient une inflation IPC de 2,2 % puis 2,4 %, une inflation sous-jacente de 1,2 % puis 2,6 % et une contraction de l’investissement total de 1,3 % puis 0,6 % en 2026 et 2027. La faiblesse de la demande agrégée peut coexister avec des pénuries locales. Le modèle Mésange [S13] produit aussi des hausses de prix et des importations supplémentaires lors d’une relance.\n\n[Estimation ordre de grandeur] Pour chaque projet, calculer le volume exécutable comme le minimum du volume financé, de la main-d’œuvre qualifiée disponible divisée par le besoin unitaire, des raccordements accessibles et des créneaux de chantier. Appliquer le multiplicateur au volume réellement livré. À enveloppe nominale constante, un renchérissement sectoriel de 10 / 20 / 30 % réduit le volume achetable de 9,1 / 16,7 / 23,1 %, par 1 − 1/(1 + hausse). À volume obligatoire constant, le supplément de coût est l’assiette exposée × hausse. Ne pas appliquer les deux mécanismes simultanément à la même tranche. Les hausses de prix relatives sont distinctes du déflateur général.\n\nDouze contrôles issus de la matrice. 1. D001, D004 et D072 exigent une réservation datée de puissance par poste, y compris les secours du calcul. 2. D007, D067 et D084 imposent un bilan saisonnier d’eau nette. 3. D011, D048 et D094 exigent logements, trajets et affectations uniques. 4. Planifier ensemble génie civil ferroviaire, foncier, nucléaire, rénovation et prison par bassin et trimestre. 5. D012 et D100 réservent les heures de formateurs, ingénieurs et bancs d’essai indépendants. 6. D021, D042, D045 et D057 imposent un tableau de garde et de remplacement. Le droit à domicile mobilise environ 27 300 ETP pour 36 millions d’heures majorées des déplacements. Une disponibilité de 80 % laisse environ 7,2 millions d’heures non couvertes. 7. D051, D055 et D092 imposent de financer magistrats, greffes et recours. 8. D006, D022, D062 et D070 exigent propriétaire, maître d’ouvrage et exploitant. 9. D052, D061, D063 et D098 mettent en concurrence les équipes informatiques publiques. 10. D025 et D093 nécessitent des conducteurs et des retours compatibles avec les horaires. 11. D018 à D023, D034, D042 à D046, D071, D076 et D079 exigent une microsimulation commune des prélèvements. 12. D002, D010, D014, D060, D065, D068, D074 et D091 demandent des autorisations distinctes.\n\nChoix normatif proposé. Protéger les droits ouverts et l’entretien, puis arbitrer les nouvelles cohortes selon la capacité vérifiée. Une contrainte de personnel doit entraîner un recrutement financé, une réduction du nombre de bénéficiaires ou un délai explicite. Une hausse de salaire sans effectif additionnel ne remplit pas à elle seule une promesse de capacité. D058 couvre le canal résidentiel de trois variantes, sous réserve de livraison. Avec subsidiarite_incitative, une convention et un financement complémentaires restent indispensables. Aucune des 100 conditions ne peut être réputée levée par le seul choix des variantes.",
+  "charge_oat_et_spread": "Point de départ vérifié au 21 décembre 2026. TEC 10 à 4,54 %, référence allemande comparable à 3,25 %, spread indicatif de 129 points de base [S03, S04]. Le taux de financement français est décomposé en taux allemand, prime française et écart de maturité ou d’instrument. Sans mouvement allemand, un élargissement de 50 / 100 / 200 points de base porte la référence française à 5,04 / 5,54 / 6,54 %. Avec +50 points sur le taux allemand et +100 sur la prime française, elle atteint 6,04 %. Ces scénarios constituent des hypothèses de risque. Aucune relation mécanique entre un milliard de déficit et un nombre de points de spread n’est établie.\n\nL’AFT, 2026 [S05, S06], présente 310 Md€ d’émissions à moyen et long terme nettes de rachats pour 2026 et 340 Md€ dans la présentation initiale 2027. Le besoin prévisionnel initial de financement de l’État pour 2027 atteint 339,7 Md€. Ces chiffres comprennent le refinancement. Ils ne mesurent pas la seule variation du déficit.\n\n[Estimation ordre de grandeur] Pour une émission nouvelle N répartie uniformément sur l’année, charge de première année ≈ N × taux / 2, puis N × taux en année pleine. Pour 10 Md€ supplémentaires empruntés au taux de 4,54 %, cela représente 0,227 puis 0,454 Md€ courants. Pour le stock existant, Δintérêts(t) = somme des cohortes refinancées encore en circulation × variation du taux applicable × fraction d’année, plus variation des indexations et des intérêts de court terme. À titre de sensibilité, avec 310 Md€ de cohortes annuelles distinctes, sans nouvelle échéance pendant cinq ans et +100 points de base permanents sur toutes ces émissions, supplément de 1,55 / 4,65 / 7,75 / 10,85 / 13,95 Md€ courants de la première à la cinquième année. À +50 points, diviser ces résultats par deux. À +200 points, les doubler. Ces montants doivent être déflatés avant comparaison aux enveloppes 2026. La simulation ne réévalue pas instantanément toute la dette. Utiliser l’échéancier réel des OAT, BTF et titres indexés dès qu’il est disponible.\n\nDynamique de dette. Avec d en points de PIB, i le taux apparent nominal, g la croissance nominale, p l’excédent primaire et a les ajustements stock-flux, d(t) = d(t−1) × (1+i)/(1+g) − p(t) + a(t). [Estimation ordre de grandeur] À dette initiale de 122 %, croissance réelle de 1 %, déflateur de 2 %, soit g = 3,02 %, et a nul, l’excédent primaire stabilisant vaut 0,57 point pour i = 3,5 % et 1,75 point pour i = 4,5 %. Le passage du déficit primaire 2027 de 2,1 points à ces niveaux représente un effort de 2,67 à 3,85 points, hors ajustements stock-flux et effet des politiques nouvelles. Le taux apparent évolue progressivement. Réserver la hausse de prime au stress macro global et éviter de la facturer une seconde fois dans les budgets sectoriels.",
+  "regles_ue": "Faits établis. Les références du traité sont de 3 % du PIB pour le déficit et 60 % pour la dette selon Eurostat [S09]. La France relève de la procédure de déficit excessif avec une échéance de correction en 2029 selon la Commission européenne, 2025 [S08]. La recommandation du Conseil du 21 janvier 2025 [S07, annexe I] fixe des progressions nominales maximales de dépenses nettes de 0,8 / 1,2 / 1,2 / 1,2 / 1,1 % en 2025–2029 et des progressions cumulées depuis 2023 de 4,6 / 5,8 / 7,1 / 8,4 / 9,5 %. Le HCFP, 2026 [S02, tableau 7], rapporte une prévision révisée de 1,3 % en 2026 et 0,3 % en 2027, soit des cumuls de 5,8 et 6,1 %. Le respect futur dépend des mesures effectivement adoptées, des recettes et du traitement des opérations temporaires.\n\nConstruire chaque année la dépense nette à partir des dépenses nationales en comptabilité nationale, en retranchant intérêts, dépenses couvertes par des fonds européens, cofinancements nationaux admissibles, composante cyclique du chômage et mesures ponctuelles admissibles, puis en corrigeant l’effet des mesures discrétionnaires de recettes [S02, note 11]. Vérifier séparément la variation annuelle et le cumul. Aucun investissement productif national ne bénéficie d’une exclusion générale. Une baisse permanente d’impôt accroît l’effort exigé à dépenses inchangées. Un financement SAFE en principal, une garantie ou une flexibilité européenne éventuelle ne sont pas des recettes. Les restrictions d’aides d’État et la surveillance budgétaire relèvent de décisions distinctes.\n\n[Estimation ordre de grandeur] Passer de 5,0 % de déficit en 2027 à 2,9 % en 2029 représente une amélioration de 2,1 points, soit environ 65,7 Md€ au PIB courant implicite 2027 maintenu constant. Cette conversion illustre la taille du problème. Une trajectoire effective doit intégrer croissance, inflation, élasticités fiscales, intérêts, disparition des mesures ponctuelles et évolution tendancielle des dépenses. Les quatre assemblages examinés ajoutent des besoins à ce redressement. Les variantes de 12-fiscalite-finances-publiques apportent au mieux 0,040 Md€ de solde central annuel. Elles ne constituent donc pas une stratégie complète de retour sous 3 %.\n\nChoix normatif. Un déficit temporaire d’investissement peut être défendu si le Parlement publie l’échéancier, le financement du fonctionnement futur, le rendement attendu du capital et les mesures compensatrices ou la modification européenne nécessaire. Faute de cadre vérifié après 2029, prolonger seulement un scénario de simulation et réexaminer les plafonds applicables avant chaque budget. Ne pas présenter cette prolongation comme une règle de droit.",
+  "sec_2010": "Périmètre. Consolider l’ensemble des administrations publiques, État, organismes centraux, administrations locales et sécurité sociale. Le B.9 est la capacité ou le besoin de financement en comptabilité nationale. Solde additionnel S = recettes non financières additionnelles − dépenses non financières additionnelles. Eurostat [S10, S11, S12]. Un déficit est présenté ici en solde négatif. Les écarts sectoriels annuels sont en Md€ constants 2026, généralement à l’exercice 2032. Les données nationales officielles restent en euros courants.\n\nRègles de calcul. Sélectionner une variante par thème. Additionner les colonnes brutes, puis chaque correction une seule fois lorsque toutes ses variantes_requises sont présentes. D'k = somme Dk + somme delta_depenses.k et R'k = somme Rk + somme delta_recettes.k pour k = min, central, max. S'central = R'central − D'central. Les bornes croisées sont R'min − D'max et R'max − D'min. Ces bornes ne sont ni des quantiles ni les soldes de scénarios économiquement appariés. Maintenir les corrélations explicites du dividende, du dégrèvement CFE, des redevances et des programmes à volumes liés. Une correction de présentation de montant x inscrit −x en dépenses et −x en recettes. Elle conserve le solde de la colonne correspondante. Une dépense nette négative représente une économie. Les chiffrages centraux isolés dans les manifestes ne fournissent généralement aucune ventilation des extrêmes. [Estimation ordre de grandeur] Les corrections conservent alors le montant central en valeur absolue dans les trois colonnes, avec plafonnement explicite si une ventilation excéderait les gages disponibles. Cette convention est révisable dès réception des décompositions sectorielles.\n\nLe fonctionnement comprend rémunérations, consommations intermédiaires, entretien ordinaire et achats de services. L’investissement comprend actifs durables livrés et R&D effectivement capitalisable. Les subventions d’équipement et les aides versées à des tiers restent des transferts en capital. La capitalisation de la recherche exige de séparer administration, enseignement et maintenance. Une subvention d’investissement ne devient pas automatiquement un actif détenu par les APU. Le déficit courant économique se mesure sur les ressources et charges récurrentes, entretien et transferts compris. Le solde structurel corrige aussi la conjoncture et les éléments temporaires. Il ne se déduit pas en ajoutant tous les investissements au B.9.\n\nConventions de ventilation des tests. Les chiffres F / I / T sont ceux des manifestes lorsqu’ils sont décomposés. Les montants non séparables sont conservés dans U. Dans 02-industrie-souverainete, comp-horizontale laisse 0,700 en U après consolidation, clusters-facteurs retient 0,470 en F, 0,230 en I, −0,800 en T et 5,100 en U, souverainete-ue conserve 4,250 en U et planification-nationale distingue 2,500 de transferts et 3,100 en U. Les opérations positives de 05-logement-urbanisme restent en U, déduction faite des compensations internes. Les annulations d’hébergement hôtelier sont classées en F négatif, celles de MaPrimeRénov’ et des APL en T négatif. Les budgets mixtes de 11-drogues-addictions restent en U. Les arrondis des variantes éducatives sont imputés au fonctionnement. Les montants d’investissement ainsi isolés constituent un sous-ensemble identifiable. Le montant U doit être ventilé avant toute certification d’une règle de financement des seuls actifs productifs.\n\nGaranties et capital. L’acquisition d’une créance recouvrable ou d’une participation présentant un rendement crédible est une opération financière. Un soutien sans contrepartie économique suffisante est un transfert en capital [S11]. Une garantie individuelle constitue ordinairement un engagement éventuel, avec exceptions pour un appel quasi certain dès l’origine et traitement spécifique des garanties standardisées [S12]. Le coût attendu économique d’une garantie, sa provision budgétaire, son paiement effectif et son incidence SEC sont quatre informations distinctes. Les provisions des manifestes restent dans leur chiffrage prudent tant que la documentation contractuelle ne permet pas de trancher. Ne pas rajouter mécaniquement une perte déjà provisionnée. Les intérêts généraux du portefeuille et les effets induits sont exclus des corrections statiques.",
+  "besoin_financement": "Le besoin de trésorerie additionnel est présenté en positif. [Estimation ordre de grandeur] B_cash = −S + acquisitions financières nettes + variation des créances fiscales recouvrables + autres décalages de paiement − ressources de trésorerie non déjà prises en compte. Le besoin brut de l’émetteur ajoute les remboursements de principal et autres opérations de financement. La variation de dette de Maastricht tient compte du financement effectif, des actifs mobilisés et des ajustements stock-flux. Les émissions refinançant une échéance ne constituent pas une dépense SEC supplémentaire [S05, S06, S10].\n\nD016, planification-nationale. Le fonds central de 5,00 Md€/an contient déjà 2,50 de transferts et 2,50 d’achats financiers. Solde sectoriel −3,58 et trésorerie à mobiliser 6,08. Les quatre hypothèses de qualification donnent −2,58 / −3,58 / −5,08 / −6,08 de solde à besoin de trésorerie identique. Un reclassement de 2,50 détériore le B.9 du même montant et réduit simultanément les acquisitions financières comptabilisées hors solde. Aucune nouvelle correction centrale n’est requise.\n\nD001 et D002, nucleaire-pilotable. Tirages garantis de 2 / 4 / 6 Md€ par an et encours moyen de 5 / 10 / 15 Md€ en 2032. Le prêteur, l’emprunteur et le risque final déterminent le classement. Les tirages financés par un prêteur extérieur aux APU restent hors trésorerie de l’État tant que la garantie n’est pas appelée et qu’aucun prêt public supplémentaire n’est établi. La bonification centrale de 0,30 est déjà inscrite dans 0,69 de dépenses. Une perte réalisée de 25 % des 4 Md€ centraux ajoute 1 Md€ si elle est supportée par les APU. Les engagements contractuels postérieurs à 2038 exigent une annexe distincte.\n\nD015, souverainete-ue. Encours de 15 Md€, perte brute centrale avec audit de 0,35, dont 15 × 3,5 % × 60 % + 0,03 ≈ 0,35, primes de 0,15 déjà inscrites, coût économique net attendu de 0,20. À 6 % de défaut, perte brute avec audit de 0,57. Un stress corrélé de 20 % de défauts avec perte de 60 % donne 1,80 hors audit, soit environ 1,48 supplémentaire par rapport à la perte centrale hors audit. Tester la liquidité au calendrier des appels, les recouvrements ultérieurs et la nature juridique de la garantie.\n\nD029, service_public_foncier. Les 10 à 14 Md€/an de dette foncière CDC mentionnés sont une exposition à instruire, distincte du soutien courant et des investissements déjà chiffrés. [Estimation ordre de grandeur] Cinq annuités constantes représenteraient 50 à 70 Md€ d’emprunts bruts avant remboursements. Aucune assimilation automatique au déficit ni à la dette nette supplémentaire. Classer chaque office, ses terrains, ses loyers, les redevances et les tiers financeurs avant consolidation.\n\nD003. L’avance de fiscalite-dividende passe de 0,125 en 2028 à un stock central de 0,50 en 2032. Seule sa variation annuelle entre dans la trésorerie additionnelle. Les 0,015 d’intérêts du manifeste sont déjà comptés. À un coût de 4,54 %, 0,50 × 4,54 % = 0,0227, soit 0,0077 de sensibilité au-delà du budget initial, hors correction statique. D063. contribution-transmissions-cumulees présente un solde central de +0,025 et une hausse de créances de 0,02625, donc un besoin de trésorerie de 0,00125. D085. Les crédits professionnels de destinations-emploi-annuel restent hors APU sous la condition de risque intégralement privé. Les réserves de groupements-employeurs, les contributions privées de pacte-retraite-branche et l’apport privé au stockage ne financent pas le budget public.\n\nEngagements à échéancier distinct. Les consortiums scientifiques de D039 laissent 0,750 de restes à payer fin 2032. Les contrats écologiques de D069 laissent 0,900 sur 2033–2036 et les partenariats méditerranéens jusqu’à 0,400 après 2032 dans l’illustration fournie. Ces montants ne sont pas des déficits supplémentaires de 2032. Les paiements futurs sont à rapprocher des services rendus et des droits acquis. Pour execution-penale, l’annuité post-travaux annoncée est de 0,216 à partir de 2033. Vérifier également l’entretien du rail, les renouvellements informatiques, les cohortes de véhicules et le fonctionnement des équipements fonciers.",
+  "audit_doubles_comptes": "Résultat agrégé. Les 18 thèmes comportent 72 variantes alternatives. Les sommes de toutes les variantes sont dépourvues de signification économique. [Estimation ordre de grandeur] En sélectionnant indépendamment le meilleur solde central de chaque thème, la somme brute maximale atteint −1,2945 Md€/an. La moins favorable atteint −16,21275. Après les corrections de droit constant et de périmètre ci-dessous, les deux extrêmes centraux deviennent −2,1645 et −16,86275 Md€/an. Ces extrema ne préjugent ni de la faisabilité des 100 conditions ni des interactions économiques. Même l’assemblage central le moins coûteux exige un financement supplémentaire. Les 21 conflits et les 24 synergies des pièces ne prouvent aucun montant précis de facture commune entre deux variantes. En conséquence, aucune économie intersectorielle automatique de motif double_compte n’est inscrite. Une même base fiscale peut légalement supporter plusieurs taux. Les corrections de périmètre et de droit existant sont codées séparément.\n\n1. IR et hauts revenus. Les quatre majorations de 03-defense-armee sont exclusives. Au maximum central de la variante autonomie-nationale, 1,800 d’IR positif s’ajoutent potentiellement à 0,156 d’etat-acheteur-services-accessibles, 0,260 de supplément brut de garantie-nationale-acces et 0,150 de contribution sur le RFR de service-territorial-repas, soit 2,366 Md€ bruts sous hypothèses statiques. Déduire ensuite la billetterie évincée de 0,0018 déjà intégrée dans la variante culturelle. Ne pas taxer les surtaxes les unes sur les autres. Reconstituer l’IR avant suppléments et simuler séparément les fractions excédentaires, le RFR, les plafonds et le recouvrement. D018, D020, D021, D023, D071, D076, D079. La déductibilité des cotisations de branche est une sensibilité distincte de 0,0648, sans produit positif central.\n\n2. TVA. Les travaux hors thermique de subsidiarite_incitative, l’hébergement de tva-hebergement-cfe et l’activité associative de voie-associative-subsidiarite correspondent à des opérations différentes. Ne retenir que la consommation finale réellement taxable après déduction, fraude, exemptions, modification du prix et baisse des quantités. D031 et D061. La recette associative de 0,180 agrège TVA, emplois et perte d’amendes. Elle est trop peu ventilée pour devenir une garantie de financement.\n\n3. Achats et productivité. Distinguer le surcoût industriel de 1,300 dans souverainete-ue ou 1,200 dans planification-nationale des économies d’achat de 0,090 dans plafond-depense-achats. Exclure de l’assiette d’économie les lots déjà revalorisés pour la résilience, ou mesurer le prix contrefactuel à qualité constante. La simple mention de commande publique en justice et en restauration ne démontre aucun chevauchement. À gains d’achat et suppressions de conventions nuls, le solde de plafond-depense-achats passe de +0,040 à −0,150. Les gains IA, fermetures de sites et baisses de contentieux ne sont pas crédités.\n\n4. Carbone et énergie. Les prélèvements gaziers de 01-energie-climat sont mutuellement exclusifs. fiscalite-dividende ne comptabilise aucune enchère ETS2 supplémentaire. Une hausse de 1 €/t du prix européen qui réduit le complément national fait baisser ensemble la recette et le dividende de 0,100 au centre tant que la formule reste dans sa plage active. La transition des bâtiments n’apporte aucune deuxième recette ETS2. Le VNU demeure exclu. Ne pas cumuler au niveau de l’État les investissements privés du stockage, les tarifs régulés et les subventions publiques déjà inscrites.\n\n5. Crédits existants. La réduction de 0,800 des aides à l’apprentissage de clusters-facteurs est reclassée en économie de dépense. D013 exige une annulation opposable. Les 500 conventions de plafond-depense-achats et les 48 de renovation-par-redeploiement relèvent de variantes exclusives. Apparier identifiant du programme, bénéficiaire, convention, année, montant annulé et crédit redéployé. Les 0,0175 potentiellement libérables par groupements-employeurs et les redéploiements européens non confirmés sont déjà exclus. Les reprises de dossiers de D075 et D086 ne créent aucune économie automatique d’effectifs.\n\n6. Eau. Avec chaleur-eau-bassin et contrats-ecologiques-bassin, les calculs centraux sont respectivement 0,90 milliard de m³ × 0,10 € et 0,60 milliard de m³ × 0,02 €, soit 0,090 et 0,012 Md€. Ces deux taux peuvent porter sur certains volumes communs. Les additionner exige une simulation du barème conjoint par ouvrage et après restriction estivale. La recette totale statique de 0,102 est exposée. La supprimer intégralement en stress si les deux liquidations échouent, sans retrait statique de l’un des produits. Comparer les 0,060 et 0,075 d’investissement en métrologie au niveau des équipements. Le plafond de chevauchement comptable est 0,060, sans preuve de réalisation. La redevance sur les pollutions diffuses repose sur une autre assiette. D007, D067 à D069.\n\n7. Financements UE. Comptabiliser la PAC uniquement pour des services additionnels effectivement attribués. Les contributions françaises de marche-europeen-des-services et reserve-civile-europeenne sont alternatives et valent 0,0162 ou 0,0324 au centre. Un redéploiement communautaire évince d’autres dépenses et n’apporte aucun produit national garanti. D002, D005, D008, D010, D014 à D017, D026, D065, D068, D074, D081 et D091 nécessitent leur propre justification juridique.\n\n8. Foncier et mutations. La bascule foncière de 33,4 Md€ de choc_offre_georgiste est annoncée comme neutre, aucun produit supplémentaire n’en est tiré. La participation des pôles de 0,100 et les surtaxes foncières demandent une simulation conjointe de la valeur résiduelle des terrains. Les 2,400 de compensation des DMTO sont consolidés en moindre recette. Les pouvoirs de taux de pactes-territoriaux-soumis-au-vote et bassins-de-vie-responsables restent hors socle. Contrôler les friches industrielles et résidentielles par parcelle, marché, propriétaire et calendrier, notamment D011, D027 à D033, D088 à D090 et D094.\n\n9. Hébergement touristique. La TVA supplémentaire de tva-hebergement-cfe vaut 1,050 au centre avant son dégrèvement de 0,400. Les contributions de priorité résidentielle et d’emploi annuel de 0,054 et 0,045 sont alternatives. Recalculer les nuitées après cumul des taux, zonage et changements d’usage. Le dégrèvement de CFE se limite au produit disponible au-delà de 0,650. Si le produit tombe sous ce montant, le déficit résiduel est 0,650 − produit réalisé, sous réserve de dépenses maintenues. La taxe de séjour de formalisation-travail-resident est explicitement exclue. Les économies d’hôtel du BOP 177 concernent des dépenses sociales distinctes.\n\n10. Rénovation énergétique. Les variantes logement sont exclusives. Une économie de 1,500 sur MaPrimeRénov’ ne peut être combinée à l’augmentation de 0,400 de la variante alternative. La baisse de MaPrimeRénov’, des APL et des nuitées hôtelières est reclassée en dépenses négatives. Leur additionnalité doit être vérifiée par rapport au budget réellement exécuté en 2032. Les occurrences lexicales de CEE dans les extraits relatifs aux addictions ne démontrent aucun financement énergétique commun. Rapprocher les adresses des rénovations de D094, des bureaux transformés, des aides à domicile et des opérations de logement accompagné.\n\n11. Salaires et cotisations. Sur une assiette patronale conventionnelle de 754 Md€, la santé retient l’un des taux 0,32 / 0,32 / 0,27 / 0,215 %. Des prélèvements additionnels de reconversion portent seulement sur la tranche salariale admissible de deux à quatre SMIC. Une perte d’assiette de 5 % réduit une contribution sanitaire brute de 2,413 de 0,121 environ. Le solde de reconversion-assuree passe de +0,041 à environ −0,010 après incidence illustrative de 0,409 × 50 % × 25 % sur l’IS. D034 et D042 à D046. La perte de TSA du payeur unique est déjà intégrée. Les 1,200 d’exonérations d’heures supplémentaires supprimées appartiennent à deux variantes industrielles exclusives. Les salaires auparavant non déclarés de formalisation-travail-resident ne doivent pas être incorporés deux fois dans les assiettes ou le retour macro. Sans recette conditionnelle, son coût central est 0,054175. D097 et D098.\n\n12. Transport routier. D024 et D026 exigent une modélisation commune des litres, kilomètres, motorisations, détours et remboursements. La réduction de remboursement gazole de 0,360, le prix carbone des carburants et la taxe kilométrique de 0,480 peuvent se cumuler sous réserve de volumes révisés. La perte de 0,0549 liée à l’électrification est déjà inscrite dans kilometres-electrifies. Appliquer une seule fois le nouveau différentiel d’accise aux kilomètres supplémentaires. Une recette urbaine affectée à la mobilité ne garantit pas la couverture générale de l’État.\n\nAutres croisements. Le budget de 0,500 des consortiums industriels et celui de 0,500 des consortiums scientifiques imposent une identification des équipes et équipements communs, sans économie de 0,500 présumée. Le rapprochement de transports scolaires de 0,0944 avec acces-garanti exige des horaires et capacités identiques. Les services patrimoniaux de sécurité et d’addictions doivent partager un registre de postes. D051 ajoute potentiellement 0,005 de justice pour 200 dossiers et 50 journées par dossier, si ces moyens ne sont pas disponibles. Chaque interface et vacation de D075 et D086 doit être payée une seule fois. L’économie exacte demeure inconnue. Une correction future de motif double_compte exigera au moins deux variantes de thèmes différents et une pièce identifiant le même flux, le même exercice et le même bénéficiaire. Les intersections de trois programmes seront traitées par identifiant de dépense unique afin de ne pas supprimer trois fois une même facture.",
+  "lignes_deja_votees": "Référence de droit constant. Les pièces utilisent des tendanciels sectoriels différents. Le cadrage macro est celui de décembre 2026, avec les réserves du HCFP [S02] sur les dispositions encore conditionnelles. Les éléments du texte budgétaire provisoire [S01] ne deviennent pas tous des économies permanentes. Les mesures temporaires de 2027, notamment les ressources exceptionnelles signalées par le HCFP, doivent sortir du scénario tendanciel à leur expiration.\n\nÉléments vérifiés. La loi Le Meur du 19 novembre 2024 s’applique aux revenus à compter du 1er janvier 2025 [S20]. Le montant de 0,450 attribué à cette réforme par subsidiarite_incitative ne décrit aucun relèvement additionnel distinct et est retiré. La taxe sur la vacance des locaux d’habitation est instituée par la loi de finances pour 2026 avec application aux impositions 2027 [S21]. Le gage de 0,400 est retiré de sobriete_reallocation faute de taux ou d’assiette supplémentaires identifiés. Le supplément de loyer de solidarité revient aux organismes bailleurs selon le CCH [S24]. Aucun reversement additionnel consolidable n’étant fourni, les produits de 0,280 et 0,450 sont exclus des deux variantes concernées.\n\nPTZ. La prorogation et les conditions élargies vérifiées dans les décrets de 2024 et 2025 [S22, S23] portent sur des offres émises jusqu’à fin 2027. Ces textes ne suffisent pas à établir une assiette de nouvelles offres reconduite jusqu’en 2032. Choix prudent de référence, retirer les gages annuels permanents de 0,870, 0,650 et 1,250 des variantes concernées. Le dernier associe PTZ et ENAF sans ventilation identifiable. Cette correction est une hypothèse de non-reconduction du gage, pas une certification de l’absence de toute disposition législative ultérieure ou de toute créance résiduelle. Réintroduire seulement les économies incrémentales après vérification des cohortes, du droit définitif et du coût fiscal restant. Les montants retirés sont ceux des manifestes, sans validation externe de leur rendement.\n\nLignes traitées à partir des seules pièces. La référence de Jeanbrun de 1,200 est annoncée déjà comprise dans la base. Ne pas la retrancher une nouvelle fois. Le coût net de prolongation de 0,400 et la baisse d’aubaine de 0,250 exigent un rapprochement pour vérifier que le second effet n’est pas déjà déduit du premier. La CVAE programmée, le VNU, les économies incertaines de France 2030, les recettes nationales du MACF et les crédits européens non attribués sont déjà exclus. Ne pas les déduire à nouveau. L’additionnalité des dotations de défense par rapport à la programmation militaire, des journées de réserve, du nucléaire par rapport à la programmation énergétique, des postes d’investigation, de l’apprentissage, de l’ONDAM et des achats déjà renégociés reste à documenter. Les références législatives sectorielles dépourvues de lien vérifié dans cette exécution sont conservées comme hypothèses du dossier. Aucun montant supplémentaire n’est présenté comme juridiquement acquis.\n\nGages conditionnels et calendriers. D060 suspend la phase commerciale du monopole du cannabis tant que les actes nécessaires ne sont pas en vigueur. Les 1,350 de produit net directement lié au cannabis et les dépenses de phase 2 doivent être retirés ensemble du scénario exécutable si la condition échoue. La ventilation de la phase 1 manque pour calculer son coût complet. Le fonds viticole de 0,500 de depenalisation-sanitaire-integrale est une moyenne quinquennale, à remplacer par les décaissements de chaque année. L’aide transitoire de 0,450 de choc_offre_georgiste demande également une date d’extinction. Les deux sont maintenues dans l’annuité de comparaison par prudence. Le crédit robotisation de 1,700 en central et la migration alliée de 0,180 cessent fin 2031 selon les manifestes. Leurs dépenses temporaires et, pour la migration, sa contrepartie fiscale, sont exclues de 2032. Pour parlement-de-coalition, 0,049 correspond à une année électorale, 0,024 à une année ordinaire et 0,029 à la moyenne quinquennale. Ne pas confondre ces horizons.",
+  "stress_tests": [
+    "TEST 1 — Coût central minimal et discipline des engagements. [Estimation ordre de grandeur] Sélection dans l’ordre des thèmes 01 à 18 : contrats-flexibilite, souverainete-ue, continuite-civile-militaire, route-tarifee, choc_offre_georgiste, fin-carriere-amenagee, choix-regule-contrats-locaux, disponibilite-nationale-soins, stocks-anciens-acces-local, recours-et-controle-independant, voie-associative-subsidiarite, plafond-depense-achats, transformation-proteines, etat-acheteur-services-accessibles, creation-travail-diffusion, pactes-territoriaux-soumis-au-vote, recrutement-engagement-territorial, marche-europeen-des-services. Brut central D/R/S = 12,9007 / 11,6062 / −1,2945. Après corrections, D = 5,9088 / 10,2507 / 16,02845, R = 5,457 / 8,0862 / 11,6244 et S croisé = −10,57145 / −2,1645 / +5,7156 Md€ constants 2026/an. F/I/T/U centraux = 3,5384 / 0,9124 / −1,6801 / 7,4800. T* = −1,6963 après retrait de la contribution européenne et U* = 7,1300 après exclusion du coût attendu des garanties. ΔY à un an équivalent = 0,789 / 1,156 / 3,292. ΔM central = −0,210. Solde central après retour illustratif à 40 % = −1,702 avant intérêts. Besoin statique central de trésorerie de 2,1645 hors nouveaux appels et décalages. Cumul statique indicatif 2027–2032 de −7,94725, à partir des échéanciers disponibles et de trois annuités pour les postes sans trajectoire. Stress de crédibilité des gages, perte du droit urbain net de collecte de 0,1575, disparition de 0,190 d’économies d’achats et conventions, perte de 0,180 de produit associatif, réalisation à moitié des économies MaPrimeRénov’ de 1,500 et contraction de 5 % de la contribution de 2,413. Solde stressé = −2,1645 − 0,1575 − 0,190 − 0,180 − 0,750 − 0,12065 = −3,56265. Un défaut industriel corrélé peut aggraver ce résultat. Arbitrage proposé, préserver les contrôles et les engagements irréversibles, conditionner le soutien industriel au financement durable et séparer le droit national à bâtir des consultations locales D028/D090. Ce test minimise le coût central parmi les combinaisons statiques et laisse entièrement ouverte la consolidation du déficit hérité.",
+    "TEST 2 — Investissement industriel, ferroviaire et scientifique. [Estimation ordre de grandeur] Sélection 01 à 18 : contrats-flexibilite, clusters-facteurs, autonomie-nationale, rail-fiable, subsidiarite_incitative, reconversion-assuree, filieres-scientifiques-nationales, disponibilite-nationale-soins, stocks-anciens-acces-local, prevention-par-bassin, voie-associative-subsidiarite, contribution-transmissions-cumulees, transformation-proteines, diffusion-ia-par-les-metiers, creation-travail-diffusion, bassins-de-vie-responsables, recrutement-engagement-territorial, substitution-civile-avec-allies. Brut central D/R/S = 17,9167 / 9,8102 / −8,1065. Après corrections, D = 11,13375 / 17,0267 / 24,06365, R = 6,017 / 8,1902 / 10,9594 et S croisé = −18,04665 / −8,8365 / −0,17435. F/I/T/U centraux = 4,949 / 3,382 / 0,1157 / 8,580. T* = 0,1157 et U* = 8,580. ΔY à un an équivalent = 2,849 / 6,182 / 11,291. ΔM central = +0,717. Solde après retour central illustratif = −6,364 avant intérêts. Trésorerie centrale = 8,8365 + 0,02625 = 8,86275. Cumul statique indicatif 2027–2032 de −27,6717. Stress de saturation, redéploiement d’apprentissage indisponible de 0,800, produit TVA travaux non sécurisé de 0,850, coût à volume constant accru de 10 % sur 3,382 d’investissement identifié et perte indirecte d’IS de 0,051. Solde stressé = −8,8365 − 0,800 − 0,850 − 0,3382 − 0,051 = −10,8757, dont 0,051 d’effet induit isolé. Besoin de trésorerie correspondant de 10,90195 si les droits et travaux sont maintenus. À enveloppe d’investissement fixe, accepter au contraire 9,1 % de volumes en moins sur les tranches exposées. D011 à D013 et D039 imposent logements, tuteurs et ventilation des consortiums. Choix proposé, autoriser un déficit temporaire sur les actifs additionnels prêts à livrer, en plafonnant les cohortes et en assurant dès le vote les charges récurrentes. Suspendre les plateformes sans emplois qualifiés ou sans débouchés documentés.",
+    "TEST 3 — Services territoriaux, bascule fiscale et pénurie de main-d’œuvre. [Estimation ordre de grandeur] Sélection 01 à 18 : chaleur-eau-bassin, comp-horizontale, continuite-civile-militaire, acces-garanti, sobriete_reallocation, groupements-employeurs, garantie-territoriale-parcours, droit-tirage-domicile, continuite-educative-sortie, prevention-par-bassin, voie-associative-subsidiarite, tva-hebergement-cfe, contrats-ecologiques-bassin, continuite-numerique-territoriale, priorite-usages-residents, bassins-de-vie-responsables, recrutement-engagement-territorial, marche-europeen-des-services. Brut central D/R/S = 18,8822 / 11,202 / −7,6802. Après corrections, D = 6,6386 / 10,9222 / 15,6688, R = −1,920 / 1,142 / 5,277 et S croisé = −17,5888 / −9,7802 / −1,3616. La forte baisse des deux colonnes brutes provient notamment du reclassement de la C3S et des DMTO. F/I/T/U centraux = 2,5925 / 0,879 / 2,9707 / 4,480. T* = 2,9545 et U* = 4,480. ΔY à un an équivalent = 1,950 / 5,200 / 9,723. ΔM central = +0,921. Solde après retour central illustratif = −7,700 avant intérêts. Besoin statique central de trésorerie de 9,7802. Cumul statique indicatif 2027–2032 de −36,3017, incluant la trajectoire temporaire C3S et robotisation de −18,35. Prévoir séparément les deux campagnes hydriques à blanc et le calendrier des raccordements. Stress conjoint de sécheresse et de contraction touristique, suppression des produits hydriques de 0,102, recette supplémentaire de TVA divisée par deux à 0,525 avec dégrèvement de CFE ramené à zéro, donc déficit de 0,125, diminution de moitié du produit touristique de 0,054, compensation publique exceptionnelle de 0,036 du réseau de chaleur et hausse de 20 % du coût des heures à domicile de 1,080. Solde stressé = −9,7802 − 0,102 − 0,125 − 0,027 − 0,036 − 0,216 = −10,2862. Le maintien d’une compensation du réseau est une hypothèse de stress soumise au droit applicable. Sans recrutement, réduire les ouvertures de droits au lieu d’annoncer les heures indisponibles. L’arbitrage porte sur la rapidité de suppression de la C3S face au financement permanent des services, avec une priorité proposée à la continuité des soins et des dessertes déjà contractées.",
+    "TEST 4 — Souveraineté capitalistique, logement public et choc obligataire. [Estimation ordre de grandeur] Sélection 01 à 18 : nucleaire-pilotable, planification-nationale, autonomie-nationale, rail-fiable, service_public_foncier, fin-carriere-amenagee, filieres-scientifiques-nationales, disponibilite-nationale-soins, execution-penale, enquetes-patrimoniales-nationales, dissuasion-patrimoniale-ciblee, contribution-transmissions-cumulees, service-territorial-repas, calcul-strategique-public, garantie-nationale-acces, garantie-nationale-de-service, plafond-professionnel-national, substitution-civile-avec-allies. Brut central D/R/S = 25,36205 / 10,5488 / −14,81325. Après corrections, D = 16,81245 / 25,18205 / 36,4644, R = 6,91976 / 9,7188 / 13,68284 et S croisé = −29,54464 / −15,46325 / −3,12961. F/I/T/U centraux = 5,74405 / 3,694 / 3,354 / 12,390. T* = 0,854 après retrait de 2,500 de soutien capitalistique sans commande identifiée et U* = 11,240 après exclusion des pertes et garanties industrielles de 1,150. ΔY à un an équivalent = 3,275 / 7,483 / 14,284. ΔM central = +0,924. Solde après retour central illustratif = −12,470 avant intérêts. Trésorerie centrale = 15,46325 + 2,500 + 0,02625 = 17,9895, hors consolidation éventuelle de la dette foncière et hors prêts nucléaires de tiers. Cumul statique indicatif 2027–2032 de −48,06175. Stress, reclassement intégral des actifs industriels pour 2,500, perte nucléaire réalisée de 1,000, justice additionnelle de 0,005, confiscations marginales nulles pour 0,080, énergie des sites de calcul en hausse de 0,045 et moins-value de 10 % sur 1,800 d’IR défense, 0,260 d’IR culture et 0,150 de RFR, soit 0,221. Solde stressé = −19,31425 et trésorerie = 19,34050, le reclassement industriel n’ajoutant aucun décaissement. Avec +100 points de base durables sur les cohortes de dette de référence, la cinquième année supporte en outre 13,95 Md€ courants d’intérêts selon la simulation commune. [Estimation ordre de grandeur] Sous 2,1 % de déflateur en 2027 puis 2 % par an, facteur de prix 2032 = 1,021 × 1,02⁵ = 1,12727. Ces intérêts valent alors 12,375 Md€ constants 2026 et portent le stress combiné à environ −31,689 Md€ en écart au scénario national sans choc, avant retour d’activité et intérêts spécifiques des nouvelles émissions. Ce choc national s’applique une seule fois à tout assemblage. À croissance réelle de 1 % par an après 2027, PIB 2032 indicatif de 3 221,6 Md€ constants 2026, calculé par (1 787 / 0,571) / 1,021 × 1,01⁵. Les soldes centraux des quatre tests représentent respectivement −0,067 / −0,274 / −0,304 / −0,480 point de ce PIB. Ils ne constituent pas des prévisions du déficit national de 2032. Arbitrage proposé, plafonner les nouvelles acquisitions, financer les dépenses récurrentes et exiger les décisions D002, D016, D029 et D072 avant engagement. Sans ces preuves, décaler les actifs et retirer simultanément les capacités promises."
+  ],
+  "corrections": [
+    {
+      "id": "C001",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "comp-horizontale"
+      ],
+      "justification": "D009. [Estimation ordre de grandeur] Les 5,40 Md€ de compensation CNAV sont inclus dans la dépense brute du manifeste. En consolidation APU, la suppression de C3S est une perte de recette externe et la compensation interne disparaît. Retirer 5,40 des deux colonnes à chaque borne, à enveloppe de C3S constante faute de ventilation. Le central devient D = 0,70 et R = −3,23, solde inchangé à −3,93. Conserver séparément le crédit robotisation temporaire déjà exclu de 2032.",
+      "delta_depenses": {
+        "min": -5.4,
+        "central": -5.4,
+        "max": -5.4
+      },
+      "delta_recettes": {
+        "min": -5.4,
+        "central": -5.4,
+        "max": -5.4
+      }
+    },
+    {
+      "id": "C002",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "clusters-facteurs"
+      ],
+      "justification": "D013. [Estimation ordre de grandeur] Le manifeste inclut 0,800 de redéploiement d’apprentissage dans les recettes et redéploiements. Reclasser ce montant en réduction de dépenses existantes, à montant constant dans les trois colonnes. D central = 5,000 et R central = 0,670. Le solde reste −4,330. Si les crédits ne sont pas annulés, réintégrer 0,800 de dépenses en stress, sans supprimer une seconde fois la recette.",
+      "delta_depenses": {
+        "min": -0.8,
+        "central": -0.8,
+        "max": -0.8
+      },
+      "delta_recettes": {
+        "min": -0.8,
+        "central": -0.8,
+        "max": -0.8
+      }
+    },
+    {
+      "id": "C003",
+      "motif": "deja_vote",
+      "variantes_requises": [
+        "choc_offre_georgiste"
+      ],
+      "justification": "[Estimation ordre de grandeur] Retrait prudent du gage PTZ de 0,870 attribué au manifeste. Les textes vérifiés [S22, S23] établissent une échéance en 2027 pour les dispositions examinées. Aucune économie permanente sur les nouvelles cohortes de 2032 n’est démontrée. Montant isolé maintenu fixe aux bornes. La règle C004 porte exclusivement sur les autres gages.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -0.87,
+        "central": -0.87,
+        "max": -0.87
+      }
+    },
+    {
+      "id": "C004",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "choc_offre_georgiste"
+      ],
+      "justification": "[Estimation ordre de grandeur] MaPrimeRénov’ 1,500 + APL 1,000 + hébergement hôtelier 0,150 = 2,650 de moindres dépenses présentées en recettes. Reclasser à solde constant. Après C003, la colonne basse ne contient plus que 3,050 − 0,870 = 2,180 de gages, ce qui plafonne le reclassement bas à 2,180. Central et haut à 2,650. Les deux règles réunies donnent D central = −0,270, R central = 1,220 et S central = +1,490. L’additionnalité de ces économies demeure à certifier.",
+      "delta_depenses": {
+        "min": -2.18,
+        "central": -2.65,
+        "max": -2.65
+      },
+      "delta_recettes": {
+        "min": -2.18,
+        "central": -2.65,
+        "max": -2.65
+      }
+    },
+    {
+      "id": "C005",
+      "motif": "deja_vote",
+      "variantes_requises": [
+        "service_public_foncier"
+      ],
+      "justification": "[Estimation ordre de grandeur] Retirer 0,650 de gage PTZ vers BRS par prudence sur le droit de référence à cinq ans [S22, S23]. Le montant suppose autrement une reconduction de nouvelles offres dont la suppression produirait une ressource annuelle. Les créances fiscales de cohortes passées doivent être rapprochées séparément. Le déficit central passe de 6,060 à 6,710.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -0.65,
+        "central": -0.65,
+        "max": -0.65
+      }
+    },
+    {
+      "id": "C006",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "service_public_foncier"
+      ],
+      "justification": "[Estimation ordre de grandeur] Les 0,180 d’hébergement hôtelier BOP 177 évité sont une diminution de dépenses, inscrite dans les recettes du manifeste. Retrait symétrique sans modification du solde. La disponibilité des logements et l’annulation des nuitées restent à prouver. Cette règle ne traite ni le PTZ de C005 ni l’exposition foncière CDC de D029.",
+      "delta_depenses": {
+        "min": -0.18,
+        "central": -0.18,
+        "max": -0.18
+      },
+      "delta_recettes": {
+        "min": -0.18,
+        "central": -0.18,
+        "max": -0.18
+      }
+    },
+    {
+      "id": "C007",
+      "motif": "deja_vote",
+      "variantes_requises": [
+        "subsidiarite_incitative"
+      ],
+      "justification": "Légifrance, 2024 [S20]. L’article 7 de la loi Le Meur s’applique déjà aux revenus perçus à compter de 2025. [Estimation ordre de grandeur] Supprimer le rendement de 0,450 attribué par le manifeste à cette réforme sans mesure additionnelle identifiée. Le montant représente le gage du dossier et non une évaluation officielle de la loi. Aucun retrait supplémentaire des 1,200 de Jeanbrun déjà exclus du brut.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -0.45,
+        "central": -0.45,
+        "max": -0.45
+      }
+    },
+    {
+      "id": "C008",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "subsidiarite_incitative"
+      ],
+      "justification": "Légifrance, article L441-3 du CCH [S24]. Les suppléments de loyer sont perçus par les organismes bailleurs. [Estimation ordre de grandeur] Exclure les 0,280 d’API SLS des recettes APU faute de preuve d’un reversement additionnel ou d’une compensation budgétaire supprimée. Le montant concerne un flux distinct de la fiscalité Le Meur et des dépenses hôtelières.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -0.28,
+        "central": -0.28,
+        "max": -0.28
+      }
+    },
+    {
+      "id": "C009",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "subsidiarite_incitative"
+      ],
+      "justification": "[Estimation ordre de grandeur] Reclasser l’économie de 0,090 de nuitées BOP 177 en dépense négative. Après C007, C008 et C009, les montants centraux sont D = 2,540 et R = 1,100, soit S = −1,440. La possible redondance de l’économie Jeanbrun de 0,250 reste à instruire, sans retrait automatique supplémentaire.",
+      "delta_depenses": {
+        "min": -0.09,
+        "central": -0.09,
+        "max": -0.09
+      },
+      "delta_recettes": {
+        "min": -0.09,
+        "central": -0.09,
+        "max": -0.09
+      }
+    },
+    {
+      "id": "C010",
+      "motif": "deja_vote",
+      "variantes_requises": [
+        "sobriete_reallocation"
+      ],
+      "justification": "Légifrance, 2026 [S21]. La taxe sur la vacance des locaux d’habitation créée par l’article 108 de la loi de finances pour 2026 s’applique aux impositions 2027. [Estimation ordre de grandeur] Retirer le produit de 0,400 du manifeste, dont aucun supplément de barème ou de couverture par rapport à ce droit n’est décomposé. Conserver les autres mesures foncières sous réserve de D032 et D033.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -0.4,
+        "central": -0.4,
+        "max": -0.4
+      }
+    },
+    {
+      "id": "C011",
+      "motif": "deja_vote",
+      "variantes_requises": [
+        "sobriete_reallocation"
+      ],
+      "justification": "[Estimation ordre de grandeur] Sous la convention de non-reconduction des gages temporaires [S22, S23], retirer les 1,250 de la ligne indivise PTZ/ENAF. Faute de ventilation, aucun rendement autonome ENAF ne peut être conservé de façon vérifiable. Réviser cette hypothèse si le texte définitif ou une décomposition des cohortes établit une économie supplémentaire durable. C010 concerne une assiette distincte.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -1.25,
+        "central": -1.25,
+        "max": -1.25
+      }
+    },
+    {
+      "id": "C012",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "sobriete_reallocation"
+      ],
+      "justification": "Légifrance, article L441-3 du CCH [S24]. [Estimation ordre de grandeur] Le supplément de loyer de 0,450 destiné aux bailleurs ne constitue pas une recette APU disponible en l’absence de mécanisme de reversement démontré. Retrait intégral de cette ligne, sans incidence sur les taxes de vacance, de mutation et de résidence secondaire.",
+      "delta_depenses": {
+        "min": 0,
+        "central": 0,
+        "max": 0
+      },
+      "delta_recettes": {
+        "min": -0.45,
+        "central": -0.45,
+        "max": -0.45
+      }
+    },
+    {
+      "id": "C013",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "sobriete_reallocation"
+      ],
+      "justification": "[Estimation ordre de grandeur] La compensation départementale des DMTO de 2,400 est interne aux APU. Consolider la baisse de droits en moindre recette de 2,400 et éliminer la dépense de compensation de même montant. Le coût public est conservé. Cette règle porte sur la compensation de mutation et ne supprime aucune recette fiscale extérieure déjà retranchée par C010 à C012.",
+      "delta_depenses": {
+        "min": -2.4,
+        "central": -2.4,
+        "max": -2.4
+      },
+      "delta_recettes": {
+        "min": -2.4,
+        "central": -2.4,
+        "max": -2.4
+      }
+    },
+    {
+      "id": "C014",
+      "motif": "perimetre_sec",
+      "variantes_requises": [
+        "sobriete_reallocation"
+      ],
+      "justification": "[Estimation ordre de grandeur] Reclasser 0,160 d’hébergement hôtelier BOP 177 évité en diminution de dépenses. Les règles C010 à C014 réunies donnent D central = 5,330 − 2,400 − 0,160 = 2,770 et R central = 4,260 − 0,400 − 1,250 − 0,450 − 2,400 − 0,160 = −0,400, soit S central = −3,170. La recette nette négative traduit notamment la baisse des DMTO. Aucune suppression supplémentaire des nuitées n’est autorisée sans rapprochement des factures.",
+      "delta_depenses": {
+        "min": -0.16,
+        "central": -0.16,
+        "max": -0.16
+      },
+      "delta_recettes": {
+        "min": -0.16,
+        "central": -0.16,
+        "max": -0.16
+      }
+    }
+  ]
+}

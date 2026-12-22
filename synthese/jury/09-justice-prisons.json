@@ -1,0 +1,33 @@
+{
+  "theme_id": "09-justice-prisons",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Le §2.2 distingue les 55 556 affaires civiles d’écart entre flux de la hausse enregistrée du stock de 54 734 et laisse les 822 dossiers à réconcilier. Le §3.1 précise pour qui les sanctions sont comparables. Le §6.3 sépare faits, incertitudes et arbitrages de valeur. Le manifeste perd une partie de cette prudence en codant un effet positif sur le PIB pour B, C et D sans établir le signe du bilan national net."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "Les §§5.1 et 6.1 permettent de choisir entre exécution pénale en A, journées de détention évitées en B, accès au juge civil et administratif en C et continuité des parcours en D. B et D mobilisent les SPIP à des moments distincts. En revanche, la formation en détention avec relais extérieur à 4 000 € se recoupe en A5 et D3 malgré les étiquettes diplomatie_ue et investissement_public du manifeste. Le §6.1 reconnaît ce chevauchement."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les §§3.2 et 5.4 traduisent le recul des saisines observé en Italie en suivi des petites demandes selon la distance et en ouverture préalable de guichets. L’échec anglais et gallois du §3.3 conduit à maintenir un responsable public en D. La faisabilité territoriale reste conditionnelle. Le §5.5 calcule 72 unités de douze places pour les mineurs, sans établir où les locaux et les éducateurs sont disponibles."
+    },
+    "integration_avocat_du_diable": {
+      "note": 5,
+      "justification": "La critique 04, §§5.2 et 5.4, contestait la cadence des guichets et le fondement des audiences administratives délocalisées. Le §5.4 et le manifeste C retiennent 75 sites cumulés, 150 agents et 1 200 audiences judiciaires complétées par 300 permanences administratives. Le coût des séances reste de 3 M€. L’angle mort de la détention provisoire soulevé en 04, §8, donne lieu en A1 à une réaffectation vérifiable de 40 des 150 équipes, sans ajouter deux fois les 16 M€ correspondants."
+    },
+    "credibilite_chiffrage": {
+      "note": 4,
+      "justification": "Les douze montants des §§5.2 à 5.5 concordent avec le manifeste. En A, 600 × 375 000 € de travaux et 186 M€ de fonctionnement donnent 411 M€ en 2032. Le cumul de 1 338 M€ distingue 2 400 places livrées et 3 000 places-années exploitées. Les crédits généraux sans recette nouvelle laissent un solde indicatif de −411 M€ avant intérêts. Les §§5.1 et 6.1 réservent le rapprochement SEC et excluent des cumuls l’installation et la formation statutaire. Les effectifs disponibles à l’ouverture restent à démontrer."
+    }
+  },
+  "verdict": "SOLID",
+  "defauts_majeurs": [
+    "A, §§5.2 et 6.1. Distinguer les 1 800 ETPT moyens de 2032 des postes à pourvoir dès la dernière ouverture. Avec les coûts retenus, 2 400 × 40 000 / 80 000 + 900 donnent 2 100 ETPT en année pleine. Dater les recrutements par site, déduire les promotions déjà financées et chiffrer l’installation et la formation avant prise de poste.",
+    "B, §5.3 et critique 04, §§4.1–4.2. Relier par ressort les 30 000 enquêtes, les sanctions déjà aménagées et les besoins réels de logement aux 1 149 séjours possibles de 135 jours. Définir les ressorts témoins, la période de suivi et le seuil de suspension en fonction des journées de prison évitées, révocations comprises.",
+    "Manifeste, impacts_macro.croissance_pib de B, C et D. Coder la tendance comme incertaine tant que les gains locaux d’emploi ou de recouvrement ne sont pas rapprochés des déplacements d’activité et du coût de financement. Conserver les bénéfices possibles dans l’explication, conformément aux §§3.1 et 6.3."
+  ]
+}

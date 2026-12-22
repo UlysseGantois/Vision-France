@@ -1,0 +1,33 @@
+{
+  "theme_id": "08-sante-autonomie",
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "axes": {
+    "rigueur_empirique": {
+      "note": 4,
+      "justification": "Les §§2.1–2.2 séparent les périmètres DCSi, CSBM et COFOG. Les §§3.1–3.3 distinguent rendement social, économies publiques et résultats non significatifs au Portugal. Le §6.3 sépare faits, incertitudes et choix politiques, mais classe parmi les « plafonds tarifaires » un agrégat annuel de remboursements (1,788 Md€) et un reste à charge moyen (3 405 €). La note 04 §9 signale aussi des lectures partielles que le titre du §7 ne reflète pas."
+    },
+    "differenciation_variantes": {
+      "note": 4,
+      "justification": "La matrice du §5.1 et les arbitrages du manifeste distinguent la permanence nationale, la gratuité du panier, la continuité pilotée par bassin et le choix du prestataire. C4 permet de mobiliser les services existants là où A4 crée des équipes publiques. La contribution patronale reste commune aux quatre variantes. B3 et D1 reposent sur des droits horaires proches, de 100 et 120 heures à 30 €, malgré la différence entre répit standardisé et libre choix."
+    },
+    "transposabilite_france": {
+      "note": 4,
+      "justification": "Les enseignements du §3.2 conduisent à tester transport et réadmission avant les conversions du §5.4, à préserver les capacités d’EHPAD au §5.5 et à écarter les économies d’hospitalisation présumées. Le §5.4 maintient les débiteurs français et conditionne chaque redéploiement à une base légale. Il reste à identifier les transferts effectivement autorisés et à montrer quelles équipes peuvent assurer les relais sept jours sur sept."
+    },
+    "integration_avocat_du_diable": {
+      "note": 4,
+      "justification": "La critique 04 §4.2 relevait une reprise de 2,25 Md€ supérieure aux 1,788 Md€ observés. Le §5.3 ramène la part complémentaire centrale à 0,900 Md€, distingue les actes existants à 11 € des nouveaux à 30 € et reporte les spécialistes. C3 finance aussi la coexistence demandée en 04 §5.2. En revanche, D2 maintient les 20 € par déplacement sans traiter l’incitation au fractionnement signalée en 04 §6.1."
+    },
+    "credibilite_chiffrage": {
+      "note": 3,
+      "justification": "Au §5.3, B1 coûte 100 millions × 11 € + 5 millions × 30 € = 1,250 Md€. En 2032, 754 × 0,32 % − 0,900 × 13,27 % − 2,280 = +0,01337 Md€, cohérent avec le manifeste. Le périmètre consolidé exclut le déficit antérieur et les économies de gestion privées. Le §6.1 affiche des déficits hauts de 0,751 et 0,529 Md€ pour V2 et V4 sans préciser comment couvrir ces droits ouverts, contrairement à la demande de la note 04 §7.2."
+    }
+  },
+  "verdict": "A_RENFORCER",
+  "defauts_majeurs": [
+    "Établir un échéancier des recettes et soldes au-delà de 2032 et une règle de couverture des dépassements de V2 et V4. En V1 (§5.2), si le taux et l’assiette restent constants, 5 × 754 × 0,32 % = 12,064 Md€ face à 12,400 Md€ de dépenses sur 2033–2037, soit 0,336 Md€ à financer.",
+    "Compléter la comparaison des effectifs du §6.1. B3 représente 150 000 × 100 = 15 millions d’heures de répit par an, absentes du tableau. Si elles sont assurées à domicile, la convention de D1 donne environ 11 373 ETP. Préciser le mode de prestation et vérifier les recrutements nets par bassin avant ouverture.",
+    "Documenter la neutralisation annoncée en C2 (§5.4 et note 04 §5.2). Pour chaque tâche de sortie, rapprocher l’acte déjà facturé, son financeur, le montant supprimé et le nouveau forfait. Sans ce rapprochement, le risque de double paiement subsiste à côté des 0,300 Md€ d’équipes de liaison."
+  ]
+}
