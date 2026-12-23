@@ -1,52 +1,52 @@
 # Vision France · Programme 2027–2037
 
-L’application web permet de comparer 72 variantes, de lire 18 dossiers avec leur critique et de composer un programme à partir de quatre scénarios. Le [rapport d’audit](synthese/rapport-audit.md) classe les dossiers du plus fragile au plus solide.
+Que change un choix de politique publique pour les autres secteurs, qui en supporte le coût et quelles décisions restent à prendre ? Vision France propose **18 dossiers, 4 variantes par thème et 4 programmes** pour explorer ces questions. Vous pouvez aussi composer votre propre sélection.
+
+L’horizon politique va jusqu’en 2037. **Les comptes annuels s’arrêtent en 2032.** Pour une première lecture sans installation, ouvrez la [synthèse courte](synthese/_resume.md) ou les [quatre scénarios détaillés](synthese/scenarios-globaux.md).
 
 ## Ouvrir l’application
 
-Depuis la racine du dépôt, avec Node.js 22.12 ou ultérieur, npm et uv, lancer dans PowerShell cette commande unique.
+Depuis la racine du projet, avec Python 3.12 ou ultérieur, uv, Node.js 22.12 ou ultérieur et npm, lancez ces commandes dans PowerShell.
 
 ```powershell
+# À la première installation
+uv sync --locked
+
+# Installer les dépendances web, compiler et ouvrir le site local
 npm.cmd --prefix web run launch:production
 ```
 
-Elle installe les dépendances web, régénère les données locales, compile le bundle officiel et ouvre la prévisualisation Vite dans le navigateur. Sur macOS ou Linux, utiliser `npm` à la place de `npm.cmd`. Pour initialiser l’environnement Python sur une nouvelle machine, utiliser `uv sync --locked` avant le premier démarrage. Pour le développement avec mise à jour automatique, utiliser `npm.cmd --prefix web run dev`. Arrêter Vite avec Ctrl+C.
+Sous macOS ou Linux, remplacez `npm.cmd` par `npm`. La première installation nécessite Internet. Gardez le terminal ouvert pendant la visite et arrêtez le serveur avec `Ctrl+C`.
 
-## Lire les résultats
+## Essayer un arbitrage en cinq minutes
 
-- Les badges évaluent la qualité documentaire selon [cinq axes](scripts/jury_editorial.md). Le [fichier d’audit](synthese/audit-qualite.json) regroupe les mesures, les motifs des notes et les réserves du jury sur la cohérence globale.
-- Un taux de liens **non mesuré** signale une vérification réseau incomplète. Les codes HTTP et les erreurs DNS figurent dans l’onglet *Idées reçues & sources* de chaque thème. L’accessibilité d’une URL ne valide pas l’affirmation citée.
-- Le [tableau avant / après](synthese/rapport-audit.md#avant--après-par-thème) et les [URL écartées](synthese/instantane-audit/liens-v1.md) permettent de suivre les neuf réévaluations et les corrections de liens. La [référence V1](synthese/instantane-audit/README.md) reste disponible.
-- La [vérification complémentaire du 23 décembre](synthese/controle-http-complementaire.md) distingue les changements de sources des fluctuations du réseau. Elle retrace les redirections et les incidents techniques par thème.
-- Les [quatre programmes](synthese/scenarios-globaux.md) présentent six années de comptes, trois chemins de taux OAT et huit conditions critiques chacun en 2028. Le [registre](synthese/registre-financement.md) permet de retrouver chaque assiette et chaque décision. Le [suivi](synthese/_resume.md) récapitule les changements et le [rapprochement budgétaire](synthese/coherence-budgetaire.md) explicite les équations.
-- Le verdict global mesure la qualité de la démonstration. Les hausses de CSG et de TVA et la moindre revalorisation des pensions restent à voter. Les quatre trajectoires dépassent le seuil de 3 % du PIB en 2029 et nécessitent une négociation européenne. Les besoins non couverts sont financés par dette dans la simulation.
-- Les mesures sont en Md€ constants 2026 par an. Les budgets sectoriels comparent la cinquième annuité. Les comptes nationaux, les intérêts et la dette sont en Md€ courants, sauf le PIB réel. Les bornes croisées sont calculées hors corrélations. Le solde sectoriel ajusté des doubles comptes ne suffit pas à estimer le déficit public au sens du SEC 2010.
+1. Dans **Cockpit & Qualité**, ouvrez *Logement et urbanisme*. Le **Lecteur** présente le diagnostic, les quatre variantes, leurs critiques et les sources. Repérez qui bénéficie de chaque mesure et qui en paie le prix.
+2. Dans **Programme à la carte**, chargez le premier scénario. Changez uniquement la variante du logement. Ouvrez *Détail du budget* et les alertes pour voir ce que votre choix modifie.
+3. Dans **Interdépendances**, examinez les liens du logement avec les autres thèmes. Une condition suspensive exige une décision ou une preuve avant d’engager la mesure concernée.
+4. Dans **Comparaison**, retrouvez les quatre programmes publiés. Leurs courbes nationales ne s’appliquent pas à votre sélection personnalisée. Le site recalcule son budget sectoriel et ses alertes.
 
-## Actualiser l’audit HTTP
+## Comparer les quatre programmes
 
-Depuis une machine avec accès réseau, exécuter les deux premières commandes pour contrôler les sources puis agréger les résultats. La troisième régénère les données et ouvre l’application.
+Chaque programme retient une variante par thème. Les quatre passent les contrôles de compatibilité. Chacun doit encore instruire huit conditions prioritaires en 2028.
 
-```powershell
-uv run --no-sync python scripts/audit_deterministe.py
-uv run --no-sync python scripts/aggregate_audit.py
-npm.cmd --prefix web run dev
-```
+| Programme | Arbitrage central | Solde à cinq ans | Conditions au total |
+|---|---|---:|---:|
+| P1 · Capacités essentielles | L’État investit pour préserver des capacités industrielles et des services essentiels. Les actifs financent une part importante de l’effort. | −12,11 | 26 |
+| P2 · Offre et transitions | Faciliter l’entrée sur les marchés et alléger des charges sur les entreprises reporte une partie de l’effort sur les consommateurs et retraités. | −5,48 | 25 |
+| P3 · Bassins de vie | Les territoires organisent les services de proximité. La solidarité nationale fait aussi contribuer les habitants des zones moins desservies. | −9,52 | 24 |
+| P4 · Sobriété et résilience | Réutiliser l’existant et réduire les consommations préserve les ressources. Les ménages qui disposent de peu d’alternatives restent exposés. | −8,42 | 30 |
 
-Le contrôle réseau traite au plus deux requêtes simultanées par hôte. Il conserve les diagnostics et retourne un code non nul si la mesure reste incomplète. Vérifier la sortie avant l’agrégation. Le [rapport par thème](synthese/rapport-audit.md#contrôle-des-liens-des-18-thèmes) distingue les réponses 2xx/3xx, les refus d’accès, les erreurs 404/410 ou DNS et les autres incidents. Dans le JSON, `http` et `bilan_liens` gardent le périmètre sectoriel initial. `http_synthese` et `bilan_synthese` couvrent les références de la synthèse. `http_global` et `bilan_global` comptent une seule fois les URL communes. Si les dossiers ou la synthèse ont changé, il faut actualiser les évaluations concernées et leurs empreintes. L’agrégation refuse de reporter automatiquement les anciennes notes.
+**[Estimation ordre de grandeur]** Le solde central correspond aux recettes moins les dépenses des mesures, après retrait des doubles comptes et avant financement national. Il est exprimé en milliards d’euros par an aux prix de 2026, la cinquième année. Ainsi, pour P1, 7,24 milliards de recettes moins 19,35 de dépenses laissent **12,11 milliards à financer cette année-là**. Les [comptes détaillés](synthese/coherence-budgetaire.md) donnent aussi les hypothèses défavorables et favorables.
 
-## Vérifier la livraison
+## Lire les résultats avec prudence
 
-```powershell
-uv run --no-sync python scripts/validate_manifests.py --strict-all
-uv run --no-sync python scripts/simulate_macro_trajectories.py
-uv run --no-sync python scripts/check_synthese.py
-uv run --no-sync python scripts/passage_budgetaire.py
-uv run --no-sync pytest -q
-npm.cmd --prefix web test
-npm.cmd --prefix web run build
-npm.cmd --prefix web run qa
-```
+- **Qui paie ?** Les simulations supposent des hausses de la contribution sociale généralisée (CSG) sur les revenus d’activité et de la TVA, ainsi qu’une moindre revalorisation des pensions. Ces décisions restent à voter. Le [registre de financement](synthese/registre-financement.md) détaille les calculs et les conditions.
+- **Que reste-t-il à emprunter ?** Le déficit public inclut aussi les comptes existants, les intérêts et les effets sur l’activité. Les quatre simulations dépassent 3 % du produit intérieur brut en 2029 et la dette augmente encore en 2032. Les courbes de taux montrent ce qui se passerait si l’État empruntait plus cher.
+- **Que vaut un verdict `SOLID` ?** Un jury d’agents d’IA a évalué la documentation selon [cinq critères](scripts/jury_editorial.md). Le verdict laisse ouvertes les décisions politiques et la vérification des hypothèses. Sur 72 chiffrages, 71 restent des ordres de grandeur et un repose sur une extrapolation. Un lien accessible ne garantit pas que la source démontre le propos.
 
-Vite charge sa configuration avec `runner` pour fonctionner aussi dans un répertoire dont les parents ne sont pas tous lisibles. La commande de recette démarre la prévisualisation du build sur le port 4173, vérifie le script compilé, les taux HTTP, les deux courbes, les trois chocs et les conditions du financement, parcourt les cinq vues dans Playwright, écrit les captures 1440 × 900 et 390 × 844 et le bilan dans [web/qa-screenshots](web/qa-screenshots/), puis ferme le navigateur et le serveur. Elle utilise Edge sous Windows. Sur les autres systèmes, installer Chromium depuis `web/` avec `npx playwright install chromium`. La variable `PW_CHANNEL` permet de choisir un autre canal disponible.
+## Pour aller plus loin
 
-L’[architecture éditoriale](web/DESIGN_SPEC.md) décrit les parcours et conventions. Les données compilées dans `web/src/generated/` et `web/public/data/` sont régénérables et exclues de Git.
+- [État du projet](STATE.md) · résultats des contrôles, réserves et priorités.
+- [Historique](HISTORIQUE.md) · versions, choix de méthode et consommation de tokens.
+- [Guide technique](TECHNICAL.md) · données, développement, tests et actualisation des liens.
+- [Rapport d’audit](synthese/rapport-audit.md) · notes, critiques et évolutions par thème.
