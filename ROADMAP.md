@@ -1,6 +1,6 @@
 # Vision France V2 · Roadmap, Objectifs & Architecture Multi-Agents
 
-> **Statut** : document de réflexion et de cadrage (aucune ligne de code modifiée).  
+> **Statut** : feuille de route V2 cadrée (aucune ligne de code modifiée).  
 > **Branche** : `feat/v2-ux-programmes-politiques` (issue de `main` / `a5777cc`).  
 > **Point de départ** : un corpus solide (`18/18 SOLID`, 72 variantes, 4 méta-programmes, 1 139 interdépendances, simulation macro 2027–2032), mais souffrant d'une **dérive financière et technique à l'écran** (documentée dans [HISTORIQUE.md](HISTORIQUE.md) §5) et d'une **absence de passerelle vers l'offre politique réelle 2027**.
 
@@ -86,8 +86,8 @@ Remplace `Cockpit & Qualité` comme page d'entrée. Objectif : compréhension en
 | **Graphe complet (1 139 arêtes)** | Onglet `Interdépendances` isolé | Impressionnant mais paralysant sans point d'entrée | Privilégier les **relations contextuelles** (autour du thème lu ou des choix actifs) ; déplacer la carte globale en N3 |
 
 ### 4.2 Méthode de « Traduction citoyenne » (comprendre sans expert)
-1. **Règle des 3 repères maximum** au-dessus de la ligne de flottaison sur chaque écran.
-2. **Ancres cognitives déterministes** : un montant en `Md€/an` est peu parlant. Afficher en complément (ou au survol) un équivalent concret calculé à partir de constantes INSEE/PLF sourcées (ex. *≈ € par foyer fiscal / an*, *≈ % du budget de l'État*, *≈ points de TVA équivalents*).
+1. **Invariance « du simple vers le compliqué »** : chaque écran ouvre sur le niveau le plus simple (max **3 repères** au-dessus de la ligne de flottaison) et déploie la complexité uniquement à la demande.
+2. **Sélecteur d'unité d'affichage (défaut : `Md€/an`)** : les montants restent en **`Md€/an`** par défaut, avec une bascule instantanée vers des unités parlantes calculées de façon déterministe à partir de constantes INSEE/PLF sourcées (`€/ménage/an`, `% du budget de l'État`, `% du PIB`).
 3. **Glossaire inline accessible** : chaque terme technique conservé (*SEC 2010*, *OAT*, *CSG*, *condition suspensive*, *ordre de grandeur*) est souligné en pointillés et ouvre une définition en 1–2 phrases claires (accessible au clavier).
 4. **Séparation typographique stricte** entre *Solde des mesures choisies* (impact incrémental des réformes) et *Déficit national* (comptes complets de la France) : jamais côte à côte dans le même bloc visuel.
 5. **Visualisation de l'incertitude** : remplacer la mention cryptique *« Bornes croisées hors corrélations »* par une jauge visuelle lisible (*Fourchette prudente ↔ optimiste*) avec l'explication méthodologique au clic.
@@ -102,36 +102,64 @@ Un parti politique réel ne rentre **jamais proprement** dans une seule de nos 4
 
 Forcer un lien `Parti X = Variante A` serait intellectuellement faux et politiquement biaisé. Il faut donc un **modèle de pont nuancé**.
 
-### 5.2 Architecture de données proposée (`politique/`, isolée de `themes/`)
+### 5.2 Périmètre politique V2, millésimes et règle anti-étiquetage idéologique
+- **Périmètre retenu (9 à 10 partis / mouvements)** :
+  - **Rassemblement National (Marine Le Pen)**
+  - **Reconquête**
+  - **Nouvelle Énergie**
+  - **Debout la France (Nicolas Dupont-Aignan)** — *inclus uniquement si l'audit pilote confirme des propositions distinctives apportant un réel écart programmatique ; sinon écarté pour éviter la redondance*.
+  - **Les Républicains (LR)**
+  - **Renaissance**
+  - **Horizons**
+  - **Parti Socialiste (PS)**
+  - **Parti Communiste Français (PCF)**
+  - **La France Insoumise (LFI)**
+- **Aucune étiquette de bloc idéologique affichée** (*Extrême droite / Droite / Centre / Gauche / Extrême gauche*) : pour éviter tout classement arbitraire ou polémique (notamment sur des positionnements évolutifs), chaque acteur est identifié uniquement par son nom officiel et son **code couleur usuel** (avec contraste WCAG vérifié en clair/sombre et repère textuel pour l'accessibilité).
+- **Règle de millésime (fallback 2027 → 2022)** : priorité absolue aux programmes et propositions 2027 (ou textes récents 2024–2026). Si un parti n'a pas de proposition documentée sur un thème en 2027, reprise du **programme 2022 avec mention explicite** (`Source 2022 · non actualisé 2027`).
+
+### 5.3 Architecture de données proposée (`politique/`, isolée de `themes/`)
 
 ```text
 politique/
-├── acteurs.json                  # Liste datée des blocs/partis inclus + critères objectifs d'inclusion
-├── sources/                      # Inventaire des sources primaires (programmes, PL/PPL, votes, chiffrages)
+├── acteurs.json                  # Liste datée des 9-10 partis + codes couleurs accessibles (sans étiquette de bloc)
+├── sources/                      # Inventaire des sources primaires (programmes 2027/2022, PL/PPL, votes, chiffrages)
 └── alignements/
     └── <acteur_id>.json          # 18 fiches thématiques validées contre schemas/alignement_politique.schema.json
 ```
 
 Pour chaque couple `(acteur, thème)`, le schéma stocke :
-- `millesime_source` et `niveau_maturite` (`programme_2027`, `legislatives_2024`, `programme_2022_et_votes`, `declarations`).
+- `millesime_source` (`2027` | `2024_legislatives` | `2022_fallback` | `votes_declaratif`) + libellé de mention si fallback 2022.
 - `mesures_phares` (2 à 4 propositions sourcées du parti, avec URL primaire exacte et statut du chiffrage : *non chiffré / chiffré par le parti / évalué par organisme indépendant*).
-- `rattachement_vision_france` :
-  - `variante_principale` (ID officiel ou `null`) + `degre_proximite` (`fort` | `partiel` | `eloigne` | `hors_spectre` | `non_documente`).
-  - `variante_secondaire` (optionnelle, si position hybride).
-  - `convergences` (mécanismes communs avec la variante).
-  - `divergences_et_hors_spectre` (ce que le parti fait différemment ou en dehors de nos 72 variantes).
-  - `angles_morts` (ce que le parti ne précise pas : financement, gouvernance, droit UE, calendrier).
+- `rattachement_vision_france` (**modèle pondéré, sans nouvelles variantes en V2**) :
+  - `mode` : `unique` | `hybride_pondere` | `hors_spectre` | `non_documente`.
+  - `ponderation_variantes` : tableau de `{ variante_id, poids_pct }` (ex. `60 % V2 + 40 % V3`, somme ≤ 100 % ; si somme < 100 %, le reliquat est explicitement étiqueté `hors_spectre`).
+  - `degre_proximite` (`fort` | `partiel` | `eloigne` | `hors_spectre` | `non_documente`).
+  - `chiffrage_interpole` : lorsque `mode = hybride_pondere` avec couverture majoritaire des variantes, le moteur calcule une **estimation budgétaire pondérée** (`x % Budget(V_a) + y % Budget(V_b)`), affichée telle quelle avec mention claire *« Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes »*.
+  - `convergences`, `divergences_et_hors_spectre`, `angles_morts` (ce que le parti ne précise ou ne chiffre pas).
 
-### 5.3 Trois fonctionnalités clés dans l'interface
-1. **Rattachement à la demande (dans *Thèmes*)** : sur chaque variante, un tiroir discret *« Dans le débat politique actuel »* montre les partis proches (avec niveau de proximité et divergences) — **masqué par défaut en mode aveugle** pour permettre de juger sur le fond avant l'étiquette.
+> **Reporté en V3** : la création de **nouvelles variantes** propres à des mesures aujourd'hui hors-spectre (pour ne pas casser la matrice des 1 139 interdépendances ni la cohérence des 18 dossiers en V2).
+
+### 5.4 Visibilité des étiquettes partisanes & quatre fonctionnalités clés
+
+| Contexte de navigation | Visibilité des étiquettes partisanes (code couleur usuel) |
+|---|---|
+| **Création de son programme (`Mon programme`)** | **Masquées par défaut**, affichables à la demande (boussole + rattachement). |
+| **Exploration par sujet (`Thèmes`)** | **Masquées par défaut**, affichables au cas par cas + bouton global **« Tout afficher »**. |
+| **Exploration des programmes des partis** | **Visibles directement**. |
+
+1. **Rattachement à la demande (dans *Thèmes*)** : sur chaque variante, un tiroir ou badge coloré (masqué par défaut, dépliable individuellement ou globalement) indique les partis proches, leur poids (ex. `60 %`), les divergences et le millésime.
 2. **Mixage de programmes (dans *Mon programme*)** :
-   - Deux groupes de points de départ : *Scénarios d'analyse (P1–P4)* et *Profils approchés des partis*.
-   - Charger un parti pré-remplit les thèmes où son alignement est `fort` ou `partiel` (en signalant explicitement les thèmes `hors_spectre` ou `non_documente` non pré-remplis, et en rappelant que le budget calculé est celui des variantes Vision France approchantes, pas un chiffrage officiel du parti).
-   - L'utilisateur peut **mixer librement** (*ex. Énergie du Parti A + Fiscalité du Parti B + Logement du Parti C*) et voir immédiatement les **conflits bloquants** et le **coût net** créés par son assemblage.
-3. **Boussole de proximité (dans *Mon programme*)** : un panneau dépliable *« À qui ressemble votre sélection ? »* calcule de façon déterministe (en TypeScript, zéro IA) la proximité globale et par pôle entre la sélection de l'utilisateur, les 4 scénarios P1–P4 et les acteurs politiques — avec explication transparence thème par thème.
-
-### 5.4 Périmètre initial recommandé (à confirmer)
-Inclure les **6 à 7 grands blocs politiques** sur un critère objectif et public (ex. principaux groupes représentés à l'Assemblée nationale ou familles structurant la présidentielle 2027 : LFI, PS / Place Publique, Les Écologistes, Bloc central [Renaissance–MoDem–Horizons], Les Républicains, Rassemblement National — éventuellement PCF / Reconquête selon le seuil retenu), avec une mise à jour horodatée à mesure de la publication des programmes officiels 2027.
+   - Deux groupes de points de départ : *Scénarios d'analyse (P1–P4)* et *Programmes des partis*.
+   - Charger un parti pré-remplit les thèmes alignés (en signalant explicitement les pondérations hybrides, les thèmes `hors_spectre` et les fallbacks `2022`).
+   - L'utilisateur peut **mixer librement** thème par thème (*ex. Énergie du Parti A + Fiscalité du Parti B + Logement du Parti C*) et observer instantanément les **conflits bloquants** et le **solde net** induits.
+3. **Boussole de proximité (dans *Mon programme*)** : panneau dépliable *« À qui ressemble votre sélection ? »* calculé de façon 100 % déterministe côté navigateur (proximité globale et par pôle avec P1–P4 et les 9–10 partis).
+4. **Vue « Panorama 18 thèmes × 9–10 partis » (dans *Comparer*)** — comment représenter ~180 positions × 4 variantes sans noyer l'utilisateur :
+   - **Vue principale — Matrice interactive filtrable (18 lignes groupées par 4 pôles × 9–10 colonnes partis)** :
+     - Menu de sélection : filtrer par pôle, choisir **2 à 10 partis à comparer**, trier par *thèmes les plus clivants* ou *plus consensuels*, ou filtrer sur les seuls programmes `2027`.
+     - Chaque cellule affiche une **pastille sobre** : lettre/teinte de la variante dominante (`A`/`B`/`C`/`D`), ou **mini-barre bicolore proportionnelle** pour un positionnement hybride (`60 % / 40 %`), plus un marqueur discret si `2022` ou `hors-spectre`.
+     - Clic sur une cellule → tiroir latéral avec mesures sourcées, écarts, chiffrage pondéré et lien direct vers le thème.
+   - **Vue complémentaire (onglet) — Carte de proximité 2D** : projection géométrique (MDS/PCA déterministe précalculée en Python à la compilation) positionnant les 9–10 partis, les 4 scénarios P1–P4 et (si active) la sélection personnalisée de l'utilisateur, filtrable par pôle.
+   - **Adaptation mobile (390 px)** : comparateur face-à-face de 2 partis sélectionnés thème par thème (évitant le tableau large illisible).
 
 ---
 
@@ -141,92 +169,99 @@ Tirant la leçon majeure de [HISTORIQUE.md](HISTORIQUE.md) (§6–§7 : 139,68 M
 
 | Phase | Objectif | Livrables | Critère de sortie (« Done ») |
 |---|---|---|---|
-| **Phase 0 · Cadrage & Contrats** | Lever le flou produit, figer l'architecture d'information et les schémas | `web/DESIGN_SPEC.md` V2, inventaire N1/N2/N3 des indicateurs, `schemas/alignement_politique.schema.json`, liste officielle des acteurs politiques | Validation explicite par toi avant toute implémentation |
-| **Phase 1 · Refonte UX & Indicateurs** *(sans données partisanes)* | Rendre le site immédiatement clair, ajouter la page de garde, dédoublonner les indicateurs | Page `#accueil`, navigation 4+1, 3 profondeurs, glossaire inline, ancres cognitives, réorganisation Stress-test macro & Méthode/Audit | `npm test` + `npm run build` + QA visuelle desktop/mobile (clair & sombre) + test compréhension « lecteur naïf » |
-| **Phase 2 · Pipeline Politique (Pilote → Échelle)** | Produire la couche `politique/` fiable, sourcée et neutre | **Jalon 2A (Pilote)** : 2 partis contrastés × 3 thèmes validés de bout en bout. **Jalon 2B (Échelle)** : 6–7 blocs × 18 thèmes | Validateur Python 100 % PASS, 0 lien mort/proxy, double audit Fidélité + Neutralité comparative PASS |
-| **Phase 3 · Intégration UI Politique & Mixage** | Brancher les partis dans le Lecteur et le Configurateur | Tiroir *Débat actuel* (mode aveugle par défaut), chargement & mixage de partis, Boussole de proximité déterministe | Tests unitaires `political.ts`, build propre, QA visuelle + audit anti-biais final |
-| **Phase 4 · Vie du corpus 2027** *(continu)* | Suivre les vrais programmes 2027 dès leur parution | Mise à jour incrémentale par diff sur les seuls thèmes modifiés, historique de millésimes | Re-validation automatique + re-contrôle HTTP |
+| **Phase 0 · Cadrage & Contrats** | Figer l'architecture d'information et les schémas de données | `web/DESIGN_SPEC.md` V2, inventaire N1/N2/N3 des indicateurs, `schemas/alignement_politique.schema.json`, `politique/acteurs.json` (9–10 partis + palettes accessibles) | Validation explicite avant toute implémentation |
+| **Phase 1 · Refonte UX & Indicateurs** *(sans données partisanes)* | Rendre le site immédiatement clair, ajouter la page de garde, dédoublonner les indicateurs | Page `#accueil`, navigation 4+1, 3 profondeurs, glossaire inline, sélecteur d'unité (défaut `Md€/an`), réorganisation Stress-test macro & Méthode/Audit | `npm test` + `npm run build` + QA visuelle desktop/mobile (clair & sombre) + test compréhension « lecteur naïf » |
+| **Phase 2 · Pipeline Politique (Pilote → Échelle)** | Produire la couche `politique/` fiable, sourcée et neutre (avec pondérations hybrides et fallback 2022) | **Jalon 2A (Pilote)** : 2 partis contrastés (+ évaluation DLF/Dupont-Aignan) × 3 thèmes validés de bout en bout. **Jalon 2B (Échelle)** : 9–10 partis × 18 thèmes | Validateur Python 100 % PASS, 0 lien mort/proxy, double audit Fidélité + Neutralité comparative inter-familles PASS |
+| **Phase 3 · Intégration UI Politique, Panorama & Mixage** | Brancher les partis dans le Lecteur, le Configurateur et le Panorama 18 × 9–10 | Étiquettes masquées/affichables + « Tout afficher », chargement & mixage de partis, Boussole de proximité, **Matrice interactive 18 × 9–10 + Carte de proximité 2D** | Tests unitaires `political.ts`, build propre, QA visuelle desktop/mobile + audit anti-biais final |
+| **Phase 4 · V3 & Vie du corpus 2027** *(horizon ultérieur)* | Suivre les vrais programmes 2027 et enrichir les variantes | Mise à jour incrémentale des millésimes 2022 → 2027 ; **V3** : création de nouvelles variantes pour les grandes propositions hors-spectre | Re-validation automatique + re-contrôle HTTP |
 
 > **Pourquoi faire la Phase 1 avant la Phase 2 ?**  
 > 1) Aucun risque sur les 18 dossiers existants ; 2) gain immédiat d'utilisabilité visible sur le site ; 3) on évite d'injecter une couche politique complexe dans une interface déjà saturée.
 
 ---
 
-## 7. Architecture multi-agents, routage des modèles & chaîne d'audit
+## 7. Architecture multi-agents, routage des modèles & chaîne d'audit (Stratégie GPT-first + Gemini ciblé)
 
-### 7.1 Rôle de chaque modèle (et discipline coût / `thinking_effort`)
-
-Le projet dispose de deux familles complémentaires — **Gemini (Antigravity / `agy`)** et **Codex (`codex exec`)** — ce qui permet une vraie **indépendance inter-familles** pour l'audit (réduisant les biais corrélés d'un même modèle).
+### 7.1 Règle d'allocation des tokens : ~85–90 % GPT/Codex, ~10–15 % Gemini
+Le réservoir de tokens étant nettement plus large côté **GPT / Codex** (avec accès complet à `gpt-6.3-astra` jusqu'à `xhigh` / `max` / `ultra` / `persistent`), la V2 confie **l'essentiel de la production et de la conception à GPT**, et réserve **Gemini (`Neon`, `Carbon`, `Helium`) strictement à trois cas** :
+1. **Évaluation croisée inter-familles (Modèle B audite Modèle A)** pour éviter toute autovalidation (neutralité politique comparée, audit anti-jargon).
+2. **Tâches peu gourmandes en tokens** (orchestration légère sur JSON compacts, arbitrage produit avec toi).
+3. **Plus-value spécifique démontrée** face à GPT (ex. simulation rapide « lecteur naïf » sur un court extrait).
 
 | Modèle | `thinking_effort` recommandé | Rôles dédiés en V2 | Ce qu'il NE doit PAS faire |
 |---|---|---|---|
-| **Gemini Neon** | `High` (`XHigh` rare) | **Orchestrateur principal (`agy`)**, cadrage produit/architecture avec toi, **Auditeur de neutralité comparative** (comparaison horizontale multi-partis, inter-familles face à Codex) | Ne jamais charger des dossiers complets de 15 000 mots ou écrire du code répétitif en masse |
-| **Gemini Helium** | `High` | **Contre-expertise indépendante** sur sujets sensibles (2e avis de neutralité politique ou d'arbitrage méthodologique quand Neon et Astra divergent) | Production de masse ou tâches mécaniques |
-| **Gemini Carbon** | `Medium` (audit) / `High` (rédaction) | **Rédacteur pédagogique** (glossaire, résumés courts « 3 lignes », textes de la page de garde) + **Testeur « lecteur naïf »** (détection de jargon et surcharge cognitive) | Calculs macro ou architecture complexe |
-| **gpt-6.3-astra** | `high` par défaut ; `xhigh` **uniquement** sur jury court en lecture seule | **Architecte UX** (`web/DESIGN_SPEC.md` V2), **Auditeur de fidélité & rigueur** (anti-contresens sur la vulgarisation, vérification stricte des alignements politiques), **Jury final** | **Jamais** en `xhigh`/`persistent` pour du code ou de la réécriture longue (source majeure de la facture V1) |
-| **gpt-6.2-astra** | `high` (analyse) / `medium` (reformulation) | **Analyste d'alignement politique** (mapping nuancé parti ↔ 4 variantes + divergences/angles morts), escalade ponctuelle sur refactor React/TS délicat | Collecte web brute ou micro-tâches JSON |
-| **gpt-6.2-sol** | `medium` (`low` pour JSON/fixes) | **Cheval de trait production** : Dev Frontend React/TS (`dev-frontend`), scripts Python & validateurs, tests unitaires, **Collecteur web primaire** (`--search`), extraction JSON stricte (`--output-schema`) | Arbitrage éditorial ou audit de neutralité |
-| **gpt-6.1-terra** | `medium` (`high` si défaut visuel subtil) | **QA Visuelle Playwright** (`qa-visuelle`) : inspection de **2 à 4 captures ciblées par passe max** (1440×900 & 390×844, clair & sombre), hiérarchie visuelle, lisibilité | Édition de code ou analyse politique |
-| **gpt-6-luna** | `low` / `medium` | **Triage haute fréquence à bas coût** : contrôle de format, détection de jargon résiduel, vérification de symétrie lexicale/longueur entre fiches partis, dédoublonnage d'URLs | Raisonnement politique ou juridique nuancé |
-| *Modèles legacy* (`gpt-6.1-sol`, `gpt-6-sol`, `gpt-6-astra`, `gpt-5.6-luna`) | — | **Écartés par défaut** (surclassés par `6.2-sol`, `6.2-astra` et `6-luna`) ; conservés uniquement en secours si quota saturé | Usage nominal |
+| **gpt-6.3-astra** | `high` / `xhigh` (escalade `max` / `ultra` uniquement sur blocage concret ; `persistent` exceptionnel sur chantier long autonome) | **Architecte UX** (`web/DESIGN_SPEC.md` V2, Panorama 18×10), **Analyste d'alignement politique complexe** (cas hybrides `x % / y %`), **Auditeur de fidélité & rigueur** (vérification stricte des sources et anti-contresens), **Jury final** | Tâches mécaniques (JSON, formatage, recherche web brute) où `6.2-sol` ou `6-luna` suffisent |
+| **gpt-6.2-astra** | `high` (analyse/rédaction) / `medium` (pédagogie) | **Rédacteur pédagogique** (glossaire, textes de la page de garde, résumés courts « 3 lignes »), **Analyste d'alignement politique standard**, escalade sur refactor React/TS délicat | Collecte web brute ou triage haute fréquence |
+| **gpt-6.2-sol** | `medium` (`low` pour JSON/fixes) | **Moteur principal de production** : Dev Frontend React/TS (`dev-frontend`, Panorama 18×10, sélecteur d'unités, boussole), scripts Python & validateurs, tests unitaires, **Collecteur web primaire** (`--search`), extraction JSON stricte (`--output-schema`) | Arbitrage éditorial ou audit de neutralité |
+| **gpt-6.1-terra** | `medium` (`high` si défaut visuel subtil) | **QA Visuelle Playwright** (`qa-visuelle`) : inspection de **2 à 4 captures ciblées par passe max** (1440×900 & 390×844, clair & sombre, contraste des codes couleurs partis) | Édition de code ou analyse politique |
+| **gpt-6-luna** | `low` / `medium` | **Triage haute fréquence** : contrôle de format, détection de jargon résiduel, vérification de symétrie lexicale/longueur entre les 9–10 partis, dédoublonnage d'URLs, détection rapide de redondance (ex. test d'apport distinctif DLF) | Raisonnement politique ou juridique nuancé |
+| **Gemini Neon** *(usage ciblé)* | `Medium` (orchestration) / `High` (audit croisé) | **Orchestrateur léger (`agy`)** sur JSON compacts uniquement + **Auditeur inter-familles de neutralité comparative** (lit les 9–10 fiches produites par GPT côte à côte sur un même thème pour traquer toute asymétrie de ton) | Production de code, rédaction longue, chargement de `dossier.md` complets |
+| **Gemini Carbon** *(usage ciblé)* | `Medium` | **Testeur inter-familles « lecteur naïf »** (budget tokens minimal : relit uniquement la page d'accueil, les libellés UI et le glossaire produits par GPT, sans accès au code, pour signaler jargon et surcharge) | Production de masse ou calculs macro |
+| **Gemini Helium** *(usage exceptionnel)* | `High` | **Arbitre de contre-expertise** uniquement en cas de désaccord entre `gpt-6.3-astra` (Fidélité) et `Gemini Neon` (Neutralité) sur un dossier partisan sensible | Usage systématique |
+| *Modèles legacy* (`gpt-6.1-sol`, `gpt-6-sol`, `gpt-6-astra`, `gpt-5.6-luna`) | — | **Écartés par défaut** (surclassés par `6.2-sol`, `6.2-astra` et `6-luna`) ; secours quota uniquement | Usage nominal |
 
 ### 7.2 Matrice « Qui fait quoi / Qui audite qui ? »
 
-Règle d'or : **aucun agent ne s'auto-audite**, tout auditeur travaille en **lecture seule et contexte isolé**, et les sujets à fort risque (simplification sans contresens, neutralité politique) subissent un **audit croisé inter-familles**.
+Règle d'or : **aucun agent ne s'auto-audite**, tout auditeur travaille en **lecture seule et contexte isolé**, et les étapes sensibles croisent **GPT (production) ↔ Gemini (contre-évaluation compacte)** pour éliminer l'autovalidation.
 
-#### A. Pipeline Refonte UX & Simplification (Phases 0 et 1)
+#### A. Pipeline Refonte UX, Indicateurs & Panorama (Phases 0, 1 et 3)
 ```text
-[1. Spécification UX]        architecte-ux (gpt-6.3-astra / high)
+[1. Spécification UX]        architecte-ux (gpt-6.3-astra / high → xhigh si complexe)
         │
-        ├──▶ Audit charge cognitive : lecteur-citoyen (Gemini Carbon / medium, sans accès au code)
-        └──▶ Audit anti-contresens  : verificateur-rigueur (Gemini Neon / high)
+        ├──▶ Audit charge cognitive (inter-familles, léger) : lecteur-citoyen (Gemini Carbon / medium)
+        └──▶ Audit rigueur métier                           : jury-rigueur (gpt-6.3-astra / high, contexte isolé)
         │
-[2. Contenu pédagogique]     redacteur-clair (Gemini Carbon / high)  ──▶ glossaire + résumés courts
+[2. Contenu pédagogique]     redacteur-clair (gpt-6.2-astra / medium-high) ──▶ glossaire, accueil, résumés courts
         │
-        └──▶ Audit exactitude       : jury-rigueur (gpt-6.3-astra / high, lecture seule)
+        ├──▶ Audit exactitude       : jury-rigueur (gpt-6.3-astra / high, lecture seule)
+        └──▶ Test clarté citoyenne  : lecteur-citoyen (Gemini Carbon / medium, sur extrait compact)
         │
-[3. Implémentation React/TS] dev-frontend (gpt-6.2-sol / medium ; escalade 6.2-astra/high si blocage)
+[3. Implémentation React/TS] dev-frontend (gpt-6.2-sol / medium ; escalade 6.2-astra / high si blocage)
         │
-        ├──▶ Contrôles déterministes : vitest + tsc + vite build + check intégrité montants
+        ├──▶ Contrôles déterministes : vitest + tsc + vite build + check intégrité montants/pondérations
         ├──▶ QA visuelle             : qa-visuelle (gpt-6.1-terra / medium, 2-4 captures/passe)
-        └──▶ Revue finale            : orchestrateur (Gemini Neon / high)
+        └──▶ Validation finale       : orchestrateur (Gemini Neon / medium, sur rapports JSON compacts)
 ```
 
-#### B. Pipeline Politique Actuelle (Phase 2 — Pilote puis Échelle)
+#### B. Pipeline Politique Actuelle (Phase 2 — Pilote puis 9–10 partis × 18 thèmes)
 ```text
 [P1. Collecte primaire]      collecteur-programme (gpt-6.2-sol / medium, --search)
-        │                    Entrée : 1 acteur × 1 pôle/thème · Sortie : faits & URLs primaires datées
+        │                    Entrée : 1 parti × 1 thème (priorité 2027, fallback 2022 daté)
         ▼
-[P2. Mapping & Écarts]       analyste-alignement (gpt-6.2-astra / high, --no-search)
+[P2. Mapping & Pondération]  analyste-alignement (gpt-6.2-astra / high, escalade gpt-6.3-astra / high si hybride fin)
         │                    Entrée : fiche P1 + résumés compacts des 4 variantes (JAMAIS dossier.md entier)
         ▼
 [P3. Structuration JSON]     extracteur-json (gpt-6.2-sol / low-medium, --output-schema)
         │
         ▼
-[P4. Validateur Python]      scripts/validate_politique.py + check HTTP + métriques de symétrie (gpt-6-luna / low)
+[P4. Contrôles automatiques] scripts/validate_politique.py + check HTTP + check symétrie (gpt-6-luna / low)
         │
-        ├──▶ Audit 1 · Fidélité & Sources   : jury-fidelite (gpt-6.3-astra / high, lecture seule)
-        │    Vérifie : aucune attribution inventée, citations exactes, angles morts factuels.
+        ├──▶ Audit 1 · Fidélité & Sources (GPT)      : jury-fidelite (gpt-6.3-astra / high-xhigh, lecture seule)
+        │    Vérifie : aucune mesure inventée, pondérations x%/y% justifiées, fallback 2022 bien signalé.
         │
-        └──▶ Audit 2 · Neutralité comparée  : arbitre-neutralite (Gemini Neon / high, inter-familles)
-             Lit les 6-7 partis CÔTE À CÔTE sur un même thème pour traquer toute asymétrie de ton.
-             (Si désaccord entre Jury Fidélité et Arbitre Neutralité → contre-expertise Gemini Helium / high.)
+        └──▶ Audit 2 · Neutralité comparée (Gemini)  : arbitre-neutralite (Gemini Neon / high, inter-familles)
+             Reçoit un tableau JSON compact des 9–10 partis CÔTE À CÔTE sur 1 thème (très peu de tokens)
+             pour détecter tout biais de ton ou traitement asymétrique.
+             (Si désaccord entre Audit 1 et Audit 2 → contre-expertise ponctuelle Gemini Helium / high.)
 ```
 
 ### 7.3 Garde-fous tokens & qualité (leçons directes de la V1)
-1. **Zéro chargement de `dossier.md` complet** : pour le mapping politique, générer une fois pour toutes un extrait compact déterministe des 72 variantes (`id`, `nom`, `axe`, `vision`, `mecanismes`, `solde_net` ≈ 15 Ko par thème au lieu de 120 Ko).
-2. **Plafond de retouches** : maximum **1 passe de correction ciblée** après audit (en ne transmettant que le JSON des anomalies), jamais de réécriture totale en boucle.
-3. **Concurrence maîtrisée** : vagues de 2–3 unités max côté Codex (`max_concurrency: 2` à `3`), pas de polling actif, arrêt propre sur limite de quota.
-4. **Budget cible maîtrisé** : en réservant `gpt-6.3-astra` aux seuls passages courts en lecture seule et en concentrant la production sur `gpt-6.2-sol` + `Gemini Carbon` + `gpt-6-luna`, le coût tokens de la V2 doit rester très inférieur à la phase de réécriture V1 (139,68 M).
+1. **Zéro chargement de `dossier.md` complet** : générer un index compact déterministe des 72 variantes (`id`, `nom`, `axe`, `vision`, `mecanismes`, `solde_net` ≈ 15 Ko par thème) comme unique référence d'alignement.
+2. **Gemini toujours sur entrées compactes** : ne transmettre aux auditeurs Gemini que des synthèses JSON ou extraits UI courts (quelques Ko), jamais les logs bruts ni les dossiers complets.
+3. **Plafond de retouches** : maximum **1 passe de correction ciblée** après audit (en ne transmettant que le JSON des anomalies), jamais de réécriture totale en boucle.
+4. **Concurrence maîtrisée** : vagues de 2–3 unités max côté Codex, pas de polling actif, arrêt propre sur limite de quota.
 
 ---
 
-## 8. Décisions ouvertes à trancher ensemble avant la Phase 0
+## 8. Synthèse des décisions actées & périmètre V3
 
-Cinq arbitrages produit restent volontairement ouverts à ce stade :
+### Décisions actées pour la V2
+- **Périmètre politique** : 9–10 partis (RN / Marine Le Pen, Reconquête, Nouvelle Énergie, DLF / Nicolas Dupont-Aignan sous réserve d'apport distinctif, LR, Renaissance, Horizons, PS, PCF, LFI) — **sans étiquette de camp idéologique**, avec **codes couleurs usuels** et **fallback 2022 explicitement mentionné** si 2027 absent.
+- **Visibilité des étiquettes** : masquées et affichables dans *Mon programme* et *Thèmes* (avec bouton « Tout afficher ») ; visibles directement dans l'exploration des programmes des partis.
+- **Modélisation** : pas de nouvelles variantes en V2 ; support des **positionnements hybrides pondérés (`x % V_a + y % V_b`)** avec estimation budgétaire interpolée affichée telle quelle ; ajout d'une **vue Panorama 18 thèmes × 9–10 partis** (matrice interactive + carte de proximité 2D).
+- **UX & Unités** : progression systématique **du simple vers le compliqué** ; **sélecteur d'unité** (défaut `Md€/an`).
+- **Modèles** : stratégie **GPT-first** (`6.3-astra`, `6.2-astra`, `6.2-sol`, `6.1-terra`, `6-luna`), **Gemini (`Neon`, `Carbon`, `Helium`)** réservé à l'orchestration légère et au contre-audit inter-familles sur entrées compactes.
 
-1. **Périmètre politique initial** : quels partis/blocs inclure en V2 (ex. les 6–7 grands blocs parlementaires : LFI, PS/Place Publique, Écologistes, Bloc central, LR, RN — +/- PCF, Reconquête) ? Se fonder sur les partis/blocs ou déjà sur des candidats nominatifs 2027 ?
-2. **Mode aveugle par défaut ?** Souhaites-tu que les étiquettes politiques soient **masquées par défaut** (révélées en un clic ou à la fin du configurateur) pour encourager le choix par les idées, ou visibles directement ?
-3. **Traitement des mesures politiques « hors-spectre »** : en V2, les affiche-t-on comme *écarts qualitatifs sourcés* (recommandé : rapide, fiable, ne casse pas le moteur budgétaire des 72 variantes), ou souhaites-tu chiffrer de nouvelles variantes propres à chaque parti (chantier beaucoup plus lourd, plutôt V3) ?
-4. **Public prioritaire de la page de garde** : orientée *grand public curieux* (parcours guidé en 3 minutes, voire mini-questionnaire d'entrée), ou *citoyen engagé / journaliste* (accès direct aux thèmes et comparaisons), ou équilibre des deux via les 3 cartes d'entrée ?
-5. **Ancres cognitives chiffrées** : préfères-tu traduire les `Md€/an` en **€/ménage/an**, en **% du budget de l'État**, ou laisser l'utilisateur basculer l'unité d'affichage ?
+### Reporté en V3
+- Création de **nouvelles variantes sectorielles** pour intégrer et chiffrer proprement les grandes propositions politiques aujourd'hui *hors-spectre* (et mise à jour associée de la matrice d'interdépendances).
+- **Mise à jour continue 2027** au fil de la publication des programmes officiels des candidats déclarés.
