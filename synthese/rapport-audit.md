@@ -4,6 +4,49 @@ Contrôle du 2026-12-23 · 18 dossiers · 72 variantes · moyenne de 4,1/5.
 
 Solide — 18 · À renforcer — 0 · À refaire — 0
 
+## Financement global · Avant / Après
+
+Le verdict passe de **A_RENFORCER** dans la [revue du commit `4caaa7a`](instantane-audit/financement-4caaa7a.json) à **SOLID** dans la [revue indépendante](jury/global.json). Il évalue la démonstration du financement. L’adoption des barèmes et le placement de la dette restent des hypothèses.
+
+**[Estimation ordre de grandeur]** Les six colonnes chiffrées sont en Md€ 2026 pour 2032. Avant, H était le redressement demandé pour atteindre une cible. Après, le rendement national direct finance le besoin primaire des secteurs et laisse une marge. Le gain de solde compare au témoin après activité et intérêts. L’écart à la cible antérieure est recalculé dans le modèle civil.
+
+| Choix | H avant | Besoin après | Rendement après | Marge directe | Gain de solde | Écart à la cible |
+|---|---:|---:|---:|---:|---:|---:|
+| P1 | 111,24 | 14,54 | 62,43 | 47,89 | 35,22 | 100,72 |
+| P2 | 133,32 | 9,75 | 60,56 | 50,81 | 39,55 | 122,32 |
+| P3 | 115,36 | 11,88 | 61,55 | 49,67 | 40,10 | 102,51 |
+| P4 | 121,17 | 9,32 | 58,33 | 49,01 | 38,12 | 110,97 |
+
+En % du PIB. L’ancienne dette cible incorporait l’effort intégral. La dette simulée après révision comprend le déficit effectivement calculé et les opérations hors solde. Les colonnes de taux portent sur la dette en 2032.
+
+| Choix | Dette cible avant | Dette sans H avant | Déficit 2029 après | Déficit 2032 après | Dette centrale après | +50 pb | +100 pb |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 120,14 | 133,62 | 5,21 | 5,96 | 132,25 | 133,41 | 134,60 |
+| P2 | 117,39 | 133,04 | 5,27 | 5,82 | 131,67 | 132,83 | 134,01 |
+| P3 | 119,20 | 133,03 | 5,12 | 5,80 | 131,26 | 132,41 | 133,59 |
+| P4 | 118,44 | 133,03 | 5,15 | 5,87 | 131,38 | 132,54 | 133,71 |
+
+Les quatre programmes dépassent le seuil de 3 % en 2029. Les [comptes](coherence-budgetaire.md) quantifient l’écart européen, les conditions d’emprunt et la décision à prendre en cas de refus. Aucun scénario ne stabilise la dette au terme du calcul.
+
+Le [registre](registre-financement.md) rapproche les 72 choix des manifestes et classe 105 conditions, dont 32 critiques en an 1, 54 structurelles en années 2 et 3 et 19 d’accompagnement. Toutes restent suspensives. Les [quatre programmes](scenarios-globaux.md) détaillent le calendrier, les perdants et les replis.
+
+## Contrôle HTTP des publications actives
+
+Les mesures avant et après portent sur les ressources distinctes hors fragments. Les thèmes et la synthèse partagent 42 ressources. Le total dédupliqué les compte une seule fois. La mesure précédente couvrait les thèmes. Aucune valeur globale rétrospective n’a été imputée.
+
+| État et corpus | URL | 2xx/3xx | Part | 401/403/429 | Dont 403 | 404 | 410 | DNS | Autres |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Avant · thèmes (4caaa7a) | 1379 | 1078 | 78,2 % | 245 | 245 | 0 | 0 | 0 | 56 |
+| Après · thèmes | 1379 | 1082 | 78,5 % | 246 | 246 | 0 | 0 | 0 | 51 |
+| Après · synthèse | 137 | 111 | 81,0 % | 15 | 15 | 0 | 0 | 0 | 11 |
+| Après · ensemble | 1474 | 1154 | 78,3 % | 259 | 259 | 0 | 0 | 0 | 61 |
+
+Le calcul parcourt les dossiers et les manifestes, puis les pièces actives de la synthèse et l’avis global. Il exclut les anciennes cibles des archives et les comptes rendus du contrôle. Le [relevé complet](audit-deterministe.json) donne la méthode, la réponse initiale et les pièces citant chaque ressource de synthèse. Les erreurs techniques ne sont pas classées en liens morts.
+
+Ensemble dédupliqué · 2xx 1098 · 3xx 56 · acces_bloque 259 · connexion 27 · erreur_http 2 · timeout 23 · tls 9.
+
+Aucune erreur 404, 410 ou DNS observée dans la synthèse.
+
 Les axes sont notés indépendamment. Moyennes sur cinq pour les 18 dossiers.
 
 Rigueur 4,0 · Différenciation 4,5 · Transposition 4,0 · Traitement des objections 4,4 · Chiffrage 3,6
@@ -15,23 +58,23 @@ Les notes mesurent la solidité de l’argumentation. Elles ne départagent pas 
 | Thème | Rigueur | Différenciation | Transposition | Critique | Chiffrage | Moyenne /5 | Verdict | 2xx/3xx | Accès limité | 404/410/DNS | Autres |
 |---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|
 | 03 · Défense et armées | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 81,4 % | 13 | 0 | 3 |
-| 04 · Transports et mobilités | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 66,7 % | 28 | 0 | 5 |
-| 06 · Travail et retraites | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 65,8 % | 26 | 0 | 14 |
-| 07 · Éducation et recherche | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 67,5 % | 24 | 0 | 1 |
-| 08 · Santé et autonomie | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 77,5 % | 14 | 0 | 4 |
-| 12 · Fiscalité et finances publiques | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 80,6 % | 8 | 0 | 6 |
-| 13 · Agriculture et alimentation | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 86,1 % | 8 | 0 | 2 |
+| 04 · Transports et mobilités | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 65,7 % | 28 | 0 | 6 |
+| 06 · Travail et retraites | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 65,0 % | 27 | 0 | 14 |
+| 07 · Éducation et recherche | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 64,9 % | 26 | 0 | 1 |
+| 08 · Santé et autonomie | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 76,2 % | 14 | 0 | 5 |
+| 12 · Fiscalité et finances publiques | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 86,1 % | 6 | 0 | 4 |
+| 13 · Agriculture et alimentation | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 84,7 % | 8 | 0 | 3 |
 | 14 · Numérique et intelligence artificielle | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 94,8 % | 3 | 0 | 1 |
-| 15 · Culture, tourisme et aménagement | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 86,4 % | 9 | 0 | 2 |
+| 15 · Culture, tourisme et aménagement | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 86,4 % | 10 | 0 | 1 |
 | 16 · Institutions et décentralisation | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 81,2 % | 10 | 0 | 2 |
-| 17 · Immigration et intégration | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 77,8 % | 9 | 0 | 5 |
+| 17 · Immigration et intégration | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 79,4 % | 9 | 0 | 4 |
 | 01 · Énergie et climat | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | 87,1 % | 13 | 0 | 0 |
-| 02 · Industrie et souveraineté économique | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | 97,0 % | 1 | 0 | 1 |
+| 02 · Industrie et souveraineté économique | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | 98,5 % | 1 | 0 | 0 |
 | 05 · Logement et urbanisme | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | 76,8 % | 18 | 0 | 1 |
-| 09 · Justice et prisons | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | 71,6 % | 16 | 0 | 3 |
-| 10 · Sécurité et maintien de l'ordre | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | 71,1 % | 17 | 0 | 5 |
-| 18 · Europe et politique étrangère | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | 75,9 % | 19 | 0 | 1 |
-| 11 · Drogues et addictions | 4 | 5 | 4 | 5 | 4 | 4,4 | Solide | 80,9 % | 12 | 0 | 1 |
+| 09 · Justice et prisons | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | 70,1 % | 16 | 0 | 4 |
+| 10 · Sécurité et maintien de l'ordre | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | 75,0 % | 17 | 0 | 2 |
+| 18 · Europe et politique étrangère | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | 78,3 % | 18 | 0 | 0 |
+| 11 · Drogues et addictions | 4 | 5 | 4 | 5 | 4 | 4,4 | Solide | 82,4 % | 12 | 0 | 0 |
 
 ## Avant / Après par thème
 
@@ -40,50 +83,50 @@ La référence du 2026-12-22 est le [bilan V1](instantane-audit/bilan-v1.json) d
 | Thème | Note avant | Note après | Verdict avant | Verdict après | Morts avant | Morts après | 2xx/3xx avant | 2xx/3xx après |
 |---|---:|---:|---|---|---:|---:|---:|---:|
 | 05 · Logement et urbanisme | 3,0 | 4,2 | À renforcer | Solide | 7 | 0 | 73,7 % | 76,8 % |
-| 11 · Drogues et addictions | 3,0 | 4,4 | À renforcer | Solide | 13 | 0 | 72,0 % | 80,9 % |
-| 02 · Industrie et souveraineté économique | 3,4 | 4,2 | À renforcer | Solide | 0 | 0 | 85,9 % | 97,0 % |
+| 11 · Drogues et addictions | 3,0 | 4,4 | À renforcer | Solide | 13 | 0 | 72,0 % | 82,4 % |
+| 02 · Industrie et souveraineté économique | 3,4 | 4,2 | À renforcer | Solide | 0 | 0 | 85,9 % | 98,5 % |
 | 03 · Défense et armées | 3,4 | 4,0 | À renforcer | Solide | 0 | 0 | 76,7 % | 81,4 % |
-| 06 · Travail et retraites | 3,6 | 4,0 | À renforcer | Solide | 0 | 0 | 61,5 % | 65,8 % |
-| 18 · Europe et politique étrangère | 3,6 | 4,2 | À renforcer | Solide | 0 | 0 | 73,1 % | 75,9 % |
+| 06 · Travail et retraites | 3,6 | 4,0 | À renforcer | Solide | 0 | 0 | 61,5 % | 65,0 % |
+| 18 · Europe et politique étrangère | 3,6 | 4,2 | À renforcer | Solide | 0 | 0 | 73,1 % | 78,3 % |
 | 01 · Énergie et climat | 3,8 | 4,2 | À renforcer | Solide | 0 | 0 | 83,5 % | 87,1 % |
-| 07 · Éducation et recherche | 3,8 | 4,0 | À renforcer | Solide | 2 | 0 | 49,4 % | 67,5 % |
-| 08 · Santé et autonomie | 3,8 | 4,0 | À renforcer | Solide | 1 | 0 | 63,5 % | 77,5 % |
-| 04 · Transports et mobilités | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 64,6 % | 66,7 % |
-| 12 · Fiscalité et finances publiques | 4,0 | 4,0 | Solide | Solide | 0 | 0 | 68,1 % | 80,6 % |
-| 13 · Agriculture et alimentation | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 77,8 % | 86,1 % |
+| 07 · Éducation et recherche | 3,8 | 4,0 | À renforcer | Solide | 2 | 0 | 49,4 % | 64,9 % |
+| 08 · Santé et autonomie | 3,8 | 4,0 | À renforcer | Solide | 1 | 0 | 63,5 % | 76,2 % |
+| 04 · Transports et mobilités | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 64,6 % | 65,7 % |
+| 12 · Fiscalité et finances publiques | 4,0 | 4,0 | Solide | Solide | 0 | 0 | 68,1 % | 86,1 % |
+| 13 · Agriculture et alimentation | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 77,8 % | 84,7 % |
 | 14 · Numérique et intelligence artificielle | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 85,7 % | 94,8 % |
 | 15 · Culture, tourisme et aménagement | 4,0 | 4,0 | Solide | Solide | 0 | 0 | 81,5 % | 86,4 % |
 | 16 · Institutions et décentralisation | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 70,3 % | 81,2 % |
-| 17 · Immigration et intégration | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 74,6 % | 77,8 % |
-| 09 · Justice et prisons | 4,2 | 4,2 | Solide | Solide | 0 | 0 | 65,7 % | 71,6 % |
-| 10 · Sécurité et maintien de l'ordre | 4,2 | 4,2 | Solide | Solide | 1 | 0 | 64,5 % | 71,1 % |
+| 17 · Immigration et intégration | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 74,6 % | 79,4 % |
+| 09 · Justice et prisons | 4,2 | 4,2 | Solide | Solide | 0 | 0 | 65,7 % | 70,1 % |
+| 10 · Sécurité et maintien de l'ordre | 4,2 | 4,2 | Solide | Solide | 1 | 0 | 64,5 % | 75,0 % |
 
 Les deux mesures portent sur 1291 puis 1379 ressources distinctes. Les changements de sources et les réponses variables des serveurs modifient les taux. Un lien mort est une réponse 404 ou 410 ou un échec DNS observé.
 
 | Ressources distinctes | Avant | Après |
 |---|---:|---:|
-| 2xx/3xx | 910 (70,5 %) | 1078 (78,2 %) |
-| 403 | 262 (20,3 %) | 245 (17,8 %) |
+| 2xx/3xx | 910 (70,5 %) | 1082 (78,5 %) |
+| 403 | 262 (20,3 %) | 246 (17,8 %) |
 | 404 | 27 (2,1 %) | 0 (0,0 %) |
 | 410 | 0 (0,0 %) | 0 (0,0 %) |
 | DNS | 2 (0,2 %) | 0 (0,0 %) |
-| Autres incidents | 90 (7,0 %) | 56 (4,1 %) |
+| Autres incidents | 90 (7,0 %) | 51 (3,7 %) |
 | **Total** | **1291** | **1379** |
 
 Le [contrôle complémentaire](controle-http-complementaire.md) détaille les changements de corpus et le second passage sur les redirections et les incidents. Les taux ci-dessus utilisent uniquement les relevés initiaux.
 
-## Contrôle des liens
+## Contrôle des liens des 18 thèmes
 
-Sur 1 379 ressources distinctes, 1 324 ont renvoyé un code HTTP.
+Sur 1 379 ressources distinctes, 1 330 ont renvoyé un code HTTP.
 
 | Résultat | Ressources | Part du corpus |
 |---|---:|---:|
-| Réponse 2xx ou redirection 3xx | 1078 | 78,2 % |
-| Accès limité (401, 403, 429) | 245 | 17,8 % |
+| Réponse 2xx ou redirection 3xx | 1082 | 78,5 % |
+| Accès limité (401, 403, 429) | 246 | 17,8 % |
 | Introuvables (404, 410) ou DNS | 0 | 0,0 % |
-| Autres erreurs ou contrôles sans réponse | 56 | 4,1 % |
+| Autres erreurs ou contrôles sans réponse | 51 | 3,7 % |
 
-HTTP 200 × 817 · HTTP 202 × 137 · HTTP 203 × 10 · HTTP 206 × 62 · HTTP 301 × 11 · HTTP 302 × 26 · HTTP 303 × 15 · HTTP 403 × 245 · HTTP 500 × 1.
+HTTP 200 × 823 · HTTP 202 × 137 · HTTP 203 × 10 · HTTP 206 × 61 · HTTP 301 × 11 · HTTP 302 × 24 · HTTP 303 × 16 · HTTP 403 × 246 · HTTP 500 × 2.
 
 Les refus d’accès peuvent provenir d’une protection contre les robots. Un délai dépassé, un échec TLS et une erreur serveur restent à vérifier. Une erreur DNS indique que le nom ne se résolvait pas lors du contrôle.
 
@@ -99,12 +142,12 @@ Chaque juré a examiné séparément le dossier, le manifeste et la quatrième n
 
 Le contrôle `validate_manifests.py --strict-all` a accepté les 18 thèmes. 0 références structurées sans URL. Les sources uniques sont les URL des dossiers et des manifestes, dédupliquées hors fragment. Le taux rapporte les premières réponses HTTP 2xx et 3xx à toutes les ressources citées, échecs DNS et délais dépassés compris. Une redirection ne certifie ni la destination ni le contenu. Un refus d’accès ne prouve pas qu’une page a disparu. Le contrôle ne valide pas les affirmations.
 
-Sur 1379 ressources, 1324 réponses HTTP, dont 1078 en 2xx ou 3xx. 2xx 1026 · 3xx 52 · acces_bloque 245 · connexion 30 · erreur_http 1 · timeout 22 · tls 3.
+Sur 1379 ressources sectorielles, 1330 réponses HTTP, dont 1082 en 2xx ou 3xx. 2xx 1031 · 3xx 51 · acces_bloque 246 · connexion 26 · erreur_http 2 · timeout 20 · tls 3.
 
 
 ## Cohérence des scénarios
 
-Source provisoire — `synthese`. La matrice recense 0 conflit(s) de sévérité bloquante et 105 dépendances bloquantes. Le contrôle structurel et arithmétique recalcule les budgets, applique les corrections et vérifie la compatibilité des dépendances. Il ne valide pas les hypothèses macroéconomiques. Une condition suspensive exige encore une action avant engagement.
+Source publiée — `synthese`. La matrice recense 0 conflit(s) de sévérité bloquante et 105 dépendances bloquantes. Le contrôle structurel et arithmétique recalcule les budgets, applique les corrections et vérifie la compatibilité des dépendances. Il ne valide pas les hypothèses macroéconomiques. Une condition suspensive exige encore une action avant engagement.
 
 | Méta-programme | Thèmes | Conflits bloquants | Conditions | Solde ajusté¹ |
 |---|---:|---:|---:|---:|
@@ -115,41 +158,53 @@ Source provisoire — `synthese`. La matrice recense 0 conflit(s) de sévérité
 
 ¹ Md€ constants 2026 par an à cinq ans. Central hors financement complémentaire. Le passage du solde SEC 2010 à la trésorerie est propre à chaque scénario.
 
-### Les quatre soldes et les sept reclassements se reproduisent
+### Les quatre portefeuilles couvrent leurs mesures nouvelles sous condition de vote
 
-En repartant des 72 variantes de _input_audit.json et des corrections de modele-macro.json, je retrouve pour P1 à P4 les soldes centraux de −12,109675 / −5,477264 / −9,516875 / −8,4243875 Md€ 2026 par an. Les diminutions centrales simultanées de dépenses et recettes valent 0 / 7,77 / 0,326 / 0,18. Les huit bornes croisées et les ventilations de coherence-budgetaire.md § 12 concordent.
+Le recalcul des 72 choix de _input_audit.json et de ventilation-programmes.json retrouve les trois bornes des dépenses et des recettes. Les corrections centrales de 0 / −7,770 / −0,326 / −0,180 Md€ affectent également les deux côtés du compte. Le registre de financement rapproche chaque annuité des flux civils. [Estimation ordre de grandeur] En 2032, les besoins de P1 à P4 atteignent 14,54 / 9,75 / 11,88 / 9,32 Md€ 2026. Les trois votes rapportent 62,43 / 60,56 / 61,55 / 58,33. Après retour de l’activité, le gain primaire sur le témoin reste de 30,95 / 34,68 / 34,79 / 32,74. Voir coherence-budgetaire.md §§ 1, 4, 13–14 et critique-finale.json, résolution B01.
 
-Le rapprochement établit la cohérence interne des montants. Les publications externes et le classement comptable définitif des opérations n’ont pas été vérifiés dans cette revue.
+La couverture reste conditionnelle. Dans scenarios-globaux.json, simulation.chemins.central, le solde primaire national 2032 demeure négatif de 33,71 à 38,04 Md€ courants. La trajectoire retire les anciennes cibles H. Aucune recette d’emprunt ni économie non identifiée ne les rétablit.
 
-### Aucun conflit recensé ne se matérialise dans les quatre sélections
+### Les assiettes nettes et les dépenses supprimées sont identifiables
 
-Le croisement de matrice-dependances.json et des choix de scenarios-globaux.json ne fait apparaître aucune des 21 paires en tension. Les 26 / 25 / 24 / 30 conditions reprises dans les programmes concordent avec les 105 fiches du rapport-interdependances.md § 3, y compris les mesures de repli.
+Dans modele-macro.json, simulation.assiettes, les 98 lignes comprennent huit économies sectorielles. Une seule vaut davantage que zéro au centre. Le plafond de CIR commun aux filiales réduit les transferts de 0,470 Md€ sans second gain d’IS. La suppression du taux de 5 %, les APL, la rénovation, l’apprentissage et les conventions ou achats non démontrés rapportent zéro. Le CPO [A12, p. 108 et 143] confirme les deux repères de 470 et 569 M€. Les références [N02, N07, N04, N03] vérifient les points de départ de la CSG d’activité, de la TVA hors achats publics et de la sous-indexation. Voir registre-financement.md, P2.14–15, et coherence-budgetaire.md § 13.1.
 
-Les 420 appréciations de compatibilité sont toutes conditionnelles. Le registre ne permet donc pas de départager les options selon leur faisabilité sans preuves des moyens disponibles et des autorisations obtenues.
+La fraction de CSG recouvrée, les réactions déclaratives et la compensation des petites pensions restent hypothétiques. La juxtaposition des prélèvements sur les salaires, des effets sur l’IS et de la TVA exige des données individuelles. La répartition de la charge entre actifs, consommateurs et retraités relève d’un choix politique.
 
-### Les tests de P2 distinguent correctement les risques liés
+### Les trois décisions critiques de P2 ont des limites de dépense vérifiables
 
-Dans scenarios-globaux.md § 2.4, écarter les mêmes 1,20 Md€ de cotisations que dans P1 porte la couverture de P2 à 8,340664 Md€, soit 9,2674 Md€ d’aides brutes à supprimer avec 10 % de coûts de sortie. Le recalibrage du dividende climatique ramène séparément les bornes du solde à −11,507794 et +1,329742 Md€.
+[Estimation ordre de grandeur] Dans scenarios-globaux.md § 2.5 et registre-financement.md, D003 réserve le portage à 5,8 % sans seconde charge primaire. En 2028, 84,000 + 55,377 + 7,301 − 88,290 = 58,388 M€ à financer, ou 80,461 M€ à six milliards de litres [A08, A09]. D034 inscrit 337,6 M€ de parcours et 51,2 M€ de perte d’IS en 2032, sans cotisation employeur comptée. À droits antérieurs nuls, la capacité passe de 80 000 à 73 391 puis 50 238 entrées selon le coût complet. D066 ne permet aucun dégrèvement de CFE en 2028, puis au plus 0,772737 − 0,650 = 0,122737 Md€ au centre et zéro en borne basse [B20, B21].
 
-La comparaison générale conserve une couverture de 7,140664 Md€ pour P2. Tant que les heures admissibles restent inconnues, le seuil supérieur est pertinent pour décider des tranches de C3S. Aucune annulation supplémentaire n’est certifiée.
+Les 8 milliards de litres, la durée de formation et le complément de 2 100 € sont à vérifier. Les déciles nets [A38] ne prouvent pas la tranche brute de 96,46 Md€. L’élasticité du tourisme entrant [B21] ne décrit pas toutes les nuitées. Le paiement préalable, les crédits du programme 103 [S25] et la CFE réellement due conditionnent les ouvertures.
 
-### Le risque de double compte sur les friches de P3 est chiffré
+### La réponse de l’activité distingue la TVA initiale des effets d’indexation
 
-Les § 5 et 13.3 de coherence-budgetaire.md distinguent 0,760 Md€ sur les terrains industriels et 0,200 Md€ sur les opérations de logement. Si 20 factures de 1 M€ figuraient dans les deux enveloppes, l’investissement consolidé tomberait à 7,182 Md€ et le besoin à 9,496875 Md€.
+J’ai recalculé les cinq contributions à partir des variations annuelles de flux. Mésange [S13, § 4.1.5, p. 114] normalise le choc de TVA hors achats publics. [Estimation ordre de grandeur] Dans P2, 4,5 × 7,5 × 1,017 donne 34,32375 Md€ 2026 d’impulsion fiscale en 2032. Le rendement après interactions vaut 31,57785. La contribution de la TVA au PIB atteint −23,760 Md€. Avec tous les postes, le PIB s’écarte de −36,325 Md€ de la tendance et le retour fiscal vaut −16,128 à 44,4 % [S25]. L’autre convention donne −34,424 et −15,284. Voir coherence-budgetaire.md §§ 7.2–7.4 bis et simulation.sensibilite_tva_2032.
 
-Aucun doublon n’est établi. Il reste à rapprocher les factures et les métrés des sites mixtes. Les 4,24675 Md€ demandés aux collectivités au test prudent restent également soumis à leurs délibérations.
+Mésange couvre tous les emplois taxables. Le CPO [N04, tableau 14] étudie trois points sur les ménages à moyen terme. Leur transposition à une hausse de 4,5 points du seul taux normal est incertaine. Les effets sur prix, salaires et bases nouvelles ne sont pas estimés conjointement. La sensibilité commune de ±25 % reste un test.
 
-### La cinquième annuité diffère des paiements de 2032
+### La dette incorpore les flux financiers et les refinancements sans doubler les intérêts
 
-Les § 1.5, 2.5, 3.5 et 4.5 de scenarios-globaux.md distinguent le renouvellement du calcul public de P1 et les extinctions propres à chaque dossier. À autres postes constants, la fin des dispositifs temporaires réduit le besoin de 0,500 Md€ pour P2, de 0,100 pour P3 et de 0,180 pour P4. Les offices de P1 sont déjà consolidés au § 5.2.
+Le contrôle de scripts/simulate_macro_trajectories.py et un second calcul indépendant retrouvent les vingt exercices centraux et les quarante exercices à +50 et +100 pb. [Estimation ordre de grandeur] En 2032, P1 garde 2,500 Md€ 2026 d’achats d’actifs et zéro dépôt civil après retrait des loyers P1.10. Dans P2, 0,503532 × (1,12726650 − 1,10516324) donne 0,011130 Md€ courants à emprunter malgré le volume stable de l’avance. Les cinq flux totalisent 0,567615. La dette de clôture égale la dette initiale moins le solde plus les ajustements. Les ratios 2032 de P1 à P4 sont de 132,25 / 131,67 / 131,26 / 131,38 % au centre, 133,41 / 132,83 / 132,41 / 132,54 % à +50 pb et 134,60 / 134,01 / 133,59 / 133,71 % à +100 pb. Voir coherence-budgetaire.md §§ 9 et 14 [N01, S02, S25].
 
-Ces ajustements partiels ne constituent pas un échéancier civil consolidé. Pour P4, 70 des 165 lots de chaleur engagés sont livrés en 2032. Les 95 autres ne peuvent contribuer aux résultats physiques de cette année.
+La durée moyenne du reliquat, le demi-coupon et le taux marginal de 4,8 % reconduit sont conventionnels. Les tombées AFT [N01] ne décrivent pas tous les emprunteurs publics. Le besoin brut à moyen et long terme de 537,83 à 546,16 Md€ courants en 2032, hors renouvellement des BTF, suppose un marché accessible. Les garanties appelées ou les apports requalifiés imposeraient un nouveau calcul.
 
-### A_RENFORCER — Trois obstacles au financement intégral subsistent
+### Le test de coût maintient les engagements déjà liquidés
 
-Les vingt couples effort et dette du § 14 de coherence-budgetaire.md se reproduisent avec les hypothèses de ventilation-programmes.json. En 2032, les objectifs politiques supposent 111,24 / 133,32 / 115,36 / 121,17 Md€ de redressement annuel, dont zéro certifié. Sans cet effort, les ratios simulés atteignent 133,62 / 133,04 / 133,03 / 133,03 % du PIB. La résolution B01 de critique-finale.json qualifie le cadrage de provisoire.
+[Estimation ordre de grandeur] J’ai recomposé les vingt exercices du § 14.6 de coherence-budgetaire.md avec les barèmes nationaux bas, aucun produit ni économie sectoriels, les pertes déjà liquidées, +100 pb et 10 % de surcoût sur le fonctionnement et l’investissement avant économies. Le dividende sans collecte et l’avance associée disparaissent. Les marges directes minimales 2028–2032 restent positives à 6,258 / 6,708 / 10,428 / 12,863 Md€ 2026. La dette atteint 135,47 / 134,72 / 134,31 / 134,31 % du PIB. Le seul dépassement ajoute 0,224 / 0,117 / 0,261 / 0,123 Md€ courants d’intérêts en 2032. Voir scenarios-globaux.json, simulation.choc_combine et sans_produits_sectoriels.
 
-Trois défauts majeurs demeurent. Le redressement national reste sans inventaire de mesures finançables. Les ressources sectorielles restent incertaines, avec encore 3,478 Md€ à couvrir dans l’hypothèse haute de P4. Enfin, la croissance réelle commune de 1 % ne modélise pas les effets des prélèvements et annulations sur l’activité et les assiettes fiscales.
+Ce test ne fixe aucune borne maximale. Il suppose des volumes livrés constants et aucune impulsion réelle du surcoût. Il laisse hors champ un choc massif de garanties, une rupture de placement ou le rejet des trois barèmes. Sans ces votes, le déficit 2032 simulé au § 14.5 atteint 7,15 à 7,33 % du PIB.
+
+### La tension européenne est chiffrée et appelle un arbitrage préalable
+
+Les plafonds de progression de la dépense nette de 1,2 % en 2028 et 1,1 % en 2029 et l’échéance de correction figurent dans la recommandation [N11]. Le tableau 10.5 de la Commission [N13] confirme la base 2027 de 1 698,9 Md€ et le cumul projeté de −9,0. [Estimation ordre de grandeur] Le recalcul des écarts de coherence-budgetaire.md §§ 10.3–10.4 donne en 2029 des dépassements cumulés de 39,63 / 46,12 / 38,39 / 37,85 Md€ courants et des déficits de 5,21 / 5,27 / 5,12 / 5,15 % du PIB. Le dépassement subsiste en créditant les produits sectoriels.
+
+L’exercice rapproche deux bases de dates différentes sans additionner leurs marges. La Commission conserve son propre compte de contrôle. Aucun accord n’est acquis. Un refus suspend les extensions facultatives et exige un collectif. L’arrêt des seuls projets ne garantit pas la correction. Les déficits de 2032 restent de 5,80 à 5,96 % du PIB au centre.
+
+### Les 105 conditions sont traçables jusqu’à la décision de repli
+
+Le croisement de _input_audit.json, matrice-dependances.json, modele-macro.json (simulation.priorites) et scenarios-globaux.json retrouve chaque identifiant une seule fois, avec la bonne variante cible, l’acte préalable et le repli. La répartition est de 26 / 25 / 24 / 30 conditions par programme, dont huit critiques chacun. Les 32 priorités initiales, 54 conditions structurelles et 19 contrôles d’accompagnement concordent avec registre-financement.md, « Ordre de décision ». Aucune des 21 paires en conflit ne figure ensemble dans une sélection.
+
+Le contrôle porte sur les pièces actives et les sources primaires vérifiées par sondage. La présence d’une condition ne vaut ni capacité disponible, ni accord juridique, ni crédit ouvert. Les principales réserves concernent les assiettes communes, le placement de la dette et la décision européenne. Aucun défaut bloquant relevé pour la démonstration conditionnelle du financement.
 
 ## Défauts à traiter par thème
 

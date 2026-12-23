@@ -1,4 +1,4 @@
-"""Rejouer les quatre trajectoires conditionnelles et la ventilation en euros 2026.
+"""Rejouer les anciens objectifs conditionnels H et les ventilations en euros 2026.
 
 Les cibles, le profil des décaissements et les hypothèses figurent dans
 ventilation-programmes.json. Les dépenses et recettes viennent des manifestes.
@@ -83,7 +83,7 @@ def activity(inputs, values, receipts, policy):
     return response
 
 
-def compute(audit, macro, scenarios, bridge):
+def compute(audit, macro, scenarios, bridge, *, check_calendar=True):
     splits = bridge["ventilation"]
     rules = {c["id"]: c for c in macro["corrections"]}
     require(len(rules) == len(macro["corrections"]), "Identifiant de correction répété")
@@ -126,9 +126,16 @@ def compute(audit, macro, scenarios, bridge):
         policy = bridge["programmes"][pid]
         path = profile(bridge["hypotheses"], policy)
         for actual, expected in zip(program["calendrier"], path, strict=True):
+            target = actual.get("dette_cible_h_pct", actual["dette_pib_pct"])
             require(actual["an"] + 2027 == expected["annee"]
-                    and actual["dette_pib_pct"] == expected["dette"].quantize(D("0.01"), rounding=ROUND_HALF_UP),
+                    and target == expected["dette"].quantize(D("0.01"), rounding=ROUND_HALF_UP),
                     f"{pid} — dette à recalculer en {expected['annee']}")
+            if check_calendar and "simulation" in program:
+                row = program["simulation"]["chemins"]["central"][actual["an"]]
+                require(row["annee"] == expected["annee"] and
+                        actual["dette_pib_pct"] == D(row["dette_pib_pct"]).quantize(
+                            D("0.01"), rounding=ROUND_HALF_UP),
+                        f"{pid} — dette simulée divergente en {expected['annee']}")
         need = -budget["solde_net"]["central"]
         require(need == budget["depenses"]["central"] - budget["recettes"]["central"],
                 f"{pid} — solde central divergent")
@@ -146,7 +153,10 @@ def compute(audit, macro, scenarios, bridge):
 
 def annexe(audit, macro, scenarios, bridge):
     results = compute(audit, macro, scenarios, bridge)
-    lines = [ANNEX, "", "**[Estimation ordre de grandeur]** Md€ constants 2026 par an, à cinq ans. "
+    lines = [ANNEX, "", "**Référence des sélections et anciens objectifs H.** Les tableaux de dette "
+             "ci-dessous reproduisent le test initial à croissance commune. Les taux de refinancement "
+             "et le solde primaire de cette expérience ne pilotent pas la trajectoire civile révisée.", "",
+             "**[Estimation ordre de grandeur]** Md€ constants 2026 par an, à cinq ans. "
              "La ventilation reprend chaque hypothèse sectorielle au centre. Les montants négatifs "
              "désignent des économies ou des pertes de recettes. Le classement économique reste "
              "soumis à l’examen des contrats, du détenteur de l’actif et du bénéficiaire final.", "",

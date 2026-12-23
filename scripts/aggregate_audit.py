@@ -5,9 +5,10 @@ from collections import Counter
 from statistics import mean
 
 from audit_deterministe import (DETERMINISTIC, OUT, REVIEWED, ROOT, SNAPSHOT, SYNTHESIS_FILES, THEME_FILES,
-                                fingerprints, resource, summary, synthesis)
+                                fingerprints, resource, summary, synthesis, synthesis_sources)
 from audit_manifests import atomic_write, encode_json, invalid_number, unique_keys
 
+BEFORE_MACRO = f"{SNAPSHOT}/financement-4caaa7a.json"
 AXES = (
     "rigueur_empirique", "differenciation_variantes", "transposabilite_france",
     "integration_avocat_du_diable", "credibilite_chiffrage",
@@ -96,7 +97,8 @@ def global_review(row):
 
 def reviewed_files(theme_ids):
     return ["rapport-interdependances.md", "scenarios-globaux.md", "critique-finale.json",
-            "ventilation-programmes.json", f"{SNAPSHOT}/bilan-v1.json",
+            "ventilation-programmes.json", "registre-financement.md", BEFORE_MACRO,
+            f"{SNAPSHOT}/bilan-v1.json",
             f"{SNAPSHOT}/liens-v1.md", "jury/global.json",
             *(f"jury/{tid}.json" for tid in theme_ids)]
 
@@ -127,6 +129,17 @@ def verify_inputs(facts):
         raise ValueError("Décompte HTTP global incohérent")
     if {resource(link) for link in links} != set(facts["liens"]):
         raise ValueError("Les ressources contrôlées divergent du corpus")
+    citations = synthesis_sources(synthesis())
+    extra = facts["liens_synthese"]
+    if citations != facts["references_synthese"] or citations.keys() != extra.keys():
+        raise ValueError("Ressources de synthèse divergentes")
+    shared = extra.keys() & facts["liens"].keys()
+    if any(extra[url] != facts["liens"][url] for url in shared):
+        raise ValueError("Réponse HTTP divergente pour une même ressource")
+    union = facts["liens"] | extra
+    if (summary(extra, extra) != facts["http_synthese"]
+            or summary(union, union) != facts["http_global"]):
+        raise ValueError("Décompte des ressources de synthèse ou de l’union incohérent")
 
 
 def compare(facts, before):
@@ -149,6 +162,126 @@ def compare(facts, before):
         "apres": {"date_utc": facts["date_utc"], "http": facts["http"],
                   "codes_http": facts["bilan_liens"]["codes_http"], "themes": current},
     }
+
+
+def macro_comparison(facts):
+    """Conserver les cibles initiales séparées de la simulation avec mesures effectives."""
+    past = read(OUT / BEFORE_MACRO)
+    verdict = facts["revue_globale"].get("verdict")
+    if verdict not in VERDICTS or facts["synthese"]["provisoire"] != (verdict != "SOLID"):
+        raise ValueError("Le statut du jury global et celui de la synthèse divergent")
+    active = read(OUT / "scenarios-globaux.json")["programmes"]
+    previous = {p["id"]: p for p in past["programmes"]}
+    if {p["id"] for p in active} != previous.keys() or past["verdict"] != "A_RENFORCER":
+        raise ValueError("Référence du financement incompatible")
+    new = []
+    for p in active:
+        s = p["simulation"]
+        routes = s["chemins"]
+        central = routes["central"][-1]
+        if s["comparaison_cibles"][-1]["effort_h"] != previous[p["id"]]["effort"]:
+            raise ValueError(f"{p['id']} — objectif historique altéré")
+        new.append({
+            "id": p["id"], "code": s["code"],
+            "conditions": dict(sorted(Counter(q["criticite"] for q in p["conditions_suspensives"]).items())),
+            "deficit_2029_pct": routes["central"][2]["deficit_pib_pct"],
+            "dette_2032_pct": {name: path[-1]["dette_pib_pct"] for name, path in routes.items()},
+            "deficit_2032_pct": central["deficit_pib_pct"],
+            "besoin_sectoriel_2032": central["besoin_sectoriel"],
+            "rendement_national_2032": central["financement"],
+            "marge_directe_2032": central["marge_directe"],
+            "gain_solde_2032": s["comparaison_cibles"][-1]["gain_solde_complet"],
+            "ecart_cible_2032": s["comparaison_cibles"][-1]["ecart_cible_recalcule"],
+            "marge_minimale_sans_produits": min(q["marge_directe"] for q in s["sans_produits_sectoriels"][1:]),
+        })
+    return {
+        "avant": {k: past[k] for k in ("commit", "verdict", "date_utc", "programmes", "http",
+                                       "bilan_liens", "http_synthese", "http_global")},
+        "apres": {"verdict": verdict, "date_utc": facts["date_utc"], "programmes": new,
+                  "http": facts["http"], "http_synthese": facts["http_synthese"],
+                  "http_global": facts["http_global"]},
+    }
+
+
+def macro_report(facts):
+    comparison = facts["comparatif_financement"]
+    past, actual = comparison["avant"], comparison["apres"]
+    old = {r["id"]: r for r in past["programmes"]}
+    totals = Counter()
+    for row in actual["programmes"]:
+        totals.update(row["conditions"])
+    lines = ["## Financement global · Avant / Après", "",
+             f"Le verdict passe de **{past['verdict']}** dans la [revue du commit "
+             f"`{past['commit'][:7]}`]({BEFORE_MACRO}) à **{actual['verdict']}** dans "
+             "la [revue indépendante](jury/global.json). Il évalue la démonstration du financement. "
+             "L’adoption des barèmes et le placement de la dette restent des hypothèses.", "",
+             "**[Estimation ordre de grandeur]** Les six colonnes chiffrées sont en Md€ 2026 "
+             "pour 2032. Avant, H était le redressement demandé pour atteindre une cible. Après, "
+             "le rendement national direct finance le besoin primaire des secteurs et laisse une marge. "
+             "Le gain de solde compare au témoin après activité et intérêts. L’écart à la cible "
+             "antérieure est recalculé dans le modèle civil.", "",
+             "| Choix | H avant | Besoin après | Rendement après | Marge directe | Gain de solde | Écart à la cible |",
+             "|---|---:|---:|---:|---:|---:|---:|"]
+
+    def amount(x):
+        return f"{x:.2f}".replace(".", ",")
+
+    for p in actual["programmes"]:
+        vals = [old[p["id"]]["effort"], *(p[k] for k in ("besoin_sectoriel_2032",
+                "rendement_national_2032", "marge_directe_2032", "gain_solde_2032", "ecart_cible_2032"))]
+        lines.append(f"| {p['code']} | " + " | ".join(map(amount, vals)) + " |")
+    lines += ["", "En % du PIB. L’ancienne dette cible incorporait l’effort intégral. "
+              "La dette simulée après révision comprend le déficit effectivement calculé et les opérations hors solde. "
+              "Les colonnes de taux portent sur la dette en 2032.", "",
+              "| Choix | Dette cible avant | Dette sans H avant | Déficit 2029 après | Déficit 2032 après "
+              "| Dette centrale après | +50 pb | +100 pb |",
+              "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    for p in actual["programmes"]:
+        earlier = old[p["id"]]
+        values = [earlier["dette"], earlier["sans_effort"], p["deficit_2029_pct"], p["deficit_2032_pct"],
+                  *(p["dette_2032_pct"][k] for k in ("central", "plus50", "plus100"))]
+        lines.append(f"| {p['code']} | " + " | ".join(map(amount, values)) + " |")
+    lines += ["", "Les quatre programmes dépassent le seuil de 3 % en 2029. Les [comptes](coherence-budgetaire.md) "
+              "quantifient l’écart européen, les conditions d’emprunt et la décision à prendre en cas de refus. "
+              "Aucun scénario ne stabilise la dette au terme du calcul.", "",
+              f"Le [registre](registre-financement.md) rapproche les 72 choix des manifestes et classe "
+              f"{sum(totals.values())} conditions, dont {totals['critique_an1']} critiques en an 1, "
+              f"{totals['structurelle_an2_3']} structurelles en années 2 et 3 et "
+              f"{totals['accompagnement']} d’accompagnement. Toutes restent suspensives. "
+              "Les [quatre programmes](scenarios-globaux.md) détaillent le calendrier, les perdants et les replis.", ""]
+    return lines
+
+
+def combined_network_report(facts):
+    past = facts["comparatif_financement"]["avant"]
+    common = len(set(facts["liens"]) & set(facts["liens_synthese"]))
+    lines = ["## Contrôle HTTP des publications actives", "",
+             "Les mesures avant et après portent sur les ressources distinctes hors fragments. "
+             f"Les thèmes et la synthèse partagent {common} ressources. Le total dédupliqué les compte une seule fois. "
+             "La mesure précédente couvrait les thèmes. Aucune valeur globale rétrospective n’a été imputée.", "",
+             "| État et corpus | URL | 2xx/3xx | Part | 401/403/429 | Dont 403 | 404 | 410 | DNS | Autres |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for name, http, review in [
+            ("Avant · thèmes (4caaa7a)", past["http"], past["bilan_liens"]),
+            ("Après · thèmes", facts["http"], facts["bilan_liens"]),
+            ("Après · synthèse", facts["http_synthese"], facts["bilan_synthese"]),
+            ("Après · ensemble", facts["http_global"], facts["bilan_global"])]:
+        codes, groups = review["codes_http"], review["repartition"]
+        cells = [name, http["total"], http["accessibles"], rate(http), groups["acces_bloque"]["nombre"],
+                 *(codes.get(code, 0) for code in ("403", "404", "410")), http["statuts"].get("dns", 0),
+                 groups["autres"]["nombre"]]
+        lines.append("| " + " | ".join(map(str, cells)) + " |")
+    lines += ["", "Le calcul parcourt les dossiers et les manifestes, puis les pièces actives de la synthèse "
+              "et l’avis global. Il exclut les anciennes cibles des archives et les comptes rendus du contrôle. "
+              "Le [relevé complet](audit-deterministe.json) donne la méthode, la réponse initiale et les "
+              "pièces citant chaque ressource de synthèse. Les erreurs techniques ne sont pas classées en liens morts.", "",
+              "Ensemble dédupliqué · " + " · ".join(f"{key} {count}" for key, count in
+                                                      facts["http_global"]["statuts"].items()) + ".", ""]
+    for item in facts["bilan_synthese"]["urls_mortes"]:
+        lines += [f"- Synthèse · {item['motif']} · <{item['url']}>"]
+    if not facts["bilan_synthese"]["urls_mortes"]:
+        lines += ["Aucune erreur 404, 410 ou DNS observée dans la synthèse.", ""]
+    return lines
 
 
 def assemble():
@@ -175,6 +308,11 @@ def assemble():
             "à renforcer et maintien des neuf avis initiaux sur les dossiers solides."
         )
     facts["revue_globale"] = global_review(read(OUT / "jury/global.json"))
+    extra = facts["liens_synthese"]
+    union = facts["liens"] | extra
+    facts["bilan_synthese"] = link_review(extra, extra, facts["http_synthese"])
+    facts["bilan_global"] = link_review(union, union, facts["http_global"])
+    facts["comparatif_financement"] = macro_comparison(facts)
     facts["classement"] = [t["theme_id"] for t in sorted(facts["themes"], key=lambda t: (t["moyenne"], t["theme_id"]))]
     return facts
 
@@ -245,7 +383,7 @@ def comparison_report(facts):
 def network_report(facts):
     review = facts["bilan_liens"]
     total, checked = (format(facts["http"][key], ",").replace(",", " ") for key in ("total", "controles"))
-    lines = ["## Contrôle des liens", "",
+    lines = ["## Contrôle des liens des 18 thèmes", "",
              f"Sur {total} ressources distinctes, {checked} ont renvoyé un code HTTP.", "",
              "| Résultat | Ressources | Part du corpus |", "|---|---:|---:|"]
     for key, title in GROUPS.items():
@@ -282,6 +420,7 @@ def report(facts):
         f"moyenne de {fr(mean(t['moyenne'] for t in ranking))}/5.", "",
         " · ".join(f"{title} — {sum(t['verdict'] == code for t in ranking)}"
                    for code, title in VERDICTS.items()), "",
+        *macro_report(facts), *combined_network_report(facts),
         "Les axes sont notés indépendamment. Moyennes sur cinq pour les 18 dossiers.", "",
         " · ".join(f"{name} {fr(mean(r['axes'][key]['note'] for r in ranking))}"
                    for key, name in zip(AXES, ("Rigueur", "Différenciation", "Transposition",
@@ -311,7 +450,7 @@ def report(facts):
               "Le taux rapporte les premières réponses HTTP 2xx et 3xx à toutes les ressources citées, "
               "échecs DNS et délais dépassés compris. Une redirection ne certifie ni la destination ni le contenu. "
               "Un refus d’accès ne prouve pas qu’une page a disparu. Le contrôle ne valide pas les affirmations.", "",
-              f"Sur {total['total']} ressources, {total['controles']} réponses HTTP, dont {total['accessibles']} en 2xx ou 3xx. "
+              f"Sur {total['total']} ressources sectorielles, {total['controles']} réponses HTTP, dont {total['accessibles']} en 2xx ou 3xx. "
               + " · ".join(f"{key} {count}" for key, count in total["statuts"].items()) + ".", ""]
     if total["taux"] is None:
         lines += ["**Mesure réseau incomplète.** La mention « n.m. » signale un taux non mesurable. "
@@ -348,7 +487,8 @@ def main():
     text = report(facts)
     atomic_write(OUT / "audit-qualite.json", encode_json(facts))
     atomic_write(OUT / "rapport-audit.md", text.encode("utf-8"))
-    print(f"{len(facts['themes'])} évaluations agrégées · liens accessibles {rate(facts['http'])}")
+    print(f"{len(facts['themes'])} évaluations agrégées · {facts['revue_globale']['verdict']} · "
+          f"liens accessibles, thèmes {rate(facts['http'])}, ensemble {rate(facts['http_global'])}")
 
 
 if __name__ == "__main__":

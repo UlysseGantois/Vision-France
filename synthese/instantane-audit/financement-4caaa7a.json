@@ -1,0 +1,167 @@
+{
+  "date_utc": "2026-12-23T12:23:26+00:00",
+  "http": {
+    "total": 1379,
+    "controles": 1324,
+    "accessibles": 1078,
+    "taux": 0.7817258883248731,
+    "statuts": {
+      "2xx": 1026,
+      "3xx": 52,
+      "acces_bloque": 245,
+      "connexion": 30,
+      "erreur_http": 1,
+      "timeout": 22,
+      "tls": 3
+    }
+  },
+  "bilan_liens": {
+    "codes_http": {
+      "200": 817,
+      "202": 137,
+      "203": 10,
+      "206": 62,
+      "301": 11,
+      "302": 26,
+      "303": 15,
+      "403": 245,
+      "500": 1
+    },
+    "repartition": {
+      "ok": {
+        "nombre": 1078,
+        "taux": 0.7817258883248731
+      },
+      "acces_bloque": {
+        "nombre": 245,
+        "taux": 0.17766497461928935
+      },
+      "morts": {
+        "nombre": 0,
+        "taux": 0.0
+      },
+      "autres": {
+        "nombre": 56,
+        "taux": 0.04060913705583756
+      }
+    },
+    "urls_mortes": []
+  },
+  "revue_globale": {
+    "modele": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "constats": [
+      {
+        "titre": "Les quatre soldes et les sept reclassements se reproduisent",
+        "preuve": "En repartant des 72 variantes de _input_audit.json et des corrections de modele-macro.json, je retrouve pour P1 à P4 les soldes centraux de −12,109675 / −5,477264 / −9,516875 / −8,4243875 Md€ 2026 par an. Les diminutions centrales simultanées de dépenses et recettes valent 0 / 7,77 / 0,326 / 0,18. Les huit bornes croisées et les ventilations de coherence-budgetaire.md § 12 concordent.",
+        "limite": "Le rapprochement établit la cohérence interne des montants. Les publications externes et le classement comptable définitif des opérations n’ont pas été vérifiés dans cette revue."
+      },
+      {
+        "titre": "Aucun conflit recensé ne se matérialise dans les quatre sélections",
+        "preuve": "Le croisement de matrice-dependances.json et des choix de scenarios-globaux.json ne fait apparaître aucune des 21 paires en tension. Les 26 / 25 / 24 / 30 conditions reprises dans les programmes concordent avec les 105 fiches du rapport-interdependances.md § 3, y compris les mesures de repli.",
+        "limite": "Les 420 appréciations de compatibilité sont toutes conditionnelles. Le registre ne permet donc pas de départager les options selon leur faisabilité sans preuves des moyens disponibles et des autorisations obtenues."
+      },
+      {
+        "titre": "Les tests de P2 distinguent correctement les risques liés",
+        "preuve": "Dans scenarios-globaux.md § 2.4, écarter les mêmes 1,20 Md€ de cotisations que dans P1 porte la couverture de P2 à 8,340664 Md€, soit 9,2674 Md€ d’aides brutes à supprimer avec 10 % de coûts de sortie. Le recalibrage du dividende climatique ramène séparément les bornes du solde à −11,507794 et +1,329742 Md€.",
+        "limite": "La comparaison générale conserve une couverture de 7,140664 Md€ pour P2. Tant que les heures admissibles restent inconnues, le seuil supérieur est pertinent pour décider des tranches de C3S. Aucune annulation supplémentaire n’est certifiée."
+      },
+      {
+        "titre": "Le risque de double compte sur les friches de P3 est chiffré",
+        "preuve": "Les § 5 et 13.3 de coherence-budgetaire.md distinguent 0,760 Md€ sur les terrains industriels et 0,200 Md€ sur les opérations de logement. Si 20 factures de 1 M€ figuraient dans les deux enveloppes, l’investissement consolidé tomberait à 7,182 Md€ et le besoin à 9,496875 Md€.",
+        "limite": "Aucun doublon n’est établi. Il reste à rapprocher les factures et les métrés des sites mixtes. Les 4,24675 Md€ demandés aux collectivités au test prudent restent également soumis à leurs délibérations."
+      },
+      {
+        "titre": "La cinquième annuité diffère des paiements de 2032",
+        "preuve": "Les § 1.5, 2.5, 3.5 et 4.5 de scenarios-globaux.md distinguent le renouvellement du calcul public de P1 et les extinctions propres à chaque dossier. À autres postes constants, la fin des dispositifs temporaires réduit le besoin de 0,500 Md€ pour P2, de 0,100 pour P3 et de 0,180 pour P4. Les offices de P1 sont déjà consolidés au § 5.2.",
+        "limite": "Ces ajustements partiels ne constituent pas un échéancier civil consolidé. Pour P4, 70 des 165 lots de chaleur engagés sont livrés en 2032. Les 95 autres ne peuvent contribuer aux résultats physiques de cette année."
+      },
+      {
+        "titre": "A_RENFORCER — Trois obstacles au financement intégral subsistent",
+        "preuve": "Les vingt couples effort et dette du § 14 de coherence-budgetaire.md se reproduisent avec les hypothèses de ventilation-programmes.json. En 2032, les objectifs politiques supposent 111,24 / 133,32 / 115,36 / 121,17 Md€ de redressement annuel, dont zéro certifié. Sans cet effort, les ratios simulés atteignent 133,62 / 133,04 / 133,03 / 133,03 % du PIB. La résolution B01 de critique-finale.json qualifie le cadrage de provisoire.",
+        "limite": "Trois défauts majeurs demeurent. Le redressement national reste sans inventaire de mesures finançables. Les ressources sectorielles restent incertaines, avec encore 3,478 Md€ à couvrir dans l’hypothèse haute de P4. Enfin, la croissance réelle commune de 1 % ne modélise pas les effets des prélèvements et annulations sur l’activité et les assiettes fiscales."
+      }
+    ]
+  },
+  "synthese": {
+    "source": "synthese",
+    "provisoire": true,
+    "pieces_sha256": {
+      "matrice-dependances.json": "f4daa564ddd14bc8ce187cf2f85a918dc850117baab08aefd95b24b68bb2e4b5",
+      "modele-macro.json": "9839dbbdb9309125841d624547bcf836ea0fbb21a438725d84e931d7db24f0cf",
+      "scenarios-globaux.json": "a1ea6c3dec1de0e78a3e049270a0ff4292168ff17a0aa87c263eeafbcb44c5b2",
+      "coherence-budgetaire.md": "b89336316ef0d4719f388d08e3121601b8d99f7234e6cb8c1fdca69f8b8d1367"
+    },
+    "conflits_bloquants_matrice": 0,
+    "dependances_bloquantes": 105,
+    "programmes": [
+      {
+        "id": "capacites-essentielles",
+        "nom": "La République des capacités essentielles",
+        "themes": 18,
+        "conflits_bloquants": 0,
+        "conditions_suspensives": 26,
+        "solde_central": -12.109675
+      },
+      {
+        "id": "liberte-entree-transitions",
+        "nom": "Libérer l'offre et assurer les transitions",
+        "themes": 18,
+        "conflits_bloquants": 0,
+        "conditions_suspensives": 25,
+        "solde_central": -5.477264
+      },
+      {
+        "id": "bassins-emploi-services",
+        "nom": "Le travail et les services à l'échelle du bassin de vie",
+        "themes": 18,
+        "conflits_bloquants": 0,
+        "conditions_suspensives": 24,
+        "solde_central": -9.516875
+      },
+      {
+        "id": "sobriete-resilience-territoires",
+        "nom": "Habiter les territoires et préserver les ressources",
+        "themes": 18,
+        "conflits_bloquants": 0,
+        "conditions_suspensives": 30,
+        "solde_central": -8.4243875
+      }
+    ]
+  },
+  "commit": "4caaa7a01b1e215731781a82825768c023e55eaa",
+  "verdict": "A_RENFORCER",
+  "http_synthese": null,
+  "http_global": null,
+  "statut_http": "Le contrôle antérieur portait uniquement sur les dossiers et les manifestes.",
+  "programmes": [
+    {
+      "id": "capacites-essentielles",
+      "effort": 111.24458862,
+      "dette": 120.13795134,
+      "sans_effort": 133.61742537,
+      "deficit_cible": 2.75
+    },
+    {
+      "id": "liberte-entree-transitions",
+      "effort": 133.31611276,
+      "dette": 117.39101312,
+      "sans_effort": 133.04379002,
+      "deficit_cible": 2.0
+    },
+    {
+      "id": "bassins-emploi-services",
+      "effort": 115.36360739,
+      "dette": 119.19880694,
+      "sans_effort": 133.02928649,
+      "deficit_cible": 2.6
+    },
+    {
+      "id": "sobriete-resilience-territoires",
+      "effort": 121.17451212,
+      "dette": 118.43888183,
+      "sans_effort": 133.03233528,
+      "deficit_cible": 2.4
+    }
+  ]
+}

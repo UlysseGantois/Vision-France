@@ -1,8 +1,10 @@
 # Quatre méta-programmes présidentiels pour la France, 2027–2037
 
-**Version de travail du 23 décembre 2026.** Quatre choix politiques pour 2027–2037. Chaque programme retient dix-huit variantes. Les comptes ont été recalculés après révision des dossiers. Les ressources et les autorisations restent à instruire.
+**Bouclage au 23 décembre 2026.** Les quatre choix financent leurs politiques nouvelles si le Parlement vote les barèmes présentés ici. Ils laissent tous un déficit national supérieur à 3 % du PIB en 2029, puis une dette en hausse en 2032. Le test porte donc sur quatre trajectoires de tension européenne. Aucune ne peut être présentée comme une stabilisation de la dette.
 
-> Les comptes rapprochent des hypothèses sectorielles. Les trajectoires dépendent de décisions fiscales et de dépenses encore à prendre. L’annexe donne les montants contrôlés et toutes les conditions suspensives. Aucun gain de croissance n’est prélevé par anticipation.
+La comparaison de la cinquième annuité continue de mesurer le coût des 18 choix. Le compte civil part des échéances réelles ou proposées, retire les ressources sans base suffisante et ajoute la réponse de l’activité, du recouvrement et de la dette. Les nouvelles mesures fiscales sont des décisions proposées. Leur produit n’est pas acquis. Les droits déjà ouverts passent avant tout nouvel engagement.
+
+Le [registre de financement](registre-financement.md) donne les 72 rapprochements, les assiettes, les précédents, les profils annuels et les 105 conditions. Les [scénarios](scenarios-globaux.md) détaillent le vote à tenir en premier et les mesures de repli. La reproduction hors ligne s’effectue avec `uv run --no-sync python scripts/simulate_macro_trajectories.py`, puis `uv run --no-sync python scripts/check_synthese.py` pour contrôler aussi les tableaux et les preuves.
 
 ## Quatre conceptions de la puissance publique
 
@@ -20,10 +22,10 @@ Ces orientations conduisent à des institutions, des politiques fiscales et des 
 | Politique industrielle | Actionnariat public stratégique | Réduction des coûts fixes de production | Pôles industriels et compétences territoriales | Résilience industrielle européenne |
 | Modèle social | Disponibilité publique des capacités | Portabilité des protections | Continuité territoriale des parcours | Droits individuels et services de proximité |
 | Rapport à l’Europe | Mutualisation civile et autorisations sectorielles | Ouverture réciproque et spécialisation alliée | Coopérations contractuelles et partenariats volontaires | Diversification des approvisionnements et coalitions ciblées |
-| Financement complémentaire | Impôt sur le revenu et emprunt d’investissement plafonné | Suppression d’aides économiques d’exploitation | Solidarité fiscale nationale et redéploiements locaux | Contribution sur les revenus financiers |
+| Financement national | Effort maximal sur les actifs | TVA et retraites les plus sollicitées | Solidarité nationale au profit des bassins | Répartition entre revenus d’activité, consommation et pensions |
 | Risque principal | Concentration des pertes sur le bilan public | Contraction de la demande et contestation distributive | Accroissement des écarts territoriaux | Restrictions d’usage et pénurie de services humains |
 
-Les quatre programmes diffèrent également par la vitesse de redressement des finances publiques héritées. Cette différence est décisive pour interpréter leurs trajectoires de dette respectives.
+Chaque programme choisit une incidence et un calendrier de prélèvements. Les différences de dette viennent des paiements, des pertes de recettes, du rendement des barèmes et de leur incidence sur l’activité. Les anciennes cibles de dette ne déterminent aucun résultat.
 
 Aucun des quatre assemblages ne couvre intégralement ses politiques nouvelles par les recettes sectorielles centrales déjà documentées. Chacun doit donc assumer un financement complémentaire et une stratégie nationale de redressement.
 
@@ -41,12 +43,12 @@ Aucun des quatre assemblages ne couvre intégralement ses politiques nouvelles p
 ### Trois votes distincts
 
 1. **Choisir les instruments sectoriels.** Un seul choix par thème. Même activité, même bénéficiaire et même période impliquent de rapprocher les factures, les aides et les engagements avant addition. Les achats d’actifs financiers à leur valeur de marché sont isolés du déficit. Une garantie appelée remplace la charge pour risque déjà comptée. Une subvention d’État à une commune n’est comptée qu’au stade de la dépense finale.
-2. **Financer les politiques nouvelles.** Le besoin sectoriel G correspond aux dépenses consolidées moins les recettes. Un gage cité pour illustrer la faisabilité d’un dossier est écarté lorsqu’il est remplacé par le financement du programme. Une économie potentielle sans décision d’annulation reste à financer. Le plafond d’emprunt du premier programme ne vaut que pour les investissements productifs livrés. Une annulation ou un report impose de revoir aussi les recettes, les emplois et les capacités annoncées.
-3. **Voter le redressement national.** L’effort H porte sur le déficit hérité et la charge d’intérêts au-delà des montants déjà inscrits. Il s’ajoute à la couverture du programme. Sa répartition politique ne crée aucun crédit disponible. Le tableau budgétaire distingue dans chaque cas la trajectoire visée et celle où aucune mesure H n’a été votée.
+2. **Financer les politiques nouvelles.** Le besoin sectoriel de comparaison G mesure le solde de l’annuité au signe près. Recalculer les assiettes et les dépenses de chaque exercice avant d’affecter un euro du financement national.
+3. **Voter le besoin national.** La fraction disponible après paiement des mesures nouvelles réduit le déficit hérité. Présenter l’effet sur l’activité, le service de la dette et les émissions à autoriser. La cible historique H n’ouvre aucun crédit.
 
 ### Dates et engagements
 
-Le rapprochement compare la cinquième annuité propre à chaque dossier. La préparation commune intervient en 2027, puis les exercices de programmation vont de 2028 à 2032. Lorsqu’une mesure sectorielle commence déjà en 2027, sa cinquième année tombe en 2031. Les tableaux préservent cette convention pour comparer les dossiers. Les passerelles de calendrier indiquent ce qui s’éteint, se décale ou reste dû. Un paiement d’un contrat antérieur ne devient jamais une économie au seul motif qu’aucun nouveau contrat n’est signé.
+La comparaison à cinq ans reste utile lorsque les dossiers n’ont pas le même calendrier. Le modèle civil garde 2027 comme point de départ commun et applique les mesures de 2028 à 2032. La préparation se fait à crédits constants ou est reportée et inscrite en 2028. Les extinctions et les restes à payer ont priorité sur les conventions de montée en charge.
 
 Le registre de chaque engagement doit identifier année, territoire, opérateur, coût unitaire et nombre d’unités, crédits déjà ouverts, aide européenne éventuelle et date de service fait. Pour chaque tâche, décompter les heures requises du temps mobilisable après obligations existantes. Une place ouverte doit être accessible et effectivement encadrée. Réduire les entrées si le logement, le transport, le recrutement ou la ressource physique font défaut.
 
@@ -54,28 +56,28 @@ Le registre de chaque engagement doit identifier année, territoire, opérateur,
 
 Les conditions D renvoient à la matrice des dépendances. Vérifier la compétence de l’autorité, le véhicule législatif, les conventions et la compatibilité des aides avant engagement irrévocable. En cas d’échec, préserver les droits déjà acquis et les obligations de sécurité. Retirer les capacités indisponibles, actualiser la trajectoire et soumettre la dépense de remplacement au même examen. Une dérogation, une notification ou une négociation en cours ne vaut pas autorisation.
 
-La comparaison de dette n’établit pas le respect de la trajectoire de dépenses nettes de l’Union. Il faut rapprocher la base nationale révisée, les dépenses exclues, les mesures discrétionnaires de recettes, le suivi annuel et cumulé et les éventuels ajustements. Les hypothèses macroéconomiques, les sources S01 et suivantes et les comptes de passage figurent dans [la cohérence budgétaire](coherence-budgetaire.md). Les exigences croisées sont détaillées dans [le rapport d’interdépendances](rapport-interdependances.md).
+### Décider avec le coût complet
 
-### Dette et effort commun
+**[Estimation ordre de grandeur]**
 
-**[Estimation ordre de grandeur]** Les quatre trajectoires partent d’une dette de 122 % du PIB fin 2027 [S25]. L’année 2027 sert à préparer le programme, sans porter les coûts de préparation une seconde fois dans les cinq annuités. Pour t = 1 à 5 de 2028 à 2032, le PIB réel Yₜ vaut (1 787 / 0,571) / 1,021 × 1,01ᵗ en Md€ 2026. La croissance nominale est 1,01 × 1,02 − 1 = 3,02 %. Les taux apparents iₜ de 2,7 / 2,9 / 3,1 / 3,3 / 3,5 % constituent un scénario de renouvellement progressif.
+| Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 14,54 | 62,43 | −16,95 | 5,21 | 5,96 | 132,25 | 133,41 | 134,60 |
+| P2 | 9,75 | 60,56 | −16,13 | 5,27 | 5,82 | 131,67 | 132,83 | 134,01 |
+| P3 | 11,88 | 61,55 | −14,88 | 5,12 | 5,80 | 131,26 | 132,41 | 133,59 |
+| P4 | 9,32 | 58,33 | −16,27 | 5,15 | 5,87 | 131,38 | 132,54 | 133,71 |
 
-Le déficit primaire hérité de 2,1 points est une hypothèse de prolongement, à distinguer du déficit effectif de 5,0 % et des intérêts de 3,0 % issus de millésimes différents. L’écart de 0,1 point constitue une marge de prudence. Les cibles fₜ sont des choix politiques avant emprunt sectoriel. Les intérêts sectoriels Jₜ déjà payés sur le stock existant sont défalqués du besoin supplémentaire. Le terme Hₜ mesure le montant annuel de mesures de redressement restant à documenter, une fois couverte la politique nouvelle.
+Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct réunit les trois instruments nationaux nets. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
 
-- Effort en Md€ 2026, Hₜ = (2,1 + iₜ × dₜ₋₁ / 1,0302 − fₜ) × Yₜ / 100 − Jₜ. Les taux iₜ sont en fractions, les ratios d et f en points de PIB.
-- Dette de fin d’exercice, dₜ = dₜ₋₁ / 1,0302 + fₜ + 100 × (Eₜ + Aₜ) / Yₜ. Eₜ est la fraction des dépenses sectorielles financée par emprunt et Aₜ le solde des opérations financières et variations de trésorerie hors déficit.
-- Sans H, dₜ = dₜ₋₁ × (1 + iₜ) / 1,0302 + 2,1 + 100 × (Eₜ + Aₜ − Jₜ) / Yₜ, à politique sectorielle financée de manière identique. En l’absence de couverture de G, les nouvelles tranches correspondantes restent suspendues.
+| Programme | critique_an1 | structurelle_an2_3 | accompagnement | Total |
+|---|---:|---:|---:|---:|
+| P1 | 8 | 12 | 6 | 26 |
+| P2 | 8 | 15 | 2 | 25 |
+| P3 | 8 | 11 | 5 | 24 |
+| P4 | 8 | 16 | 6 | 30 |
+| Total | 32 | 54 | 19 | 105 |
 
-Le scénario sans effort isole la conséquence d’un vote manquant. Les formules utilisent les valeurs non arrondies. Elles ne décrivent ni une loi de finances votée pour 2032, ni une validation des objectifs par les autorités européennes. Une hausse de 100 points de base appliquée à 310 Md€ courants d’émissions annuelles distinctes, réparties uniformément, ajoute 0,01 × 310 × (t − 0,5) / (1,021 × 1,02ᵗ) Md€ 2026. Si le test est intégré dans iₜ, il ne s’ajoute plus en supplément.
-
-| Programme | Besoin G | Risque budgétaire¹ | Emprunt sectoriel | Couverture ordinaire visée | Effort H | Dette avec H | Dette sans H |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 12,110 | 1,828 | 2,000 | 11,938 | 111,24 | 120,14 % | 133,62 % |
-| P2 | 5,477 | 1,663 | 0,000 | 7,141 | 133,32 | 117,39 % | 133,04 % |
-| P3 | 9,517 | 1,100 | 0,000 | 10,617 | 115,36 | 119,20 % | 133,03 % |
-| P4 | 8,424 | 0,021 | 0,000 | 8,446 | 121,17 | 118,44 % | 133,03 % |
-
-¹ [Estimation ordre de grandeur] Md€ constants 2026 à la cinquième année, sauf les deux ratios de dette en points de PIB fin 2032. Le test isole les pertes de recettes et surcoûts possibles. Ne pas les ajouter une seconde fois à la borne défavorable. La couverture ordinaire visée vaut G + risque budgétaire − emprunt sectoriel. Les montants sont arrondis séparément. Elle n’est pas acquise. Les deux colonnes de dette supposent que les politiques nouvelles sont financées selon cette règle, ou réduites d’autant.
+Les [comptes détaillés](coherence-budgetaire.md) exposent les assiettes de TVA et de CSG, la compensation des pensions, la réaction des prélèvements existants et l’inertie de la dette. Le [registre](registre-financement.md) associe chaque condition à son lot et chaque rendement à ses pièces. Les votes chiffrés ci-dessous restent des propositions.
 
 ## 1. La République des capacités essentielles
 
@@ -95,13 +97,13 @@ L’intégration européenne demeure sélective. La France conserve la maîtrise
 
 **Gagnants potentiels.** Les salariés qualifiés, les industriels stratégiques, les chercheurs, les locataires du parc coopératif et les habitants des territoires dépourvus de capacités médicales ou administratives suffisantes.
 
-**Perdants potentiels.** Les contribuables soumis aux majorations fiscales, les bénéficiaires des conventions supprimées, les entreprises écartées des commandes prioritaires et les secteurs confrontés à une hausse du coût des compétences techniques.
+**Perdants potentiels.** Les contribuables soumis aux majorations fiscales, les bénéficiaires des conventions supprimées, les entreprises écartées des commandes prioritaires et les secteurs confrontés à une hausse du coût des compétences techniques. Les actifs portent l’essentiel du prélèvement additionnel. Les titulaires d’une pension de base perdent une part de la revalorisation pendant cinq ans.
 
 ### 1.2. Les dix-huit décisions sectorielles
 
 | Thème | Choix | Décision et conditions de mise en œuvre |
 |---|---|---|
-| 01 | Parc pilotable sous conditions | D001, D002. Avant décision européenne et qualification des fournisseurs, exclure toute garantie nouvelle. Simuler les tirages, la bonification et le retrait des lots non livrables. À 100 TWh de gaz taxés, le manque est de 0,29 Md€. Le taux retenu reste de 4 €/MWh. Le besoin supplémentaire par rapport au centre est de 0,208. |
+| 01 | Parc pilotable sous conditions | D001, D002. Avant décision européenne et qualification des fournisseurs, exclure toute garantie nouvelle. Simuler tirages, bonification et retrait des lots. À 4 €/MWh sur 100 TWh avant réaction, il reste 0,372 Md€ nets après réfaction de 7,10 %. Le besoin est de 0,318, contre 0,118 au centre civil, soit 0,201 de plus avant arrondi. |
 | 02 | Maîtrise nationale des capacités essentielles | D016, D017. Avant chaque série de dix opérations, évaluer rendement, contrôle public, garanties et actifs. Séparer 2,50 Md€ annuels de titres financiers des transferts et distinguer les crédits d’achat civil des équipements de défense. |
 | 03 | Autonomie nationale et maîtrise publique des capacités | D018. Simuler la majoration de 2 % sur l’impôt positif initial, les concours communs et la capacité nationale à maintenir. Ne retenir aucune économie de substitution alliée. |
 | 04 | Fiabiliser le rail existant avant d’étendre le réseau | Prioriser les corridors de fret des sites industriels et les dessertes des nouveaux logements publics. Réserver les sillons, les substitutions pendant travaux et les équipes de génie civil avant attribution. Échelonner les chantiers concurrents avec 01-energie-climat, 05-logement-urbanisme et 09-justice-prisons. |
@@ -111,8 +113,8 @@ L’intégration européenne demeure sélective. La France conserve la maîtrise
 | 08 | Service national de disponibilité des soins | D043. Vérifier sur les déclarations sociales le taux de 0,370 % et la baisse d’IS, puis les recrutements nets, les gardes et les remplacements. Prévoir entretien et renouvellement jusqu’en 2037. Geler toute nouvelle ligne dépourvue d’équipe. |
 | 09 | Exécuter les décisions pénales et garantir des places utilisables | D049. Voter avant travaux les coûts de construction, de mise en service et d'exploitation. Ventiler les magistrats, greffiers et capacités d'insertion nécessaires aux programmes de 10-securite-maintien-ordre et 11-drogues-addictions. Exclure des résultats les places dont le fonctionnement demeure sans financement. |
 | 10 | Enquêtes patrimoniales nationales | D053 et D054. Chiffrer les journées judiciaires nécessaires par juridiction et ouvrir séparément les crédits manquants avant déploiement. Réceptionner les environnements probatoires sécurisés avec contrôle des accès, intégrité, restitution et purge. Tenir un registre commun des postes spécialisés avec 11-drogues-addictions. Aucune saisie future ne finance les recrutements. |
-| 11 | Dissuasion patrimoniale ciblée | D057, D058, D059. Rapprocher besoins des juridictions, places de travail d’intérêt général et heures des enquêteurs spécialisés. Protéger les témoins. Financer les 0,588 Md€ nets dans G, sans seconde affectation de l’IS. |
-| 12 | Convertir des aides courantes en actifs publics entretenus | D067. Certifier les annulations de conventions avant chaque redéploiement. Exiger un propriétaire, un maître d'ouvrage, un coût complet et un plan d'entretien par actif. Exclure les travaux déjà imputés au rail, aux offices fonciers, aux ateliers militaires et aux prisons. Conserver la neutralité du dispositif dans le financement consolidé. |
+| 11 | Dissuasion patrimoniale ciblée | D057, D058, D059. Rapprocher besoins des juridictions, places de travail d’intérêt général et heures des enquêteurs spécialisés. Protéger les témoins. Le besoin de 0,588 dans G devient 0,603 après contrôle, soit 0,573 de coûts et 0,030 de perte d’amendes. Ouvrir les crédits correspondants sur les ressources nationales sans seconde affectation de l’IS. |
+| 12 | Convertir des aides courantes en actifs publics entretenus | D067. Exiger titre de propriété et plan d’entretien. Écarter les travaux déjà imputés au rail, aux offices, à la défense et aux prisons. La neutralité supposait 48 annulations de conventions. Faute de preuve, le budget national réserve 0,024 au lieu de compter cette économie. Aucun redéploiement sans extinction certifiée. Aucune commande sans vote spécifique du crédit brut. |
 | 13 | Reconstruire les capacités de transformation et les débouchés protéiques | D070 et D071. Vérifier l'impôt effectivement imputable par groupe, les contrats fournisseurs, le financement de l'entretien et la couverture européenne des aides au-delà de 2029. Faire expertiser les plateformes avec 02-industrie-souverainete sans imputer deux fois le même équipement. Différer les projets dont les débouchés restent insuffisants. |
 | 14 | Calcul stratégique public | D077, D078. Conditionner les commandes à la puissance garantie et aux exercices de reprise. Livrer deux sites en 2028, deux en 2030 et deux en 2031. Renouveler la première paire en 2032 si sa réception a bien eu lieu quatre ans avant. |
 | 15 | Garantir un accès effectif aux œuvres et aux services | D084. Microsimuler les fractions excédentaires d'impôt avant les autres majorations. Adapter les conventions culturelles au produit confirmé et aux dessertes réellement disponibles. Rapprocher les permanences physiques et les vacations de 16-institutions-decentralisation pour payer une seule fois chaque prestation. |
@@ -156,23 +158,53 @@ Les confiscations éventuelles seraient enregistrées après réalisation. Aucun
 
 La ventilation centrale après reclassements est de 6,09755 / 5,469 / 7,7794 pour le fonctionnement, l’investissement et les transferts. Les reclassements comptables maintiennent les trois soldes. La borne défavorable augmente le besoin de 10,637888 Md€ par rapport au centre. Un même manque de recettes ne peut être repris dans deux tests.
 
-[Estimation ordre de grandeur] Au cinquième exercice sectoriel, G = 19,34595 − 7,236275 = 12,109675 Md€ 2026 par an après consolidation. G représente les politiques nouvelles avant leur financement commun. Le besoin à couvrir par ressources courantes dans le test prudent est de 11,937675 Md€ après une provision de prudence de 1,828 pour pertes de recettes et surcoûts possibles, pour un emprunt sectoriel de 2. Les gages illustratifs des dossiers sont remplacés par le financement du programme, sans addition aux recettes sectorielles.
+La production nationale et la santé passent avant le revenu disponible des actifs. L’État reprend la charge des garanties. Les foyers en emploi supportent l’essentiel du prélèvement, y compris les salariés modestes.
 
-[Estimation ordre de grandeur] La prudence écarte 2,30 × 20 % × 80 % = 0,368 d’IFI, 8 000 cessions × 100 000 € × 10 % = 0,080 de plus-values de zonage nettes des taxes existantes et 2,40 × 50 % = 1,20 de cotisations sur heures majorées. Ramener l’assiette des pensions de 24 à 15 Md€ à droits constants coûte (24 − 15) × 2 % = 0,180 de plus. Total à sécuriser, 1,828. Le CIR n’est plus un gage de cette sélection. L’administration contrôle plafonnement de l’IFI et comportement des ménages, identifiants des parcelles, cessions réalisées, puis rémunérations admissibles et exonérations concurrentes dans la déclaration sociale nominative. Sans ces vérifications, la réduction des crédits porte sur les lots nouveaux.
+[Estimation ordre de grandeur] Barèmes 2028 à 2032 en points. CSG additionnelle non déductible sur l’activité, 1,25 / 2,25 / 3,00 / 3,50 / 3,75. Hausse du taux normal de TVA, 0,50 / 1,00 / 1,50 / 2,00 / 2,50. Minoration annuelle de la revalorisation des pensions de base, 0,50 / 0,50 / 0,50 / 0,50 / 0,50. Les deux premiers profils sont des écarts au taux de départ. Le troisième s’applique à chaque revalorisation annuelle. Voir les hypothèses des comptes nationaux et les références N02 à N26 du registre.
 
-[Estimation ordre de grandeur] Le programme propose de majorer proportionnellement l’impôt sur le revenu positif avant surtaxes. Sur une cotisation de travail de 90 Md€, 11,937675 / 90 implique 13,26 % supplémentaires. À 80 et 100 Md€, les seuils sont 14,92 et 11,94 %. Appliquer les pourcentages à l’impôt initial, sans surtaxe de surtaxe. Le produit doit être recalculé par foyer avec les dispositions de défense, de culture et les plafonds. Une recette votée ici est exclue de H. L’incidence pèse sur les contribuables imposés. Les ménages qui perdent la réduction de loyer de solidarité doivent faire l’objet d’un second arbitrage. Une protection intégrale ajouterait au maximum mécanique 0,900 − 0,784 = 0,116 Md€ avant autres effets, soit 0,100 sans APL associée et 0,016 résiduel. Cette option n’est pas incluse dans G.
+[Estimation ordre de grandeur] Besoin de comparaison à cinq ans de 12,109675 Md€ 2026. Pour 2032, le besoin primaire du calendrier civil vaut 14,540 après contrôle des assiettes. Le rendement national direct de 62,433 laisse 47,894 contre un objectif historique H de 111,24. L’effet sur les prélèvements existants est de −16,948. Par rapport au témoin, l’amélioration finale du solde après intérêts vaut 35,216.
 
-L’emprunt supplémentaire finance au plus 0,40 / 0,80 / 1,20 / 1,60 / 2,00 Md€ d’actifs productifs effectivement livrés, après déduction des subventions et des financements déjà attribués. Vérifier actif, maître d’ouvrage, maintenance et date de réception. Exclure les achats de terrain nu de la justification productive, les intérêts, le fonctionnement et les transferts. Les emprunts des offices affectés au terrain se substituent à une partie du financement global, avec réduction correspondante des autres tirages. Si les actifs productifs éligibles ne suffisent pas, réduire le plafond et reporter les commandes discrétionnaires.
+[Estimation ordre de grandeur] La majoration générale de 13,26 % de la cotisation d’IR, calibrée sur 90 Md€, est retirée. Le barème défense et le prélèvement culturel restent isolés par disposition, sans surtaxe de surtaxe. Le test antérieur écartait 0,368 d’IFI, 0,080 de zonage et 1,20 d’heures majorées. Le financement ne retient aucun produit des redevances de sol ni de la contribution sur les pensions au-delà de 36 000 €. Les pertes de cotisations sont maintenues. Les intérêts des offices quittent F pour rejoindre le portefeuille national. Les achats de sol n’ajoutent aucun gain de productivité.
 
-[Estimation ordre de grandeur] L’effort annuel H de 2028 à 2032 s’établit à 37,07 / 82,91 / 92,27 / 101,72 / 111,24 Md€ 2026 après financement des nouvelles mesures. L’objectif de consolidation hérité affecte une moitié de H à une contribution sur les revenus d’activité, de remplacement et du capital au-delà d’un minimum protégé, l’autre aux plafonds de dépenses courantes hors missions prioritaires, aides non contractuelles et avantages fiscaux. La contribution n’est pas calculée sur la surtaxe sectorielle. La sélection des lignes et du seuil de protection reste au Parlement. À cinq ans, les deux enveloppes visées sont de 55,62 et 55,62 Md€ avant arrondi des lignes. La dette conditionnelle de 120,14 % du PIB atteindrait 133,62 % en l’absence de H, à financement sectoriel identique. Aucune économie nationale additionnelle n’est acquise par le seul choix d’une clé de partage.
+La première dépense à geler est une acquisition industrielle supplémentaire de 0,50, dont 0,25 de transfert au centre. Si le prix, le rendement ou le titre de propriété échoue au contrôle, soumettre la requalification et la trésorerie à un nouveau vote. Ne pas interrompre la sûreté ou l’entretien courant.
 
 ### 1.5. Du solde public aux décaissements
 
-[Estimation ordre de grandeur] Au centre de comparaison, le besoin avant couverture est G + opérations hors solde = 12,109675 + 2,527 = 14,636675 Md€. Une fois les mesures intégralement financées, il resterait à mobiliser 4,527 Md€ pour les actifs financiers, les décalages et l’emprunt sectoriel autorisé. Les refinancements du principal de l’État sont suivis séparément.
+[Estimation ordre de grandeur] Les achats de titres de 2,50 par an s’ajoutent au financement sans peser sur le solde tant que le test d’investisseur est satisfait. Les transferts de 2,50 sont déjà en T. La comparaison à cinq ans constituait un dépôt de 0,027 sur les loyers nets des offices, soit 0,045 − 0,018. Sans ces loyers, aucune réserve ne se constitue. Le flux de dépôt civil est nul, sans emprunt dédié. Un reclassement du titre en transfert aggrave le déficit du même montant qu’il enlève aux acquisitions nettes, à dette inchangée. Aucun second tirage de 2,00, ancien plafond d’emprunt productif.
 
-[Estimation ordre de grandeur] Les dix opérations industrielles annuelles de 0,50 représentent 5,00 de décaissement dont 2,50 de titres financiers. Les 2,50 de transferts sont déjà inscrits dans G. Les sorties ne sont possibles qu’à partir de 2033 et aucune revente n’est gagée. Pour les offices, retenir cinq tranches de 20 / 40 / 60 / 80 / 100 % en commençant le portage en 2028. À 0,300 de tirages au rythme annuel plein, l’encours d’ouverture est de 0 / 0,060 / 0,180 / 0,360 / 0,600. Les terrains cumulés valent cinq fois ce stock. Le flux de réserve vaut loyers de 1,5 % sur les terrains moins intérêts de 3 % sur la dette, soit 0 / 0,0027 / 0,0081 / 0,0162 / 0,027 de liquidités supplémentaires par exercice. L’ajustement d’un exercice de calendrier reprend les quantités du cinquième exercice sectoriel, sans modifier la date de validité d’un texte fiscal. L’office maintient un différé de principal de cinq ans. Une hausse de taux de 100 points de base sur le stock d’ouverture n’ajoute que 0,006 au dernier exercice. Un prêt privé garanti ne rejoint la trésorerie publique qu’en cas d’appel ou de reclassement.
+[Estimation ordre de grandeur] Financement net de dette en 2032 de 217,69 Md€ courants, soit un déficit de 214,88 et un ajustement stock-flux de 2,82. La dette atteint 132,25 % du PIB au centre et 134,60 % sous +100 points de base. L’écart à l’ancienne cible de déficit, recalculé avec l’activité et les taux retenus, représente encore 100,72 Md€ 2026. Les émissions couvrent ce besoin en simulation. Un échec du placement impose l’arrêt des engagements discrétionnaires, puis une loi financière rectificative.
 
-[Estimation ordre de grandeur] Déficits de référence hors part sectorielle empruntée, 4,10 / 2,90 / 2,85 / 2,80 / 2,75 % du PIB. Dette brute conditionnelle en fin d’année, 122,62 / 122,03 / 121,42 / 120,79 / 120,14 %. L’hypothèse commune de refinancement de 310 Md€ courants par an à +100 points de base pendant cinq ans coûte 1,49 / 4,38 / 7,15 / 9,82 / 12,38 Md€ constants supplémentaires. Ce stress national est distinct des engagements sectoriels et ne s’ajoute pas à un choc de taux déjà appliqué à ces mêmes titres.
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 1,555 | 1,637 | 5,073 | 1,484 | 6,782 | 13,499 | 3,509 | 0,960 | −1,539 | 9,823 |
+| 2029 | 2,606 | 2,379 | 5,718 | 2,426 | 8,277 | 24,239 | 7,017 | 1,920 | −6,559 | 19,083 |
+| 2030 | 3,972 | 3,937 | 6,426 | 3,368 | 10,967 | 32,260 | 10,526 | 2,880 | −10,813 | 25,558 |
+| 2031 | 5,233 | 4,886 | 7,111 | 4,310 | 12,920 | 37,590 | 14,035 | 3,787 | −14,246 | 31,113 |
+| 2032 | 6,082 | 5,469 | 7,803 | 4,814 | 14,540 | 40,250 | 17,543 | 4,640 | −16,948 | 35,216 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3104,68 | 3233,27 | 1704,60 | 1865,72 | −54,69 | 106,43 | −161,12 | −4,98 | 3981,84 | 123,15 |
+| 2029 | 3124,45 | 3318,94 | 1767,23 | 1940,03 | −47,21 | 125,59 | −172,80 | −5,21 | 4157,29 | 125,26 |
+| 2030 | 3146,26 | 3408,95 | 1829,75 | 2015,18 | −42,83 | 142,61 | −185,43 | −5,44 | 4345,44 | 127,47 |
+| 2031 | 3170,23 | 3503,63 | 1892,19 | 2091,09 | −39,57 | 159,34 | −198,90 | −5,68 | 4547,10 | 129,78 |
+| 2032 | 3196,17 | 3602,94 | 1953,92 | 2168,79 | −38,04 | 176,84 | −214,88 | −5,96 | 4764,80 | 132,25 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,43 | 108,30 | 110,17 | 4,98 | 5,04 | 5,10 | 123,15 | 123,21 | 123,27 |
+| 2029 | 125,59 | 130,91 | 136,27 | 5,21 | 5,37 | 5,53 | 125,26 | 125,48 | 125,69 |
+| 2030 | 142,61 | 151,01 | 159,53 | 5,44 | 5,69 | 5,94 | 127,47 | 127,93 | 128,39 |
+| 2031 | 159,34 | 170,86 | 182,61 | 5,68 | 6,01 | 6,34 | 129,78 | 130,56 | 131,34 |
+| 2032 | 176,84 | 191,74 | 207,02 | 5,96 | 6,38 | 6,80 | 132,25 | 133,41 | 134,60 |
 
 #### Fin de carrière et droits acquis
 
@@ -199,13 +231,26 @@ Le fonds industriel engage dix opérations par an. Les 2,50 d’achats financier
 
 ### 1.6. Ordre des décisions et des livraisons
 
-| Exercice et décisions | Dette conditionnelle en fin d’année |
+L’année 2027 sert à préparer le vote et à contrôler les autorisations. L’an 1 désigne 2028. Chaque condition critique doit être instruite avant le premier engagement du lot correspondant.
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D001 | Qualifier les lots de série | Sans fournisseurs disponibles, aucun calendrier de production nucléaire ne tient. | Différer les lots non qualifiés et les garanties correspondantes. Reprogrammer la série sur les capacités vérifiées. |
+| D002 | Notifier le financement nucléaire | Les garanties et la commande exposent les finances publiques dès la signature. | Suspendre le soutien aux EPR2 et retirer de la trajectoire les engagements et capacités qui en dépendent. |
+| D016 | Séparer apports et subventions | Le décaissement industriel commence avant les retours des prises de participation. | Suspendre les participations non financées. Si l’apport doit être transféré, diminuer les achats hors solde du même montant et soumettre le nouveau déficit au vote. |
+| D017 | Autoriser les aides industrielles | La notification précède le premier engagement de capitaux. | Retirer la préférence ou suspendre l'apport concerné et réviser la capacité nationale projetée. |
+| D029 | Financer les offices et les loyers | Le foncier, les APL et les échéances d’emprunt doivent partager un plafond consolidé. | Limiter acquisitions et conventions aux crédits votés. Si un office sort du périmètre, recalculer ensemble loyers, subventions, investissements et service de dette. |
+| D030 | Donner compétence aux offices | Sans habilitation, le transfert du permis ne peut commencer. | Suspendre les actes des offices et les permis fondés sur le transfert. Conserver l'autorité de signature existante. |
+| D043 | Valider la paie qui finance les soins | Le recrutement crée une dépense récurrente avant le premier recouvrement. | Geler les ouvertures non financées et préserver les équipes en place. Ne pas ajouter un rendement hospitalier hypothétique au financement. |
+| D077 | Réserver la puissance des sites | Les premières livraisons de calcul dépendent du raccordement local. | Déplacer ou différer la paire de sites et retirer les capacités de calcul sans alimentation garantie. |
+
+| Année et décisions | Dette / PIB au centre |
 |---|---:|
-| 2028. Voter les moyens permanents et les plafonds de garanties après qualification des fournisseurs. Livrer la première paire de sites de calcul préparée en 2027, sous réserve de raccordement. Ouvrir le portage foncier avec les opérateurs existants. Lancer les dix premières opérations industrielles si leurs titres sont qualifiés. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 4,10 % du PIB. Effort H de 37,07 Md€ 2026 à documenter. | 122,62 % du PIB |
-| 2029. Vérifier la correction du déficit excessif et les plafonds de dépenses nettes. Transférer les actifs vérifiés aux offices. Ouvrir les filières scientifiques dotées d’équipes et financer l’entretien des premières livraisons. Suspendre les soutiens nucléaires non autorisés. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,90 % du PIB. Effort H de 82,91 Md€ 2026 à documenter. | 122,03 % du PIB |
-| 2030. Livrer la deuxième paire informatique. Évaluer les cohortes de soutien industriel et les capacités de soins. Engager les plateformes de protéines autorisées et organiser l’exercice de réserve civile européenne. Publier les engagements restant à payer. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,85 % du PIB. Effort H de 92,27 Md€ 2026 à documenter. | 121,42 % du PIB |
-| 2031. Réceptionner la troisième paire de sites. Revoir les apports au vu des premières pertes et des besoins de recapitalisation. Contrôler les chantiers coopératifs effectivement livrables et l’accès aux équipements culturels. Réviser la phase européenne suivante. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,80 % du PIB. Effort H de 101,72 Md€ 2026 à documenter. | 120,79 % du PIB |
-| 2032. Renouveler la première paire si sa livraison date de 2028. Publier les droits de contrôle de l’État et le bilan de dette des offices. Réserver les crédits de maintenance et préparer les sorties et les engagements 2033–2037. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,75 % du PIB. Effort H de 111,24 Md€ 2026 à documenter. | 120,14 % du PIB |
+| 2028. Voter les moyens permanents et les plafonds de garanties après qualification des fournisseurs. Livrer la première paire de sites de calcul préparée en 2027, sous réserve de raccordement. Ouvrir le portage foncier avec les opérateurs existants. Lancer les dix premières opérations industrielles si leurs titres sont qualifiés. [Estimation ordre de grandeur] Déficit de 4,98 % du PIB. Besoin sectoriel primaire de 6,782 Md€ 2026. | 123,15 % |
+| 2029. Constater l’écart européen et réexaminer les engagements au Parlement. Transférer les actifs vérifiés aux offices. Ouvrir les filières scientifiques dotées d’équipes et financer l’entretien des premières livraisons. Suspendre les soutiens nucléaires non autorisés. [Estimation ordre de grandeur] Déficit de 5,21 % du PIB. Besoin sectoriel primaire de 8,277 Md€ 2026. | 125,26 % |
+| 2030. Livrer la deuxième paire informatique. Évaluer les cohortes de soutien industriel et les capacités de soins. Engager les plateformes de protéines autorisées et organiser l’exercice de réserve civile européenne. Publier les engagements restant à payer. [Estimation ordre de grandeur] Déficit de 5,44 % du PIB. Besoin sectoriel primaire de 10,967 Md€ 2026. | 127,47 % |
+| 2031. Réceptionner la troisième paire de sites. Revoir les apports au vu des premières pertes et des besoins de recapitalisation. Contrôler les chantiers coopératifs effectivement livrables et l’accès aux équipements culturels. Réviser la phase européenne suivante. [Estimation ordre de grandeur] Déficit de 5,68 % du PIB. Besoin sectoriel primaire de 12,920 Md€ 2026. | 129,78 % |
+| 2032. Renouveler la première paire si sa livraison date de 2028. Publier les droits de contrôle de l’État et le bilan de dette des offices. Réserver les crédits de maintenance et préparer les sorties et les engagements 2033–2037. [Estimation ordre de grandeur] Déficit de 5,96 % du PIB. Besoin sectoriel primaire de 14,540 Md€ 2026. | 132,25 % |
 
 ### 1.7. Risque principal et décision de repli
 
@@ -227,24 +272,24 @@ Le programme associe liberté économique et discipline des engagements. Une maj
 
 **Gagnants potentiels.** Les nouveaux entrants, les entreprises productives, les salariés mobiles, les créateurs d’activité, les ménages pouvant se rapprocher des emplois et les personnes dont les dépenses essentielles de santé seraient mieux couvertes.
 
-**Perdants potentiels.** Les propriétaires bénéficiant de la rareté foncière, certains bénéficiaires des aides au logement, les entreprises dépendant d’aides d’exploitation, les consommateurs exposés aux accises et les employeurs soumis aux contributions de santé et de reconversion.
+**Perdants potentiels.** Les propriétaires bénéficiant de la rareté foncière, certains bénéficiaires des aides au logement, les entreprises dépendant d’aides d’exploitation, les consommateurs exposés aux accises et les employeurs soumis aux contributions de santé et de reconversion. La hausse du taux normal de TVA touche d’abord les ménages qui consomment leur revenu. La décote d’indexation des pensions est la plus élevée des quatre programmes.
 
 ### 2.2. Les dix-huit décisions sectorielles
 
 | Thème | Choix | Décision et conditions de mise en œuvre |
 |---|---|---|
-| 01 | Accises carbone et dividende climatique | D003. Tester le versement et les recours avant perception. Pour 2028, prendre 50 €/t à titre transitoire puis mesurer les enchères disponibles. Distinguer dossiers et virements. Recalculer le dividende, le coût de l’avance et la baisse électrique sur les encaissements vérifiés. À 6 milliards de litres en 2028, reporter l’ensemble du premier palier si le crédit manquant de 8,29 M€ n’est pas voté. |
+| 01 | Accises carbone et dividende climatique | D003. Tester versements et recours avant perception. Pour 2028, prendre 50 €/t à titre transitoire puis mesurer les enchères disponibles. Distinguer dossiers et virements. Rendre intégralement le complément carbone. Réserver sur le fret net les pertes de droits, la gestion, le pilote et le portage avant toute baisse électrique. Si la marge est négative, voter le relais national avant le palier ou le différer. Voir la liquidation annuelle au § 2.5. |
 | 02 | Compétitivité horizontale et capital productif | D009, D010. Lier chaque diminution de C3S à la couverture du solde et à la compensation de la CNAV. Soumettre le crédit robotisation au règlement d’exemption en vigueur ou à une décision préalable. Vérifier l’unicité des groupes pour le CIR. |
 | 03 | Spécialisation alliée et mutualisation réciproque | D019, D020. Maintenir chaque capacité de soutien jusqu’au test de disponibilité alliée en situation dégradée. Isoler la coexistence des deux services de l’annuité de 0,720. Soumettre la majoration de 0,8 % de l’impôt positif à microsimulation. |
 | 04 | Faire payer l’usage routier aux lieux et heures de saturation | D024. Financer les bus express, les compensations et la collecte réversible avant facturation. Adopter les bases fiscales nationales et locales, puis réaliser une facturation à blanc. Recalculer les volumes avec 01-energie-climat et réserver les produits urbains affectés à la mobilité. Suspendre le prélèvement là où aucune alternative crédible n'est disponible. |
 | 05 | Choc d'offre libéral-géorgiste | D027, D028. Garantir par la loi les droits à bâtir dans les secteurs équipés, financer les écoles et limiter les recours abusifs sans supprimer les recours de fond. Valoriser le terrain à blanc, sans recette de substitution. Mesurer l’exposition nette au retrait d’APL avant extinction du filet. |
-| 06 | Assurance nationale de reconversion | D034. Autoriser les reconversions après rapprochement des assiettes de santé, des rémunérations et de l’incidence sur l’impôt des sociétés. Séparer les droits individuels du financement par l’employeur. |
+| 06 | Assurance nationale de reconversion | D034. Le programme 103 porte des crédits nationaux supplémentaires de reconversion avant tout engagement. Les ouvrir sur les barèmes généraux. Aucun produit de cotisation employeur ne permet d’augmenter ce plafond. Après contrôle DSN, IS et droits concurrents, limiter les admissions aux crédits disponibles divisés par le coût complet vérifié. Réserver les droits ouverts et appliquer le repli du § 2.5. |
 | 07 | Un choix régulé et des contrats locaux | D042. Vérifier les places par bassin et les trajets avec et sans établissements privés. Mesurer l’indice de ségrégation sur le bassin de résidence. Suspendre l’extension si l’écart atteint +0,02 deux rentrées de suite ou si les données manquent. Garantir le recours humain. |
 | 08 | Panier essentiel à payeur public unique | D044, D045. Simuler la contribution de 0,385 % avec celle de reconversion, déduire une seule fois les pertes d’IS et de taxe de solidarité additionnelle. Subordonner le calendrier par cinquièmes au vote des dates d’ouverture et à une simulation des renouvellements des contrats. Préserver les relais psychiatriques. Contrôler les 15 millions d’heures de répit avec les employeurs, avant extension des droits. |
 | 09 | Traiter les affaires anciennes en préservant le recours de proximité | Réserver des capacités de conseil et de recours pour D097 avant d'appliquer le contingent professionnel. Distinguer les audiences administratives, les affaires anciennes et le contentieux pénal. Conserver les guichets physiques et les permanences nécessaires aux personnes rencontrant des difficultés numériques. |
 | 10 | Présence nationale ciblée | Programmer des vacations nettes des relèves, concentrées sur les atteintes documentées. Maintenir les personnels judiciaires nécessaires à la lutte contre le trafic après la réforme sanitaire de 11-drogues-addictions. Mesurer séparément la disponibilité des patrouilles et les résultats des enquêtes. |
 | 11 | Dépénalisation sanitaire intégrale | D060, D061, D062. Avant toute bascule pénale nationale, vérifier les places livrées, les créneaux soignants et les commissions par bassin. Conserver un contrôle judiciaire des méthodes d’enquête. Voter la fiscalité au volume fini, financer le démarrage et réviser les plafonds si le tabac rapporte moins. |
-| 12 | Déplacer une part de la CFE vers la consommation d'hébergement | D066. Tester l'éligibilité, le versement, les recours assistés et les corrections sur dossiers autorisés avant hausse de TVA. Programmer les systèmes avec 14-numerique-ia après sécurisation du dividende climatique. Préparer les tests en 2027 et n'autoriser la hausse qu'en 2028 après versement effectif des compensations et correction des échecs. [Estimation ordre de grandeur] Convention annuelle de 2028 à 2032 après validation de D066, TVA additionnelle de 1,050 Md€, compensation et infrastructure de 0,650, dégrèvement liquidé en fin d'exercice de max(0, TVA encaissable − 0,650), soit 0,400 au centre. Financer l'avance de paiement et documenter les décalages de liquidation. En cas d'échec, reporter hausse et dégrèvement, isoler les frais préparatoires réellement engagés et recalculer les paiements de chaque exercice. |
+| 12 | Déplacer une part de la CFE vers la consommation d'hébergement | D066. Programmer le système avec 14-numerique-ia après sécurisation du dividende climatique. Tester l’éligibilité, les paiements et les recours en 2027, à moyens constants. Imputer les frais logiciels de préparation en 2028. Autoriser la TVA cette année-là uniquement après les compensations et la correction des rejets. Aucun dégrèvement en 2028. Dès 2029, borner la baisse annuelle de CFE au moindre de la cotisation exigible, de 0,400 Md€ et du surplus positif de TVA nette sur les dépenses du dispositif. Si D066 échoue, reporter hausse et dégrèvement. Isoler les engagements déjà pris. Voir § 2.5. |
 | 13 | Acheter des services écologiques sous plafond de bassin | D072, D073, D074. Conditionner chaque cohorte agricole à un service additionnel mesuré et au régime d’aide. Engager dès 2028 si les inventaires sont disponibles, réserver les paiements jusqu’en 2036 et ne liquider le supplément hydrique qu’après mesure des volumes. |
 | 14 | État acheteur de services accessibles | D080 et D081. Attribuer à chaque démarche un responsable usager et un responsable de correction à la source. Voter la contribution après microsimulation de son cumul avec la défense. Réserver des équipes distinctes pour le dividende, les compensations de TVA, les affectations scolaires et la liquidation sanitaire. Maintenir le dépôt alternatif pendant les migrations. |
 | 15 | Financer la création et le travail jusqu'à la diffusion | D085 et D086. Reconstituer les ventes finales taxables et les composantes des bouquets vidéo. Isoler le prélèvement additionnel du tendanciel. Vérifier la territorialité des contributions, les autorisations d'aide et les droits de circulation avant engagement. Conditionner les paiements à la rémunération des créateurs et aux débouchés de diffusion. |
@@ -298,67 +343,164 @@ Le maintien de la prohibition du trafic implique également de conserver les cap
 
 La ventilation centrale après reclassements est de 4,13905 / 1,231 / 3,966 pour le fonctionnement, l’investissement et les transferts. Les reclassements comptables maintiennent les trois soldes. La borne défavorable augmente le besoin de 6,86153 Md€ par rapport au centre. Un même manque de recettes ne peut être repris dans deux tests.
 
-[Estimation ordre de grandeur] Au cinquième exercice sectoriel, G = 9,33605 − 3,858786 = 5,477264 Md€ 2026 par an après consolidation. G représente les politiques nouvelles avant leur financement commun. Le besoin à couvrir par ressources courantes dans le test prudent est de 7,140664 Md€ après une provision de prudence de 1,6634 pour pertes de recettes et surcoûts possibles, pour un emprunt sectoriel de 0. Les gages illustratifs des dossiers sont remplacés par le financement du programme, sans addition aux recettes sectorielles.
+Le désarmement de la C3S transfère la charge des entreprises en cascade vers les consommateurs et les retraités. Le dividende carbone ne compense pas la TVA générale.
 
-[Estimation ordre de grandeur] En l’absence de validation, écarter 1,411 sur le vin, 0,102 sur la bière et 0,120 sur les jeux tout en maintenant 0,054 de moindres droits sur le tabac et 0,030 d’amendes perdues. Le besoin sanitaire propre à cette variante devient alors 1,446 + 0,084 = 1,530, au lieu d’un excédent de 0,103. À cela s’ajoute une réserve de 0,0304 si l’indemnisation de reconversion passe de 2 100 à 4 000 € par stagiaire, soit un correctif total de 1,6634. Déduire les admissions suspendues avant de consommer cette réserve. Cette hypothèse ne s’ajoute pas au stress simultané des bornes sectorielles.
+[Estimation ordre de grandeur] Barèmes 2028 à 2032 en points. CSG additionnelle non déductible sur l’activité, 0,75 / 1,00 / 1,50 / 1,75 / 2,00. Hausse du taux normal de TVA, 1,00 / 2,00 / 3,00 / 4,00 / 4,50. Minoration annuelle de la revalorisation des pensions de base, 0,80 / 0,80 / 0,80 / 0,80 / 0,80. Les deux premiers profils sont des écarts au taux de départ. Le troisième s’applique à chaque revalorisation annuelle. Voir les hypothèses des comptes nationaux et les références N02 à N26 du registre.
 
-[Estimation ordre de grandeur] Test commun aux deux premiers programmes. Si la reprise de cotisations salariales sur les heures supplémentaires est écartée, comme pour le premier programme, il manque encore 2,40 × 50 % = 1,20. La couverture prudente passe de 7,140664 à 8,340664 Md€, soit 9,2674 Md€ de lignes brutes à 10 % de coûts de sortie. Appliquer ce plafond de risque tant que les heures admissibles ne sont pas établies. La tranche de C3S doit diminuer du reliquat non couvert. Si les cotisations ne sont pas validées, ce seuil de 9,2674 Md€ remplace celui de 7,934 Md€ d’aides brutes.
+[Estimation ordre de grandeur] Besoin de comparaison à cinq ans de 5,477264 Md€ 2026. Pour 2032, le besoin primaire du calendrier civil vaut 9,754 après contrôle des assiettes. Le rendement national direct de 60,561 laisse 50,807 contre un objectif historique H de 133,32. L’effet sur les prélèvements existants est de −16,128. Par rapport au témoin, l’amélioration finale du solde après intérêts vaut 39,553.
 
-[Estimation ordre de grandeur] Test distinct des flux liés du dividende climatique. La convention croisée impute à cette variante un solde extrême de ±(2,503 − 1,672) = ±0,831, alors que le droit et le complément carbone évoluent ensemble. Avec recalibrage des tarifs et solde sectoriel nul, les autres lignes inchangées donnent un solde allant de −11,507794 à +1,329742 Md€. Si l’allègement électrique reste fixé à 1,0914 €/MWh, substituer les bornes −0,138592 et +0,137892 de la variante. Le solde va de −11,646386 à +1,467634 Md€. Ces deux tests remplacent la seule composante énergie de la fourchette normalisée et conservent le même centre.
+[Estimation ordre de grandeur] Le seuil de 7,140664 était trop faible sans les heures majorées. Le test homogène exigeait 8,340664 de couverture, soit 9,2674 d’aides brutes à 10 % de coût de sortie. Aucune ligne annulable n’a été prouvée. Le gage vaut zéro, les 1,20 d’heures aussi. Sur les 0,97 de CIR, seule la décote de groupe de 0,470 est retenue au centre, une fois en moindre dépense. La contribution sur le vin part de ventes documentées et la ligne de bière reste nulle. Maintenir le coût des soins et les moins-values. Le supplément carbone effectivement perçu est intégralement rendu aux ménages. Le supplément de TVA sur l’hébergement utilise uniquement l’assiette auparavant au taux réduit.
 
-[Estimation ordre de grandeur] Annuler des aides budgétaires aux entreprises après échéance des contrats. Avec 10 % de coûts de sortie, il faudrait 7,1407 / 0,90 = 7,934 Md€ de lignes brutes admissibles. Le recensement de 39,4 Md€ de subventions en 2023 [S28] inclut l’apprentissage, la production photovoltaïque et le rail. Il ne chiffre pas la fraction disponible. Déduire engagements, obligations européennes, avances récupérables, pertes de cofinancement et remplacements. Rapprocher par SIREN, dispositif, bénéficiaire final et exercice. Annulation certifiée à ce stade pour cette couverture supplémentaire, zéro.
-
-Aucune tranche de C3S ne s’ouvre avant compensation de la CNAV et vote d’économies distinctes des économies sectorielles. Pour l’année t, le montant de C3S supprimé ne peut excéder le moindre du calendrier de 1,35 / 2,70 / 4,05 / 5,40 / 5,40 et du reliquat certifié après les services déjà engagés. Si le reliquat est nul, maintenir le prélèvement et reporter les nouvelles extensions non couvertes. Le crédit robotisation, distinct de la C3S, mobilise une autorisation temporaire. Aucun retour de croissance n’est gagé.
-
-[Estimation ordre de grandeur] L’effort annuel H de 2028 à 2032 s’établit à 46,36 / 88,82 / 105,83 / 119,60 / 133,32 Md€ 2026 après financement des nouvelles mesures. Les trois quarts de H sont recherchés sur les dépenses courantes hors minima, les conventions nationales et les recrutements non prioritaires. Le dernier quart porte sur les avantages fiscaux sans additionnalité établie. Exclure les annulations déjà affectées à la C3S, le crédit robotisation et les économies d’APL et de rénovation. La réduction d’un service non remplacé doit être exposée au vote. À cinq ans, les deux enveloppes visées sont de 99,99 et 33,33 Md€ avant arrondi des lignes. La dette conditionnelle de 117,39 % du PIB atteindrait 133,04 % en l’absence de H, à financement sectoriel identique. Aucune économie nationale additionnelle n’est acquise par le seul choix d’une clé de partage.
+Le vote réaffecte d’abord la ressource supplémentaire à la compensation de la CNAV. À chaque exercice, après droits ouverts, autres mesures et réserve votée, la réduction cumulée de C3S est le minimum entre 1,35 / 2,70 / 4,05 / 5,40 / 5,40 et la marge vérifiée hors perte de C3S, bornée à zéro. Toute tranche non couverte est différée. Une tranche acquise reste une perte tant que le droit n’a pas changé. Retirer les autorisations nouvelles de robotisation avant les soins déjà engagés.
 
 ### 2.5. Du solde public aux décaissements
 
-[Estimation ordre de grandeur] Au centre de comparaison, le besoin avant couverture est G + opérations hors solde = 5,477264 + 0 = 5,477264 Md€. Une fois les mesures intégralement financées, il resterait à mobiliser 0 Md€ pour les actifs financiers, les décalages et l’emprunt sectoriel autorisé. Les refinancements du principal de l’État sont suivis séparément.
+[Estimation ordre de grandeur] L’encours de l’avance représente un quart des droits carbone calculés. Seule la variation des encours en euros courants affecte la dette. Les versements suivent la recette. En 2032, même avec des volumes stables, la hausse du niveau des prix nécessite encore 0,01113 Md€ courants. Le coût de portage de 0,01515 à régime de référence est retiré du fonctionnement avant calcul des intérêts nationaux. Le crédit robotisation est un coût de 1,70 jusqu’en 2031 et zéro ensuite. La compensation CNAV est un transfert entre administrations.
 
-[Estimation ordre de grandeur] L’avance sur le dividende est suivie en stock. Le besoin hors solde retient sa variation annuelle, récupérations déduites. Les intérêts sectoriels figurent déjà dans G. Les compensations à la CNAV disparaissent en consolidation. Les cinq tranches du compte de C3S comportent quatre diminutions successives et le maintien de la suppression la dernière année. Les droits de reconversion et les réductions fiscales sont enregistrés selon leur date d’acquisition, les encaissements ou remboursements tardifs faisant l’objet d’un suivi séparé. Les déficits de démarrage de la dépénalisation sanitaire du thème 11 totalisent 1,294 Md€ sur ses quatre premiers exercices. Ses avances de paiement, qui culminent à 0,4509 en cours d’exercice, ne constituent pas une seconde charge.
+[Estimation ordre de grandeur] Financement net de dette en 2032 de 210,00 Md€ courants, soit un déficit de 209,99 et un ajustement stock-flux de 0,01. La dette atteint 131,67 % du PIB au centre et 134,01 % sous +100 points de base. L’écart à l’ancienne cible de déficit, recalculé avec l’activité et les taux retenus, représente encore 122,32 Md€ 2026. Les émissions couvrent ce besoin en simulation. Un échec du placement impose l’arrêt des engagements discrétionnaires, puis une loi financière rectificative.
 
-[Estimation ordre de grandeur] Déficits de référence hors part sectorielle empruntée, 3,80 / 2,70 / 2,40 / 2,20 / 2,00 % du PIB. Dette brute conditionnelle en fin d’année, 122,23 / 121,35 / 120,20 / 118,88 / 117,39 %. L’hypothèse commune de refinancement de 310 Md€ courants par an à +100 points de base pendant cinq ans coûte 1,49 / 4,38 / 7,15 / 9,82 / 12,38 Md€ constants supplémentaires. Ce stress national est distinct des engagements sectoriels et ne s’ajoute pas à un choc de taux déjà appliqué à ces mêmes titres.
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
 
-#### Reconversion et indemnisation
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 1,593 | 0,465 | 3,460 | 0,385 | 5,133 | 8,109 | 7,017 | 1,536 | −1,261 | 10,518 |
+| 2029 | 2,221 | 0,629 | 4,558 | 0,186 | 7,221 | 10,805 | 14,035 | 3,072 | −4,762 | 16,818 |
+| 2030 | 3,090 | 0,954 | 5,536 | 0,105 | 9,475 | 16,189 | 21,052 | 4,608 | −8,453 | 25,801 |
+| 2031 | 3,730 | 1,196 | 6,446 | 0,003 | 11,369 | 18,876 | 28,069 | 6,059 | −12,306 | 32,555 |
+| 2032 | 4,125 | 1,231 | 4,760 | 0,362 | 9,754 | 21,559 | 31,578 | 7,424 | −16,128 | 39,553 |
 
-[Estimation ordre de grandeur] Le complément de 2 100 € par stagiaire est une hypothèse. Si l’appariement des droits servis par France Travail et des mois de formation établit un besoin de 4 000 €, la charge augmente de 16 000 × 1 900 € = 0,0304 Md€. À effectif constant, le solde de la reconversion passe de +0,0206 à −0,0098. Tant que les versements par mois et par durée ne sont pas établis, réserver les droits déjà ouverts au coût prudent. Pour un parcours à 800 €, une formation à 6 000 € par personne formée et un relais moyen de 4 000 €, la dépense unitaire par entrée à structure constante est 800 + 50 % × 6 000 + 20 % × 4 000 = 4 600 €. Plafonner les nouvelles admissions au quotient entier du minimum des crédits et des recettes nettes, après déduction des engagements antérieurs, par ce coût révisé. Sans charge reportée, 0,350 Md€ autorise au plus 76 086 entrées contre 80 000 projetées. Si les recettes se limitent à 0,2553 Md€, le plafond tombe à 55 500. Décompter la fraction non consommée des économies de personnel avant toute réaffectation.
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3105,30 | 3233,92 | 1702,41 | 1862,81 | −54,04 | 106,36 | −160,40 | −4,96 | 3978,64 | 123,03 |
+| 2029 | 3128,50 | 3323,24 | 1761,22 | 1936,43 | −49,77 | 125,44 | −175,21 | −5,27 | 4153,98 | 125,00 |
+| 2030 | 3151,58 | 3414,71 | 1824,72 | 2009,89 | −42,79 | 142,38 | −185,17 | −5,42 | 4339,30 | 127,08 |
+| 2031 | 3174,60 | 3508,45 | 1887,07 | 2084,38 | −38,37 | 158,94 | −197,31 | −5,62 | 4536,76 | 129,31 |
+| 2032 | 3198,02 | 3605,02 | 1947,15 | 2157,14 | −33,83 | 176,16 | −209,99 | −5,82 | 4746,75 | 131,67 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,36 | 108,21 | 110,08 | 4,96 | 5,02 | 5,07 | 123,03 | 123,09 | 123,14 |
+| 2029 | 125,44 | 130,73 | 136,08 | 5,27 | 5,43 | 5,59 | 125,00 | 125,21 | 125,43 |
+| 2030 | 142,38 | 150,76 | 159,25 | 5,42 | 5,67 | 5,92 | 127,08 | 127,53 | 127,99 |
+| 2031 | 158,94 | 170,42 | 182,12 | 5,62 | 5,95 | 6,28 | 129,31 | 130,08 | 130,86 |
+| 2032 | 176,16 | 190,98 | 206,18 | 5,82 | 6,24 | 6,66 | 131,67 | 132,83 | 134,01 |
+
+#### Application des trois conditions financières
+
+**D003.** Le complément carbone net est entièrement rendu. La diminution du remboursement sur le gazole de fret finance en priorité les pertes d’accises antérieures, les frais courants de 0,072 et, en 2028, les 0,012 du pilote différé. Réserver en plus un an de portage sur le quart de la collecte carbone, à 5,8 %, soit le taux marginal soumis au choc de 100 points de base. La baisse de l’accise électrique vaut le minimum du plafond au palier concerné et du reliquat positif. La déterminer sur les TWh éligibles, régulariser après déclaration et contrôler les interactions avec la TVA.
+
+[Estimation ordre de grandeur] Le besoin primaire P2-01 est égal aux charges de gestion et de pilote, aux pertes d’accises et à la baisse électrique, diminuées du fret net. La charge réservée au portage borne le tarif. Elle n’est pas passée en dépense primaire. La variation de l’avance entre dans l’ajustement stock-flux et son coût réel dans les intérêts consolidés. Le besoin de vote préalable vaut au moins le manque après réservation. Il est prioritaire sur les baisses de C3S. En son absence, différer le palier entier avant perception. Après ouverture, les droits sont dus même en cas d’échec de recouvrement.
+
+[Estimation ordre de grandeur] Pour 2028, 8 × 0,045 × 25 % × 98,1 % procurent 88,290 M€. Avec six milliards de litres, il reste 66,218 M€. Le test ne modifie que le fret et maintient les autres pertes par prudence. Les charges de 84,000 M€, les 55,377 M€ de pertes antérieures et les 7,301 M€ réservés au portage conduisent à un manque de 58,388 ou 80,461 M€. Le budget général couvre le manque sur le prélèvement national net des autres affectations. Le chiffrage des dossiers, à trois points d’intérêt et avant érosion, ne fixe aucun tarif.
+
+**D034.** Créer une ligne de crédits supplémentaires au programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail, emploi et administration des ministères sociaux » [S25, état B, p. 315 et objectifs p. 386]. Cette imputation est proposée. Aucun crédit existant n’est redéployé. Chaque année, la première part du barème général voté est affectée aux droits acquis puis à ces crédits, y compris si aucun employeur ne paie la contribution envisagée. Le ministère vérifie les crédits disponibles et les coûts avec France Travail. L’Urssaf et la DGFiP doivent reconstituer la tranche brute de deux à quatre SMIC, les exonérations et l’IS. Sous 96,46 Md€ d’assiette ou faute de preuve, renoncer à la contribution. Le Parlement doit alors autoriser expressément le financement sur ressources générales avant de poursuivre les admissions. Faute de crédit, les seuls droits ouverts sont servis.
+
+[Estimation ordre de grandeur] L’hypothèse conditionnelle de 80 000 entrées en 2032 exige 800 € de suivi, plus 50 % × 300 heures × 20 € et 20 % × 2 100 € de complément, soit 4 220 € par entrée. Le crédit est de 0,3376 Md€. La perte d’IS réservée de 0,0512 est une précaution séparée, sans recette patronale en face, qui porte la couverture nationale à 0,3888. Si la contribution est abandonnée, libérer cette réserve uniquement à la clôture après contrôle fiscal. Ne la retrancher ni des places ni une seconde fois de la marge. Une perception effective remplace une part du financement national. Elle n’augmente pas la capacité d’admission.
+
+[Estimation ordre de grandeur] Sans justification du complément de 2 100 €, retenir au moins 4 000 €, puis le montant constaté s’il est supérieur. À 4 600 € par entrée, 80 000 admissions exigeraient 0,368, soit 0,0304 de plus. **Aucune provision pour ce supplément**. Le modèle garde le crédit et réduit les ouvertures si nécessaire. Pour chaque exercice, les entrées maximales sont la partie entière de max(0, min(crédit de parcours voté, 0,350) − droits antérieurs restant à servir) × 10⁹ / coût complet en euros. L’amorçage de 0,020 est isolé. Le plafond de 0,350 ne crée pas de droits supplémentaires. Les colonnes de capacité supposent une structure des publics inchangée et aucun report de droits. Un écart de durée impose un nouveau contrôle de capacité, de ventilation et de coût unitaire.
+
+**D066.** Le barème concerne uniquement le changement de catégorie de l’hébergement, hors hausse nationale de TVA déjà simulée. La compensation doit être versée avant la hausse et le recours assisté doit fonctionner. Avancer les paiements sur les crédits votés du programme et rapprocher les encaissements constatés en fin d’exercice. L’avance sur crédits ne produit ni seconde dépense ni créance. Sans D066, le versement déjà effectué reste dû et l’ouverture fiscale est reportée.
+
+[Estimation ordre de grandeur] L’annuité du dossier comparait 1,050 de TVA, 0,650 de dépenses et 0,400 de CFE. La réestimation donne 0,772737 de TVA nette au centre. Les dépenses de 2028 sont de 0,700, dont 0,050 de préparation logicielle supplémentaire. Aucun dégrèvement avant 2029, aucun report du reliquat. Les années suivantes, la liquidation sur les rôles est limitée à la cotisation due et au moindre de 0,400 et du surplus positif du produit constaté sur les dépenses de 0,650. Elle atteint 0,122737 au centre si les cotisations dues suffisent. En borne basse, le budget national couvre les droits ouverts et la CFE reste intégralement exigible. Sans complément voté, suspendre toute nouvelle extension. Les transferts de compensation aux collectivités s’annulent.
+
+#### D003 · Recettes disponibles pour la baisse électrique
+
+**[Estimation ordre de grandeur]** Md€ 2026. La dernière colonne teste six milliards de litres, les autres huit. Un besoin primaire négatif est une ressource réservée au portage.
+
+| Année | Fret net | Gestion et pilote | Pertes antérieures | Encours | Portage réservé | Baisse liquidable | Besoin primaire | Manque avec portage | Manque à 6 Md L |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 0,088290 | 0,084000 | 0,055377 | 0,125883 | 0,007301 | 0,000000 | 0,051087 | 0,058388 | 0,080461 |
+| 2029 | 0,176580 | 0,072000 | 0,110754 | 0,251766 | 0,014602 | 0,000000 | 0,006174 | 0,020776 | 0,064921 |
+| 2030 | 0,264870 | 0,072000 | 0,166131 | 0,377649 | 0,021904 | 0,004835 | −0,021904 | 0,000000 | 0,061382 |
+| 2031 | 0,353160 | 0,072000 | 0,221508 | 0,503532 | 0,029205 | 0,030447 | −0,029205 | 0,000000 | 0,057843 |
+| 2032 | 0,353160 | 0,072000 | 0,221508 | 0,503532 | 0,029205 | 0,030447 | −0,029205 | 0,000000 | 0,057843 |
+
+Le stock de clôture est le quart des droits. La variation de volume est en Md€ 2026. La dernière colonne donne le montant additionnel à emprunter aux prix de l’année. L’avance n’est ni une prestation supplémentaire ni une charge d’intérêts.
+
+| Année | Encours, Md€ 2026 | Variation de volume | Indice des prix | Encours, Md€ courants | Flux, Md€ courants |
+|---|---:|---:|---:|---:|---:|
+| 2028 | 0,125883 | 0,125883 | 1,041420 | 0,131097 | 0,131097 |
+| 2029 | 0,251766 | 0,125883 | 1,062248 | 0,267438 | 0,136341 |
+| 2030 | 0,377649 | 0,125883 | 1,083493 | 0,409180 | 0,141742 |
+| 2031 | 0,503532 | 0,125883 | 1,105163 | 0,556485 | 0,147305 |
+| 2032 | 0,503532 | 0,000000 | 1,127267 | 0,567615 | 0,011130 |
+
+#### D034 · Moyens nationaux et capacité de reconversion
+
+**[Estimation ordre de grandeur]** Md€ 2026. Les trois derniers plafonds sont en entrées, sans arriéré. Le contrôle déduit les engagements antérieurs avant de calculer les places.
+
+| Année | Amorçage | Crédits de parcours | Perte d’IS réservée | Besoin du budget général | 4 220 € | 4 600 € | 6 720 € |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 0,02000 | 0,06752 | 0,01024 | 0,09776 | 16 000 | 14 678 | 10 047 |
+| 2029 | 0,00000 | 0,13504 | 0,02048 | 0,15552 | 32 000 | 29 356 | 20 095 |
+| 2030 | 0,00000 | 0,20256 | 0,03072 | 0,23328 | 48 000 | 44 034 | 30 142 |
+| 2031 | 0,00000 | 0,27008 | 0,04096 | 0,31104 | 64 000 | 58 713 | 40 190 |
+| 2032 | 0,00000 | 0,33760 | 0,05120 | 0,38880 | 80 000 | 73 391 | 50 238 |
+
+#### D066 · Droit à dégrèvement de CFE
+
+**[Estimation ordre de grandeur]** Md€ 2026. Pour chaque base de TVA, le dégrèvement liquidable est indiqué en positif. Le solde retranche cet allègement et les dépenses de compensation et de mise en œuvre.
+
+| Année | Dépenses | TVA basse | CFE | Solde | TVA centrale | CFE | Solde | TVA haute | CFE | Solde |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 0,700 | 0,563934 | 0,000000 | −0,136066 | 0,772737 | 0,000000 | 0,072737 | 0,818773 | 0,000000 | 0,118773 |
+| 2029 | 0,650 | 0,563934 | 0,000000 | −0,086066 | 0,772737 | 0,122737 | 0,000000 | 0,818773 | 0,168773 | 0,000000 |
+| 2030 | 0,650 | 0,563934 | 0,000000 | −0,086066 | 0,772737 | 0,122737 | 0,000000 | 0,818773 | 0,168773 | 0,000000 |
+| 2031 | 0,650 | 0,563934 | 0,000000 | −0,086066 | 0,772737 | 0,122737 | 0,000000 | 0,818773 | 0,168773 | 0,000000 |
+| 2032 | 0,650 | 0,563934 | 0,000000 | −0,086066 | 0,772737 | 0,122737 | 0,000000 | 0,818773 | 0,168773 | 0,000000 |
 
 #### Couverture des tranches de C3S, du crédit robotisation et des contrats agricoles
 
-[Estimation ordre de grandeur] Chaque exercice suppose 0,10 de fonctionnement et 0,60 de réduction PEA. Les économies de CIR de groupe et de tranche haute sont respectivement de 0,57 et 0,40. Les cotisations sur heures majorées apportent 1,20. La CNAV est compensée à hauteur de la perte de C3S, avec élimination du flux interne. Le solde au plafond est 0,57 + 0,40 + 1,20 − 0,70 − C3S − crédit utilisé.
+**[Estimation ordre de grandeur]** Md€ 2026 par exercice, avant retour sur prélèvements. Chaque ouverture doit être couverte par un rendement vérifié. Le besoin total comprend les postes détaillés. Il inclut aussi le PEA et les autres secteurs.
 
-| Année | C3S perdue | Compensation CNAV interne | Crédit robotisation au plafond | Solde industriel au plafond | Solde avec crédit de 0,383 | Contrats agricoles actifs | Service agricole |
+| Année | C3S perdue | Gestion | Crédit robots | CIR économisé | Coût de ces postes | Besoin total P2 | Rendement national net |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 1,35 | 1,35 | 1,70 | −1,58 | −0,263 | 6 000 | 0,090 |
-| 2029 | 2,70 | 2,70 | 1,70 | −2,93 | −1,613 | 12 000 | 0,180 |
-| 2030 | 4,05 | 4,05 | 1,70 | −4,28 | −2,963 | 18 000 | 0,270 |
-| 2031 | 5,40 | 5,40 | 1,70 | −5,63 | −4,313 | 24 000 | 0,360 |
-| 2032 | 5,40 | 5,40 | 0 | −3,93 | −3,930 | 30 000 | 0,450 |
+| 2028 | 1,35 | 0,10 | 1,70 | 0,47 | 2,68 | 5,13 | 16,66 |
+| 2029 | 2,70 | 0,10 | 1,70 | 0,47 | 4,03 | 7,22 | 27,91 |
+| 2030 | 4,05 | 0,10 | 1,70 | 0,47 | 5,38 | 9,48 | 41,85 |
+| 2031 | 5,40 | 0,10 | 1,70 | 0,47 | 6,73 | 11,37 | 53,00 |
+| 2032 | 5,40 | 0,10 | 0,00 | 0,47 | 5,03 | 9,75 | 60,56 |
 
-La réservation pour robotisation de 4,5 × 20 % + 8 × 10 % = 1,70 est un plafond. Le test de faible consommation de 0,383 du thème 02 réduit le besoin cumulé de 4 × 1,317 = 5,268, de 18,350 à 13,082. Aucune des deux trajectoires ne fournit une prévision de demandes agréées. Pour chaque groupe, vérifier taille, première acquisition nette du renouvellement et absence de cumul. Une autorisation non consommée cesse d’être disponible à son extinction.
+L’enveloppe de robotisation s’élève à 4,5 × 20 % + 8 × 10 % = 1,70 au maximum par exercice d’ouverture. La simulation réserve ce plafond en totalité jusqu’en 2031. Vérifier les droits non liquidés à la clôture. Un report de paiement déjà comptabilisé n’est pas une économie. L’économie de CIR dépend du plafonnement par groupe et le produit lié aux heures majorées est nul.
 
 À 6 000 nouveaux contrats de cinq ans par an et 15 000 € par contrat actif, le coût des services agricoles atteint 1,350 avant fin 2032 puis 0,360 / 0,270 / 0,180 / 0,090 en 2033–2036 sans renouvellement. Toute première campagne retardée d’un an ramène à quatre le nombre de cohortes de 2032. Le service serait de 0,360 et le complément de 0,090 serait reporté. Le calendrier du prélèvement hydrique suit les mesures exploitables et la légalité des contrats.
 
 #### Passage de la cinquième année au calendrier civil
 
-Le filet logement de 0,300 et la dernière tranche viticole de 0,200 appartiennent à l’annuité de comparaison du thème 05 et du thème 11 en 2031. Leur extinction stricte en 2032 réduit G de 0,500 à autres hypothèses constantes. Le besoin du seul logement passe de 0,140 à un excédent de 0,160, au prix d’une perte de protection pour les ménages exposés. Après le fonds, le solde de la politique des addictions passerait de +0,103 à +0,303 si les autres lignes restent inchangées.
-
-Le produit additionnel du vin est de 14,2416 millions d’hectolitres × 100 € + 1,2384 million × 50 € − 18 millions × 4,19 € = 1 410,66 M€. Les droits sur la bière et les jeux ajoutent 0,102 et 0,120 Md€, nets de la référence. Déduire 0,054 de moindres droits sur le tabac et 0,030 d’amendes. Les commissions doivent justifier 774 500 heures pour 309 800 signalements, soit au moins 646 temps pleins de production et 20 de coordination. Les effectifs bas de 600 exigent un flux moindre ou un renfort. À défaut de logements accompagnés ou de délais de soins tenus dans un bassin, la date pénale commune est reportée.
+Le filet locatif de 0,300 et la dernière aide viticole de 0,200 prennent fin en 2031, ce qui retire ensemble 0,500 en 2032. Le registre P2-11 conserve séparément la réaction des volumes et la baisse d’autres droits. Le rendement des accises n’est pas reconduit à volume inchangé.
 
 ### 2.6. Ordre des décisions et des livraisons
 
-| Exercice et décisions | Dette conditionnelle en fin d’année |
+L’année 2027 sert à préparer le vote et à contrôler les autorisations. L’an 1 désigne 2028. Chaque condition critique doit être instruite avant le premier engagement du lot correspondant.
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D003 | Payer le dividende avant la hausse | La première facture climatique suppose une avance recouvrable et une base d’allocataires vérifiée. | Différer le relèvement et la distribution qui lui est associée. Suspendre la réduction électrique non couverte et conserver le recours des ménages. |
+| D009 | Couvrir chaque tranche de C3S | Une perte de recettes sans compensation mettrait immédiatement en cause la branche vieillesse. | Décaler la tranche de suppression si le financement de la CNAV ou la couverture du solde total fait défaut. Conserver les engagements antérieurs. |
+| D010 | Sécuriser le régime des aides | La réforme fiscale et les aides sélectives doivent être dissociées avant le premier versement. | Suspendre les nouvelles créances de crédit robotisation et retrancher les investissements induits correspondants. |
+| D024 | Autoriser la tarification routière | Les équipements et les solutions de mobilité précèdent les premiers encaissements. | Différer la perception et le déploiement non financé. Exclure des ressources générales les recettes locales affectées. |
+| D034 | Contrôler l’assiette salariale | Les déclarations sociales décident du montant mobilisable en présence d’exonérations. | Limiter les nouvelles admissions aux moyens disponibles, sans retrancher une seconde fois la perte d’IS déjà inscrite. |
+| D044 | Chiffrer les droits à répit | Une contribution incertaine ne suffit pas pour garantir des droits opposables. | Maintenir les prises en charge existantes. Reporter le transfert et retrancher toutes les recettes qui supposent son entrée en vigueur. |
+| D062 | Voter les droits de santé | La prise en charge et le fonds sanitaire engagent des crédits dès la première cohorte. | Préserver les soins engagés, retrancher les produits indisponibles et différer l’extension jusqu’à l’ouverture des crédits de remplacement. |
+| D066 | Sécuriser le versement et les recours | La réforme de TVA et l’identification des bénéficiaires reposent sur le même calendrier. | Reporter la hausse de TVA et le dégrèvement de CFE dépendant de son produit. |
+
+| Année et décisions | Dette / PIB au centre |
 |---|---:|
-| 2028. Faire voter la coalition financière et vérifier les compensations avant hausse de prélèvement. Tester l’avance climatique, les recours et la compensation de CFE. Limiter la perte de C3S à 1,35 et engager la première cohorte agricole seulement sur services vérifiables. Financer les alternatives à la route avant facturation. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 3,80 % du PIB. Effort H de 46,36 Md€ 2026 à documenter. | 122,23 % du PIB |
-| 2029. Vérifier le retour sous 3 % et le plafond européen. Soumettre la deuxième tranche de C3S à une perte cumulée maximale de 2,70 et à la compensation CNAV. Déployer la reconversion et le suivi des contrats agricoles. Tester les recours contre les affectations scolaires. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,70 % du PIB. Effort H de 88,82 Md€ 2026 à documenter. | 121,35 % du PIB |
-| 2030. Examiner la troisième tranche de C3S, plafond cumulé 4,05. Déployer le panier de soins autorisé. Décider du volet pénal sur preuve des logements réservés, des commissions financées et des délais locaux. En cas d’échec, maintenir l’accompagnement sans bascule anticipée. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,40 % du PIB. Effort H de 105,83 Md€ 2026 à documenter. | 120,20 % du PIB |
-| 2031. Autoriser au plus 5,40 de suppression cumulée de C3S. Solder les dernières demandes de crédit robotisation selon les droits ouverts. Tester le cadastre et les droits à bâtir. Évaluer l’extinction du filet locatif et du fonds viticole avant leur échéance propre. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,20 % du PIB. Effort H de 119,60 Md€ 2026 à documenter. | 118,88 % du PIB |
-| 2032. Maintenir les seules tranches de C3S intégralement compensées. Ne plus ouvrir de crédit robotisation. Contrôler le coût des garanties sociales et les effets des prix. Publier les prestations dues aux cohortes agricoles jusqu’en 2036. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,00 % du PIB. Effort H de 133,32 Md€ 2026 à documenter. | 117,39 % du PIB |
+| 2028. Faire voter la coalition financière et vérifier les compensations avant hausse de prélèvement. Tester l’avance climatique, les recours et la compensation de CFE. Limiter la perte de C3S à 1,35 et engager la première cohorte agricole seulement sur services vérifiables. Financer les alternatives à la route avant facturation. [Estimation ordre de grandeur] Déficit de 4,96 % du PIB. Besoin sectoriel primaire de 5,133 Md€ 2026. | 123,03 % |
+| 2029. Réexaminer le déficit excessif et le calendrier négocié. Soumettre la deuxième tranche de C3S à une perte cumulée maximale de 2,70 et à la compensation CNAV. Déployer la reconversion et le suivi des contrats agricoles. Tester les recours contre les affectations scolaires. [Estimation ordre de grandeur] Déficit de 5,27 % du PIB. Besoin sectoriel primaire de 7,221 Md€ 2026. | 125,00 % |
+| 2030. Examiner la troisième tranche de C3S, plafond cumulé 4,05. Déployer le panier de soins autorisé. Décider du volet pénal sur preuve des logements réservés, des commissions financées et des délais locaux. En cas d’échec, maintenir l’accompagnement sans bascule anticipée. [Estimation ordre de grandeur] Déficit de 5,42 % du PIB. Besoin sectoriel primaire de 9,475 Md€ 2026. | 127,08 % |
+| 2031. Autoriser au plus 5,40 de suppression cumulée de C3S. Solder les dernières demandes de crédit robotisation selon les droits ouverts. Tester le cadastre et les droits à bâtir. Évaluer l’extinction du filet locatif et du fonds viticole avant leur échéance propre. [Estimation ordre de grandeur] Déficit de 5,62 % du PIB. Besoin sectoriel primaire de 11,369 Md€ 2026. | 129,31 % |
+| 2032. Maintenir les seules tranches de C3S intégralement compensées. Ne plus ouvrir de crédit robotisation. Contrôler le coût des garanties sociales et les effets des prix. Publier les prestations dues aux cohortes agricoles jusqu’en 2036. [Estimation ordre de grandeur] Déficit de 5,82 % du PIB. Besoin sectoriel primaire de 9,754 Md€ 2026. | 131,67 % |
 
 ### 2.7. Risque principal et décision de repli
 
-[Estimation ordre de grandeur] Les pertes pour les bénéficiaires d’aides supprimées précèdent les gains de concurrence. Une réalisation de moitié de l’économie MaPrimeRénov’ retire 0,25 de couverture. Si la baisse des ventes taxées de tabac atteint 25 %, plafonner les engagements sanitaires à 1,090 Md€ sans gage de substitution. Une réduction des annulations ne peut être compensée en supprimant deux fois le même crédit. Protéger les droits ouverts et repousser la tranche de C3S non financée.
+[Estimation ordre de grandeur] Le programme fait payer les consommateurs avant d’observer le gain de concurrence. Une faible consommation des crédits de robotisation ne libère de marge qu’à clôture. L’économie MaPrimeRénov’ est déjà écartée. Si les ventes taxées baissent plus vite, protéger les droits ouverts et repousser la tranche de C3S non financée. La suppression des aides indéterminées ne procure aucun secours.
 
 ## 3. Le travail et les services à l’échelle du bassin de vie
 
@@ -376,7 +518,7 @@ La politique industrielle se concentre sur dix pôles disposant de débouchés, 
 
 **Gagnants potentiels.** Les salariés exposés à la saisonnalité, les jeunes en rupture d’apprentissage, les PME des pôles industriels, les habitants éloignés des services et les personnes ayant besoin d’une coordination entre soins, logement et transport.
 
-**Perdants potentiels.** Les administrations qui cèdent des compétences, les bénéficiaires d’aides d’apprentissage redéployées, les collectivités dont les dépenses facultatives sont réduites et les territoires dont les projets ne remplissent pas les conditions de viabilité.
+**Perdants potentiels.** Les administrations qui cèdent des compétences, les porteurs de projets écartés des conventions et les territoires dont les projets ne remplissent pas les conditions de viabilité. Les actifs du pays entier financent les bassins éligibles, y compris ceux qui résident hors des zones retenues. Les retraités supportent une moindre progression de leur pension de base.
 
 ### 3.2. Les dix-huit décisions sectorielles
 
@@ -393,10 +535,10 @@ La politique industrielle se concentre sur dix pôles disposant de débouchés, 
 | 09 | Assurer la continuité éducative et le relais après la détention | D051. Nommer le référent, l'enseignant et l'établissement d'accueil avant chaque mesure et chaque sortie. Fixer la première journée de reprise avec 07-education-recherche. Prévoir une activité transitoire encadrée quand la place définitive manque. Protéger les permanences indépendantes destinées aux victimes. |
 | 10 | Prévention par bassin de vie | D052. Signer les conventions de responsabilité, de péréquation et d'évaluation indépendante avant recrutement. Distinguer les compétences de l'État et les missions locales de médiation. Organiser l'orientation vers les services d'addictologie sans fichier nominatif commun. Mesurer les déplacements de nuisances entre communes. |
 | 11 | Voie associative, subsidiarité et fiscalité pigouvienne | D065. Exiger une base nationale et internationale opposable pour la culture et les remises. Écarter concessions locales et agréments tacites. Maintenir les soins si les clubs sont refusés. Aucun revenu des clubs ne finance le programme. |
-| 12 | Plafonner la dépense et soumettre les écarts au Parlement | Inscrire les contrats territoriaux dans un plafond triennal glissant avec vote parlementaire explicite des écarts. Réserver les marchés des pôles et les conventions d'apprentissage déjà comptabilisées à leur programme d'origine. Exiger une annulation opposable avant tout redéploiement. Publier les coûts complets des engagements transférés aux collectivités. |
-| 13 | Garantir un repas accessible par un service territorial | D075 et D076. Faire approuver les régies, les conventions financières, l'entretien et les obligations de continuité par les collectivités volontaires. Microsimuler le revenu fiscal de référence et le cumul avec la majoration de défense. Implanter les points de retrait sur les dessertes financées de 04-transports-mobilites. Réduire les ouvertures si les recettes ou les équipes manquent. |
+| 12 | Plafonner la dépense et soumettre les écarts au Parlement | Inscrire les contrats territoriaux dans un plafond triennal glissant avec vote parlementaire explicite des écarts. Réserver les marchés des pôles et les conventions d'apprentissage déjà comptabilisées à leur programme d'origine. Exiger une annulation opposable avant tout redéploiement. Publier les coûts complets des engagements transférés aux collectivités. Le compte national supporte les 0,150 de dépenses à terme sans créditer les 0,190 d’économies. Les conventions restent à financer sur leur programme d’origine. |
+| 13 | Garantir un repas accessible par un service territorial | D075 et D076. Faire approuver les régies, les conventions financières, l'entretien et les obligations de continuité par les collectivités volontaires. Microsimuler le revenu fiscal de référence et le cumul avec la majoration de défense. Implanter les points de retrait sur les dessertes financées de 04-transports-mobilites. Réduire les ouvertures si les recettes ou les équipes manquent. Les conventions préalables doivent affecter la part du barème général couvrant l’écart entre les dépenses et les seules recettes liquidables. Aucun gage sur les ventes non vérifiées. |
 | 14 | Diffusion de l'IA par les métiers | D079. Vérifier les bénéficiaires, les cumuls d'aide et le fondement européen des engagements postérieurs à 2030. Utiliser les centres techniques disponibles dans les pôles après identification de leurs équipements et créneaux. Conditionner les bons à des essais réversibles et à une évaluation indépendante. Aucun gain de productivité anticipé ne finance le programme. |
-| 15 | Construire des débouchés qui prolongent le travail à l'année | D089 et D090. Vérifier les bilans eau-énergie, les pointes saisonnières et la viabilité climatique sur la durée des actifs. Autoriser la contribution après reconstitution des nuitées recouvrables. Contrôler la solidarité financière et le risque privé du prêteur. Relier les aides dégressives à des heures de travail annuelles vérifiables avec 06-travail-retraites. |
+| 15 | Construire des débouchés qui prolongent le travail à l'année | D089 et D090. Vérifier les bilans eau-énergie, les pointes saisonnières et la viabilité climatique sur la durée des actifs. Autoriser la contribution après reconstitution des nuitées recouvrables. Contrôler la solidarité financière et le risque privé du prêteur. Relier les aides dégressives à des heures de travail annuelles vérifiables avec 06-travail-retraites. Les 0,055 à terme exigent une convention nationale finançant l’intégralité du coût en l’absence de recette de nuitées. Sans convention, ne pas ouvrir le lot. |
 | 16 | Bassins de vie responsables | D093 et D094. Établir avant transfert une table des compétences d'urbanisme, des signatures, des recours et des demandes pendantes. Évaluer les charges, les ressources fiscales nettes et les dépenses finales supplémentaires. Voter les compensations et transférer les agents nécessaires. Maintenir l'autorité existante lorsque le bassin candidat n'est pas prêt. |
 | 17 | Recrutement sur engagement territorial | D098 et D099. Conditionner la priorité à un trajet porte-à-porte possible aux horaires réellement travaillés et à un logement disponible par adresse. Identifier le payeur des courses nouvelles et des travaux résiduels. Écarter les offres non logées ou inaccessibles. Partager l'inventaire des réservations avec les pôles industriels sans compter deux fois une réhabilitation. |
 | 18 | Partenariats méditerranéens de services publics | Tenir un registre par convention méditerranéenne avec engagements, prestations certifiées et décaissements. Les partenaires locaux disposent de la maîtrise opérationnelle et d’un droit de sortie. Engager les enquêtes de sortie jusqu’en 2036 avec livraison finale en 2037. Aucun rendement de croissance n’est gagé. |
@@ -451,41 +593,82 @@ Le budget public financerait l’appui territorial et les prestations profession
 
 La ventilation centrale après reclassements est de 5,8814 / 7,202 / 0,9947 pour le fonctionnement, l’investissement et les transferts. Les reclassements comptables maintiennent les trois soldes. La borne défavorable augmente le besoin de 7,295694 Md€ par rapport au centre. Un même manque de recettes ne peut être repris dans deux tests.
 
-[Estimation ordre de grandeur] Au cinquième exercice sectoriel, G = 14,0781 − 4,561225 = 9,516875 Md€ 2026 par an après consolidation. G représente les politiques nouvelles avant leur financement commun. Le besoin à couvrir par ressources courantes dans le test prudent est de 10,616875 Md€ après une provision de prudence de 1,1 pour pertes de recettes et surcoûts possibles, pour un emprunt sectoriel de 0. Les gages illustratifs des dossiers sont remplacés par le financement du programme, sans addition aux recettes sectorielles.
+La solidarité nationale porte le financement des bassins. Les actifs et les acheteurs nationaux acquittent la contribution même si leur territoire ne reçoit aucun pôle. Les concours internes sont neutralisés.
 
-[Estimation ordre de grandeur] Ne retenir ni les 0,20 d’économie de barème de l’apprentissage, ni les 0,10 de loyers industriels, ni les 0,80 de TVA supplémentaire sur les seuls travaux de confort avant justification. Le test prudent conserve l’accompagnement des bassins. Les cotisations privées et les recettes des associations sont nulles dans le financement public. La solidarité nationale prendrait 60 % de 10,616875, soit 6,370125, et les collectivités 40 %, soit 4,24675.
+[Estimation ordre de grandeur] Barèmes 2028 à 2032 en points. CSG additionnelle non déductible sur l’activité, 1,00 / 1,75 / 2,25 / 2,75 / 3,25. Hausse du taux normal de TVA, 0,75 / 1,50 / 2,00 / 2,50 / 3,00. Minoration annuelle de la revalorisation des pensions de base, 0,60 / 0,60 / 0,60 / 0,60 / 0,60. Les deux premiers profils sont des écarts au taux de départ. Le troisième s’applique à chaque revalorisation annuelle. Voir les hypothèses des comptes nationaux et les références N02 à N26 du registre.
 
-[Estimation ordre de grandeur] Une majoration nationale sur 90 Md€ d’IR positif avant surtaxes exigerait 7,08 %. La contribution locale porte uniquement sur les dépenses finales facultatives renouvelables. Les 42,0 Md€ d’achats et charges des budgets principaux en 2025 [S29, p. 8], non consolidés entre niveaux, donnent un repère de taille. À prix 2026, 42 × 1,017 = 42,714. La demande locale représente 9,94 % de cet ensemble avant exclusions. Le montant des marges réellement délibérées et disponibles n’est pas établi.
+[Estimation ordre de grandeur] Besoin de comparaison à cinq ans de 9,516875 Md€ 2026. Pour 2032, le besoin primaire du calendrier civil vaut 11,876 après contrôle des assiettes. Le rendement national direct de 61,547 laisse 49,670 contre un objectif historique H de 115,36. L’effet sur les prélèvements existants est de −14,884. Par rapport au témoin, l’amélioration finale du solde après intérêts vaut 40,104.
 
-Les communes, groupements, départements et régions retranchent obligations, droits ouverts, doubles inscriptions entre niveaux, pertes de concours et coûts de remplacement. Une convention déjà éteinte ou un gain sur achat déjà compté au thème 12 ne revient pas au crédit d’un bassin. Après péréquation, répartir l’effort au prorata des marges positives et dans la limite des décisions votées. Sans délibération, la ressource admise vaut zéro. Une délégation sans moyens est suspendue. Si le plafond budgétaire est dépassé, réduire la tranche ou voter l’écart avant engagement.
+[Estimation ordre de grandeur] Le partage 60/40 sur 10,616875 et la majoration de 7,08 % d’IR qui devait en couvrir 6,370125 sont abandonnés. Les 4,24675 de coupes locales, les loyers de 0,10, la baisse d’aide à l’apprentissage de 0,20 et la recette de TVA sur les travaux ne sont pas mobilisables. La perte possible sur les autres prélèvements est provisionnée. Aucun crédit de productivité sur les marchés. La solidarité nationale finance les dépenses finales une seule fois. La subvention du payeur national au bassin s’annule à la consolidation.
 
-[Estimation ordre de grandeur] Le programme 3 retient deux enveloppes distinctes pour les friches. Les pôles industriels financent 95 sites équivalents × 8 M€ = 0,760 Md€ sur les seuls terrains de production. Les communes financent 200 opérations × 1 M€ = 0,200 Md€ sur des travaux additionnels destinés au logement. Rapprocher parcelle, marché, facture, bénéficiaire final et exercice avant engagement. Pour un site mixte, ventiler les travaux communs sur métrés et purger les indemnités privées, le Fonds vert et les crédits antérieurs. Si les pôles avaient déjà réglé 20 factures de 1 M€ reprises intégralement dans la seconde enveloppe, diminuer de 0,020 Md€ l’investissement consolidé et la charge du logement. G passerait de 9,516875 à 9,496875 et la couverture prudente de 10,616875 à 10,596875. Inscrire une seule fois les travaux communs au registre des capacités physiques. Aucun chevauchement n’est établi par les seules enveloppes, le centre conserve donc les deux périmètres séparés.
-
-[Estimation ordre de grandeur] L’effort annuel H de 2028 à 2032 s’établit à 40,17 / 82,74 / 93,58 / 104,46 / 115,36 Md€ 2026 après financement des nouvelles mesures. La clé proposée partage H à parts égales entre fonctionnement national et conventions non reconduites, puis avantages fiscaux et sociaux mal ciblés. Aucune annulation de collectivité, aucune aide à l’apprentissage et aucune convention déjà retirée pour financer les politiques sectorielles ne peut entrer dans cette seconde revue. À cinq ans, les deux enveloppes visées sont de 57,68 et 57,68 Md€ avant arrondi des lignes. La dette conditionnelle de 119,20 % du PIB atteindrait 133,03 % en l’absence de H, à financement sectoriel identique. Aucune économie nationale additionnelle n’est acquise par le seul choix d’une clé de partage.
+Signer les conventions des pôles uniquement si le maître d’ouvrage, les logements et les crédits de fonctionnement sont acquis. En cas de retrait d’un financeur, redimensionner le lot avant signature. Un crédit local manquant ne devient pas une dette de l’État par défaut.
 
 ### 3.5. Du solde public aux décaissements
 
-[Estimation ordre de grandeur] Au centre de comparaison, le besoin avant couverture est G + opérations hors solde = 9,516875 + 0 = 9,516875 Md€. Une fois les mesures intégralement financées, il resterait à mobiliser 0 Md€ pour les actifs financiers, les décalages et l’emprunt sectoriel autorisé. Les refinancements du principal de l’État sont suivis séparément.
+[Estimation ordre de grandeur] Aucune opération nouvelle sur actifs financiers n’est chiffrée hors solde. Les travaux publics restent des dépenses à mesure des livraisons. Rapprocher parcelle, marché, facture, bénéficiaire et exercice des friches industrielles de 0,760 et du logement de 0,200. Aucune facture commune établie. Vingt doubles de 1 M€ réduiraient l’investissement de 0,020 une seule fois, avant de recalculer la demande.
 
-[Estimation ordre de grandeur] Aucune opération financière centrale additionnelle identifiée n’est portée hors solde. Les concours entre collectivités et État sont éliminés. Les associations ne procurent aucune recette publique supplémentaire dans le scénario de référence. La perte d’amendes de 0,024 est déjà comptée. Avec les mesures sanitaires inchangées et sans les 0,160 d’équipements, d’analyses et de surveillance des clubs, l’excédent du thème 11 passe de 0,206 à 0,366 si les autres hypothèses, notamment la perte d’amendes, sont maintenues. Les trois déficits de démarrage totalisent 0,420 sur les exercices propres au thème. Les réserves des groupements d’employeurs et les crédits professionnels touristiques n’entrent pas dans le budget public en l’absence de contrôle ou de garantie publics. Un transfert de risque impose un nouveau compte avant tout appel à l’État.
+[Estimation ordre de grandeur] Financement net de dette en 2032 de 209,37 Md€ courants, soit un déficit de 209,37 et un ajustement stock-flux de 0,00. La dette atteint 131,26 % du PIB au centre et 133,59 % sous +100 points de base. L’écart à l’ancienne cible de déficit, recalculé avec l’activité et les taux retenus, représente encore 102,51 Md€ 2026. Les émissions couvrent ce besoin en simulation. Un échec du placement impose l’arrêt des engagements discrétionnaires, puis une loi financière rectificative.
 
-[Estimation ordre de grandeur] Déficits de référence hors part sectorielle empruntée, 4,00 / 2,90 / 2,80 / 2,70 / 2,60 % du PIB. Dette brute conditionnelle en fin d’année, 122,42 / 121,73 / 120,97 / 120,12 / 119,20 %. L’hypothèse commune de refinancement de 310 Md€ courants par an à +100 points de base pendant cinq ans coûte 1,49 / 4,38 / 7,15 / 9,82 / 12,38 Md€ constants supplémentaires. Ce stress national est distinct des engagements sectoriels et ne s’ajoute pas à un choc de taux déjà appliqué à ces mêmes titres.
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 1,434 | 1,656 | 0,586 | 0,644 | 3,033 | 10,805 | 5,263 | 1,152 | −1,370 | 13,132 |
+| 2029 | 2,517 | 4,180 | 0,834 | 1,161 | 6,370 | 18,876 | 10,526 | 2,304 | −4,937 | 21,533 |
+| 2030 | 3,780 | 5,773 | 0,975 | 1,593 | 8,935 | 24,239 | 14,035 | 3,456 | −8,361 | 26,694 |
+| 2031 | 4,923 | 6,381 | 1,103 | 2,049 | 10,358 | 29,590 | 17,543 | 4,544 | −11,665 | 33,297 |
+| 2032 | 5,971 | 7,202 | 1,195 | 2,492 | 11,876 | 34,927 | 21,052 | 5,568 | −14,884 | 40,104 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3105,05 | 3233,67 | 1703,26 | 1860,93 | −51,39 | 106,29 | −157,68 | −4,88 | 3975,79 | 122,95 |
+| 2029 | 3128,10 | 3322,82 | 1766,33 | 1936,53 | −45,02 | 125,18 | −170,20 | −5,12 | 4145,99 | 124,77 |
+| 2030 | 3151,78 | 3414,94 | 1826,24 | 2010,45 | −42,23 | 141,97 | −184,20 | −5,39 | 4330,19 | 126,80 |
+| 2031 | 3176,05 | 3510,05 | 1888,19 | 2084,68 | −38,01 | 158,48 | −196,49 | −5,60 | 4526,68 | 128,96 |
+| 2032 | 3200,82 | 3608,18 | 1952,16 | 2161,52 | −33,71 | 175,66 | −209,37 | −5,80 | 4736,05 | 131,26 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,29 | 108,14 | 109,99 | 4,88 | 4,93 | 4,99 | 122,95 | 123,01 | 123,06 |
+| 2029 | 125,18 | 130,45 | 135,76 | 5,12 | 5,28 | 5,44 | 124,77 | 124,99 | 125,20 |
+| 2030 | 141,97 | 150,30 | 158,75 | 5,39 | 5,64 | 5,89 | 126,80 | 127,25 | 127,71 |
+| 2031 | 158,48 | 169,90 | 181,55 | 5,60 | 5,92 | 6,26 | 128,96 | 129,73 | 130,51 |
+| 2032 | 175,66 | 190,42 | 205,55 | 5,80 | 6,21 | 6,63 | 131,26 | 132,41 | 133,59 |
 
 #### Financement des pôles et décisions locales
 
-[Estimation ordre de grandeur] Les travaux des dix pôles atteignent 2,40 de participation nationale et 1,40 de dépenses locales au centre, pour 25 / 75 / 100 / 100 / 100 % du rythme de croisière. L’entretien 2032 porte sur les trois tranches équivalentes antérieures, soit 3 × 3,80 × 2 % = 0,228. Le loyer de 0,10 et le redéploiement de 0,20 sont déjà crédités dans le secteur. La disponibilité d’une même équipe de recherche ne peut être engagée simultanément auprès d’un pôle et de l’université sans calendrier d’heures distinct.
+[Estimation ordre de grandeur] Les travaux des dix pôles atteignent 2,40 de participation nationale et 1,40 de dépenses locales au centre, pour 25 / 75 / 100 / 100 / 100 % du rythme de croisière. L’entretien 2032 porte sur les trois tranches équivalentes antérieures, soit 3 × 3,80 × 2 % = 0,228. Le loyer de 0,10 et le redéploiement de 0,20 figuraient dans la comparaison. Tous deux sont retirés du compte civil. La disponibilité d’une même équipe de recherche ne peut être engagée simultanément auprès d’un pôle et de l’université sans calendrier d’heures distinct.
 
-Une collectivité ne peut habiliter seule la remise associative de cannabis. Séparer la faculté légale de détention, la culture et la délivrance par les clubs. Avant tout démarrage, obtenir les textes internationaux, européens et nationaux requis, les autorisations expresses et le registre de traçabilité. Les contrôles ne sont pas payés par un produit hypothétique des clubs. Le fonds de transition viticole s’éteint après la tranche de 0,10 en année cinq. À droits inchangés, le besoin annuel en 2032 baisse d’autant. Toute érosion des assiettes de boissons ou de jeux doit être déduite avant de valider la baisse.
+Une collectivité ne peut habiliter seule la remise associative de cannabis. Séparer la faculté légale de détention, la culture et la délivrance par les clubs. Avant tout démarrage, obtenir les textes internationaux, européens et nationaux requis, les autorisations expresses et le registre de traçabilité. Les contrôles ne sont pas payés par un produit hypothétique des clubs. Le fonds de transition viticole s’éteint après la tranche de 0,10 en 2031. À droits inchangés, le besoin annuel en 2032 baisse d’autant. Toute érosion des assiettes de boissons ou de jeux doit être déduite avant de valider la baisse.
 
 ### 3.6. Ordre des décisions et des livraisons
 
-| Exercice et décisions | Dette conditionnelle en fin d’année |
+L’année 2027 sert à préparer le vote et à contrôler les autorisations. L’an 1 désigne 2028. Chaque condition critique doit être instruite avant le premier engagement du lot correspondant.
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D004 | Contracter la fourniture électrique | Les investissements des pôles dépendent d’acheteurs solvables et de contrats longs. | Exclure les volumes sans contrepartie solvable ou non modulables et redimensionner le stockage associé. |
+| D011 | Ouvrir des logements autour des pôles | Sans foncier mobilisable, les premières implantations aggraveraient la pénurie locale. | Différer, réduire ou relocaliser les implantations selon le nombre de logements accessibles effectivement livrables. |
+| D012 | Réserver les capacités de formation | Le délai de recrutement des enseignants et chercheurs précède celui des promotions. | Réduire les places ouvertes au taux d'encadrement assuré et différer les transformations d'instituts sans équipe. |
+| D013 | Garantir les crédits des pôles | L’investissement initial engage plusieurs exercices avant les premiers loyers. | Retirer les gages non disponibles et phaser les contrats sur les crédits réellement ouverts. |
+| D025 | Nommer le responsable de chaque bassin | Les premières commandes de transport ont besoin d’un signataire et d’un budget. | Reporter les dessertes dépourvues d'exploitant ou de financement récurrent et réviser le périmètre garanti. |
+| D046 | Répartir le financement des soins | Un droit territorial dépend de la péréquation et d’une assiette patronale vérifiée. | Sans rapprochement, conserver le financeur antérieur et retirer l’acte de la dotation. Récupérer les doublons auprès de la structure. Suspendre les nouvelles conventions insuffisamment financées. |
+| D093 | Désigner l’autorité compétente | Une délégation mal définie rendrait les premiers actes contestables. | Différer la délégation de signature et confier les dossiers en cours à l'autorité encore compétente. |
+| D094 | Financer les transferts de charges | Des crédits non votés localement empêchent toute promesse de couverture. | Reporter les transferts non compensés et retirer les économies nationales dépendant d'un transfert de charge. |
+
+| Année et décisions | Dette / PIB au centre |
 |---|---:|
-| 2028. Voter le cadre des délégations et de la péréquation après inventaire de 2027. N’ouvrir la première tranche des pôles, les promotions et les contrats de fourniture électrique que dans les bassins qualifiés. Répertorier horaires, logements et établissements de soin. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 4,00 % du PIB. Effort H de 40,17 Md€ 2026 à documenter. | 122,42 % du PIB |
-| 2029. Vérifier le plafond de dépenses et les marges délibérées. Atteindre la deuxième tranche de travaux uniquement sur sites prêts. Déployer les horaires aller-retour et les groupements dont le risque est effectivement assuré. Contrôler les offres d’apprentissage et les doublons. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,90 % du PIB. Effort H de 82,74 Md€ 2026 à documenter. | 121,73 % du PIB |
-| 2030. Ajuster les entrées en formation aux enseignants et aux places de seconde année. Revoir les conventions méditerranéennes. Décider séparément des remises associatives après contrôle légal et sanitaire, sans transfert du pouvoir d’autoriser à une commune. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,80 % du PIB. Effort H de 93,58 Md€ 2026 à documenter. | 120,97 % du PIB |
-| 2031. Réviser les conventions selon les heures annualisées, les délais de soins et l’occupation réelle des logements. Contrôler le cumul des aides numériques. Corriger la péréquation et tester les engagements des employeurs en cas de perte du principal client. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,70 % du PIB. Effort H de 104,46 Md€ 2026 à documenter. | 120,12 % du PIB |
-| 2032. Pérenniser les délégations financées et publier les marges nettes et engagements futurs par bassin. Vérifier la dernière tranche de travaux, les loyers et les coûts d’entretien. Retirer les conventions dont l’additionnalité n’est pas démontrée. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,60 % du PIB. Effort H de 115,36 Md€ 2026 à documenter. | 119,20 % du PIB |
+| 2028. Voter le cadre des délégations et de la péréquation après inventaire de 2027. N’ouvrir la première tranche des pôles, les promotions et les contrats de fourniture électrique que dans les bassins qualifiés. Répertorier horaires, logements et établissements de soin. [Estimation ordre de grandeur] Déficit de 4,88 % du PIB. Besoin sectoriel primaire de 3,033 Md€ 2026. | 122,95 % |
+| 2029. Vérifier le plafond de dépenses et les marges délibérées. Atteindre la deuxième tranche de travaux uniquement sur sites prêts. Déployer les horaires aller-retour et les groupements dont le risque est effectivement assuré. Contrôler les offres d’apprentissage et les doublons. [Estimation ordre de grandeur] Déficit de 5,12 % du PIB. Besoin sectoriel primaire de 6,370 Md€ 2026. | 124,77 % |
+| 2030. Ajuster les entrées en formation aux enseignants et aux places de seconde année. Revoir les conventions méditerranéennes. Décider séparément des remises associatives après contrôle légal et sanitaire, sans transfert du pouvoir d’autoriser à une commune. [Estimation ordre de grandeur] Déficit de 5,39 % du PIB. Besoin sectoriel primaire de 8,935 Md€ 2026. | 126,80 % |
+| 2031. Réviser les conventions selon les heures annualisées, les délais de soins et l’occupation réelle des logements. Contrôler le cumul des aides numériques. Corriger la péréquation et tester les engagements des employeurs en cas de perte du principal client. [Estimation ordre de grandeur] Déficit de 5,60 % du PIB. Besoin sectoriel primaire de 10,358 Md€ 2026. | 128,96 % |
+| 2032. Pérenniser les délégations financées et publier les marges nettes et engagements futurs par bassin. Vérifier la dernière tranche de travaux, les loyers et les coûts d’entretien. Retirer les conventions dont l’additionnalité n’est pas démontrée. [Estimation ordre de grandeur] Déficit de 5,80 % du PIB. Besoin sectoriel primaire de 11,876 Md€ 2026. | 131,26 % |
 
 ### 3.7. Risque principal et décision de repli
 
@@ -509,7 +692,7 @@ Le programme accepte également une régulation plus forte des usages du logemen
 
 **Gagnants potentiels.** Les résidents permanents, les familles des territoires dispersés, les personnes souhaitant vivre à domicile, les salariés dont le travail est formalisé et les usagers de services essentiels davantage protégés contre les interruptions.
 
-**Perdants potentiels.** Les détenteurs de logements sous-utilisés, les producteurs fortement polluants, les activités touristiques saturant les sites, les bénéficiaires de grandes transmissions et les contribuables détenant des revenus financiers imposables élevés.
+**Perdants potentiels.** Les détenteurs de logements sous-utilisés, les producteurs fortement polluants et les activités touristiques saturant les sites sont exposés aux changements réglementaires. La consommation et le revenu d’activité contribuent également hors des territoires soutenus. Une épargne élevée limite l’exposition immédiate à la TVA. Les titulaires de pensions contribuent à la consolidation.
 
 ### 4.2. Les dix-huit décisions sectorielles
 
@@ -519,7 +702,7 @@ Le programme accepte également une régulation plus forte des usages du logemen
 | 02 | Souveraineté industrielle européenne | D014, D015. Distinguer les commandes modifiées des achats ordinaires et les primes de résilience des garanties. Valider le cumul des aides et tester le défaut simultané de deux filières. Aucun rendement douanier n’est retenu. |
 | 03 | Continuité civile et militaire des infrastructures essentielles | D022, D023. Signer les conventions de continuité civile et militaire et financer les remplacements. Exclure les économies immobilières non démontrées du financement de la continuité. Vérifier la contribution sur la cotisation d’impôt positive. |
 | 04 | Électrifier les kilomètres automobiles contraints | D026. Valider le ciblage social et environnemental, la non-discrimination et le régime applicable aux entreprises après 2030. Cibler les kilomètres contraints hors des zones disposant d'alternatives accessibles. Réserver les raccordements avant subvention des bornes. Conserver une seule fois la perte fiscale liée aux carburants et mesurer les kilomètres thermiques effectivement remplacés. |
-| 05 | Sobriété foncière et réallocation du stock existant | D032, D033. Rapprocher occupation et mutation par parcelle. N’ouvrir les baisses de droits de mutation qu’à hauteur du produit antérieur des plus-values et du plafond relatif de 3 %. Suivre les logements transformés et les baux réellement conclus. |
+| 05 | Sobriété foncière et réallocation du stock existant | D032, D033. Rapprocher occupation et mutation par parcelle. N’ouvrir les baisses de droits de mutation qu’à hauteur du produit antérieur des plus-values et du plafond relatif de 3 %. Suivre les logements transformés et les baux réellement conclus. Le compte central retient zéro plus-value mobilisable et donc zéro allègement. Le risque en borne basse vise seulement un droit liquidé puis privé de sa recette. |
 | 06 | Pacte de carrière et retraite professionnelle de branche | D037. Faire préciser le traitement fiscal des contributions de branche, le contrôle du régime et l’absence de garantie publique. Réévaluer les flux des administrations publiques en cas de reclassement avant ouverture des droits. |
 | 07 | Un socle garanti dès le primaire | D038. Maintenir les remplacements et les activités pédagogiques complémentaires. Ouvrir les tranches de tutorat après comparaison à échéance commune et recensement des heures. Réserver les 0,160 Md€ de primes déjà engagées au-delà de 2032. |
 | 08 | Droit de tirage local pour vivre à domicile | D047, D048. Microsimuler le taux de 0,250 % et les crédits annuels. Contrôler les 36 millions d’heures centrales de service, les détours au-delà des trajets courants et les postes de réserve. Plafonner le supplément par usager et par an sur justification du coût. |
@@ -529,7 +712,7 @@ Le programme accepte également une régulation plus forte des usages du logemen
 | 12 | Faire contribuer les grandes transmissions reçues par un même bénéficiaire | D068. Créer un historique prospectif individuel rectifiable, avec identifiants, date de départ, habilitations et contrôle contradictoire des valorisations. Réserver des équipes distinctes des astreintes numériques territoriales. Distinguer les droits constatés des créances différées. Suspendre la liquidation cumulative sur les transmissions insuffisamment vérifiables. |
 | 13 | Faire payer les dommages et protéger les achats alimentaires | D069. Tester les prélèvements sur les pollutions diffuses, les données d'éligibilité et les remises alimentaires avant perception. Maintenir les campagnes de liquidation du méthane à blanc jusqu'à validation. Distinguer les assiettes de pollution et de consommation nette d'eau de 01-energie-climat. Assurer le financement récurrent du coût net des compensations et conversions. |
 | 14 | Coopérations publiques de continuité numérique | D082 et D083. Faire signer les conventions de propriété, d'astreinte, de financement et de sortie avant les achats mutualisés. Voter la clé de péréquation et neutraliser les participations internes aux administrations. Tester la reprise des services avec 03-defense-armee et réserver des créneaux indépendants aux contrôles probatoires, fiscaux et sociaux. |
-| 15 | Protéger le logement permanent et les usages quotidiens | D087 et D088. Rapprocher les usages antérieurs, ventes, vacances et baux avec 05-logement-urbanisme dans le respect des accès autorisés. Délimiter les zones de saturation après correction des erreurs. Voter la contribution en fonction des nuitées-personnes réellement recouvrables après reports. Réduire les travaux gagés sur une fréquentation qui ne se réalise pas. |
+| 15 | Protéger le logement permanent et les usages quotidiens | D087 et D088. Rapprocher les usages antérieurs, ventes, vacances et baux avec 05-logement-urbanisme dans le respect des accès autorisés. Délimiter les zones de saturation après correction des erreurs. Voter la contribution en fonction des nuitées-personnes réellement recouvrables après reports. Réduire les travaux gagés sur une fréquentation qui ne se réalise pas. Le compte de coût à 0,060 suppose un crédit national voté, remplaçant les 0,054 attendus localement. Sans ce vote, seules les missions générales de 0,006 sont maintenues. La suspension de D088 vaut pour tout lot gagé sur une contribution non recouvrable. |
 | 16 | Pactes territoriaux soumis au vote | D095 et D096. Certifier les bases foncières, les exonérations et les marges de taux avant tout référendum. Garantir la péréquation et les droits obligatoires même en cas de rejet. Réserver le vote aux engagements facultatifs juridiquement délimités et financés. Vérifier le statut européen du territoire et les autorisations de chaque aide avant octroi. |
 | 17 | Formalisation du travail résident | D102 et D103. Séparer les habilitations relatives au séjour, à l'inspection et au recouvrement. Autoriser et journaliser les rapprochements de données avant généralisation. Mesurer les cotisations nettes, les allègements et les droits futurs à retraite avec 06-travail-retraites. Suspendre les appariements non autorisés et conserver une instruction individuelle accessible. |
 | 18 | Substitution civile avec alliés | D105. Cartographier utilisateurs, fournisseurs amont, composants et installations d'essai avant financement. Qualifier indépendamment les secondes sources utilisées par 02-industrie-souverainete. Écarter les solutions partageant une même dépendance critique. Distinguer les négociations d'approvisionnement des mandats européens sur les aides, les pactes locaux et la réglementation du cannabis. |
@@ -626,29 +809,61 @@ La première phase couvre uniquement la préparation et les dispositions sanitai
 
 La ventilation centrale après reclassements est de 2,76055 / 3,1444 / 5,830175 pour le fonctionnement, l’investissement et les transferts. Les reclassements comptables maintiennent les trois soldes. La borne défavorable augmente le besoin de 6,82045975 Md€ par rapport au centre. Un même manque de recettes ne peut être repris dans deux tests.
 
-[Estimation ordre de grandeur] Au cinquième exercice sectoriel, G = 11,735125 − 3,3107375 = 8,4243875 Md€ 2026 par an après consolidation. G représente les politiques nouvelles avant leur financement commun. Le besoin à couvrir par ressources courantes dans le test prudent est de 8,44565 Md€ après une provision de prudence de 0,0212625 pour pertes de recettes et surcoûts possibles, pour un emprunt sectoriel de 0. Les gages illustratifs des dossiers sont remplacés par le financement du programme, sans addition aux recettes sectorielles.
+Le produit environnemental décroît avec les consommations. La charge de remplacement est portée par les revenus d’activité et les achats au taux normal. Les ménages captifs restent exposés même après les aides ciblées.
 
-[Estimation ordre de grandeur] Le compte exclut déjà les ventes commerciales de cannabis. Il écarte en prudence 0,0212625 de cotisations sur des emplois dont la formalisation reste à observer. Choix proposé, une contribution de 10 % sur les seuls dividendes et intérêts imposables effectivement perçus par les résidents, après franchise individuelle de 1 000 € 2026. Par personne, l’assiette est max(0, dividendes + intérêts admissibles − franchise). Exclure l’épargne réglementée, les plus-values, les transmissions, les distributions non perçues et les doubles impositions conventionnelles.
+[Estimation ordre de grandeur] Barèmes 2028 à 2032 en points. CSG additionnelle non déductible sur l’activité, 1,00 / 1,50 / 2,00 / 2,50 / 2,75. Hausse du taux normal de TVA, 1,00 / 1,75 / 2,50 / 3,00 / 3,50. Minoration annuelle de la revalorisation des pensions de base, 0,45 / 0,45 / 0,45 / 0,45 / 0,45. Les deux premiers profils sont des écarts au taux de départ. Le troisième s’applique à chaque revalorisation annuelle. Voir les hypothèses des comptes nationaux et les références N02 à N26 du registre.
 
-[Estimation ordre de grandeur] Les montants des cases 2DC et 2TR des déclarations 2024 valent 50,135523805 et 10,427796608 Md€ [S27]. Les cases ne donnent pas un nombre dédoublonné d’individus. La DGFiP [S26, tableau 1] estime les revenus de capitaux mobiliers à 70 Md€ pour 2024 puis 61 pour 2025. En gardant la part des deux cases, et avec le déflateur 2026 de 1,7 %, le repère brut vaut (50,135523805 + 10,427796608) × 61 / 70 × 1,017 = 53,674 Md€. Il s’agit d’une approximation avant franchise. Les hypothèses de 60 / 90 / 120 Md€ nets du premier exercice ne sont pas retenues.
+[Estimation ordre de grandeur] Besoin de comparaison à cinq ans de 8,4243875 Md€ 2026. Pour 2032, le besoin primaire du calendrier civil vaut 9,317 après contrôle des assiettes. Le rendement national direct de 58,326 laisse 49,010 contre un objectif historique H de 121,17. L’effet sur les prélèvements existants est de −16,267. Par rapport au témoin, l’amélioration finale du solde après intérêts vaut 38,115.
 
-[Estimation ordre de grandeur] Tester 12 / 8 / 4 millions de franchises intégralement consommées en équivalent, puis 80 / 90 / 100 % de réalisation nette pour les reports de distribution, les exclusions, les pertes sur impôts concurrents et le recouvrement. Assiettes de 33,339 / 41,106 / 49,674 Md€. À 10 %, le rendement atteint 3,334 / 4,111 / 4,967, laissant 5,112 / 4,335 / 3,478 à financer. Les taux arithmétiques requis vaudraient 25,33 / 20,55 / 17,00 % à assiette constante, sans garantie de stabilité. Aucun de ces taux n’est prélevé automatiquement. Tant que la DGFiP n’a pas simulé le barème et que les ressources n’ont pas été votées, limiter les tranches nouvelles à la couverture nette vérifiée.
+[Estimation ordre de grandeur] Les 10 % sur dividendes et intérêts après franchise de 1 000 € sont retirés. Ils laissaient encore 3,478 à couvrir même en borne haute, pour un besoin initial de 8,44565. Le prélèvement sur les transmissions, les cotisations sur l’emploi formalisé, les redevances hydriques et les ventes de cannabis n’apportent rien à la couverture centrale. Les pertes sur les droits déjà en vigueur subsistent. La redevance sur le gaz tient compte des réseaux livrés et de la contraction des volumes. Sans produit préalable de plus-values, la baisse de DMTO n’est pas ouverte. La perte possible sur des droits déjà liquidés sort du test prudent après 2031.
 
-[Estimation ordre de grandeur] L’effort annuel H de 2028 à 2032 s’établit à 43,26 / 85,78 / 99,71 / 110,44 / 121,17 Md€ 2026 après financement des nouvelles mesures. Une moitié de H vise les transferts et dépenses fiscales favorisant l’utilisation de ressources après protection des ménages captifs. L’autre porte sur les dépenses administratives non prioritaires et une contribution générale de solidarité au-delà d’un seuil protégé. Omettre de cette assiette les revenus déjà mobilisés pour le financement sectoriel. Un prélèvement sur les transmissions ne finance pas deux mesures. À cinq ans, les deux enveloppes visées sont de 60,59 et 60,59 Md€ avant arrondi des lignes. La dette conditionnelle de 118,44 % du PIB atteindrait 133,03 % en l’absence de H, à financement sectoriel identique. Aucune économie nationale additionnelle n’est acquise par le seul choix d’une clé de partage.
+Les conventions de chaleur précèdent les engagements industriels facultatifs. Si la recette liée à l’usage baisse, la part non couverte vient du barème général voté. Sinon, reporter les lots non commandés. Les droits au domicile et les appels de garanties déjà engagés restent à payer.
 
 ### 4.5. Du solde public aux décaissements
 
-[Estimation ordre de grandeur] Au centre de comparaison, le besoin avant couverture est G + opérations hors solde = 8,4243875 + 0,02625 = 8,4506375 Md€. Une fois les mesures intégralement financées, il resterait à mobiliser 0,02625 Md€ pour les actifs financiers, les décalages et l’emprunt sectoriel autorisé. Les refinancements du principal de l’État sont suivis séparément.
+[Estimation ordre de grandeur] Le différé de 25 % des droits recouvrables se rembourse par cinquièmes. Le produit correspondant étant écarté, la créance additionnelle est nulle. Les 0,02625 de variation de la cinquième année restent un test sur l’ancienne assiette et sont absents de la dette simulée. La valeur faciale des garanties industrielles ne finance aucune dépense.
 
-[Estimation ordre de grandeur] La contribution sur les transmissions crée au rythme plein 0,175 × 25 % = 0,04375 de droits différés par an. Nouveaux différés égaux au rythme plein multiplié par t/5, remboursement annuel du cinquième de chaque cohorte passée dès l’année suivante. Le flux net à financer atteint 0,00875 / 0,01575 / 0,021 / 0,0245 / 0,02625. C’est une variation de créances recouvrables. Un abandon définitif réduirait la recette constatée. Aucune prime de garantie n’est ajoutée deux fois et les appels réels remplacent la perte déjà retenue.
+[Estimation ordre de grandeur] Financement net de dette en 2032 de 211,61 Md€ courants, soit un déficit de 211,61 et un ajustement stock-flux de 0,00. La dette atteint 131,38 % du PIB au centre et 133,71 % sous +100 points de base. L’écart à l’ancienne cible de déficit, recalculé avec l’activité et les taux retenus, représente encore 110,97 Md€ 2026. Les émissions couvrent ce besoin en simulation. Un échec du placement impose l’arrêt des engagements discrétionnaires, puis une loi financière rectificative.
 
-[Estimation ordre de grandeur] Déficits de référence hors part sectorielle empruntée, 3,90 / 2,80 / 2,60 / 2,50 / 2,40 % du PIB. Dette brute conditionnelle en fin d’année, 122,32 / 121,54 / 120,58 / 119,54 / 118,44 %. L’hypothèse commune de refinancement de 310 Md€ courants par an à +100 points de base pendant cinq ans coûte 1,49 / 4,38 / 7,15 / 9,82 / 12,38 Md€ constants supplémentaires. Ce stress national est distinct des engagements sectoriels et ne s’ajoute pas à un choc de taux déjà appliqué à ces mêmes titres.
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 0,869 | 1,027 | 1,157 | 0,976 | 2,077 | 10,805 | 7,017 | 0,864 | −2,181 | 14,784 |
+| 2029 | 1,356 | 1,663 | 2,322 | 1,389 | 3,951 | 16,189 | 12,280 | 1,728 | −6,661 | 20,779 |
+| 2030 | 2,050 | 2,308 | 3,588 | 1,766 | 6,181 | 21,559 | 17,543 | 2,592 | −10,237 | 27,599 |
+| 2031 | 2,452 | 2,839 | 4,712 | 2,156 | 7,846 | 26,916 | 21,052 | 3,408 | −13,507 | 33,759 |
+| 2032 | 2,761 | 3,144 | 5,830 | 2,419 | 9,317 | 29,590 | 24,561 | 4,176 | −16,267 | 38,115 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3103,23 | 3231,76 | 1705,05 | 1861,01 | −49,71 | 106,25 | −155,96 | −4,83 | 3974,07 | 122,97 |
+| 2029 | 3124,22 | 3318,70 | 1764,30 | 1935,30 | −45,89 | 125,11 | −171,00 | −5,15 | 4145,07 | 124,90 |
+| 2030 | 3147,56 | 3410,36 | 1826,34 | 2009,56 | −41,32 | 141,90 | −183,22 | −5,37 | 4328,29 | 126,92 |
+| 2031 | 3171,90 | 3505,47 | 1888,34 | 2084,32 | −37,60 | 158,38 | −195,98 | −5,59 | 4524,27 | 129,06 |
+| 2032 | 3197,71 | 3604,67 | 1949,69 | 2161,30 | −36,01 | 175,60 | −211,61 | −5,87 | 4735,88 | 131,38 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,25 | 108,09 | 109,94 | 4,83 | 4,88 | 4,94 | 122,97 | 123,03 | 123,08 |
+| 2029 | 125,11 | 130,38 | 135,68 | 5,15 | 5,31 | 5,47 | 124,90 | 125,11 | 125,33 |
+| 2030 | 141,90 | 150,23 | 158,67 | 5,37 | 5,62 | 5,86 | 126,92 | 127,37 | 127,83 |
+| 2031 | 158,38 | 169,79 | 181,42 | 5,59 | 5,92 | 6,25 | 129,06 | 129,83 | 130,61 |
+| 2032 | 175,60 | 190,35 | 205,47 | 5,87 | 6,28 | 6,70 | 131,38 | 132,54 | 133,71 |
 
 #### Garanties, transferts et droits déjà ouverts
 
+Les plafonds et le test préparatoire qui suivent gardent les hypothèses du dossier à cinq ans. Le registre recalcule les accises, les pertes et les produits écartés. Le compte civil n’attend ni prime de garantie ni vente commerciale de cannabis.
+
 [Estimation ordre de grandeur] Le programme retient exclusivement la préparation licite de la régulation du cannabis. Dépenses de 0,405 de fonctionnement et 0,060 d’équipements, recettes de 0,060 sur les jeux, perte d’amendes de 0,024 et aucune vente. Le solde est de −0,429 Md€. La phase commerciale dépend d’autorisations distinctes. Si le test sectoriel ultérieur à 7,50 €/g remplace le compte préparatoire par un solde de −0,075, l’écart serait de +0,354. Cet écart ne finance ni les soins ni les autres politiques de la période. Sans autorisation, la préparation reste seule ouverte.
 
-En logement, la compensation départementale disparaît en consolidation. Dans la borne centrale de comparaison, la baisse relative des droits vaut 12 × 50 % × 3 % = 0,180. Le plafond réel reste limité à 80 % du produit net antérieur des plus-values et exige au moins 0,225 encaissé pour atteindre 0,180. Le rendement doit être reconstruit vente par vente par durée de détention. Sans reconduction de la réduction après 2031, le besoin 2032 baisse de 0,180 toutes autres lignes inchangées. Sans produit suffisant l’année précédente, la réduction est limitée avant même cette date.
+Le dégrèvement de droits de mutation est limité à 3 % des droits éligibles et 80 % du produit net antérieur des plus-values. La comparaison de 12 × 50 % × 3 % = 0,180 aurait exigé au moins 0,225 encaissé. Faute de produit établi, aucun droit nouveau en base. Le test bas réserve 0,180 de 2029 à 2031 si une recette certifiée était reprise après ouverture des droits. La compensation départementale disparaît en consolidation.
 
 Les cotisations de formalisation du travail résident restent hors couverture prudente. Les contributions salariales de branche sont séparées des prélèvements publics. Avant engagement, vérifier le classement de l’organisme, la garantie éventuelle et l’incidence sur la base de l’impôt sur le revenu.
 
@@ -668,17 +883,30 @@ Les cinq premières colonnes chiffrées identifient le millésime de tirage. Les
 
 ### 4.6. Ordre des décisions et des livraisons
 
-| Exercice et décisions | Dette conditionnelle en fin d’année |
+L’année 2027 sert à préparer le vote et à contrôler les autorisations. L’an 1 désigne 2028. Chaque condition critique doit être instruite avant le premier engagement du lot correspondant.
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D006 | Installer la maîtrise d’ouvrage | Sans capacité communale, les premiers lots de chaleur ne peuvent être lancés. | Réduire le nombre de lots et réviser les livraisons. Sur un équipement déjà payé, ne pas déduire une seconde fois la subvention en cas de retard de réception. |
+| D007 | Mesurer les prélèvements d’eau | Le tarif dépend de mesures opposables des volumes nets et de leur saisonnalité. | Prolonger la liquidation à blanc et retirer le produit hydrique des crédits distribuables. |
+| D008 | Sécuriser les aides à la chaleur | La base européenne doit couvrir le premier lot avant notification du marché. | Suspendre la subvention concernée et revoir le plan d'investissement avec les souscripteurs. |
+| D014 | Obtenir les engagements européens | Les filières industrielles à coûts partagés supposent des partenaires identifiés. | Reporter les critères ou aides sans fondement et retirer les gains commerciaux subordonnés à la coalition. |
+| D015 | Borner les garanties industrielles | Le vote du plafond et de la provision précède les premières signatures. | Réduire le volume garanti au plafond couvert et différer les co-investissements sans financement. |
+| D048 | Couvrir les droits au domicile | Les heures promises engagent une dépense durable dès l’ouverture des droits. | Recalculer le tarif d’extension, limiter les admissions nouvelles et saisir le Parlement du besoin des droits ouverts. |
+| D068 | Ouvrir le registre des transmissions | Une assiette prospective exige un historique fiable dès le premier jour. | Différer le cumul individuel et exclure les transmissions non vérifiables du rendement prévu. |
+| D095 | Financer la péréquation des pactes | Les obligations des petites collectivités ne peuvent attendre les recettes futures. | Retirer du scrutin les engagements facultatifs infaisables et maintenir le financement distinct des droits obligatoires. |
+
+| Année et décisions | Dette / PIB au centre |
 |---|---:|
-| 2028. Faire voter le cadre des pactes, établir le registre des transmissions et mener la première campagne de mesure hydrique à blanc. Vérifier les souscriptions et lancer les dix premiers lots de chaleur autorisés. Ouvrir séparément les négociations européennes, sans ventes de cannabis. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 3,90 % du PIB. Effort H de 43,26 Md€ 2026 à documenter. | 122,32 % du PIB |
-| 2029. Mener la seconde campagne hydrique à blanc. Contrôler la trajectoire européenne. Attribuer vingt lots de chaleur après examen du coût complet et du reste à charge. Exiger le produit antérieur de plus-values avant la première réduction de droits de mutation. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,80 % du PIB. Effort H de 85,78 Md€ 2026 à documenter. | 121,54 % du PIB |
-| 2030. Liquider uniquement les volumes d’eau contradictoirement établis. Réceptionner dix premiers lots thermiques et engager les quarante suivants. Vérifier les heures de répit réellement réservées et les moyens des services à domicile. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,60 % du PIB. Effort H de 99,71 Md€ 2026 à documenter. | 120,58 % du PIB |
-| 2031. Contrôler l’éligibilité des aides aux véhicules, les baux et la capacité électrique. Réceptionner vingt lots supplémentaires sous réserve de livraison et en engager quarante-cinq pour 2033. Tester la continuité numérique et l’exposition des garanties. Aucune vente commerciale pendant le quinquennat. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,50 % du PIB. Effort H de 110,44 Md€ 2026 à documenter. | 119,54 % du PIB |
-| 2032. Réviser les pactes au vu de leur coût et de leur distribution. Publier les créances et l’échéancier des garanties. Réceptionner les quarante lots de 2030, engager au plus cinquante nouveaux lots pour 2034 et isoler les retards. Réexaminer les mesures échues sans prolongation tacite. [Estimation ordre de grandeur] Déficit national cible hors emprunt sectoriel de 2,40 % du PIB. Effort H de 121,17 Md€ 2026 à documenter. | 118,44 % du PIB |
+| 2028. Faire voter le cadre des pactes, établir le registre des transmissions et mener la première campagne de mesure hydrique à blanc. Vérifier les souscriptions et lancer les dix premiers lots de chaleur autorisés. Ouvrir séparément les négociations européennes, sans ventes de cannabis. [Estimation ordre de grandeur] Déficit de 4,83 % du PIB. Besoin sectoriel primaire de 2,077 Md€ 2026. | 122,97 % |
+| 2029. Mener la seconde campagne hydrique à blanc. Contrôler la trajectoire européenne. Attribuer vingt lots de chaleur après examen du coût complet et du reste à charge. Exiger le produit antérieur de plus-values avant la première réduction de droits de mutation. [Estimation ordre de grandeur] Déficit de 5,15 % du PIB. Besoin sectoriel primaire de 3,951 Md€ 2026. | 124,90 % |
+| 2030. Liquider uniquement les volumes d’eau contradictoirement établis. Réceptionner dix premiers lots thermiques et engager les quarante suivants. Vérifier les heures de répit réellement réservées et les moyens des services à domicile. [Estimation ordre de grandeur] Déficit de 5,37 % du PIB. Besoin sectoriel primaire de 6,181 Md€ 2026. | 126,92 % |
+| 2031. Contrôler l’éligibilité des aides aux véhicules, les baux et la capacité électrique. Réceptionner vingt lots supplémentaires sous réserve de livraison et en engager quarante-cinq pour 2033. Tester la continuité numérique et l’exposition des garanties. Aucune vente commerciale pendant le quinquennat. [Estimation ordre de grandeur] Déficit de 5,59 % du PIB. Besoin sectoriel primaire de 7,846 Md€ 2026. | 129,06 % |
+| 2032. Réviser les pactes au vu de leur coût et de leur distribution. Publier les créances et l’échéancier des garanties. Réceptionner les quarante lots de 2030, engager au plus cinquante nouveaux lots pour 2034 et isoler les retards. Réexaminer les mesures échues sans prolongation tacite. [Estimation ordre de grandeur] Déficit de 5,87 % du PIB. Besoin sectoriel primaire de 9,317 Md€ 2026. | 131,38 % |
 
 ### 4.7. Risque principal et décision de repli
 
-[Estimation ordre de grandeur] Même le scénario de recettes hautes laisse 3,478 Md€ à arbitrer. Une défaillance simultanée de deux filières industrielles expose en outre le programme à 4,734 Md€ de besoin supplémentaire, après retrait de la perte courante et ajustement des primes. Protéger les droits déjà ouverts, le primaire, les secours et la continuité numérique. Différer les nouveaux engagements industriels et les cohortes dont les effectifs ou le financement font défaut.
+[Estimation ordre de grandeur] À pleine exposition, deux défaillances de filières porteraient les pertes à 6 × 80 % + 9 × 3,5 % × 60 % = 4,989. Remplacer les 0,315 déjà provisionnés donne 4,674 supplémentaires. Le test initial de 4,734 incluait en plus 0,060 de primes perdues, devenues nulles en base. Protéger les droits déjà ouverts, le primaire, les secours et la continuité numérique. Différer les nouveaux engagements industriels non couverts.
 
 ## 5. Arbitrage entre les quatre programmes
 
@@ -694,7 +922,7 @@ Les quatre programmes poursuivent une amélioration de la capacité productive, 
 | Protection sanitaire | Capacités publiques disponibles | Couverture publique du panier essentiel | Coordination territoriale des parcours | Droit individuel au maintien à domicile |
 | Doctrine de sécurité | Investigation financière et exécution pénale | Présence ciblée et réduction des contraintes judiciaires évitables | Prévention locale et continuité éducative | Contrôle indépendant et sanctions réalisables en milieu ouvert |
 | Contrainte productive dominante | Ingénieurs, puissance électrique et génie civil | Capacité administrative et réponse de l’investissement privé | Formateurs, conducteurs et maîtrise d’ouvrage locale | Personnel du domicile, eau et infrastructures de continuité |
-| Risque fiscal dominant | Érosion de l’assiette de l’impôt et pertes capitalistiques | Économies non réalisées et contraction de la demande | Redéploiements locaux insuffisants | Arbitrages patrimoniaux et recettes conditionnelles |
+| Risque fiscal dominant | Érosion de la base d’activité et pertes capitalistiques | Contraction de la consommation et compensation de la CNAV | Solidarité nationale sans livraison locale | Érosion des assiettes et risque de garantie |
 | Expression du pouvoir démocratique | Responsabilité ministérielle nationale | Accords parlementaires de coalition | Délégation fonctionnelle et évaluation comparative | Consentement direct aux engagements facultatifs |
 | Priorité en cas de crise budgétaire | Sûreté et entretien des capacités existantes | Compensations et protections déjà acquises | Services contractualisés et péréquation | Droits fondamentaux et continuité des infrastructures |
 | Principal renoncement | Dispersion des investissements et liberté d’affectation du capital | Protection des rentes et maintien des aides existantes | Uniformité administrative et autonomie des administrations centrales | Liberté d’usage de certaines ressources et de certains patrimoines |
@@ -703,20 +931,41 @@ Le premier programme concentre la capacité de décision et la responsabilité f
 
 ### 5.2. Ce que montrent les trajectoires de dette
 
-Les trajectoires conditionnelles des quatre programmes s’appuient sur les mêmes hypothèses de croissance et de taux apparents. Elles diffèrent principalement par les objectifs de déficit hérités, le recours à certaines opérations financières et les décalages de trésorerie.
+Le solde primaire s’améliore face au témoin à l’horizon de décision mais le refinancement augmente la charge. L’absence de majorité pour voter les barèmes oblige à réduire les ouvertures avant engagement. Les scénarios avec suppression des recettes sectorielles positives maintiennent les pertes et les engagements pris. Les chocs de taux valent 50 ou 100 points de base sur le coût marginal.
 
-| Programme | Besoin G | Risque budgétaire¹ | Emprunt sectoriel | Couverture ordinaire visée | Effort H | Dette avec H | Dette sans H |
+| Programme | Témoin | Sans couverture | Central | Rendements hauts | Bas et +100 pb | Aucun produit sectoriel¹ | Réponse 75 % | Réponse 125 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 133,94 | 135,11 | 132,25 | 131,92 | 135,12 | 135,34 | 131,44 | 133,06 |
+| P2 | 133,94 | 134,38 | 131,67 | 131,39 | 134,40 | 134,65 | 130,94 | 132,40 |
+| P3 | 133,94 | 134,01 | 131,26 | 130,96 | 134,03 | 134,16 | 130,58 | 131,95 |
+| P4 | 133,94 | 134,12 | 131,38 | 131,11 | 134,12 | 134,24 | 130,60 | 132,17 |
+
+#### Europe et conditions de vote
+
+| Programme · année | Base avant mesures | Δ recettes discrétionnaires | Croissance nette | Tous produits¹ | Plafond | Écart annuel | Cumul |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 12,110 | 1,828 | 2,000 | 11,938 | 111,24 | 120,14 % | 133,62 % |
-| P2 | 5,477 | 1,663 | 0,000 | 7,141 | 133,32 | 117,39 % | 133,04 % |
-| P3 | 9,517 | 1,100 | 0,000 | 10,617 | 115,36 | 119,20 % | 133,03 % |
-| P4 | 8,424 | 0,021 | 0,000 | 8,446 | 121,17 | 118,44 % | 133,03 % |
+| P1 · 2028 | 1765,27 | 17,91 | 2,85 | 2,75 | 1,2 | 28,08 | 19,08 |
+| P1 · 2029 | 1820,61 | 15,37 | 2,26 | 2,20 | 1,1 | 20,55 | 39,63 |
+| P1 · 2030 | 1878,93 | 12,73 | 2,50 | 2,44 | indicatif 1,1 | — | — |
+| P1 · 2031 | 1938,30 | 10,01 | 2,63 | 2,57 | indicatif 1,1 | — | — |
+| P1 · 2032 | 1998,69 | 7,20 | 2,74 | 2,71 | — | — | — |
+| P2 · 2028 | 1762,44 | 14,15 | 2,91 | 2,75 | 1,2 | 29,00 | 20,00 |
+| P2 · 2029 | 1817,16 | 9,22 | 2,58 | 2,49 | 1,1 | 26,12 | 46,12 |
+| P2 · 2030 | 1873,86 | 12,44 | 2,44 | 2,35 | indicatif 1,1 | — | — |
+| P2 · 2031 | 1931,98 | 9,69 | 2,58 | 2,50 | indicatif 1,1 | — | — |
+| P2 · 2032 | 1987,72 | 7,16 | 2,51 | 2,48 | — | — | — |
+| P3 · 2028 | 1760,63 | 16,93 | 2,64 | 2,58 | 1,2 | 24,41 | 15,41 |
+| P3 · 2029 | 1817,52 | 14,54 | 2,41 | 2,37 | 1,1 | 22,98 | 38,39 |
+| P3 · 2030 | 1874,83 | 9,81 | 2,61 | 2,58 | indicatif 1,1 | — | — |
+| P3 · 2031 | 1932,75 | 10,02 | 2,55 | 2,52 | indicatif 1,1 | — | — |
+| P3 · 2032 | 1992,61 | 10,25 | 2,57 | 2,54 | — | — | — |
+| P4 · 2028 | 1760,75 | 19,12 | 2,51 | 2,45 | 1,2 | 22,34 | 13,34 |
+| P4 · 2029 | 1816,35 | 11,73 | 2,49 | 2,46 | 1,1 | 24,51 | 37,85 |
+| P4 · 2030 | 1874,01 | 11,91 | 2,52 | 2,49 | indicatif 1,1 | — | — |
+| P4 · 2031 | 1932,48 | 10,04 | 2,58 | 2,56 | indicatif 1,1 | — | — |
+| P4 · 2032 | 1992,44 | 7,20 | 2,73 | 2,71 | — | — | — |
 
-¹ [Estimation ordre de grandeur] Md€ constants 2026 à la cinquième année, sauf les deux ratios de dette en points de PIB fin 2032. Le test isole les pertes de recettes et surcoûts possibles. Ne pas les ajouter une seconde fois à la borne défavorable. La couverture ordinaire visée vaut G + risque budgétaire − emprunt sectoriel. Les montants sont arrondis séparément. Elle n’est pas acquise. Les deux colonnes de dette supposent que les politiques nouvelles sont financées selon cette règle, ou réduites d’autant.
-
-Trois conclusions s’en dégagent.
-
-**La vitesse de consolidation nationale détermine largement le classement des ratios de dette.** Le deuxième programme exige l’effort primaire hérité le plus élevé en fin de période. Son résultat projeté suppose que cette consolidation demeure politiquement réalisable et que ses effets sur l’activité ne réduisent pas excessivement le rendement attendu.
+Dans chaque cas, les plafonds du Conseil et la correction du déficit excessif sont en tension. Les projections ne préjugent d’aucune prolongation. Présenter le plan, son calendrier et les risques à la Commission avant d’engager les dépenses facultatives. En cas de refus, geler ces ouvertures, voter un collectif et publier le nouveau solde. Les seuils de stabilisation et les écarts aux anciennes cibles figurent à la section 14 des comptes.
 
 **La maîtrise publique des actifs exige une surveillance élargie du bilan.** Le premier programme consolide déjà les offices fonciers, leurs intérêts et leur réserve de trésorerie. Un changement de classement des offices ou un appel de garantie modifierait le ratio de dette. La surveillance du seul solde annuel serait insuffisante.
 
@@ -740,7 +989,7 @@ Les premières décisions du quinquennat devraient établir les conditions perme
 |---|---|
 | Reconstitution du tendanciel national | Une référence homogène des dépenses, recettes, intérêts et engagements déjà votés jusqu’en 2032, prolongée pour suivre les obligations jusqu’en 2037. |
 | Microsimulation fiscale et sociale commune | Une estimation du rendement net des prélèvements cumulés, des allègements, des comportements et de l’incidence sur les autres assiettes. |
-| Inventaire des crédits redéployables | Une liste de crédits juridiquement annulables, sans répétition entre politiques nouvelles et redressement hérité. |
+| Barèmes et garde-fous | Un vote distinct pour chaque taux et pour la compensation des pensions. Toute annulation nouvelle exige une ligne et un calendrier vérifiables. |
 | Programmation des ressources humaines | Des capacités disponibles par profession, territoire et exercice, après déduction des missions existantes et des remplacements. |
 | Inventaire des actifs et des garanties | Un classement provisoire puis définitif des participations, emprunts, garanties et créances, accompagné d’un échéancier de trésorerie. |
 | Instruction européenne et internationale | Un mandat, un responsable et un calendrier distincts pour chaque régime d’aide, accord ou dérogation nécessaire. |
@@ -777,9 +1026,9 @@ Le cadrage national de départ prévoit une dette publique élevée, un déficit
 
 ### 6.2. Incertitudes déterminantes
 
-La principale incertitude financière concerne la réalisation simultanée des ressources nécessaires au financement des politiques nouvelles et au redressement du déficit hérité.
+La réalisation simultanée des ressources fiscales, le coût des services et le taux effectif des emprunts déterminent l’écart de déficit. Le test prudent combine les rendements bas, les droits conditionnels correspondants et le choc de taux de 100 points de base. Il conserve les coûts de service centraux. Le § 14.6 des comptes ajoute un dépassement de 10 % de F et I au cas sans produits sectoriels. Les risques physiques se testent séparément. Aucune probabilité n’est attribuée à ces cas.
 
-Les contributions complémentaires proposées dans les quatre programmes doivent encore être microsimulées ou rapprochées de crédits effectivement disponibles. Les trajectoires nationales demeurent sensibles aux réactions de la demande, de l’investissement, des salaires et des bases fiscales.
+Les votes portant sur la CSG, la TVA et les pensions exigent une microsimulation de l’incidence cumulée par niveau de vie, âge et structure familiale. La hausse de TVA peut propager un choc de prix au-delà des prestations traitées. Le refus politique d’un barème appelle une réduction explicite des engagements.
 
 Les risques physiques sont également décisifs. Une infrastructure peut être budgétée sans disposer de personnel. Un contrat industriel peut être signé sans raccordement disponible. Une réforme territoriale peut être autorisée sans capacité locale de mise en œuvre.
 
@@ -807,7 +1056,7 @@ Md€ constants 2026/an à 5 ans. Solde central = recettes − dépenses. Bornes
 
 | Thème | Variante | Ajustement |
 |---|---|---|
-| 01-energie-climat | nucleaire-pilotable | D001, D002. Avant décision européenne et qualification des fournisseurs, exclure toute garantie nouvelle. Simuler les tirages, la bonification et le retrait des lots non livrables. À 100 TWh de gaz taxés, le manque est de 0,29 Md€. Le taux retenu reste de 4 €/MWh. Le besoin supplémentaire par rapport au centre est de 0,208. |
+| 01-energie-climat | nucleaire-pilotable | D001, D002. Avant décision européenne et qualification des fournisseurs, exclure toute garantie nouvelle. Simuler tirages, bonification et retrait des lots. À 4 €/MWh sur 100 TWh avant réaction, il reste 0,372 Md€ nets après réfaction de 7,10 %. Le besoin est de 0,318, contre 0,118 au centre civil, soit 0,201 de plus avant arrondi. |
 | 02-industrie-souverainete | planification-nationale | D016, D017. Avant chaque série de dix opérations, évaluer rendement, contrôle public, garanties et actifs. Séparer 2,50 Md€ annuels de titres financiers des transferts et distinguer les crédits d’achat civil des équipements de défense. |
 | 03-defense-armee | autonomie-nationale | D018. Simuler la majoration de 2 % sur l’impôt positif initial, les concours communs et la capacité nationale à maintenir. Ne retenir aucune économie de substitution alliée. |
 | 04-transports-mobilites | rail-fiable | Prioriser les corridors de fret des sites industriels et les dessertes des nouveaux logements publics. Réserver les sillons, les substitutions pendant travaux et les équipes de génie civil avant attribution. Échelonner les chantiers concurrents avec 01-energie-climat, 05-logement-urbanisme et 09-justice-prisons. |
@@ -817,8 +1066,8 @@ Md€ constants 2026/an à 5 ans. Solde central = recettes − dépenses. Bornes
 | 08-sante-autonomie | disponibilite-nationale-soins | D043. Vérifier sur les déclarations sociales le taux de 0,370 % et la baisse d’IS, puis les recrutements nets, les gardes et les remplacements. Prévoir entretien et renouvellement jusqu’en 2037. Geler toute nouvelle ligne dépourvue d’équipe. |
 | 09-justice-prisons | execution-penale | D049. Voter avant travaux les coûts de construction, de mise en service et d'exploitation. Ventiler les magistrats, greffiers et capacités d'insertion nécessaires aux programmes de 10-securite-maintien-ordre et 11-drogues-addictions. Exclure des résultats les places dont le fonctionnement demeure sans financement. |
 | 10-securite-maintien-ordre | enquetes-patrimoniales-nationales | D053 et D054. Chiffrer les journées judiciaires nécessaires par juridiction et ouvrir séparément les crédits manquants avant déploiement. Réceptionner les environnements probatoires sécurisés avec contrôle des accès, intégrité, restitution et purge. Tenir un registre commun des postes spécialisés avec 11-drogues-addictions. Aucune saisie future ne finance les recrutements. |
-| 11-drogues-addictions | dissuasion-patrimoniale-ciblee | D057, D058, D059. Rapprocher besoins des juridictions, places de travail d’intérêt général et heures des enquêteurs spécialisés. Protéger les témoins. Financer les 0,588 Md€ nets dans G, sans seconde affectation de l’IS. |
-| 12-fiscalite-finances-publiques | renovation-par-redeploiement | D067. Certifier les annulations de conventions avant chaque redéploiement. Exiger un propriétaire, un maître d'ouvrage, un coût complet et un plan d'entretien par actif. Exclure les travaux déjà imputés au rail, aux offices fonciers, aux ateliers militaires et aux prisons. Conserver la neutralité du dispositif dans le financement consolidé. |
+| 11-drogues-addictions | dissuasion-patrimoniale-ciblee | D057, D058, D059. Rapprocher besoins des juridictions, places de travail d’intérêt général et heures des enquêteurs spécialisés. Protéger les témoins. Le besoin de 0,588 dans G devient 0,603 après contrôle, soit 0,573 de coûts et 0,030 de perte d’amendes. Ouvrir les crédits correspondants sur les ressources nationales sans seconde affectation de l’IS. |
+| 12-fiscalite-finances-publiques | renovation-par-redeploiement | D067. Exiger titre de propriété et plan d’entretien. Écarter les travaux déjà imputés au rail, aux offices, à la défense et aux prisons. La neutralité supposait 48 annulations de conventions. Faute de preuve, le budget national réserve 0,024 au lieu de compter cette économie. Aucun redéploiement sans extinction certifiée. Aucune commande sans vote spécifique du crédit brut. |
 | 13-agriculture-alimentation | transformation-proteines | D070 et D071. Vérifier l'impôt effectivement imputable par groupe, les contrats fournisseurs, le financement de l'entretien et la couverture européenne des aides au-delà de 2029. Faire expertiser les plateformes avec 02-industrie-souverainete sans imputer deux fois le même équipement. Différer les projets dont les débouchés restent insuffisants. |
 | 14-numerique-ia | calcul-strategique-public | D077, D078. Conditionner les commandes à la puissance garantie et aux exercices de reprise. Livrer deux sites en 2028, deux en 2030 et deux en 2031. Renouveler la première paire en 2032 si sa réception a bien eu lieu quatre ans avant. |
 | 15-culture-tourisme-amenagement | garantie-nationale-acces | D084. Microsimuler les fractions excédentaires d'impôt avant les autres majorations. Adapter les conventions culturelles au produit confirmé et aux dessertes réellement disponibles. Rapprocher les permanences physiques et les vacations de 16-institutions-decentralisation pour payer une seule fois chaque prestation. |
@@ -842,18 +1091,18 @@ D001, D002, D016, D017, D018, D029, D030, D035, D039, D043, D049, D053, D054, D0
 
 | Thème | Variante | Ajustement |
 |---|---|---|
-| 01-energie-climat | fiscalite-dividende | D003. Tester le versement et les recours avant perception. Pour 2028, prendre 50 €/t à titre transitoire puis mesurer les enchères disponibles. Distinguer dossiers et virements. Recalculer le dividende, le coût de l’avance et la baisse électrique sur les encaissements vérifiés. À 6 milliards de litres en 2028, reporter l’ensemble du premier palier si le crédit manquant de 8,29 M€ n’est pas voté. |
+| 01-energie-climat | fiscalite-dividende | D003. Tester versements et recours avant perception. Pour 2028, prendre 50 €/t à titre transitoire puis mesurer les enchères disponibles. Distinguer dossiers et virements. Rendre intégralement le complément carbone. Réserver sur le fret net les pertes de droits, la gestion, le pilote et le portage avant toute baisse électrique. Si la marge est négative, voter le relais national avant le palier ou le différer. Voir la liquidation annuelle au § 2.5. |
 | 02-industrie-souverainete | comp-horizontale | D009, D010. Lier chaque diminution de C3S à la couverture du solde et à la compensation de la CNAV. Soumettre le crédit robotisation au règlement d’exemption en vigueur ou à une décision préalable. Vérifier l’unicité des groupes pour le CIR. |
 | 03-defense-armee | specialisation-alliee | D019, D020. Maintenir chaque capacité de soutien jusqu’au test de disponibilité alliée en situation dégradée. Isoler la coexistence des deux services de l’annuité de 0,720. Soumettre la majoration de 0,8 % de l’impôt positif à microsimulation. |
 | 04-transports-mobilites | route-tarifee | D024. Financer les bus express, les compensations et la collecte réversible avant facturation. Adopter les bases fiscales nationales et locales, puis réaliser une facturation à blanc. Recalculer les volumes avec 01-energie-climat et réserver les produits urbains affectés à la mobilité. Suspendre le prélèvement là où aucune alternative crédible n'est disponible. |
 | 05-logement-urbanisme | choc_offre_georgiste | D027, D028. Garantir par la loi les droits à bâtir dans les secteurs équipés, financer les écoles et limiter les recours abusifs sans supprimer les recours de fond. Valoriser le terrain à blanc, sans recette de substitution. Mesurer l’exposition nette au retrait d’APL avant extinction du filet. |
-| 06-travail-retraites | reconversion-assuree | D034. Autoriser les reconversions après rapprochement des assiettes de santé, des rémunérations et de l’incidence sur l’impôt des sociétés. Séparer les droits individuels du financement par l’employeur. |
+| 06-travail-retraites | reconversion-assuree | D034. Le programme 103 porte des crédits nationaux supplémentaires de reconversion avant tout engagement. Les ouvrir sur les barèmes généraux. Aucun produit de cotisation employeur ne permet d’augmenter ce plafond. Après contrôle DSN, IS et droits concurrents, limiter les admissions aux crédits disponibles divisés par le coût complet vérifié. Réserver les droits ouverts et appliquer le repli du § 2.5. |
 | 07-education-recherche | choix-regule-contrats-locaux | D042. Vérifier les places par bassin et les trajets avec et sans établissements privés. Mesurer l’indice de ségrégation sur le bassin de résidence. Suspendre l’extension si l’écart atteint +0,02 deux rentrées de suite ou si les données manquent. Garantir le recours humain. |
 | 08-sante-autonomie | payeur-public-unique-essentiel | D044, D045. Simuler la contribution de 0,385 % avec celle de reconversion, déduire une seule fois les pertes d’IS et de taxe de solidarité additionnelle. Subordonner le calendrier par cinquièmes au vote des dates d’ouverture et à une simulation des renouvellements des contrats. Préserver les relais psychiatriques. Contrôler les 15 millions d’heures de répit avec les employeurs, avant extension des droits. |
 | 09-justice-prisons | stocks-anciens-acces-local | Réserver des capacités de conseil et de recours pour D097 avant d'appliquer le contingent professionnel. Distinguer les audiences administratives, les affaires anciennes et le contentieux pénal. Conserver les guichets physiques et les permanences nécessaires aux personnes rencontrant des difficultés numériques. |
 | 10-securite-maintien-ordre | presence-nationale-ciblee | Programmer des vacations nettes des relèves, concentrées sur les atteintes documentées. Maintenir les personnels judiciaires nécessaires à la lutte contre le trafic après la réforme sanitaire de 11-drogues-addictions. Mesurer séparément la disponibilité des patrouilles et les résultats des enquêtes. |
 | 11-drogues-addictions | depenalisation-sanitaire-integrale | D060, D061, D062. Avant toute bascule pénale nationale, vérifier les places livrées, les créneaux soignants et les commissions par bassin. Conserver un contrôle judiciaire des méthodes d’enquête. Voter la fiscalité au volume fini, financer le démarrage et réviser les plafonds si le tabac rapporte moins. |
-| 12-fiscalite-finances-publiques | tva-hebergement-cfe | D066. Tester l'éligibilité, le versement, les recours assistés et les corrections sur dossiers autorisés avant hausse de TVA. Programmer les systèmes avec 14-numerique-ia après sécurisation du dividende climatique. Préparer les tests en 2027 et n'autoriser la hausse qu'en 2028 après versement effectif des compensations et correction des échecs. [Estimation ordre de grandeur] Convention annuelle de 2028 à 2032 après validation de D066, TVA additionnelle de 1,050 Md€, compensation et infrastructure de 0,650, dégrèvement liquidé en fin d'exercice de max(0, TVA encaissable − 0,650), soit 0,400 au centre. Financer l'avance de paiement et documenter les décalages de liquidation. En cas d'échec, reporter hausse et dégrèvement, isoler les frais préparatoires réellement engagés et recalculer les paiements de chaque exercice. |
+| 12-fiscalite-finances-publiques | tva-hebergement-cfe | D066. Programmer le système avec 14-numerique-ia après sécurisation du dividende climatique. Tester l’éligibilité, les paiements et les recours en 2027, à moyens constants. Imputer les frais logiciels de préparation en 2028. Autoriser la TVA cette année-là uniquement après les compensations et la correction des rejets. Aucun dégrèvement en 2028. Dès 2029, borner la baisse annuelle de CFE au moindre de la cotisation exigible, de 0,400 Md€ et du surplus positif de TVA nette sur les dépenses du dispositif. Si D066 échoue, reporter hausse et dégrèvement. Isoler les engagements déjà pris. Voir § 2.5. |
 | 13-agriculture-alimentation | contrats-ecologiques-bassin | D072, D073, D074. Conditionner chaque cohorte agricole à un service additionnel mesuré et au régime d’aide. Engager dès 2028 si les inventaires sont disponibles, réserver les paiements jusqu’en 2036 et ne liquider le supplément hydrique qu’après mesure des volumes. |
 | 14-numerique-ia | etat-acheteur-services-accessibles | D080 et D081. Attribuer à chaque démarche un responsable usager et un responsable de correction à la source. Voter la contribution après microsimulation de son cumul avec la défense. Réserver des équipes distinctes pour le dividende, les compensations de TVA, les affectations scolaires et la liquidation sanitaire. Maintenir le dépôt alternatif pendant les migrations. |
 | 15-culture-tourisme-amenagement | creation-travail-diffusion | D085 et D086. Reconstituer les ventes finales taxables et les composantes des bouquets vidéo. Isoler le prélèvement additionnel du tendanciel. Vérifier la territorialité des contributions, les autorisations d'aide et les droits de circulation avant engagement. Conditionner les paiements à la rémunération des créateurs et aux débouchés de diffusion. |
@@ -888,10 +1137,10 @@ D003, D009, D010, D019, D020, D024, D027, D028, D034, D042, D044, D045, D060, D0
 | 09-justice-prisons | continuite-educative-sortie | D051. Nommer le référent, l'enseignant et l'établissement d'accueil avant chaque mesure et chaque sortie. Fixer la première journée de reprise avec 07-education-recherche. Prévoir une activité transitoire encadrée quand la place définitive manque. Protéger les permanences indépendantes destinées aux victimes. |
 | 10-securite-maintien-ordre | prevention-par-bassin | D052. Signer les conventions de responsabilité, de péréquation et d'évaluation indépendante avant recrutement. Distinguer les compétences de l'État et les missions locales de médiation. Organiser l'orientation vers les services d'addictologie sans fichier nominatif commun. Mesurer les déplacements de nuisances entre communes. |
 | 11-drogues-addictions | voie-associative-subsidiarite | D065. Exiger une base nationale et internationale opposable pour la culture et les remises. Écarter concessions locales et agréments tacites. Maintenir les soins si les clubs sont refusés. Aucun revenu des clubs ne finance le programme. |
-| 12-fiscalite-finances-publiques | plafond-depense-achats | Inscrire les contrats territoriaux dans un plafond triennal glissant avec vote parlementaire explicite des écarts. Réserver les marchés des pôles et les conventions d'apprentissage déjà comptabilisées à leur programme d'origine. Exiger une annulation opposable avant tout redéploiement. Publier les coûts complets des engagements transférés aux collectivités. |
-| 13-agriculture-alimentation | service-territorial-repas | D075 et D076. Faire approuver les régies, les conventions financières, l'entretien et les obligations de continuité par les collectivités volontaires. Microsimuler le revenu fiscal de référence et le cumul avec la majoration de défense. Implanter les points de retrait sur les dessertes financées de 04-transports-mobilites. Réduire les ouvertures si les recettes ou les équipes manquent. |
+| 12-fiscalite-finances-publiques | plafond-depense-achats | Inscrire les contrats territoriaux dans un plafond triennal glissant avec vote parlementaire explicite des écarts. Réserver les marchés des pôles et les conventions d'apprentissage déjà comptabilisées à leur programme d'origine. Exiger une annulation opposable avant tout redéploiement. Publier les coûts complets des engagements transférés aux collectivités. Le compte national supporte les 0,150 de dépenses à terme sans créditer les 0,190 d’économies. Les conventions restent à financer sur leur programme d’origine. |
+| 13-agriculture-alimentation | service-territorial-repas | D075 et D076. Faire approuver les régies, les conventions financières, l'entretien et les obligations de continuité par les collectivités volontaires. Microsimuler le revenu fiscal de référence et le cumul avec la majoration de défense. Implanter les points de retrait sur les dessertes financées de 04-transports-mobilites. Réduire les ouvertures si les recettes ou les équipes manquent. Les conventions préalables doivent affecter la part du barème général couvrant l’écart entre les dépenses et les seules recettes liquidables. Aucun gage sur les ventes non vérifiées. |
 | 14-numerique-ia | diffusion-ia-par-les-metiers | D079. Vérifier les bénéficiaires, les cumuls d'aide et le fondement européen des engagements postérieurs à 2030. Utiliser les centres techniques disponibles dans les pôles après identification de leurs équipements et créneaux. Conditionner les bons à des essais réversibles et à une évaluation indépendante. Aucun gain de productivité anticipé ne finance le programme. |
-| 15-culture-tourisme-amenagement | destinations-emploi-annuel | D089 et D090. Vérifier les bilans eau-énergie, les pointes saisonnières et la viabilité climatique sur la durée des actifs. Autoriser la contribution après reconstitution des nuitées recouvrables. Contrôler la solidarité financière et le risque privé du prêteur. Relier les aides dégressives à des heures de travail annuelles vérifiables avec 06-travail-retraites. |
+| 15-culture-tourisme-amenagement | destinations-emploi-annuel | D089 et D090. Vérifier les bilans eau-énergie, les pointes saisonnières et la viabilité climatique sur la durée des actifs. Autoriser la contribution après reconstitution des nuitées recouvrables. Contrôler la solidarité financière et le risque privé du prêteur. Relier les aides dégressives à des heures de travail annuelles vérifiables avec 06-travail-retraites. Les 0,055 à terme exigent une convention nationale finançant l’intégralité du coût en l’absence de recette de nuitées. Sans convention, ne pas ouvrir le lot. |
 | 16-institutions-decentralisation | bassins-de-vie-responsables | D093 et D094. Établir avant transfert une table des compétences d'urbanisme, des signatures, des recours et des demandes pendantes. Évaluer les charges, les ressources fiscales nettes et les dépenses finales supplémentaires. Voter les compensations et transférer les agents nécessaires. Maintenir l'autorité existante lorsque le bassin candidat n'est pas prêt. |
 | 17-immigration-integration | recrutement-engagement-territorial | D098 et D099. Conditionner la priorité à un trajet porte-à-porte possible aux horaires réellement travaillés et à un logement disponible par adresse. Identifier le payeur des courses nouvelles et des travaux résiduels. Écarter les offres non logées ou inaccessibles. Partager l'inventaire des réservations avec les pôles industriels sans compter deux fois une réhabilitation. |
 | 18-europe-politique-etrangere | partenariats-mediterraneens-de-services-publics | Tenir un registre par convention méditerranéenne avec engagements, prestations certifiées et décaissements. Les partenaires locaux disposent de la maîtrise opérationnelle et d’un droit de sortie. Engager les enquêtes de sortie jusqu’en 2036 avec livraison finale en 2037. Aucun rendement de croissance n’est gagé. |
@@ -916,7 +1165,7 @@ D004, D005, D011, D012, D013, D021, D025, D031, D036, D040, D041, D046, D051, D0
 | 02-industrie-souverainete | souverainete-ue | D014, D015. Distinguer les commandes modifiées des achats ordinaires et les primes de résilience des garanties. Valider le cumul des aides et tester le défaut simultané de deux filières. Aucun rendement douanier n’est retenu. |
 | 03-defense-armee | continuite-civile-militaire | D022, D023. Signer les conventions de continuité civile et militaire et financer les remplacements. Exclure les économies immobilières non démontrées du financement de la continuité. Vérifier la contribution sur la cotisation d’impôt positive. |
 | 04-transports-mobilites | kilometres-electrifies | D026. Valider le ciblage social et environnemental, la non-discrimination et le régime applicable aux entreprises après 2030. Cibler les kilomètres contraints hors des zones disposant d'alternatives accessibles. Réserver les raccordements avant subvention des bornes. Conserver une seule fois la perte fiscale liée aux carburants et mesurer les kilomètres thermiques effectivement remplacés. |
-| 05-logement-urbanisme | sobriete_reallocation | D032, D033. Rapprocher occupation et mutation par parcelle. N’ouvrir les baisses de droits de mutation qu’à hauteur du produit antérieur des plus-values et du plafond relatif de 3 %. Suivre les logements transformés et les baux réellement conclus. |
+| 05-logement-urbanisme | sobriete_reallocation | D032, D033. Rapprocher occupation et mutation par parcelle. N’ouvrir les baisses de droits de mutation qu’à hauteur du produit antérieur des plus-values et du plafond relatif de 3 %. Suivre les logements transformés et les baux réellement conclus. Le compte central retient zéro plus-value mobilisable et donc zéro allègement. Le risque en borne basse vise seulement un droit liquidé puis privé de sa recette. |
 | 06-travail-retraites | pacte-retraite-branche | D037. Faire préciser le traitement fiscal des contributions de branche, le contrôle du régime et l’absence de garantie publique. Réévaluer les flux des administrations publiques en cas de reclassement avant ouverture des droits. |
 | 07-education-recherche | socle-primaire-garanti | D038. Maintenir les remplacements et les activités pédagogiques complémentaires. Ouvrir les tranches de tutorat après comparaison à échéance commune et recensement des heures. Réserver les 0,160 Md€ de primes déjà engagées au-delà de 2032. |
 | 08-sante-autonomie | droit-tirage-domicile | D047, D048. Microsimuler le taux de 0,250 % et les crédits annuels. Contrôler les 36 millions d’heures centrales de service, les détours au-delà des trajets courants et les postes de réserve. Plafonner le supplément par usager et par an sur justification du coût. |
@@ -926,7 +1175,7 @@ D004, D005, D011, D012, D013, D021, D025, D031, D036, D040, D041, D046, D051, D0
 | 12-fiscalite-finances-publiques | contribution-transmissions-cumulees | D068. Créer un historique prospectif individuel rectifiable, avec identifiants, date de départ, habilitations et contrôle contradictoire des valorisations. Réserver des équipes distinctes des astreintes numériques territoriales. Distinguer les droits constatés des créances différées. Suspendre la liquidation cumulative sur les transmissions insuffisamment vérifiables. |
 | 13-agriculture-alimentation | fiscalite-dommages-agricoles | D069. Tester les prélèvements sur les pollutions diffuses, les données d'éligibilité et les remises alimentaires avant perception. Maintenir les campagnes de liquidation du méthane à blanc jusqu'à validation. Distinguer les assiettes de pollution et de consommation nette d'eau de 01-energie-climat. Assurer le financement récurrent du coût net des compensations et conversions. |
 | 14-numerique-ia | continuite-numerique-territoriale | D082 et D083. Faire signer les conventions de propriété, d'astreinte, de financement et de sortie avant les achats mutualisés. Voter la clé de péréquation et neutraliser les participations internes aux administrations. Tester la reprise des services avec 03-defense-armee et réserver des créneaux indépendants aux contrôles probatoires, fiscaux et sociaux. |
-| 15-culture-tourisme-amenagement | priorite-usages-residents | D087 et D088. Rapprocher les usages antérieurs, ventes, vacances et baux avec 05-logement-urbanisme dans le respect des accès autorisés. Délimiter les zones de saturation après correction des erreurs. Voter la contribution en fonction des nuitées-personnes réellement recouvrables après reports. Réduire les travaux gagés sur une fréquentation qui ne se réalise pas. |
+| 15-culture-tourisme-amenagement | priorite-usages-residents | D087 et D088. Rapprocher les usages antérieurs, ventes, vacances et baux avec 05-logement-urbanisme dans le respect des accès autorisés. Délimiter les zones de saturation après correction des erreurs. Voter la contribution en fonction des nuitées-personnes réellement recouvrables après reports. Réduire les travaux gagés sur une fréquentation qui ne se réalise pas. Le compte de coût à 0,060 suppose un crédit national voté, remplaçant les 0,054 attendus localement. Sans ce vote, seules les missions générales de 0,006 sont maintenues. La suspension de D088 vaut pour tout lot gagé sur une contribution non recouvrable. |
 | 16-institutions-decentralisation | pactes-territoriaux-soumis-au-vote | D095 et D096. Certifier les bases foncières, les exonérations et les marges de taux avant tout référendum. Garantir la péréquation et les droits obligatoires même en cas de rejet. Réserver le vote aux engagements facultatifs juridiquement délimités et financés. Vérifier le statut européen du territoire et les autorisations de chaque aide avant octroi. |
 | 17-immigration-integration | formalisation-travail-resident | D102 et D103. Séparer les habilitations relatives au séjour, à l'inspection et au recouvrement. Autoriser et journaliser les rapprochements de données avant généralisation. Mesurer les cotisations nettes, les allègements et les droits futurs à retraite avec 06-travail-retraites. Suspendre les appariements non autorisés et conserver une instruction individuelle accessible. |
 | 18-europe-politique-etrangere | substitution-civile-avec-allies | D105. Cartographier utilisateurs, fournisseurs amont, composants et installations d'essai avant financement. Qualifier indépendamment les secondes sources utilisées par 02-industrie-souverainete. Écarter les solutions partageant une même dépendance critique. Distinguer les négociations d'approvisionnement des mandats européens sur les aides, les pactes locaux et la réglementation du cannabis. |
@@ -947,7 +1196,7 @@ D006, D007, D008, D014, D015, D022, D023, D026, D032, D033, D037, D038, D047, D0
 
 Chaque programme reste soumis aux conditions citées sous son tableau. Les recettes associées restent conditionnelles jusqu’à vérification.
 
-#### D001 · nucleaire-pilotable
+#### D001 · nucleaire-pilotable · critique_an1
 
 Disposer d'une chaîne de fournisseurs qualifiés, d'un plan de charge industriel réaliste et de procédures de contrôle qualité adaptées à la construction en série.
 
@@ -955,7 +1204,7 @@ Avant commande de série, le maître d'ouvrage et les industriels font contrôle
 
 **En cas d’échec** — Différer les lots non qualifiés et les garanties correspondantes. Reprogrammer la série sur les capacités vérifiées.
 
-#### D002 · nucleaire-pilotable
+#### D002 · nucleaire-pilotable · critique_an1
 
 Obtenir l'autorisation européenne du schéma de financement nucléaire et de son dispositif de soutien contractuel.
 
@@ -963,7 +1212,7 @@ Avant garantie, bonification ou contrat de soutien, le Gouvernement obtient la d
 
 **En cas d’échec** — Suspendre le soutien aux EPR2 et retirer de la trajectoire les engagements et capacités qui en dépendent.
 
-#### D003 · fiscalite-dividende
+#### D003 · fiscalite-dividende · critique_an1
 
 Déployer les systèmes DGFiP/CAF, financer l’avance et publier chaque année le recalcul de l’accise électrique selon les recettes effectivement réalisées.
 
@@ -971,7 +1220,7 @@ Avant perception, DGFiP et caisses simulent le prix de référence puis le verse
 
 **En cas d’échec** — Différer le relèvement et la distribution qui lui est associée. Suspendre la réduction électrique non couverte et conserver le recours des ménages.
 
-#### D004 · contrats-flexibilite
+#### D004 · contrats-flexibilite · critique_an1
 
 Disposer d'acheteurs industriels solvables capables de contractualiser sur dix à quinze ans et de projets techniquement adaptés à la flexibilité.
 
@@ -979,7 +1228,7 @@ Avant attribution, acheteurs, financeurs et gestionnaire de réseau valident com
 
 **En cas d’échec** — Exclure les volumes sans contrepartie solvable ou non modulables et redimensionner le stockage associé.
 
-#### D005 · contrats-flexibilite
+#### D005 · contrats-flexibilite · structurelle_an2_3
 
 Assurer la conformité des aides au stockage et des contrats privés aux règles européennes du marché électrique et des aides d'État.
 
@@ -987,7 +1236,7 @@ Avant appel aidé, les ministères de l'énergie et des affaires européennes do
 
 **En cas d’échec** — Suspendre l'aide au stockage concernée. Conserver uniquement les contrats privés dont la conformité propre est établie.
 
-#### D006 · chaleur-eau-bassin
+#### D006 · chaleur-eau-bassin · critique_an1
 
 Garantir une maîtrise d'ouvrage communale et intercommunale compétente, une gouvernance des SPIC et une coordination opérationnelle entre collectivités, agences de l'eau et préfets.
 
@@ -995,7 +1244,7 @@ Avant chaque marché, communes, intercommunalités et exploitants chiffrent les 
 
 **En cas d’échec** — Réduire le nombre de lots et réviser les livraisons. Sur un équipement déjà payé, ne pas déduire une seconde fois la subvention en cas de retard de réception.
 
-#### D007 · chaleur-eau-bassin
+#### D007 · chaleur-eau-bassin · critique_an1
 
 Organiser le comptage contradictoire des volumes d'irrigation, des restitutions et des consommations nettes, avec deux campagnes estivales à blanc avant perception.
 
@@ -1003,7 +1252,7 @@ Avant perception, agence de l'eau et représentants des irrigants rapprochent pr
 
 **En cas d’échec** — Prolonger la liquidation à blanc et retirer le produit hydrique des crédits distribuables.
 
-#### D008 · chaleur-eau-bassin
+#### D008 · chaleur-eau-bassin · critique_an1
 
 Démontrer la conformité européenne des aides aux réseaux de chaleur ou obtenir une décision préalable de compatibilité.
 
@@ -1011,7 +1260,7 @@ Avant attribution, l'autorité énergétique établit pour chaque régime son fo
 
 **En cas d’échec** — Suspendre la subvention concernée et revoir le plan d'investissement avec les souscripteurs.
 
-#### D009 · comp-horizontale
+#### D009 · comp-horizontale · critique_an1
 
 Assurer le financement de la perte de recettes liée à la C3S et intégrer la compensation CNAV, les économies de CIR et le déficit additionnel quinquennal.
 
@@ -1019,7 +1268,7 @@ Avant chaque tranche, Budget et Sécurité sociale vérifient le rendement perdu
 
 **En cas d’échec** — Décaler la tranche de suppression si le financement de la CNAV ou la couverture du solde total fait défaut. Conserver les engagements antérieurs.
 
-#### D010 · comp-horizontale
+#### D010 · comp-horizontale · critique_an1
 
 Contrôler la conformité aux conditions du RGEC 2026/2814 et sécuriser les aides non exemptées avant leur entrée en vigueur.
 
@@ -1027,7 +1276,7 @@ Avant de créer un droit, Industrie et Budget instruisent l’éligibilité des 
 
 **En cas d’échec** — Suspendre les nouvelles créances de crédit robotisation et retrancher les investissements induits correspondants.
 
-#### D011 · clusters-facteurs
+#### D011 · clusters-facteurs · critique_an1
 
 Fournir des logements supplémentaires autour des pôles, organiser la mobilisation foncière et articuler les implantations industrielles avec les objectifs de réduction de l'artificialisation.
 
@@ -1035,7 +1284,7 @@ Avant contrat de pôle, collectivités et opérateurs produisent inventaire, per
 
 **En cas d’échec** — Différer, réduire ou relocaliser les implantations selon le nombre de logements accessibles effectivement livrables.
 
-#### D012 · clusters-facteurs
+#### D012 · clusters-facteurs · critique_an1
 
 Garantir les effectifs d'enseignants techniques et de chercheurs nécessaires aux 35 000 places et à la transformation des instituts Carnot.
 
@@ -1043,7 +1292,7 @@ Avant ouverture des promotions, rectorats, branches et instituts arrêtent les p
 
 **En cas d’échec** — Réduire les places ouvertes au taux d'encadrement assuré et différer les transformations d'instituts sans équipe.
 
-#### D013 · clusters-facteurs
+#### D013 · clusters-facteurs · critique_an1
 
 Couvrir le solde de 5,728 et vérifier l’économie de barème de 0,20 et les loyers de 0,10. Ne pas les déduire une seconde fois ailleurs.
 
@@ -1051,7 +1300,7 @@ Avant chaque contrat, rapprocher les 0,20 Md€ de baisse nouvelle du barème de
 
 **En cas d’échec** — Retirer les gages non disponibles et phaser les contrats sur les crédits réellement ouverts.
 
-#### D014 · souverainete-ue
+#### D014 · souverainete-ue · critique_an1
 
 Former une coalition européenne sur les filières critiques, les critères NZIA, la défense commerciale, le MACF et le régime des aides d'État applicable après 2026.
 
@@ -1059,7 +1308,7 @@ Avant engagements dépendant du cadre commun, le Gouvernement documente les part
 
 **En cas d’échec** — Reporter les critères ou aides sans fondement et retirer les gains commerciaux subordonnés à la coalition.
 
-#### D015 · souverainete-ue
+#### D015 · souverainete-ue · critique_an1
 
 Financer le solde annuel, fixer les plafonds d'engagement des garanties, valider leur qualification comptable et provisionner les scénarios de défauts simultanés.
 
@@ -1067,7 +1316,7 @@ Avant émission, Trésor et Budget font voter plafonds et crédits, documentent 
 
 **En cas d’échec** — Réduire le volume garanti au plafond couvert et différer les co-investissements sans financement.
 
-#### D016 · planification-nationale
+#### D016 · planification-nationale · critique_an1
 
 Couvrir le solde attendu de −3,50 et le besoin de trésorerie de 6,00 actifs inclus, qualifier chaque apport, les garanties et le risque de recapitalisation.
 
@@ -1075,7 +1324,7 @@ Avant acquisition, le Trésor documente prix de marché, droit sur l’actif, re
 
 **En cas d’échec** — Suspendre les participations non financées. Si l’apport doit être transféré, diminuer les achats hors solde du même montant et soumettre le nouveau déficit au vote.
 
-#### D017 · planification-nationale
+#### D017 · planification-nationale · critique_an1
 
 Établir les fondements européens des interventions capitalistiques et des aides, leur compatibilité avec le marché intérieur et les scénarios de résolution des contentieux.
 
@@ -1083,7 +1332,7 @@ Avant souscription ou commande réservée, Industrie et Trésor établissent les
 
 **En cas d’échec** — Retirer la préférence ou suspendre l'apport concerné et réviser la capacité nationale projetée.
 
-#### D018 · autonomie-nationale
+#### D018 · autonomie-nationale · structurelle_an2_3
 
 Valider l'assiette positive de l'IR, autoriser la majoration de 2 % et assurer le suivi des charges induites dans la trajectoire SEC 2010.
 
@@ -1091,7 +1340,7 @@ Avant commandes, la DGFiP simule la majoration cumulée avec les autres prélèv
 
 **En cas d’échec** — Retirer la recette présumée et différer les recrutements ou ateliers au-delà des crédits acquis.
 
-#### D019 · specialisation-alliee
+#### D019 · specialisation-alliee · structurelle_an2_3
 
 Négocier des accords intergouvernementaux opposables comportant accès en crise, responsabilité de chaque partenaire, mécanisme d'arbitrage et clause de sortie chiffrée.
 
@@ -1099,7 +1348,7 @@ Avant remplacement d'une fonction nationale, les gouvernements concernés ratifi
 
 **En cas d’échec** — Maintenir la fonction nationale et retirer son économie de substitution ainsi que l'achat commun qui en dépend.
 
-#### D020 · specialisation-alliee
+#### D020 · specialisation-alliee · structurelle_an2_3
 
 Autoriser la majoration à pleine charge de 0,8 % de l'IR positif et programmer l'extinction automatique de la surtaxe temporaire de 0,2 % fin 2031.
 
@@ -1107,7 +1356,7 @@ Avant engagement partagé, DGFiP et Parlement valident le rendement, votent la m
 
 **En cas d’échec** — Différer l'engagement commun et retirer le produit temporaire après son échéance dans tous les scénarios.
 
-#### D021 · reserve-territoriale
+#### D021 · reserve-territoriale · structurelle_an2_3
 
 Valider la majoration de 0,25 % de l'IR positif et vérifier l'additionnalité des dépenses par rapport au tendanciel de réserve reconstruit.
 
@@ -1115,7 +1364,7 @@ Avant contrat, Défense établit les journées déjà programmées par métier e
 
 **En cas d’échec** — Limiter l’extension aux journées additionnelles prouvées et financées. Retirer les capacités déjà mobilisées par la sécurité civile ou les soins.
 
-#### D022 · continuite-civile-militaire
+#### D022 · continuite-civile-militaire · structurelle_an2_3
 
 Établir des conventions volontaires attribuant clairement la maîtrise d'ouvrage, la propriété, l'exploitation et le financement de l'entretien des infrastructures.
 
@@ -1123,7 +1372,7 @@ Avant travaux, propriétaires, collectivités et Défense signent une convention
 
 **En cas d’échec** — Retirer le tronçon sans responsable ou financement du programme de travaux duals.
 
-#### D023 · continuite-civile-militaire
+#### D023 · continuite-civile-militaire · structurelle_an2_3
 
 Autoriser la majoration d'IR positif de 0,5 %, consolider les dépenses des administrations publiques et exclure les économies immobilières non certifiées.
 
@@ -1131,7 +1380,7 @@ Avant première tranche, Parlement et Budget valident la majoration sur IR posit
 
 **En cas d’échec** — Limiter les corridors aux crédits disponibles et supprimer les extensions gagées sur une économie non certifiée.
 
-#### D024 · route-tarifee
+#### D024 · route-tarifee · critique_an1
 
 Créer les bases légales des prélèvements, financer le déficit initial de déploiement et intégrer les microsimulations fiscales sans double compte.
 
@@ -1139,7 +1388,7 @@ Avant déploiement, Parlement et collectivités habilitées adoptent les bases, 
 
 **En cas d’échec** — Différer la perception et le déploiement non financé. Exclure des ressources générales les recettes locales affectées.
 
-#### D025 · acces-garanti
+#### D025 · acces-garanti · critique_an1
 
 Désigner un responsable contractuel par bassin de vie et établir un cadre stable de financement et de coopération entre régions, AOM et communes.
 
@@ -1147,7 +1396,7 @@ Avant promesse de desserte, région, autorités organisatrices et communes dési
 
 **En cas d’échec** — Reporter les dessertes dépourvues d'exploitant ou de financement récurrent et réviser le périmètre garanti.
 
-#### D026 · kilometres-electrifies
+#### D026 · kilometres-electrifies · structurelle_an2_3
 
 Sécuriser la compatibilité du ciblage environnemental et social avec le marché intérieur, ainsi que le régime d'aides applicable aux entreprises après 2030.
 
@@ -1155,7 +1404,7 @@ Avant publication du barème et avant toute prolongation, Transports et affaires
 
 **En cas d’échec** — Corriger le ciblage ou suspendre l'aide aux entreprises pour les cohortes dépourvues de base.
 
-#### D027 · choc_offre_georgiste
+#### D027 · choc_offre_georgiste · structurelle_an2_3
 
 Auditer séparément la valeur du sol et le calendrier des valeurs locatives. Couvrir les reports et assurer la péréquation avant substitution.
 
@@ -1163,7 +1412,7 @@ La DGFiP teste les terrains comparables, l’articulation avec les valeurs locat
 
 **En cas d’échec** — Conserver la base antérieure et reporter la substitution dans les communes où la mesure et le traitement des recours ne sont pas opérationnels.
 
-#### D028 · choc_offre_georgiste
+#### D028 · choc_offre_georgiste · structurelle_an2_3
 
 Limitation législative encadrée du veto communal sur le PLU dans les pôles d'upzoning.
 
@@ -1171,7 +1420,7 @@ Avant d'annoncer les droits à bâtir, le Parlement fixe les gares éligibles, l
 
 **En cas d’échec** — Retirer de la prévision d'offre les logements supposant un droit nouveau et conserver les opérations déjà autorisables.
 
-#### D029 · service_public_foncier
+#### D029 · service_public_foncier · critique_an1
 
 Financer le besoin central consolidé de 3,489 Md€ par an avant couverture complémentaire et examiner les emprunts dans la trajectoire de dette.
 
@@ -1179,7 +1428,7 @@ Avant tout achat, Budget et Parlement financent le besoin, classent les offices 
 
 **En cas d’échec** — Limiter acquisitions et conventions aux crédits votés. Si un office sort du périmètre, recalculer ensemble loyers, subventions, investissements et service de dette.
 
-#### D030 · service_public_foncier
+#### D030 · service_public_foncier · critique_an1
 
 Création législative des Offices Fonciers Métropolitains et transfert encadré du permis en carence SRU.
 
@@ -1187,7 +1436,7 @@ Avant acquisition ou signature d'un permis transféré, le Parlement crée les o
 
 **En cas d’échec** — Suspendre les actes des offices et les permis fondés sur le transfert. Conserver l'autorité de signature existante.
 
-#### D031 · subsidiarite_incitative
+#### D031 · subsidiarite_incitative · structurelle_an2_3
 
 Vote d'un fonds pluriannuel MaPrimeRénov' et arbitrage TVA 20 % hors thermique conforme au droit UE.
 
@@ -1195,7 +1444,7 @@ Budget et Logement vérifient le champ des travaux hors thermique, les fuites d�
 
 **En cas d’échec** — Limiter les aides aux crédits disponibles. Retrancher le produit de TVA non sécurisé et geler les nouveaux droits fiscaux non financés.
 
-#### D032 · sobriete_reallocation
+#### D032 · sobriete_reallocation · accompagnement
 
 Stratégie d'attractivité des villes moyennes et gestion coordonnée des résidences secondaires littorales.
 
@@ -1203,7 +1452,7 @@ Avant objectifs de réallocation, collectivités et services logement-tourisme a
 
 **En cas d’échec** — Réduire les objectifs aux déménagements plausibles et suspendre les incitations sans destination résidentielle viable.
 
-#### D033 · sobriete_reallocation
+#### D033 · sobriete_reallocation · structurelle_an2_3
 
 Mesurer les plus-values additionnelles avant d’ouvrir les droits à la baisse temporaire des DMTO et fiabiliser les déclarations d’occupation.
 
@@ -1211,7 +1460,7 @@ La DGFiP rapproche mutations et occupation, identifie le surplus des plus-values
 
 **En cas d’échec** — Écarter les biens insuffisamment identifiés et suspendre les ouvertures de droits sans recette préalable. Conserver la compensation des droits déjà ouverts.
 
-#### D034 · reconversion-assuree
+#### D034 · reconversion-assuree · critique_an1
 
 Obtenir une microsimulation DSN non publique de l'assiette brute admissible, évaluer l'interaction avec les exonérations générales et intégrer l'incidence indirecte sur l'IS avant le vote.
 
@@ -1219,7 +1468,7 @@ L’Urssaf et la DGFiP apparient déclarations, employeurs et exonérations. Vé
 
 **En cas d’échec** — Limiter les nouvelles admissions aux moyens disponibles, sans retrancher une seconde fois la perte d’IS déjà inscrite.
 
-#### D035 · fin-carriere-amenagee
+#### D035 · fin-carriere-amenagee · structurelle_an2_3
 
 Consolider les pensions personnelles admissibles par individu à partir des données interrégimes appariées aux données fiscales, valider le rendement et vérifier le seuil de financement de 18,85 Md€ au scénario central.
 
@@ -1227,7 +1476,7 @@ Caisses et DGFiP apparient droits personnels et durée de liquidation par person
 
 **En cas d’échec** — Si l’assiette est insuffisante, faire voter la couverture du solde restant ou restreindre les ouvertures de droits, en préservant les engagements pris.
 
-#### D036 · groupements-employeurs
+#### D036 · groupements-employeurs · structurelle_an2_3
 
 Identifier des entreprises dont les calendriers d'activité et les besoins en compétences sont suffisamment complémentaires, tout en vérifiant la diversification des risques économiques.
 
@@ -1235,7 +1484,7 @@ Avant chaque CDI partagé, le groupement et les employeurs produisent calendrier
 
 **En cas d’échec** — Écarter le groupement insuffisamment diversifié et retirer les emplois continus correspondants de la cible.
 
-#### D037 · pacte-retraite-branche
+#### D037 · pacte-retraite-branche · structurelle_an2_3
 
 Adopter la dérogation expresse à l'article 83 du CGI, déterminer la fiscalité cohérente des rentes et vérifier par extraction DSN les assiettes et affiliations effectivement additionnelles. Obtenir avant consolidation l’avis de classement de l’Insee, avec Eurostat si nécessaire, sur l’autonomie de chaque véhicule et le partage des risques.
 
@@ -1243,7 +1492,7 @@ Avant affiliation, vérifier autonomie de gestion et portage des risques. Obteni
 
 **En cas d’échec** — En l’absence de dérogation, inscrire 0,0648 de moindre impôt au centre. Si le régime est public, reprendre les actifs, flux et engagements sans présenter les cotisations brutes comme un gage net.
 
-#### D038 · socle-primaire-garanti
+#### D038 · socle-primaire-garanti · structurelle_an2_3
 
 Sécuriser le financement pluriannuel du tutorat, des primes triennales et de la maintenance instrumentale, en vérifiant le coût employeur complet.
 
@@ -1251,7 +1500,7 @@ Avant extension, rapprocher programmes budgétaires, primes déjà promises et i
 
 **En cas d’échec** — Préserver le groupe de comparaison et les droits en cours. Ramener le nombre de places au minimum des capacités réelles et financées.
 
-#### D039 · filieres-scientifiques-nationales
+#### D039 · filieres-scientifiques-nationales · structurelle_an2_3
 
 Garantir les crédits annuels et suivre les autorisations d'engagement, les restes à payer postérieurs à 2032 et les coûts complets des plateformes.
 
@@ -1259,7 +1508,7 @@ Enseignement supérieur et Budget distinguent les 30 ouvertures des 90 sites exp
 
 **En cas d’échec** — Différer les sites sans personnel ou sans alimentation, maintenir les contrats déjà acquis et ne pas réutiliser leurs crédits pour financer le nouveau programme.
 
-#### D040 · garantie-territoriale-parcours
+#### D040 · garantie-territoriale-parcours · structurelle_an2_3
 
 Identifier les droits et financements existants après rupture d'apprentissage et délimiter précisément les prestations complémentaires de C4.
 
@@ -1267,7 +1516,7 @@ Avant versement, rectorat, opérateur de compétences et France Travail établis
 
 **En cas d’échec** — Suspendre les prestations C4 qui feraient doublon et maintenir l'orientation vers les droits déjà ouverts.
 
-#### D041 · garantie-territoriale-parcours
+#### D041 · garantie-territoriale-parcours · structurelle_an2_3
 
 Avant toute ouverture, sécuriser la couverture annuelle de l’État (0,4650 Md€) et des collectivités (0,2094 Md€) au central. Éliminer des comptes consolidés les compensations éventuelles de l’État et les concours entre organismes publics.
 
@@ -1275,7 +1524,7 @@ Avant toute ouverture, les rectorats et les exécutifs locaux rapprochent les cr
 
 **En cas d’échec** — Réserver les crédits aux droits déjà ouverts, suspendre les nouveaux circuits et publier le nombre de bassins qui restent sans desserte.
 
-#### D042 · choix-regule-contrats-locaux
+#### D042 · choix-regule-contrats-locaux · structurelle_an2_3
 
 Disposer d'une plateforme d'affectation auditable, sécurisée et conforme au RGPD, prévoyant une intervention humaine effective et des possibilités de recours.
 
@@ -1283,7 +1532,7 @@ Assurer un accueil physique, une décision humaine motivée et une procédure de
 
 **En cas d’échec** — Suspendre l’extension si les données manquent ou si l’indice de dissimilarité atteint la référence augmentée de 0,02 deux rentrées consécutives. Préserver les affectations acquises.
 
-#### D043 · disponibilite-nationale-soins
+#### D043 · disponibilite-nationale-soins · critique_an1
 
 Validation de l'assiette patronale par microsimulation Urssaf, de son interaction avec les allègements généraux et de la trajectoire de l'ONDAM.
 
@@ -1291,7 +1540,7 @@ Finances et Assurance maladie simulent la perte d’IS, les allègements et l’
 
 **En cas d’échec** — Geler les ouvertures non financées et préserver les équipes en place. Ne pas ajouter un rendement hospitalier hypothétique au financement.
 
-#### D044 · payeur-public-unique-essentiel
+#### D044 · payeur-public-unique-essentiel · critique_an1
 
 Microsimulation de la contribution patronale, des allègements généraux et de la perte de taxe de solidarité additionnelle associée aux garanties reprises.
 
@@ -1299,7 +1548,7 @@ Sécurité sociale et DGFiP vérifient primes, taxe de solidarité additionnelle
 
 **En cas d’échec** — Maintenir les prises en charge existantes. Reporter le transfert et retrancher toutes les recettes qui supposent son entrée en vigueur.
 
-#### D045 · payeur-public-unique-essentiel
+#### D045 · payeur-public-unique-essentiel · structurelle_an2_3
 
 Vérifier dans chaque bassin le recrutement net de 11 373 ETP de répit au centre et des personnels de soins, sans dégrader les services voisins.
 
@@ -1307,7 +1556,7 @@ Avant extension, Santé, Travail et les départements vérifient les recrutement
 
 **En cas d’échec** — Suspendre les admissions nouvelles à hauteur des heures non pourvues. Conserver les prestations engagées et réviser simultanément la dépense et le prélèvement.
 
-#### D046 · budget-territorial-soins
+#### D046 · budget-territorial-soins · critique_an1
 
 Assiette patronale validée, règles de péréquation entre bassins et neutralisation des flux internes aux administrations publiques selon SEC 2010.
 
@@ -1315,7 +1564,7 @@ Identifier par bénéficiaire la tâche de liaison, l’acte antérieur, le mont
 
 **En cas d’échec** — Sans rapprochement, conserver le financeur antérieur et retirer l’acte de la dotation. Récupérer les doublons auprès de la structure. Suspendre les nouvelles conventions insuffisamment financées.
 
-#### D047 · droit-tirage-domicile
+#### D047 · droit-tirage-domicile · structurelle_an2_3
 
 Amélioration de l'attractivité des métiers du domicile, rémunération et organisation des déplacements, gestion des horaires fractionnés et recrutement progressif d'environ 27 300 ETP au scénario central.
 
@@ -1323,7 +1572,7 @@ Par bassin, départements et branches reconstituent tournées, heures de prestat
 
 **En cas d’échec** — Réduire les cohortes nouvelles, réserver la continuité des droits servis et rouvrir le dialogue salarial avant de promettre des heures supplémentaires.
 
-#### D048 · droit-tirage-domicile
+#### D048 · droit-tirage-domicile · critique_an1
 
 Validation de l'assiette de contribution, du financement de l'extension des droits et des modalités de concours financiers aux départements.
 
@@ -1331,7 +1580,7 @@ Budget, départements et caisses vérifient le coût des tournées, le nombre de
 
 **En cas d’échec** — Recalculer le tarif d’extension, limiter les admissions nouvelles et saisir le Parlement du besoin des droits ouverts.
 
-#### D049 · execution-penale
+#### D049 · execution-penale · structurelle_an2_3
 
 Garantir une programmation pluriannuelle des investissements et des charges récurrentes, incluant la consolidation SEC 2010 et le financement après achèvement.
 
@@ -1339,7 +1588,7 @@ Avant marché de travaux, Justice et Budget font voter un échéancier consolid�
 
 **En cas d’échec** — Différer l'extension sans exploitation financée et exclure ses places des capacités utilisables.
 
-#### D050 · courtes-peines-milieu-ouvert
+#### D050 · courtes-peines-milieu-ouvert · structurelle_an2_3
 
 Disposer d'une offre d'hébergement temporaire compatible avec les obligations judiciaires, les distances professionnelles et la protection des victimes.
 
@@ -1347,7 +1596,7 @@ Avant proposition au juge, SPIP et opérateur confirment adresse disponible, dat
 
 **En cas d’échec** — Retirer cette place de l'offre judiciaire et présenter au juge les seules modalités matériellement réalisables.
 
-#### D051 · continuite-educative-sortie
+#### D051 · continuite-educative-sortie · accompagnement
 
 Garantir une activité scolaire accessible durant les mesures éducatives, la disponibilité des enseignants et le retour effectif vers un établissement scolaire ou de formation.
 
@@ -1355,7 +1604,7 @@ Avant mesure et avant sortie, rectorat et référent éducatif nomment l'enseign
 
 **En cas d’échec** — Organiser une activité transitoire encadrée et retirer les réintégrations sans place confirmée des résultats attendus.
 
-#### D052 · prevention-par-bassin
+#### D052 · prevention-par-bassin · accompagnement
 
 Définir les conventions de coopération, les responsabilités locales, les modalités de mutualisation et les critères de péréquation.
 
@@ -1363,7 +1612,7 @@ Avant recrutements, État et collectivités signent la convention désignant aut
 
 **En cas d’échec** — Reporter les recrutements et aménagements du bassin sans convention financée.
 
-#### D053 · enquetes-patrimoniales-nationales
+#### D053 · enquetes-patrimoniales-nationales · structurelle_an2_3
 
 Garantir la capacité des autorités judiciaires à diriger les enquêtes, traiter les recours, prononcer les décisions patrimoniales et permettre leur exécution. Financer séparément les besoins additionnels effectivement identifiés.
 
@@ -1371,7 +1620,7 @@ Avant montée en charge, Justice chiffre par juridiction les journées d'enquêt
 
 **En cas d’échec** — Échelonner le déploiement du vivier d'enquêteurs et retirer toute recette anticipée de saisie.
 
-#### D054 · enquetes-patrimoniales-nationales
+#### D054 · enquetes-patrimoniales-nationales · accompagnement
 
 Déployer des environnements documentaires sécurisés avec traçabilité des pièces, contrôle des habilitations et maîtrise des durées légales de conservation.
 
@@ -1379,7 +1628,7 @@ Avant dépôt des pièces, Justice et Intérieur réceptionnent un environnement
 
 **En cas d’échec** — Différer la migration des dossiers et conserver les circuits probatoires déjà autorisés.
 
-#### D055 · recours-et-controle-independant
+#### D055 · recours-et-controle-independant · accompagnement
 
 Définir les protocoles de transmission, d'articulation des enquêtes administratives et judiciaires, de préservation des preuves et de traitement des faits graves.
 
@@ -1387,7 +1636,7 @@ Avant ouverture des permanences, autorité indépendante et autorités judiciair
 
 **En cas d’échec** — Reporter le nouveau circuit commun et transmettre les cas graves par les voies juridiquement établies.
 
-#### D056 · recours-et-controle-independant
+#### D056 · recours-et-controle-independant · accompagnement
 
 Garantir la traçabilité des demandes, l'intégrité des pièces, le contrôle des accès et le respect des durées légales de conservation pour chaque catégorie de données.
 
@@ -1395,7 +1644,7 @@ Avant collecte, autorité de contrôle et responsable de traitement valident le 
 
 **En cas d’échec** — Suspendre la nouvelle collecte pour les catégories non validées et maintenir un dépôt recevable par le circuit existant.
 
-#### D057 · dissuasion-patrimoniale-ciblee
+#### D057 · dissuasion-patrimoniale-ciblee · structurelle_an2_3
 
 Contrôle des capacités SPIP, TIG, PNACO et protection des témoins.
 
@@ -1403,7 +1652,7 @@ Avant extension du programme, Justice rapproche les flux attendus des capacités
 
 **En cas d’échec** — Limiter l'extension aux dossiers et sanctions que les services peuvent effectivement traiter, sous réserve des décisions des magistrats.
 
-#### D058 · dissuasion-patrimoniale-ciblee
+#### D058 · dissuasion-patrimoniale-ciblee · accompagnement
 
 Grille des 150 spécialistes, moyens douaniers et contrôle conjoint des sites.
 
@@ -1411,7 +1660,7 @@ Avant redéploiement, Intérieur et Budget valident postes protégés, tableaux 
 
 **En cas d’échec** — Réduire la montée en charge des enquêtes spécialisées et retirer les postes comptés simultanément en patrouille.
 
-#### D059 · dissuasion-patrimoniale-ciblee
+#### D059 · dissuasion-patrimoniale-ciblee · structurelle_an2_3
 
 Voter la compensation entre administrations et, à défaut de redéploiements, un gage résiduel sur l’IS brut. Rendement à actualiser et non acquis.
 
@@ -1419,7 +1668,7 @@ Avant extension, Budget et Santé font voter la répartition des crédits par ad
 
 **En cas d’échec** — Écarter le rendement hypothétique et différer les tranches nouvelles hors socle de soins jusqu’à la couverture des paiements.
 
-#### D060 · depenalisation-sanitaire-integrale
+#### D060 · depenalisation-sanitaire-integrale · structurelle_an2_3
 
 Disponibilité médicale avant bascule nationale, supervision des IPA et contrôle des THA.
 
@@ -1427,7 +1676,7 @@ Avant la bascule nationale, les ARS attestent files, créneaux, effectifs réell
 
 **En cas d’échec** — Si un bassin reste en dehors des délais ou si 774 500 heures ne sont pas couvertes au flux central, suspendre la bascule nationale. Maintenir les soins et redéployer des professionnels qualifiés avant une nouvelle mesure.
 
-#### D061 · depenalisation-sanitaire-integrale
+#### D061 · depenalisation-sanitaire-integrale · structurelle_an2_3
 
 Place de logement livrée et accompagnée avant la bascule.
 
@@ -1435,7 +1684,7 @@ Avant la bascule sanitaire, préfets et opérateurs vérifient les clés remises
 
 **En cas d’échec** — Différer la bascule dans les bassins insuffisamment équipés. Retirer les places seulement promises et toute dépense déjà imputée à un autre programme.
 
-#### D062 · depenalisation-sanitaire-integrale
+#### D062 · depenalisation-sanitaire-integrale · critique_an1
 
 Vote des droits et financement des premières annuités.
 
@@ -1443,7 +1692,7 @@ Avant extension, Budget et Santé font voter les tarifs au volume fini, les autr
 
 **En cas d’échec** — Préserver les soins engagés, retrancher les produits indisponibles et différer l’extension jusqu’à l’ouverture des crédits de remplacement.
 
-#### D063 · monopole-public-cannabis-regule
+#### D063 · monopole-public-cannabis-regule · structurelle_an2_3
 
 Accords internationaux indispensables à la mise en vente après 2031.
 
@@ -1451,7 +1700,7 @@ Avant toute phase commerciale, Affaires étrangères et Justice produisent les a
 
 **En cas d’échec** — Maintenir seulement la phase de prévention et de contrôle. Interdire l’ouverture commerciale et n’affecter aucune recette hypothétique.
 
-#### D064 · monopole-public-cannabis-regule
+#### D064 · monopole-public-cannabis-regule · structurelle_an2_3
 
 Voter la compensation entre administrations et, à défaut de redéploiements, un gage résiduel sur l’IS brut. Rendement à actualiser et non acquis.
 
@@ -1459,7 +1708,7 @@ Avant extension, Budget et Santé font voter la répartition des crédits par ad
 
 **En cas d’échec** — Écarter le rendement hypothétique et différer les tranches nouvelles hors socle de soins jusqu’à la couverture des paiements.
 
-#### D065 · voie-associative-subsidiarite
+#### D065 · voie-associative-subsidiarite · structurelle_an2_3
 
 Compatibilité internationale de la culture et des remises en association.
 
@@ -1467,7 +1716,7 @@ Avant toute culture ou remise associative, Justice et Affaires étrangères atte
 
 **En cas d’échec** — Suspendre la culture et les remises. Conserver les interventions sanitaires licites et recalculer leur coût sans aucune ressource des clubs.
 
-#### D066 · tva-hebergement-cfe
+#### D066 · tva-hebergement-cfe · critique_an1
 
 Disposer d'un système opérationnel d'identification, de paiement et de recours permettant la compensation effective des ménages avant la hausse de TVA.
 
@@ -1475,7 +1724,7 @@ Avant hausse de TVA, DGFiP et opérateur payeur testent sur dossiers réels auto
 
 **En cas d’échec** — Reporter la hausse de TVA et le dégrèvement de CFE dépendant de son produit.
 
-#### D067 · renovation-par-redeploiement
+#### D067 · renovation-par-redeploiement · accompagnement
 
 Identifier le propriétaire, le maître d'ouvrage compétent, les engagements contractuels et le financement de l'entretien sur la durée de vie de chaque projet.
 
@@ -1483,7 +1732,7 @@ Avant chaque tranche, propriétaire public et maître d'ouvrage produisent titre
 
 **En cas d’échec** — Écarter l'actif sans titre ou entretien financé et limiter le redéploiement aux projets prêts.
 
-#### D068 · contribution-transmissions-cumulees
+#### D068 · contribution-transmissions-cumulees · critique_an1
 
 Créer un historique individuel prospectif sécurisé, rectifiable et compatible avec l'appariement des données fiscales, notariales et patrimoniales.
 
@@ -1491,7 +1740,7 @@ Avant liquidation, DGFiP, notariat et délégué à la protection des données v
 
 **En cas d’échec** — Différer le cumul individuel et exclure les transmissions non vérifiables du rendement prévu.
 
-#### D069 · fiscalite-dommages-agricoles
+#### D069 · fiscalite-dommages-agricoles · structurelle_an2_3
 
 Sécuriser la liquidation des prélèvements, les données d'éligibilité et le financement récurrent du besoin central de 0,760 Md€.
 
@@ -1499,7 +1748,7 @@ Avant perception et remises alimentaires, Agriculture, Budget et organismes liqu
 
 **En cas d’échec** — Maintenir les campagnes non validées à blanc et limiter les extensions aux crédits financés.
 
-#### D070 · transformation-proteines
+#### D070 · transformation-proteines · structurelle_an2_3
 
 Sécuriser la compatibilité des régimes d'aide, les procédures de notification et leur fondement juridique au-delà de 2029.
 
@@ -1507,7 +1756,7 @@ Avant octroi, Agriculture et affaires européennes identifient le régime de cha
 
 **En cas d’échec** — Suspendre les nouvelles attributions hors période couverte et recalculer les projets réalisables.
 
-#### D071 · transformation-proteines
+#### D071 · transformation-proteines · structurelle_an2_3
 
 Vérifier l'imputabilité fiscale par groupe économique et financer le besoin public récurrent central de 0,465 Md€.
 
@@ -1515,7 +1764,7 @@ Avant sélection des plateformes, DGFiP simule l'impôt disponible par groupe. B
 
 **En cas d’échec** — Retrancher les réductions non imputables des plans d'entreprise et différer les plateformes dont le financement ne tient plus.
 
-#### D072 · contrats-ecologiques-bassin
+#### D072 · contrats-ecologiques-bassin · structurelle_an2_3
 
 Disposer de bilans hydrologiques saisonniers fiables, de scénarios climatiques et de méthodes communes d'évaluation des restitutions et consommations nettes.
 
@@ -1523,7 +1772,7 @@ Avant fixation du plafond, agences de l'eau et services climat valident les bila
 
 **En cas d’échec** — Reporter les contrats dépendant du plafond incertain et poursuivre les observations sans créditer de volumes économisés.
 
-#### D073 · contrats-ecologiques-bassin
+#### D073 · contrats-ecologiques-bassin · structurelle_an2_3
 
 Garantir l'articulation des paiements avec la PAC, le droit de l'eau et les régimes d'aide applicables après 2029.
 
@@ -1531,7 +1780,7 @@ Avant contrat de cinq ans, Agriculture et agences établissent la référence r�
 
 **En cas d’échec** — Suspendre les contrats insuffisamment qualifiés et déduire les prestations déjà rémunérées.
 
-#### D074 · contrats-ecologiques-bassin
+#### D074 · contrats-ecologiques-bassin · structurelle_an2_3
 
 Sécuriser légalement le supplément hydrique et financer le solde annuel ainsi que les engagements contractuels résiduels après 2032.
 
@@ -1539,7 +1788,7 @@ Avant signature, Parlement et agences valident l'assiette nette, le partage avec
 
 **En cas d’échec** — Arrêter les nouvelles signatures au plafond financé et réserver les crédits nécessaires aux contrats déjà conclus.
 
-#### D075 · service-territorial-repas
+#### D075 · service-territorial-repas · structurelle_an2_3
 
 Organiser la participation volontaire des collectivités, les conventions financières, les responsabilités de régie et la continuité des services retenus.
 
@@ -1547,7 +1796,7 @@ Avant adaptation des cuisines, les assemblées locales approuvent participation,
 
 **En cas d’échec** — Retirer les points de service sans convention et ajuster achats alimentaires et recrutements au périmètre confirmé.
 
-#### D076 · service-territorial-repas
+#### D076 · service-territorial-repas · structurelle_an2_3
 
 Microsimuler l'assiette du RFR, sécuriser la contribution retenue et financer durablement le solde central de 0,550 Md€.
 
@@ -1555,7 +1804,7 @@ Avant lancement des régies, DGFiP simule la distribution du RFR, les interactio
 
 **En cas d’échec** — Limiter les ouvertures au nombre de repas finançables et retirer la recette non établie.
 
-#### D077 · calcul-strategique-public
+#### D077 · calcul-strategique-public · critique_an1
 
 Garantir la puissance disponible localement, les raccordements dédiés et les conditions environnementales des implantations, avec prise en compte des besoins concurrents et des possibilités d'effacement.
 
@@ -1563,7 +1812,7 @@ Avant achat des équipements, exploitant, gestionnaires de réseau et autorités
 
 **En cas d’échec** — Déplacer ou différer la paire de sites et retirer les capacités de calcul sans alimentation garantie.
 
-#### D078 · calcul-strategique-public
+#### D078 · calcul-strategique-public · structurelle_an2_3
 
 Inscrire les dépenses d'exploitation et les acquisitions par cohorte dans une programmation soutenable, après confirmation du classement SEC 2010.
 
@@ -1571,7 +1820,7 @@ Avant commande, Budget et opérateur documentent le classement SEC, l'échéanci
 
 **En cas d’échec** — Décaler une cohorte complète et son exploitation plutôt que d'annoncer une capacité de secours incomplète.
 
-#### D079 · diffusion-ia-par-les-metiers
+#### D079 · diffusion-ia-par-les-metiers · structurelle_an2_3
 
 Disposer pour les engagements postérieurs à 2030 d'un fondement juridique européen valide applicable aux aides et prestations économiques du programme.
 
@@ -1579,7 +1828,7 @@ Avant attribution engageant la période postérieure à 2030, Économie qualifie
 
 **En cas d’échec** — Borner les bons et prestations à la période et aux bénéficiaires juridiquement couverts.
 
-#### D080 · etat-acheteur-services-accessibles
+#### D080 · etat-acheteur-services-accessibles · accompagnement
 
 Organiser les responsabilités entre administrations, opérateurs sociaux et collectivités, rendre les détenteurs de données sources responsables de leur correction et assurer une répartition claire des crédits et agents supplémentaires.
 
@@ -1587,7 +1836,7 @@ Avant mise en service, administrations sources, caisses et collectivités signen
 
 **En cas d’échec** — Reporter la chaîne sans responsable de correction et conserver une voie de dépôt et de traitement assistée.
 
-#### D081 · etat-acheteur-services-accessibles
+#### D081 · etat-acheteur-services-accessibles · structurelle_an2_3
 
 Réaliser la microsimulation de la contribution sur l'IR, définir légalement l'assiette et intégrer une seule fois les recettes nouvelles dans la trajectoire fiscale consolidée.
 
@@ -1595,7 +1844,7 @@ Avant engagement informatique, DGFiP établit base, interactions et rendement. L
 
 **En cas d’échec** — Retirer la recette et phaser les modernisations selon les crédits de droit commun ouverts.
 
-#### D082 · continuite-numerique-territoriale
+#### D082 · continuite-numerique-territoriale · structurelle_an2_3
 
 Autoriser et organiser des conventions entre adhérents publics, répartir clairement les compétences, les propriétés d'actifs, les responsabilités opérationnelles et les engagements financiers.
 
@@ -1603,7 +1852,7 @@ Avant achat partagé, les adhérents publics valident l'habilitation à contract
 
 **En cas d’échec** — Exclure les adhérents ou actifs sans convention et redimensionner le marché de secours.
 
-#### D083 · continuite-numerique-territoriale
+#### D083 · continuite-numerique-territoriale · structurelle_an2_3
 
 Organiser la péréquation de l'État et les participations des membres, garantir le financement du fonctionnement et neutraliser les flux internes aux administrations dans le compte consolidé.
 
@@ -1611,7 +1860,7 @@ Avant adhésion, Budget et membres votent contributions et clé de péréquation
 
 **En cas d’échec** — Reporter les extensions non financées et éliminer les participations internes du total de dépenses finales.
 
-#### D084 · garantie-nationale-acces
+#### D084 · garantie-nationale-acces · structurelle_an2_3
 
 Obtenir une microsimulation DGFiP des fractions excédentaires d'impôt net par foyer, sécuriser le supplément fiscal et ajuster les crédits aux recettes confirmées.
 
@@ -1619,7 +1868,7 @@ Avant attribution des créneaux, DGFiP microsimule les tranches et leur cumul av
 
 **En cas d’échec** — Retirer la recette non confirmée et réduire les nouvelles conventions d'accès à l'enveloppe disponible.
 
-#### D085 · creation-travail-diffusion
+#### D085 · creation-travail-diffusion · structurelle_an2_3
 
 Reconstituer les ventes finales effectivement taxables hors taxes, décomposer les offres vidéo groupées et distinguer le nouveau point de taxe des recettes déjà prévues dans le tendanciel.
 
@@ -1627,7 +1876,7 @@ Avant vote des aides, DGFiP et organismes de collecte rapprochent ventes finales
 
 **En cas d’échec** — Retirer les ventes non ventilables du rendement prudent et limiter les engagements par œuvre.
 
-#### D086 · creation-travail-diffusion
+#### D086 · creation-travail-diffusion · structurelle_an2_3
 
 Sécuriser la contribution audiovisuelle transfrontalière et son affectation, les nouveaux régimes d'aides d'État et les accords de circulation des œuvres.
 
@@ -1635,7 +1884,7 @@ Avant prélèvement et subvention, Culture et affaires européennes établissent
 
 **En cas d’échec** — Suspendre le volet transfrontière non sécurisé et limiter aides et diffusion aux ressources et droits acquis.
 
-#### D087 · priorite-usages-residents
+#### D087 · priorite-usages-residents · accompagnement
 
 Disposer de données légalement accessibles sur l'usage antérieur des biens, les logements vacants, les ventes, les baux annuels et la tension résidentielle réelle dans chaque zone.
 
@@ -1643,7 +1892,7 @@ Avant zonage, collectivités et DGFiP documentent les accès autorisés, rapproc
 
 **En cas d’échec** — Retirer les zones ou catégories insuffisamment documentées et suspendre les restrictions correspondantes.
 
-#### D088 · priorite-usages-residents
+#### D088 · priorite-usages-residents · structurelle_an2_3
 
 Voter l'habilitation fiscale et reconstituer les nuitées-personnes de pointe imposables par catégorie, régime, exemption et niveau de recouvrabilité.
 
@@ -1651,7 +1900,7 @@ Avant délibération tarifaire, Parlement, collectivités et collecteurs reconst
 
 **En cas d’échec** — Reporter la contribution et les investissements de saturation gagés sur son produit.
 
-#### D089 · destinations-emploi-annuel
+#### D089 · destinations-emploi-annuel · accompagnement
 
 Établir des bilans annuels eau-énergie et des scénarios climatiques compatibles avec toute la durée d'exploitation des projets et des actifs.
 
@@ -1659,7 +1908,7 @@ Avant contrat de destination, exploitant, agence de l'eau et services énergie t
 
 **En cas d’échec** — Écarter l'actif non viable ou réduire sa capacité et réévaluer les emplois annuels promis.
 
-#### D090 · destinations-emploi-annuel
+#### D090 · destinations-emploi-annuel · structurelle_an2_3
 
 Sécuriser l'habilitation fiscale, l'assiette des nuitées recouvrables, le financement de la solidarité et le classement institutionnel du prêteur hors APU.
 
@@ -1667,7 +1916,7 @@ Avant prêt ou aide, Parlement et collectivités valident habilitation, nuitées
 
 **En cas d’échec** — Retirer les recettes non sécurisées, consolider le prêteur si nécessaire et reporter les opérations dont le coût révisé est sans couverture.
 
-#### D091 · garantie-nationale-de-service
+#### D091 · garantie-nationale-de-service · structurelle_an2_3
 
 Ouvrir des crédits permanents et organiser la redistribution des concours à enveloppe constante, avec consolidation des flux internes aux administrations publiques.
 
@@ -1675,7 +1924,7 @@ Avant reprise des dossiers, Budget et ministères votent les crédits de personn
 
 **En cas d’échec** — Retarder l'extension des garanties aux démarches sans capacité d'instruction permanente.
 
-#### D092 · parlement-de-coalition
+#### D092 · parlement-de-coalition · structurelle_an2_3
 
 Définir une trajectoire financière commune, organiser le chiffrage des engagements et inscrire les dépenses de continuité dans un dispositif budgétaire constitutionnellement autorisé.
 
@@ -1683,7 +1932,7 @@ Avant application du nouveau régime, Gouvernement et Parlement établissent tra
 
 **En cas d’échec** — Suspendre le nouveau mécanisme provisoire et différer les engagements facultatifs dépourvus d'autorisation financière.
 
-#### D093 · bassins-de-vie-responsables
+#### D093 · bassins-de-vie-responsables · critique_an1
 
 Définir précisément les compétences de planification, d'instruction et de signature, ainsi que le traitement des demandes en cours et les responsabilités de recours.
 
@@ -1691,7 +1940,7 @@ Avant transfert, État et collectivités dressent une table juridique des compé
 
 **En cas d’échec** — Différer la délégation de signature et confier les dossiers en cours à l'autorité encore compétente.
 
-#### D094 · bassins-de-vie-responsables
+#### D094 · bassins-de-vie-responsables · critique_an1
 
 Évaluer et compenser les charges transférées, financer les dépenses finales supplémentaires et vérifier les marges fiscales effectives des territoires candidats.
 
@@ -1699,7 +1948,7 @@ Avant transfert, Budget et assemblées candidates évaluent charges reprises, d�
 
 **En cas d’échec** — Reporter les transferts non compensés et retirer les économies nationales dépendant d'un transfert de charge.
 
-#### D095 · pactes-territoriaux-soumis-au-vote
+#### D095 · pactes-territoriaux-soumis-au-vote · critique_an1
 
 Définir une péréquation financée, garantir les crédits nécessaires aux droits obligatoires et vérifier les bases foncières, exonérations, plafonds et marges légales de taux avant tout vote.
 
@@ -1707,7 +1956,7 @@ Avant référendum, DGFiP et collectivités certifient bases, exonérations et m
 
 **En cas d’échec** — Retirer du scrutin les engagements facultatifs infaisables et maintenir le financement distinct des droits obligatoires.
 
-#### D096 · pactes-territoriaux-soumis-au-vote
+#### D096 · pactes-territoriaux-soumis-au-vote · structurelle_an2_3
 
 Qualifier le statut européen des territoires, vérifier les exemptions applicables à la date d'octroi des aides et accomplir les notifications requises avant mise à exécution.
 
@@ -1715,7 +1964,7 @@ Avant octroi, collectivité et services de l'État vérifient statut du territoi
 
 **En cas d’échec** — Différer uniquement les aides dépourvues de fondement et recalculer le financement du pacte.
 
-#### D097 · plafond-professionnel-national
+#### D097 · plafond-professionnel-national · accompagnement
 
 Disposer de capacités juridictionnelles et de conseil suffisantes pour garantir des recours effectifs et traiter les dossiers complexes.
 
@@ -1723,7 +1972,7 @@ Avant application du contingent, Justice, juridictions compétentes et opérateu
 
 **En cas d’échec** — Différer la montée en charge administrative et financer les recours sur les décisions déjà prises.
 
-#### D098 · recrutement-engagement-territorial
+#### D098 · recrutement-engagement-territorial · accompagnement
 
 Vérifier la faisabilité des trajets aux horaires effectivement travaillés et identifier le financement de toute desserte supplémentaire nécessaire.
 
@@ -1731,7 +1980,7 @@ Avant priorité de recrutement, employeur et autorité organisatrice vérifient 
 
 **En cas d’échec** — Retirer la priorité pour les offres inaccessibles ou modifier les horaires avec l'employeur avant réexamen.
 
-#### D099 · recrutement-engagement-territorial
+#### D099 · recrutement-engagement-territorial · accompagnement
 
 Disposer d'un inventaire fiable des logements disponibles, de leur occupation, de leur rotation et des opérations immobilières déjà financées.
 
@@ -1739,7 +1988,7 @@ Avant labellisation du recrutement, intercommunalité et bailleurs vérifient pa
 
 **En cas d’échec** — Écarter les offres non logées et déduire les rénovations déjà financées de l'enveloppe de recrutement.
 
-#### D100 · garantie-nationale-formation
+#### D100 · garantie-nationale-formation · accompagnement
 
 Disposer de formateurs spécialisés, d'outils de diagnostic pédagogique et de capacités d'évaluation des niveaux linguistiques initiaux et finaux.
 
@@ -1747,7 +1996,7 @@ Avant garantie de place, opérateurs de formation et services d'intégration val
 
 **En cas d’échec** — Échelonner les inscriptions sur les places encadrées et exclure des résultats les progressions non mesurées.
 
-#### D101 · garantie-nationale-formation
+#### D101 · garantie-nationale-formation · accompagnement
 
 Coordonner les locaux, les opérateurs territoriaux et l'offre effective de garde, sans évincer les familles déjà inscrites.
 
@@ -1755,7 +2004,7 @@ Avant convocation, préfecture, collectivités et opérateurs confirment salle, 
 
 **En cas d’échec** — Déplacer les sessions ou financer des places additionnelles avant d'exiger la présence du parent.
 
-#### D102 · formalisation-travail-resident
+#### D102 · formalisation-travail-resident · structurelle_an2_3
 
 Assurer l'accès aux données de déclaration sociale, aux règles d'allègement, aux capacités d'inspection et à la mesure des droits à retraite acquis.
 
@@ -1763,7 +2012,7 @@ Avant généralisation, Urssaf, inspection du travail et caisses de retraite ét
 
 **En cas d’échec** — Écarter les recettes sociales non vérifiées et limiter l'extension aux dossiers contrôlables avec financement brut assuré.
 
-#### D103 · formalisation-travail-resident
+#### D103 · formalisation-travail-resident · accompagnement
 
 Mettre en place des rapprochements de données juridiquement autorisés avec habilitations distinctes pour le séjour, l'inspection et le recouvrement.
 
@@ -1771,7 +2020,7 @@ Avant appariement, responsables des trois traitements et délégués à la prote
 
 **En cas d’échec** — Suspendre l'appariement et poursuivre uniquement les instructions individuelles réalisables par des échanges autorisés.
 
-#### D104 · reserve-civile-europeenne
+#### D104 · reserve-civile-europeenne · accompagnement
 
 Définir les services énergétiques civils prioritaires, les durées maximales tolérables d'interruption, les caractéristiques des réseaux et les capacités d'interconnexion.
 
@@ -1779,7 +2028,7 @@ Avant réservation européenne, services énergie, opérateurs de réseaux et au
 
 **En cas d’échec** — Retirer les réservations inutilisables dans le délai requis et réévaluer la couverture civile sur les moyens disponibles.
 
-#### D105 · substitution-civile-avec-allies
+#### D105 · substitution-civile-avec-allies · accompagnement
 
 Identifier les utilisateurs, fournisseurs amont, composants critiques, installations d'essai existantes et possibilités de qualification industrielle indépendante.
 

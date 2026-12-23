@@ -154,10 +154,11 @@ def test_crossed_balances_and_category_totals(edition, portfolios):
         bridge.compute(*portfolios)
 
 
-def test_draft_baseline_and_jury_seals(edition, monkeypatch):
+def test_publication_status_and_jury_seals(edition, monkeypatch):
     aggregate, audit, _ = edition
     facts = aggregate.read(audit.DETERMINISTIC)
-    assert facts["synthese"]["provisoire"]
+    verdict = aggregate.global_review(aggregate.read(audit.OUT / "jury/global.json"))["verdict"]
+    assert facts["synthese"]["provisoire"] == (verdict != "SOLID")
     assert audit.synthesis() == audit.OUT
     aggregate.verify_inputs(facts)
     # Simuler un avis modifié tout en conservant les dossiers évalués.

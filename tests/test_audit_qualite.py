@@ -383,3 +383,55 @@ def test_hard_conflict_is_counted_and_rejected(modules):
     assert audit.active_conflicts(program, matrix) == 1
     with pytest.raises(ValueError, match="conflit bloquant"):
         audit.check_programs(scenarios, audit.build_audit(), matrix, audit.read_json(directory / audit.MACRO))
+
+
+def test_extract_synthesis_from_markdown_and_structured_data(modules, tmp_path):
+    audit, _ = modules
+    for name in audit.SOURCE_FILES:
+        path = tmp_path / name
+        path.parent.mkdir(exist_ok=True, parents=True)
+        path.write_text("{}" if name.endswith(".json") else "RAS", encoding="utf-8")
+    (tmp_path / audit.MACRO).write_text(json.dumps({
+        "liens": ["https://example.test/a#table", "https://example.test/b?a=2"]}), encoding="utf-8")
+    (tmp_path / "registre-financement.md").write_text(
+        "[Étude](https://example.test/a#p2) et [annexe](https://example.test/a#p3).", encoding="utf-8")
+    (tmp_path / "rapport-audit.md").write_text("https://example.test/archive", encoding="utf-8")
+    assert audit.synthesis_sources(tmp_path) == {
+        "https://example.test/a": [audit.MACRO, "registre-financement.md"],
+        "https://example.test/b?a=2": [audit.MACRO],
+    }
+
+
+def test_union_is_deduplicated_and_checked(modules):
+    audit, aggregate = modules
+    facts = aggregate.read(audit.DETERMINISTIC)
+    extra = facts["liens_synthese"]
+    assert extra.keys() == audit.synthesis_sources(audit.OUT).keys()
+    assert extra.keys() - facts["liens"].keys()
+    shared = extra.keys() & facts["liens"].keys()
+    assert shared
+    union = facts["liens"] | extra
+    assert facts["http_global"] == audit.summary(union, union)
+    assert facts["http_global"]["total"] == facts["http"]["total"] + len(extra) - len(shared)
+    facts["http_global"]["total"] += 1
+    with pytest.raises(ValueError, match="union"):
+        aggregate.verify_inputs(facts)
+    facts["http_global"]["total"] -= 1
+    extra[next(iter(shared))] = {"statut": "erreur-simulée"}
+    with pytest.raises(ValueError, match="même ressource"):
+        aggregate.verify_inputs(facts)
+
+
+def test_financing_verdict_comparison(modules):
+    audit, aggregate = modules
+    published = aggregate.read(audit.OUT / "audit-qualite.json")
+    comparison = aggregate.macro_comparison(published)
+    assert comparison == published["comparatif_financement"]
+    assert comparison["avant"]["verdict"] == "A_RENFORCER"
+    assert comparison["avant"]["http_global"] is None
+    assert comparison["apres"]["verdict"] == published["revue_globale"]["verdict"]
+    assert len(comparison["apres"]["programmes"]) == 4
+    assert sum(sum(p["conditions"].values()) for p in comparison["apres"]["programmes"]) == 105
+    published["synthese"]["provisoire"] = not published["synthese"]["provisoire"]
+    with pytest.raises(ValueError, match="divergent"):
+        aggregate.macro_comparison(published)

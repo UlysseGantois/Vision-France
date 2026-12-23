@@ -9,10 +9,13 @@ import posixpath
 import re
 import subprocess
 import sys
+from copy import deepcopy
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 import passage_budgetaire as bridge
+import simulate_macro_trajectories as simulator
+import macro_tables
 from audit_manifests import (
     AUDIT, CONVENTION, FLOWS, LEVELS, OUT, ROOT, budget, build_audit, normalize, read_json, require,
 )
@@ -107,6 +110,22 @@ PUBLISHED = {
                                        budget=obj(depenses=TRIPLE, recettes=TRIPLE, solde_net=TRIPLE)), 4, 4)),
     REVIEW: obj(**CRITIQUE, resolutions=array(obj(issue_id=TEXT, correction=TEXT))),
 }
+
+# Les archives sans projection conservent le contrat initial. La publication
+# enrichie doit ensuite reproduire exactement chaque sortie du simulateur.
+PUBLISHED[MACRO] = deepcopy(SCHEMAS[MACRO])
+PUBLISHED[MACRO]["properties"]["simulation"] = {
+    "type": "object",
+    "required": ["base", "oat", "europe", "reponses", "csg", "tva", "retraites",
+                 "baremes", "priorites", "depenses_civiles", "assiettes"],
+}
+PUBLISHED[SCENARIOS] = deepcopy(PUBLISHED[SCENARIOS])
+_P = PUBLISHED[SCENARIOS]["properties"]["programmes"]["items"]["properties"]
+_P["simulation"] = {"type": "object", "required": ["code", "chemins", "ressources", "arbitrage"]}
+_P["calendrier"]["items"]["properties"]["dette_cible_h_pct"] = NUM
+_P["conditions_suspensives"]["items"]["properties"].update(
+    criticite=enum("critique_an1", "structurelle_an2_3", "accompagnement"),
+    intitule=TEXT, motif_priorite=TEXT)
 
 
 def validate(schema, data, name):
@@ -273,9 +292,16 @@ def consolidate(program, audit, matrix, macro):
                     (target in rule["compatibles"] or target in rule["sous_conditions"]),
                     f"{pid} : {dep['id']} incompatible ({dep['variante']} vers {target})")
             if target in rule["sous_conditions"]:
-                prerequisites.append(dict(id=dep["id"], variante=dep["variante"], variante_cible=target,
-                                          condition=dep["condition"], avant_execution=rule["avant_execution"],
-                                          si_echec=rule["si_echec"]))
+                item = dict(id=dep["id"], variante=dep["variante"], variante_cible=target,
+                            condition=dep["condition"], avant_execution=rule["avant_execution"],
+                            si_echec=rule["si_echec"])
+                if "simulation" in macro:
+                    rank = macro["simulation"]["priorites"][dep["id"]]
+                    critical = rank["criticite"] == "critique_an1"
+                    fields = {"criticite", "intitule", "motif_priorite"} if critical else {"criticite"}
+                    require(set(rank) == fields, f"{dep['id']} : classement ou justification incorrecte")
+                    item.update(rank)
+                prerequisites.append(item)
     active = [r for r in macro["corrections"] if set(r["variantes_requises"]) <= selected]
     flows = {}
     for k in FLOWS:
@@ -301,6 +327,16 @@ def check_programs(data, audit, matrix, macro, *, enrich=False):
             program.update(expected)
         for key, value in expected.items():
             require(program[key] == value, f"{pid} : {key} incohérent, attendu {str(value)[:500]}")
+        if "simulation" in macro:
+            count = sum(x["criticite"] == "critique_an1" for x in expected["conditions_suspensives"])
+            require(5 <= count <= 8 and "simulation" in program
+                    and all("dette_cible_h_pct" in y for y in program["calendrier"]),
+                    f"{pid} : priorités ou trajectoire manquantes")
+        else:
+            require("simulation" not in program, f"{pid} : simulation sans hypothèses")
+    if "simulation" in macro:
+        ids = unique((g["id"] for p in programs for g in p["conditions_suspensives"]), "Conditions")
+        require(ids == set(macro["simulation"]["priorites"]), "Conditions sans sélection")
 
 
 def annex(scenarios):
@@ -327,7 +363,8 @@ def annex(scenarios):
                   "Chaque programme reste soumis aux conditions citées sous son tableau. "
                   "Les recettes associées restent conditionnelles jusqu’à vérification."]
         for key, gate in sorted(gates.items()):
-            lines += ["", f"#### {key} · {gate['variante']}", "", gate["condition"],
+            level = " · " + gate["criticite"] if "criticite" in gate else ""
+            lines += ["", f"#### {key} · {gate['variante']}{level}", "", gate["condition"],
                       "", gate["avant_execution"], "", "**En cas d’échec** — " + gate["si_echec"]]
     return "\n".join(lines).rstrip()
 
@@ -372,6 +409,13 @@ def check(directory=OUT, *, final=True):
     check_book(data[BOOK], data[SCENARIOS])
     if (directory / bridge.BRIDGE).is_file():
         bridge.check(directory, audit, data[MACRO], data[SCENARIOS], data[COHERENCE])
+    if "simulation" in data[MACRO]:
+        inputs = read_json(directory / bridge.BRIDGE)
+        simulator.verify(audit, data[MACRO], data[SCENARIOS], inputs)
+        macro_tables.verify(directory, audit, data[MACRO], data[SCENARIOS],
+                            data[COHERENCE], data[BOOK])
+        check_document_urls(macro_tables.REGISTER,
+                            (directory / macro_tables.REGISTER).read_text(encoding="utf-8-sig"), allowed)
     if final:
         check_review(data[REVIEW], data[SCENARIOS], True)
 

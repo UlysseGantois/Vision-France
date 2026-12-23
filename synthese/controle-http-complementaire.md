@@ -1,8 +1,35 @@
-# Vérification complémentaire des sources · 23 décembre 2026
+# Contrôle complémentaire des sources · 23 décembre 2026
 
-Le [rapport d’audit](rapport-audit.md) conserve les taux obtenus à la première réponse. Les vérifications suivantes documentent cette mesure fixe. Les réponses peuvent changer selon l’heure, la méthode HTTP et la disponibilité des serveurs. Le résultat ne préjuge pas du contenu scientifique des pages.
+## Mesure après la revue du financement
 
-## Distinguer les changements du corpus des variations du réseau
+Le [rapport d’audit](rapport-audit.md) conserve les 1 474 premières réponses ou tentatives du `2026-12-23T14:11:47+00:00`. Le second passage terminé à 14 h 19 UTC porte uniquement sur les 56 redirections et les 61 autres incidents. Les 259 refus 403 initiaux ont été respectés. Une requête GET sous Node.js demande les octets 0 à 2 047 sur des hôtes HTTPS publics, avec validation du certificat, deux accès simultanés au plus par hôte, onze secondes d’inactivité admises et six requêtes au plus par chaîne. L’arrêt sur une redirection hors HTTPS conserve le dernier code reçu.
+
+| Groupe de départ | URL | 200 | 206 | 403 | Autres observations au second passage |
+|---|---:|---:|---:|---:|---|
+| Redirections | 56 | 23 | 17 | 11 | Deux 302, une 400, une 405 et une connexion interrompue |
+| Incidents hors refus d’accès | 61 | 26 | 3 | 0 | 27 délais dépassés, trois connexions interrompues, un échec de certificat et une 500 |
+| Dont redirections de synthèse | 5 | 0 | 2 | 3 | Deux PDF de la Bundesbank et trois refus du Trésor |
+| Dont incidents de synthèse | 11 | 5 | 3 | 0 | Trois délais dépassés sur le site de la Cour des comptes |
+
+Les deux dernières lignes sont comprises dans les deux premières. Aucune réponse 404 ou 410 ni erreur DNS observée au second passage. Les codes 206 signalent un transfert partiel. Un accès HTTP réussi ne vérifie pas le contenu d’une source. Les requêtes restées sans réponse sont indéterminées.
+
+### Trois documents de synthèse consultés séparément
+
+Les documents suivants ont pu être ouverts dans le lecteur de recherche web malgré le délai dépassé localement. Les références du [registre](registre-financement.md) conservent leurs adresses directes.
+
+- A07 · Conseil des prélèvements obligatoires, *Quel avenir pour la fiscalité de l’énergie ?*, juin 2026, 152 pages.
+- N03 · Cour des comptes, *Les retraites*, novembre 2026, 37 pages.
+- N04 · Cédric Dutruel et Valentine Verzat, *La place de la taxe sur la valeur ajoutée dans les finances publiques*, rapport particulier 2 pour le Conseil des prélèvements obligatoires, décembre 2022, mis en ligne en février 2023, 100 pages. Les auteurs engagent leur seule responsabilité.
+
+### Version datée du thème 12
+
+L’ancienne version imprimable de l’Insee du 7 décembre répond 500 en HEAD et GET. L’Insee publie une nouvelle version sous un nom de fichier daté. La [page de la publication](https://www.insee.fr/fr/statistiques/8996963) renvoie au [PDF du 21 décembre](https://www.insee.fr/fr/statistiques/fichier/8996963/insee_debat2027_20261221.pdf). La page 108 confirme les deux coefficients de Gini 2024 cités à l’indicateur 20 du dossier. Les deux accès de secours ont répondu 200 au contrôle HTTP et à la consultation, hors dénominateur de l’audit des publications. Le dossier et le manifeste évalués restent inchangés.
+
+## Historique du contrôle au commit `4caaa7a`
+
+Les sections suivantes décrivent la situation avant la revue du financement. Les réponses peuvent changer selon l’heure, la méthode HTTP et la disponibilité des serveurs.
+
+### Distinguer les changements du corpus des variations du réseau
 
 Comparaison de l’audit réseau du commit `82928c8` et de la mesure du `2026-12-23T12:23:26+00:00`. Les URL sont rapprochées sans leur fragment, avec leur chaîne de requête. Une publication déplacée change donc de groupe.
 
@@ -15,7 +42,7 @@ Comparaison de l’audit réseau du commit `82928c8` et de la mesure du `2026-12
 
 Les 29 adresses cassées du [diagnostic V1](instantane-audit/liens-v1.md) ont quitté le corpus actif. Sur les 1 093 adresses communes, 65 de plus ont renvoyé un code 2xx ou 3xx. La progression du taux global ne peut donc pas être attribuée aux seules corrections éditoriales.
 
-## Second passage par GET
+### Second passage par GET
 
 Chaque adresse signalée en redirection ou en incident hors refus d’accès a été retestée en GET, sans modifier le premier relevé. Les requêtes se limitaient aux serveurs publics HTTP ou HTTPS, avec deux accès simultanés maximum par hôte, un délai de neuf secondes et sept requêtes au plus par chaîne. Les refus 403 du relevé initial ont été respectés. Une adresse peut réagir différemment en HEAD et en GET.
 
@@ -24,7 +51,7 @@ Chaque adresse signalée en redirection ou en incident hors refus d’accès a �
 
 Le rapport annuel 2025 de la Cour des comptes, cité dans le thème 14, a été récupéré intégralement lors de la recherche de la nouvelle adresse puis a dépassé le délai lors de l’audit. Le PDF examiné contient 5 249 342 octets, empreinte SHA-256 `fa5841d6ab590bdbf6170cca300c8918e55da85af114d0478fdc63b4e3ec825b`. Le délai reste inscrit au relevé.
 
-### Les douze redirections sans confirmation finale en 200
+#### Les douze redirections sans confirmation finale en 200
 
 | Thèmes | Premier passage | GET complémentaire | Ressource |
 |---|---|---|---|
@@ -41,7 +68,7 @@ Le rapport annuel 2025 de la Cour des comptes, cité dans le thème 14, a été 
 | 14 | 301 | 301 → 405 | [www.hbs.edu · download.aspx](https://www.hbs.edu/ris/download.aspx?name=24-013.pdf) |
 | 18 | 303 | 303 → 400 | [www.auswaertiges-amt.de · china-228916](https://www.auswaertiges-amt.de/en/aussenpolitik/laenderinformationen/china-node/china-228916) |
 
-### Les 37 autres incidents persistants
+#### Les 37 autres incidents persistants
 
 | Thèmes | Premier passage | GET complémentaire | Ressource |
 |---|---|---|---|
@@ -83,7 +110,7 @@ Le rapport annuel 2025 de la Cour des comptes, cité dans le thème 14, a été 
 | 17 | connexion | connexion coupée | [www.urssaf.fr · reduction-generale-cotisation.html](https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/reduction-generale-cotisation.html) |
 | 18 | connexion | connexion coupée | [www.bundesverfassungsgericht.de · bvg23-101.html](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/EN/2023/bvg23-101.html) |
 
-### Adresses revenues en 200
+#### Adresses revenues en 200
 
 | Thèmes | Premier passage | GET complémentaire | Ressource |
 |---|---|---|---|
@@ -107,7 +134,7 @@ Le rapport annuel 2025 de la Cour des comptes, cité dans le thème 14, a été 
 | 17 | connexion | 200 | [dares.travail-emploi.gouv.fr · Les%20m%C3%A9tiers%20en%202030%20quelles%2](https://dares.travail-emploi.gouv.fr/sites/default/files/5f8c3051f69759a0a71c9c9db99fba2d/Les%20m%C3%A9tiers%20en%202030%20quelles%20perspectives%20de%20recrutement%20en%20r%C3%A9gion%20-%20Le%20rapport.pdf) |
 | 17 | timeout | 200 | [www.oecd.org · component-8.html](https://www.oecd.org/en/publications/international-migration-outlook-2021_29f23e9d-en/full-report/component-8.html) |
 
-## Sources propres à la synthèse
+### Sources propres à la synthèse
 
 Les sept fichiers de synthèse et la ventilation contiennent 42 adresses distinctes, dont sept déjà contrôlées dans les thèmes. Les 35 autres ont fait l’objet d’un contrôle séparé. Sur ces 42 adresses, 32 ont répondu 2xx, quatre 3xx, cinq 403 et une a dépassé le délai. Aucun échec DNS, 404 ou 410. Ces résultats ne modifient pas le dénominateur de 1 379 ressources sectorielles.
 

@@ -32,6 +32,9 @@ SNAPSHOT = "instantane-audit"
 REVIEWED = "empreintes-audit.json"
 THEME_FILES = ("manifest.json", "dossier.md", "notes/04_critique.md")
 SYNTHESIS_FILES = (MATRIX, MACRO, SCENARIOS, "coherence-budgetaire.md")
+SOURCE_FILES = (*SYNTHESIS_FILES, "rapport-interdependances.md", "scenarios-globaux.md",
+                "critique-finale.json", "ventilation-programmes.json", "registre-financement.md",
+                "_input_audit.json", "jury/global.json")
 FILES = ("01_etat_des_lieux.md", "02_benchmarks.md", "03_variantes_v1.md", "04_critique.md")
 USER_AGENT = "Mozilla/5.0 (compatible; VisionFrance/1.0; verification de references)"
 LOCAL = {"reseau_interdit", "non_controle"}
@@ -86,6 +89,19 @@ def extract(text):
 
 def resource(link):
     return link.partition("#")[0]
+
+
+def synthesis_sources(directory):
+    """Corpus publié, hors archives et sorties du contrôle HTTP lui-même."""
+    current = (directory / "registre-financement.md").exists()
+    files = SOURCE_FILES if current else SYNTHESIS_FILES
+    found = {}
+    for filename in files:
+        path = directory / filename
+        texts = strings(read_json(path)) if path.suffix == ".json" else [path.read_text(encoding="utf-8-sig")]
+        for url in {resource(link) for text in texts for link in extract(text)}:
+            found.setdefault(url, []).append(filename)
+    return dict(sorted(found.items()))
 
 
 def inspect_theme(tid):
@@ -248,20 +264,30 @@ def run(workers, timeout):
     if validator.returncode:
         raise ValueError(validator.stdout + validator.stderr)
     audit = build_audit()
-    scenarios = check_scenarios(audit, synthesis())
+    directory = synthesis()
+    scenarios = check_scenarios(audit, directory)
+    citations = synthesis_sources(directory)
     themes = [inspect_theme(tid) for tid in audit["themes"]]
     all_links = {url for row in themes for url in row["urls"]}
-    results = check_urls(all_links, workers, timeout)
+    thematic = {resource(link) for link in all_links}
+    results = check_urls(thematic | set(citations), workers, timeout)
     for row in themes:
         row["http"] = summary(row["urls"], results)
     payload = {
         "date_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "validation": {"strict_all": True, "sortie": validator.stdout.strip(),
                        "references_sans_url": audit["references_sans_url"]},
-        "synthese": scenarios, "themes": themes, "http": summary(all_links, results), "liens": results,
+        "synthese": scenarios, "themes": themes,
+        "http": summary(thematic, results),
+        "liens": {k: v for k, v in results.items() if k in thematic},
+        "references_synthese": citations,
+        "liens_synthese": {k: results[k] for k in citations},
+        "http_synthese": summary(citations, results),
+        "http_global": summary(results, results),
     }
     atomic_write(DETERMINISTIC, encode_json(payload))
-    print(json.dumps(payload["http"], ensure_ascii=False))
+    for group in ("http", "http_synthese", "http_global"):
+        print(group, json.dumps(payload[group], ensure_ascii=False))
     return payload
 
 
@@ -274,7 +300,7 @@ if __name__ == "__main__":
         parser.error("Choisir 1 à 48 travailleurs et un délai de 0 à 30 secondes.")
     try:
         report = run(args.workers, args.timeout)
-        if report["http"]["taux"] is None:
+        if report["http_global"]["taux"] is None:
             sys.exit("Mesure réseau incomplète. Résultats conservés sans taux fictif.")
     except (OSError, ValueError, KeyError) as exc:
         sys.exit(f"Échec du contrôle — {exc}")
