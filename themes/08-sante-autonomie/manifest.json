@@ -1,7 +1,7 @@
 {
   "theme_id": "08-sante-autonomie",
   "titre": "Santé et autonomie",
-  "date_generation": "2026-12-21",
+  "date_generation": "2026-12-23",
   "diagnostic_france": {
     "constat_synthetique": "La France combine une mutualisation étendue du risque sanitaire et de bonnes performances curatives avec une pénurie territorialement concentrée de temps médical, des déficits hospitaliers récurrents et une fragmentation des responsabilités financières. La progression démographique de la perte d'autonomie accentue les besoins en personnel dans des activités difficilement automatisables. Les dépenses de santé représentent 11,8 % du PIB en 2025, mais l'accessibilité aux généralistes varie d'un facteur supérieur à quatre entre les déciles territoriaux extrêmes. Les principaux leviers structurels concernent la rémunération des capacités disponibles, la simplification du financement des soins courants, la coordination territoriale et l'organisation du maintien à domicile. Les effets budgétaires de la prévention, des substitutions ambulatoires et de la simplification administrative demeurent incertains. L'arbitrage normatif oppose quatre garanties prioritaires : présence effective des professionnels, égalité financière d'accès, continuité territoriale des parcours et liberté individuelle de choix des prestations d'autonomie. Les quatre variantes constituent des alternatives exclusives au droit constant.",
     "chiffres_cles": [
@@ -41,7 +41,7 @@
         "url": "https://www.assurance-maladie.ameli.fr/nous-connaitre/comment-lassurance-maladie-est-elle-financee"
       },
       {
-        "indicateur": "Rendement d'un point de cotisation patronale déplafonnée du secteur privé",
+        "indicateur": "Rendement d'un point de cotisation patronale déplafonnée du secteur privé affilié au régime général",
         "valeur": "7,4 Md€",
         "annee": "2025",
         "source": "Commission des comptes de la Sécurité sociale, rapport de mai 2026, p. 48",
@@ -56,10 +56,10 @@
       },
       {
         "indicateur": "Accessibilité potentielle localisée aux médecins généralistes",
-        "valeur": "3,3 consultations par habitant et par an en moyenne ; 1,3 contre 5,7 entre déciles extrêmes",
+        "valeur": "3,3 consultations accessibles par an et par habitant en moyenne. Déciles extrêmes de 1,3 et 5,7, rapport publié de 4,3 avant arrondi.",
         "annee": "2024",
-        "source": "Insee-DREES, SP 2026, p. 145",
-        "url": "https://www.insee.fr/fr/statistiques/fichier/9032286/SP2026.pdf#page=145"
+        "source": "Insee-DREES, SP 2026, p. 146",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/9032286/SP2026.pdf#page=146"
       },
       {
         "indicateur": "Évolution annuelle du nombre de lits hospitaliers",
@@ -76,11 +76,11 @@
         "url": "https://www.ccomptes.fr/sites/default/files/2026-05/20260527-RALFSS-2026_0.pdf#page=103"
       },
       {
-        "indicateur": "Dépenses de prévention institutionnelle",
+        "indicateur": "Prévention, y compris produits immunisants",
         "valeur": "9,2 Md€, environ 2,6 % de la DCSi",
         "annee": "2025",
         "source": "DREES, Les dépenses de santé en 2025, édition 2026",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=24"
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=11"
       },
       {
         "indicateur": "Dépenses remboursées associées à la santé mentale",
@@ -104,8 +104,8 @@
         "url": "https://www.cnsa.fr/presse/journee-de-solidarite-2025-un-engagement-collectif-renouvele-pour-lautonomie"
       },
       {
-        "indicateur": "Patients bénéficiaires du dispositif Mon soutien psy",
-        "valeur": "381 000 patients cumulés",
+        "indicateur": "Mon soutien psy, prix et nombre moyen de séances",
+        "valeur": "50 € par séance et six séances en moyenne par bénéficiaire. Les deux décomptes cumulés de patients du communiqué divergent et sont écartés.",
         "annee": "2026",
         "source": "CNAM, Dossier de presse Mon soutien psy, janvier 2026",
         "url": "https://www.assurance-maladie.ameli.fr/presse/2026-01-16-dp-dispositif-mon-soutien-psy"
@@ -119,17 +119,17 @@
       },
       {
         "indicateur": "Tarif national plancher de l'APA à domicile",
-        "valeur": "25 €/heure ; montant de l'aide au répit de 583,52 €",
+        "valeur": "25 €/heure de service. Majoration pour répit sous conditions de 583,52 €.",
         "annee": "2026",
         "source": "DGCS-CNSA, Tarifs APA au 1er janvier 2026",
         "url": "https://www.cnsa.fr/sites/default/files/2026-01/Tarifs-APA-1er-janvier-2026.pdf#page=1"
       },
       {
-        "indicateur": "Reste à charge moyen après MaPrimeAdapt'",
-        "valeur": "3 405 €, pour une subvention moyenne de 6 026 €",
+        "indicateur": "Logements adaptés et subvention moyenne d’adaptation",
+        "valeur": "36 740 logements, aide moyenne de 5 988 €. Le reste à payer n’est pas déduit de cette moyenne.",
         "annee": "2025",
-        "source": "Anah, Bilan trimestriel du premier trimestre 2025, p. 22",
-        "url": "https://www.anah.gouv.fr/sites/default/files/2025-04/202504_MPR-BilanTrimestriel-25T1.pdf#page=22"
+        "source": "Anah, Les chiffres clés 2025 au service des ménages, édition 2026",
+        "url": "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages"
       }
     ],
     "idees_recues_debunkees": [
@@ -165,7 +165,7 @@
       },
       {
         "idee_recue": "Les pénuries de médicaments résultent exclusivement des prix administrés français.",
-        "realite_empirique": "Les ruptures résultent également des incidents de fabrication, de la concentration des fournisseurs et des contraintes logistiques. Les signalements ont diminué en 2024 et 2025 selon l'indicateur cité dans le dossier.",
+        "realite_empirique": "Les difficultés de production, la demande et les retards de livraison peuvent intervenir. Le nombre de molécules visées par un signalement de rupture ou de risque a baissé en 2024 et 2025.",
         "source": "Sécurité sociale, Indicateur pénuries et ruptures de stocks, édition 2026, https://evaluation.securite-sociale.fr/home/maladie/2107-penuries-et-ruptures-de-sto.html"
       }
     ]
@@ -184,7 +184,7 @@
         },
         {
           "nom": "Dotations hospitalières de disponibilité",
-          "description": "Financer de 200 à 400 lignes de garde supplémentaires à 2 M€ par ligne et par an, avec une cible de 300. Séparer contractuellement le financement des permanences et celui des séjours, récupérer les surcompensations et respecter les temps de repos. La cible exige au minimum environ 1 877 ETP pour la couverture horaire continue avant prise en compte de la pluriprofessionnalité.",
+          "description": "De 200 à 400 lignes de médecine polyvalente d’urgence. Pour un médecin et un infirmier simultanément 24 h/24, financer sept médecins à 160 k€ et sept infirmiers à 75 k€ plus 355 k€ de majorations, remplacements et astreinte, soit 2 M€/ligne. Au centre, 300 lignes mobilisent 4 200 ETP. Retrancher dotations et composantes de garde déjà perçues. Contrôler les repos.",
           "instrument": "reglementation"
         },
         {
@@ -194,12 +194,12 @@
         },
         {
           "nom": "Équipes publiques nocturnes d'autonomie",
-          "description": "Déployer de 400 à 800 équipes de nuit, avec une cible de 600 équipes coûtant chacune 1 M€ par an. Leur financement couvre les interventions additionnelles après déduction des heures déjà prises en charge au titre de l'APA.",
+          "description": "Déployer de 400 à 800 équipes de nuit, avec une cible de 600 équipes coûtant chacune 1 M€ par an. Leur financement couvre les interventions additionnelles après déduction des heures déjà prises en charge au titre de l'APA. Par équipe, quatre infirmiers à 75 k€, quatre aides à 50 k€, 0,3 M€ de majorations et relève et 0,2 M€ de logistique assurent un binôme de 20 h à 8 h.",
           "instrument": "organisation_etat"
         },
         {
           "nom": "Contribution patronale de disponibilité sanitaire",
-          "description": "Instaurer une contribution patronale privée de 0,32 % sur une assiette simulée de 754 Md€. Soumettre son financement à un contrôle parlementaire des délais, des permanences effectivement assurées et des postes vacants.",
+          "description": "Instaurer une contribution patronale privée de 0,37 % en 2032 sur une assiette simulée de 754 Md€. Soumettre son financement à un contrôle parlementaire des délais, des permanences effectivement assurées et des postes vacants.",
           "instrument": "fiscalite"
         }
       ],
@@ -239,14 +239,14 @@
         "depenses_min": 1.66,
         "depenses_central": 2.39,
         "depenses_max": 3.12,
-        "recettes_min": 2.413,
-        "recettes_central": 2.413,
-        "recettes_max": 2.413,
-        "solde_net_central": 0.023,
+        "recettes_min": 2.153377,
+        "recettes_central": 2.441075,
+        "recettes_max": 2.746209,
+        "solde_net_central": 0.051075,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, écart consolidé au droit constant selon SEC 2010. Dépenses centrales : 8 000 ETP × 100 k€ = 0,800 Md€ ; 300 gardes × 2 M€ = 0,600 Md€ ; 150 sites × 2 M€ = 0,300 Md€ ; 450 sites opérationnels × 0,2 M€ = 0,090 Md€ ; 600 équipes nocturnes × 1 M€ = 0,600 Md€. Ventilation fonctionnement/investissement/transferts : 2,090/0,300/0 Md€. Assiette patronale dérivée du rapport CCSS de mai 2026 : 740 × 1,019 ≈ 754 Md€. Recettes statiques : 754 × 0,32 % = 2,413 Md€. Le cumul indicatif 2028-2032 atteint 7,110 Md€ après correction de la maintenance progressive du parc. Une contraction de 5 % de l'assiette réduit les recettes d'environ 0,121 Md€. Le solde exclut le déficit historique de l'Assurance maladie, les gains dynamiques et les redistributions internes entre administrations publiques."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 6/8/10 milliers d’ETP × 100 k€, 200/300/400 lignes × 2 M€, 100/150/200 sites × 2 M€, entretien de 300/450/600 sites × 0,2 M€, 400/600/800 équipes × 1 M€. F/I/T au centre 2,090/0,300/0. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,370 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %). Au centre, produit brut 2,789800, perte d’IS 0,348725. Soldes croisés R min − D max / centre / R max − D min = −0,966623 / +0,051075 / +1,086209. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. Entretien sur parc cumulé de 30/90/180/300/450 puis 600/750/900/1 050/1 200 sites. Taux 2033–2037 de 0,37/0,38/0,38/0,39/0,39 %. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 7,1100 / 7,323225 / +0,213225 puis 12,4000 / 12,601225 / +0,201225. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
       },
       "impacts_macro": {
         "croissance_pib": {
@@ -276,7 +276,8 @@
           "LFSS et dispositions législatives nécessaires pour instaurer la contribution et organiser les dotations.",
           "Compensations de permanence versées aux cliniques privées soumises aux critères Altmark ou à la décision UE 2025/2630 concernant les services d'intérêt économique général, avec mandat préalable et contrôle des surcompensations.",
           "Respect des durées de travail et de repos de la directive 2003/88/CE dans le dimensionnement des gardes.",
-          "Séparation comptable des dotations de disponibilité et des tarifs d'activité pour éviter le financement multiple des mêmes missions."
+          "Séparation comptable des dotations de disponibilité et des tarifs d'activité pour éviter le financement multiple des mêmes missions.",
+          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
         ]
       },
       "dependances_entrantes": [
@@ -315,16 +316,17 @@
         {
           "theme_affecte": "12-fiscalite-finances-publiques",
           "nature": "tension",
-          "description": "L'équilibre statique présente une marge centrale de seulement 0,023 Md€ par an et reste sensible à l'érosion de l'assiette et au coût du personnel."
+          "description": "La marge centrale de 0,051075 Md€ après perte d’IS disparaît si la masse salariale s’érode de 5 %. Les taux augmentent jusqu’à 0,39 % pour financer l’entretien en 2037."
         }
       ],
       "objections_critiques_integrees": [
         "Le recrutement de 8 000 ETP peut déplacer des professionnels déjà en activité. L'ouverture des équipes dépend donc de la création nette d'heures cliniques, mesurée à 12 et 24 mois.",
-        "Une ligne de garde permanente nécessite environ 6,26 ETP à raison de 1 400 heures mobilisables annuelles par ETP. Ce besoin est intégré au contrôle de faisabilité des 300 lignes centrales.",
-        "Le coût moyen de l'emploi de premier recours est sensible à la composition des équipes. Une part médicale de 45 % porte le coût indicatif à 108 250 € par ETP, soit 0,066 Md€ supplémentaires au central.",
+        "Le seul poste médical théorique sous-estimait la garde. Deux postes simultanés demandent 2 × 8 760/1 400 = 12,51 ETP théoriques. On en finance 14 par ligne, soit 2 800/4 200/5 600 ETP. À 1 200 h mobilisables, prévoir 0,0705 Md€ de plus au centre.",
+        "Si la composition 30/45/25 % de médecins, infirmiers et assistants à 160/75/50 k€ passe à 45/35/20 %, le coût passe de 94 250 à 108 250 € avant 5 750 € de frais. À frais constants, 8 000 × 14 000 € = +0,112 Md€.",
         "La modification des tarifs hospitaliers constitue une redistribution interne. Les 0,600 Md€ de gardes supplémentaires restent intégralement comptabilisés comme dépense additionnelle.",
         "La maintenance et les consommables du parc rééquipé sont intégrés aux dépenses récurrentes, avec une correction spécifique du cumul quinquennal.",
-        "Le rendement patronal constitue une estimation statique avant effets comportementaux et interactions avec les exonérations. Les recrutements et investissements peuvent être ajustés en fonction des capacités et des recettes constatées."
+        "L’investissement est reporté si les heures nettes ou les moyens d’entretien manquent. Les recrutements publics ne justifient pas un refus automatique de conventionnement des cabinets voisins.",
+        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 0,966623 Md€. Reporter en priorité les investissements non engagés. La loi proposée régularise le taux annuel jusqu’à 0,537 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier."
       ]
     },
     {
@@ -335,27 +337,27 @@
       "mecanismes_concrets": [
         {
           "nom": "Panier positif de médecine générale au tarif opposable",
-          "description": "Reprendre intégralement le ticket modérateur de 9 € et la participation forfaitaire de 2 € sur de 80 à 120 millions de consultations existantes. Financer de 2 à 10 millions de consultations entièrement nouvelles à 30 €. La cible centrale est de 100 millions d'actes repris et 5 millions d'actes additionnels.",
+          "description": "Gratuité des consultations ordinaires de généraliste en cabinet, sans majoration, à 30 € dans le parcours coordonné. Le complément est de 11/9/2/0 € si 19/21/28/30 € étaient financés publiquement. Au centre, 100/5/20 M d’actes dans les trois classes non neutres et 5 M nouveaux à 30 € donnent 1,335 Md€. Le recours supplémentaire demande 1 250 ETP à 4 000 actes/an.",
           "instrument": "reglementation"
         },
         {
           "nom": "Psychothérapie et prévention ciblée",
-          "description": "Financer de 300 000 à 700 000 nouveaux parcours psychothérapeutiques comprenant six séances à 50 €, ainsi que de 200 000 à 400 000 parcours préventifs validés cliniquement à 100 €. Le scénario central suppose 500 000 parcours psychothérapeutiques et environ 2 727 ETP cliniques.",
+          "description": "Financer de 300 000 à 700 000 nouveaux parcours psychothérapeutiques comprenant six séances à 50 €, ainsi que de 200 000 à 400 000 parcours d’accompagnement individuel au sevrage tabagique à 100 €. Le scénario central suppose 500 000 parcours psychothérapeutiques et environ 2 727 ETP cliniques de psychothérapie. S’ajoutent 545 ETP de prévention et 100 ETP de liaison psychiatrique hospitalière pour évaluer et orienter 10 % des parcours sur deux heures à 100 €/h.",
           "instrument": "organisation_etat"
         },
         {
           "nom": "Répit standardisé des aidants",
-          "description": "Garantir de 100 000 à 200 000 droits additionnels au répit de 100 heures annuelles à 30 € par heure, nets des droits existants. La cible centrale de 150 000 bénéficiaires représente 0,450 Md€ par an.",
+          "description": "Le service mandaté remplace le proche aidant à domicile sur 20 demi-journées de 5 h à 30 €, hors créneaux déjà payés par l’APA. Pour 100/150/200 milliers de bénéficiaires, 10/15/20 millions d’heures nécessitent 7 582/11 373/15 165 ETP selon la convention DREES de 2024. Répit affecté à la relève du proche, sans conversion en espèces.",
           "instrument": "reglementation"
         },
         {
           "nom": "Liquidation publique unique et systèmes d'information",
-          "description": "Mobiliser de 2 000 à 4 000 ETP de liquidation et de contrôle à 100 000 € par an, ainsi que de 5 à 15 lots logiciels durables à 10 M€. La cible centrale correspond à 3 000 ETP et 10 lots logiciels. Organiser la transition prospective des contrats complémentaires.",
+          "description": "Mobiliser de 2 000 à 4 000 ETP de liquidation et de contrôle à 100 000 € par an, ainsi que de 5 à 15 lots logiciels durables à 10 M€. La cible centrale correspond à 3 000 ETP et 10 lots logiciels. Organiser la transition prospective des contrats complémentaires. Au centre, 1 500 ETP de liquidation, 750 de contrôle, 300 de recours, 450 de relations avec les établissements. Le coût inclut 10 k€ de soutien informatique par poste et une procédure papier en cas de panne.",
           "instrument": "investissement_public"
         },
         {
           "nom": "Contribution patronale et compensation de la perte de TSA",
-          "description": "Instaurer une contribution patronale privée de 0,32 % sur une assiette estimée à 754 Md€. Déduire des recettes publiques la perte indicative de taxe de solidarité additionnelle sur les primes complémentaires correspondant aux garanties transférées.",
+          "description": "Instaurer une contribution patronale privée de 0,385 % en 2032 sur une assiette estimée à 754 Md€. Déduire des recettes publiques la perte indicative de taxe de solidarité additionnelle sur les primes complémentaires correspondant aux garanties transférées.",
           "instrument": "fiscalite"
         }
       ],
@@ -363,7 +365,7 @@
         {
           "pays": "Pays-Bas",
           "politique": "Concurrence régulée entre assureurs pour une couverture de base standardisée depuis 2006",
-          "resultat_observe": "En 2019, les quatre premiers groupes concentraient 85,9 % du marché. Cette concentration illustre les limites de la contestabilité d'un marché assurantiel fortement réglementé.",
+          "resultat_observe": "En 2019, les quatre premiers groupes concentraient 85,9 % du marché, contre plus de 90 % en 2014. Cette concentration illustre les limites de la contestabilité d'un marché assurantiel fortement réglementé.",
           "condition_transposition_france": "Définir précisément les garanties du panier essentiel et mesurer les coûts de liquidation transférés au secteur public. Organiser l'adaptation des contrats complémentaires à leur renouvellement.",
           "source": "Observatoire européen des systèmes et politiques de santé, Health insurance reform in practice, données 2019",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK577817/"
@@ -371,7 +373,7 @@
         {
           "pays": "Suisse",
           "politique": "Assurance maladie obligatoire assortie de franchises et de participations financières",
-          "resultat_observe": "L'étude genevoise documente une association entre le niveau des franchises et le renoncement aux soins, illustrant les effets distributifs possibles des participations financières.",
+          "resultat_observe": "Dans les enquêtes transversales genevoises de 2007 à 2019 chez les 20–74 ans, les franchises élevées sont associées au renoncement. La sélection de la franchise selon l’état de santé peut biaiser l’estimation.",
           "condition_transposition_france": "Suivre simultanément le renoncement, les délais et le recours additionnel selon le revenu. L'élasticité française de la demande à la gratuité nécessite une estimation spécifique.",
           "source": "JAMA Network Open, étude sur les franchises et le renoncement aux soins, 2021",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8261614/"
@@ -379,7 +381,7 @@
         {
           "pays": "Royaume-Uni",
           "politique": "NHS Talking Therapies pour l'anxiété et la dépression",
-          "resultat_observe": "En 2023-2024, le dispositif a enregistré 1,83 million d'orientations, 671 648 parcours achevés et un taux de rétablissement de 50,1 %. Les orientations et les achèvements correspondent à des flux annuels distincts.",
+          "resultat_observe": "En 2023-2024, le dispositif a enregistré 1,83 million d'orientations, 671 648 parcours achevés contre 672 193 en 2022–2023. Le rétablissement atteint 50,1 % sur les parcours terminés évaluables. Les orientations et les achèvements correspondent à des flux annuels distincts.",
           "condition_transposition_france": "Définir des protocoles cliniques, garantir une capacité suffisante de psychothérapeutes et mesurer séparément l'attente, l'entrée en traitement, l'achèvement et le rétablissement.",
           "source": "NHS England, NHS Talking Therapies Annual Report 2023-2024",
           "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24"
@@ -400,17 +402,17 @@
         "Risques politiques et sociaux : opposition des assureurs et employeurs, reconversions professionnelles, augmentation des files d'attente et déplacement de certains dépassements vers les prestations extérieures au panier."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.6,
-        "depenses_central": 2.28,
-        "depenses_max": 3.02,
-        "recettes_min": 2.269,
-        "recettes_central": 2.293,
-        "recettes_max": 2.317,
-        "solde_net_central": 0.013,
+        "depenses_min": 1.644,
+        "depenses_central": 2.375,
+        "depenses_max": 3.166,
+        "recettes_min": 2.087806,
+        "recettes_central": 2.414636,
+        "recettes_max": 2.857542,
+        "solde_net_central": 0.039636,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, écart consolidé au droit constant selon SEC 2010. Dépenses centrales : 100 M de consultations existantes × 11 € = 1,100 Md€ ; 5 M d'actes additionnels × 30 € = 0,150 Md€ ; 500 000 parcours psy × 6 × 50 € = 0,150 Md€ ; 300 000 parcours préventifs × 100 € = 0,030 Md€ ; 150 000 droits au répit × 100 h × 30 € = 0,450 Md€ ; 3 000 ETP × 100 k€ = 0,300 Md€ ; 10 lots logiciels × 10 M€ = 0,100 Md€. Ventilation fonctionnement/investissement/transferts : 0,300/0,100/1,880 Md€. Contribution brute : 754 × 0,32 % = 2,4128 Md€. Perte centrale de TSA : 100 M × 9 € × 13,27 % = 0,11943 Md€. Recettes nettes centrales arrondies à 2,293 Md€. Les bornes de recettes sont ordonnées croissantes : le scénario haut de dépenses entraîne la recette nette minimale, tandis que le scénario bas entraîne la recette maximale. Les économies de gestion privées sont exclues des recettes publiques. Cumul indicatif des dépenses 2028-2032 : 6,840 Md€, hors préparation 2027."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 80/100/120 M d’actes à 11 € + 2/5/8 M à 9 € + 10/20/30 M à 2 € + 2/5/10 M nouveaux × 30 €. 300/500/700 k parcours × 6 × 50 € et 10 % × 2 h × 100 € de liaison hospitalière. 200/300/400 k parcours préventifs × 100 €, 100/150/200 k aidants × 100 h × 30 €, 2/3/4 k ETP × 100 k€ et 5/10/15 lots logiciels × 10 M€. F/I/T au centre 0,310/0,100/1,965. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,385 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %) − TSA. Au centre, produit brut 2,902900, perte d’IS 0,3628625. Soldes croisés R min − D max / centre / R max − D min = −1,078194 / +0,039636 / +1,213542. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. TSA au centre 105 M × 9 € × 13,27 % = 0,1254015. Perte 0 en recette haute si primes constantes, 0,1528704 en recette basse si répercussion de 128 M × 9 €. Remplacement de 2/4/6/8/10 lots après cinq ans. Taux 2033–2037 de 0,370/0,375/0,375/0,380/0,385 %. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 7,125000 / 7,243908 / +0,118908 puis 11,675000 / 11,809280 / +0,134280. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
       },
       "impacts_macro": {
         "croissance_pib": {
@@ -423,7 +425,7 @@
         },
         "emploi": {
           "tendance": "incertain",
-          "explication": "Les besoins supplémentaires de psychothérapeutes et de gestionnaires publics coexistent avec un risque de contraction de l'emploi dans les organismes complémentaires et les secteurs employeurs."
+          "explication": "Aux nouveaux postes de psychothérapie et de liquidation s’ajoutent les effectifs du répit, de prévention et de liaison psychiatrique. Leur faisabilité dépend des recrutements nets et des emplois touchés dans les organismes complémentaires."
         },
         "emissions_ges": {
           "tendance": "neutre",
@@ -440,7 +442,8 @@
           "Modification législative explicite des règles de participation forfaitaire en tenant compte de la décision du Conseil constitutionnel 2004-504 DC.",
           "Adaptation prospective des garanties collectives minimales et des contrats complémentaires lors de leur renouvellement, conformément aux exigences constitutionnelles relatives aux contrats en cours.",
           "Respect des droits aux soins transfrontaliers et des règles de remboursement de l'article 7 de la directive 2011/24/UE.",
-          "Définition opposable du panier positif, des conditions d'éligibilité et des modalités de financement des droits ouverts."
+          "Définition opposable du panier positif, des conditions d'éligibilité et des modalités de financement des droits ouverts.",
+          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
         ]
       },
       "dependances_entrantes": [
@@ -453,6 +456,11 @@
           "theme_cible": "14-numerique-ia",
           "condition_requise": "Industrialisation de la liquidation publique, sécurisation des échanges de données et extraction des consultations éligibles par acte et régime de prise en charge.",
           "criticite": "forte"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Vérifier dans chaque bassin le recrutement net de 11 373 ETP de répit au centre et des personnels de soins, sans dégrader les services voisins.",
+          "criticite": "bloquante"
         }
       ],
       "effets_de_bord_sortants": [
@@ -469,7 +477,7 @@
         {
           "theme_affecte": "13-agriculture-alimentation",
           "nature": "synergie",
-          "description": "Les parcours de prévention nutritionnelle validés cliniquement peuvent renforcer les politiques alimentaires et bénéficier d'une coordination avec les instruments de fiscalité comportementale."
+          "description": "Une extension éventuelle de la prévention à la nutrition requerrait un arbitrage distinct. Le budget actuel de B2 couvre le sevrage tabagique."
         },
         {
           "theme_affecte": "12-fiscalite-finances-publiques",
@@ -478,13 +486,16 @@
         }
       ],
       "objections_critiques_integrees": [
-        "La reprise des remboursements complémentaires de médecine générale est recalibrée sur les montants réellement observés. Au central, le ticket modérateur repris représente 0,900 Md€, inférieur aux 1,788 Md€ de remboursements complémentaires observés en 2025.",
-        "Les actes déjà consommés coûtent 11 € supplémentaires à la collectivité, tandis que les actes entièrement nouveaux coûtent 30 €. Ces deux assiettes sont séparées pour éviter le double compte.",
+        "Les 0,945 Md€ de tickets repris au centre, contre 1,788 Md€ versés par toutes les complémentaires pour les généralistes en 2025, constituent une hypothèse. La perte de TSA ne concerne que les tickets effectivement assurés et retirés des primes.",
+        "Pour les classes non neutres du test, 3,900 Md€ après réforme moins 2,565 Md€ déjà publics donnent 1,335 Md€. Vérifier chaque code, ALD, C2S et plafond de participation dans les liquidations annuelles. Dix millions d’actes reclassés de 19 à 28 € réduisent le coût de 0,090 Md€. Les autres taux requièrent un calcul sur le remboursement antérieur effectif.",
         "L'extension aux spécialistes chroniques est différée jusqu'à obtention de données CNAM suffisamment détaillées sur les actes, les ALD et la complémentaire santé solidaire.",
         "Les charges de gestion des complémentaires ne sont pas assimilées à des recettes publiques. Des dépenses propres de liquidation, de contrôle et de logiciels sont intégrées.",
         "La perte de TSA est comptabilisée pour chaque scénario de reprise des garanties. La répercussion effective sur les primes et l'assiette fiscale reste soumise à vérification.",
         "La gratuité peut accentuer les files d'attente. La publication préalable du panier et le suivi des délais, des refus et des dépassements doivent accompagner chaque étape de montée en charge.",
-        "Le répit est ramené à 3 000 € additionnels par bénéficiaire, nets des prestations existantes, afin de limiter les chevauchements de financement avec l'APA."
+        "Le répit est ramené à 3 000 € additionnels par bénéficiaire, nets des prestations existantes, afin de limiter les chevauchements de financement avec l'APA.",
+        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 1,078194 Md€. Les droits ouverts sont payés intégralement. La loi proposée régularise le taux annuel jusqu’à 0,571 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier.",
+        "Les 15 M h de répit exigent 15 M × 1,38/(151,67 × 12) ≈ 11 373 ETP, voire 14 786 à 1 400 h mobilisables. Vérifier les plannings nets avant ouverture. La liaison avec la psychiatrie sévère est financée séparément, sans présumer la disponibilité du traitement de suite.",
+        "Le prix complet de 50 € ne s’applique qu’aux séances nouvelles. Pour une séance déjà couverte à 60 % ou 100 %, l’écart serait 20 € ou zéro, hors programmation. Le cumul de patients incohérent du communiqué est écarté."
       ]
     },
     {
@@ -495,27 +506,27 @@
       "mecanismes_concrets": [
         {
           "nom": "Gouvernance territoriale expérimentale et financement dédié",
-          "description": "Instituer de 50 à 100 expérimentations de bassin d'une durée maximale de cinq ans, à raison de 2 M€ annuels par bassin, avec une cible de 75. Prévoir des dotations péréquées et une contribution patronale privée de 0,27 % sur une assiette simulée de 754 Md€. Chaque transfert nécessite une habilitation juridique identifiée.",
+          "description": "De 50 à 100 bassins et 75 au centre. Par bassin, 16 ETP à 100 k€ et 0,4 M€ de systèmes d’information, d’audit et d’appui juridique. La contribution atteint 0,31 % en 2032. Le bassin peut demander une modulation avant notification limitée à 10 % de la plus petite ligne C2/C4, uniquement après loi spécifique et inscription en LFSS.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Forfaits de parcours de sortie et équipes de liaison",
-          "description": "Financer de 500 à 1 000 équipes de liaison à 400 000 € par an, avec une cible de 750. Assurer la préparation des sorties complexes et neutraliser à l'euro près les paiements préexistants correspondant aux mêmes missions.",
+          "nom": "Équipes de liaison sans forfait individuel de sortie",
+          "description": "500/750/1 000 équipes à 0,4 M€ (4 ETP à 85 k€ et 60 k€ de logistique) pour les seuls relais défaillants sans autre couverture. Pour chaque tâche déjà financée, conserver le paiement existant et fixer le nouveau forfait à 0 €. La dotation est réduite de tout temps ou toute recette déjà couvert. Les actes non dissociables sont exclus.",
           "instrument": "organisation_etat"
         },
         {
           "nom": "Conversion hospitalière avec fonctionnement transitoire",
-          "description": "Transformer de 50 à 100 sites par an à un coût d'investissement de 8 M€ par site, avec une cible de 75. Ajouter six mois de coexistence des anciens et nouveaux dispositifs à 500 000 € par site. Conditionner la conversion à la validation opérationnelle des transports, de la permanence nocturne et des conditions de réadmission.",
+          "description": "Transformer de 50 à 100 sites par an à un coût d'investissement de 8 M€ par site, avec une cible de 75. Ajouter six mois de coexistence des anciens et nouveaux dispositifs à 500 000 € par site. Conditionner la conversion à la validation opérationnelle des transports, de la permanence nocturne et des conditions de réadmission. Ajouter 80 k€ d’entretien annuel par unité à partir de la réception à mi-année. Vérifier 20 ETP redéployés par unité et l’absence de second loyer.",
           "instrument": "investissement_public"
         },
         {
           "nom": "Relais territoriaux à domicile sept jours sur sept",
-          "description": "Mobiliser de 500 à 1 000 équipes de relais à 1,2 M€ par an, avec une cible de 750. Autoriser la contractualisation avec les services existants agréés afin de limiter les doublons organisationnels et la concurrence pour les recrutements.",
+          "description": "500/750/1 000 relais, y compris via des services existants autorisés. Par relais, 14 ETP à 75 k€ et 150 k€ de régulation et transport permettent deux présences simultanées 24 h/24 et 7j/7, soit 19 600 h mobilisables pour 17 520 h de présence. Retirer les recettes d’actes individuels rémunérant les mêmes coûts.",
           "instrument": "incitation_marche"
         },
         {
           "nom": "Contrats de continuité pharmaceutique additionnelle",
-          "description": "Financer de 100 à 200 lots annuels de sécurisation des médicaments critiques à 250 000 € par lot. Chaque lot comprend le portage d'un mois de stock supplémentaire au-delà des obligations existantes et la qualification d'une source indépendante. Le fournisseur conserve la propriété économique du stock. Les marchés appliquent des critères objectifs de robustesse.",
+          "description": "Financer de 100 à 200 lots annuels de sécurisation des médicaments critiques à 250 000 € par lot. Chaque lot comprend le portage d'un mois de stock supplémentaire au-delà des obligations existantes et la qualification ou le maintien contrôlé d’une source indépendante. Le fournisseur conserve la propriété économique du stock. Les marchés appliquent des critères objectifs de robustesse.",
           "instrument": "reglementation"
         }
       ],
@@ -523,7 +534,7 @@
         {
           "pays": "Portugal",
           "politique": "Déploiement d'unités de santé familiale depuis 2006",
-          "resultat_observe": "La réforme a permis d'augmenter le nombre de patients suivis par médecin selon le bilan de l'OCDE. L'évaluation sur 276 communes et environ 1,27 million de séjours entre 2000 et 2015 ne constate toutefois aucune réduction statistiquement significative des hospitalisations évitables.",
+          "resultat_observe": "L’évaluation sur 276 communes entre 2000 et 2015 ne constate aucune réduction statistiquement significative des hospitalisations évitables dans leur ensemble. Une baisse apparaît pour les infections urinaires.",
           "condition_transposition_france": "Financer explicitement les équipes de parcours et leur évaluation. Exclure les économies anticipées d'hospitalisations évitables des prévisions budgétaires.",
           "source": "Dimitrovová, Perelman et Serrano-Alarcón, Social Science & Medicine, 2020",
           "url": "https://doi.org/10.1016/j.socscimed.2020.112908"
@@ -548,7 +559,7 @@
           "pays": "Allemagne",
           "politique": "Financement hospitalier par DRG, contre-exemple d'incitation excessive au volume",
           "resultat_observe": "La hausse d'environ 20 % des sorties hospitalières sur dix ans après l'introduction des DRG illustre les effets possibles d'une rémunération centrée sur les séjours, sans réduction certaine de leur durée moyenne.",
-          "condition_transposition_france": "Évaluer la continuité et la qualité des parcours indépendamment du volume d'activité hospitalière. Neutraliser les financements préexistants des tâches couvertes par les forfaits territoriaux.",
+          "condition_transposition_france": "Évaluer les ruptures indépendamment du volume. Conserver les actes existants à leur payeur et écarter toute rémunération nouvelle des mêmes tâches.",
           "source": "European Journal of Health Economics, 2024",
           "url": "https://link.springer.com/article/10.1007/s10198-023-01645-z"
         }
@@ -560,17 +571,17 @@
         "Risques politiques et sociaux : résistance locale aux reconversions, conflits entre financeurs, inégalités de capacité administrative des bassins et discontinuité de parcours en cas d'échec de coordination."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.35,
-        "depenses_central": 2.025,
-        "depenses_max": 2.7,
-        "recettes_min": 2.036,
-        "recettes_central": 2.036,
-        "recettes_max": 2.036,
-        "solde_net_central": 0.011,
+        "depenses_min": 1.36,
+        "depenses_central": 2.04,
+        "depenses_max": 2.72,
+        "recettes_min": 1.804181,
+        "recettes_central": 2.045225,
+        "recettes_max": 2.300878,
+        "solde_net_central": 0.005225,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, écart consolidé au droit constant selon SEC 2010. Dépenses centrales : 75 bassins × 2 M€ = 0,150 Md€ ; 750 équipes de liaison × 0,4 M€ = 0,300 Md€ ; 75 reconversions × 8 M€ = 0,600 Md€ ; coexistence transitoire sur 75 sites × 0,5 M€ = 0,0375 Md€ ; 750 relais × 1,2 M€ = 0,900 Md€ ; 150 lots pharmaceutiques × 0,25 M€ = 0,0375 Md€. Pour chaque lot pharmaceutique, portage additionnel de 10 M€/12 × 12 % = 0,10 M€, plus qualification d'une source indépendante de 0,15 M€. Ventilation fonctionnement/investissement/transferts : 1,425/0,600/0 Md€. Recettes statiques : 754 × 0,27 % = 2,036 Md€. Cumul 2028-2032 : 6,075 Md€, dont 0,1125 Md€ de coexistence transitoire. Les économies présumées d'hospitalisation sont exclues. Les opérations financières et les travaux lourds exceptionnels non devisés ne figurent pas dans le chiffrage."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 50/75/100 bassins × 2 M€, 500/750/1 000 équipes de liaison × 0,4 M€, 50/75/100 sites × (8 M€ de travaux et équipement + 0,5 M€ de coexistence), 125/187,5/250 unités-années × 80 k€ d’entretien supplémentaire, 500/750/1 000 relais × 1,2 M€, 100/150/200 lots × (10 M€/12 × 12 % + 0,15 M€). F/I/T au centre 1,440/0,600/0, dont 0,0375 de coexistence dans F. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,310 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %). Au centre, produit brut 2,337400, perte d’IS 0,2921750. Soldes croisés R min − D max / centre / R max − D min = −0,915819 / +0,005225 / +0,940878. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. Entretien de 7,5/30/67,5/120/187,5 unités-années, soit 0,033 Md€ sur cinq ans. Après vote de pérennisation, fin des travaux et de la coexistence en 2032, puis 1,3875 + 225 × 80 k€ = 1,4055/an à 0,215 %. À défaut, financement résiduel des seules charges irréversibles à vérifier. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 6,108000 / 6,135675 / +0,027675 puis 7,027500 / 7,092313 / +0,064813. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
       },
       "impacts_macro": {
         "croissance_pib": {
@@ -597,12 +608,13 @@
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "L'article L.162-31-1 du Code de la sécurité sociale permet des expérimentations organisationnelles et tarifaires ciblées d'une durée maximale de cinq ans, avec décision explicite de généralisation ou d'arrêt.",
+          "L.162-31-1 du CSS exige une dérogation prévue au II et prévoit cinq ans au plus d’expérimentation. Aucun tarif dérogatoire n’étant retenu, adopter une loi expérimentale propre sur le fondement de l’article 37-1 de la Constitution, de 2028 à 2032.",
           "Toute fongibilité entre secteurs au sein même de l'enveloppe additionnelle suppose une dérogation identifiée ou une habilitation législative préalable. Aucune compétence nouvelle ne résulte d'une simple convention locale.",
           "Une fongibilité générale entre sous-objectifs de l'ONDAM, financements CNSA et budgets obligatoires des départements exige une habilitation législative expresse. Les débiteurs légaux des droits existants conservent leurs obligations.",
           "Articulation des expérimentations avec les articles 37-1, 72 et 72-2 de la Constitution concernant l'expérimentation et les compétences territoriales.",
           "Respect des articles 18 et 67 de la directive 2014/24/UE et des dispositions pertinentes du TFUE concernant les marchés publics, la concurrence et les aides publiques. Les critères pharmaceutiques doivent être objectifs et non discriminatoires.",
-          "Le décret 2021-349 impose déjà des obligations de stock de sécurité pour les médicaments d'intérêt thérapeutique majeur. Les contrats financent exclusivement des prestations additionnelles."
+          "Le décret 2021-349 impose déjà des obligations de stock de sécurité pour les médicaments d'intérêt thérapeutique majeur. Les contrats financent exclusivement des prestations additionnelles.",
+          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
         ]
       },
       "dependances_entrantes": [
@@ -661,7 +673,11 @@
         "Les dépenses de coexistence des anciens et nouveaux dispositifs sont intégrées à hauteur de 0,0375 Md€ au scénario central de 2032. Les conversions sont subordonnées à un exercice opérationnel de sortie.",
         "Le financement pharmaceutique est limité au stock supplémentaire et à la qualification d'une source indépendante au-delà des obligations du décret 2021-349, afin d'éviter l'effet d'aubaine.",
         "La propriété économique des stocks demeure chez les fournisseurs. Les montants correspondants sont comptabilisés comme achats de services, sans ajout d'une acquisition publique de stocks.",
-        "Le suivi des réhospitalisations à trente jours, des soins hors bassin et de la charge des aidants vise à identifier les reports de coûts et les ruptures de parcours."
+        "Le suivi des réhospitalisations à trente jours, des soins hors bassin et de la charge des aidants vise à identifier les reports de coûts et les ruptures de parcours.",
+        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 0,915819 Md€. Reporter en priorité les investissements non engagés. La loi proposée régularise le taux annuel jusqu’à 0,468 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier.",
+        "La lettre de sortie financée dans le séjour, Prado, la consultation à 30 €, la coordination infirmière MCI à 5 € si éligible, l’aide, le transport et la pharmacie ne sont pas repris en C2. Chaque ligne conserve son payeur, montant ancien supprimé 0 €, nouveau forfait 0 €. Des 0,300 Md€ de liaison, exclure tout temps ou recette préexistants, facture par facture. Cette enveloppe est un plafond sans certification locale.",
+        "Le test de sortie inclut retrait possible du proche, nuit, médicament, visite du lendemain, transport et réadmission. Toute dégradation des indicateurs impose une revue indépendante avant nouvelle vague. Les dossiers immobiliers lourds restent hors autorisation avant devis.",
+        "À compter de 2033, le coût des 225 unités passe de 450 à 468 M€/an, avec 4 500 ETP redéployés. Un poste supplémentaire par unité à 80 k€ ajouterait 18 M€ et porterait le taux régularisé à 0,216 %. Sans pérennisation, l’entretien résiduel seul demande 0,003 % si les autres charges cessent."
       ]
     },
     {
@@ -672,27 +688,27 @@
       "mecanismes_concrets": [
         {
           "nom": "Droit individuel additionnel de 120 heures annuelles",
-          "description": "Ouvrir progressivement un droit de 120 heures supplémentaires par an à de 200 000 à 400 000 personnes, à raison de 30 € par heure d'intervention. Au central, 300 000 bénéficiaires représentent 36 millions d'heures annuelles et environ 27 296 ETP selon la convention de travail utilisée par la DREES. La montée en charge dépend de l'offre effective.",
+          "description": "Ouvrir progressivement un droit de 120 heures supplémentaires par an pour 200 000 à 400 000 personnes, à raison de 30 € par heure d'intervention. Au central, 300 000 bénéficiaires représentent 36 millions d'heures annuelles et environ 27 296 ETP selon la convention de travail utilisée par la DREES. Les usagers fixent leurs horaires et prestataires, sans nouvelle prescription pour chaque changement.",
           "instrument": "reglementation"
         },
         {
           "nom": "Supplément de desserte et garantie de remplacement",
-          "description": "Financer de 4 à 8 millions de déplacements annuels à 20 €, ainsi que de 100 à 200 secteurs de disponibilité de dernier recours à 400 000 € par an. Séparer les compensations de disponibilité contractuelle des actes effectivement liquidés au titre du droit individuel.",
+          "description": "Remplacer le paiement par déplacement par un complément de desserte au surcoût réel plafonné à 800 €/personne/an (40 h au-delà des trajets ordinaires × 20 €/h) pour 100/150/200 milliers d’usagers isolés. Regrouper les passages et partager les trajets communs. Pour 100/150/200 secteurs, réserver 6 ETP à 55 k€ plus 70 k€ de logistique, déduction faite des actes déjà payés. Dans chaque secteur, maintenir deux places temporaires et deux durables en établissement public à 219 k€/an pour les quatre places, dont un infirmier à 75 k€, deux aides à 50 k€ et 44 k€ de frais. Conditionner l’ouverture à la capacité de nuit et au test de trois tournées simultanément défaillantes.",
           "instrument": "incitation_marche"
         },
         {
           "nom": "Adaptation du logement",
-          "description": "Accorder de 20 000 à 40 000 aides annuelles de 3 000 € nets des aides existantes, avec une cible de 30 000 logements. Le montant est calibré à partir du reste à charge observé après MaPrimeAdapt' et fait l'objet d'un contrôle des cofinancements.",
+          "description": "Pour 20/30/40 milliers de logements par an, rembourser le minimum de 3 000 € et du montant restant après l’Anah et tous les autres cofinancements. La distribution des restes à charge est à établir sur les factures.",
           "instrument": "investissement_public"
         },
         {
           "nom": "Accompagnement du choix et recours",
-          "description": "Mobiliser de 1 000 à 2 000 conseillers à 100 000 € par an et de 5 à 15 lots logiciels durables à 10 M€. Mettre en place un registre sécurisé des refus, une publication exclusivement agrégée, une procédure de recours et des voies d'accès physiques et téléphoniques.",
+          "description": "Mobiliser de 1 000 à 2 000 conseillers à 100 000 € par an et de 5 à 15 lots logiciels durables à 10 M€. Mettre en place un registre sécurisé des refus, une publication exclusivement agrégée, une procédure de recours et des voies d'accès physiques et téléphoniques. L’enveloppe par conseiller inclut 20 k€ de gestion et de maintenance. Accompagnement indépendant et tiers de confiance choisi.",
           "instrument": "organisation_etat"
         },
         {
           "nom": "Contribution patronale autonomie",
-          "description": "Financer l'extension des droits par une contribution patronale privée de 0,215 % sur une assiette simulée de 754 Md€. Adapter le calendrier d'ouverture des droits en fonction des recrutements vérifiés et des capacités des prestataires autorisés.",
+          "description": "Financer l'extension des droits par une contribution patronale privée de 0,250 % en 2032 sur une assiette simulée de 754 Md€. Adapter le calendrier d'ouverture des droits en fonction des recrutements vérifiés et des capacités des prestataires autorisés.",
           "instrument": "fiscalite"
         }
       ],
@@ -708,7 +724,7 @@
         {
           "pays": "Pays-Bas",
           "politique": "Recours à l'aide informelle pour différer l'entrée en établissement, contre-exemple",
-          "resultat_observe": "L'étude sur données liées de 2023 constate un effet incertain de l'aide informelle sur le report de l'entrée en établissement et met en évidence le risque de transfert de charge vers les proches.",
+          "resultat_observe": "Bergeot et Tenand exploitent la composition par sexe des enfants comme instrument de l’aide informelle. Pour des limitations sévères, l’entrée en institution à trois ans et les frais d’aide formelle augmentent. L’effet sur l’admission reste incertain pour les limitations légères.",
           "condition_transposition_france": "Dimensionner explicitement l'offre professionnelle, mesurer les contributions informelles et éviter de financer la réforme sur la base de réductions supposées des dépenses institutionnelles.",
           "source": "Étude sur données liées relative à l'aide informelle et à l'entrée en établissement, 2023, PubMed 37913647",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37913647/"
@@ -716,10 +732,10 @@
         {
           "pays": "France",
           "politique": "Aide à l'adaptation des logements MaPrimeAdapt'",
-          "resultat_observe": "Au premier trimestre 2025, le reste à charge moyen constaté était de 3 405 € et la subvention moyenne de 6 026 €. Ces résultats permettent de calibrer le complément d'aide envisagé.",
+          "resultat_observe": "En 2025, l’Anah recense 36 740 logements adaptés, avec une subvention moyenne de 5 988 €. Cette moyenne ne décrit pas le solde de la facture après cofinancements.",
           "condition_transposition_france": "Plafonner l'aide additionnelle à 3 000 € nets des autres financements et contrôler le reste à charge effectivement supporté pour éviter un surfinancement.",
-          "source": "Anah, Bilan trimestriel du premier trimestre 2025, p. 22",
-          "url": "https://www.anah.gouv.fr/sites/default/files/2025-04/202504_MPR-BilanTrimestriel-25T1.pdf#page=22"
+          "source": "Anah, Les chiffres clés 2025 au service des ménages, édition 2026",
+          "url": "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages"
         }
       ],
       "arbitrages_et_perdants": [
@@ -729,17 +745,17 @@
         "Risques politiques et sociaux : droit impossible à exercer dans les territoires déficitaires, pénurie de personnel, augmentation des tarifs, surcharge persistante des familles et contestations relatives aux refus de prestation."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.05,
-        "depenses_central": 1.6,
-        "depenses_max": 2.15,
-        "recettes_min": 1.621,
-        "recettes_central": 1.621,
-        "recettes_max": 1.621,
-        "solde_net_central": 0.021,
+        "depenses_min": 1.0719,
+        "depenses_central": 1.63285,
+        "depenses_max": 2.1938,
+        "recettes_min": 1.454984,
+        "recettes_central": 1.649375,
+        "recettes_max": 1.855547,
+        "solde_net_central": 0.016525,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, écart consolidé au droit constant selon SEC 2010. Dépenses centrales : 300 000 bénéficiaires × 120 h × 30 € = 1,080 Md€ ; 6 M de déplacements × 20 € = 0,120 Md€ ; 150 secteurs × 0,4 M€ = 0,060 Md€ ; 30 000 logements × 3 000 € = 0,090 Md€ ; 1 500 conseillers × 100 k€ = 0,150 Md€ ; 10 lots logiciels × 10 M€ = 0,100 Md€. Ventilation fonctionnement/investissement/transferts : 0,210/0,100/1,290 Md€, dont 0,090 Md€ de transferts en capital aux ménages. Recettes statiques : 754 × 0,215 % = 1,621 Md€. Besoin de main-d'œuvre central : 36 M d'heures × 1,38/(151,67 × 12) ≈ 27 296 ETP. Cumul indicatif des dépenses 2028-2032 : 4,800 Md€, hors préparation 2027. Les dépenses démographiques tendancielles, les économies d'EHPAD non démontrées et les effets comportementaux des prélèvements sont exclus."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 200/300/400 k usagers × 120 h × 30 €, desserte de 100/150/200 k usagers × 800 € maximum, 100/150/200 secteurs × (0,4 M€ de remplacement + 0,219 M€ pour quatre places institutionnelles), 20/30/40 k logements × 3 000 € maximum, 1/1,5/2 k conseillers × 100 k€, 5/10/15 lots logiciels × 10 M€. F/I/T au centre 0,24285/0,100/1,290 dont 0,090 de transferts en capital. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,250 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %). Au centre, produit brut 1,885000, perte d’IS 0,2356250. Soldes croisés R min − D max / centre / R max − D min = −0,738816 / +0,016525 / +0,783647. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. Remplacement de 2/4/6/8/10 lots logiciels après cinq ans. Taux 2033–2037 de 0,236/0,239/0,242/0,246/0,250 %. Les 600 places institutionnelles au centre constituent un stock, renouvelé sans cumul annuel. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 4,898550 / 4,948125 / +0,049575 puis 7,964250 / 8,002768 / +0,038518. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
       },
       "impacts_macro": {
         "croissance_pib": {
@@ -752,7 +768,7 @@
         },
         "emploi": {
           "tendance": "positif",
-          "explication": "Le dispositif finance un besoin central équivalent à environ 27 296 ETP d'aide à domicile, auquel s'ajoutent les conseillers et le remplacement. L'ampleur des créations nettes dépend des recrutements disponibles et des redéploiements."
+          "explication": "Le besoin central de 27 296 ETP d’aide directe et connexe est majoré de 3 297 ETP de trajets exceptionnels au plafond, 900 de réserve, 450 en établissement et 1 500 de conseil. Le remplacement de dépenses privées et les transferts de salariés réduiraient les créations nettes."
         },
         "emissions_ges": {
           "tendance": "incertain",
@@ -766,11 +782,12 @@
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Création législative du droit additionnel, définition de son évaluation individualisée, détermination des débiteurs publics et articulation avec les prestations d'APA existantes.",
+          "La loi proposée confie au département l’évaluation et le paiement du nouveau droit sur concours intégral de la CNSA, sans chevauchement avec l’APA.",
           "Respect du régime d'autorisation des services autonomie prévu aux articles L.313-1-3 et suivants du Code de l'action sociale et des familles.",
           "Séparation juridique de l'adhésion ouverte des services autorisés et des marchés sélectifs de remplacement soumis aux règles de commande publique et, le cas échéant, au régime SIEG.",
           "Protection de la dignité et de la vie privée dans les décisions individuelles au regard de l'article 8 de la CEDH et de la jurisprudence McDonald c. Royaume-Uni de 2014, avec évaluation et recours effectifs.",
-          "Protection des données personnelles du registre nominatif des refus, dont les publications doivent être exclusivement agrégées."
+          "Protection des données personnelles du registre nominatif des refus, dont les publications doivent être exclusivement agrégées.",
+          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
         ]
       },
       "dependances_entrantes": [
@@ -820,11 +837,15 @@
       "objections_critiques_integrees": [
         "Le droit initial est ramené de 300 à 120 heures annuelles afin de réduire le besoin central de main-d'œuvre d'environ 68 240 à 27 296 ETP. Chaque étape de montée en charge dépend de capacités de recrutement vérifiées.",
         "Une heure d'intervention implique environ 1,38 heure travaillée selon la convention retenue. Un tarif de 30 € correspond ainsi à environ 21,74 € par heure travaillée avant frais de structure, ce qui impose un contrôle de soutenabilité des services.",
-        "Le complément logement est ramené à 3 000 € nets des aides existantes, en cohérence avec le reste à charge moyen observé de 3 405 € après MaPrimeAdapt'.",
+        "3 000 € est un plafond politique. Le complément est limité aux dépenses effectivement supportées après toutes les aides. À 2 000 € nets moyens au centre, D3 tombe à 0,060 Md€.",
         "La disponibilité de dernier recours est contractualisée distinctement des actes liquidés au titre du droit individuel, afin d'éviter la double rémunération des mêmes prestations.",
         "Les capacités d'EHPAD et de répit institutionnel nécessaires aux dépendances lourdes sont explicitement préservées. Aucune économie automatique de substitution institutionnelle n'est inscrite.",
         "Le registre des refus reste nominatif et sécurisé pour le traitement interne. Les publications utilisent exclusivement des données agrégées et les démarches disposent d'une alternative physique ou téléphonique.",
-        "Le ratio central de 200 bénéficiaires par conseiller constitue une hypothèse opérationnelle tendue qui doit être contrôlée au regard des délais de traitement et de la complexité des situations."
+        "Le ratio central de 200 bénéficiaires par conseiller constitue une hypothèse opérationnelle tendue qui doit être contrôlée au regard des délais de traitement et de la complexité des situations.",
+        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 0,738816 Md€. Les droits ouverts sont payés intégralement. La loi proposée régularise le taux annuel jusqu’à 0,377 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier.",
+        "Le forfait par déplacement créait une prime au fractionnement. Le trajet raisonnable est fixé par tournée et non par passage. Le risque d’évitement en zone isolée impose un opérateur de dernier recours et un suivi des refus.",
+        "Pour D1, 24/36/48 M h demandent 18 197/27 296/36 395 ETP selon la convention DREES. Avec les 6 M h de détour D2 au centre et 900 ETP de réserve, le test à 1 400 h opérationnelles mobilise jusqu’à 40 672 ETP à domicile et 450 en établissement, soit 41 122 ETP avant conseil. Les recrutements locaux restent à établir.",
+        "Par secteur, les 8 400 h de relève couvrent au plus 2,26 % des 371 200 h de travail. À 3 % de défaillances, deux renforts par secteur coûtent 0,0165 Md€ au centre. Les deux places temporaires offrent au plus 52 séjours de 14 jours par secteur. Un troisième besoin simultané exige un repli vérifié, distinct des places durables occupées. Sans solution adaptée, reporter l’ouverture de la vague suivante."
       ]
     }
   ]
