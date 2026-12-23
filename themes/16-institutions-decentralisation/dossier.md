@@ -436,7 +436,7 @@ Combien la collectivité accepte-t-elle de payer pour qu’une personne éloign�
 [wahl]: https://www.bundeswahlleiterin.de/en/bundestagswahlen/2025/informationen-waehler/wahlsystem.html
 [nl2010]: https://www.oecd.org/content/dam/oecd/en/publications/reports/2010/03/better-regulation-in-europe-netherlands-2010_g1ghcaa5/9789264084568-en.pdf
 [resultats]: https://www.bundeswahlleiterin.de/en/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html
-[suisse]: https://www.efv.admin.ch/dam/efv/fr/dokumente/finanzausgleich/zahlen/2026/bericht-finanzausgleich-2026.pdf.download.pdf/bericht-fdk-2026-anhoerung-f.pdf
+[suisse]: https://www.efv.admin.ch/dam/fr/sd-web/hN416uJEoVcS/bericht-fdk-2025-anhoerung-fr.pdf
 [danemark]: https://politica.dk/fileadmin/politica/Billeder/Books/no_normal_science/8_blom-hansen_houlberg_serritzlew.pdf
 [espagne]: https://www.oecd.org/en/publications/modernising-social-services-in-spain_4add887d-en/full-report/component-8.html
 [nl2025]: https://www.oecd.org/en/publications/oecd-regulatory-policy-outlook-2025_56b60e39-en/full-report/netherlands_f5f1799c.html
