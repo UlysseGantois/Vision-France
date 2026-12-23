@@ -33,6 +33,7 @@ export type Preset = {
 }
 export type Catalog = {
   themes: Theme[]; poles: string[]; programs: Preset[]; draft: boolean; ready: boolean; date: string; http: Coverage
+  httpGlobal?: Coverage | null
 }
 export type Source = { source: string; url?: string }
 export type Variant = {
@@ -56,10 +57,38 @@ export type Topic = {
 }
 export type Scenario = {
   id: string; nom: string; vision: string; financement: string; passage_sec_tresorerie: string; talon_achille: string
-  calendrier: { an: number; mesures: string; dette_pib_pct: number }[]
+  calendrier: { an: number; mesures: string; dette_pib_pct: number; dette_cible_h_pct?: number }[]
   choix: { theme_id: string; variante_id: string; ajustement: string }[]
-  conditions_suspensives: { id: string; variante: string; variante_cible: string; condition: string; avant_execution: string; si_echec: string }[]
+  conditions_suspensives: Gate[]
   budget: Budget; corrections_appliquees: string[]
+  simulation?: Simulation
 }
-export type Comparison = { programs: Scenario[]; oat: string; coherence: string; hasBook: boolean
-  review: { titre: string; preuve: string; limite: string }[] }
+export type Gate = {
+  id: string; variante: string; variante_cible: string; condition: string; avant_execution: string; si_echec: string
+  criticite?: 'critique_an1' | 'structurelle_an2_3' | 'accompagnement'
+  intitule?: string; motif_priorite?: string
+}
+export type Shock = 'central' | 'plus50' | 'plus100'
+export type MacroYear = {
+  annee: number; dette_pib_pct: number; deficit_pib_pct: number; solde_pib_pct: number
+  pib_reel: number; pib_nominal: number; recettes: number; depenses: number
+  solde_primaire: number; interets: number; solde: number; dette: number
+  besoin_sectoriel: number; financement: number; marge_directe: number; retour_po: number
+}
+export type MacroMetric = 'dette_pib_pct' | 'deficit_pib_pct'
+export type ResourceLine = {
+  cle: string; nom: string; nature: 'recette' | 'perte' | 'economie'
+  calcul: string; justification: string; condition: string; sources: string[]
+  statique: number[]; net: number[]; min: number[]; max: number[]
+}
+export type Simulation = {
+  code: string; arbitrage: string; chemins: Record<Shock, MacroYear[]>; ressources: ResourceLine[]
+  controles_p2?: { net?: { annee: number; cfe: number; baisse_electrique: number; parcours: number; manque: number;
+    admissions: { relais_haut: { places: number } } }[] }
+}
+export type MacroSource = { institution: string; annee: string; url: string }
+export type Comparison = { programs: Scenario[]; oat: string; coherence: string; hasBook: boolean; hasRegister: boolean
+  review: { titre: string; preuve: string; limite: string }[]
+  reviewVerdict?: Verdict | null; httpGlobal?: Coverage | null; httpSynthesis?: Coverage | null; sources?: MacroSource[]
+  schedules?: Record<string, { activite_points: number[]; tva_points: number[]; sous_indexation_points: number[] }>
+}

@@ -13,6 +13,8 @@ import aggregate_audit
 from audit_deterministe import SYNTHESIS_FILES, THEME_FILES, fingerprints, resource, synthesis
 from audit_manifests import atomic_write, build_audit, encode_json, read_json
 import passage_budgetaire as bridge
+import simulate_macro_trajectories as simulator
+from macro_tables import REGISTER
 from check_synthese import MATRIX, MACRO, SCENARIOS, check_book
 
 # Pôles de navigation demandés pour cette édition, sans changer taxonomy.json.
@@ -44,7 +46,10 @@ def allocations(source, model, scenarios):
     if not path.is_file():
         return {}
     values = read_json(path)
-    bridge.compute(build_audit(), model, scenarios, values)
+    if "simulation" in model:
+        simulator.verify(build_audit(), model, scenarios, values)
+    else:
+        bridge.compute(build_audit(), model, scenarios, values)
 
     def convert(rows):
         return {key: {"fonctionnement": row["fonctionnement"],
@@ -118,6 +123,7 @@ def compile_data():
         "themes": cards, "poles": list(POLES), "programs": programs,
         "draft": source != ROOT / "synthese" or audit["synthese"]["provisoire"],
         "date": audit["date_utc"], "http": audit["http"], "ready": ready,
+        "httpGlobal": audit.get("http_global"),
     })
     emit(PUBLIC / "relations.json", {
         "edges": [edge(e) for e in engine.edges], "required": [edge(e) for e in engine.required],
@@ -130,10 +136,20 @@ def compile_data():
         markdown = book.read_text(encoding="utf-8-sig")
         check_book(markdown, scenarios)
         emit(PUBLIC / "book.json", {"markdown": markdown})
+    register = source / REGISTER
+    has_register = ready and register.is_file()
+    if has_register:
+        emit(PUBLIC / "register.json", {"markdown": register.read_text(encoding="utf-8-sig")})
     emit(PUBLIC / "comparison.json", {
+        "hasRegister": has_register,
         "hasBook": has_book,
         "programs": scenarios.get("programmes", []),
         "review": audit["revue_globale"]["constats"],
+        "reviewVerdict": audit["revue_globale"].get("verdict"),
+        "httpGlobal": audit.get("http_global"),
+        "httpSynthesis": audit.get("http_synthese"),
+        "schedules": model.get("simulation", {}).get("baremes", {}),
+        "sources": model.get("sources", []),
         "oat": model.get("charge_oat_et_spread", ""),
         "coherence": (source / "coherence-budgetaire.md").read_text(encoding="utf-8-sig")
         if ready else "",

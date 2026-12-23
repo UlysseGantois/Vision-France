@@ -26,7 +26,7 @@ export function Cockpit({ only, filter }: { only: boolean; filter: (v: boolean) 
     <div className="stats">
       <div><span>Thèmes évalués</span><strong>{themes.length}</strong><small>sur {data.poles.length} pôles</small></div>
       <div><span>Note moyenne</span><strong>{num(avg, 1)}</strong><small>/ 5</small></div>
-      <div><span>Liens vérifiés</span><strong className={http.taux == null ? 'unavailable' : ''}>{rate(http)}</strong>
+      <div><span>Liens sectoriels vérifiés</span><strong className={http.taux == null ? 'unavailable' : ''}>{rate(http)}</strong>
         <small>{http.total.toLocaleString('fr-FR')} ressources</small></div>
       <div><span>Variantes</span><strong>{themes.reduce((n, t) => n + t.options.length, 0)}</strong><small>à comparer</small></div>
     </div>
@@ -40,6 +40,7 @@ export function Cockpit({ only, filter }: { only: boolean; filter: (v: boolean) 
       <p>Chaque dossier a reçu un avis distinct d’un agent IA, sans accès aux autres évaluations. La rigueur empirique, la distinction des variantes, la transposition en France, le traitement des objections et le chiffrage sont notés sur cinq et ont le même poids.</p>
       <p>Un thème est solide à partir de 4 de moyenne et 3 sur chaque axe. Il est à refaire sous 2,5 de moyenne ou dès qu’un axe est à 1 ou moins. Les autres sont à renforcer.</p>
       <p>Contrôle du {data.date.slice(0, 10)}. Le taux de liens vérifiés mesure la part des réponses HTTP 2xx ou 3xx sur les ressources distinctes hors fragments. Une restriction réseau rend le taux indisponible. {http.controles} réponses HTTP sur {http.total} ressources. La disponibilité ne valide pas le contenu d’une source.</p>
+      {data.httpGlobal && <p>Ensemble des thèmes et de la synthèse · {rate(data.httpGlobal)} · {data.httpGlobal.accessibles} ressources accessibles sur {data.httpGlobal.total}.</p>}
     </section>}
     <span className="sr-only" aria-live="polite">{count} thèmes affichés</span>
     <div className="pole-grid">

@@ -9,6 +9,7 @@ const sizes = { desktop: { width: 1440, height: 900 }, mobile: { width: 390, hei
 export async function inspect(browser, url, prepare = null) {
   await mkdir(directory, { recursive: true })
   const { programs, http, themes } = JSON.parse(await readFile(new URL('../src/generated/catalog.json', import.meta.url), 'utf8'))
+  const comparison = JSON.parse(await readFile(new URL('../public/data/comparison.json', import.meta.url), 'utf8'))
   const rate = value => value.taux == null ? 'Non mesuré' :
     (100 * value.taux).toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %'
   assert.equal(programs.length, 4)
@@ -107,8 +108,16 @@ export async function inspect(browser, url, prepare = null) {
       await page.locator('.panel-tools button').first().click()
       await page.locator('.critique .prose, .critique-content .prose').waitFor()
       await snapshot('02-critique', false)
+      const critique = page.locator('dialog[open], aside.critique').first()
+      const closeCritique = critique.getByRole('button', { name: /^Fermer/ }).first()
+      assert(await closeCritique.isVisible())
       await scrollPanel()
+      await closeCritique.click()
+      await critique.waitFor({ state: 'hidden' })
+      await page.locator('.panel-tools button').first().click()
+      await critique.waitFor()
       await page.keyboard.press('Escape')
+      await critique.waitFor({ state: 'hidden' })
       await page.locator('#tab2').click()
       await page.locator('.link-row').first().waitFor()
       const sourceFilter = page.locator('.detail label select')
@@ -162,6 +171,134 @@ export async function inspect(browser, url, prepare = null) {
       await page.keyboard.press('Escape')
       await view('comparaison', 'compare')
       await snapshot('04-comparaison')
+      if (comparison.httpGlobal) assert.equal(await page.locator('[data-http-global]').textContent(), rate(comparison.httpGlobal))
+      if (comparison.programs.some(program => program.simulation)) {
+        assert(comparison.programs.every(program => program.simulation))
+        const chart = page.locator('.macro-chart')
+        assert.equal(await chart.count(), 2)
+        const legible = await chart.evaluateAll(charts => charts.every(svg => {
+          const bounds = svg.getBoundingClientRect()
+          const labels = Array.from(svg.querySelectorAll('text'))
+          return labels.length >= 6 && labels.every((el, i) => {
+            const r = el.getBoundingClientRect()
+            const pixels = parseFloat(getComputedStyle(el).fontSize) * el.getScreenCTM().a
+            return pixels >= 13 && r.left >= bounds.left - 1 && r.right <= bounds.right + 1 &&
+              labels.slice(0, i).every(other => {
+                const b = other.getBoundingClientRect()
+                return b.right < r.left || b.left > r.right || b.bottom < r.top || b.top > r.bottom
+              })
+          })
+        }))
+        assert(legible, 'Les graduations doivent rester lisibles et séparées')
+        const paths = page.locator('.macro-chart path[data-line]')
+        assert.equal(await paths.count(), 8)
+        const dates = page.getByLabel('Année de lecture')
+        const assertPoints = async (shock, year) => {
+          for (const program of comparison.programs) {
+            const point = program.simulation.chemins[shock].find(row => row.annee === year)
+            for (const metric of ['dette_pib_pct', 'deficit_pib_pct']) {
+              const label = point[metric].toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' %'
+              assert.equal(await page.locator('[data-metric="' + metric + '"] [data-point="' + program.id + '"]').textContent(), label)
+            }
+          }
+        }
+        await assertPoints('central', 2032)
+        const emphasis = page.locator('.macro-legend button').nth(2)
+        await emphasis.click()
+        assert.equal(await emphasis.getAttribute('aria-pressed'), 'true')
+        assert.equal(await page.locator('.macro-chart g[opacity="0.16"]').count(), 6)
+        await emphasis.click()
+        assert.equal(await page.locator('.macro-chart g[opacity="0.16"]').count(), 0)
+        let previous = await paths.evaluateAll(nodes => nodes.map(node => node.getAttribute('d')))
+        const radio = page.getByRole('radio', { name: 'Central', exact: true })
+        await radio.focus()
+        await page.keyboard.press('ArrowRight')
+        assert(await page.getByRole('radio', { name: '+50 bps', exact: true }).isChecked())
+        await assertPoints('plus50', 2032)
+        let updated = await paths.evaluateAll(nodes => nodes.map(node => node.getAttribute('d')))
+        assert.notDeepEqual(updated.slice(0, 4), previous.slice(0, 4))
+        assert.notDeepEqual(updated.slice(4), previous.slice(4))
+        previous = updated
+        await page.getByRole('radio', { name: '+100 bps', exact: true }).check()
+        await assertPoints('plus100', 2032)
+        updated = await paths.evaluateAll(nodes => nodes.map(node => node.getAttribute('d')))
+        assert.notDeepEqual(updated.slice(0, 4), previous.slice(0, 4))
+        assert.notDeepEqual(updated.slice(4), previous.slice(4))
+        await dates.selectOption('2028')
+        await assertPoints('plus100', 2028)
+        const hit = chart.first().locator('[data-hover-year="2030"]')
+        if (size === 'mobile') await hit.click()
+        else await hit.hover()
+        assert.equal(await dates.inputValue(), '2030')
+        await assertPoints('plus100', 2030)
+        await page.locator('.macro-charts').evaluate(el => el.scrollIntoView({ block: 'start' }))
+        await snapshot('04-courbes-choc', false)
+        if (size === 'mobile') {
+          await page.locator('.macro-figure').last().evaluate(el => el.scrollIntoView({ block: 'start' }))
+          await snapshot('04-deficit-choc', false)
+        }
+        await page.locator('.macro-data summary').click()
+        assert.equal(await page.locator('.macro-data tbody tr').count(), 12)
+        await page.locator('.macro-data summary').click()
+        await page.locator('.macro-shortcuts button').first().click()
+        assert.equal(await page.evaluate(() => document.activeElement?.id), 'resources-heading')
+        if (comparison.hasRegister) {
+          await page.locator('.compare-register-link').click()
+          await page.locator('dialog[open] .prose table').first().waitFor()
+          assert((await page.locator('dialog[open] .prose').textContent()).includes('D066'))
+          await page.keyboard.press('Escape')
+        }
+        const resourceControls = page.locator('.macro-resource-controls')
+        const resources = page.locator('.macro-resource')
+        const gates = page.locator('.macro-gate')
+        for (const [index, program] of comparison.programs.entries()) {
+          await resourceControls.getByLabel('Scénario').selectOption(String(index))
+          assert.equal(await resources.count(), program.simulation.ressources.length)
+          assert.deepEqual(await resources.locator('h3').allTextContents(), program.simulation.ressources.map(line => line.nom))
+          const rates = comparison.schedules[program.id]
+          for (const [k, field] of ['activite_points', 'tva_points', 'sous_indexation_points'].entries()) {
+            const value = rates[field].at(-1).toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+            assert((await page.locator('.macro-rates span').nth(k).textContent()).endsWith(value))
+          }
+          const final = program.simulation.chemins.central.at(-1)
+          assert.equal(await page.locator('.macro-summary dd').first().textContent(),
+            final.besoin_sectoriel.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }))
+          if (program.simulation.code === 'P2') {
+            await page.locator('.macro-liquidation summary').click()
+            assert((await page.locator('.macro-liquidation').textContent()).includes('D034'))
+            await resourceControls.getByLabel('Année budgétaire').selectOption('2028')
+            assert((await page.locator('.macro-liquidation').textContent()).includes('0,000 M€'))
+            await page.locator('.macro-resources').evaluate(el => el.scrollIntoView({ block: 'start' }))
+            await snapshot('04-financement-p2', false)
+            await resourceControls.getByLabel('Année budgétaire').selectOption('2032')
+            await page.locator('.macro-liquidation summary').click()
+          }
+          assert.equal(await gates.count(), program.conditions_suspensives.filter(gate => gate.criticite === 'critique_an1').length)
+          assert((await gates.first().textContent()).includes(program.conditions_suspensives.find(gate => gate.criticite === 'critique_an1').si_echec))
+        }
+        await resourceControls.getByLabel('Scénario').selectOption('0')
+        const selected = comparison.programs[0].simulation.ressources
+        for (const nature of ['recette', 'perte', 'economie']) {
+          await resourceControls.getByLabel('Nature du levier').selectOption(nature)
+          assert.equal(await resources.count(), selected.filter(line => line.nature === nature).length)
+          assert.deepEqual(await resources.locator('h3').allTextContents(),
+            selected.filter(line => line.nature === nature).map(line => line.nom))
+          assert.equal(await page.locator('.macro-resource[data-nature="' + nature + '"]').count(), await resources.count())
+        }
+        await resourceControls.getByLabel('Nature du levier').selectOption('')
+        await resourceControls.getByLabel('Année budgétaire').selectOption('2028')
+        const first = selected[0]
+        const money = n => n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: Math.abs(n) < .01 ? 9 : 2, signDisplay: 'exceptZero' })
+        assert.equal(await resources.first().locator('dd').nth(0).textContent(), money(first.statique[0]))
+        assert.equal(await resources.first().locator('dd').nth(1).textContent(), money(first.net[0]))
+        await resources.first().locator('summary').click()
+        assert.equal(await resources.first().locator('a').count(), first.sources.length)
+        await resources.first().evaluate(el => el.scrollIntoView({ block: 'start' }))
+        await snapshot('04-assiettes', false)
+        await gates.first().locator('summary').click()
+        await page.locator('.macro-critical').evaluate(el => el.scrollIntoView({ block: 'start' }))
+        await snapshot('04-verrous', false)
+      }
       if (size === 'mobile') {
         await page.locator('.compare-mobile-nav button').last().click()
         assert.equal(await page.locator('#compare-mobile-program').inputValue(), '1')
@@ -204,6 +341,11 @@ export async function inspect(browser, url, prepare = null) {
       await page.locator('select[aria-label="Thème"]').selectOption({ index: 1 })
       await page.locator('.graph-reset').click()
       await page.locator('.mode').click()
+      if (comparison.programs.some(program => program.simulation)) {
+        await view('comparaison', 'compare')
+        await page.locator('.macro-charts').evaluate(el => el.scrollIntoView({ block: 'start' }))
+        await snapshot('04-courbes-sombre', false)
+      }
       await view('cockpit', 'cockpit')
       await snapshot('01-sombre')
     } catch (error) {

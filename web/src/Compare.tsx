@@ -1,9 +1,19 @@
-﻿import { useState, useSyncExternalStore } from 'react'
+import { useState, useSyncExternalStore } from 'react'
 import { calculate, flowNames } from './engine'
-import { amount, data, Draft, Heading, Modal, num, Resource, themeById, variantNames } from './shared'
+import { amount, Badge, data, Draft, Heading, Modal, num, rate, Resource, themeById, variantNames } from './shared'
 import { Markdown } from './Markdown'
-import type { Budget, Comparison, Scenario } from './types'
+import type { Budget, Comparison, Scenario, Shock } from './types'
+import { MacroResources, MacroTrajectories } from './MacroComparison'
+import { macroYear, shocks } from './macro'
 import './compare.css'
+
+const priorities = { critique_an1: 'Critique · an 1', structurelle_an2_3: 'Structurelle · ans 2 et 3', accompagnement: 'Accompagnement' }
+
+function focusSection(id: string) {
+  const section = document.getElementById(id)
+  section?.focus({ preventScroll: true })
+  section?.scrollIntoView({ block: 'start' })
+}
 
 const macroCriteria = {
   croissance_pib: 'Croissance du PIB',
@@ -78,6 +88,9 @@ export function Compare({ comparison, load }: { comparison: Comparison; load: (i
   const [hidden, setHidden] = useState<string[]>([])
   const [noteOpen, setNoteOpen] = useState(false)
   const [bookOpen, setBookOpen] = useState(false)
+  const [registerOpen, setRegisterOpen] = useState(false)
+  const [shock, setShock] = useState<Shock>('central')
+  const shockLabel = shocks.find(item => item.key === shock)?.label
   const mobile = useSyncExternalStore(subscribeMobile, mobileSnapshot, () => false)
   const [mobileIndex, setMobileIndex] = useState(0)
   const programs = mobile
@@ -92,7 +105,23 @@ export function Compare({ comparison, load }: { comparison: Comparison; load: (i
   return <section data-view="compare" className="compare-page">
     <Heading kicker="France 2027–2037" description="Quatre méta-programmes confrontés aux mêmes critères de lecture.">Comparaison des scénarios</Heading>
     <Draft />
+    <div className="compare-publication">
+      <div><span className="meta">Statut de la synthèse</span><strong>{!data.ready ? 'Indisponible' : data.draft ? 'Provisoire' : 'Publiée'}</strong></div>
+      <div><span className="meta">Revue globale</span>{comparison.reviewVerdict ? <Badge value={comparison.reviewVerdict}/> : <strong>Non évaluée</strong>}</div>
+      <div><span className="meta">Liens HTTP, thèmes et synthèse</span><strong data-http-global>{comparison.httpGlobal ? rate(comparison.httpGlobal) : 'Non mesuré'}</strong>
+        {comparison.httpGlobal && <small>{comparison.httpGlobal.accessibles}/{comparison.httpGlobal.total} ressources accessibles · {comparison.httpGlobal.controles} réponses HTTP</small>}
+        {comparison.httpSynthesis && <small>Synthèse seule · {rate(comparison.httpSynthesis)} sur {comparison.httpSynthesis.total} ressources</small>}</div>
+    </div>
     {!comparison.programs.length ? <p className="notice">Scénarios indisponibles. La comparaison nécessite le fichier des méta-programmes consolidés.</p> : <>
+      <nav className="macro-shortcuts" aria-label="Accès directs du comparateur">
+        <button className="plain" onClick={() => focusSection('resources-heading')}>Financement et conditions ↓</button>
+        <button className="plain" onClick={() => focusSection('sectoral-heading')}>Budgets sectoriels ↓</button>
+        {comparison.hasRegister && <button className="plain compare-register-link" onClick={() => setRegisterOpen(true)}>Registre et preuves ↗</button>}
+      </nav>
+      <MacroTrajectories programs={comparison.programs} shock={shock} setShock={setShock}/>
+      <MacroResources comparison={comparison}/>
+      <h2 id="sectoral-heading" tabIndex={-1}>Vision et budgets sectoriels à cinq ans</h2>
+      <p className="meta">Les montants sectoriels sont issus des variantes et des corrections de cohérence initiales. Les trajectoires nationales et leurs ressources figurent dans les simulations ci-dessus.</p>
       {mobile ? <div className="compare-mobile-picker">
         <label htmlFor="compare-mobile-program">Scénario à lire</label>
         <select id="compare-mobile-program" value={mobileIndex} onChange={event => setMobileIndex(Number(event.target.value))}>
@@ -126,8 +155,8 @@ export function Compare({ comparison, load }: { comparison: Comparison; load: (i
                 <span className="meta">Solde sectoriel ajusté</span>
                 <strong title={amount(p.budget.solde_net.central) + ' Md€'}>{num(p.budget.solde_net.central)} Md€</strong>
                 <span className="meta">par an à cinq ans</span>
-                <span className="meta">Dette / PIB en An 5</span>
-                <strong>{p.calendrier?.find(c => c.an === 5)?.dette_pib_pct != null ? num(p.calendrier.find(c => c.an === 5)!.dette_pib_pct, 2) + ' %' : 'Indisponible'}</strong>
+                <span className="meta">Dette / PIB 2032 · {shockLabel}</span>
+                <strong>{macroYear(p, shock, 2032)?.dette_pib_pct != null ? num(macroYear(p, shock, 2032)!.dette_pib_pct, 2) + ' %' : 'Indisponible'}</strong>
               </div>
               <button className="primary compare-load" disabled={!data.programs.some(program => program.id === p.id)}
                 onClick={() => load(p.id)}>Charger le programme</button>
@@ -147,7 +176,8 @@ export function Compare({ comparison, load }: { comparison: Comparison; load: (i
               <tr><th scope="row">Conditions avant engagement</th>{programs.map(p => <td key={p.id}>
                 <details><summary>{p.conditions_suspensives.length} conditions suspensives</summary>
                   {p.conditions_suspensives.map(gate => <details key={gate.id}>
-                    <summary>{gate.id} · {variantNames[gate.variante]} → {variantNames[gate.variante_cible]}</summary>
+                    <summary>{gate.id} · {gate.intitule ?? ((variantNames[gate.variante] ?? gate.variante) + ' → ' + (variantNames[gate.variante_cible] ?? gate.variante_cible))}</summary>
+                    {gate.criticite && <p className="meta">{priorities[gate.criticite]}</p>}
                     <p>{gate.condition}</p>
                     <p><b>Avant exécution.</b> {gate.avant_execution}</p>
                     <p><b>En cas d’échec.</b> {gate.si_echec}</p>
@@ -188,16 +218,18 @@ export function Compare({ comparison, load }: { comparison: Comparison; load: (i
         </div>
 
         <h2>Dette publique et calendrier</h2>
-        <p>Dette en % du PIB selon les simulations conditionnelles des scénarios après bouclage financier. Préparation en 2027, mise en œuvre à partir de 2028.</p>
+        <p>Dette en % du PIB selon les simulations conditionnelles des scénarios après bouclage financier · {shockLabel}. Préparation en 2027, mise en œuvre à partir de 2028.</p>
         <div className="table-scroll compare-table compare-calendar" tabIndex={0} role="region" aria-label="Frise de mise en œuvre et dette publique">
           <table>{mobile && <colgroup><col style={{ width: "32%" }} /><col /></colgroup>}<thead><tr><th scope="col">Horizon</th>{programs.map(p => <th key={p.id} scope="col">{p.nom}</th>)}</tr></thead>
             <tbody>{[1, 2, 3, 4, 5].map(year => <tr key={year}><th scope="row"><strong>An {year}</strong><small>{2027 + year}</small></th>
               {programs.map(p => {
                 const step = p.calendrier?.find(c => c.an === year)
+                const point = macroYear(p, shock, 2027 + year)
                 return <td key={p.id}>
-                  <div className="compare-debt">{step?.dette_pib_pct != null ? num(step.dette_pib_pct, 2) + ' %' : 'Indisponible'}</div>
+                  <div className="compare-debt">{point?.dette_pib_pct != null ? num(point.dette_pib_pct, 2) + ' %' : 'Indisponible'}</div>
                   <span className="meta">Dette / PIB</span>
-                  <p>{step?.mesures || 'Calendrier indisponible'}</p>
+                  <p>{step?.mesures.split(' [Estimation ordre de grandeur] Déficit de ')[0] || 'Calendrier indisponible'}</p>
+                  {point && <p className="meta">Déficit · {num(point.deficit_pib_pct, 2)} % du PIB</p>}
                 </td>
               })}</tr>)}
             </tbody>
@@ -216,6 +248,9 @@ export function Compare({ comparison, load }: { comparison: Comparison; load: (i
     </section>
     {noteOpen && comparison.coherence && <Modal title="Note de cohérence budgétaire" close={() => setNoteOpen(false)}>
       <Markdown text={comparison.coherence} prefix="compare-coherence" />
+    </Modal>}
+    {registerOpen && <Modal title="Registre de financement" close={() => setRegisterOpen(false)}>
+      <Resource<{ markdown: string }> file="register">{value => <Markdown text={value.markdown} prefix="compare-register"/>}</Resource>
     </Modal>}
     {bookOpen && <Modal title="Les quatre méta-programmes" close={() => setBookOpen(false)}>
       <Resource<{ markdown: string }> file="book">{book => <Markdown text={book.markdown} prefix="compare-book"/>}</Resource>

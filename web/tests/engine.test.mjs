@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { calculate, kinds, budgetOf } from '../src/engine.ts'
 import { documentHtml } from '../src/document.ts'
+import { axisTicks, macroYear, resourceAmount, shocks, sourceFor, years } from '../src/macro.ts'
 
 const read = path => JSON.parse(readFileSync(new URL('../' + path, import.meta.url), 'utf8'))
 const { themes, programs, poles, ready } = read('src/generated/catalog.json')
@@ -26,6 +27,10 @@ test('mesures HTTP du catalogue et statuts par ressource conformes à l’audit'
   const audit = read('../synthese/audit-qualite.json')
   const catalog = read('src/generated/catalog.json')
   assert.deepEqual(catalog.http, audit.http)
+  assert.deepEqual(catalog.httpGlobal ?? null, audit.http_global ?? null)
+  assert.deepEqual(reference.httpGlobal ?? null, audit.http_global ?? null)
+  assert.deepEqual(reference.httpSynthesis, audit.http_synthese)
+  assert.deepEqual(reference.reviewVerdict ?? null, audit.revue_globale.verdict ?? null)
   assert.equal(catalog.draft, audit.synthese.provisoire)
   assert.equal(catalog.date, audit.date_utc)
   for (const t of themes) {
@@ -38,6 +43,48 @@ test('mesures HTTP du catalogue et statuts par ressource conformes à l’audit'
     for (const [url, status] of Object.entries(sources))
       assert.deepEqual(status, audit.liens[url.split('#')[0]])
   }
+})
+
+test('les trajectoires nationales et leurs ressources reproduisent la synthèse', () => {
+  const scenarios = read('../synthese/scenarios-globaux.json').programmes
+  const model = read('../synthese/modele-macro.json')
+  if (!scenarios.some(p => p.simulation)) return
+  assert.deepEqual(reference.sources, model.sources)
+  assert.deepEqual(reference.schedules, model.simulation.baremes)
+  const metrics = ['dette_pib_pct', 'deficit_pib_pct']
+  for (const program of reference.programs) {
+    const expected = scenarios.find(p => p.id === program.id)
+    assert.deepEqual(program.simulation, expected.simulation)
+    assert.deepEqual(program.conditions_suspensives, expected.conditions_suspensives)
+    assert.equal(program.simulation.chemins.central.length, years.length)
+    for (const { key } of shocks) {
+      for (const year of years) {
+        const point = macroYear(program, key, year)
+        assert.deepEqual(point, expected.simulation.chemins[key].find(row => row.annee === year))
+        assert.equal(Math.abs(point.deficit_pib_pct + point.solde_pib_pct) < 1e-8, true)
+        for (const metric of metrics) {
+          const ticks = axisTicks(reference.programs, metric)
+          assert(ticks.length >= 2 && ticks[0] <= point[metric] && ticks.at(-1) >= point[metric])
+        }
+      }
+    }
+    assert.equal(macroYear(program, 'central', 2026), undefined)
+    for (const line of program.simulation.ressources) {
+      for (const values of [line.net, line.statique, line.min, line.max])
+        assert.equal(values.length, years.length - 1)
+      for (const id of line.sources) assert(sourceFor(reference.sources, id), id)
+    }
+    const critical = program.conditions_suspensives.filter(gate => gate.criticite === 'critique_an1')
+    assert(critical.length >= 5 && critical.length <= 8)
+    assert(critical.every(gate => gate.intitule && gate.motif_priorite && gate.si_echec))
+  }
+})
+
+test('les montants sous le million et les zéros restent distincts des données absentes', () => {
+  assert.equal(resourceAmount(undefined), 'Indisponible')
+  assert.equal(resourceAmount(0), '0,00')
+  assert.equal(resourceAmount(.0005), '+0,0005')
+  assert.equal(resourceAmount(-.0005), '-0,0005')
 })
 
 test('18 dossiers complets, 72 options, 4 pôles', () => {
@@ -109,4 +156,34 @@ test('ventilation des montants bruts et ajustés sur les 72 variantes', () => {
     const result = calculate(themes, p.selection, relations)
     assert(Math.abs(sum(result.adjustedSpending) - p.budget.depenses.central) < 1e-8, p.id)
   }
+})
+
+test('couverture de chaque année, paiements conditionnels de P2 et cotation critique', () => {
+  const conditions = new Set()
+  for (const program of reference.programs) {
+    const simulation = program.simulation
+    for (const gate of program.conditions_suspensives) {
+      assert(['critique_an1', 'structurelle_an2_3', 'accompagnement'].includes(gate.criticite))
+      assert(!conditions.has(gate.id))
+      conditions.add(gate.id)
+    }
+    const ids = simulation.ressources.map(row => row.cle + '/' + row.nom)
+    assert.equal(new Set(ids).size, ids.length)
+    for (const point of simulation.chemins.central.slice(1)) {
+      assert(Math.abs(point.financement - point.besoin_sectoriel - point.marge_directe) < 1e-6)
+      const i = point.annee - 2028
+      const gains = simulation.ressources.slice(0, 3).reduce((sum, item) => sum + item.net[i], 0)
+      assert(Math.abs(point.financement - gains) < 1e-6)
+    }
+    if (simulation.code === 'P2') {
+      const rows = simulation.controles_p2.net
+      assert.equal(rows[0].cfe, 0)
+      assert.equal(rows[0].baisse_electrique, 0)
+      assert.equal(rows.at(-1).admissions.relais_haut.places, 73391)
+    }
+  }
+  assert.equal(conditions.size, 105)
+  assert(reference.hasRegister)
+  assert.equal(read('public/data/register.json').markdown,
+    readFileSync(new URL('../../synthese/registre-financement.md', import.meta.url), 'utf8').replaceAll('\r\n', '\n'))
 })
