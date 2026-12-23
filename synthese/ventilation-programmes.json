@@ -1,0 +1,731 @@
+{
+  "hypotheses": {
+    "unite": "[Estimation ordre de grandeur] Md€ constants 2026 par an, sauf dette et cible en points de PIB, hypothèses de taux en fractions et dette initiale en points. Les 1 787 Md€ de dépenses et les cohortes de refinancement sont en euros courants avant déflation.",
+    "source": "Assemblée nationale, article liminaire du texte adopté n° 413 du 18 décembre 2026 et HCFP, avis 2026-7. Hypothèses et calculs exposés dans coherence-budgetaire.md.",
+    "depense_2027": 1787,
+    "part_depense_pib": 0.571,
+    "deflateur_2027": 0.021,
+    "dette_depart": 122,
+    "deficit_primaire_initial": 2.1,
+    "taux_apparents": [
+      0.027,
+      0.029,
+      0.031,
+      0.033,
+      0.035
+    ],
+    "croissance_reelle": 0.01,
+    "deflateur": 0.02,
+    "refinancement": 310,
+    "choc_taux": 0.01,
+    "capacite": [
+      0.5,
+      0.8,
+      1.0
+    ],
+    "imports_f": [
+      0.2,
+      0.1,
+      0.05
+    ],
+    "imports_i": [
+      0.45,
+      0.2,
+      0.1
+    ],
+    "imports_c": [
+      0.35,
+      0.2,
+      0.15
+    ],
+    "epargne": [
+      0.65,
+      0.4,
+      0.2
+    ]
+  },
+  "programmes": {
+    "capacites-essentielles": {
+      "hors_demande": {
+        "fonctionnement": 0.018,
+        "investissement": 1.5,
+        "transferts": 3.2124,
+        "justification": "Exclusion des intérêts des offices, des achats de sol existant et de 2,50 d’apports sans commande identifiée, 0,20 de recapitalisations, 0,18 de perte CAPN, 0,30 de bonification et 0,0324 de financement européen."
+      },
+      "deficit_cible": [
+        4.1,
+        2.9,
+        2.85,
+        2.8,
+        2.75
+      ],
+      "actifs_financiers": [
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5
+      ],
+      "depot_tresorerie": [
+        0.0,
+        0.0027,
+        0.0081,
+        0.0162,
+        0.027
+      ],
+      "interets_deja_comptes": [
+        0.0,
+        0.0018,
+        0.0054,
+        0.0108,
+        0.018
+      ],
+      "emprunt_investissement": [
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2.0
+      ],
+      "encours_avance": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "droits_differes_regime": 0
+    },
+    "liberte-entree-transitions": {
+      "hors_demande": {
+        "fonctionnement": 0.01515,
+        "investissement": 0.0,
+        "transferts": 0.0162,
+        "justification": "Exclusion des intérêts de l’avance et du financement européen."
+      },
+      "deficit_cible": [
+        3.8,
+        2.7,
+        2.4,
+        2.2,
+        2.0
+      ],
+      "actifs_financiers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "depot_tresorerie": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "interets_deja_comptes": [
+        0.0037875,
+        0.007575,
+        0.0113625,
+        0.01515,
+        0.01515
+      ],
+      "emprunt_investissement": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "encours_avance": [
+        0.12625,
+        0.2525,
+        0.37875,
+        0.505,
+        0.505
+      ],
+      "droits_differes_regime": 0
+    },
+    "bassins-emploi-services": {
+      "hors_demande": {
+        "fonctionnement": 0.0,
+        "investissement": 0.0,
+        "transferts": 0.2,
+        "justification": "Exclusion des paiements aux partenaires méditerranéens."
+      },
+      "deficit_cible": [
+        4.0,
+        2.9,
+        2.8,
+        2.7,
+        2.6
+      ],
+      "actifs_financiers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "depot_tresorerie": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "interets_deja_comptes": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emprunt_investissement": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "encours_avance": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "droits_differes_regime": 0
+    },
+    "sobriete-resilience-territoires": {
+      "hors_demande": {
+        "fonctionnement": 0.0,
+        "investissement": 0.0,
+        "transferts": 0.315,
+        "justification": "Exclusion de la perte attendue sur les garanties industrielles."
+      },
+      "deficit_cible": [
+        3.9,
+        2.8,
+        2.6,
+        2.5,
+        2.4
+      ],
+      "actifs_financiers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "depot_tresorerie": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "interets_deja_comptes": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "emprunt_investissement": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "encours_avance": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "droits_differes_regime": 0.04375
+    }
+  },
+  "ventilation": {
+    "nucleaire-pilotable": {
+      "fonctionnement": 0.24,
+      "investissement": 0.0,
+      "transferts": 0.45,
+      "justification": "Personnels et qualifications. Soutien des lots et bonification sur le stock moyen, hors tirages garantis."
+    },
+    "fiscalite-dividende": {
+      "fonctionnement": 0.08715,
+      "investissement": 0.0,
+      "transferts": 2.02,
+      "justification": "Traitement des dossiers, système de paiement et intérêts. Dividende aux ménages distinct de l’avance recouvrable."
+    },
+    "contrats-flexibilite": {
+      "fonctionnement": 0.075,
+      "investissement": 0.0,
+      "transferts": 0.2,
+      "justification": "Instruction des projets, contrôles et concours. Le stockage à risque privé ne crée pas d’actif public."
+    },
+    "chaleur-eau-bassin": {
+      "fonctionnement": 0.03,
+      "investissement": 0.06,
+      "transferts": 0.5,
+      "justification": "Suivi des bassins, équipements publics et subventions de chaleur. La dépense des opérateurs est séparée."
+    },
+    "comp-horizontale": {
+      "fonctionnement": 0.1,
+      "investissement": 0.0,
+      "transferts": 6.0,
+      "justification": "Coûts de gestion et enveloppe brute avant reclassement de la C3S."
+    },
+    "clusters-facteurs": {
+      "fonctionnement": 0.8405,
+      "investissement": 5.1875,
+      "transferts": 0.0,
+      "justification": "Ingénierie et équipements des pôles. Le gage sur l’apprentissage est rapproché séparément."
+    },
+    "souverainete-ue": {
+      "fonctionnement": 0.205,
+      "investissement": 2.025,
+      "transferts": 1.415,
+      "justification": "Exploitation, actifs publics et soutiens. Aucun encours de garantie en recette."
+    },
+    "planification-nationale": {
+      "fonctionnement": 0.17,
+      "investissement": 0.15,
+      "transferts": 4.43,
+      "justification": "Conduite, investissement et interventions. Les 2,5 d’achats d’actifs sont suivis hors solde."
+    },
+    "autonomie-nationale": {
+      "fonctionnement": 1.05,
+      "investissement": 0.75,
+      "transferts": 0.0,
+      "justification": "Soutien national, personnels et actifs supplémentaires hors engagements existants."
+    },
+    "specialisation-alliee": {
+      "fonctionnement": 0.36,
+      "investissement": 0.36,
+      "transferts": 0.0,
+      "justification": "Service spécialisé et actifs après transfert. Coût transitoire suivi séparément."
+    },
+    "reserve-territoriale": {
+      "fonctionnement": 0.1625,
+      "investissement": 0.0375,
+      "transferts": 0.025,
+      "justification": "Journées de réserve supplémentaires, matériel et compensations."
+    },
+    "continuite-civile-militaire": {
+      "fonctionnement": 0.15,
+      "investissement": 0.3,
+      "transferts": 0.0,
+      "justification": "Continuité civile et militaire, personnel et équipements réservés."
+    },
+    "rail-fiable": {
+      "fonctionnement": 0.36,
+      "investissement": 1.05,
+      "transferts": 0.06,
+      "justification": "Trains, cars et équipes, voies et tranches de travaux, terminaux hors APU."
+    },
+    "route-tarifee": {
+      "fonctionnement": 0.3409,
+      "investissement": 0.01,
+      "transferts": 0.2,
+      "justification": "Perception, contrôle et bus, 50 sites, 500 000 aides de mobilité."
+    },
+    "acces-garanti": {
+      "fonctionnement": 0.975,
+      "investissement": 0.12,
+      "transferts": 0.16,
+      "justification": "Cars, courses et centrales, 400 pôles, droits consommés."
+    },
+    "kilometres-electrifies": {
+      "fonctionnement": 0.035,
+      "investissement": 0.1,
+      "transferts": 0.44,
+      "justification": "Exploitation et instruction, 2 000 points de recharge, aides aux véhicules et bornes privées."
+    },
+    "choc_offre_georgiste": {
+      "fonctionnement": 0.34,
+      "investissement": 0.3,
+      "transferts": 0.3,
+      "justification": "Gestion, travaux et transferts bruts avant reclassement des économies."
+    },
+    "service_public_foncier": {
+      "fonctionnement": 0.258,
+      "investissement": 1.5,
+      "transferts": 2.224,
+      "justification": "Offices consolidés. Le fonctionnement inclut 0,018 d’intérêts, les transferts 0,784 d’APL."
+    },
+    "subsidiarite_incitative": {
+      "fonctionnement": 0.14,
+      "investissement": 0.825,
+      "transferts": 0.526,
+      "justification": "Service, travaux, concours bruts incluant la moindre recette fiscale de 0,126."
+    },
+    "sobriete_reallocation": {
+      "fonctionnement": 0.22,
+      "investissement": 0.0,
+      "transferts": 1.62,
+      "justification": "Gestion et crédits bruts incluant la compensation aux départements."
+    },
+    "reconversion-assuree": {
+      "fonctionnement": 0.304,
+      "investissement": 0.0,
+      "transferts": 0.0336,
+      "justification": "Reconversion et compensation. Recettes après incidence sur l’IS."
+    },
+    "fin-carriere-amenagee": {
+      "fonctionnement": 0.09,
+      "investissement": 0.05,
+      "transferts": 0.192,
+      "justification": "Diagnostic et accompagnement, systèmes et transitions de fin de carrière."
+    },
+    "groupements-employeurs": {
+      "fonctionnement": 0.003,
+      "investissement": 0.0,
+      "transferts": 0.0012,
+      "justification": "Instruction, aide aux groupements. Réserves privées hors APU sous conditions."
+    },
+    "pacte-retraite-branche": {
+      "fonctionnement": 0.01,
+      "investissement": 0.0,
+      "transferts": 0.0,
+      "justification": "Contrôle public du pacte de branche. Classement des cotisations à confirmer."
+    },
+    "socle-primaire-garanti": {
+      "fonctionnement": 0.7632,
+      "investissement": 0.25,
+      "transferts": 0.0,
+      "justification": "Accompagnement, primes et tutorat, locaux du premier degré et équipements des petites unités de recherche."
+    },
+    "filieres-scientifiques-nationales": {
+      "fonctionnement": 0.2535,
+      "investissement": 0.735,
+      "transferts": 0.12,
+      "justification": "Ateliers et exploitation des plateformes, équipements et R&D capitalisable. Transferts de bourses de mobilité."
+    },
+    "garantie-territoriale-parcours": {
+      "fonctionnement": 0.5744,
+      "investissement": 0.1,
+      "transferts": 0.0,
+      "justification": "Encadrement, accès aux sites et équipements des parcours territoriaux."
+    },
+    "choix-regule-contrats-locaux": {
+      "fonctionnement": 0.31,
+      "investissement": 0.09,
+      "transferts": 0.02,
+      "justification": "Contrats et gestion de l’affectation, recherche capitalisable et appui à la mobilité."
+    },
+    "disponibilite-nationale-soins": {
+      "fonctionnement": 2.09,
+      "investissement": 0.3,
+      "transferts": 0.0,
+      "justification": "Personnel, permanences et fonctionnement. Actifs hospitaliers sous contrôle public."
+    },
+    "payeur-public-unique-essentiel": {
+      "fonctionnement": 0.31,
+      "investissement": 0.1,
+      "transferts": 1.965,
+      "justification": "Frais du payeur et relais psychiatrique, équipements et nouvelles prestations après neutralisation des flux existants."
+    },
+    "budget-territorial-soins": {
+      "fonctionnement": 1.44,
+      "investissement": 0.6,
+      "transferts": 0.0,
+      "justification": "Équipes, maintenance et coordination hors actes déjà rémunérés. Propriété publique des infrastructures des bassins."
+    },
+    "droit-tirage-domicile": {
+      "fonctionnement": 0.24285,
+      "investissement": 0.1,
+      "transferts": 1.29,
+      "justification": "Conseil, remplacement et hébergement relais. Logiciels renouvelables. Heures de service et supplément de desserte par usager."
+    },
+    "execution-penale": {
+      "fonctionnement": 0.186,
+      "investissement": 0.225,
+      "transferts": 0.0,
+      "justification": "Exploitation et formation, travaux de 600 équivalents-places."
+    },
+    "courtes-peines-milieu-ouvert": {
+      "fonctionnement": 0.108,
+      "investissement": 0.0,
+      "transferts": 0.0,
+      "justification": "Enquêtes, accompagnement, locations et hébergement individualisable, sans transfert monétaire."
+    },
+    "stocks-anciens-acces-local": {
+      "fonctionnement": 0.045,
+      "investissement": 0.006,
+      "transferts": 0.003,
+      "justification": "Équipes, aménagements, prise en charge des trajets."
+    },
+    "continuite-educative-sortie": {
+      "fonctionnement": 0.078,
+      "investissement": 0.0,
+      "transferts": 0.006,
+      "justification": "Prestations éducatives, référents et permanences, aides monétaires."
+    },
+    "presence-nationale-ciblee": {
+      "fonctionnement": 0.212,
+      "investissement": 0.016,
+      "transferts": 0.0,
+      "justification": "Présence, relève et exploitation, 400 véhicules."
+    },
+    "prevention-par-bassin": {
+      "fonctionnement": 0.096,
+      "investissement": 0.02,
+      "transferts": 0.01,
+      "justification": "Équipes, aménagements, projets associatifs hors APU. Concours de l’État neutralisé."
+    },
+    "enquetes-patrimoniales-nationales": {
+      "fonctionnement": 0.134,
+      "investissement": 0.004,
+      "transferts": 0.0,
+      "justification": "Équipes et exploitation, quatre lots. Installation des cohortes suivie à part."
+    },
+    "recours-et-controle-independant": {
+      "fonctionnement": 0.072,
+      "investissement": 0.0024,
+      "transferts": 0.0,
+      "justification": "Instructions, permanences et suivi, 40 lots d’équipement."
+    },
+    "dissuasion-patrimoniale-ciblee": {
+      "fonctionnement": 0.433,
+      "investissement": 0.14,
+      "transferts": 0.0,
+      "justification": "Effectifs et équipements. Aucune vente de cannabis."
+    },
+    "depenalisation-sanitaire-integrale": {
+      "fonctionnement": 1.096,
+      "investissement": 0.15,
+      "transferts": 0.2,
+      "justification": "Soins, infrastructure et transferts sanitaires."
+    },
+    "monopole-public-cannabis-regule": {
+      "fonctionnement": 0.405,
+      "investissement": 0.06,
+      "transferts": 0.0,
+      "justification": "Prévention et préparation licite. Aucune ouverture commerciale en 2032."
+    },
+    "voie-associative-subsidiarite": {
+      "fonctionnement": 0.45,
+      "investissement": 0.06,
+      "transferts": 0.1,
+      "justification": "Suivi, équipements et transferts, hors produit des clubs."
+    },
+    "plafond-depense-achats": {
+      "fonctionnement": 0.01,
+      "investissement": 0.05,
+      "transferts": -0.1,
+      "justification": "ETP nets des gains sur achats, logiciels, réduction des conventions externes."
+    },
+    "tva-hebergement-cfe": {
+      "fonctionnement": 0.1,
+      "investissement": 0.05,
+      "transferts": 0.5,
+      "justification": "Accompagnement, logiciels, ménages. Dégrèvement de CFE déduit des recettes."
+    },
+    "renovation-par-redeploiement": {
+      "fonctionnement": 0.004,
+      "investissement": 0.02,
+      "transferts": -0.024,
+      "justification": "Expertise et exploitation, deux chantiers, extinction de 48 conventions sans réemploi."
+    },
+    "contribution-transmissions-cumulees": {
+      "fonctionnement": 0.08,
+      "investissement": 0.02,
+      "transferts": 0.0,
+      "justification": "800 ETP et quatre lots logiciels. Le différé de recouvrement relève du tableau de trésorerie."
+    },
+    "fiscalite-dommages-agricoles": {
+      "fonctionnement": 0.075,
+      "investissement": 0.075,
+      "transferts": 0.69,
+      "justification": "Contrôles et paiement, métrologie, remises alimentaires et contrats de conversion."
+    },
+    "transformation-proteines": {
+      "fonctionnement": 0.06,
+      "investissement": 0.12,
+      "transferts": 0.255,
+      "justification": "Équipes, six plateformes, aides aux industriels et repreneurs."
+    },
+    "contrats-ecologiques-bassin": {
+      "fonctionnement": 0.06,
+      "investissement": 0.075,
+      "transferts": 0.45,
+      "justification": "Suivi, 1 500 installations, 30 000 contrats actifs si les cinq cohortes sont lancées."
+    },
+    "service-territorial-repas": {
+      "fonctionnement": 0.8,
+      "investissement": 0.1,
+      "transferts": 0.0,
+      "justification": "Repas en régie, 200 sites. Les ventes figurent en recettes."
+    },
+    "calcul-strategique-public": {
+      "fonctionnement": 0.258,
+      "investissement": 0.22,
+      "transferts": 0.0,
+      "justification": "Six sites en service, renouvellement de deux sites livrés en 2028."
+    },
+    "diffusion-ia-par-les-metiers": {
+      "fonctionnement": 0.12,
+      "investissement": 0.012,
+      "transferts": 0.175,
+      "justification": "Conseil et exploitation, 12 équipements, 70 000 projets cofinancés."
+    },
+    "etat-acheteur-services-accessibles": {
+      "fonctionnement": 0.3,
+      "investissement": 0.036,
+      "transferts": 0.0,
+      "justification": "Accueil et exploitation, six chaînes nouvelles."
+    },
+    "continuite-numerique-territoriale": {
+      "fonctionnement": 0.225,
+      "investissement": 0.06,
+      "transferts": 0.03,
+      "justification": "Exploitation, équipement, associations hors APU. Dotations internes éliminées."
+    },
+    "garantie-nationale-acces": {
+      "fonctionnement": 0.1248,
+      "investissement": 0.105,
+      "transferts": 0.03,
+      "justification": "Accès et ingénierie, 175 opérations, 600 conventions de diffusion."
+    },
+    "creation-travail-diffusion": {
+      "fonctionnement": 0.003,
+      "investissement": 0.004,
+      "transferts": 0.0262,
+      "justification": "Services, lots techniques, 121 projets audiovisuels et dix autres projets."
+    },
+    "priorite-usages-residents": {
+      "fonctionnement": 0.03,
+      "investissement": 0.024,
+      "transferts": 0.006,
+      "justification": "Gestion de destination et missions générales, investissement et aides de 60 bassins."
+    },
+    "destinations-emploi-annuel": {
+      "fonctionnement": 0.02,
+      "investissement": 0.02,
+      "transferts": 0.015,
+      "justification": "80 bassins, dont 60 pour les aides de lancement hors APU."
+    },
+    "garantie-nationale-de-service": {
+      "fonctionnement": 0.20625,
+      "investissement": 0.04,
+      "transferts": 0.0,
+      "justification": "Sites et instruction, 800 équipements hors interfaces initiales."
+    },
+    "parlement-de-coalition": {
+      "fonctionnement": 0.045,
+      "investissement": 0.004,
+      "transferts": 0.0,
+      "justification": "Moyens parlementaires et scrutin de 2032, quatre modules techniques."
+    },
+    "bassins-de-vie-responsables": {
+      "fonctionnement": 0.068,
+      "investissement": 0.04,
+      "transferts": 0.0,
+      "justification": "Service et harmonisation, 200 bassins. Salaires transférés à périmètre constant."
+    },
+    "pactes-territoriaux-soumis-au-vote": {
+      "fonctionnement": 0.0135,
+      "investissement": 0.004,
+      "transferts": 0.005,
+      "justification": "20 pactes, instruction, investissement et 20 000 aides, hors équipements sectoriels."
+    },
+    "plafond-professionnel-national": {
+      "fonctionnement": 0.096,
+      "investissement": 0.02,
+      "transferts": 0.002,
+      "justification": "Personnel, instruction et transports, sites, aides individuelles."
+    },
+    "recrutement-engagement-territorial": {
+      "fonctionnement": 0.009,
+      "investissement": 0.02,
+      "transferts": 0.0025,
+      "justification": "Instruction et suivi, logements publics, installation des ménages."
+    },
+    "garantie-nationale-formation": {
+      "fonctionnement": 0.16,
+      "investissement": 0.01,
+      "transferts": 0.01,
+      "justification": "Parcours et garde, salles, aides à la mobilité."
+    },
+    "formalisation-travail-resident": {
+      "fonctionnement": 0.036,
+      "investissement": 0.004,
+      "transferts": 0.014175,
+      "justification": "Dossiers et contrôles, guichets, droits après dédoublonnage des ménages."
+    },
+    "marche-europeen-des-services": {
+      "fonctionnement": 0.03,
+      "investissement": 0.01,
+      "transferts": 0.0162,
+      "justification": "Instruction, adaptations et contribution commune. Aucun rendement de croissance."
+    },
+    "reserve-civile-europeenne": {
+      "fonctionnement": 0.02,
+      "investissement": 0.05,
+      "transferts": 0.0324,
+      "justification": "Équipes, moyens de réserve, participation européenne. Aucune activation exceptionnelle imputée."
+    },
+    "partenariats-mediterraneens-de-services-publics": {
+      "fonctionnement": 0.02,
+      "investissement": 0.01,
+      "transferts": 0.2,
+      "justification": "Services, équipements, conventions à l’étranger sur le service fait. Les échéances ultérieures restent séparées."
+    },
+    "substitution-civile-avec-allies": {
+      "fonctionnement": 0.06,
+      "investissement": 0.06,
+      "transferts": 0.0,
+      "justification": "Personnel, opérations collectives et matériels de substitution."
+    }
+  },
+  "reclassements": {
+    "C001": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -5.4,
+      "justification": "C3S en moindres recettes. La compensation interne à la CNAV a déjà été supprimée."
+    },
+    "C002": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -0.2,
+      "justification": "Économie sur les aides à l’apprentissage, nette des baisses déjà votées."
+    },
+    "C004": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -0.8,
+      "justification": "Moindres transferts d’APL et de MaPrimeRénov’, sans ressource nouvelle."
+    },
+    "C013": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -0.18,
+      "justification": "DMTO perdus, hors compensation aux départements."
+    },
+    "C015": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -0.126,
+      "justification": "Moindre impôt sur le revenu de trois cohortes nouvelles, sans transfert monétaire."
+    },
+    "C016": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -0.6,
+      "justification": "Réduction à la souscription du PEA limitée à l’impôt dû."
+    },
+    "C017": {
+      "fonctionnement": 0,
+      "investissement": 0,
+      "transferts": -0.97,
+      "justification": "Réduction du CIR restituable. Les 0,57 et 0,40 sont déjà compris dans le crédit du secteur."
+    }
+  }
+}

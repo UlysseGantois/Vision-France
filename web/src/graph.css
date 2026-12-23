@@ -354,14 +354,14 @@
   .graph-svg-scroll { overflow: hidden; }
   .graph-svg { max-height: none; }
   .graph-node circle { r: 25; stroke-width: 2; }
-  .graph-node text { font-size: 26px; }
+  .graph-node text { font-size: 29px; }
   .graph-edge-target { stroke-width: 38px; }
   .graph-edge-control { r: 13; stroke-width: 2.7px; }
   .graph-svg-scroll.zoomed { overflow-x: auto; overscroll-behavior-x: contain; }
   .graph-svg-scroll.zoomed .graph-svg { width: 660px; min-width: 660px; }
-  .graph-legend { font-size: 13px; gap: 6px 12px; margin-top: 3px; }
+  .graph-legend { font-size: 14px; gap: 6px 12px; margin-top: 3px; }
   .graph-legend-line { width: 17px; }
-  .graph-caption { font-size: 12px; margin-top: 6px; }
+  .graph-caption { font-size: 13px; margin-top: 6px; }
   .graph-index { display: none; padding-left: 0; border-left: 0; }
   .graph-index.expanded { display: block; }
   .graph-index .graph-index-theme { min-height: 44px; font-size: 14px; }

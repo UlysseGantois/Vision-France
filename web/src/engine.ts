@@ -36,7 +36,9 @@ export function active(edge: Edge, choices: Selection) {
 
 export function calculate(themes: Theme[], choices: Selection, relations: Relations) {
   const d = zero(), r = zero()
-  const spending: Record<string, number> = { fonctionnement: 0, investissement_productif: 0, transfert: 0, mixte: 0 }
+  const { allocations } = relations
+  const spending: Record<string, number> = { fonctionnement: 0, investissement_productif: 0, transfert: 0 }
+  if (!allocations) spending.mixte = 0
   const ids = new Set<string>()
   for (const theme of themes) {
     const option = theme.options.find(o => o.id === choices[theme.id])
@@ -47,11 +49,18 @@ export function calculate(themes: Theme[], choices: Selection, relations: Relati
       d[l] = rounded(d[l] + b[`depenses_${l}`])
       r[l] = rounded(r[l] + b[`recettes_${l}`])
     }
-    spending[b.type_depense] = rounded((spending[b.type_depense] ?? 0) + b.depenses_central)
+    const amounts = allocations ? allocations.variants[option.id] : { [b.type_depense]: b.depenses_central }
+    for (const [kind, value] of Object.entries(amounts))
+      spending[kind] = rounded((spending[kind] ?? 0) + value)
   }
   const raw = crossed({ ...d }, { ...r })
   const corrections = relations.corrections.filter(c => c.variantes_requises.every(v => ids.has(v)))
+  const adjustedSpending = allocations && { ...spending }
   for (const correction of corrections) {
+    if (allocations && adjustedSpending) {
+      for (const [kind, value] of Object.entries(allocations.corrections[correction.id]))
+        adjustedSpending[kind] = rounded(adjustedSpending[kind] + value)
+    }
     for (const l of levels) {
       d[l] = rounded(d[l] + correction.delta_depenses[l])
       r[l] = rounded(r[l] + correction.delta_recettes[l])
@@ -67,5 +76,5 @@ export function calculate(themes: Theme[], choices: Selection, relations: Relati
     group.push(e)
     alerts[e.kind].set(key, group)
   }
-  return { raw, adjusted: crossed(d, r), corrections, alerts, spending, count: ids.size }
+  return { raw, adjusted: crossed(d, r), corrections, alerts, spending, adjustedSpending, count: ids.size }
 }

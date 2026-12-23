@@ -1,5 +1,5 @@
 import { createElement, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { marked } from 'marked'
+import { documentHtml } from './document'
 
 // Les pièces restent du texte. Seule cette liste de balises et d'attributs atteint React.
 const allowed = new Set('article p h1 h2 h3 h4 h5 h6 strong em del sup sub kbd code pre ul ol li table thead tbody tr th td blockquote br hr a'.split(' '))
@@ -10,7 +10,7 @@ function parse(text: string, prefix: string) {
     return ''
   })
   const template = document.createElement('template')
-  template.innerHTML = marked.parse(body, { async: false, gfm: true })
+  template.innerHTML = documentHtml(body, prefix === 'dossier')
   const contents: { id: string; title: string; depth: number }[] = []
   let index = 0
   function render(node: Node, key: number): ReactNode {

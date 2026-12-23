@@ -1,0 +1,2049 @@
+{
+  "conflits": [
+    {
+      "theme_a": "01-energie-climat",
+      "variante_a": "chaleur-eau-bassin",
+      "theme_b": "13-agriculture-alimentation",
+      "variante_b": "contrats-ecologiques-bassin",
+      "explication": "Les deux programmes prélèvent sur la consommation estivale d'eau et financent du comptage. Le même volume net pourrait produire deux prévisions de recettes incompatibles avec la réaction des usagers.",
+      "severite": "fort",
+      "piste_arbitrage": "Établir un barème cumulé, un seul bilan par prélèvement et restitution, puis répartir le produit effectivement recouvré entre usages."
+    },
+    {
+      "theme_a": "01-energie-climat",
+      "variante_a": "nucleaire-pilotable",
+      "theme_b": "13-agriculture-alimentation",
+      "variante_b": "contrats-ecologiques-bassin",
+      "explication": "En étiage, un plafond physique de bassin peut restreindre simultanément le refroidissement et l'irrigation. Des engagements annuels moyens masqueraient le conflit estival.",
+      "severite": "fort",
+      "piste_arbitrage": "Tester les débits et restitutions en été sec, arrêter les priorités d'usage et intégrer les réductions de production correspondantes."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "clusters-facteurs",
+      "theme_b": "05-logement-urbanisme",
+      "variante_b": "sobriete_reallocation",
+      "explication": "La vacance mobilisable peut être éloignée des dix pôles. Ouvrir un site avant de loger ses salariés ferait porter la contrainte sur les loyers et les trajets.",
+      "severite": "fort",
+      "piste_arbitrage": "Conditionner chaque implantation à des logements livrables dans le bassin de trajet. Utiliser les friches et le neuf dense compatible avec le plafond foncier, ou déplacer le projet."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "clusters-facteurs",
+      "theme_b": "07-education-recherche",
+      "variante_b": "filieres-scientifiques-nationales",
+      "explication": "Une même plateforme ou équipe de recherche partenariale peut justifier deux demandes de financement et deux prévisions de capacité.",
+      "severite": "fort",
+      "piste_arbitrage": "Attribuer chaque équipement, facture et heure de personnel à un plan de financement commun avec des créneaux réservés par utilisateur."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "planification-nationale",
+      "theme_b": "03-defense-armee",
+      "variante_b": "specialisation-alliee",
+      "explication": "Si les deux listes incluent la même fonction, la France prévoit simultanément d'en maintenir la maîtrise productive nationale et d'en remplacer le service par une prestation alliée.",
+      "severite": "fort",
+      "piste_arbitrage": "Décider fonction par fonction laquelle reste nationale et laquelle est substituée. Retrancher du scénario de substitution toute économie associée à un service conservé."
+    },
+    {
+      "theme_a": "03-defense-armee",
+      "variante_a": "reserve-territoriale",
+      "theme_b": "08-sante-autonomie",
+      "variante_b": "disponibilite-nationale-soins",
+      "explication": "La mobilisation d'un soignant pendant une garde garantie annule l'une des deux disponibilités annoncées.",
+      "severite": "fort",
+      "piste_arbitrage": "Fixer une affectation de crise unique par personne et par vacation. Financer une relève effectivement disponible avant de compter la seconde garde."
+    },
+    {
+      "theme_a": "03-defense-armee",
+      "variante_a": "reserve-territoriale",
+      "theme_b": "10-securite-maintien-ordre",
+      "variante_b": "presence-nationale-ciblee",
+      "explication": "Une vacation de présence ou de relève protégée peut coïncider avec la mobilisation d'un agent également réserviste.",
+      "severite": "fort",
+      "piste_arbitrage": "Croiser les calendriers avec les employeurs, protéger les vacations indispensables et réduire la disponibilité annoncée à hauteur des chevauchements."
+    },
+    {
+      "theme_a": "03-defense-armee",
+      "variante_a": "continuite-civile-militaire",
+      "theme_b": "18-europe-politique-etrangere",
+      "variante_b": "reserve-civile-europeenne",
+      "explication": "L'accès prioritaire européen à une capacité civile peut contredire une réservation nationale du même moyen sur un corridor en crise.",
+      "severite": "fort",
+      "piste_arbitrage": "Tester une activation simultanée. Affecter chaque unité à une priorité opposable et acquérir séparément la disponibilité manquante."
+    },
+    {
+      "theme_a": "03-defense-armee",
+      "variante_a": "autonomie-nationale",
+      "theme_b": "18-europe-politique-etrangere",
+      "variante_b": "substitution-civile-avec-allies",
+      "explication": "Les ateliers publics et les essais civils peuvent réserver le même banc, le même expert ou le même composant de remplacement à la même date.",
+      "severite": "fort",
+      "piste_arbitrage": "Réconcilier les réservations avec les disponibilités physiques et consolider l'acquisition du banc chez un propriétaire unique."
+    },
+    {
+      "theme_a": "03-defense-armee",
+      "variante_a": "continuite-civile-militaire",
+      "theme_b": "12-fiscalite-finances-publiques",
+      "variante_b": "renovation-par-redeploiement",
+      "explication": "Un chantier de continuité sur un actif public peut être présenté intégralement dans les deux budgets. Les économies immobilières censées permettre l'extension peuvent également être déjà affectées.",
+      "severite": "fort",
+      "piste_arbitrage": "Nommer le propriétaire, identifier la tranche additionnelle et rapprocher les annulations de crédits avant de financer une extension."
+    },
+    {
+      "theme_a": "05-logement-urbanisme",
+      "variante_a": "choc_offre_georgiste",
+      "theme_b": "16-institutions-decentralisation",
+      "variante_b": "pactes-territoriaux-soumis-au-vote",
+      "explication": "Soumettre au vote local le droit à bâtir garanti autour des gares réintroduirait le veto que le dispositif national entend limiter.",
+      "severite": "fort",
+      "piste_arbitrage": "Délimiter dans la loi les droits nationaux et réserver le vote aux aménagements facultatifs. Vérifier séparément le financement des infrastructures indispensables."
+    },
+    {
+      "theme_a": "05-logement-urbanisme",
+      "variante_a": "service_public_foncier",
+      "theme_b": "12-fiscalite-finances-publiques",
+      "variante_b": "plafond-depense-achats",
+      "explication": "Le soutien annuel demandé par les offices consomme une marge de dépense récurrente. Les économies d'achat éventuelles ne constituent pas une enveloppe déjà disponible.",
+      "severite": "fort",
+      "piste_arbitrage": "Voter un écart au plafond ou identifier des réductions durables de dépenses et ajuster le nombre de conventions foncières au financement acquis."
+    },
+    {
+      "theme_a": "05-logement-urbanisme",
+      "variante_a": "sobriete_reallocation",
+      "theme_b": "15-culture-tourisme-amenagement",
+      "variante_b": "destinations-emploi-annuel",
+      "explication": "Prolonger la saison peut maintenir des logements en location touristique pendant les mois où leur retour au bail résidentiel était attendu.",
+      "severite": "fort",
+      "piste_arbitrage": "Conditionner les aides de destination à un bilan annuel des baux, des lits touristiques et du logement des salariés dans le même bassin."
+    },
+    {
+      "theme_a": "08-sante-autonomie",
+      "variante_a": "disponibilite-nationale-soins",
+      "theme_b": "17-immigration-integration",
+      "variante_b": "plafond-professionnel-national",
+      "explication": "Un contingent effectivement saturé dans une profession déficitaire peut laisser des gardes sans titulaire jusqu'à l'arrivée de personnels formés.",
+      "severite": "fort",
+      "piste_arbitrage": "Vérifier le champ contingentable et les qualifications, arbitrer une exception ciblée ou réduire les ouvertures de gardes au niveau pourvu."
+    },
+    {
+      "theme_a": "10-securite-maintien-ordre",
+      "variante_a": "presence-nationale-ciblee",
+      "theme_b": "11-drogues-addictions",
+      "variante_b": "dissuasion-patrimoniale-ciblee",
+      "explication": "Les vacations de voie publique et l'investigation financière perdent l'une et l'autre leur crédibilité si leurs effectifs protégés proviennent des mêmes redéploiements.",
+      "severite": "fort",
+      "piste_arbitrage": "Établir les tableaux de service nets des relèves, financer le besoin de spécialistes résiduel ou réduire le périmètre de présence."
+    },
+    {
+      "theme_a": "11-drogues-addictions",
+      "variante_a": "depenalisation-sanitaire-integrale",
+      "theme_b": "15-culture-tourisme-amenagement",
+      "variante_b": "destinations-emploi-annuel",
+      "explication": "Dans les destinations viticoles, la hausse de l'accise peut réduire les marges ou la demande sur lesquelles repose la prolongation de l'emploi gastronomique.",
+      "severite": "fort",
+      "piste_arbitrage": "Réévaluer les débouchés après accise par bassin et réserver l'appui transitoire aux pertes documentées. Retirer les projets dont les emplois annuels deviennent non viables."
+    },
+    {
+      "theme_a": "12-fiscalite-finances-publiques",
+      "variante_a": "tva-hebergement-cfe",
+      "theme_b": "15-culture-tourisme-amenagement",
+      "variante_b": "destinations-emploi-annuel",
+      "explication": "La normalisation de TVA et la contribution de destination portent sur le même séjour. Leurs rendements et les emplois hors saison dépendent conjointement des prix et des marges.",
+      "severite": "fort",
+      "piste_arbitrage": "Microsimuler le prix final par saison et type d'hébergement, isoler la compensation des ménages et recalibrer les contrats de destination."
+    },
+    {
+      "theme_a": "12-fiscalite-finances-publiques",
+      "variante_a": "tva-hebergement-cfe",
+      "theme_b": "15-culture-tourisme-amenagement",
+      "variante_b": "priorite-usages-residents",
+      "explication": "La baisse voulue des pointes peut réduire simultanément la TVA disponible pour le dégrèvement de CFE et le produit local destiné aux sites saturés.",
+      "severite": "fort",
+      "piste_arbitrage": "Recalculer les nuitées imposables après reports, distinguer les deux produits et plafonner les engagements sur les encaissements prudents."
+    },
+    {
+      "theme_a": "12-fiscalite-finances-publiques",
+      "variante_a": "contribution-transmissions-cumulees",
+      "theme_b": "13-agriculture-alimentation",
+      "variante_b": "transformation-proteines",
+      "explication": "Une reprise familiale peut cumuler besoin de modernisation et dette fiscale sur un outil productif illiquide.",
+      "severite": "modere",
+      "piste_arbitrage": "Tester la trésorerie du repreneur après investissement, appliquer le différé admissible et décaler d'autant la recette publique."
+    },
+    {
+      "theme_a": "14-numerique-ia",
+      "variante_a": "etat-acheteur-services-accessibles",
+      "theme_b": "16-institutions-decentralisation",
+      "variante_b": "garantie-nationale-de-service",
+      "explication": "Les deux programmes peuvent financer le même guichet, la même interface et les mêmes agents de reprise tout en promettant deux responsables à l'usager.",
+      "severite": "fort",
+      "piste_arbitrage": "Désigner un responsable par démarche, attribuer la correction à la source compétente et budgéter chaque interface et vacation une seule fois."
+    },
+    {
+      "theme_a": "17-immigration-integration",
+      "variante_a": "plafond-professionnel-national",
+      "theme_b": "18-europe-politique-etrangere",
+      "variante_b": "partenariats-mediterraneens-de-services-publics",
+      "explication": "Utiliser les versements pour obtenir une réadmission contredirait l'indépendance des conventions de services. Le programme migratoire demande une coopération consulaire sans imposer ce levier.",
+      "severite": "fort",
+      "piste_arbitrage": "Séparer les mandats et les décisions de versement. Retirer des projections migratoires les résultats dépendant d'une conditionnalité de l'aide."
+    }
+  ],
+  "synergies": [
+    {
+      "theme_a": "04-transports-mobilites",
+      "variante_a": "rail-fiable",
+      "theme_b": "05-logement-urbanisme",
+      "variante_b": "choc_offre_georgiste",
+      "explication": "Une desserte fiable élargit l'accès aux emplois depuis les logements autorisés autour des gares. Leur occupation soutient en retour la fréquentation. Aligner la carte des droits à bâtir sur les horaires et capacités financés."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "clusters-facteurs",
+      "theme_b": "04-transports-mobilites",
+      "variante_b": "rail-fiable",
+      "explication": "La concentration de chargeurs et de salariés peut soutenir les terminaux et dessertes existants lorsque les contrats de site confirment les volumes et les horaires."
+    },
+    {
+      "theme_a": "01-energie-climat",
+      "variante_a": "contrats-flexibilite",
+      "theme_b": "02-industrie-souverainete",
+      "variante_b": "clusters-facteurs",
+      "explication": "Le regroupement d'acheteurs facilite les contrats longs et le partage des études de raccordement. Les profils de consommation complémentaires peuvent réduire la pointe du pôle."
+    },
+    {
+      "theme_a": "01-energie-climat",
+      "variante_a": "chaleur-eau-bassin",
+      "theme_b": "13-agriculture-alimentation",
+      "variante_b": "contrats-ecologiques-bassin",
+      "explication": "Des compteurs communs et un bilan contradictoire des restitutions rendent le plafond agricole contrôlable et la tarification de l'énergie et de l'eau vérifiable par les usagers."
+    },
+    {
+      "theme_a": "01-energie-climat",
+      "variante_a": "chaleur-eau-bassin",
+      "theme_b": "05-logement-urbanisme",
+      "variante_b": "service_public_foncier",
+      "explication": "Un gestionnaire de logements collectifs peut grouper les travaux intérieurs et souscrire des volumes fermes, ce qui facilite le dimensionnement du réseau de chaleur."
+    },
+    {
+      "theme_a": "01-energie-climat",
+      "variante_a": "fiscalite-dividende",
+      "theme_b": "04-transports-mobilites",
+      "variante_b": "acces-garanti",
+      "explication": "Un aller-retour réellement disponible permet aux ménages captifs de réduire leur consommation de carburant lorsque l'accise augmente."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "comp-horizontale",
+      "theme_b": "06-travail-retraites",
+      "variante_b": "reconversion-assuree",
+      "explication": "Les commandes de robotisation indiquent les compétences de maintenance recherchées et les postes appelés à changer. Elles permettent de cibler les formations sur des emplois vérifiables."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "souverainete-ue",
+      "theme_b": "08-sante-autonomie",
+      "variante_b": "budget-territorial-soins",
+      "explication": "Les contrats de continuité pharmaceutique précisent les besoins cliniques auxquels les garanties industrielles et la qualification de sources indépendantes peuvent répondre."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "planification-nationale",
+      "theme_b": "03-defense-armee",
+      "variante_b": "autonomie-nationale",
+      "explication": "La documentation de reprise et les ateliers de maintenance donnent un usage vérifiable aux capacités duales conservées. Les commandes communes doivent distinguer les volumes civils et militaires."
+    },
+    {
+      "theme_a": "03-defense-armee",
+      "variante_a": "continuite-civile-militaire",
+      "theme_b": "14-numerique-ia",
+      "variante_b": "continuite-numerique-territoriale",
+      "explication": "Des exercices communs permettent de vérifier qu'un service essentiel peut reprendre après interruption des télécommunications et de l'électricité sur le même corridor."
+    },
+    {
+      "theme_a": "04-transports-mobilites",
+      "variante_a": "acces-garanti",
+      "theme_b": "07-education-recherche",
+      "variante_b": "garantie-territoriale-parcours",
+      "explication": "Le contrat de bassin peut réserver des retours après les ateliers et formations. Un seul marché de desserte permet de payer le surcroît de service réellement nécessaire."
+    },
+    {
+      "theme_a": "04-transports-mobilites",
+      "variante_a": "acces-garanti",
+      "theme_b": "17-immigration-integration",
+      "variante_b": "recrutement-engagement-territorial",
+      "explication": "La vérification des prises et fins de poste révèle quels emplois sont accessibles sans voiture et quels trajets supplémentaires méritent un engagement de l'employeur ou de l'autorité organisatrice."
+    },
+    {
+      "theme_a": "05-logement-urbanisme",
+      "variante_a": "sobriete_reallocation",
+      "theme_b": "15-culture-tourisme-amenagement",
+      "variante_b": "priorite-usages-residents",
+      "explication": "L'observation conjointe des changements d'usage et des baux annuels permet de cibler les restrictions sur les logements effectivement récupérables pour les résidents."
+    },
+    {
+      "theme_a": "05-logement-urbanisme",
+      "variante_a": "service_public_foncier",
+      "theme_b": "11-drogues-addictions",
+      "variante_b": "depenalisation-sanitaire-integrale",
+      "explication": "Des logements livrés avec accompagnement permettent d'organiser les rendez-vous de soins avant la bascule sanitaire et de suivre les ruptures de parcours."
+    },
+    {
+      "theme_a": "06-travail-retraites",
+      "variante_a": "groupements-employeurs",
+      "theme_b": "15-culture-tourisme-amenagement",
+      "variante_b": "destinations-emploi-annuel",
+      "explication": "Des contrats de travail entre employeurs aux saisons complémentaires peuvent convertir des semaines isolées en emploi annuel si les temps de trajet et les risques communs sont maîtrisés."
+    },
+    {
+      "theme_a": "07-education-recherche",
+      "variante_a": "garantie-territoriale-parcours",
+      "theme_b": "09-justice-prisons",
+      "variante_b": "continuite-educative-sortie",
+      "explication": "Un atelier partagé ou un établissement d'accueil peut programmer la première journée après sortie avec le référent éducatif et conserver la qualification déjà engagée."
+    },
+    {
+      "theme_a": "07-education-recherche",
+      "variante_a": "filieres-scientifiques-nationales",
+      "theme_b": "14-numerique-ia",
+      "variante_b": "calcul-strategique-public",
+      "explication": "Les créneaux de calcul disponibles entre deux obligations de secours peuvent être attribués aux laboratoires, réduisant le besoin d'acquisitions dédiées si le travail scientifique est interruptible."
+    },
+    {
+      "theme_a": "09-justice-prisons",
+      "variante_a": "courtes-peines-milieu-ouvert",
+      "theme_b": "11-drogues-addictions",
+      "variante_b": "depenalisation-sanitaire-integrale",
+      "explication": "Une sanction aménagée et des soins accessibles dans le même bassin permettent de maintenir les rendez-vous thérapeutiques, sous réserve d'une décision individuelle du juge."
+    },
+    {
+      "theme_a": "10-securite-maintien-ordre",
+      "variante_a": "enquetes-patrimoniales-nationales",
+      "theme_b": "11-drogues-addictions",
+      "variante_b": "dissuasion-patrimoniale-ciblee",
+      "explication": "Le vivier financier et les liaisons territoriales peuvent servir les dossiers de trafic. Une équipe commune évite deux recrutements pour les mêmes affaires, sous réserve de capacité judiciaire en aval."
+    },
+    {
+      "theme_a": "10-securite-maintien-ordre",
+      "variante_a": "prevention-par-bassin",
+      "theme_b": "11-drogues-addictions",
+      "variante_b": "voie-associative-subsidiarite",
+      "explication": "Les médiateurs peuvent orienter vers les équipes d'addictologie conventionnées et suivre les reports de nuisances entre communes sans constituer un fichier nominatif commun."
+    },
+    {
+      "theme_a": "12-fiscalite-finances-publiques",
+      "variante_a": "plafond-depense-achats",
+      "theme_b": "16-institutions-decentralisation",
+      "variante_b": "parlement-de-coalition",
+      "explication": "Le chiffrage public des engagements permet de soumettre les dépassements de plafond et leurs contreparties à une décision parlementaire identifiable."
+    },
+    {
+      "theme_a": "13-agriculture-alimentation",
+      "variante_a": "service-territorial-repas",
+      "theme_b": "04-transports-mobilites",
+      "variante_b": "acces-garanti",
+      "explication": "Placer les points de retrait près des arrêts et coordonner les horaires améliore l'accès aux repas sans financer deux dessertes identiques."
+    },
+    {
+      "theme_a": "14-numerique-ia",
+      "variante_a": "etat-acheteur-services-accessibles",
+      "theme_b": "17-immigration-integration",
+      "variante_b": "formalisation-travail-resident",
+      "explication": "Le dépôt assisté, la preuve de date et le réexamen rendent la demande individuelle accessible même en cas d'indisponibilité du téléservice."
+    },
+    {
+      "theme_a": "02-industrie-souverainete",
+      "variante_a": "souverainete-ue",
+      "theme_b": "18-europe-politique-etrangere",
+      "variante_b": "substitution-civile-avec-allies",
+      "explication": "Les essais collectifs d'une seconde source peuvent alimenter les critères de continuité des achats et les jalons des garanties, après vérification des dépendances amont communes."
+    }
+  ],
+  "goulots_ressources": [
+    {
+      "ressource": "Puissance électrique ferme et créneaux de raccordement par poste",
+      "analyse": "Comparer les appels de puissance simultanés, y compris en secours, aux capacités datées des postes. Les TWh annuels ne permettent pas d'attribuer un raccordement. Arbitrer entre effacement vérifié, renforcement et report.",
+      "themes_en_competition": [
+        "14-numerique-ia",
+        "02-industrie-souverainete",
+        "01-energie-climat",
+        "04-transports-mobilites"
+      ],
+      "variantes_concernees": [
+        "calcul-strategique-public",
+        "clusters-facteurs",
+        "planification-nationale",
+        "contrats-flexibilite",
+        "kilometres-electrifies",
+        "rail-fiable"
+      ]
+    },
+    {
+      "ressource": "Eau nette disponible pendant l'étiage",
+      "analyse": "Déduire les restitutions réellement disponibles au lieu et au moment du besoin. Tester ensemble refroidissement, irrigation, eau potable et pointes touristiques avant d'attribuer des volumes.",
+      "themes_en_competition": [
+        "13-agriculture-alimentation",
+        "01-energie-climat",
+        "14-numerique-ia",
+        "15-culture-tourisme-amenagement"
+      ],
+      "variantes_concernees": [
+        "contrats-ecologiques-bassin",
+        "nucleaire-pilotable",
+        "chaleur-eau-bassin",
+        "calcul-strategique-public",
+        "destinations-emploi-annuel"
+      ]
+    },
+    {
+      "ressource": "Foncier desservi et logements disponibles près des emplois",
+      "analyse": "Inventorier chaque bien, sa disponibilité saisonnière, son coût de remise en état et le trajet possible. Une unité vacante éloignée ou déjà réservée ne couvre pas une seconde attribution.",
+      "themes_en_competition": [
+        "02-industrie-souverainete",
+        "05-logement-urbanisme",
+        "17-immigration-integration",
+        "15-culture-tourisme-amenagement",
+        "09-justice-prisons"
+      ],
+      "variantes_concernees": [
+        "clusters-facteurs",
+        "sobriete_reallocation",
+        "recrutement-engagement-territorial",
+        "destinations-emploi-annuel",
+        "courtes-peines-milieu-ouvert"
+      ]
+    },
+    {
+      "ressource": "Entreprises de travaux, génie civil et encadrement de chantier",
+      "analyse": "Rapprocher les lots par bassin, spécialité et trimestre. La concurrence pour les mêmes entreprises peut différer les livraisons et prolonger les frais de transition même si les autorisations budgétaires sont ouvertes.",
+      "themes_en_competition": [
+        "05-logement-urbanisme",
+        "04-transports-mobilites",
+        "01-energie-climat",
+        "12-fiscalite-finances-publiques",
+        "09-justice-prisons"
+      ],
+      "variantes_concernees": [
+        "service_public_foncier",
+        "rail-fiable",
+        "nucleaire-pilotable",
+        "renovation-par-redeploiement",
+        "execution-penale"
+      ]
+    },
+    {
+      "ressource": "Ingénieurs, techniciens qualifiés, formateurs et bancs d'essai",
+      "analyse": "Déduire des effectifs productifs les heures consacrées à la formation, à la certification indépendante et aux essais. Vérifier les délais de qualification avant d'additionner les montées en cadence.",
+      "themes_en_competition": [
+        "03-defense-armee",
+        "01-energie-climat",
+        "02-industrie-souverainete",
+        "07-education-recherche",
+        "18-europe-politique-etrangere"
+      ],
+      "variantes_concernees": [
+        "autonomie-nationale",
+        "nucleaire-pilotable",
+        "clusters-facteurs",
+        "filieres-scientifiques-nationales",
+        "substitution-civile-avec-allies"
+      ]
+    },
+    {
+      "ressource": "Soignants spécialisés, aides à domicile et remplaçants",
+      "analyse": "Ventiler les besoins par qualification, secteur d'origine et garde. Le transfert d'un agent déjà en poste peut accroître les heures livrées à domicile tout en découvrant un autre service.",
+      "themes_en_competition": [
+        "08-sante-autonomie",
+        "11-drogues-addictions",
+        "03-defense-armee",
+        "06-travail-retraites"
+      ],
+      "variantes_concernees": [
+        "droit-tirage-domicile",
+        "disponibilite-nationale-soins",
+        "depenalisation-sanitaire-integrale",
+        "reserve-territoriale",
+        "fin-carriere-amenagee"
+      ]
+    },
+    {
+      "ressource": "Magistrats, greffiers, conseillers d'insertion et capacités de recours",
+      "analyse": "Évaluer la charge par ordre de juridiction, spécialité et étape, de l'instruction à l'exécution. Une journée dégagée sur une procédure simple ne remplace pas automatiquement une journée d'expertise financière ou de contentieux administratif.",
+      "themes_en_competition": [
+        "10-securite-maintien-ordre",
+        "09-justice-prisons",
+        "11-drogues-addictions",
+        "17-immigration-integration"
+      ],
+      "variantes_concernees": [
+        "enquetes-patrimoniales-nationales",
+        "execution-penale",
+        "stocks-anciens-acces-local",
+        "dissuasion-patrimoniale-ciblee",
+        "plafond-professionnel-national"
+      ]
+    },
+    {
+      "ressource": "Maîtrise d'ouvrage locale, instruction et maintenance",
+      "analyse": "Un transfert de signature ne crée pas d'ingénieurs, d'acheteurs ni d'exploitants. Programmer le temps agent par projet et protéger l'entretien des équipements déjà livrés.",
+      "themes_en_competition": [
+        "16-institutions-decentralisation",
+        "01-energie-climat",
+        "12-fiscalite-finances-publiques",
+        "03-defense-armee",
+        "13-agriculture-alimentation",
+        "15-culture-tourisme-amenagement"
+      ],
+      "variantes_concernees": [
+        "bassins-de-vie-responsables",
+        "chaleur-eau-bassin",
+        "renovation-par-redeploiement",
+        "continuite-civile-militaire",
+        "service-territorial-repas",
+        "priorite-usages-residents"
+      ]
+    },
+    {
+      "ressource": "Spécialistes des systèmes publics, de la sécurité et de la donnée",
+      "analyse": "Les migrations de registres, paiements et dossiers probatoires mobilisent des spécialistes également requis pour les astreintes. Réserver du temps de recette et de correction pour chaque usage avant la bascule.",
+      "themes_en_competition": [
+        "14-numerique-ia",
+        "12-fiscalite-finances-publiques",
+        "08-sante-autonomie",
+        "10-securite-maintien-ordre"
+      ],
+      "variantes_concernees": [
+        "continuite-numerique-territoriale",
+        "contribution-transmissions-cumulees",
+        "tva-hebergement-cfe",
+        "etat-acheteur-services-accessibles",
+        "payeur-public-unique-essentiel",
+        "recours-et-controle-independant"
+      ]
+    },
+    {
+      "ressource": "Conducteurs, autocars et horaires de retour",
+      "analyse": "Comparer les tableaux de service scolaires, culturels et touristiques. Mutualiser uniquement les courses dont les horaires, l'accessibilité et le nombre de places sont compatibles.",
+      "themes_en_competition": [
+        "04-transports-mobilites",
+        "07-education-recherche",
+        "15-culture-tourisme-amenagement"
+      ],
+      "variantes_concernees": [
+        "acces-garanti",
+        "garantie-territoriale-parcours",
+        "destinations-emploi-annuel",
+        "garantie-nationale-acces"
+      ]
+    },
+    {
+      "ressource": "Marge de prélèvement et crédits récurrents effectivement disponibles",
+      "analyse": "Les majorations d'IR et la contribution sur le revenu fiscal de référence peuvent concerner les mêmes foyers selon des bases différentes. Microsimuler leur incidence cumulée, identifier chaque recette et arbitrer explicitement l'emploi des marges.",
+      "themes_en_competition": [
+        "03-defense-armee",
+        "14-numerique-ia",
+        "15-culture-tourisme-amenagement",
+        "13-agriculture-alimentation",
+        "12-fiscalite-finances-publiques"
+      ],
+      "variantes_concernees": [
+        "autonomie-nationale",
+        "etat-acheteur-services-accessibles",
+        "garantie-nationale-acces",
+        "service-territorial-repas",
+        "plafond-depense-achats"
+      ]
+    },
+    {
+      "ressource": "Expertise de notification et capacité de négociation européenne",
+      "analyse": "Distinguer les dossiers d'aides, les coalitions législatives et les négociations internationales. Attribuer une équipe et un calendrier à chaque voie. L'accord obtenu pour une mesure ne vaut pas autorisation pour les autres.",
+      "themes_en_competition": [
+        "02-industrie-souverainete",
+        "01-energie-climat",
+        "13-agriculture-alimentation",
+        "11-drogues-addictions",
+        "16-institutions-decentralisation"
+      ],
+      "variantes_concernees": [
+        "souverainete-ue",
+        "nucleaire-pilotable",
+        "transformation-proteines",
+        "monopole-public-cannabis-regule",
+        "pactes-territoriaux-soumis-au-vote"
+      ]
+    }
+  ],
+  "dependances_bloquantes": [
+    {
+      "id": "D001",
+      "justification": "B apporte des pôles et des formations, C des jalons industriels, D la maîtrise d'actifs et A un soutien général. Aucun ne qualifie la chaîne nucléaire pour une construction en série.",
+      "avant_execution": "Avant commande de série, le maître d'ouvrage et les industriels font contrôler indépendamment la qualification par lot, les capacités des sous-traitants et le plan de charge.",
+      "si_echec": "Différer les lots non qualifiés et les garanties correspondantes. Reprogrammer la série sur les capacités vérifiées.",
+      "compatibles": [],
+      "sous_conditions": [
+        "comp-horizontale",
+        "clusters-facteurs",
+        "souverainete-ue",
+        "planification-nationale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D002",
+      "justification": "A à D laissent ouverte la voie européenne. Leurs coalitions et accords portent sur d'autres objets que le financement nucléaire.",
+      "avant_execution": "Avant garantie, bonification ou contrat de soutien, le Gouvernement obtient la décision européenne couvrant les conditions financières définitives.",
+      "si_echec": "Suspendre le soutien aux EPR2 et retirer de la trajectoire les engagements et capacités qui en dépendent.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D003",
+      "justification": "Le dividende exige un système distinct de l’allègement sur l’électricité. L’avance remboursable et le coût de ses intérêts relèvent de deux lignes différentes.",
+      "avant_execution": "Avant perception, DGFiP et caisses simulent le prix de référence puis le versement, les paiements rejetés et les recours. Ouvrir la ligne de trésorerie et déterminer la baisse électrique maximale après coûts de gestion et intérêts.",
+      "si_echec": "Différer le relèvement et la distribution qui lui est associée. Suspendre la réduction électrique non couverte et conserver le recours des ménages.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D004",
+      "justification": "B regroupe des acheteurs et D prévoit des contrats énergétiques. A et C peuvent soutenir leur investissement. Aucun dispositif ne prouve la solvabilité à terme ni la flexibilité du procédé.",
+      "avant_execution": "Avant attribution, acheteurs, financeurs et gestionnaire de réseau valident comptes, garanties, contrats longs signables et essais de modulation par site.",
+      "si_echec": "Exclure les volumes sans contrepartie solvable ou non modulables et redimensionner le stockage associé.",
+      "compatibles": [],
+      "sous_conditions": [
+        "comp-horizontale",
+        "clusters-facteurs",
+        "souverainete-ue",
+        "planification-nationale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D005",
+      "justification": "L'ouverture des services en A et les coopérations civiles B à D permettent une instruction européenne distincte du stockage et des contrats électriques.",
+      "avant_execution": "Avant appel aidé, les ministères de l'énergie et des affaires européennes documentent le régime applicable à chaque soutien et obtiennent la décision requise le cas échéant.",
+      "si_echec": "Suspendre l'aide au stockage concernée. Conserver uniquement les contrats privés dont la conformité propre est établie.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D006",
+      "justification": "L’engagement des aides, leur paiement, la réception et les ventes de chaleur ne coïncident pas. L’opérateur doit porter un risque économique réel pour être traité hors administrations.",
+      "avant_execution": "Avant chaque marché, communes, intercommunalités et exploitants chiffrent les coûts complets par lot, le calendrier des équipements certifiés, les souscriptions fermes et le seuil d’équilibre. Vérifier la concession et l’absence de garantie de déficit implicite.",
+      "si_echec": "Réduire le nombre de lots et réviser les livraisons. Sur un équipement déjà payé, ne pas déduire une seconde fois la subvention en cas de retard de réception.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D007",
+      "justification": "C fournit le comptage et le plafond, A de la métrologie sur d'autres dommages. Aucun axe ne garantit les deux étés à blanc sur la même définition des volumes nets.",
+      "avant_execution": "Avant perception, agence de l'eau et représentants des irrigants rapprochent prélèvements et restitutions pendant deux campagnes estivales et instruisent les contestations.",
+      "si_echec": "Prolonger la liquidation à blanc et retirer le produit hydrique des crédits distribuables.",
+      "compatibles": [],
+      "sous_conditions": [
+        "fiscalite-dommages-agricoles",
+        "transformation-proteines",
+        "contrats-ecologiques-bassin",
+        "service-territorial-repas"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D008",
+      "justification": "A à D permettent un dossier d'aide aux réseaux de chaleur. Aucun mécanisme diplomatique ne vaut décision sur ce dossier.",
+      "avant_execution": "Avant attribution, l'autorité énergétique établit pour chaque régime son fondement, ses bénéficiaires et son intensité ou obtient une décision de compatibilité.",
+      "si_echec": "Suspendre la subvention concernée et revoir le plan d'investissement avec les souscripteurs.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D009",
+      "justification": "Aucune option fiscale n’affecte d’office une ressource à la CNAV. Une compensation interne ne finance pas la perte externe de C3S.",
+      "avant_execution": "Avant chaque tranche, Budget et Sécurité sociale vérifient le rendement perdu, le vote de la compensation et les encaissements nets du CIR de groupe et des exonérations salariales. Documenter séparément le pic de crédit de 2031.",
+      "si_echec": "Décaler la tranche de suppression si le financement de la CNAV ou la couverture du solde total fait défaut. Conserver les engagements antérieurs.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D010",
+      "justification": "Le règlement d’exemption 2026/2814 s’applique à partir du 1er janvier 2027. Aucune option diplomatique ne qualifie à elle seule une aide.",
+      "avant_execution": "Avant de créer un droit, Industrie et Budget instruisent l’éligibilité des PME, l’assiette admissible, le cumul, les intensités et le régime transitoire. Obtenir la décision requise pour tout dispositif non exempté.",
+      "si_echec": "Suspendre les nouvelles créances de crédit robotisation et retrancher les investissements induits correspondants.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D011",
+      "justification": "A densifie près des gares, B mobilise le foncier, C dépend de permis locaux et D privilégie le stock. La concordance des logements disponibles avec chaque pôle reste à démontrer.",
+      "avant_execution": "Avant contrat de pôle, collectivités et opérateurs produisent inventaire, permis, calendrier de livraison, trajets et bilan d'artificialisation. Avec D, vérifier le potentiel du bâti et du neuf dense autorisé.",
+      "si_echec": "Différer, réduire ou relocaliser les implantations selon le nombre de logements accessibles effectivement livrables.",
+      "compatibles": [],
+      "sous_conditions": [
+        "choc_offre_georgiste",
+        "service_public_foncier",
+        "subsidiarite_incitative",
+        "sobriete_reallocation"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D012",
+      "justification": "B apporte chercheurs et plateformes, C des ateliers et équipes mobiles. A et D peuvent contribuer aux parcours. Aucun ne réserve l'encadrement des places techniques et des instituts Carnot.",
+      "avant_execution": "Avant ouverture des promotions, rectorats, branches et instituts arrêtent les postes pourvus, heures d'enseignement, tuteurs et disponibilités de recherche par site.",
+      "si_echec": "Réduire les places ouvertes au taux d'encadrement assuré et différer les transformations d'instituts sans équipe.",
+      "compatibles": [],
+      "sous_conditions": [
+        "socle-primaire-garanti",
+        "filieres-scientifiques-nationales",
+        "garantie-territoriale-parcours",
+        "choix-regule-contrats-locaux"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D013",
+      "justification": "Aucun choix du thème fiscal ne couvre d’office les 5,728 Md€ centraux. Seules figurent au crédit des pôles une économie d’apprentissage et une recette de baux.",
+      "avant_execution": "Avant chaque contrat, rapprocher les 0,20 Md€ de baisse nouvelle du barème des crédits déjà annulés par Travail. Vérifier les baux de 0,10 et financer le reliquat sans réemployer le CIR.",
+      "si_echec": "Retirer les gages non disponibles et phaser les contrats sur les crédits réellement ouverts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D014",
+      "justification": "A apporte une pratique de coalition et D la qualification de secondes sources. Ni ces axes ni B ou C ne réunissent une coalition sur tous les instruments industriels demandés.",
+      "avant_execution": "Avant engagements dépendant du cadre commun, le Gouvernement documente les partenaires, le mandat par instrument et les bases applicables après 2026.",
+      "si_echec": "Reporter les critères ou aides sans fondement et retirer les gains commerciaux subordonnés à la coalition.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D015",
+      "justification": "Le registre A facilite le contrôle. Aucun des quatre axes ne plafonne les garanties de filière ni ne finance les défauts corrélés.",
+      "avant_execution": "Avant émission, Trésor et Budget font voter plafonds et crédits, documentent le classement comptable et testent plusieurs défauts simultanés.",
+      "si_echec": "Réduire le volume garanti au plafond couvert et différer les co-investissements sans financement.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D016",
+      "justification": "Au centre, le déficit additionnel de 3,50 Md€ laisse un besoin de trésorerie de 6,00 Md€ après achats d’actifs. Aucune option ne finance ces deux montants par défaut.",
+      "avant_execution": "Avant acquisition, le Trésor documente prix de marché, droit sur l’actif, rendement et liquidité. Voter la couverture de 3,50 et le financement de 2,50 d’achats financiers, puis tester le reclassement.",
+      "si_echec": "Suspendre les participations non financées. Si l’apport doit être transféré, diminuer les achats hors solde du même montant et soumettre le nouveau déficit au vote.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D017",
+      "justification": "L'ouverture réciproque en A impose d'expliciter les restrictions ciblées. B à D ne dispensent pas non plus de justifier chaque intervention capitalistique.",
+      "avant_execution": "Avant souscription ou commande réservée, Industrie et Trésor établissent les conditions de marché, les bases d'aide ou exceptions utilisables, les décisions requises et le scénario contentieux.",
+      "si_echec": "Retirer la préférence ou suspendre l'apport concerné et réviser la capacité nationale projetée.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D018",
+      "justification": "A à D permettent un vote fiscal supplémentaire. Aucun ne valide la base d'IR positif ni n'autorise sa majoration de 2 %.",
+      "avant_execution": "Avant commandes, la DGFiP simule la majoration cumulée avec les autres prélèvements. Le Parlement vote l'assiette et les crédits en coût complet.",
+      "si_echec": "Retirer la recette présumée et différer les recrutements ou ateliers au-delà des crédits acquis.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D019",
+      "justification": "B traite la priorité en crise et D des accords de qualification, tous deux civils. A et C traitent d'autres coopérations. Un accord militaire distinct reste possible pour chacun.",
+      "avant_execution": "Avant remplacement d'une fonction nationale, les gouvernements concernés ratifient ou approuvent un accord opposable précisant accès en crise, responsabilité, arbitrage et coût de sortie.",
+      "si_echec": "Maintenir la fonction nationale et retirer son économie de substitution ainsi que l'achat commun qui en dépend.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D020",
+      "justification": "Aucun axe fiscal ne vote les deux tranches d'IR ni leur calendrier. Le financement permanent et le coût transitoire peuvent être arbitrés sous chacun.",
+      "avant_execution": "Avant engagement partagé, DGFiP et Parlement valident le rendement, votent la majoration permanente de 0,8 % et l'extinction de la tranche de 0,2 % fin 2031.",
+      "si_echec": "Différer l'engagement commun et retirer le produit temporaire après son échéance dans tous les scénarios.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D021",
+      "justification": "Le plafond militaire de référence et les journées réalisées ne permettent pas de valoriser deux fois une même réserve. Les quatre options fiscales nécessitent chacune un vote.",
+      "avant_execution": "Avant contrat, Défense établit les journées déjà programmées par métier et en retranche les jours non remplaçables. Contrôler 375 000 journées nettes au centre et rapprocher la majoration de 0,25 % de l’impôt positif des autres contributions.",
+      "si_echec": "Limiter l’extension aux journées additionnelles prouvées et financées. Retirer les capacités déjà mobilisées par la sécurité civile ou les soins.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D022",
+      "justification": "C outille les transferts et D les pactes volontaires. A et B permettent des conventions sectorielles. Aucun n'attribue les obligations patrimoniales de chaque corridor.",
+      "avant_execution": "Avant travaux, propriétaires, collectivités et Défense signent une convention volontaire nommant maître d'ouvrage, exploitant, payeur de l'entretien et détenteur de l'actif.",
+      "si_echec": "Retirer le tronçon sans responsable ou financement du programme de travaux duals.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D023",
+      "justification": "A et C apportent des outils de suivi. Aucun axe ne vote la majoration de 0,5 % ni ne certifie les économies immobilières de la Défense.",
+      "avant_execution": "Avant première tranche, Parlement et Budget valident la majoration sur IR positif et consolident les dépenses finales. Avant extension, faire certifier les annulations immobilières.",
+      "si_echec": "Limiter les corridors aux crédits disponibles et supprimer les extensions gagées sur une économie non certifiée.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D024",
+      "justification": "Les quatre options laissent possible une fiscalité routière. Aucune ne couvre le déficit initial par une recette libre, les recettes urbaines étant affectées.",
+      "avant_execution": "Avant déploiement, Parlement et collectivités habilitées adoptent les bases, financent le démarrage et rapprochent les simulations de trafic, de compensation et de fiscalité des carburants.",
+      "si_echec": "Différer la perception et le déploiement non financé. Exclure des ressources générales les recettes locales affectées.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D025",
+      "justification": "C dispose de l'échelle de bassin, D de pactes, A d'une garantie nationale et B d'une procédure de programmation. Il manque le contrat de mobilité avec les autorités compétentes.",
+      "avant_execution": "Avant promesse de desserte, région, autorités organisatrices et communes désignent un responsable et signent le financement pluriannuel de l'exploitation et des retours.",
+      "si_echec": "Reporter les dessertes dépourvues d'exploitant ou de financement récurrent et réviser le périmètre garanti.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D026",
+      "justification": "A à D permettent des critères environnementaux et sociaux à justifier. Aucun ne sécurise le régime des aides professionnelles après 2030.",
+      "avant_execution": "Avant publication du barème et avant toute prolongation, Transports et affaires européennes documentent la proportionnalité, la non-discrimination et le fondement applicable à la date d'octroi.",
+      "si_echec": "Corriger le ciblage ou suspendre l'aide aux entreprises pour les cohortes dépourvues de base.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D027",
+      "justification": "Aucun axe ne sépare automatiquement la valeur du terrain de celle du bâti. La substitution de base ne crée pas une recette nette disponible.",
+      "avant_execution": "La DGFiP teste les terrains comparables, l’articulation avec les valeurs locatives, les reports et la péréquation. La collectivité vote les taux après simulation par quartier et par ménage.",
+      "si_echec": "Conserver la base antérieure et reporter la substitution dans les communes où la mesure et le traitement des recours ne sont pas opérationnels.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D028",
+      "justification": "A et B permettent une norme nationale. La délégation de signature C et le vote sur les pactes facultatifs D restent conciliables avec un plancher national légalement délimité.",
+      "avant_execution": "Avant d'annoncer les droits à bâtir, le Parlement fixe les gares éligibles, les limites du veto communal, le signataire et les recours. Les collectivités transcrivent ce partage dans leurs plans.",
+      "si_echec": "Retirer de la prévision d'offre les logements supposant un droit nouveau et conserver les opérations déjà autorisables.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D029",
+      "justification": "Le besoin annuel central de 3,489 Md€ consolide les offices et leurs intérêts. Le crédit dédié aux actifs du thème fiscal ne peut servir de seconde couverture.",
+      "avant_execution": "Avant tout achat, Budget et Parlement financent le besoin, classent les offices et contrôlent les loyers, les apports et la dette. Identifier la charge d’intérêt déjà inscrite dans le secteur.",
+      "si_echec": "Limiter acquisitions et conventions aux crédits votés. Si un office sort du périmètre, recalculer ensemble loyers, subventions, investissements et service de dette.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D030",
+      "justification": "C prévoit une délégation volontaire de signature, distincte du transfert en carence. A, B et D permettent également une loi sectorielle sans créer eux-mêmes les offices.",
+      "avant_execution": "Avant acquisition ou signature d'un permis transféré, le Parlement crée les offices et encadre le constat de carence, le transfert, sa durée et les recours.",
+      "si_echec": "Suspendre les actes des offices et les permis fondés sur le transfert. Conserver l'autorité de signature existante.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D031",
+      "justification": "La TVA des travaux de confort est distincte de celle de l’hébergement. Le programme fiscal de rénovation des actifs publics ne paie pas les travaux résidentiels privés.",
+      "avant_execution": "Budget et Logement vérifient le champ des travaux hors thermique, les fuites d’assiette et les seules cohortes supplémentaires de Jeanbrun, puis font voter crédits et barème.",
+      "si_echec": "Limiter les aides aux crédits disponibles. Retrancher le produit de TVA non sécurisé et geler les nouveaux droits fiscaux non financés.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D032",
+      "justification": "C organise la priorité résidentielle littorale, A l'accès territorial, B la diffusion et D l'emploi annuel. Aucun ne livre ensemble l'attractivité des villes moyennes et la gestion du stock littoral.",
+      "avant_execution": "Avant objectifs de réallocation, collectivités et services logement-tourisme arrêtent les baux mobilisables sur le littoral et les emplois, services et dessertes des villes d'accueil.",
+      "si_echec": "Réduire les objectifs aux déménagements plausibles et suspendre les incitations sans destination résidentielle viable.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-acces",
+        "creation-travail-diffusion",
+        "priorite-usages-residents",
+        "destinations-emploi-annuel"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D033",
+      "justification": "Un registre patrimonial ne fournit pas la plus-value additionnelle réellement encaissée. La baisse de DMTO sur les résidences principales est relative et plafonnée.",
+      "avant_execution": "La DGFiP rapproche mutations et occupation, identifie le surplus des plus-values et vérifie la compensation départementale. Subordonner la réduction, de 3 % au plus, aux recettes déjà observées.",
+      "si_echec": "Écarter les biens insuffisamment identifiés et suspendre les ouvertures de droits sans recette préalable. Conserver la compensation des droits déjà ouverts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D034",
+      "justification": "Le prélèvement de reconversion comporte déjà une moins-value d’impôt sur les sociétés. Ni la base finale ni les droits simultanés ne sont assurés par le seul choix d’un axe fiscal.",
+      "avant_execution": "L’Urssaf et la DGFiP apparient déclarations, employeurs et exonérations. Vérifier la base marginale de 96,46 Md€ requise pour l’équilibre, l’incidence sur l’IS et les droits concurrents avec la santé.",
+      "si_echec": "Limiter les nouvelles admissions aux moyens disponibles, sans retrancher une seconde fois la perte d’IS déjà inscrite.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D035",
+      "justification": "Aucune option fiscale n’établit la base des pensions personnelles nettes des doubles inscriptions. Le point mort est de 18,85 Md€ à paramètres centraux.",
+      "avant_execution": "Caisses et DGFiP apparient droits personnels et durée de liquidation par personne. Valider le seuil proratisé de 36 000 €, la baisse induite des prélèvements et le nombre de diagnostics et de remplacements effectivement finançables.",
+      "si_echec": "Si l’assiette est insuffisante, faire voter la couverture du solde restant ou restreindre les ouvertures de droits, en préservant les engagements pris.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D036",
+      "justification": "B facilite l'identification des entreprises d'un bassin. La proximité, le soutien horizontal A, les garanties C ou la propriété publique D ne prouvent pas la complémentarité saisonnière.",
+      "avant_execution": "Avant chaque CDI partagé, le groupement et les employeurs produisent calendriers, engagements d'heures, réserve privée et test de perte simultanée de clients.",
+      "si_echec": "Écarter le groupement insuffisamment diversifié et retirer les emplois continus correspondants de la cible.",
+      "compatibles": [],
+      "sous_conditions": [
+        "comp-horizontale",
+        "clusters-facteurs",
+        "souverainete-ue",
+        "planification-nationale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D037",
+      "justification": "L’exclusion des cotisations du périmètre APU est conditionnelle. La dérogation fiscale et le classement statistique sont deux décisions distinctes.",
+      "avant_execution": "Avant affiliation, vérifier autonomie de gestion et portage des risques. Obtenir l’analyse statistique du régime et faire voter le traitement de l’entrée et de la rente. Tester les doubles affiliations sur les déclarations sociales.",
+      "si_echec": "En l’absence de dérogation, inscrire 0,0648 de moindre impôt au centre. Si le régime est public, reprendre les actifs, flux et engagements sans présenter les cotisations brutes comme un gage net.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D038",
+      "justification": "Le tutorat ne dispose ni d’heures disponibles garanties ni de crédits permanents du seul fait du choix fiscal.",
+      "avant_execution": "Avant extension, rapprocher programmes budgétaires, primes déjà promises et investissements communaux. Tester à échéance commune les acquis et vérifier les heures libérées après maintien des remplacements et des activités pédagogiques complémentaires.",
+      "si_echec": "Préserver le groupe de comparaison et les droits en cours. Ramener le nombre de places au minimum des capacités réelles et financées.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D039",
+      "justification": "Le laboratoire exige du personnel qualifié, des locaux équipés et de l’électricité. La convention de recherche engage des paiements après livraison des équipements.",
+      "avant_execution": "Enseignement supérieur et Budget distinguent les 30 ouvertures des 90 sites exploités. Réserver 360 emplois et 90 GWh annuels, puis suivre séparément les paiements des consortiums jusqu’en 2036.",
+      "si_echec": "Différer les sites sans personnel ou sans alimentation, maintenir les contrats déjà acquis et ne pas réutiliser leurs crédits pour financer le nouveau programme.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D040",
+      "justification": "A propose un relais de reconversion et C des formations liées à des emplois. Aucun des quatre axes ne délimite les droits d'un apprenti après rupture ni le complément éducatif C4.",
+      "avant_execution": "Avant versement, rectorat, opérateur de compétences et France Travail établissent par situation les prestations existantes, le reste à couvrir et le payeur.",
+      "si_echec": "Suspendre les prestations C4 qui feraient doublon et maintenir l'orientation vers les droits déjà ouverts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "reconversion-assuree",
+        "fin-carriere-amenagee",
+        "groupements-employeurs",
+        "pacte-retraite-branche"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D041",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": [],
+      "justification": "La garantie territoriale entraîne une charge annuelle supplémentaire de 0,4650 Md€ pour l’État et 0,2094 pour les collectivités. Le choix du cadre fiscal ne désigne pas le financeur de chaque service.",
+      "avant_execution": "Avant toute ouverture, les rectorats et les exécutifs locaux rapprochent les crédits votés, les contrats de transport et les moyens de suivi. Retrancher chaque financement croisé du budget consolidé. Vérifier la disponibilité des équipes sur deux rentrées.",
+      "si_echec": "Réserver les crédits aux droits déjà ouverts, suspendre les nouveaux circuits et publier le nombre de bassins qui restent sans desserte."
+    },
+    {
+      "id": "D042",
+      "justification": "Une affectation automatisée traçable ne démontre ni l’absence de ségrégation ni la disponibilité des places près du domicile.",
+      "avant_execution": "Assurer un accueil physique, une décision humaine motivée et une procédure de recours. Avant extension, publier l’indice de ségrégation par bassin et les capacités, avec et sans participation du privé.",
+      "si_echec": "Suspendre l’extension si les données manquent ou si l’indice de dissimilarité atteint la référence augmentée de 0,02 deux rentrées consécutives. Préserver les affectations acquises.",
+      "compatibles": [],
+      "sous_conditions": [
+        "calcul-strategique-public",
+        "diffusion-ia-par-les-metiers",
+        "etat-acheteur-services-accessibles",
+        "continuite-numerique-territoriale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D043",
+      "justification": "Même après majoration du taux patronal, la couverture des équipes et des sites dépend de l’assiette effective et de la fraction déductible des bénéfices.",
+      "avant_execution": "Finances et Assurance maladie simulent la perte d’IS, les allègements et l’assiette par établissement. Affecter par site les charges récurrentes jusqu’en 2037 et prévoir le vote de la contribution avant extension.",
+      "si_echec": "Geler les ouvertures non financées et préserver les équipes en place. Ne pas ajouter un rendement hospitalier hypothétique au financement.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D044",
+      "justification": "Le prix de rachat des garanties complémentaires et les cotisations nouvelles varient avec les contrats. Une contribution déductible ne procure pas son produit brut au secteur public.",
+      "avant_execution": "Sécurité sociale et DGFiP vérifient primes, taxe de solidarité additionnelle, assiette de cotisation et incidences sur l’impôt sur les sociétés avant remplacement du payeur. Réserver le surcoût des cas psychiatriques lourds.",
+      "si_echec": "Maintenir les prises en charge existantes. Reporter le transfert et retrancher toutes les recettes qui supposent son entrée en vigueur.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D045",
+      "compatibles": [],
+      "sous_conditions": [
+        "reconversion-assuree",
+        "fin-carriere-amenagee",
+        "groupements-employeurs",
+        "pacte-retraite-branche"
+      ],
+      "incompatibles": [],
+      "justification": "Les 15 millions d’heures de répit supposent des professionnels supplémentaires disponibles dans les bassins ouverts. Une même heure ne peut servir deux plans de soins.",
+      "avant_execution": "Avant extension, Santé, Travail et les départements vérifient les recrutements nets, les temps de trajet et les remplacements pour chaque bassin. Au centre, produire l’équivalent de 11 373 temps pleins pour le répit seul et préserver les autres soins.",
+      "si_echec": "Suspendre les admissions nouvelles à hauteur des heures non pourvues. Conserver les prestations engagées et réviser simultanément la dépense et le prélèvement."
+    },
+    {
+      "id": "D046",
+      "justification": "Le forfait individuel de sortie a été retiré. La dotation aux équipes de liaison doit être limitée aux missions nouvelles après rapprochement des facturations.",
+      "avant_execution": "Identifier par bénéficiaire la tâche de liaison, l’acte antérieur, le montant maintenu et le payeur. Tester l’incidence du prélèvement patronal sur l’IS. Réserver la péréquation et les engagements en cours avant chaque contrat.",
+      "si_echec": "Sans rapprochement, conserver le financeur antérieur et retirer l’acte de la dotation. Récupérer les doublons auprès de la structure. Suspendre les nouvelles conventions insuffisamment financées.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D047",
+      "justification": "La continuité des soins à domicile exige des heures effectivement livrées, au-delà des signatures de contrats. Les besoins de recrutement doivent être nets des emplois déplacés.",
+      "avant_execution": "Par bassin, départements et branches reconstituent tournées, heures de prestation, déplacements et remplacements. Les 27 300 ETP arrondis correspondent aux heures de paie. Avec 1 400 heures opérationnelles par an, éprouver un besoin de 40 672 postes au domicile, plus 450 en accueil institutionnel et 1 500 de conseil. Rapprocher les permanences voisines avant ouverture.",
+      "si_echec": "Réduire les cohortes nouvelles, réserver la continuité des droits servis et rouvrir le dialogue salarial avant de promettre des heures supplémentaires.",
+      "compatibles": [],
+      "sous_conditions": [
+        "reconversion-assuree",
+        "fin-carriere-amenagee",
+        "groupements-employeurs",
+        "pacte-retraite-branche"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D048",
+      "justification": "Le supplément de desserte porte sur des surcoûts réels par usager et par an. Les recettes restent sensibles à la fraction de charge fiscalement déductible.",
+      "avant_execution": "Budget, départements et caisses vérifient le coût des tournées, le nombre de bénéficiaires et les frais déjà pris en charge. Voter la couverture de chaque cohorte et des renouvellements informatiques.",
+      "si_echec": "Recalculer le tarif d’extension, limiter les admissions nouvelles et saisir le Parlement du besoin des droits ouverts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D049",
+      "justification": "C peut rénover des actifs existants, A contrôler les engagements. Aucun des quatre programmes ne couvre d'emblée construction, personnel et fonctionnement après livraison.",
+      "avant_execution": "Avant marché de travaux, Justice et Budget font voter un échéancier consolidé distinguant investissement, mise en service et charges permanentes après achèvement.",
+      "si_echec": "Différer l'extension sans exploitation financée et exclure ses places des capacités utilisables.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D050",
+      "justification": "A, B et D proposent du logement accompagné, C de l'intermédiation locative. Une place temporaire compatible avec une sanction exige une réservation et une vérification individuelles.",
+      "avant_execution": "Avant proposition au juge, SPIP et opérateur confirment adresse disponible, dates, distances à l'emploi et respect des mesures de protection des victimes.",
+      "si_echec": "Retirer cette place de l'offre judiciaire et présenter au juge les seules modalités matériellement réalisables.",
+      "compatibles": [],
+      "sous_conditions": [
+        "choc_offre_georgiste",
+        "service_public_foncier",
+        "subsidiarite_incitative",
+        "sobriete_reallocation"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D051",
+      "justification": "C offre les équipes et conventions les plus proches du besoin. Aucun axe ne réserve un enseignant pendant la mesure et une place effective à la sortie pour chaque jeune.",
+      "avant_execution": "Avant mesure et avant sortie, rectorat et référent éducatif nomment l'enseignant, confirment le lieu d'accueil et fixent la première journée de reprise.",
+      "si_echec": "Organiser une activité transitoire encadrée et retirer les réintégrations sans place confirmée des résultats attendus.",
+      "compatibles": [],
+      "sous_conditions": [
+        "socle-primaire-garanti",
+        "filieres-scientifiques-nationales",
+        "garantie-territoriale-parcours",
+        "choix-regule-contrats-locaux"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D052",
+      "justification": "C mutualise les moyens et D prévoit une péréquation. A permet une garantie nationale et B une programmation. Les compétences propres de sécurité et la clé financière doivent être contractualisées.",
+      "avant_execution": "Avant recrutements, État et collectivités signent la convention désignant autorités, missions, moyens additionnels, clé de péréquation et évaluateur indépendant.",
+      "si_echec": "Reporter les recrutements et aménagements du bassin sans convention financée.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D053",
+      "justification": "A renforce l'audience et l'exécution, C traite des stocks et recours. Ni ces moyens affectés ni B ou D ne réservent de capacité judiciaire aux nouvelles affaires patrimoniales.",
+      "avant_execution": "Avant montée en charge, Justice chiffre par juridiction les journées d'enquête dirigée, d'audience, de recours et d'exécution. Budget ouvre séparément les moyens additionnels.",
+      "si_echec": "Échelonner le déploiement du vivier d'enquêteurs et retirer toute recette anticipée de saisie.",
+      "compatibles": [],
+      "sous_conditions": [
+        "execution-penale",
+        "courtes-peines-milieu-ouvert",
+        "stocks-anciens-acces-local",
+        "continuite-educative-sortie"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D054",
+      "justification": "A et D apportent de l'infrastructure, C des procédures traçables et B des outils de métier. Une conservation probatoire cloisonnée par affaire reste à réaliser.",
+      "avant_execution": "Avant dépôt des pièces, Justice et Intérieur réceptionnent un environnement testé pour intégrité, habilitations, journalisation, restitution et purge selon la catégorie de pièce.",
+      "si_echec": "Différer la migration des dossiers et conserver les circuits probatoires déjà autorisés.",
+      "compatibles": [],
+      "sous_conditions": [
+        "calcul-strategique-public",
+        "diffusion-ia-par-les-metiers",
+        "etat-acheteur-services-accessibles",
+        "continuite-numerique-territoriale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D055",
+      "justification": "C facilite l'accès au juge et D organise des permanences. Aucun axe ne règle l'articulation des instructions administrative et judiciaire après un signalement grave.",
+      "avant_execution": "Avant ouverture des permanences, autorité indépendante et autorités judiciaires compétentes arrêtent le protocole de saisine, conservation, transmission urgente et suivi des suites.",
+      "si_echec": "Reporter le nouveau circuit commun et transmettre les cas graves par les voies juridiquement établies.",
+      "compatibles": [],
+      "sous_conditions": [
+        "execution-penale",
+        "courtes-peines-milieu-ouvert",
+        "stocks-anciens-acces-local",
+        "continuite-educative-sortie"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D056",
+      "justification": "C facilite le dépôt et le réexamen, D la restauration. A et B peuvent fournir des composants. Les exigences de preuve et d'effacement doivent être testées par catégorie.",
+      "avant_execution": "Avant collecte, autorité de contrôle et responsable de traitement valident le registre des accès, les délais de conservation, l'intégrité et les essais de restitution et d'effacement.",
+      "si_echec": "Suspendre la nouvelle collecte pour les catégories non validées et maintenir un dépôt recevable par le circuit existant.",
+      "compatibles": [],
+      "sous_conditions": [
+        "calcul-strategique-public",
+        "diffusion-ia-par-les-metiers",
+        "etat-acheteur-services-accessibles",
+        "continuite-numerique-territoriale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D057",
+      "justification": "A fournit des capacités pénitentiaires générales, B du suivi SPIP et du TIG. C et D traitent d'autres publics. Aucun ne couvre seul les trois maillons spécialisés.",
+      "avant_execution": "Avant extension du programme, Justice rapproche les flux attendus des capacités judiciaires spécialisées, places appropriées, tuteurs et rendez-vous d'injonction.",
+      "si_echec": "Limiter l'extension aux dossiers et sanctions que les services peuvent effectivement traiter, sous réserve des décisions des magistrats.",
+      "compatibles": [],
+      "sous_conditions": [
+        "execution-penale",
+        "courtes-peines-milieu-ouvert",
+        "stocks-anciens-acces-local",
+        "continuite-educative-sortie"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D058",
+      "justification": "C crée un vivier patrimonial mais ne garantit ni la grille cyber ni les affectations PJ/OFAST. A protège les vacations de présence et exige une relève distincte. B et D permettent la spécialisation.",
+      "avant_execution": "Avant redéploiement, Intérieur et Budget valident postes protégés, tableaux de relève et rémunérations nécessaires au recrutement des spécialistes.",
+      "si_echec": "Réduire la montée en charge des enquêtes spécialisées et retirer les postes comptés simultanément en patrouille.",
+      "compatibles": [],
+      "sous_conditions": [
+        "presence-nationale-ciblee",
+        "prevention-par-bassin",
+        "enquetes-patrimoniales-nationales",
+        "recours-et-controle-independant"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D059",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": [],
+      "justification": "Le besoin central de 0,588 Md€ subsiste après consolidation. Le gage optionnel du thème 11 sur l’impôt sur les sociétés et la ressource commune du programme constituent deux voies de couverture du même besoin.",
+      "avant_execution": "Avant extension, Budget et Santé font voter la répartition des crédits par administration. Imputer les gages vérifiés au compte unique du programme et solder la différence entre les flux annuels avant engagement.",
+      "si_echec": "Écarter le rendement hypothétique et différer les tranches nouvelles hors socle de soins jusqu’à la couverture des paiements."
+    },
+    {
+      "id": "D060",
+      "justification": "La présence de postes financés ne certifie pas le délai d’accès. Les commissions doivent pouvoir orienter les personnes vers des consultations disponibles en aval.",
+      "avant_execution": "Avant la bascule nationale, les ARS attestent files, créneaux, effectifs réellement pourvus et délais inférieurs à 21 jours par bassin. À 309 800 signalements × 2,5 h, réserver au moins 646 ETP de production à 1 200 h, plus 20 de coordination. La borne à 600 exige un flux réduit ou des renforts.",
+      "si_echec": "Si un bassin reste en dehors des délais ou si 774 500 heures ne sont pas couvertes au flux central, suspendre la bascule nationale. Maintenir les soins et redéployer des professionnels qualifiés avant une nouvelle mesure.",
+      "compatibles": [],
+      "sous_conditions": [
+        "disponibilite-nationale-soins",
+        "payeur-public-unique-essentiel",
+        "budget-territorial-soins",
+        "droit-tirage-domicile"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D061",
+      "justification": "Aucun des quatre choix de logement n’assure à lui seul une place livrée, réservée et accompagnée dans chaque bassin de santé. Une place déjà financée doit avoir un seul payeur.",
+      "avant_execution": "Avant la bascule sanitaire, préfets et opérateurs vérifient les clés remises, le financement de l’accompagnement et l’absence de doublon avec Logement d’abord. Une simple autorisation de construire ne suffit pas.",
+      "si_echec": "Différer la bascule dans les bassins insuffisamment équipés. Retirer les places seulement promises et toute dépense déjà imputée à un autre programme.",
+      "compatibles": [],
+      "sous_conditions": [
+        "choc_offre_georgiste",
+        "service_public_foncier",
+        "subsidiarite_incitative",
+        "sobriete_reallocation"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D062",
+      "justification": "Aucune stratégie fiscale ne garantit les volumes taxés du vin, de la bière, des jeux ou du tabac. La recette centrale est sensible aux achats hors circuit national.",
+      "avant_execution": "Avant extension, Budget et Santé font voter les tarifs au volume fini, les autres prélèvements et l’avance de trésorerie. Mesurer les pertes de droits et d’amendes, les reports de consommation et le produit effectivement encaissé.",
+      "si_echec": "Préserver les soins engagés, retrancher les produits indisponibles et différer l’extension jusqu’à l’ouverture des crédits de remplacement.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D063",
+      "justification": "Aucun choix européen ne procure une dérogation autorisant le commerce de cannabis. Le compte du quinquennat exclut tout produit de vente.",
+      "avant_execution": "Avant toute phase commerciale, Affaires étrangères et Justice produisent les actes internationaux et européens applicables, le cadre national et un compte distinct. La préparation licite peut se poursuivre.",
+      "si_echec": "Maintenir seulement la phase de prévention et de contrôle. Interdire l’ouverture commerciale et n’affecter aucune recette hypothétique.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D064",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": [],
+      "justification": "Le besoin central de 0,429 Md€ subsiste après consolidation. Le gage optionnel du thème 11 sur l’impôt sur les sociétés et la ressource commune du programme constituent deux voies de couverture du même besoin.",
+      "avant_execution": "Avant extension, Budget et Santé font voter la répartition des crédits par administration. Imputer les gages vérifiés au compte unique du programme et solder la différence entre les flux annuels avant engagement.",
+      "si_echec": "Écarter le rendement hypothétique et différer les tranches nouvelles hors socle de soins jusqu’à la couverture des paiements."
+    },
+    {
+      "id": "D065",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": [],
+      "justification": "Une entente entre collectivités ne règle pas les obligations internationales de la France. Une association sans but lucratif reste soumise au contrôle de la production et de la remise.",
+      "avant_execution": "Avant toute culture ou remise associative, Justice et Affaires étrangères attestent la compatibilité des actes internationaux et européens. Le législateur délimite les pouvoirs de contrôle, avec autorisation nationale expresse et traçabilité.",
+      "si_echec": "Suspendre la culture et les remises. Conserver les interventions sanitaires licites et recalculer leur coût sans aucune ressource des clubs."
+    },
+    {
+      "id": "D066",
+      "justification": "C fournit le dépôt et le recours accessibles, D la continuité. A et B ne livrent pas davantage une chaîne d'identification et de paiement fiscal opérationnelle.",
+      "avant_execution": "Avant hausse de TVA, DGFiP et opérateur payeur testent sur dossiers réels autorisés l'éligibilité, le versement, le recours assisté et le rattrapage des échecs.",
+      "si_echec": "Reporter la hausse de TVA et le dégrèvement de CFE dépendant de son produit.",
+      "compatibles": [],
+      "sous_conditions": [
+        "calcul-strategique-public",
+        "diffusion-ia-par-les-metiers",
+        "etat-acheteur-services-accessibles",
+        "continuite-numerique-territoriale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D067",
+      "justification": "C prévoit l'inventaire des moyens et D l'évaluation des équipements. Aucun axe ne détermine propriétaire, contrats et entretien de chaque bâtiment sélectionné.",
+      "avant_execution": "Avant chaque tranche, propriétaire public et maître d'ouvrage produisent titre, engagements en cours, plan de maintenance et financement en coût complet.",
+      "si_echec": "Écarter l'actif sans titre ou entretien financé et limiter le redéploiement aux projets prêts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D068",
+      "justification": "C facilite la rectification, A et D l'hébergement ou le secours, B l'évaluation. Aucun ne crée l'historique prospectif individuel des transmissions.",
+      "avant_execution": "Avant liquidation, DGFiP, notariat et délégué à la protection des données valident base légale, identifiants, date de départ, sécurité et rectification contradictoire.",
+      "si_echec": "Différer le cumul individuel et exclure les transmissions non vérifiables du rendement prévu.",
+      "compatibles": [],
+      "sous_conditions": [
+        "calcul-strategique-public",
+        "diffusion-ia-par-les-metiers",
+        "etat-acheteur-services-accessibles",
+        "continuite-numerique-territoriale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D069",
+      "justification": "A à D autorisent un arbitrage distinct. Aucun ne valide les données de liquidation ni ne réserve le besoin central de 0,760 Md€ figurant dans le manifeste.",
+      "avant_execution": "Avant perception et remises alimentaires, Agriculture, Budget et organismes liquidateurs testent les données, les droits à remise et le financement récurrent du solde.",
+      "si_echec": "Maintenir les campagnes non validées à blanc et limiter les extensions aux crédits financés.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D070",
+      "justification": "Les quatre stratégies permettent une notification agricole ou industrielle distincte. Leurs accords n'établissent pas de régime d'aide valable après 2029.",
+      "avant_execution": "Avant octroi, Agriculture et affaires européennes identifient le régime de chaque bénéficiaire, vérifient les cumuls et obtiennent les autorisations requises pour la durée engagée.",
+      "si_echec": "Suspendre les nouvelles attributions hors période couverte et recalculer les projets réalisables.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D071",
+      "justification": "Aucune variante ne vérifie l'impôt effectivement imputable par groupe ni ne finance le besoin central de 0,465 Md€ repris du manifeste.",
+      "avant_execution": "Avant sélection des plateformes, DGFiP simule l'impôt disponible par groupe. Budget finance le besoin net et l'entretien des actifs retenus.",
+      "si_echec": "Retrancher les réductions non imputables des plans d'entreprise et différer les plateformes dont le financement ne tient plus.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D072",
+      "justification": "D fournit la métrologie contradictoire et saisonnière, A travaille sur les contraintes de refroidissement. Aucun axe ne livre explicitement tous les scénarios climatiques et bilans requis pour les contrats agricoles.",
+      "avant_execution": "Avant fixation du plafond, agences de l'eau et services climat valident les bilans saisonniers, scénarios secs et conventions de calcul des restitutions avec les usagers.",
+      "si_echec": "Reporter les contrats dépendant du plafond incertain et poursuivre les observations sans créditer de volumes économisés.",
+      "compatibles": [],
+      "sous_conditions": [
+        "nucleaire-pilotable",
+        "fiscalite-dividende",
+        "contrats-flexibilite",
+        "chaleur-eau-bassin"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D073",
+      "justification": "Les quatre axes permettent l'instruction des paiements écologiques. Aucun ne règle leur articulation avec la PAC, le droit de l'eau et le régime applicable après 2029.",
+      "avant_execution": "Avant contrat de cinq ans, Agriculture et agences établissent la référence réglementaire, les aides PAC déjà perçues, l'additionnalité et le fondement valable pour l'engagement.",
+      "si_echec": "Suspendre les contrats insuffisamment qualifiés et déduire les prestations déjà rémunérées.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D074",
+      "justification": "Les quatre options admettent une loi sur le supplément hydrique. Aucune ne finance les cohortes résiduelles après 2032 ni ne sécurise la recette en période de baisse des volumes.",
+      "avant_execution": "Avant signature, Parlement et agences valident l'assiette nette, le partage avec la fiscalité de l'eau et un échéancier incluant les 0,900 Md€ résiduels indiqués pour les cinq cohortes centrales.",
+      "si_echec": "Arrêter les nouvelles signatures au plafond financé et réserver les crédits nécessaires aux contrats déjà conclus.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D075",
+      "justification": "C et D offrent un cadre volontaire, A un cadre de service et B une programmation. La participation des collectivités et la responsabilité de régie restent à établir site par site.",
+      "avant_execution": "Avant adaptation des cuisines, les assemblées locales approuvent participation, régie, concours financiers, maintenance et continuité de la distribution.",
+      "si_echec": "Retirer les points de service sans convention et ajuster achats alimentaires et recrutements au périmètre confirmé.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D076",
+      "justification": "Aucune option ne valide la contribution sur le RFR ni ne couvre le solde central de 0,550 Md€ porté par le manifeste.",
+      "avant_execution": "Avant lancement des régies, DGFiP simule la distribution du RFR, les interactions fiscales et le recouvrement. Le Parlement vote contribution et financement récurrent complémentaire.",
+      "si_echec": "Limiter les ouvertures au nombre de repas finançables et retirer la recette non établie.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D077",
+      "justification": "A soutient la production pilotable, B agit sur les prix, C organise raccordements et flexibilité, D traite l'eau et la chaleur. Aucun ne garantit la puissance ferme aux deux sites.",
+      "avant_execution": "Avant achat des équipements, exploitant, gestionnaires de réseau et autorités environnementales valident raccordements datés, refroidissement, pointe concurrente et effacement compatible avec le secours.",
+      "si_echec": "Déplacer ou différer la paire de sites et retirer les capacités de calcul sans alimentation garantie.",
+      "compatibles": [],
+      "sous_conditions": [
+        "nucleaire-pilotable",
+        "fiscalite-dividende",
+        "contrats-flexibilite",
+        "chaleur-eau-bassin"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D078",
+      "justification": "A et C suivent les actifs, mais aucun programme ne finance les cohortes d'acquisition, l'exploitation et le renouvellement des équipements de calcul.",
+      "avant_execution": "Avant commande, Budget et opérateur documentent le classement SEC, l'échéancier par cohorte, l'énergie, la maintenance et les crédits de remplacement.",
+      "si_echec": "Décaler une cohorte complète et son exploitation plutôt que d'annoncer une capacité de secours incomplète.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D079",
+      "justification": "Les approches de coopération A à D peuvent accompagner les essais sectoriels sans établir la licéité des aides économiques postérieures à 2030.",
+      "avant_execution": "Avant attribution engageant la période postérieure à 2030, Économie qualifie bénéficiaire et prestation, vérifie les cumuls et produit la base européenne ou la décision applicable.",
+      "si_echec": "Borner les bons et prestations à la période et aux bénéficiaires juridiquement couverts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D080",
+      "justification": "A prévoit reprise des dossiers et responsabilité ministérielle, C mutualise les outils, D contractualise et B permet de financer les engagements. L'obligation de correction à la source reste à répartir.",
+      "avant_execution": "Avant mise en service, administrations sources, caisses et collectivités signent pour chaque démarche les délais de correction, le responsable usager, les crédits et les postes.",
+      "si_echec": "Reporter la chaîne sans responsable de correction et conserver une voie de dépôt et de traitement assistée.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D081",
+      "justification": "Aucune variante fiscale ne microsimule ni n'autorise l'addition d'IR dédiée au numérique. Le produit doit être rapproché des autres suppléments sur les mêmes foyers.",
+      "avant_execution": "Avant engagement informatique, DGFiP établit base, interactions et rendement. Le Parlement vote la recette et Budget l'impute une seule fois dans le compte consolidé.",
+      "si_echec": "Retirer la recette et phaser les modernisations selon les crédits de droit commun ouverts.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D082",
+      "justification": "C offre une infrastructure mutualisée et D des pactes volontaires. Aucun axe ne conclut les conventions propres aux capacités numériques de secours.",
+      "avant_execution": "Avant achat partagé, les adhérents publics valident l'habilitation à contracter et signent propriété, engagements financiers, astreintes, responsabilités de reprise et conditions de sortie.",
+      "si_echec": "Exclure les adhérents ou actifs sans convention et redimensionner le marché de secours.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D083",
+      "justification": "Le suivi consolidé A est mobilisable. Les quatre axes nécessitent une péréquation spécifique et le financement permanent des astreintes et capacités de secours.",
+      "avant_execution": "Avant adhésion, Budget et membres votent contributions et clé de péréquation, distinguent achats finaux et concours internes, financent les permanences.",
+      "si_echec": "Reporter les extensions non financées et éliminer les participations internes du total de dépenses finales.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D084",
+      "justification": "A à D permettent une contribution culturelle distincte, mais aucun ne valide les fractions excédentaires d'impôt net par foyer.",
+      "avant_execution": "Avant attribution des créneaux, DGFiP microsimule les tranches et leur cumul avec les autres suppléments. Parlement et Culture alignent les crédits sur le produit sécurisé.",
+      "si_echec": "Retirer la recette non confirmée et réduire les nouvelles conventions d'accès à l'enveloppe disponible.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D085",
+      "justification": "Le registre A et la compétence de fiscalité de consommation mobilisée en B peuvent aider. Aucun axe ne ventile les offres vidéo groupées ni le produit audiovisuel tendanciel.",
+      "avant_execution": "Avant vote des aides, DGFiP et organismes de collecte rapprochent ventes finales hors taxes, parts des bouquets et produit déjà prévu, puis isolent le point additionnel.",
+      "si_echec": "Retirer les ventes non ventilables du rendement prudent et limiter les engagements par œuvre.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D086",
+      "justification": "A facilite les services transfrontaliers. Aucun axe ne garantit la territorialité de la contribution, son affectation, les aides ou les droits de circulation des œuvres.",
+      "avant_execution": "Avant prélèvement et subvention, Culture et affaires européennes établissent territorialité et affectation licites, décisions d'aide et accords de diffusion par territoire.",
+      "si_echec": "Suspendre le volet transfrontière non sécurisé et limiter aides et diffusion aux ressources et droits acquis.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D087",
+      "justification": "D cible la sous-utilisation, B connaît le parc public, A le foncier et C certains baux et permis. Aucun ne fournit tout l'historique légalement exploitable par zone.",
+      "avant_execution": "Avant zonage, collectivités et DGFiP documentent les accès autorisés, rapprochent usage antérieur, vacance, ventes et baux, puis instruisent les erreurs de classement.",
+      "si_echec": "Retirer les zones ou catégories insuffisamment documentées et suspendre les restrictions correspondantes.",
+      "compatibles": [],
+      "sous_conditions": [
+        "choc_offre_georgiste",
+        "service_public_foncier",
+        "subsidiarite_incitative",
+        "sobriete_reallocation"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D088",
+      "justification": "B dispose d'une assiette de consommation d'hébergement, différente des nuitées-personnes de pointe. Aucun axe ne vote l'habilitation locale ni ne vérifie les exemptions.",
+      "avant_execution": "Avant délibération tarifaire, Parlement, collectivités et collecteurs reconstituent les nuitées par catégorie, exemption et saison, vérifient le recouvrement et autorisent le prélèvement.",
+      "si_echec": "Reporter la contribution et les investissements de saturation gagés sur son produit.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D089",
+      "justification": "D fournit des mesures de bassin, A des contraintes hydriques de sites et C des profils électriques. Aucun axe ne donne le bilan eau-énergie et les scénarios de chaque destination sur la durée de vie de l'actif.",
+      "avant_execution": "Avant contrat de destination, exploitant, agence de l'eau et services énergie testent demande annuelle, pointes saisonnières et scénarios climatiques jusqu'à la fin d'exploitation.",
+      "si_echec": "Écarter l'actif non viable ou réduire sa capacité et réévaluer les emplois annuels promis.",
+      "compatibles": [],
+      "sous_conditions": [
+        "nucleaire-pilotable",
+        "fiscalite-dividende",
+        "contrats-flexibilite",
+        "chaleur-eau-bassin"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D090",
+      "justification": "B affecte une partie de la fiscalité d'hébergement à la CFE. Sous les quatre axes il faut établir un produit de destination distinct et vérifier la nature du prêteur.",
+      "avant_execution": "Avant prêt ou aide, Parlement et collectivités valident habilitation, nuitées recouvrables et solidarité financée. Budget documente le classement institutionnel du prêteur et ses risques.",
+      "si_echec": "Retirer les recettes non sécurisées, consolider le prêteur si nécessaire et reporter les opérations dont le coût révisé est sans couverture.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D091",
+      "justification": "A contrôle la trajectoire et C des redéploiements ciblés. Aucun ne garantit les postes permanents et la redistribution à enveloppe constante des concours d'accessibilité.",
+      "avant_execution": "Avant reprise des dossiers, Budget et ministères votent les crédits de personnel et publient par bénéficiaire les concours déplacés et les dépenses finales consolidées.",
+      "si_echec": "Retarder l'extension des garanties aux démarches sans capacité d'instruction permanente.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D092",
+      "justification": "A fournit un plafond et une procédure de débat, les autres des instruments de financement. Aucun ne crée le régime constitutionnel des autorisations provisoires.",
+      "avant_execution": "Avant application du nouveau régime, Gouvernement et Parlement établissent trajectoire commune, chiffrage contradictoire et base constitutionnelle des dépenses de continuité.",
+      "si_echec": "Suspendre le nouveau mécanisme provisoire et différer les engagements facultatifs dépourvus d'autorisation financière.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D093",
+      "justification": "A encadre le droit à bâtir, B transfère des permis en carence, C conserve une logique communale et D délègue certains outils. Aucune variante ne règle entièrement la transition des dossiers en cours.",
+      "avant_execution": "Avant transfert, État et collectivités dressent une table juridique des compétences de planification, instruction, signature et recours, avec inventaire daté des demandes pendantes.",
+      "si_echec": "Différer la délégation de signature et confier les dossiers en cours à l'autorité encore compétente.",
+      "compatibles": [],
+      "sous_conditions": [
+        "choc_offre_georgiste",
+        "service_public_foncier",
+        "subsidiarite_incitative",
+        "sobriete_reallocation"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D094",
+      "justification": "A contrôle les déplacements de charge et B modifie la composition des recettes locales. Aucun axe ne certifie les marges et compensations propres à chaque territoire volontaire.",
+      "avant_execution": "Avant transfert, Budget et assemblées candidates évaluent charges reprises, dépenses finales nouvelles et potentiel fiscal net après les réformes retenues, puis votent la compensation.",
+      "si_echec": "Reporter les transferts non compensés et retirer les économies nationales dépendant d'un transfert de charge.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D095",
+      "justification": "Aucun axe ne garantit que les territoires disposent de bases foncières et de marges de taux après exonérations. Les droits obligatoires demandent un financement indépendant du vote facultatif.",
+      "avant_execution": "Avant référendum, DGFiP et collectivités certifient bases, exonérations et marges légales. Budget finance péréquation et socle obligatoire même en cas de rejet.",
+      "si_echec": "Retirer du scrutin les engagements facultatifs infaisables et maintenir le financement distinct des droits obligatoires.",
+      "compatibles": [],
+      "sous_conditions": [
+        "plafond-depense-achats",
+        "tva-hebergement-cfe",
+        "renovation-par-redeploiement",
+        "contribution-transmissions-cumulees"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D096",
+      "justification": "A à D laissent possible une qualification territoriale et une notification. Les accords de coopération de ces variantes ne couvrent pas les aides locales de chaque pacte.",
+      "avant_execution": "Avant octroi, collectivité et services de l'État vérifient statut du territoire, exemption à la date d'aide, cumuls et décision européenne lorsque requise.",
+      "si_echec": "Différer uniquement les aides dépourvues de fondement et recalculer le financement du pacte.",
+      "compatibles": [],
+      "sous_conditions": [
+        "marche-europeen-des-services",
+        "reserve-civile-europeenne",
+        "partenariats-mediterraneens-de-services-publics",
+        "substitution-civile-avec-allies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D097",
+      "justification": "C apporte guichets et permanences administratives. A et B visent le pénal, D les parcours éducatifs. Aucun axe ne réserve le conseil indépendant et les audiences requis par les décisions de séjour.",
+      "avant_execution": "Avant application du contingent, Justice, juridictions compétentes et opérateurs d'accès au droit vérifient délais, permanences de conseil et charge additionnelle des dossiers complexes.",
+      "si_echec": "Différer la montée en charge administrative et financer les recours sur les décisions déjà prises.",
+      "compatibles": [],
+      "sous_conditions": [
+        "execution-penale",
+        "courtes-peines-milieu-ouvert",
+        "stocks-anciens-acces-local",
+        "continuite-educative-sortie"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D098",
+      "justification": "C propose réservation et retour, A des corridors fiables, B des bus express et D une mobilité individuelle sous conditions. Aucun ne garantit le dernier trajet aux horaires de chaque poste.",
+      "avant_execution": "Avant priorité de recrutement, employeur et autorité organisatrice vérifient trajet porte-à-porte, première et dernière vacation, coût et financeur de toute course nouvelle.",
+      "si_echec": "Retirer la priorité pour les offres inaccessibles ou modifier les horaires avec l'employeur avant réexamen.",
+      "compatibles": [],
+      "sous_conditions": [
+        "rail-fiable",
+        "route-tarifee",
+        "acces-garanti",
+        "kilometres-electrifies"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D099",
+      "justification": "D cible la vacance et B connaît le parc des offices. A et C facilitent l'offre. Aucun axe ne fournit seul occupation, rotation et financements déjà engagés pour chaque logement proposé.",
+      "avant_execution": "Avant labellisation du recrutement, intercommunalité et bailleurs vérifient par adresse disponibilité datée, travaux restant à payer, bénéficiaires antérieurs et absence de réservation concurrente.",
+      "si_echec": "Écarter les offres non logées et déduire les rénovations déjà financées de l'enveloppe de recrutement.",
+      "compatibles": [],
+      "sous_conditions": [
+        "choc_offre_georgiste",
+        "service_public_foncier",
+        "subsidiarite_incitative",
+        "sobriete_reallocation"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D100",
+      "justification": "A fournit des pratiques de diagnostic scolaire et C des équipes mobiles. B et D peuvent accueillir des formations. Aucun ne garantit des formateurs linguistiques pour adultes et une évaluation comparable à l'entrée et à la sortie.",
+      "avant_execution": "Avant garantie de place, opérateurs de formation et services d'intégration valident qualifications, disponibilités et tests adaptés aux niveaux et situations d'illettrisme.",
+      "si_echec": "Échelonner les inscriptions sur les places encadrées et exclure des résultats les progressions non mesurées.",
+      "compatibles": [],
+      "sous_conditions": [
+        "socle-primaire-garanti",
+        "filieres-scientifiques-nationales",
+        "garantie-territoriale-parcours",
+        "choix-regule-contrats-locaux"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D101",
+      "justification": "A facilite l'accès, C mutualise des moyens et D autorise des pactes. Aucun axe, y compris B, ne réserve de locaux et de garde additionnelle sans éviction.",
+      "avant_execution": "Avant convocation, préfecture, collectivités et opérateurs confirment salle, horaires et places de garde disponibles après prise en compte des familles inscrites.",
+      "si_echec": "Déplacer les sessions ou financer des places additionnelles avant d'exiger la présence du parent.",
+      "compatibles": [],
+      "sous_conditions": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D102",
+      "justification": "A utilise la DSN et D suit des droits de branche. B et C peuvent documenter certaines carrières. Aucun ne réunit déclarations additionnelles, contrôle, allègements et retraites acquises.",
+      "avant_execution": "Avant généralisation, Urssaf, inspection du travail et caisses de retraite établissent accès autorisés, capacité de contrôle et suivi des cotisations nettes et droits futurs par cohorte.",
+      "si_echec": "Écarter les recettes sociales non vérifiées et limiter l'extension aux dossiers contrôlables avec financement brut assuré.",
+      "compatibles": [],
+      "sous_conditions": [
+        "reconversion-assuree",
+        "fin-carriere-amenagee",
+        "groupements-employeurs",
+        "pacte-retraite-branche"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D103",
+      "justification": "C offre accompagnement et rectification, D une continuité technique. Ni ces mécanismes ni A ou B n'autorisent un rapprochement entre fichiers de séjour, d'inspection et de recouvrement.",
+      "avant_execution": "Avant appariement, responsables des trois traitements et délégués à la protection des données établissent bases légales, finalités, accès distincts, journalisation et recours.",
+      "si_echec": "Suspendre l'appariement et poursuivre uniquement les instructions individuelles réalisables par des échanges autorisés.",
+      "compatibles": [],
+      "sous_conditions": [
+        "calcul-strategique-public",
+        "diffusion-ia-par-les-metiers",
+        "etat-acheteur-services-accessibles",
+        "continuite-numerique-territoriale"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D104",
+      "justification": "A décrit des capacités pilotables, C les contraintes du réseau, D des services territoriaux et B un signal-prix. Aucun axe ne fixe la liste des services prioritaires avec leurs interruptions tolérables et interconnexions utilisables.",
+      "avant_execution": "Avant réservation européenne, services énergie, opérateurs de réseaux et autorités civiles signent les priorités, délais maximaux et capacités de réception testées en crise simultanée.",
+      "si_echec": "Retirer les réservations inutilisables dans le délai requis et réévaluer la couverture civile sur les moyens disponibles.",
+      "compatibles": [],
+      "sous_conditions": [
+        "nucleaire-pilotable",
+        "fiscalite-dividende",
+        "contrats-flexibilite",
+        "chaleur-eau-bassin"
+      ],
+      "incompatibles": []
+    },
+    {
+      "id": "D105",
+      "justification": "B apporte des plateformes, C des jalons de qualification et D un inventaire d'actifs essentiels. A peut mobiliser des fournisseurs privés. Aucun ne prouve l'indépendance amont des secondes sources pour les utilisateurs civils visés.",
+      "avant_execution": "Avant financement d'essais, Industrie, utilisateurs et évaluateur indépendant cartographient composants, fournisseurs de rang supérieur, installations disponibles, réservations et critères de substitution.",
+      "si_echec": "Écarter les sources partageant la dépendance critique, reporter les essais redondants et retirer la capacité de remplacement non démontrée.",
+      "compatibles": [],
+      "sous_conditions": [
+        "comp-horizontale",
+        "clusters-facteurs",
+        "souverainete-ue",
+        "planification-nationale"
+      ],
+      "incompatibles": []
+    }
+  ]
+}

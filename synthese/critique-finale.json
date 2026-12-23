@@ -1,0 +1,318 @@
+{
+  "blocking_issues": [
+    {
+      "id": "B01",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les quatre trajectoires de dette supposent un redressement primaire national dont les instruments ne sont pas décomposés. Les proportions annoncées répartissent une cible entre catégories de mesures sans identifier les dépenses supprimables, les assiettes, les seuils et les barèmes correspondants. [Estimation ordre de grandeur] Avec le PIB conventionnel de 3 221,6 Md€ constants 2026 en 2032, les efforts de niveau H × PIB / 100 représentent respectivement 111,15, 133,37, 115,33 et 121,13 Md€/an pour les programmes 1 à 4. Aucun portefeuille de mesures documenté ne permet de reproduire ces montants. Cette lacune empêche de valider le bouclage national.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, financement et passage_sec_tresorerie des quatre programmes. scenarios-globaux.md, sections 1.4, 2.4, 3.4, 4.4 et 5.2. coherence-budgetaire.md, sections 10.3 et 15.1.",
+      "recommandation": "Établir pour chaque exercice un registre des mesures de redressement indiquant référence tendancielle, assiette, taux ou dépense supprimée, bénéficiaires, véhicule juridique, rendement net et calendrier. Réconcilier la somme avec H, exclure les financements déjà affectés aux politiques nouvelles et publier la trajectoire résiduelle lorsque les mesures identifiables restent insuffisantes."
+    },
+    {
+      "id": "B02",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le calendrier de capacites-essentielles reporte la première commande de calcul à 2029. Le manifeste calcul-strategique-public finance deux premières livraisons en 2028 et leur renouvellement en 2032. Le budget consolidé conserve cette dernière dépense malgré le décalage. [Estimation ordre de grandeur] Le renouvellement concerné représente 2 × 0,110 = 0,220 Md€ en 2032. Le fonctionnement dépend également du nombre de sites effectivement livrés.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, capacites-essentielles, calendrier an 2, D072 et D073. Manifeste 14-numerique-ia, calcul-strategique-public, hypothese_chiffrage.",
+      "recommandation": "Reconstituer les dates de commande, livraison, fonctionnement et renouvellement de chaque paire. Réintégrer les montants annuels obtenus dans les dépenses, le plafond d’emprunt et la trajectoire de dette. Retirer les capacités scientifiques associées aux sites reportés."
+    },
+    {
+      "id": "B03",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Plusieurs recettes permanentes de capacites-essentielles restent dépourvues d’assiette économique décomposée. Le logement retient notamment 1,300 Md€ d’IFI et de plus-values de zonage dans une ligne indivise. La planification industrielle retient 1,200 Md€ sur les heures supplémentaires et 0,820 Md€ sur le CIR sans ventilation suffisante des changements de droit et des bases concernées. Ces montants déterminent directement la majoration complémentaire d’IR.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifestes service_public_foncier et planification-nationale, hypothese_chiffrage. scenarios-globaux.json, capacites-essentielles, financement, D016, D018 et D029. modele-macro.json, C005 et C006.",
+      "recommandation": "Pour chaque produit, fournir une assiette distincte, le barème initial et proposé, les exclusions, le rendement différentiel et les interactions avec les autres prélèvements. Présenter un bouclage prudent sans les lignes indivises jusqu’à leur justification. Ne pas répéter le retrait du PTZ effectué par C005."
+    },
+    {
+      "id": "B04",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le financement complémentaire de liberte-entree-transitions repose entièrement sur 3,6065 Md€/an de suppressions d’aides économiques. Le dénominateur de la formule de réduction est inconnu. Aucune liste de programmes, de conventions renouvelables ou de paiements finaux supprimables ne démontre que cette enveloppe existe. L’effort national H sollicite également la revue des subventions.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, liberte-entree-transitions, financement et D009. scenarios-globaux.md, section 2.4. modele-macro.json, audit_doubles_comptes, rubrique 5.",
+      "recommandation": "Produire un inventaire dédoublonné des aides, identifier les engagements irrévocables, calculer les économies nettes de remplacement et distinguer les annulations affectées à G de celles affectées à H. Réduire les tranches de C3S au montant effectivement couvert et recalculer la trajectoire correspondante."
+    },
+    {
+      "id": "B05",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le calendrier de liberte-entree-transitions décale la première suppression de C3S à 2029 et son achèvement à 2032. Le manifeste comp-horizontale programme les tranches de 2028 à 2031. Aucune trajectoire financière révisée ne réconcilie ce changement avec le crédit robotisation et les économies fiscales. [Estimation ordre de grandeur] Si seules les quatre tranches de C3S sont décalées d’un an, le coût cumulé 2028–2032 passe de 18,350 à 18,350 − 4 × 1,350 = 12,950 Md€. Le crédit robotisation représente déjà 4 × 1,700 = 6,800 Md€ dans le cumul sectoriel initial.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, liberte-entree-transitions, calendrier ans 2, 4 et 5, D009 et D010. Manifeste comp-horizontale, hypothese_chiffrage. modele-macro.json, C001.",
+      "recommandation": "Publier une série annuelle unique de suppression de C3S, compensation CNAV, crédit robotisation, CIR, exonérations et financement complémentaire. Maintenir C001 comme reclassement consolidé. Vérifier que les 6,800 Md€ temporaires ne sont jamais ajoutés à un cumul qui les comprend déjà."
+    },
+    {
+      "id": "B06",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le deuxième programme fait débuter les contrats écologiques en 2029 tout en conservant la référence de cinq cohortes 2028–2032. [Estimation ordre de grandeur] À 6 000 nouveaux contrats par exercice, quatre cohortes produisent 24 000 contrats actifs en 2032 et 24 000 × 15 000 € = 0,360 Md€ de transferts, contre 0,450 Md€ au manifeste. Une cinquième cohorte décalée en 2033 prolongerait les obligations jusqu’en 2037. Le calendrier de TVA-CFE est également déplacé d’un an sans nouvel échéancier du dégrèvement.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, liberte-entree-transitions, calendrier an 2, D061 et D067 à D069. Manifestes contrats-ecologiques-bassin et tva-hebergement-cfe, hypothese_chiffrage.",
+      "recommandation": "Fixer les cohortes réellement autorisées, les volumes, les services rendus et les échéances jusqu’à extinction. Reconstituer séparément le démarrage de la TVA, des compensations et du dégrèvement de CFE. Remplacer les cumuls sectoriels initiaux dans le budget annuel du programme."
+    },
+    {
+      "id": "B07",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le rapprochement de l’horizon permanent avec les mesures temporaires de liberte-entree-transitions reste incohérent. Le besoin qualifié de permanent inclut 0,500 Md€ de moyenne quinquennale du fonds viticole et 0,450 Md€ d’aide transitoire au logement sans échéancier stabilisé. Le logement conserve aussi 0,220 Md€ de fin de perte fiscale liée à un encadrement dont le manifeste situe l’échéance en 2028. Le rendement additionnel de cette dernière ligne en 2032 demeure sans justification.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifestes choc_offre_georgiste et depenalisation-sanitaire-integrale. scenarios-globaux.md, sections 2.4 à 2.6. modele-macro.json, lignes_deja_votees, C003 et C004.",
+      "recommandation": "Distinguer dépenses de transition, dépenses effectivement dues en 2032 et annuité récurrente après extinction. Retirer le produit de 0,220 Md€ du financement ferme tant qu’une différence de droit et d’assiette en 2032 n’est pas établie. Recalculer G et les annulations permanentes nécessaires."
+    },
+    {
+      "id": "B08",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le produit de l’accise vin du deuxième programme ne se réconcilie pas avec la formule publiée. [Estimation ordre de grandeur] 21 millions d’hectolitres × 88 % × 95,8 €/hl = 1,770384 Md€, contre 1,700 Md€ retenu. Le barème annoncé comporte deux tarifs tandis que le calcul applique un différentiel unique. Les 0,250 Md€ de bière et prémix et les 0,100 Md€ de prélèvement sur les jeux ne disposent pas d’assiettes décomposées. Le solde sanitaire de +0,350 Md€ repose sur ces lignes.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste depenalisation-sanitaire-integrale, hypothese_chiffrage et droit. scenarios-globaux.json, liberte-entree-transitions, D059.",
+      "recommandation": "Décomposer les volumes par catégorie, taux initial et nouveau, élasticité, substitution et recouvrement. Expliquer l’écart de 0,070384 Md€ sans le convertir automatiquement en recette. Identifier les bases distinctes de bière, prémix et jeux, puis recalculer le financement sanitaire par exercice."
+    },
+    {
+      "id": "B09",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le financement territorial de bassins-emploi-services ne repose sur aucune assiette de dépenses facultatives effectivement réductibles. [Estimation ordre de grandeur] La contribution nationale couvre 8,567 × 60 % = 5,1402 Md€ et les collectivités doivent libérer 8,567 × 40 % = 3,4268 Md€ chaque année. La clé de péréquation, les dépenses supprimées et les votes correspondants restent indéterminés. Les contraintes de compensation des missions transférées rendent particulièrement fragile l’imputation de cette économie.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, bassins-emploi-services, financement, D013, D044, D070, D088 et D089. scenarios-globaux.md, section 3.4.",
+      "recommandation": "Établir par collectivité les dépenses finales facultatives, obligations existantes, annulations délibérées, coûts de remplacement et contributions de péréquation. Tester la couverture des 3,4268 Md€ après compensation des charges nouvelles. Réduire les nouveaux contrats au financement consolidé obtenu."
+    },
+    {
+      "id": "B10",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le troisième programme exclut explicitement le produit associatif incertain du financement permanent, mais son budget central et sa clé de financement l’utilisent intégralement. La ligne nette de 0,180 Md€ mélange TVA, emplois et perte d’amendes. [Estimation ordre de grandeur] À dépenses et autres recettes inchangées, sa neutralisation porte G de 8,567 à 8,747 Md€, soit 5,2482 Md€ nationaux et 3,4988 Md€ territoriaux selon la clé annoncée. La fraction négative liée aux amendes reste à isoler.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste voie-associative-subsidiarite, hypothese_chiffrage. scenarios-globaux.json, bassins-emploi-services, choix 11-drogues-addictions, financement et budget. coherence-budgetaire.md, section 5.3.",
+      "recommandation": "Séparer TVA réellement taxable, cotisations nouvelles, pertes d’amendes et dépenses évitables. Construire un budget ferme sans produits positifs non démontrés, en conservant les pertes applicables. Recalculer la majoration d’IR et les économies locales sur ce budget."
+    },
+    {
+      "id": "B11",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La compatibilité européenne immédiate de la voie associative est affirmée dans le manifeste sans référence primaire admissible établissant la portée de l’exception invoquée pour la production et la fourniture collectives. Le précédent allemand ne suffit pas à démontrer la licéité du dispositif français. Le méta-programme conditionne correctement son lancement, mais aucune condition Dxxx ne formalise cette instruction spécifique avant l’expérimentation prévue en 2030.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste voie-associative-subsidiarite, droit, blocage 1. scenarios-globaux.json, bassins-emploi-services, choix 11-drogues-addictions et calendrier an 3.",
+      "recommandation": "Documenter séparément le régime de consommation personnelle, l’activité collective, la distribution et leurs obligations de contrôle. Soumettre l’expérimentation à une décision juridique préalable explicite. À défaut, maintenir uniquement les actions sanitaires et préventives autorisées, avec budget autonome et suppression des produits associés aux clubs."
+    },
+    {
+      "id": "B12",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le budget de sobriete-resilience-territoires intègre le solde de la phase commerciale du cannabis alors que son calendrier ne prévoit qu’une autorisation éventuelle en 2031 et que le manifeste situe sa réalisation au-delà d’un quinquennat. La phase préparatoire ne dispose d’aucun budget autonome. [Estimation ordre de grandeur] Le remplacement de la variante complète, excédentaire de 0,470 Md€, par une phase 1 de coût net C1 porte le besoin à 8,9007125 + 0,470 + C1 = 9,3707125 + C1 Md€/an. Sans les cotisations conditionnelles de formalisation, il atteint 9,391975 + C1. Le financement proposé ne couvre donc pas la configuration actuellement exécutable démontrée.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, sobriete-resilience-territoires, budget, financement, calendrier an 4 et D060. Manifeste monopole-public-cannabis-regule, hypothese_chiffrage et droit. modele-macro.json, lignes_deja_votees.",
+      "recommandation": "Établir deux budgets complets avec leurs dépenses, recettes, affectations sanitaires et calendriers respectifs. Retenir la phase 1 comme référence exécutable jusqu’à levée de D060. Conditionner la phase 2 aux actes internationaux entrés en vigueur, au budget voté et à une montée en charge commerciale documentée. Ne pas retrancher deux fois le produit net du cannabis."
+    },
+    {
+      "id": "B13",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La contribution complémentaire sur les revenus financiers de sobriete-resilience-territoires ne comporte ni estimation d’assiette, ni montant de franchise, ni taux, ni décomposition des revenus admissibles. La formule G / assiette inconnue ne permet pas de vérifier le rendement, les effets de seuil ou l’articulation avec la contribution générale destinée au redressement hérité. Cette absence dépasse l’incertitude ordinaire d’une microsimulation sur un pivot déjà défini.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, sobriete-resilience-territoires, financement. scenarios-globaux.md, section 4.4.",
+      "recommandation": "Définir les revenus concernés, la franchise, la territorialité, les exclusions, les interactions fiscales et les hypothèses d’arbitrage. Fournir trois scénarios d’assiette et de rendement avec le taux nécessaire pour chacun. Tester la couverture du budget de phase 1 et réduire les engagements facultatifs lorsque le rendement net manque."
+    },
+    {
+      "id": "B14",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La programmation de la chaleur collective du quatrième programme ne justifie plus les volumes physiques retenus pour 2032. Le manifeste fonde les 70 lots opérationnels centraux sur les paliers de 2028 à 2030 et un délai de mise en service de 24 mois. Le calendrier global place le déploiement des réseaux autorisés en 2030, sans identifier les marchés antérieurs qui permettraient d’atteindre cette cible. Les ventes, l’équilibre des exploitants et leur classement dépendent des livraisons réelles.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste chaleur-eau-bassin, hypothese_chiffrage. scenarios-globaux.json, sobriete-resilience-territoires, calendrier ans 1 à 3 et D006 à D008.",
+      "recommandation": "Dater les décisions d’aide, souscriptions, marchés, travaux et livraisons de chaque cohorte. Recalculer les lots opérationnels, les MWh vendus et le risque de couverture publique. Maintenir les deux campagnes hydriques à blanc indépendamment de l’avancement des réseaux."
+    }
+  ],
+  "warnings": [
+    {
+      "id": "W01",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les additions des quatre portefeuilles, leurs corrections et les bornes croisées se réconcilient avec les manifestes. [Estimation ordre de grandeur] Par somme des 18 variantes et application unique des corrections, les soldes min / central / max sont −28,85994 / −15,45025 / −3,94831, puis −12,11090 / −3,60650 / +5,38930, puis −17,41750 / −8,56700 / −0,37550, puis −18,74803125 / −8,90071250 / +0,72845625 Md€ constants 2026/an. Les bornes positives des programmes 2 et 4 dépendent de combinaisons extrêmes dont la réalisation conjointe reste indémontrée.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, quatre objets budget et corrections_appliquees. modele-macro.json, sec_2010 et C001 à C014.",
+      "recommandation": "Conserver ces résultats comme contrôle arithmétique avant financement complémentaire. Ajouter des scénarios appariés par volume, notamment pour le dividende, la CFE, la formalisation du travail et les recettes commerciales. Ne présenter aucune borne comme une probabilité d’autofinancement."
+    },
+    {
+      "id": "W02",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les quatre portefeuilles utilisent ensemble les 72 variantes une fois chacune. Leurs listes structurées comportent respectivement 25, 23, 22 et 29 conditions, soit 99. D058 demeure dans le texte du deuxième programme et bénéficie du classement compatible de la matrice. La livraison effective des logements et l’accompagnement restent nécessaires. Une lecture automatisée limitée aux listes structurées pourrait omettre cette vérification.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. matrice-dependances.json, dependances_bloquantes, D058. scenarios-globaux.json, liberte-entree-transitions, choix 05-logement-urbanisme et 11-drogues-addictions, conditions_suspensives.",
+      "recommandation": "Tracer D058 comme contrôle matériel obligatoire associé à D057, avec responsable, date, preuve de remise des clés, accompagnement financé et report de la bascule en cas d’échec. Conserver son classement de compatibilité instrumentale."
+    },
+    {
+      "id": "W03",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le cadrage initial conserve un écart entre les déficits exprimés en euros et les ratios publiés. Le déficit primaire de départ est conventionnel. [Estimation ordre de grandeur] −159,9 / (1 787 / 0,571) × 100 ≈ −5,11 % en 2027. Une différence de 0,1 point de PIB représente environ 3,13 Md€ courants à cette date, soit une fraction substantielle du besoin du deuxième programme.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. modele-macro.json, base_2026_2027, S01 et S02. [Assemblée nationale, 2026, article liminaire](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf#page=3) et [Haut Conseil des finances publiques, 2026, avis 2026-7](https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf#page=1).",
+      "recommandation": "Arrêter un millésime national cohérent lors du premier budget, conserver un tableau de rapprochement et réestimer les efforts H à partir des mêmes conventions de PIB, de déficit et de charge d’intérêts."
+    },
+    {
+      "id": "W04",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les ratios de dette annoncés sont cohérents avec les équations conditionnelles aux arrondis près. Leur classement reflète principalement les objectifs de déficit choisis. Aucune série annuelle complète à politiques inchangées, aucune simulation du choc de consolidation et aucun rapprochement chiffré des dépenses nettes européennes ne permettent de valider la soutenabilité comparative. Les années 2033–2037 restent essentiellement narratives.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.md, cadre commun, sections 1.6, 2.6, 3.6, 4.6 et 5.4. [Conseil de l’Union européenne, 2025, annexe I](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ%3AC_202500659#page=16) et [Commission européenne, 2025, COM(2025) 951](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A52025DC0951).",
+      "recommandation": "Publier pour 2027–2037 la référence, les mesures exécutées, la charge d’intérêts, le solde primaire, les opérations financières et les ajustements stock-flux. Vérifier séparément les variations annuelles et cumulées de dépenses nettes. Présenter après 2029 les plafonds inconnus comme hypothèses de simulation."
+    },
+    {
+      "id": "W05",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les objectifs de 2029 sont vulnérables à un écart modeste de réalisation du redressement. [Estimation ordre de grandeur] Avec 90 % de H réalisé et toutes choses égales par ailleurs, le déficit vaut f + 0,10H, augmenté dans le premier programme de 100 × 0,800 / 3 127 pour l’investissement financé par dette. Les résultats atteignent environ 3,19 %, 2,98 %, 3,17 % et 3,07 % du PIB. Les acquisitions financières du premier programme restent hors déficit sous leur qualification centrale.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, passage_sec_tresorerie et calendrier an 2 des quatre programmes. modele-macro.json, regles_ue et besoin_financement.",
+      "recommandation": "Exiger un scénario annuel de réalisation partielle des économies et recettes, une réserve de mesures de substitution identifiées et une décision explicite sur les reports ou la révision du calendrier national."
+    },
+    {
+      "id": "W06",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La ventilation économique des quatre assemblages présidentiels manque dans les scénarios. [Estimation ordre de grandeur] En additionnant les composantes centrales des manifestes selon les conventions du modèle, les montants fonctionnement / investissement identifiable / transferts / dépenses mixtes atteignent respectivement 4,95205 / 3,694 / 3,6254 / 12,390 pour le programme 1, 2,4209 / 0,791 / 2,6614 / 4,860 pour le programme 2 avec 0,015 d’intérêts supplémentaires déjà inclus dans ses dépenses, 4,9175 / 1,472 / −0,0815 / 8,580 pour le programme 3 et 1,8375 / 0,9594 / 2,975175 / 8,330 pour le programme 4. Ces ventilations restent provisoires, notamment pour la R&D et les soutiens industriels.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. modele-macro.json, sec_2010, conventions de ventilation. Manifestes sélectionnés dans scenarios-globaux.json, hypothese_chiffrage. [Eurostat, 2026, SEC 2010, chapitre 20](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/).",
+      "recommandation": "Ventiler chaque enveloppe mixte par bénéficiaire et nature économique. Rapprocher les dépenses avec les actifs détenus, les transferts, les économies et les opérations financières. Recalculer les multiplicateurs et vérifier le plafond d’emprunt de 2 Md€ à partir des seuls investissements additionnels exécutables."
+    },
+    {
+      "id": "W07",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La majoration complémentaire d’IR des programmes 1 et 3 repose sur une assiette conventionnelle de 90 Md€. [Estimation ordre de grandeur] Les taux cumulés sur la cotisation positive avant suppléments atteignent 13,45025 / 90 + 2 % ≈ 16,94 % et 5,1402 / 90 + 0,5 % ≈ 6,21 %. Les fractions excédentaires d’IR culturel et la contribution sur le RFR alimentaire utilisent des bases différentes. Leur incidence distributive cumulée avec H reste inconnue.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, capacites-essentielles et bassins-emploi-services, financement. D018, D021, D071 et D079. modele-macro.json, audit_doubles_comptes, rubrique 1.",
+      "recommandation": "Microsimuler sur un même fichier fiscal les prélèvements retenus, avant surtaxes réciproques. Publier rendement net, charge par décile et composition familiale, taux marginaux et sensibilité à une contraction de l’assiette. Vérifier l’égalité devant les charges publiques sur le dispositif complet."
+    },
+    {
+      "id": "W08",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. D029 conserve le montant sectoriel brut de 6,060 Md€ alors que le coût corrigé de service_public_foncier est de 6,710 Md€. Le texte du premier programme demande correctement le financement corrigé. La condition structurée pourrait toutefois être déclarée satisfaite avec une couverture insuffisante de 0,650 Md€. Les emprunts fonciers de 10 à 14 Md€/an constituent une exposition supplémentaire à classifier.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, capacites-essentielles, D029. modele-macro.json, C005, C006 et besoin_financement. [Eurostat, 2022, manuel de déficit et de dette, chapitre 3.2](https://ec.europa.eu/eurostat/documents/3859598/16029761/KS-GQ-23-002-EN-N.pdf#page=167).",
+      "recommandation": "Conserver la condition source et lui associer explicitement un seuil opérationnel corrigé de 6,710 Md€. Documenter séparément la dette, les actifs fonciers et les remboursements par office. Ne pas ajouter automatiquement les emprunts bruts au déficit."
+    },
+    {
+      "id": "W09",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le premier programme affirme qu’aucun recrutement permanent ne dépend des confiscations. Son solde central conserve 0,080 Md€ de recettes AGRASC marginales issues du programme addictions. La référence toutes infractions ne démontre ni l’additionnalité des confiscations ni leur disponibilité après restitution. Le renforcement judiciaire conditionnel de 0,005 Md€ reste à instruire.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifestes dissuasion-patrimoniale-ciblee et enquetes-patrimoniales-nationales. scenarios-globaux.json, capacites-essentielles, D051, D055 et D056.",
+      "recommandation": "Présenter un financement prudent sans confiscation marginale. Rapprocher chaque dossier, son issue définitive, les restitutions et les emplois dédiés. Ajouter les 0,005 Md€ judiciaires uniquement si la charge de 200 dossiers × 50 journées supplémentaires est établie et non financée."
+    },
+    {
+      "id": "W10",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La contribution patronale de santé et les moyens de reconversion reposent sur des bases salariales imbriquées. Le deuxième programme peut déplacer une partie du coût fiscal des entreprises vers celles dont les emplois se situent dans la tranche de deux à quatre SMIC. Les soldes positifs sectoriels de santé sont très faibles au regard de l’incertitude sur les allègements et l’impôt sur les sociétés.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifestes reconversion-assuree, disponibilite-nationale-soins, payeur-public-unique-essentiel, budget-territorial-soins et droit-tirage-domicile. D034, D042 à D046. modele-macro.json, audit_doubles_comptes, rubrique 11.",
+      "recommandation": "Apparier DSN, allègements, résultats imposables et perte de TSA par secteur. Publier le coût net par catégorie d’employeur. Neutraliser tout effet d’IS déjà incorporé dans un retour macroéconomique."
+    },
+    {
+      "id": "W11",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le deuxième programme traite correctement le dividende et la recette carbone comme liés. La tarification routière, le remboursement gazole et les accises reposent cependant sur des changements de consommation interdépendants. Les compensations peuvent arriver après la hausse effective du coût de déplacement pour les ménages dont les dossiers échouent. Le produit urbain demeure affecté à la mobilité.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, liberte-entree-transitions, D003, D024, D061 et D075. Manifestes fiscalite-dividende et route-tarifee.",
+      "recommandation": "Tester conjointement les litres, kilomètres, itinéraires et usages électriques par ménage et transporteur. Vérifier les paiements réellement reçus avant perception, y compris les échecs de traitement. Maintenir un budget routier sans droit urbain et sans réaffectation de son produit."
+    },
+    {
+      "id": "W12",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le deuxième programme conserve des dispositifs de repli institutionnels et militaires, mais leurs coûts restent incomplets. La migration militaire financée entre 2028 et 2031 précède les substitutions prévues en 2030. Le maintien de capacités nationales en parallèle peut prolonger les coûts. Le manifeste militaire ne crédite déjà aucune économie de fermeture de site.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, liberte-entree-transitions, D019, D020 et D087. Manifestes specialisation-alliee et parlement-de-coalition.",
+      "recommandation": "Identifier les dépenses préparatoires pouvant précéder les accords et celles qui exigent leur entrée en vigueur. Chiffrer le maintien parallèle, la sortie et les deux procédures de révision institutionnelle. Ne pas réintégrer une économie de fermeture absente de la référence."
+    },
+    {
+      "id": "W13",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le troisième programme conserve les 0,250 Md€ de baisse d’aubaine Jeanbrun alors que les 0,400 Md€ de prolongation et recentrage sont présentés comme un coût net. Le chevauchement reste possible. L’annulation d’apprentissage de 0,800 Md€ et les économies d’achat du plafond triennal nécessitent également des références distinctes.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste subsidiarite_incitative, hypothese_chiffrage. modele-macro.json, C002, C007 à C009 et lignes_deja_votees. scenarios-globaux.json, bassins-emploi-services, D013 et D031.",
+      "recommandation": "Produire un rapprochement du coût Jeanbrun avant et après recentrage. Retirer les 0,250 Md€ s’ils sont déjà compris dans le coût net. Identifier les conventions et lots exclus des économies générales, avec leur bénéficiaire et leur exercice."
+    },
+    {
+      "id": "W14",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La faisabilité juridique des budgets territoriaux de santé reste conditionnelle. D044 traite le rendement fiscal et la péréquation, mais la convention locale ne démontre pas à elle seule les compétences nécessaires pour déplacer des financements entre secteurs. Le calendrier prévoit une pérennisation des délégations en 2032 alors que les expérimentations commencent en 2029.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste budget-territorial-soins, droit, blocages 1 à 4. scenarios-globaux.json, bassins-emploi-services, D044, D088 et D089, calendrier ans 2 et 5.",
+      "recommandation": "Distinguer la date et le fondement de chaque expérimentation, les dérogations autorisées, les financements obligatoires préservés et la décision législative éventuelle de généralisation. Prévoir un retour financé aux circuits antérieurs si l’expérimentation échoue."
+    },
+    {
+      "id": "W15",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Le profil des créances fiscales différées du quatrième programme est une approximation linéaire qui ne reproduit pas directement les cohortes de transmissions. [Estimation ordre de grandeur] Avec 25 % de 0,175 Md€ différés, cinq remboursements égaux à compter de l’année suivante et une montée de 20 % à 100 %, les variations calculées sont 0,00875 / 0,01575 / 0,021 / 0,0245 / 0,02625 Md€. Leur cumul atteint 0,09625 Md€, contre 0,07875 avec la progression linéaire du programme. L’annuité finale concorde.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste contribution-transmissions-cumulees, hypothese_chiffrage. scenarios-globaux.json, sobriete-resilience-territoires, passage_sec_tresorerie et D063.",
+      "recommandation": "Définir la première échéance contractuelle et reconstituer les droits constatés, les encaissements, les créances et les irrécouvrables par cohorte. Remplacer le profil linéaire par cet échéancier sans modifier deux fois le B.9."
+    },
+    {
+      "id": "W16",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. L’exposition aux garanties industrielles du quatrième programme est traitée avec une prudence économique, mais la provision reste provisoire au regard du SEC. [Estimation ordre de grandeur] Un défaut corrélé produit 15 × 20 % × 60 % = 1,800 Md€ de pertes brutes. En rapprochant la perte centrale déjà retenue hors audit de 0,350 − 0,030, l’écart économique est voisin de 1,480 Md€. Le calendrier des appels peut être plus défavorable que la moyenne annuelle.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifeste souverainete-ue. scenarios-globaux.json, sobriete-resilience-territoires, D015. [Eurostat, 2026, SEC 2010, chapitre 20](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/).",
+      "recommandation": "Séparer encours, perte attendue, provisions budgétaires, appels, recouvrements et classement comptable. Tester une concentration des défauts par filière et fournisseur commun. Fixer un plafond de liquidité avant émission des garanties."
+    },
+    {
+      "id": "W17",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La stratégie de sobriété repose sur des recettes susceptibles de diminuer lorsque la politique atteint ses objectifs. La restriction des meublés réduit les nuitées taxables, la baisse des consommations d’eau réduit la redevance, l’électrification érode les accises et la transformation des usages immobiliers modifie les mutations. Les deux prélèvements hydriques de l’étape 2 ne sont toutefois pas réunis dans ce portefeuille.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.json, sobriete-resilience-territoires, D007, D026, D032, D033, D064, D082 et D083. modele-macro.json, C010 à C014.",
+      "recommandation": "Construire un scénario de réussite environnementale avec assiettes décroissantes. Recalculer simultanément les recettes et les engagements dépendants. Conserver la distinction entre consommation nette d’eau et pollutions diffuses. Maintenir l’érosion d’accises déjà comptée une seule fois."
+    },
+    {
+      "id": "W18",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. La vérification documentaire des liens repris dans scenarios-globaux.json et scenarios-globaux.md ne révèle pas de racine générique, de proxy ou de raccourcisseur manifeste. Leur disponibilité HTTP et leur contenu actuel restent non vérifiés conformément au contrat sans recherche. Les références de taux S03 et S04 sont susceptibles d’évoluer. Le paramètre de suivi présent dans S06 mérite un contrôle documentaire. L’annexe annoncée à plusieurs reprises dans le Markdown ne figure pas dans l’extrait fourni.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. modele-macro.json, sources S01 à S24. scenarios-globaux.md, convention de lecture et sections 1.2, 2.2, 3.2, 4.2. [Agence France Trésor, 2026, TEC 10](https://www.aft.gouv.fr/fr/tec-10-du-jour).",
+      "recommandation": "Lors d’une passe autorisée avec accès externe, contrôler le statut, la destination finale, le millésime et la page probante de chaque URL. Archiver les observations de taux datées. Vérifier la présence de l’annexe dans le livrable assemblé et sa concordance avec les quatre budgets JSON."
+    },
+    {
+      "id": "W19",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les corrections relatives aux lignes déjà votées sont cohérentes avec la convention prudente du modèle. La non-reconduction du PTZ au-delà des dispositions documentées reste une hypothèse. Il subsiste un risque de référence temporelle différente entre les cohortes fiscales et les nouvelles offres. Les produits de supplément de loyer et de vacance ont bien été exclus selon les règles annoncées.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. modele-macro.json, C003, C005, C007, C008, C010, C011 et C012. [Légifrance, 2024, loi Le Meur](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050613957/), [Légifrance, 2026, article 1406 bis](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053536221/2026-03-08), [Légifrance, 2025, décret relatif au PTZ](https://www.legifrance.gouv.fr/eli/decret/2025/3/29/ATDL2504489D/jo/texte) et [Légifrance, 2024, article L441-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048853505).",
+      "recommandation": "Maintenir les retraits actuels jusqu’à vérification complémentaire du droit définitif et des cohortes résiduelles. Documenter toute réintégration par différence explicite avec le tendanciel. Ne pas appliquer une seconde décote aux lignes déjà corrigées."
+    },
+    {
+      "id": "W20",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Plusieurs affirmations juridiques sectorielles importantes sont dépourvues d’URL primaire admissible dans les extraits. Les références au RGEC après 2026 divergent entre manifestes. Les décisions nucléaires, les aides agricoles après 2029, les aides numériques et aux véhicules après 2030, les règles de surveillance des services numériques et le régime des admissions professionnelles exigent une vérification complémentaire. Les suspensions prévues évitent de considérer ces autorisations comme acquises.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifestes contrats-flexibilite, chaleur-eau-bassin, comp-horizontale, transformation-proteines, diffusion-ia-par-les-metiers, kilometres-electrifies et plafond-professionnel-national. D002, D005, D008, D010, D026, D065, D074, D091 et D092.",
+      "recommandation": "Lors d’une recherche complémentaire autorisée, vérifier chaque texte dans sa version applicable à la date d’octroi, son champ matériel, ses dispositions transitoires et les décisions individuelles nécessaires. Consigner institution, année, URL primaire et conséquence opérationnelle. Maintenir les suspensions prévues dans l’intervalle."
+    },
+    {
+      "id": "W21",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les analogies étrangères les plus structurantes ne disposent pas de résultats pluriannuels vérifiables dans les extraits. Les références aux offices fonciers de type Wohnfonds, au projet Beethoven, aux clubs allemands et au monopole de type SQDC ne démontrent ni les coûts français ni les conditions de réussite. Les exemples d’échec évoqués autour de la dépénalisation ne permettent pas d’établir une causalité à partir du seul corpus transmis.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. Manifestes service_public_foncier, clusters-facteurs, voie-associative-subsidiarite et monopole-public-cannabis-regule. Conditions D057, D058 et D060.",
+      "recommandation": "Vérifier ultérieurement, sur sources admissibles, résultats sur plusieurs années, effets secondaires, échecs et différences institutionnelles. Maintenir les paramètres français comme hypothèses prospectives jusqu’à validation de leur transposabilité."
+    },
+    {
+      "id": "W22",
+      "constat": "Constat sur la V1 avant révision du 23 décembre 2026. Les programmes 3 et 4 partagent la territorialisation, la péréquation et la protection des services de proximité. Ils demeurent distincts par leurs mécanismes dominants, mais leur différenciation risque de disparaître en cas de repli simultané des investissements, des expérimentations et des recettes conditionnelles. Les quatre programmes présentent également des trajectoires nationales fondées sur une croissance identique malgré des compositions fiscales très différentes.",
+      "reference": "Version antérieure, avec ses montants, ses conditions et sa numérotation. scenarios-globaux.md, sections 3.1, 4.1, 5.1 et 5.2. modele-macro.json, multiplicateurs et offre_inflation.",
+      "recommandation": "Conserver pour le troisième programme des indicateurs de continuité d’emploi et de parcours accessibles, et pour le quatrième des indicateurs de consommation nette, d’habitabilité et de continuité en crise. Comparer les quatre portefeuilles sous une même cible nationale de déficit, puis sous leurs préférences propres, avec des sensibilités macroéconomiques distinctes."
+    }
+  ],
+  "analyses": [
+    {
+      "programme_id": "capacites-essentielles",
+      "analyse": "[Estimation ordre de grandeur] Comparaison révisée P1. G = 12,109675 Md€ en cinquième annuité. Distinguer 11,937675 Md€ de couverture courante visée au test prudent et 111,24 Md€ de redressement hérité. Aucune des deux opérations n’est certifiée. 26 conditions restent à instruire. [Estimation ordre de grandeur] Le risque se concentre sur le bilan public. Si la tranche industrielle nécessite quatre ans d’aide plutôt que deux, le besoin se dégrade de 0,80. Un appel de 25 % limité aux 4 Md€ de tirages nucléaires de 2032 représente 1 Md€ avant recouvrement. Appliqué au stock de 12 Md€ fin 2032, le même choc représente 3 Md€ sous réserve du montant réellement exposé. Ces hypothèses sont alternatives. Une requalification des acquisitions financières détériore le solde de 2,50 sans augmenter le décaissement. Différer les nouvelles acquisitions avant les dépenses de sûreté, les soins ou l’entretien.",
+      "garde_fous": [
+        "Apprécier les titres sur leur valeur recouvrable et les pertes sur les garanties sans les cumuler.",
+        "Réserver les compétences et l’électricité avant la commande des sites. Isoler les droits opposables en cours.",
+        "N’autoriser que les emprunts d’investissement dont le programme, l’exécution et la maintenance sont établis."
+      ]
+    },
+    {
+      "programme_id": "liberte-entree-transitions",
+      "analyse": "[Estimation ordre de grandeur] Comparaison révisée P2. G = 5,477264 Md€ en cinquième annuité. Distinguer 7,140664 Md€ de couverture courante visée au test prudent et 133,32 Md€ de redressement hérité. Aucune des deux opérations n’est certifiée. 25 conditions restent à instruire. [Estimation ordre de grandeur] Les pertes pour les bénéficiaires d’aides supprimées précèdent les gains de concurrence. Une réalisation de moitié de l’économie MaPrimeRénov’ retire 0,25 de couverture. Si la baisse des ventes taxées de tabac atteint 25 %, plafonner les engagements sanitaires à 1,090 Md€ sans gage de substitution. Une réduction des annulations ne peut être compensée en supprimant deux fois le même crédit. Protéger les droits ouverts et repousser la tranche de C3S non financée.",
+      "garde_fous": [
+        "Rapprocher ligne par ligne les aides annulées, les crédits déjà retirés et les obligations contractuelles.",
+        "Réserver les droits ouverts et les compensations avant hausse des prix ou bascule du dispositif pénal.",
+        "Simuler conjointement les contributions des employeurs, les assiettes de l’impôt et les droits des stagiaires."
+      ]
+    },
+    {
+      "programme_id": "bassins-emploi-services",
+      "analyse": "[Estimation ordre de grandeur] Comparaison révisée P3. G = 9,516875 Md€ en cinquième annuité. Distinguer 10,616875 Md€ de couverture courante visée au test prudent et 115,36 Md€ de redressement hérité. Aucune des deux opérations n’est certifiée. 24 conditions restent à instruire. [Estimation ordre de grandeur] Les bassins les mieux équipés peuvent absorber les crédits des territoires qui en ont le plus besoin. Les dix pôles imposent un inventaire de logements desservis, d’enseignants et de raccordements. Si huit seulement sont prêts, ne financer que les contrats qualifiés. Le défaut de deux pôles réduit les travaux théoriques de 2 × 0,38 = 0,76 Md€ à maturité, avant recalcul des frais fixes, des loyers et de l’entretien. Il ne libère pas mécaniquement 20 % de tous les crédits.",
+      "garde_fous": [
+        "Réduire les ouvertures de postes et de places sans logement, enseignant, accès aux soins ou transport accessible.",
+        "Vérifier la délibération locale, les obligations de péréquation et le financement du suivi des partenariats.",
+        "Maintenir un budget sanitaire autonome sans produit des clubs."
+      ]
+    },
+    {
+      "programme_id": "sobriete-resilience-territoires",
+      "analyse": "[Estimation ordre de grandeur] Comparaison révisée P4. G = 8,4243875 Md€ en cinquième annuité. Distinguer 8,44565 Md€ de couverture courante visée au test prudent et 121,17 Md€ de redressement hérité. Aucune des deux opérations n’est certifiée. 30 conditions restent à instruire. [Estimation ordre de grandeur] Même le scénario de recettes hautes laisse 3,478 Md€ à arbitrer. Une défaillance simultanée de deux filières industrielles expose en outre le programme à 4,734 Md€ de besoin supplémentaire, après retrait de la perte courante et ajustement des primes. Protéger les droits déjà ouverts, le primaire, les secours et la continuité numérique. Différer les nouveaux engagements industriels et les cohortes dont les effectifs ou le financement font défaut.",
+      "garde_fous": [
+        "Reconstituer la base des revenus du capital par foyer et adapter les engagements aux recettes vérifiées.",
+        "Limiter chaque réduction de droits au produit antérieur et distinguer l’encaissement du droit constaté.",
+        "Conditionner les engagements thermiques aux capacités de livraison et exclure toute recette commerciale de cannabis."
+      ]
+    }
+  ],
+  "resolutions": [
+    {
+      "issue_id": "B01",
+      "correction": "Le § 14 de la cohérence budgétaire publie vingt montants annuels H, les deux parts à instruire, le total documenté à ce jour et le reste à financer. La trajectoire sans vote de H figure en regard de chaque trajectoire cible. Les décisions de garantie budgétaire sont suspendues à l’inventaire et au vote. Le cadrage demeure provisoire."
+    },
+    {
+      "issue_id": "B02",
+      "correction": "Le § 1.5 des scénarios donne, pour les trois paires, les dates de commande et de réception proposées, les années d’exploitation et les renouvellements à quatre ans. Le décalage d’un an de la première paire retire à la fois les capacités et les paiements concernés. Ces dates restent des hypothèses subordonnées aux raccordements."
+    },
+    {
+      "issue_id": "B03",
+      "correction": "Le § 1.4 chiffre trois pertes de recettes et les exclut de la couverture prudente. Les nouvelles variantes retirent le CIR de cette sélection. Les assiettes IFI, zonage et heures majorées doivent être confirmées sur données individuelles avant extension."
+    },
+    {
+      "issue_id": "B04",
+      "correction": "Le § 2.4 calcule le stock d’aides annulables nécessaire après coûts de sortie. L’agrégat statistique de subventions ne justifie aucune disponibilité. Limiter la baisse de C3S à la part couverte par annulations nettes vérifiées et compensation de la CNAV."
+    },
+    {
+      "issue_id": "B05",
+      "correction": "La grille du § 2.5 fixe 2028 comme point de départ. Le crédit robotisation s’éteint avant 2032. Le tableau rapproche perte de C3S et compensation interne, précise les hypothèses annuelles de CIR, PEA et cotisations et calcule une seconde trajectoire d’utilisation du crédit. Le compte public n’enregistre qu’une perte externe."
+    },
+    {
+      "issue_id": "B06",
+      "correction": "Les § 2.5 et 2.6 prévoient 6 000 entrées annuelles à partir de 2028 ou une réduction corrélative des prestations. Les quatre dernières annuités résiduelles sont isolées. Les encaissements hydriques restent conditionnés par les relevés."
+    },
+    {
+      "issue_id": "B07",
+      "correction": "La cinquième année comparable est séparée du calendrier civil au § 2.5. Le filet logement et le soutien viticole expirent après 2031. Le premier ne subsiste pas parmi les charges permanentes. Les aides non reconduites ne peuvent simultanément couvrir une autre mesure."
+    },
+    {
+      "issue_id": "B08",
+      "correction": "La base de référence du vin et les volumes finis après réaction sont distincts au § 2.5. Les deux tarifs produisent ensemble un supplément de 1,41066 Md€. Le dossier 11 documente les substitutions et les baisses de recette sur le tabac et les amendes. Le rendement reste à mesurer."
+    },
+    {
+      "issue_id": "B09",
+      "correction": "Le § 3.4 fixe le seuil net d’économies locales et isole les concours entre administrations. Aucune enveloppe de crédits facultatifs n’est donnée pour déjà libérée. Les services proposés sont réduits ou différés si la collectivité ne délibère pas de marge suffisante."
+    },
+    {
+      "issue_id": "B10",
+      "correction": "Les comptes révisés de la voie associative n’attendent aucune entrée supplémentaire des clubs. Ils conservent 0,024 de perte d’amendes. Les charges évitables sont traitées dans une variante de repli distincte, sans addition fictive aux recettes centrales."
+    },
+    {
+      "issue_id": "B11",
+      "correction": "La matrice et les § 3.2, 3.5 et 3.6 distinguent possession, culture et remise. Une base légale explicite est requise à chaque niveau. Sans accord, le volet de distribution reste fermé. Les prestations sanitaires disposent d’une voie d’exécution séparée."
+    },
+    {
+      "issue_id": "B12",
+      "correction": "Les § 4.3 et 4.5 retiennent uniquement la phase préparatoire durant les cinq exercices. Les ventes et les effectifs commerciaux restent hors programme. Le second compte du dossier 11 se substituerait intégralement au premier sous autorisations ultérieures."
+    },
+    {
+      "issue_id": "B13",
+      "correction": "Le § 4.4 part des cases fiscales 2DC et 2TR, teste plusieurs franchises et taux nets de réalisation, puis constate le reliquat de financement. La contribution n’est pas réputée suffisante. Les extensions en excès de la couverture réelle sont différées."
+    },
+    {
+      "issue_id": "B14",
+      "correction": "Le § 4.3 échelonne les décisions, marchés et mises en service. Les retards diminuent les livraisons. La rémunération de l’exploitant et le reste à charge sont soumis à une instruction projet par projet. Aucune couverture automatique des pertes d’exploitation n’est incluse."
+    }
+  ]
+}

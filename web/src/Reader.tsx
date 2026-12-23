@@ -92,7 +92,9 @@ function Sources({ topic, theme }: { topic: Topic; theme: Theme }) {
       {[...new Set(links.map(([, v]) => v.statut))].map(s => <option key={s} value={s}>{statuses[s] ?? s}</option>)}</select></label>
     {links.filter(([, v]) => !filter || v.statut === filter).map(([url, v]) =>
       <div className="link-row" key={url}>
-        <a href={url} target="_blank" rel="noreferrer">{names.get(url) || url}&nbsp;↗</a>
+        <a href={url} target="_blank" rel="noreferrer">
+          <span>{names.get(url) || url}</span><span aria-hidden="true">↗</span>
+        </a>
         <span className="meta">{v.http} {statuses[v.statut] ?? v.statut}</span>
       </div>)}
     {references.filter(ref => !ref.url).map((ref, i) => <p key={i}>{ref.source} · URL non fournie</p>)}

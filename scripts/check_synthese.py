@@ -12,6 +12,7 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+import passage_budgetaire as bridge
 from audit_manifests import (
     AUDIT, CONVENTION, FLOWS, LEVELS, OUT, ROOT, budget, build_audit, normalize, read_json, require,
 )
@@ -369,6 +370,8 @@ def check(directory=OUT, *, final=True):
     check_macro(data[MACRO], audit)
     check_programs(data[SCENARIOS], audit, data[MATRIX], data[MACRO])
     check_book(data[BOOK], data[SCENARIOS])
+    if (directory / bridge.BRIDGE).is_file():
+        bridge.check(directory, audit, data[MACRO], data[SCENARIOS], data[COHERENCE])
     if final:
         check_review(data[REVIEW], data[SCENARIOS], True)
 

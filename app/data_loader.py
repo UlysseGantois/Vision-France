@@ -60,7 +60,8 @@ class Catalog:
 
     @property
     def draft(self) -> bool:
-        return self.directory != self.root / "synthese"
+        stamp = self.directory / "empreintes-audit.json"
+        return self.directory != self.root / "synthese" or (stamp.is_file() and read(stamp)["provisoire"])
 
     @property
     def source(self) -> str:

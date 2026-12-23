@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from statistics import mean
 
-from audit_deterministe import (DETERMINISTIC, OUT, ROOT, SNAPSHOT, SYNTHESIS_FILES, THEME_FILES,
+from audit_deterministe import (DETERMINISTIC, OUT, REVIEWED, ROOT, SNAPSHOT, SYNTHESIS_FILES, THEME_FILES,
                                 fingerprints, resource, summary, synthesis)
 from audit_manifests import atomic_write, encode_json, invalid_number, unique_keys
 
@@ -94,12 +94,26 @@ def global_review(row):
     return row
 
 
+def reviewed_files(theme_ids):
+    return ["rapport-interdependances.md", "scenarios-globaux.md", "critique-finale.json",
+            "ventilation-programmes.json", f"{SNAPSHOT}/bilan-v1.json",
+            f"{SNAPSHOT}/liens-v1.md", "jury/global.json",
+            *(f"jury/{tid}.json" for tid in theme_ids)]
+
+
 def verify_inputs(facts):
     """Un nouveau contrôle des URL ne vaut pas une nouvelle notation éditoriale."""
-    reviewed = read(OUT / SNAPSHOT / "empreintes.json")
+    record = OUT / REVIEWED
+    reviewed = read(record if record.is_file() else OUT / SNAPSHOT / "empreintes.json")
     current = fingerprints(synthesis(), SYNTHESIS_FILES)
     if not (current == facts["synthese"]["pieces_sha256"] == reviewed["synthese"]):
         raise ValueError("Synthèse modifiée depuis la revue globale. Examen du jury requis.")
+    if record.is_file():
+        files = reviewed_files(row["theme_id"] for row in facts["themes"])
+        if fingerprints(OUT, files) != reviewed["annexes_et_avis"]:
+            raise ValueError("Annexes de synthèse, référence V1 ou avis modifiés depuis la revue")
+        if reviewed["provisoire"] != facts["synthese"]["provisoire"]:
+            raise ValueError("Statut de publication divergent")
     links = set()
     for row in facts["themes"]:
         tid = row["theme_id"]
@@ -113,6 +127,28 @@ def verify_inputs(facts):
         raise ValueError("Décompte HTTP global incohérent")
     if {resource(link) for link in links} != set(facts["liens"]):
         raise ValueError("Les ressources contrôlées divergent du corpus")
+
+
+def compare(facts, before):
+    """Associer les états par identifiant, indépendamment de leur ordre de notation."""
+    previous = {row["theme_id"]: row for row in before["themes"]}
+    if len(previous) != len(before["themes"]) or set(previous) != {t["theme_id"] for t in facts["themes"]}:
+        raise ValueError("Thèmes du bilan V1 incohérents")
+    current = []
+    for row in facts["themes"]:
+        old = previous[row["theme_id"]]
+        notes = {key: row["axes"][key]["note"] for key in AXES}
+        if old["verdict"] == "SOLID" and old["notes"] != notes:
+            raise ValueError(f"{row['theme_id']} — notation initiale à conserver")
+        current.append({
+            "theme_id": row["theme_id"], "moyenne": row["moyenne"], "verdict": row["verdict"],
+            "notes": notes, "http": row["http"], "urls_mortes": row["bilan_liens"]["urls_mortes"],
+        })
+    return {
+        "avant": before,
+        "apres": {"date_utc": facts["date_utc"], "http": facts["http"],
+                  "codes_http": facts["bilan_liens"]["codes_http"], "themes": current},
+    }
 
 
 def assemble():
@@ -131,6 +167,13 @@ def assemble():
     facts["jury"] = {"profil": "jury-editorial", "modele": PROFILE[0], "effort": PROFILE[1],
                      "execution": "18 sous-agents natifs en contextes indépendants",
                      "protocole": "scripts/jury_editorial.md", "axes": list(AXES)}
+    if (OUT / REVIEWED).is_file():
+        before = read(OUT / SNAPSHOT / "bilan-v1.json")
+        facts["comparatif"] = compare(facts, before)
+        facts["jury"]["execution"] = (
+            "18 avis sectoriels indépendants en V1. Nouvelle lecture isolée des neuf dossiers "
+            "à renforcer et maintien des neuf avis initiaux sur les dossiers solides."
+        )
     facts["revue_globale"] = global_review(read(OUT / "jury/global.json"))
     facts["classement"] = [t["theme_id"] for t in sorted(facts["themes"], key=lambda t: (t["moyenne"], t["theme_id"]))]
     return facts
@@ -142,6 +185,61 @@ def fr(n):
 
 def rate(http):
     return "n.m." if http["taux"] is None else fr(100 * http["taux"]) + " %"
+
+
+def comparison_report(facts):
+    if "comparatif" not in facts:
+        return []
+    before = facts["comparatif"]["avant"]
+    rows = {r["theme_id"]: r for r in facts["themes"]}
+    old_http = before["http"]
+    now = facts["http"]
+    lines = ["## Avant / Après par thème", "",
+             f"La référence du {before['date_utc'][:10]} est le [bilan V1]({SNAPSHOT}/bilan-v1.json) "
+             f"du commit `{before['commit'][:7]}`. Neuf thèmes ont fait l’objet d’une nouvelle lecture. "
+             "Sur les neuf thèmes déjà solides, seuls les liens morts pouvaient être remplacés. "
+             f"Les [URL écartées par thème]({SNAPSHOT}/liens-v1.md) conservent le diagnostic d’origine.", "",
+             "| Thème | Note avant | Note après | Verdict avant | Verdict après | Morts avant | Morts après | 2xx/3xx avant | 2xx/3xx après |",
+             "|---|---:|---:|---|---|---:|---:|---:|---:|"]
+    for old in sorted(before["themes"], key=lambda t: (t["moyenne"], t["theme_id"])):
+        row = rows[old["theme_id"]]
+        lines.append(f"| {row['theme_id'][:2]} · {row['titre']} | {fr(old['moyenne'])} | {fr(row['moyenne'])} "
+                     f"| {VERDICTS[old['verdict']]} | {VERDICTS[row['verdict']]} | {len(old['urls_mortes'])} "
+                     f"| {len(row['bilan_liens']['urls_mortes'])} | {rate(old['http'])} | {rate(row['http'])} |")
+    lines += ["", f"Les deux mesures portent sur {old_http['total']} puis {now['total']} ressources distinctes. "
+              "Les changements de sources et les réponses variables des serveurs modifient les taux. "
+              "Un lien mort est une réponse 404 ou 410 ou un échec DNS observé.", "",
+              "| Ressources distinctes | Avant | Après |", "|---|---:|---:|"]
+
+    def cell(stage, key):
+        data = facts["comparatif"][stage]
+        total = data["http"]["total"]
+        if key.isdigit():
+            count = data["codes_http"].get(key, 0)
+        elif key == "autres":
+            excluded = {"2xx", "3xx", "acces_bloque", "introuvable", "dns"}
+            count = sum(n for status, n in data["http"]["statuts"].items() if status not in excluded)
+        elif key == "dns":
+            count = data["http"]["statuts"].get(key, 0)
+        else:
+            count = data["http"][key]
+        percent = fr(100 * count / total) + " %" if total and data["http"]["taux"] is not None else "n.m."
+        return f"{count} ({percent})"
+
+    sections = [("2xx/3xx", "accessibles"), ("403", "403")]
+    for code in ("401", "429"):
+        if code in before["codes_http"] or code in facts["bilan_liens"]["codes_http"]:
+            sections.append((code, code))
+    sections.extend([("404", "404"), ("410", "410"), ("DNS", "dns"), ("Autres incidents", "autres")])
+    for label, key in sections:
+        lines.append(f"| {label} | {cell('avant', key)} | {cell('apres', key)} |")
+    lines.append(f"| **Total** | **{old_http['total']}** | **{now['total']}** |")
+    supplement = OUT / "controle-http-complementaire.md"
+    if supplement.is_file() and f"`{facts['date_utc']}`" in supplement.read_text(encoding="utf-8-sig"):
+        lines += ["", f"Le [contrôle complémentaire]({supplement.name}) "
+                  "détaille les changements de corpus et le second passage sur les redirections et les incidents. "
+                  "Les taux ci-dessus utilisent uniquement les relevés initiaux."]
+    return [*lines, ""]
 
 
 def network_report(facts):
@@ -200,12 +298,12 @@ def report(facts):
         lines.append(f"| {row['theme_id'][:2]} · {row['titre']} | {scores} | {fr(row['moyenne'])} "
                      f"| {VERDICTS[row['verdict']]} | {rate(row['http'])} | {parts['acces_bloque']['nombre']} "
                      f"| {parts['morts']['nombre']} | {parts['autres']['nombre']} |")
-    lines += ["", *network_report(facts)]
+    lines += ["", *comparison_report(facts), *network_report(facts)]
     lines += ["## Méthode et limites", "",
               "Chaque juré a examiné séparément le dossier, le manifeste et la quatrième note de critique. "
               "La moyenne arithmétique donne le même poids aux cinq axes. Un axe à 1 ou moins ou une moyenne "
               "sous 2,5 impose une refonte. Une moyenne d’au moins 4 sans note inférieure à 3 donne le verdict solide. "
-              "Les autres dossiers sont à renforcer. Un seul avis par thème, sans mesure d’accord entre jurés. "
+              "Les autres dossiers sont à renforcer. Un avis retenu par thème et par état, sans mesure d’accord entre jurés. "
               "Le [protocole](../scripts/jury_editorial.md) précise les repères de notation.", "",
               "Le contrôle `validate_manifests.py --strict-all` a accepté les 18 thèmes. "
               f"{len(facts['validation']['references_sans_url'])} références structurées sans URL. "

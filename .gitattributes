@@ -1,0 +1,10 @@
+# Les générateurs Python et Playwright écrivent ces livrables en LF.
+/synthese/_input_audit.json text eol=lf
+/synthese/audit-deterministe.json text eol=lf
+/synthese/audit-qualite.json text eol=lf
+/synthese/rapport-audit.md text eol=lf
+/web/qa-screenshots/resultats.json text eol=lf
+
+# Vite conserve les fins de ligne des fichiers statiques.
+/web/index.html text eol=lf
+/web/public/marque.svg text eol=lf

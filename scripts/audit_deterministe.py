@@ -29,6 +29,7 @@ from check_synthese import (
 
 DETERMINISTIC = OUT / "audit-deterministe.json"
 SNAPSHOT = "instantane-audit"
+REVIEWED = "empreintes-audit.json"
 THEME_FILES = ("manifest.json", "dossier.md", "notes/04_critique.md")
 SYNTHESIS_FILES = (MATRIX, MACRO, SCENARIOS, "coherence-budgetaire.md")
 FILES = ("01_etat_des_lieux.md", "02_benchmarks.md", "03_variantes_v1.md", "04_critique.md")
@@ -115,8 +116,10 @@ def check_scenarios(audit, directory):
     check_macro(model, audit)
     # Contrôle des 18 choix distincts, conflits durs, conditions, corrections, budgets et années.
     check_programs(scenarios, audit, matrix, model)
+    record = directory / REVIEWED
+    draft = directory != OUT or (record.is_file() and read_json(record)["provisoire"])
     return {
-        "source": directory.relative_to(ROOT).as_posix(), "provisoire": directory != OUT,
+        "source": directory.relative_to(ROOT).as_posix(), "provisoire": draft,
         "pieces_sha256": fingerprints(directory, SYNTHESIS_FILES),
         "conflits_bloquants_matrice": sum(r["severite"] == "bloquant" for r in matrix["conflits"]),
         "dependances_bloquantes": len(matrix["dependances_bloquantes"]),

@@ -1,0 +1,650 @@
+{
+  "commit": "82928c8153f3d6b92ef3e2beb7ec461877c717c3",
+  "date_utc": "2026-12-22T22:09:11+00:00",
+  "http": {
+    "total": 1291,
+    "controles": 1204,
+    "accessibles": 910,
+    "taux": 0.7048799380325329,
+    "statuts": {
+      "2xx": 795,
+      "3xx": 115,
+      "acces_bloque": 262,
+      "connexion": 22,
+      "dns": 2,
+      "erreur_http": 5,
+      "introuvable": 27,
+      "timeout": 57,
+      "tls": 6
+    }
+  },
+  "codes_http": {
+    "200": 753,
+    "202": 17,
+    "203": 2,
+    "206": 23,
+    "301": 15,
+    "302": 86,
+    "303": 14,
+    "403": 262,
+    "404": 27,
+    "500": 1,
+    "503": 4
+  },
+  "themes": [
+    {
+      "theme_id": "01-energie-climat",
+      "moyenne": 3.8,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 85,
+        "controles": 84,
+        "accessibles": 71,
+        "taux": 0.8352941176470589,
+        "statuts": {
+          "2xx": 67,
+          "3xx": 4,
+          "acces_bloque": 13,
+          "timeout": 1
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "dab3fa93638d89c88854c874232f047d05486af55122ca103583beec6f646b9c"
+    },
+    {
+      "theme_id": "02-industrie-souverainete",
+      "moyenne": 3.4,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 3,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 3,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 71,
+        "controles": 66,
+        "accessibles": 61,
+        "taux": 0.8591549295774648,
+        "statuts": {
+          "2xx": 57,
+          "3xx": 4,
+          "acces_bloque": 5,
+          "connexion": 1,
+          "timeout": 2,
+          "tls": 2
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "6cb90a6b8dbc4c785f09c1e4652c8cdf082ad21a6868e91bbf6593b70402c10f"
+    },
+    {
+      "theme_id": "03-defense-armee",
+      "moyenne": 3.4,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 3,
+        "differenciation_variantes": 3,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 73,
+        "controles": 69,
+        "accessibles": 56,
+        "taux": 0.7671232876712328,
+        "statuts": {
+          "2xx": 51,
+          "3xx": 5,
+          "acces_bloque": 13,
+          "timeout": 4
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "ee736701acb4147ed3a8526634fd4a6c5d47a43baddac7a873e4e9311b90071d"
+    },
+    {
+      "theme_id": "04-transports-mobilites",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 5,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 99,
+        "controles": 93,
+        "accessibles": 64,
+        "taux": 0.6464646464646465,
+        "statuts": {
+          "2xx": 62,
+          "3xx": 2,
+          "acces_bloque": 28,
+          "connexion": 1,
+          "introuvable": 1,
+          "timeout": 4,
+          "tls": 1
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://www.kimnet.nl/binaries/kimnet/documenten/publicaties/2019/11/5/the-bicycle%E2%80%91train-travellers-in-the-netherlands/The%2Bbicycle%E2%80%91train%2Btravellers%2Bin%2Bthe%2BNetherlands.pdf",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "24a45715d719e8243f763a38d68675c73efe33025b50766613d9d6ca9eaf9683"
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "moyenne": 3,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 3,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 3,
+        "integration_avocat_du_diable": 3,
+        "credibilite_chiffrage": 2
+      },
+      "http": {
+        "total": 38,
+        "controles": 37,
+        "accessibles": 28,
+        "taux": 0.7368421052631579,
+        "statuts": {
+          "2xx": 2,
+          "3xx": 26,
+          "acces_bloque": 2,
+          "introuvable": 7,
+          "timeout": 1
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJqj-mIHd6G6lO20QLBRa7JEZZaG8t4YHtQFQQnMYrmoNVmBmoxefuQBp2UPV5KnrfLg5x9kWaCp2bwK4IOLo4qBZAI-ow7d8YoYi8KnsCEErAx0LEpItIqdvvBMgEA1d3k0KzqUFdYviQ7vc-BgHlanj8ZJ9fgb65wIAHbWDNRKUNm6l02ZdBUsM4a1lZkxUb6HZpNAqJyzD3j4=",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENuDlwgeeVwSLYUVXJ2KcUisX0a-gtVgEGkaW98BnKH6c8Ab0z4BKJk7CN548llF5qmVmA192A7YxGt2I7_1Ap0awIkE5vkKd87jpBHtvTJz5RdyAbOG79zpR55AyaP_-9kGhAYem8ETN_saGT25G8Pn4WkZKZTg==",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETmt_-IVOte_TtyyqYfBU1Pf9ENS2zM5w-iiY5sPJ7W89F6TNqFEvQcrRxMRKdVB6S6muxImgRSaeqJ6xXaqmYBssBxy9pqzvMmw_PqwKdTorLb4UW-cz20fC4uozh--7bQSr-zSfyHg3mpVimFz_SqzS6hAQL4_EbQ==",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNTNhL30BSFME3mFx5xQGCy98pSA5ddZ7ShJHlLawYK28K9UhJL6L9-xSmjPmcwRu07wjG_h4jWOrxrSaE2iUDkT46X3osZk7z_IzsUmBqXwhbZHpdsbH7PKd1QeYwYpEhbjPGUEkK_-tGwxrQRv2hHOLwRoqXIoxtLm4ViKTlMeKMKAeHB54ubPF10dJhXexkYpb9jrY",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm71wQN0JuNYesPZcDXzuxyfjxWAINs4oxZYPMRBkrq9x9kKcXlz7X30fUInREVR3zWKWp1ykGaYz5eYOMS9MrbfT80ctRn7-IJdGqzyDlNifQihb1JvntydzxqNOOJnKdBx0qVDmc3vMcZJfkuoYkgZQcgmv0OpV7T0iW8VasAlKqglg",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqpn8hz7a4KlDhYXrNawnXwWruLyjfnB1uQb9Agk_sILw9JS7DMffTyrSJ0Qjj2NJfyv7jyHPUKSik0rUBywL8F_AfvDLzK7b7ZHesbE_cXRF6pkmt8yhhfVHLHzRk-0kDte_t6B_YT1lnqieZTXV8lLAS3vC2GWUKXyQ93eLEQ==",
+          "motif": "404"
+        },
+        {
+          "url": "https://www.apur.org/fr/nos-travaux/encadrement-loyers-paris-effets-evaluation-paris-et-dans-5-autres-villes-regulees",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "a9506497b7f2ec1e73bf1a62e651b6695683cb3b6ddd2d1a144ca1a82d552809"
+    },
+    {
+      "theme_id": "06-travail-retraites",
+      "moyenne": 3.6,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 3,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 122,
+        "controles": 107,
+        "accessibles": 75,
+        "taux": 0.6147540983606558,
+        "statuts": {
+          "2xx": 72,
+          "3xx": 3,
+          "acces_bloque": 32,
+          "connexion": 14,
+          "timeout": 1
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "244cef7521fb1fb6e0f7b6f0f3350bad9d521b6c1ff68809f5f0735f4b616561"
+    },
+    {
+      "theme_id": "07-education-recherche",
+      "moyenne": 3.8,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 83,
+        "controles": 81,
+        "accessibles": 41,
+        "taux": 0.4939759036144578,
+        "statuts": {
+          "2xx": 35,
+          "3xx": 6,
+          "acces_bloque": 34,
+          "erreur_http": 4,
+          "introuvable": 2,
+          "timeout": 2
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://doi.org/10.48464/ni-26-52",
+          "motif": "404"
+        },
+        {
+          "url": "https://www.education.gouv.fr/sites/default/files/2025-09/rers-2025-version-corrig-e-le-25-septembre-2025-441747.pdf",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "aff12e7515500f56e736a1711e2e9db7daf34f2cd39879134e863c7a165ae3ac"
+    },
+    {
+      "theme_id": "08-sante-autonomie",
+      "moyenne": 3.8,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 74,
+        "controles": 63,
+        "accessibles": 47,
+        "taux": 0.6351351351351351,
+        "statuts": {
+          "2xx": 44,
+          "3xx": 3,
+          "acces_bloque": 15,
+          "introuvable": 1,
+          "timeout": 8,
+          "tls": 3
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://www.anah.gouv.fr/sites/default/files/2025-04/202504_MPR-BilanTrimestriel-25T1.pdf",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "a65ecccbc0e9855a9b2b14dacd4eaa91f6a3bceef294dcfbcc7ebccdbb56c5a3"
+    },
+    {
+      "theme_id": "09-justice-prisons",
+      "moyenne": 4.2,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 5,
+        "credibilite_chiffrage": 4
+      },
+      "http": {
+        "total": 67,
+        "controles": 61,
+        "accessibles": 44,
+        "taux": 0.6567164179104478,
+        "statuts": {
+          "2xx": 42,
+          "3xx": 2,
+          "acces_bloque": 17,
+          "timeout": 6
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "418cf7c1ff2f5f767c9860e8aff3fceac5b2923aa9a9f8a96c2308009ab64bae"
+    },
+    {
+      "theme_id": "10-securite-maintien-ordre",
+      "moyenne": 4.2,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 5,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 4
+      },
+      "http": {
+        "total": 76,
+        "controles": 69,
+        "accessibles": 49,
+        "taux": 0.6447368421052632,
+        "statuts": {
+          "2xx": 44,
+          "3xx": 5,
+          "acces_bloque": 20,
+          "connexion": 1,
+          "dns": 1,
+          "timeout": 5
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://program-evaluation.ccomptes.fr/sites/default/files/2025-09/20250929-S2025-0802-Securite-JOP.pdf",
+          "motif": "DNS"
+        }
+      ],
+      "jury_sha256": "173e18cd10c3877ee59964c6e63e1c7578e4a5c615ffb9c08a521649f094f86c"
+    },
+    {
+      "theme_id": "11-drogues-addictions",
+      "moyenne": 3,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 2,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 3,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 2
+      },
+      "http": {
+        "total": 50,
+        "controles": 49,
+        "accessibles": 36,
+        "taux": 0.72,
+        "statuts": {
+          "2xx": 3,
+          "3xx": 33,
+          "introuvable": 13,
+          "timeout": 1
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQgo1qG2Uyl7cn403EonL_ghpwndW5May05Imx55hn7L6yUCKOQgR-jhIgVQgHIHC_RR-kzKHAF-vnUd86CWySVbECAezBV_RibGuUu5GfPoyYU15BSe0sxY_odWP9JP6bd-5n88EWeIm21gzphS0hBV-61IKTO2J4JFKfLv7zUA7-UNJ4lQAa7ODCtGTpjogYvJt8K06fh0fEg38IKSSj9T6oEuihBx7",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXQ1N6scCnhpIQ10k1-tTpj2O4txKOc56I537QR30NEd6vSkgsEJt1AMAuJ07bJRJkHtdw6v9zQYRXY-y5Tb07vz_ddh_IU4ZUwtIvsdTd6oWQe_1JcbvoFkoq8Q5lIQLR9jO7dSRmk8yz2ZebkW7P4T2xHx-5HA==",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaIwBO8Zrisa9pFKx_cCdWJQpmctT14p1hQTSuHWYiq06qRqoAWHO2zQdEyGXK71gnbGS6hSIEsjRBbQfz9RWd2W_Pq7fXdQ0j1PvEJ5YhUQ5U3wXDx8p1x9XEu8Uj17Or4FLdXJi9W4q8B_2KMLkRYQ==",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMtx31yh8hHxtwLip4JVgjj--_JARljLuEJAQJIKRFvh8caHN6wIi7nRoNUkmAvCu8xptH8ugIOiDMUeLWA3c1rgnShZPLJ2Fsw0mBlzdc0QPzmAH-iiNtwd897_soMEf0Ho1dCaeZ7gfFj0rCn5PC-msMy6N0OEVVKo_H1eaPN21ncT5kytH7FQvPb6SVAt-FbDq734",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRRCt3_TLrOC9tp6zlZx35s7WNqUPmdL1bt59cKbk6iAJzrH35s7WNqUPmdL1bt59cKbk6iAJzrH-pFYqE0wJlB21U1qeCw9M4CjDgxA7qPzU6cM_yluapzBlv51Ct-xPUUaXe0HG4zmING435HDk3Yccn4VUJQ37mTBuM1wqs",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXsRxRPPucZAS7D4GCLCbWSvqb4T6eSCGtDzi3b4JOLk8hSeF5ATNvWeYcE5H4dN3PyTsGG6KzqHlLjwfPQq-kuB7RmWzLIIOXkvU6KzqHlLjwfPQq-kuB7RmWzLIIOXkvU6KzqHlLjwfPQq",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkb8PHBl12Ye5HmeiIRNCUTRkcjIKRz1vDM7W7N3hTmL87DKu5ZTuThQWXYZvj2_yVuc5GgeYyt2OJj2zKQXNPWFghMbYxmQCUVrY51L2hRWUauq54JchSJRTd3mD1KMjjpt3yPzdzIDks4_2jXVaN6AS6z9Nnh61CdlH2_Co5OmjdIJOcsTN2dyyW5IMDQVHe7dm9bs0MKi0IlOLQZyr5pxw4=",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmkoD6ihlRGVtEVka-Ny0YSMODgjyoQ0PUAjnQbZYoQErScD_PacAWdYuuhUruajOdZWdG6SXcq0v0RY146pzSXIhK0U6Teq2k3gnxj44LZAA-9wrU6n2vdm1OHuxRYU0jFJlgj712iUgBxCtwimAhy7OrvHA==",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlIv20EIEl3wIRNO7vC06wbcOIfNOKBy5YNQv07pifQe3P5PnKOGz8lo8nsrwWvXuaLNkMBM9n7iBRI5gMq269lOYePikcDNiGPbSk1u9-OPDGOPtu5DcJrm-BHGzdaW7SQa00WpIGR4MHU6wk22ekK7LHIJH_ytWiMweJi8GQV50xrKfzCA=",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOmqLCWPdaUriSkzrRqcTWMLxeM9eNvcHfHGACvbKtKSDQxevYKiC29eEnuNUHMzUxmXciXQjJ52DSv1nt1P3aSZQwvUFQU0T2yI_GF399ukEyDI3xo7WNUWy3BBdVzaZqa61QYZV-milSWOJorP3HL13ClabcJ__VMmDRPybv",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbx6fxTWvfS33sdW9t9Xa-HFUBLZY_xC9JzOPkEMjB60S6h510tSiT3aiM6fuHJIsBCl-GtH9sYrT7Ew2h-TlA6AKLOhP-g25uFMpU-H6g1qsV9Mq4SKOEwROL7RQg0I0uidY1X1LHS5K6wKbuBqobtTXXHTbfCCAiz3CYrmGY=",
+          "motif": "404"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo3busWbJYDaeUrrmsNvbKoFrDIuz5tS2Xp3-4yffYXd9rlQqu2gdDfDIccUSBG7qNffqHjIrl5Oe7WlU9fJDKrv48hcNd4WtW31wg9_N09xyi55adzCyDFOpHab-T0P74IGAeZIp6DEuDmt4_a6Aiq7UGUlgpZLbtS70kGYjEZTTB5bafyg_cpWPNTmdxwRd6C5P6FQ==",
+          "motif": "404"
+        },
+        {
+          "url": "https://www.ofdt.fr/publications/le-cout-social-des-drogues-estimation-en-france-en-2019",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "e4f6b73ec1dc048f8e7c6558370888c24b959a7c6b1d6dcc9f9c18a97995d1ab"
+    },
+    {
+      "theme_id": "12-fiscalite-finances-publiques",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 5,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 72,
+        "controles": 66,
+        "accessibles": 49,
+        "taux": 0.6805555555555556,
+        "statuts": {
+          "2xx": 44,
+          "3xx": 5,
+          "acces_bloque": 16,
+          "erreur_http": 1,
+          "timeout": 6
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "22ddb9f3807c079c31d71540bf227a10dba78c22fd9c05880547012dee7ae187"
+    },
+    {
+      "theme_id": "13-agriculture-alimentation",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 5,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 72,
+        "controles": 67,
+        "accessibles": 56,
+        "taux": 0.7777777777777778,
+        "statuts": {
+          "2xx": 53,
+          "3xx": 3,
+          "acces_bloque": 10,
+          "introuvable": 1,
+          "timeout": 5
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/55_2025_cc.pdf",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "5ceedf6ad1b81e03fd9ab5b060a5f03384d476a2c07605ad3ac854930b9a62f2"
+    },
+    {
+      "theme_id": "14-numerique-ia",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 4
+      },
+      "http": {
+        "total": 77,
+        "controles": 74,
+        "accessibles": 66,
+        "taux": 0.8571428571428571,
+        "statuts": {
+          "2xx": 62,
+          "3xx": 4,
+          "acces_bloque": 8,
+          "dns": 1,
+          "timeout": 2
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://program-evaluation.ccomptes.fr/sites/default/files/2026-06/202606_RA2025_WEB.pdf",
+          "motif": "DNS"
+        }
+      ],
+      "jury_sha256": "9b7e786a4596e855a4f75c1c1ade5e3bdf0752309cfdacfcfa46eeb89136430d"
+    },
+    {
+      "theme_id": "15-culture-tourisme-amenagement",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 5,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 81,
+        "controles": 78,
+        "accessibles": 66,
+        "taux": 0.8148148148148148,
+        "statuts": {
+          "2xx": 61,
+          "3xx": 5,
+          "acces_bloque": 12,
+          "timeout": 3
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "193ea7bc632405b19975a6a03c22b8c805179dd3946346bfdbf3b5081d4dc6e2"
+    },
+    {
+      "theme_id": "16-institutions-decentralisation",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 4
+      },
+      "http": {
+        "total": 64,
+        "controles": 59,
+        "accessibles": 45,
+        "taux": 0.703125,
+        "statuts": {
+          "2xx": 44,
+          "3xx": 1,
+          "acces_bloque": 13,
+          "introuvable": 1,
+          "timeout": 5
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://www.efv.admin.ch/dam/efv/fr/dokumente/finanzausgleich/zahlen/2026/bericht-finanzausgleich-2026.pdf.download.pdf/bericht-fdk-2026-anhoerung-f.pdf",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "17574bf41f4d70ccd400b0d6a6b0937ec8fd54c41b4bc6b83545023ea7a15e80"
+    },
+    {
+      "theme_id": "17-immigration-integration",
+      "moyenne": 4,
+      "verdict": "SOLID",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 4,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 4
+      },
+      "http": {
+        "total": 63,
+        "controles": 58,
+        "accessibles": 47,
+        "taux": 0.746031746031746,
+        "statuts": {
+          "2xx": 44,
+          "3xx": 3,
+          "acces_bloque": 10,
+          "connexion": 4,
+          "introuvable": 1,
+          "timeout": 1
+        }
+      },
+      "urls_mortes": [
+        {
+          "url": "https://www.sem.admin.ch/dam/sem/de/data/publiservice/berichte/monitoring-asyl/monitoring-asylsystem-2024.pdf.download.pdf/monitoring-asylsystem-2024-d.pdf",
+          "motif": "404"
+        }
+      ],
+      "jury_sha256": "7e127295b58ac3d2ff91ce40489dcff0a0691f43576872942db070c4421554b3"
+    },
+    {
+      "theme_id": "18-europe-politique-etrangere",
+      "moyenne": 3.6,
+      "verdict": "A_RENFORCER",
+      "notes": {
+        "rigueur_empirique": 4,
+        "differenciation_variantes": 4,
+        "transposabilite_france": 3,
+        "integration_avocat_du_diable": 4,
+        "credibilite_chiffrage": 3
+      },
+      "http": {
+        "total": 67,
+        "controles": 65,
+        "accessibles": 49,
+        "taux": 0.7313432835820896,
+        "statuts": {
+          "2xx": 48,
+          "3xx": 1,
+          "acces_bloque": 16,
+          "connexion": 1,
+          "timeout": 1
+        }
+      },
+      "urls_mortes": [],
+      "jury_sha256": "286144d25bacd6aaee801e693d2015c32caddb1134c12a639f6c36f2b470253d"
+    }
+  ]
+}

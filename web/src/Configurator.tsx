@@ -15,6 +15,9 @@ export function Configurator({ relations, selection, setSelection }: Props) {
   const result = calculate(data.themes, selection, relations)
   const preset = data.programs.find(p => data.themes.every(t => p.selection[t.id] === selection[t.id]))
   const net = result.adjusted.solde_net
+  const breakdown = result.adjustedSpending
+    ? { ...result.adjustedSpending, 'Dépenses ajustées': result.adjusted.depenses.central }
+    : result.spending
   const subtitle = result.count < data.themes.length ? 'Solde partiel' : data.ready ? 'Solde ajusté' : 'Solde brut'
   const change = (tid: string, value: string) => {
     const next = { ...selection }
@@ -38,7 +41,7 @@ export function Configurator({ relations, selection, setSelection }: Props) {
           <small>Min. {num(net.min)} · Max. {num(net.max)}</small>
         </div>
         <div className="breakdown">
-          {Object.entries(result.spending).map(([key, value]) => <div key={key}>
+          {Object.entries(breakdown).map(([key, value]) => <div key={key}>
             <span>{expenseNames[key] || clean(key)}</span><b>{num(value)}</b>
           </div>)}
         </div>
@@ -75,13 +78,20 @@ export function Configurator({ relations, selection, setSelection }: Props) {
       <h3>Budget brut</h3><BudgetTable value={result.raw}/>
       <h3>Dépenses brutes par type</h3>
       {Object.entries(result.spending).map(([k, v]) => <p key={k} title={amount(v)}>{expenseNames[k] || clean(k)} · {roundedAmount(v)}</p>)}
-      <p className="meta">Les variantes mixtes ne disposent pas d’une clé de ventilation comparable. Elles restent dans une catégorie séparée.</p>
+      <p className="meta">{result.adjustedSpending
+        ? 'Chaque variante est ventilée selon les hypothèses de la note budgétaire. Les montants négatifs correspondent à des dépenses évitées.'
+        : 'Les variantes mixtes sans ventilation comparable restent dans une catégorie séparée.'}</p>
       {data.ready && <><h3>Corrections actives · {result.corrections.length}</h3>
       {result.corrections.map(c => <details key={c.id}><summary>{c.id} · {clean(c.motif)} · Δ solde {num(c.delta_recettes.central - c.delta_depenses.central)}</summary>
         <p>{c.variantes_requises.map(v => variantNames[v]).join(' + ')}</p>
         <p>Δ dépenses {amount(c.delta_depenses.central)} · Δ recettes {amount(c.delta_recettes.central)}</p>
         <p>{c.justification}</p></details>)}
-      <h3>Budget ajusté</h3><BudgetTable value={result.adjusted}/></>}
+      <h3>Budget ajusté</h3><BudgetTable value={result.adjusted}/>
+      {result.adjustedSpending && <>
+        <h3>Dépenses ajustées par type</h3>
+        {Object.entries(result.adjustedSpending).map(([k, v]) =>
+          <p key={k} data-allocation={v}>{expenseNames[k]} · {amount(v)}</p>)}
+      </>}</>}
       {!data.ready && <Draft/>}
       <p>Le solde SEC 2010 et le besoin de trésorerie ont des périmètres différents. Vérifiez les prêts, garanties et opérations financières dans chaque fiche avant toute conclusion sur le déficit.</p>
     </Modal>}

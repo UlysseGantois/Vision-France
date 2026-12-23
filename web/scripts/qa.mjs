@@ -70,7 +70,16 @@ export async function inspect(browser, url, prepare = null) {
       await filter.check()
       assert.equal(await page.locator('.topic-row .SOLID').count(), 0)
       assert.equal(await page.locator('.topic-row').count(), themes.filter(t => t.audit.verdict !== 'SOLID').length)
-      await filter.uncheck()
+      if (themes.every(t => t.audit.verdict === 'SOLID')) {
+        await page.getByText('Aucun thème à retravailler.', { exact: false }).first().waitFor()
+        await snapshot('01-filtre')
+        await page.getByRole('button', { name: 'Voir tous les thèmes' }).click()
+        await page.locator('.topic-row').first().waitFor()
+        assert.equal(await filter.isChecked(), false)
+        assert.equal(await page.locator('.topic-row').count(), themes.length)
+      } else {
+        await filter.uncheck()
+      }
       await page.locator('.topic-row').first().click()
       await page.locator('[data-view="reader"]').waitFor()
       await snapshot('02-lecteur')
@@ -84,6 +93,8 @@ export async function inspect(browser, url, prepare = null) {
       assert(await page.locator('.option-view .primary').isDisabled())
       await page.locator('#tab1').click()
       await page.locator('.prose h2').first().waitFor()
+      const headings = await page.locator('.toc option:not([disabled])').allTextContents()
+      assert(headings.length > 0 && !headings.some(t => t.startsWith('Aides et concurrence.')))
       await page.evaluate(() => document.querySelector('.panel-tools').scrollIntoView())
       await snapshot('02-dossier', false)
       await page.locator('.panel-tools').scrollIntoViewIfNeeded()
@@ -102,6 +113,10 @@ export async function inspect(browser, url, prepare = null) {
       await page.locator('.link-row').first().waitFor()
       const sourceFilter = page.locator('.detail label select')
       const allLinks = await page.locator('.link-row').count()
+      assert(await page.locator('.link-row a').evaluateAll(anchors => anchors.every(a => {
+        const [label, icon] = a.children
+        return Math.abs(label.getBoundingClientRect().top - icon.getBoundingClientRect().top) < 1
+      })), 'La flèche d’une source doit rester alignée avec sa première ligne')
       await page.locator('.detail h2').last().evaluate(el => el.scrollIntoView())
       await snapshot('02-sources', false)
       let filtered = 0
@@ -128,6 +143,10 @@ export async function inspect(browser, url, prepare = null) {
       await page.locator('.more-budget').click()
       await page.locator('dialog[open]').waitFor()
       assert.equal(await page.locator('dialog table').count(), 2)
+      const allocation = await page.locator('dialog [data-allocation]').evaluateAll(nodes =>
+        nodes.map(n => Number(n.getAttribute('data-allocation'))))
+      assert.equal(allocation.length, 3)
+      assert(Math.abs(allocation.reduce((a, b) => a + b, 0) - programs[0].budget.depenses.central) < 1e-8)
       await snapshot('03-budget', false)
       await scrollPanel()
       await page.keyboard.press('Escape')

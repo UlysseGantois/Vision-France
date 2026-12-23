@@ -16,7 +16,9 @@ Elle installe les dépendances web, régénère les données locales et ouvre le
 
 - Les badges évaluent la qualité documentaire selon [cinq axes](scripts/jury_editorial.md). Le [fichier d’audit](synthese/audit-qualite.json) regroupe les mesures, les motifs des notes et les réserves du jury sur la cohérence globale.
 - Un taux de liens **non mesuré** signale une vérification réseau incomplète. Les codes HTTP et les erreurs DNS figurent dans l’onglet *Idées reçues & sources* de chaque thème. L’accessibilité d’une URL ne valide pas l’affirmation citée.
-- La synthèse employée pour cette édition est **provisoire**. L’[instantané de l’audit](synthese/instantane-audit/) conserve les pièces nécessaires pour reproduire les calculs dans un clone. Le [suivi de la synthèse](synthese/_resume.md) précise les réserves en cours.
+- Le [tableau avant / après](synthese/rapport-audit.md#avant--après-par-thème) et les [URL écartées](synthese/instantane-audit/liens-v1.md) permettent de suivre les neuf réévaluations et les corrections de liens. La [référence V1](synthese/instantane-audit/README.md) reste disponible.
+- La [vérification complémentaire du 23 décembre](synthese/controle-http-complementaire.md) distingue les changements de sources des fluctuations du réseau. Elle retrace les redirections et les incidents techniques par thème.
+- Les [quatre programmes](synthese/scenarios-globaux.md) restent **provisoires**. Le [suivi de la synthèse](synthese/_resume.md) présente les conditions à lever et le [rapprochement budgétaire](synthese/coherence-budgetaire.md) documente les changements depuis la V1.
 - Les montants représentent des Md€ constants 2026 par an, à cinq ans. Les bornes croisées sont calculées hors corrélations. Le solde sectoriel ajusté des doubles comptes ne suffit pas à estimer le déficit public au sens du SEC 2010.
 
 ## Actualiser l’audit HTTP
@@ -34,6 +36,8 @@ Le contrôle réseau traite au plus deux requêtes simultanées par hôte. Il co
 ## Vérifier la livraison
 
 ```powershell
+uv run --no-sync python scripts/check_synthese.py
+uv run --no-sync python scripts/passage_budgetaire.py
 uv run --no-sync pytest -q
 npm.cmd --prefix web test
 npm.cmd --prefix web run build

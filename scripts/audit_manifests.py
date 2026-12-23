@@ -140,7 +140,7 @@ def build_audit(root=ROOT, *, source_urls=None):
                 source_urls.add(url)
 
     def source(name):
-        data = (root / name).read_bytes()
+        data = (root / name).read_bytes().replace(b"\r\n", b"\n")
         digests[name] = hashlib.sha256(data).hexdigest()
         return data.decode("utf-8-sig")
 

@@ -23,7 +23,11 @@ export type Correction = {
   id: string; motif: string; justification: string; variantes_requises: string[]
   delta_depenses: Range; delta_recettes: Range
 }
-export type Relations = { edges: Edge[]; required: Edge[]; corrections: Correction[] }
+type Allocation = Record<'fonctionnement' | 'investissement_productif' | 'transfert', number>
+export type Relations = {
+  edges: Edge[]; required: Edge[]; corrections: Correction[]
+  allocations?: { variants: Record<string, Allocation>; corrections: Record<string, Allocation> }
+}
 export type Preset = {
   id: string; name: string; selection: Selection; gates: number; budget: Budget; expectedAlerts: Record<Kind, number>
 }

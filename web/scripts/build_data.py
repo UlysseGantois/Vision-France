@@ -9,8 +9,10 @@ ROOT = WEB.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 
 from app.engine import Engine, IMPACT, KINDS, choices
+import aggregate_audit
 from audit_deterministe import SYNTHESIS_FILES, THEME_FILES, fingerprints, resource, synthesis
-from audit_manifests import atomic_write, encode_json, read_json
+from audit_manifests import atomic_write, build_audit, encode_json, read_json
+import passage_budgetaire as bridge
 from check_synthese import MATRIX, MACRO, SCENARIOS, check_book
 
 # Pôles de navigation demandés pour cette édition, sans changer taxonomy.json.
@@ -36,11 +38,28 @@ def edge(row):
     return {**asdict(row), "kind": KINDS_UI[row.kind]}
 
 
+def allocations(source, model, scenarios):
+    """Réutiliser les ventilations vérifiées, sans embarquer les textes dans le moteur."""
+    path = source / bridge.BRIDGE
+    if not path.is_file():
+        return {}
+    values = read_json(path)
+    bridge.compute(build_audit(), model, scenarios, values)
+
+    def convert(rows):
+        return {key: {"fonctionnement": row["fonctionnement"],
+                      "investissement_productif": row["investissement"],
+                      "transfert": row["transferts"]} for key, row in rows.items()}
+
+    return {"allocations": {"variants": convert(values["ventilation"]),
+                            "corrections": convert(values["reclassements"])}}
+
+
 def compile_data():
     base = ROOT / "themes"
     taxonomy = read_json(base / "taxonomy.json")["themes"]
     manifests = {t["id"]: read_json(base / t["id"] / "manifest.json") for t in taxonomy}
-    audit = read_json(ROOT / "synthese" / "audit-qualite.json")
+    audit = aggregate_audit.read(ROOT / "synthese" / "audit-qualite.json")
     grades = {t["theme_id"]: t for t in audit["themes"]}
     if len(grades) != 18 or grades.keys() != manifests.keys():
         raise ValueError("Le référentiel et l’audit des 18 thèmes divergent.")
@@ -48,8 +67,12 @@ def compile_data():
     ready = all((source / name).is_file() for name in SYNTHESIS_FILES)
     if ready and fingerprints(source, SYNTHESIS_FILES) != audit["synthese"]["pieces_sha256"]:
         raise ValueError("La synthèse a changé depuis le dernier audit. Actualiser la revue globale.")
+    if ready and (source / "empreintes-audit.json").is_file():
+        if audit != aggregate_audit.assemble():
+            raise ValueError("Évaluations ou mesures réseau périmées, régénérer l’audit de qualité.")
     matrix, scenarios, model = ([read_json(source / f) for f in (MATRIX, SCENARIOS, MACRO)]
                                 if ready else ({}, {}, {}))
+    detail = allocations(source, model, scenarios) if ready else {}
     engine = Engine(manifests, matrix, model)
     cards = []
     for theme in taxonomy:
@@ -92,12 +115,14 @@ def compile_data():
             "expectedAlerts": {KINDS_UI[k]: len(v) for k, v in result.alerts.items()},
         })
     emit(GENERATED / "catalog.json", {
-        "themes": cards, "poles": list(POLES), "programs": programs, "draft": source != ROOT / "synthese",
+        "themes": cards, "poles": list(POLES), "programs": programs,
+        "draft": source != ROOT / "synthese" or audit["synthese"]["provisoire"],
         "date": audit["date_utc"], "http": audit["http"], "ready": ready,
     })
     emit(PUBLIC / "relations.json", {
         "edges": [edge(e) for e in engine.edges], "required": [edge(e) for e in engine.required],
         "corrections": model.get("corrections", []),
+        **detail,
     })
     book = source / "scenarios-globaux.md"
     has_book = ready and book.is_file()
