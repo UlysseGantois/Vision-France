@@ -1,0 +1,1108 @@
+{
+  "generated_at_utc": "2026-12-23T23:52:37+00:00",
+  "phase": "Phase -1 (Porte de gouvernance -1.3 — En attente Go/No-Go)",
+  "statut_fichiers_proteges": {
+    "themes_modifies": false,
+    "web_modifie": false,
+    "politique_cree": false,
+    "historique_technical_intacts": true
+  },
+  "synthese_comptages": {
+    "codex_brut": {
+      "OK": 0,
+      "REEQUILIBRAGE_LEGER": 9,
+      "REFONTE_PARTIELLE": 8,
+      "REFONTE_COMPLETE": 1
+    },
+    "gouvernance_recommandee": {
+      "OK": 3,
+      "REEQUILIBRAGE_LEGER": 6,
+      "REFONTE_PARTIELLE": 7,
+      "REFONTE_COMPLETE": 2
+    }
+  },
+  "controles_coherence": {
+    "regles_thinking_effort_verifiees": true,
+    "anomalies_codex_detectees_et_corrigees": [],
+    "escalade_xhigh_bloquee_par_defaut": true
+  },
+  "contre_audit_inter_familles": {
+    "modele": "Gemini Neon (High)",
+    "nb_themes_sondes": 4,
+    "biais_systemique_observe": "Sur cet échantillon, Codex (gpt-6.3-astra) présente un biais asymétrique de compression vers le milieu : (1) un biais de sévérité perfectionniste sur l'Axe B en haut de distribution, qui applique mécaniquement une grille anti-financière (jusqu'à sanctionner l'ordre des puces dans 07-education-recherche pourtant à 67 % non financier, ou des séries macro-budgétaires légitimes dans 12-fiscalite-finances-publiques), expliquant l'absence totale de verdict OK sur les 18 thèmes ; (2) à l'inverse, une forme de frilosité analytique sur l'Axe A face aux variantes macro-neutralisées mais formellement distinctes (12-fiscalite-finances-publiques, et partiellement 06-travail-retraites), où Codex sous-évalue le rapport entre l'ordre de grandeur des soldes proposés et le périmètre macroéconomique requis par l'Étape 2.",
+    "recommandation_gouvernance": "Avant le Go/No-Go, rééquilibrer le plan de recadrage par trois règles simples : (1) rétablir un seuil OK opérationnel — tout thème noté Axe A >= 4, Axe B >= 4, sans variante écartée ni impact Étape 2 (à commencer par 07-education-recherche et ses équivalents parmi les REEQUILIBRAGE_LEGER) passe en OK sans boucle d'agents, économisant le budget de calcul ; (2) appliquer un test de proportionnalité macro-budgétaire aux thèmes clés de l'Étape 2 classés REFONTE_PARTIELLE — promouvoir 12-fiscalite-finances-publiques en REFONTE_COMPLETE (reconstruction des 4 variantes à échelle macro et ajout des grandes assiettes fiscales/progressivité, en préservant le socle macro existant) et élargir le brief de 06-travail-retraites au clivage allègements/chômage/marché du travail ; (3) maintenir 18-europe-politique-etrangere en REFONTE_COMPLETE et recalibrer l'Axe B selon la nature thématique plutôt que sur une part brute d'indicateurs monétaires."
+  },
+  "etape_2_transversale": {
+    "declenchee": true,
+    "mode": "ETAPE_2_DIFFERENTIELLE",
+    "nb_themes_refonte": 9,
+    "themes_declencheurs": [
+      "01-energie-climat",
+      "03-defense-armee",
+      "06-travail-retraites",
+      "08-sante-autonomie",
+      "12-fiscalite-finances-publiques",
+      "13-agriculture-alimentation",
+      "14-numerique-ia",
+      "17-immigration-integration",
+      "18-europe-politique-etrangere"
+    ],
+    "sequence_agents": [
+      {
+        "agent": "auditeur-interdependances",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "perimetre": "thèmes modifiés uniquement"
+      },
+      {
+        "agent": "economiste-macro",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "note": "escalade xhigh uniquement si échec concret sur bouclage macro"
+      },
+      {
+        "agent": "simulate_macro_trajectories.py",
+        "model": "python_deterministe",
+        "effort": null
+      },
+      {
+        "agent": "assembleur-programmes",
+        "model": "gpt-6.3-astra",
+        "effort": "high",
+        "perimetre": "méta-programmes touchés + rééquilibrage éditorial _resume.md / scenarios-globaux.md"
+      }
+    ],
+    "synthese_audit_verdict": "REEQUILIBRAGE_EDITORIAL",
+    "synthese_score_ouverture": 5,
+    "synthese_score_equilibre": 2
+  },
+  "acquis_financiers_et_macro_a_preserver": [
+    "Simulations macroéconomiques 2027–2032 (`simulate_macro_trajectories.py`, `modele-macro.json`, courbes déficit/dette/charge OAT).",
+    "Intégralité de `synthese/coherence-budgetaire.md` conservée intacte en Couche 2 (stress-test financier).",
+    "Chiffrages budgétaires existants et hypothèses SEC 2010 des variantes non remplacées.",
+    "Matrice des 1 139 interdépendances et registre des 105 conditions suspensives (mise à jour différentielle uniquement sur les thèmes refondus).",
+    "Barèmes explicites de financement (CSG, TVA, pensions) requalifiés comme arbitrages de simulation en Couche 2.",
+    "Archives d'audit V1 (`synthese/jury/*.json`) et scripts de validation (`validate_manifests.py`, `check_synthese.py`)."
+  ],
+  "themes": [
+    {
+      "theme_id": "01-energie-climat",
+      "titre": "Énergie et climat",
+      "pole": "Economie, transition et souverainete",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 3,
+      "axe_a_nb_ecartees": 1,
+      "axe_a_visions_ecartees": [
+        "Transition électrique dominée par les renouvelables, avec non-renouvellement progressif du parc nucléaire, développement massif des réseaux, du stockage et de la flexibilité, et maîtrise organisée de la demande."
+      ],
+      "axe_b_score": 3,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "high",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes présentent de véritables différences de philosophie et de gouvernance. Toutefois, une seule assume explicitement une trajectoire de long terme pour le parc de production électrique. La contractualisation privée et la flexibilité restent compatibles avec plusieurs mix et ne constituent pas à elles seules une alternative stratégique à la construction nucléaire en série. Les quatre soldes centraux sont compris entre −0,082 et +0,031 Md€/an et trois variantes mobilisent une majoration de l'accise gaz. Cette convergence constitue un indice de calibrage financier commun, sans démontrer une censure délibérée. Les idées reçues recensées ne disqualifient pas directement la trajectoire renouvelable. La lacune justifie une refonte ciblée de contrats-flexibilite, en conservant ses mécanismes utiles et en lui donnant une orientation énergétique explicite.",
+      "elements_financiers_a_preserver": [
+        "L'intégralité des chiffrages existants par mécanisme et par variante, y compris les dépenses, recettes, soldes et hypothèses de calcul, avec conservation de la version de référence avant réarchitecture.",
+        "La distinction entre coût complet du nucléaire historique, revenus prévisionnels, redistribution tarifaire et devis conditionnel des EPR2, avec leurs années monétaires et calendriers respectifs.",
+        "Les garanties publiques, bonifications de financement et risques conditionnels associés aux investissements nucléaires, notamment avant la mise en service des nouveaux réacteurs.",
+        "L'articulation entre accise carbone nationale, ETS2, dividende climatique, fiscalité électrique et remboursements sectoriels, ainsi que les tests de sensibilité des assiettes.",
+        "Le calcul du dividende par habitant et par ménage et l'analyse des gagnants et perdants selon leur exposition aux combustibles fossiles.",
+        "Les contrats privés de long terme, la répartition du risque commercial et les soutiens concurrentiels au stockage et à la flexibilité.",
+        "Les subventions aux réseaux de chaleur, les investissements hydriques et la tarification saisonnière fondée sur la consommation nette d'eau.",
+        "Les prix de gros et de détail, les heures à prix négatif, la facture énergétique extérieure, le solde commercial électrique et les investissements climatiques.",
+        "Les charges de service public, les dépenses fiscales défavorables et les enseignements financiers des boucliers tarifaires, à conserver dans le volet budgétaire.",
+        "Les alertes de la critique sur la référence budgétaire, les excédents artificiels issus de l'accise gaz et le double comptage potentiel des ressources nucléaires."
+      ]
+    },
+    {
+      "theme_id": "02-industrie-souverainete",
+      "titre": "Industrie et souveraineté économique",
+      "pole": "Economie, transition et souverainete",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "REEQUILIBRAGE_LEGER",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 5,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 2,
+      "boucle_proposee": "REEQUILIBRAGE_LEGER",
+      "impact_etape_2": false,
+      "routing_verifie": [
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes portent des conceptions réellement distinctes de la réindustrialisation. Elles divergent sur le décideur légitime, l'allocation du capital, l'échelle territoriale et la finalité de la production. La compétitivité horizontale privilégie les décisions privées, les pôles territoriaux mutualisent les facteurs productifs, la souveraineté européenne organise des filières continentales et la planification nationale assume la propriété publique de capacités essentielles indépendamment de leur rentabilité privée. Cette dernière constitue un indice particulièrement fort d'ouverture doctrinale. Les quatre variantes acceptent un déficit central substantiel. La proximité de certains soldes et la place des mesures compensatoires dans les mécanismes de V1 et V4 invitent à surveiller une éventuelle normalisation budgétaire, sans suffire à l'établir. La bifurcation écologique de l'appareil productif, la sobriété matérielle et la participation des salariés aux décisions industrielles restent peu visibles dans les extraits. Aucun élément du paquet ne permet toutefois d'attribuer ces limites à une éviction financière ni de justifier le remplacement d'une variante existante. Les idées reçues corrigent principalement des affirmations empiriques et ne disqualifient pas de vision structurante identifiable.",
+      "elements_financiers_a_preserver": [
+        "Les quatre chiffrages centraux de dépenses, recettes et soldes, avec leurs hypothèses, fourchettes et trajectoires lorsqu'elles sont disponibles.",
+        "La distinction entre fonctionnement, investissements productifs, transferts, prises de participation et garanties conditionnelles.",
+        "Le rendement de la C3S, son incidence sectorielle et la compensation de la CNAV, indispensables pour apprécier le ciblage industriel réel de V1.",
+        "Le calendrier de la CVAE et les comparaisons internationales des impôts de production et des coûts salariaux unitaires.",
+        "Les simulations de réforme du CIR, du crédit robotisation et des exonérations salariales, avec les hypothèses de recours et les effets distributifs.",
+        "Les coûts complets du nucléaire historique et les paramètres du Versement nucléaire universel, nécessaires pour apprécier les conditions économiques des contrats industriels.",
+        "Les engagements de France 2030, la composition de ses instruments et les volumes de commande publique, avec leurs précautions de périmètre et de temporalité.",
+        "Les soldes commerciaux FAB/FAB et CAF/FAB, en conservant la distinction entre commerce global et performance manufacturière.",
+        "L'audit des dépenses déplacées vers les collectivités, les infrastructures et le logement dans la variante territoriale.",
+        "La modélisation des encours, tirages, défauts et pertes corrélées des garanties européennes, ainsi que les réserves formulées par le jury.",
+        "La distinction entre acquisition d'actifs, dette brute, recapitalisations et pertes récurrentes dans la planification nationale.",
+        "Les critiques sur les effets d'aubaine, les comportements stratégiques, les doubles comptes et les risques de surestimation des recettes compensatoires."
+      ]
+    },
+    {
+      "theme_id": "03-defense-armee",
+      "titre": "Défense et armées",
+      "pole": "Regalien et affaires etrangeres",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 2,
+      "axe_a_nb_ecartees": 3,
+      "axe_a_visions_ecartees": [
+        "Réarmement conventionnel de haute intensité et autonomie stratégique nationale",
+        "Intégration militaire européenne et spécialisation opérationnelle assumée",
+        "Défense nationale de masse reposant sur une mobilisation élargie, incluant l'option d'un service militaire obligatoire"
+      ],
+      "axe_b_score": 2,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "high",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "high",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes présentent des instruments concrets et des bénéficiaires distincts, mais elles ressemblent largement à quatre programmes complémentaires pouvant être adoptés simultanément. Elles arbitrent insuffisamment entre modèles d'armée, niveaux d'ambition opérationnelle et degrés de dépendance envers les alliés. Le solde central nul des quatre options, l'équilibre fiscal explicitement construit par hypothèse et l'extension conditionnée à des économies certifiées en variante 4 constituent des indices convergents de prudence financière excessive. Ils ne démontrent pas à eux seuls une censure intentionnelle. La refonte partielle se justifie surtout par l'absence de choix structurants sur la haute intensité et le format des forces. Le paquet ne permet pas davantage de conclure que toute doctrine alternative de dissuasion aurait été écartée pour son coût. La réfutation de l'autofinancement d'une armée de masse par suppression de la dissuasion reste légitime.",
+      "elements_financiers_a_preserver": [
+        "La trajectoire actualisée de la LPM, son phasage et la distinction entre crédits hors pensions et pensions comprises.",
+        "Les conventions de mesure de l'effort OTAN, les différences de périmètre et la distinction entre engagement politique et programmation nationale.",
+        "Les crédits de dissuasion, de réserve, de munitions, d'espace et de cyberdéfense, avec leurs années et statuts respectifs.",
+        "La distinction entre reports de charges, engagements restant à payer et intérêts moratoires, ainsi que les précautions contre les doubles comptes.",
+        "Le traitement du prêt SAFE et du préfinancement européen, en distinguant financement et recettes définitives.",
+        "Les quatre chiffrages centraux existants et leurs mécanismes fiscaux, conservés comme références pour les modules réutilisés et les scénarios de financement équilibré.",
+        "Les hypothèses d'assiette fiscale, la distinction entre impôt net déclaré et base positive simulée et l'identification des contribuables supportant l'effort.",
+        "L'analyse du coût complet des équipements, de la maintenance future, des actifs livrés et des engagements pluriannuels.",
+        "La vérification des prix de marché, des coûts de remplacement des réservistes et de la capacité réelle des employeurs à absorber les absences.",
+        "Les conventions de chiffrage en euros constants 2026, les fourchettes d'incertitude et la séparation entre fonctionnement, investissements et transferts.",
+        "Les garde-fous contre les hypothèses d'autofinancement automatique du réarmement et contre la conversion intégrale des crédits nucléaires en capacités conventionnelles.",
+        "Le cadrage macroéconomique du déficit, de la dette et de la soutenabilité des engagements, à maintenir dans une section financière identifiable."
+      ]
+    },
+    {
+      "theme_id": "04-transports-mobilites",
+      "titre": "Transports et mobilités",
+      "pole": "Economie, transition et souverainete",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "REEQUILIBRAGE_LEGER",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 3,
+      "boucle_proposee": "REEQUILIBRAGE_LEGER",
+      "impact_etape_2": false,
+      "routing_verifie": [
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes portent des choix de société distincts : priorité au réseau ferroviaire existant, régulation de la circulation par les prix, garantie territoriale d'accès et maintien de l'autonomie automobile par l'électrification. La variante acces-garanti assume explicitement un coût élevé par usager en faible densité. Trois variantes acceptent un solde public négatif. Le spectre reste incomplet sur la réduction des distances parcourues, la redistribution de l'espace routier et l'expansion ferroviaire volontariste. L'aérien, le maritime et la concurrence ferroviaire occupent également peu de place dans les mécanismes présentés. Le paquet ne permet toutefois pas d'attribuer ces lacunes à une sélection financière. Les idées reçues sur la gratuité et les LGV contestent des promesses de résultats automatiques, sans démontrer que ces politiques ont été exclues pour leur coût. Aucune variante n'est suffisamment redondante pour justifier son remplacement.",
+      "elements_financiers_a_preserver": [
+        "Distinction entre dépense nationale de transport et dépenses des administrations publiques.",
+        "Dépenses, recettes et soldes annuels de chaque variante, avec leurs conventions, fourchettes et hypothèses de calcul.",
+        "Concours publics ferroviaires, couverture tarifaire différenciée selon les territoires et assiette réelle du versement mobilité.",
+        "Rapprochement entre compensations régionales, péages ferroviaires et flux internes au secteur public afin de prévenir les doubles comptes.",
+        "Hypothèses de rendement de la tarification routière, exemptions, détours, compensations et coûts de collecte.",
+        "Coûts de desserte en faible densité, dimensionnement du transport à la demande et besoins en conducteurs.",
+        "Effets de l'électrification sur les recettes du malus, microsimulation et signalement des divergences documentaires.",
+        "Distinction entre recettes de péage, rentabilité des concessions et ressources effectivement récupérables par la puissance publique.",
+        "Vulnérabilité des ménages aux dépenses de carburant et répartition de la charge financière entre usagers, contribuables et entreprises.",
+        "Critique des scénarios forfaitaires de sensibilité à ±20 % et nécessité de tester les déterminants propres à chaque mécanisme."
+      ]
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "titre": "Logement et urbanisme",
+      "pole": "Territoires et cadre de vie",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "REEQUILIBRAGE_LEGER",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 5,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 3,
+      "boucle_proposee": "REEQUILIBRAGE_LEGER",
+      "impact_etape_2": false,
+      "routing_verifie": [
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes portent des choix de société réellement antagonistes sur la propriété du sol, le pouvoir municipal, les droits à construire et la répartition du parc existant. La démarchandisation foncière de B reste substantielle malgré un déficit central de 3,489 Md€ par an. A assume la libéralisation des droits à bâtir, C préserve le veto communal et D privilégie la sobriété foncière contraignante. L’encadrement renforcé des loyers et la généralisation du Logement d’abord pourraient être davantage explicités, mais le paquet ne permet d’établir ni leur éviction pour motif financier ni une redondance justifiant de remplacer une variante.",
+      "elements_financiers_a_preserver": [
+        "Les dépenses, recettes et soldes des quatre variantes, avec leurs conventions en euros constants 2026 et leurs hypothèses de montée en charge.",
+        "La distinction entre dépenses courantes, investissements fonciers durables et transferts aux ménages.",
+        "Les données de dépense nationale, d’aides au logement et d’effort des ménages selon leur statut d’occupation.",
+        "Les conditions de crédit et leur rôle dans la solvabilité des accédants et la construction neuve.",
+        "Les assiettes fiscales relatives aux mutations, au patrimoine, aux travaux et aux résidences secondaires, nécessaires pour apprécier les effets redistributifs et les recettes mobilisables.",
+        "L’incidence de la suppression de la RLS sur les bailleurs, les finances publiques et les ménages concernés.",
+        "Les coûts comparés de l’hébergement hôtelier, de l’intermédiation locative et du logement durable, associés à leurs résultats résidentiels.",
+        "Les risques de liquidité de la taxation foncière, de captation des aides par les loyers et de désincitation liée aux surloyers.",
+        "Les coûts d’équipement des quartiers densifiés et les contraintes de financement des communes bâtisseuses."
+      ]
+    },
+    {
+      "theme_id": "06-travail-retraites",
+      "titre": "Travail et retraites",
+      "pole": "Social et capital humain",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 2,
+      "axe_a_nb_ecartees": 3,
+      "axe_a_visions_ecartees": [
+        "Reconquête du temps libéré par une réduction collective du temps de travail, avec négociation du maintien salarial, réorganisation des horaires et partage des gains de productivité.",
+        "Répartition renforcée permettant un départ plus précoce ou une réduction de la durée de cotisation, financée par une hausse assumée des ressources collectives et une redistribution entre catégories de revenus.",
+        "Allongement assumé de la vie active avec pilotage de l'âge ou de la durée de cotisation selon les évolutions démographiques, assorti de protections différenciées contre l'usure professionnelle."
+      ],
+      "axe_b_score": 4,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "high",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "high",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes présentent des mécanismes distincts, mais partagent une logique dominante de mutualisation ciblée des risques professionnels ou patrimoniaux. Elles pourraient largement coexister sans trancher les principaux conflits du thème. Aucune ne propose de règle générale sur le temps de travail, l'âge de départ ou le partage de l'effort de financement de la répartition. Les quatre soldes centraux sont compris entre −0,010 et +0,103 Md€ par an. Cette convergence, le verdict de réécriture budgétaire et les réserves du jury exclusivement centrées sur le chiffrage constituent des indices de prudence financière excessive, sans établir qu'une suppression délibérée a eu lieu. La refonte partielle est justifiée par les lacunes substantielles du spectre politique.",
+      "elements_financiers_a_preserver": [
+        "Les chiffrages existants des quatre variantes, leurs hypothèses, leurs fourchettes et leurs soldes, conservés comme références pour les mécanismes réemployés.",
+        "La distinction entre fonctionnement, investissements, transferts, recettes publiques et efforts contributifs privés.",
+        "Les contrôles des assiettes contributives, des effets de seuil et des interactions avec les exonérations patronales.",
+        "L'appariement des périodes de formation avec les droits effectivement servis par France Travail et la prévention des doubles comptes.",
+        "La distinction entre dépenses existantes, économies effectivement mobilisables et redéploiements certifiés.",
+        "Les contrôles de comptabilité nationale SEC 2010, de trésorerie, de dette, de phasage et de cumul.",
+        "Les calculs par cohortes, les effectifs uniques et les engagements résiduels en cas de non-généralisation des expérimentations.",
+        "La réserve privée des groupements d'employeurs et l'identification du risque financier porté par les entreprises membres.",
+        "La distinction entre cotisation supplémentaire et détournement de cotisations de la répartition vers la capitalisation, avec le besoin de financement transitoire associé.",
+        "Les frais de gestion, le risque de marché, les coûts du contrôle public et les effets distributifs de la retraite supplémentaire.",
+        "Les dépenses et soldes du système de retraite, observés et projetés, avec leurs hypothèses démographiques, économiques et conventions monétaires.",
+        "L'analyse des gagnants et perdants, notamment l'incidence des contributions sur les salaires, les employeurs, les pensions élevées et les différentes générations."
+      ]
+    },
+    {
+      "theme_id": "07-education-recherche",
+      "titre": "Éducation et recherche",
+      "pole": "Social et capital humain",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "OK",
+      "ajuste_par_contre_audit": true,
+      "motif_ajustement": "Contre-audit Neon High (faux_positif_codex) : Reclasser en OK (aucune boucle d'agents à déclencher). L'ordre des 3 premiers chiffres clés et la fusion des deux lignes de bourses relèvent d'un polissage éditorial marginal qui n",
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 4,
+      "boucle_proposee": "AUCUNE",
+      "impact_etape_2": false,
+      "routing_verifie": [],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes portent des arbitrages substantiels entre garantie des fondamentaux, concentration de l’excellence scientifique, égalité territoriale et liberté de choix régulée. Aucune n’est redondante. La transformation générale du métier enseignant, associant rémunération, statut, formation et organisation du travail, reste peu explorée. La critique de la hausse salariale comme condition suffisante de réussite scolaire ne disqualifie toutefois pas cette vision. La proximité des enveloppes centrales et l’absence de recettes nouvelles dans les quatre variantes invitent à examiner une éventuelle prudence budgétaire, mais le paquet ne documente aucun plafond imposé, abandon ou retrait de mécanisme pour raison financière. Une refonte serait insuffisamment étayée.",
+      "elements_financiers_a_preserver": [
+        "La dépense intérieure d’éducation et son poids dans le PIB, avec le caractère provisoire de la donnée.",
+        "Les comparaisons internationales en parité de pouvoir d’achat, en distinguant la moyenne générale et le primaire pour rendre visibles les arbitrages entre niveaux.",
+        "Le salaire relatif des enseignants du primaire, utile pour apprécier l’attractivité du métier.",
+        "Les dépenses du supérieur et de la recherche publique, avec leurs périmètres respectifs.",
+        "Les chiffrages des quatre variantes, leurs hypothèses de volume, leurs coûts unitaires, leurs recettes et leurs soldes.",
+        "La distinction entre fonctionnement, investissement et transferts, ainsi qu’entre déficit SEC, besoin de financement et trésorerie.",
+        "Le travail de réconciliation entre crédits annualisés par rentrée scolaire et dépenses en exercice civil demandé par le jury.",
+        "Les tests de sensibilité reliant le coût des dispositifs à leur exécution réelle, notamment les capacités de recrutement du tutorat et le recours au soutien dans la variante de choix régulé."
+      ]
+    },
+    {
+      "theme_id": "08-sante-autonomie",
+      "titre": "Santé et autonomie",
+      "pole": "Social et capital humain",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 3,
+      "axe_a_nb_ecartees": 1,
+      "axe_a_visions_ecartees": [
+        "Grande Sécurité sociale avec assurance publique unifiée sur un large périmètre de soins courants, hospitaliers et pharmaceutiques, et recentrage des complémentaires sur les garanties supplémentaires."
+      ],
+      "axe_b_score": 2,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "medium",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes expriment de véritables divergences sur la répartition du pouvoir de décision entre État, assurance publique, territoires et personnes dépendantes. Aucune n'est franchement redondante. Le principal rétrécissement concerne la portée institutionnelle du payeur unique. Il justifie de rouvrir cette variante en conservant son panier actuel comme scénario de transition ou de comparaison. La proximité des enveloppes et des soldes constitue un indice de prudence excessive, sans démontrer à elle seule une censure. Les extraits disponibles ne permettent pas davantage d'attribuer à un motif financier l'absence d'une variante autonome de prévention ou de régulation de l'installation médicale.",
+      "elements_financiers_a_preserver": [
+        "Les périmètres distincts de la DCSi et de la CSBM et la ventilation des dépenses entre administrations publiques, complémentaires et ménages.",
+        "Les déficits de la branche maladie et des hôpitaux publics, avec leurs réserves méthodologiques.",
+        "Les assiettes de cotisation, leurs rendements, leur déductibilité et l'analyse de l'incidence économique sur les employeurs et les salariés.",
+        "Les charges de gestion des complémentaires et la distinction entre fonctions transférées, coûts persistants et économies réellement réalisables.",
+        "La compensation des pertes de TSA et son articulation avec le calendrier effectif des renouvellements de contrats.",
+        "Les chiffrages existants des quatre variantes, leurs dépenses, recettes et soldes centraux, y compris le panier public restreint comme référence comparative.",
+        "La distinction entre fonctionnement, investissements, transferts et besoin de financement, ainsi que les conventions de comptabilité nationale.",
+        "Les coûts unitaires et volumes d'activité relatifs à la psychothérapie, à l'aide à domicile, au répit et à l'adaptation des logements.",
+        "La distinction entre bénéfices sociaux de la prévention et économies effectivement récupérables dans l'ONDAM.",
+        "Les coûts transitoires de reconversion hospitalière, de liquidation publique et de systèmes d'information."
+      ]
+    },
+    {
+      "theme_id": "09-justice-prisons",
+      "titre": "Justice et prisons",
+      "pole": "Regalien et affaires etrangeres",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "OK",
+      "ajuste_par_contre_audit": true,
+      "motif_ajustement": "Règle seuil OK (contre-audit Neon High) : A>=4, B>=4, 0 variante écartée et 0 impact Étape 2 → reclassé OK sans boucle d'agents.",
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 4,
+      "boucle_proposee": "AUCUNE",
+      "impact_etape_2": false,
+      "routing_verifie": [],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes défendent des priorités réellement distinctes : effectivité des peines et extension carcérale, substitution aux courtes incarcérations, accès territorial au juge et continuité éducative. La construction de places supplémentaires est assumée avec ses coûts d'exploitation, ce qui contredit l'hypothèse d'une autocensure budgétaire systématique. Deux choix structurants restent néanmoins en retrait : la régulation contraignante de la population carcérale et l'indépendance du parquet. Le premier dépasse la seule disponibilité des alternatives aux courtes peines. Le second est explicitement traité comme un arbitrage constitutionnel distinct dans la critique. Le plafonnement des cohortes de la variante D mérite également une explication sur les conditions de généralisation. Le paquet ne permet d'attribuer aucune de ces limites à un motif financier suffisamment établi pour justifier une refonte.",
+      "elements_financiers_a_preserver": [
+        "Les quatre chiffrages centraux annuels et leurs soldes respectifs, soit 0,411 Md€ pour A, 0,108 Md€ pour B, 0,054 Md€ pour C et 0,084 Md€ pour D en dépenses supplémentaires.",
+        "Les crédits de référence de la mission Justice et des juridictions administratives, avec leurs périmètres et conventions comptables respectifs.",
+        "La distinction entre investissements immobiliers, dépenses récurrentes d'exploitation, coûts complets des emplois et transferts aux bénéficiaires.",
+        "La prise en compte des recrutements déjà engagés et de l'écart entre plafonds d'emplois et emplois effectivement consommés, afin d'éviter les doubles comptes.",
+        "La distinction entre effectifs moyens annuels et postes nécessaires dès l'ouverture des nouvelles capacités pénitentiaires.",
+        "Le rapprochement territorial entre enquêtes de faisabilité, sanctions déjà aménagées et besoins supplémentaires de prise en charge en milieu ouvert.",
+        "La dépense effective d'aide juridictionnelle rapprochée du nombre de bénéficiaires.",
+        "Les contrôles de cohérence entre crédits budgétaires, comptabilité nationale SEC 2010 et besoin de financement.",
+        "La prudence sur les effets macroéconomiques des variantes B, C et D et sur les économies carcérales effectivement imputables aux alternatives à l'incarcération."
+      ]
+    },
+    {
+      "theme_id": "10-securite-maintien-ordre",
+      "titre": "Sécurité et maintien de l'ordre",
+      "pole": "Regalien et affaires etrangeres",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "OK",
+      "ajuste_par_contre_audit": true,
+      "motif_ajustement": "Règle seuil OK (contre-audit Neon High) : A>=4, B>=4, 0 variante écartée et 0 impact Étape 2 → reclassé OK sans boucle d'agents.",
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 4,
+      "boucle_proposee": "AUCUNE",
+      "impact_etape_2": false,
+      "routing_verifie": [],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes portent des priorités politiques distinctes et défendables, entre garantie nationale de présence, autonomie préventive locale, démantèlement économique des réseaux criminels et contrôle indépendant des forces. Chacune dispose de cinq mécanismes opérationnels. Les montants relativement modestes et l'absence systématique de recettes supplémentaires invitent à examiner le calibrage des ambitions, mais ne démontrent aucune censure financière. Le principal angle mort concerne la doctrine de maintien de l'ordre, les conditions d'emploi de la force et la place des technologies de surveillance. Le traitement critique des caméras ne disqualifie pas en soi une doctrine technologique. Le paquet ne permet toutefois pas d'attribuer ces lacunes à une contrainte budgétaire ni de justifier le remplacement d'une variante existante.",
+      "elements_financiers_a_preserver": [
+        "Les dépenses exécutées des forces nationales et municipales, leurs parts de personnel et les différences de périmètre avec la mission Sécurités.",
+        "La distinction entre crédits exécutés, crédits proposés et créations d'emplois annoncées.",
+        "Les chiffrages des quatre variantes, leurs hypothèses de montée en charge et la distinction entre dépenses, recettes et solde public.",
+        "La conversion des effectifs budgétaires en heures de présence effective et l'audit physique des vacations protégées.",
+        "La décomposition des coûts chargés et des assiettes sociales nécessaire au calcul du déficit public consolidé.",
+        "Le mécanisme de péréquation territoriale, le reste à charge des collectivités et sa sensibilité au potentiel financier communal.",
+        "La distinction entre saisies, confiscations définitives, restitutions et versements budgétaires, indispensable pour éviter de présenter les investigations patrimoniales comme une source automatique de financement.",
+        "La réconciliation entre dépenses en année pleine, trajectoire de déploiement et coûts cumulés."
+      ]
+    },
+    {
+      "theme_id": "11-drogues-addictions",
+      "titre": "Drogues et addictions",
+      "pole": "Social et capital humain",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "REEQUILIBRAGE_LEGER",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 3,
+      "boucle_proposee": "REEQUILIBRAGE_LEGER",
+      "impact_etape_2": false,
+      "routing_verifie": [
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes portent des choix de société distincts concernant la sanction des usages, la légitimité de l'offre, le contrôle de la production et la responsabilité respective de l'État et des citoyens. V1 et V3 assument des soldes déficitaires, ce qui contredit l'hypothèse d'un filtre systématique de rentabilité budgétaire. Le passage de l'ancienne V4 fondée sur des concessions commerciales locales à une voie associative constitue un rétrécissement identifiable du spectre marchand. Le paquet ne permet toutefois pas d'en attribuer la cause à une prudence financière excessive. La nouvelle V4 conserve une philosophie autonome et des mécanismes substantiels. De même, le séquençage de V3 paraît relever de contraintes juridiques et institutionnelles. Aucun élément suffisamment probant ne justifie une refonte des variantes.",
+      "elements_financiers_a_preserver": [
+        "La distinction entre coût social monétarisé, pertes de bien-être et incidence nette sur les finances publiques, avec les conventions du modèle de 2019 et le traitement des pensions non versées.",
+        "Les chiffrages des quatre variantes, leurs dépenses, recettes, soldes et hypothèses de montée en charge, y compris les déficits assumés de V1 et V3.",
+        "Les barèmes d'accises sur l'alcool et le tabac, les contributions relatives aux jeux et leurs conséquences distributives pour les ménages et les filières économiques.",
+        "Les estimations physiques et monétaires des marchés clandestins, les prix et les concentrations en THC, nécessaires à l'analyse des incitations et de la substitution entre circuits.",
+        "La distinction entre achats transfrontaliers et contrebande, indispensable à l'évaluation des politiques fiscales du tabac.",
+        "Les coûts de lutte contre les trafics, les mécanismes de confiscation et les données de recouvrement, avec leurs limites de périmètre et d'attribution.",
+        "Le dimensionnement en effectifs et en heures des commissions sanitaires de V2, ainsi que l'articulation avec les capacités de soins en aval demandée par le jury.",
+        "La séparation temporelle, pour V3, entre les dépenses de préparation certaines et les recettes conditionnelles à l'autorisation effective du monopole.",
+        "L'identification des gagnants et perdants économiques, notamment les ménages dépendants modestes, les exploitations viticoles, les buralistes et les acteurs des jeux."
+      ]
+    },
+    {
+      "theme_id": "12-fiscalite-finances-publiques",
+      "titre": "Fiscalité et finances publiques",
+      "pole": "Economie, transition et souverainete",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_COMPLETE",
+      "ajuste_par_contre_audit": true,
+      "motif_ajustement": "Contre-audit Neon High (faux_negatif_codex) : Reclasser en REFONTE_COMPLETE (avec consigne stricte de préserver intact le socle macro-budgétaire existant de l'état des lieux). Compléter `etat-des-lieux` avec la ventilation des",
+      "axe_a_score": 2,
+      "axe_a_nb_ecartees": 2,
+      "axe_a_visions_ecartees": [
+        "État investisseur assumant un déficit temporaire pour accroître les capacités productives et préserver les actifs publics.",
+        "Bascule fiscale structurelle des prélèvements sur les facteurs de production vers la consommation, avec redistribution compensatrice."
+      ],
+      "axe_b_score": 2,
+      "boucle_proposee": "ETAPE_1_COMPLETE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "etat-des-lieux",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "high",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "high",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes reposent sur des instruments distincts et comportent de véritables arbitrages. Cependant, leurs soldes centraux sont tous compris entre 0 et +0,04 Md€/an. Cette convergence ne suffit pas à démontrer une censure, mais elle devient significative lorsqu'elle accompagne une obligation explicite de redéploiement préalable et une bascule fiscale réduite à un secteur particulier. La consolidation elle-même présente un rendement central très modeste au regard de sa priorité affichée. Le spectre oppose surtout des mécanismes administratifs et fiscaux à faible incidence nette, sans véritable confrontation des trajectoires macro-budgétaires. Le paquet ne permet pas d'établir l'intention des rédacteurs. Une reconstruction ciblée des variantes de rénovation et de TVA paraît suffisante.",
+      "elements_financiers_a_preserver": [
+        "Intégralité des séries de dépenses, recettes, prélèvements, déficit et dette, avec leurs millésimes et conventions de mesure.",
+        "Charge d'intérêts, maturité de la dette, taux des émissions et hypothèses de croissance nécessaires aux tests de soutenabilité.",
+        "Distinction entre comptabilité nationale SEC 2010, trésorerie et dette, ainsi que contrôle annuel de la trajectoire européenne.",
+        "Inventaire des niches fiscales et sociales, précautions sur leurs assiettes et interdiction des doubles comptes.",
+        "Chiffrages existants des quatre variantes, conservés comme scénarios de référence pour mesurer les effets de leur éventuel élargissement.",
+        "Plafond triennal, contrôle parlementaire des écarts, registre des marchés et des actifs, revue des conventions et prévention des dépenses fiscales de substitution.",
+        "Calculs de TVA, compensation des ménages, dégrèvement de CFE et simulation du décalage temporel de perception et de compensation.",
+        "Certification des crédits libérés, sélection des investissements en coût complet, financement de l'entretien et suivi de l'exécution des travaux.",
+        "Registre individuel prospectif des transmissions, contribution marginale, plafonnement, paiement différé, valorisation et contrôle du recouvrement.",
+        "Réserves méthodologiques sur le rendement immédiatement mobilisable de la lutte contre la fraude, les réactions comportementales à la fiscalité du capital et l'autofinancement supposé des investissements.",
+        "Demandes du jury relatives à l'inventaire commun des conventions, au décalage de CFE et à la simulation conjointe des droits ordinaires et de la contribution successorale."
+      ]
+    },
+    {
+      "theme_id": "13-agriculture-alimentation",
+      "titre": "Agriculture et alimentation",
+      "pole": "Territoires et cadre de vie",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 3,
+      "axe_a_nb_ecartees": 1,
+      "axe_a_visions_ecartees": [
+        "Reconstruire une agriculture de producteurs autonomes par la régulation des marchés, le partage de la valeur, la redistribution des aides de la PAC et la maîtrise du foncier."
+      ],
+      "axe_b_score": 4,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "medium",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes présentent de véritables divergences entre fiscalité environnementale, politique industrielle, gouvernance écologique par bassin et service public alimentaire. Le plafond physique opposable de la troisième variante et la fourniture collective de repas de la quatrième témoignent d'une ouverture réelle. En revanche, aucune variante ne fait du revenu agricole, du renouvellement des exploitations, du foncier et de la répartition des aides le fondement de son projet de société, malgré leur place explicite dans le périmètre et le diagnostic. La deuxième variante constitue le meilleur point de départ pour réintégrer cette vision sans dépasser quatre options. La proximité des besoins de financement centraux et la prudence sur les assiettes constituent des indices faibles de rétrécissement financier. Le motif de la refonte est la lacune structurelle constatée dans le paquet, dont l'origine financière demeure incertaine.",
+      "elements_financiers_a_preserver": [
+        "Les quatre chiffrages centraux actuels et leurs décompositions en dépenses, recettes et soldes, y compris comme référence de comparaison pour la deuxième variante remaniée.",
+        "Les besoins de financement résiduels de 465 à 760 M€ par an selon la variante et l'obligation de rendre explicites les arbitrages de financement.",
+        "Les contrôles des assiettes fiscales, des rendements incertains, des comportements d'évitement et des risques de surestimation des recettes environnementales.",
+        "Les contrôles SEC 2010, de trésorerie et de doubles comptes, notamment dans l'articulation des financements nationaux et européens.",
+        "La distinction entre investissements productifs, fonctionnement des services, transferts alimentaires et dépenses fiscales.",
+        "Les données relatives aux concours publics agricoles, à la valeur ajoutée, au foncier, à la pauvreté des exploitants et aux dépenses alimentaires des ménages.",
+        "L'analyse du risque de sous-utilisation des investissements industriels, de leur additionnalité et des coûts réels de déploiement de la restauration territoriale.",
+        "L'identification des contribuables, producteurs, intermédiaires et consommateurs qui supportent effectivement les coûts de chaque option."
+      ]
+    },
+    {
+      "theme_id": "14-numerique-ia",
+      "titre": "Numérique et intelligence artificielle",
+      "pole": "Economie, transition et souverainete",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 3,
+      "axe_a_nb_ecartees": 2,
+      "axe_a_visions_ecartees": [
+        "Régulation démocratique de l'espace numérique et limitation du pouvoir des grandes plateformes",
+        "Souveraineté industrielle numérique offensive et développement d'une offre technologique européenne autonome"
+      ],
+      "axe_b_score": 4,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "medium",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "high",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes portent des différences institutionnelles réelles. B et C proposent notamment deux finalités distinctes, la diffusion productive de l'IA et l'accès effectif aux droits. A et D consacrent néanmoins deux places sur quatre à la continuité numérique publique, avec des échelles de gouvernance différentes. Cette proximité réduit l'espace disponible pour les choix de société relatifs au pouvoir des plateformes. La refonte proposée consiste à conserver les mécanismes territoriaux de D comme composante de la politique de résilience, à élargir A vers une souveraineté industrielle assumée et à consacrer la place libérée à la régulation démocratique. Les extraits de critique témoignent d'une forte vigilance comptable, mais ne démontrent ni suppression explicite d'une vision pour raison financière ni plafond budgétaire imposé. Le motif principal de la refonte est la lacune politique observable.",
+      "elements_financiers_a_preserver": [
+        "Les quatre chiffrages centraux existants, conservés comme scénarios de référence avec leurs hypothèses, y compris celui de la continuité territoriale si D cesse d'être une variante autonome.",
+        "La distinction entre dépenses, recettes et solde net, notamment pour C avec 0,336 Md€ de dépenses, 0,156 Md€ de recettes et un solde de −0,180 Md€ par an.",
+        "Les contrôles des assiettes fiscales, de l'égalité devant les charges publiques, des aides d'État, de la commande publique et du traitement comptable SEC 2010.",
+        "La distinction entre investissement initial, renouvellement des équipements, fonctionnement récurrent, transferts et financement des capacités de secours.",
+        "Le chiffrage des infrastructures de calcul à partir des charges critiques, des délais de reprise et des exigences de disponibilité.",
+        "L'identification des coûts fixes d'intégration de l'IA, du reste à charge des PME et des risques d'effet d'aubaine.",
+        "La reconnaissance du coût durable de l'accueil humain, du traitement des dossiers atypiques et de la correction des erreurs administratives.",
+        "Les mécanismes de péréquation territoriale et de participation des adhérents, ainsi que l'identification des acteurs qui supportent les coûts de mutualisation.",
+        "La prudence sur les effets nets de l'IA et de la transformation administrative sur le PIB et l'emploi, sans conversion automatique des gains locaux de productivité en économies budgétaires.",
+        "Les conventions de chiffrage en euros constants 2026, les fourchettes d'incertitude et la traçabilité des hypothèses nécessaires à la consolidation macro-budgétaire."
+      ]
+    },
+    {
+      "theme_id": "15-culture-tourisme-amenagement",
+      "titre": "Culture, tourisme et aménagement",
+      "pole": "Territoires et cadre de vie",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "REEQUILIBRAGE_LEGER",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 0,
+      "axe_a_visions_ecartees": [],
+      "axe_b_score": 3,
+      "boucle_proposee": "REEQUILIBRAGE_LEGER",
+      "impact_etape_2": false,
+      "routing_verifie": [
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes défendent des priorités distinctes : égalité territoriale d'accès, mutualisation du risque créatif, primauté des résidents et développement économique des destinations. Les deux dernières assument notamment des arbitrages différents sur la fonction du tourisme. La quasi-neutralité budgétaire systématique et la présence d'une recette nouvelle en tête de chaque liste de mécanismes suggèrent une forte discipline d'autofinancement. La préférence pour les équipements existants et la faible ampleur du soutien supplémentaire à la création méritent également interrogation. Le paquet ne permet toutefois pas d'établir qu'une vision majeure ou un instrument structurant a été abandonné pour cette raison. La place limitée de l'audiovisuel public, de l'intermittence et de la décentralisation culturelle constitue une réserve sur la couverture du périmètre, sans preuve suffisante de censure financière.",
+      "elements_financiers_a_preserver": [
+        "Les chiffrages de dépenses, recettes et soldes des quatre variantes, leurs hypothèses de rendement et leurs analyses de sensibilité.",
+        "La distinction entre fonctionnement, investissement et transferts, ainsi que le traitement des engagements pluriannuels, de la dette et de la trésorerie.",
+        "Les assiettes fiscales et contributives, notamment le calibrage du supplément progressif d'impôt sur le revenu et des contributions sur la diffusion culturelle.",
+        "La confrontation des recettes basses aux engagements centraux de la garantie nationale d'accès, demandée par le jury.",
+        "La décomposition territoriale et saisonnière des assiettes touristiques, avec distinction des régimes applicables et des risques de report.",
+        "Les différents périmètres comptables de l'intermittence et la précaution essentielle qui interdit d'assimiler leur différentiel à une économie automatiquement réalisable.",
+        "Les données économiques sur la création, les dépenses culturelles locales, l'audiovisuel public, la consommation des ménages et la balance des voyages.",
+        "L'analyse de l'incidence réelle des prélèvements sur les contribuables, spectateurs, abonnés, visiteurs, hébergeurs et exploitants.",
+        "Les contrôles relatifs aux aides d'État, au SEC 2010 et à la séparation comptable des missions.",
+        "La distinction entre prolongement de l'emploi saisonnier et création nette d'emplois, dont l'effet demeure incertain."
+      ]
+    },
+    {
+      "theme_id": "16-institutions-decentralisation",
+      "titre": "Institutions et décentralisation",
+      "pole": "Regalien et affaires etrangeres",
+      "verdict_codex": "REEQUILIBRAGE_LEGER",
+      "verdict_gouvernance": "REEQUILIBRAGE_LEGER",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 4,
+      "axe_a_nb_ecartees": 1,
+      "axe_a_visions_ecartees": [
+        "Démocratie directe nationale avec référendum d’initiative citoyenne et capacité populaire de proposer ou d’abroger une norme."
+      ],
+      "axe_b_score": 2,
+      "boucle_proposee": "REEQUILIBRAGE_LEGER",
+      "impact_etape_2": false,
+      "routing_verifie": [
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "redacteur-schema": "medium",
+        "redacteur-schema-json": "low"
+      },
+      "constat_axe_a": "Les quatre variantes défendent des conceptions institutionnelles distinctes de la responsabilité publique, fondées respectivement sur la garantie nationale, la majorité parlementaire négociée, la mutualisation territoriale des capacités et le consentement démocratique local. Les deux variantes territoriales restent différenciées par la nature du pouvoir transféré. Toutes assument une dépense nette, ce qui contredit l’hypothèse d’une exigence systématique de neutralité budgétaire. La démocratie directe nationale demeure insuffisamment explorée, mais aucun élément fourni ne démontre son éviction pour raisons comptables. Une refonte des variantes serait disproportionnée au regard des preuves disponibles.",
+      "elements_financiers_a_preserver": [
+        "Intégralité des chiffrages des quatre variantes, avec leurs dépenses, recettes, soldes et conventions de calcul.",
+        "Distinction entre comptabilité nationale des administrations publiques locales et périmètre budgétaire DGCL, indispensable pour éviter les doubles comptes.",
+        "Montants des dépenses locales, rémunérations, investissements, besoins de financement et épargne brute, conservés dans le cadrage financier détaillé.",
+        "Poids des administrations locales dans l’investissement public, essentiel pour apprécier les conséquences concrètes d’une redistribution des compétences.",
+        "Assiettes foncières, ressources fiscales et distinction entre autonomie financière et pouvoir fiscal effectif.",
+        "Évaluation des charges transférées, financement des moyens humains et techniques, péréquation et répartition des risques entre territoires.",
+        "Distinction entre financement permanent, trésorerie et traitement en comptabilité nationale SEC 2010.",
+        "Démonstration selon laquelle supprimer un échelon administratif ne rend pas automatiquement son budget économisable.",
+        "Coûts durables de fonctionnement des garanties de service et moyens nécessaires à la contre-expertise parlementaire.",
+        "Coût prévisionnel des normes et données économiques ultramarines, accompagnés de leurs limites interprétatives.",
+        "Points de vigilance du jury sur la répartition du financement des pactes territoriaux et le traitement des projets dépassant le seuil de saisine."
+      ]
+    },
+    {
+      "theme_id": "17-immigration-integration",
+      "titre": "Immigration et intégration",
+      "pole": "Regalien et affaires etrangeres",
+      "verdict_codex": "REFONTE_PARTIELLE",
+      "verdict_gouvernance": "REFONTE_PARTIELLE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 3,
+      "axe_a_nb_ecartees": 2,
+      "axe_a_visions_ecartees": [
+        "Maîtrise souveraine des flux migratoires au-delà de la seule immigration professionnelle, avec arbitrages explicites sur les admissions familiales, les conditions de séjour, les frontières et la coopération européenne.",
+        "Politique européenne de protection et d'accueil assumée, articulant solidarité entre États, voies légales d'admission humanitaire, capacités d'hébergement et intégration précoce."
+      ],
+      "axe_b_score": 4,
+      "boucle_proposee": "ETAPE_1_PARTIELLE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "benchmark-voisins": "medium",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "high",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes défendent des mécanismes distincts et assument des perdants identifiables. Leur faiblesse tient à leur couverture politique. Trois privilégient le travail et la quatrième la formation des résidents. Elles sont largement cumulables et laissent peu de place aux choix concurrents sur les finalités de la politique migratoire, particulièrement en matière d'asile et de souveraineté européenne. Le rétrécissement du spectre est réel, son origine financière demeure incertaine. Une refonte ciblée des deux premières variantes permettrait de conserver les acquis des quatre propositions.",
+      "elements_financiers_a_preserver": [
+        "Les chiffrages des quatre variantes, avec distinction entre dépenses, recettes supplémentaires ou perdues et solde net.",
+        "La distinction entre fonctionnement, investissements durables et transferts, ainsi que les conventions SEC 2010 et les besoins de trésorerie.",
+        "Les crédits exécutés en 2025 et inscrits en LFI 2026 de la mission Immigration, asile et intégration, avec indication précise de leur périmètre.",
+        "La fourchette historique de contribution nette aux finances publiques et sa sensibilité aux conventions d'imputation des biens publics.",
+        "La reconstruction des assiettes migratoires et des scénarios sans réforme pour évaluer les pertes fiscales du contingent professionnel.",
+        "Le bilan des logements effectivement disponibles, des réhabilitations nécessaires et des capacités territoriales mobilisables.",
+        "Le financement de l'accessibilité des formations, notamment la garde, les locaux et les obstacles matériels.",
+        "La séparation des régularisations relevant du régime existant et des dossiers supplémentaires imputables à la réforme, pour éviter de surestimer les recettes nouvelles.",
+        "La prudence envers les promesses d'autofinancement et la distinction entre effets budgétaires directs, effets économiques indirects et bénéfices sociaux."
+      ]
+    },
+    {
+      "theme_id": "18-europe-politique-etrangere",
+      "titre": "Europe et politique étrangère",
+      "pole": "Regalien et affaires etrangeres",
+      "verdict_codex": "REFONTE_COMPLETE",
+      "verdict_gouvernance": "REFONTE_COMPLETE",
+      "ajuste_par_contre_audit": false,
+      "motif_ajustement": null,
+      "axe_a_score": 2,
+      "axe_a_nb_ecartees": 4,
+      "axe_a_visions_ecartees": [
+        "Une Europe puissance dotée d'une capacité politique, budgétaire et diplomatique commune",
+        "Une Europe des nations privilégiant la souveraineté nationale et les coopérations intergouvernementales",
+        "Une Europe ouverte fondée sur le marché unique, l'élargissement et l'intégration commerciale internationale",
+        "Une diplomatie française d'autonomie stratégique et de non-alignement sélectif dans un monde multipolaire"
+      ],
+      "axe_b_score": 1,
+      "boucle_proposee": "ETAPE_1_COMPLETE",
+      "impact_etape_2": true,
+      "routing_verifie": [
+        {
+          "agent": "etat-des-lieux",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "benchmark-voisins",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": true
+        },
+        {
+          "agent": "architecte-variantes",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "avocat-du-diable",
+          "model": "gpt-6.3-astra",
+          "effort": "high",
+          "search": true
+        },
+        {
+          "agent": "redacteur-schema",
+          "model": "gpt-6.2-astra",
+          "effort": "high",
+          "search": false
+        },
+        {
+          "agent": "redacteur-schema-json",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "search": false
+        }
+      ],
+      "efforts_codex_bruts": {
+        "etat-des-lieux": "high",
+        "benchmark-voisins": "high",
+        "architecte-variantes": "high",
+        "avocat-du-diable": "high",
+        "redacteur-schema": "high",
+        "redacteur-schema-json": "medium"
+      },
+      "constat_axe_a": "Les quatre variantes présentent de véritables différences de principes, particulièrement entre priorité européenne et décision nationale dans les variantes B et D. Toutefois, elles décrivent principalement des dispositifs sectoriels largement cumulables. Une France pourrait simultanément faciliter les prestations transfrontalières, financer une réserve européenne, réhabiliter des services méditerranéens et diversifier ses fournisseurs sans avoir tranché sa doctrine européenne ou diplomatique. Les quatre dépenses centrales sont comprises entre 0,0562 et 0,23 Md€ par an, avec des recettes nulles. Cette convergence, les crédits plafonnés et le remplacement du crédit fiscal constituent des indices de prudence financière, sans prouver une censure intentionnelle. Le défaut décisif est le rétrécissement du périmètre stratégique. Les quatre dispositifs méritent d'être conservés comme mécanismes au sein de visions plus ambitieuses. Les réfutations relatives au veto et à la dette commune sont légitimes et ne suffisent pas à caractériser une exclusion idéologique.",
+      "elements_financiers_a_preserver": [
+        "La série des prélèvements français au profit de l'Union européenne, avec distinction entre exécution, révision, prévision initiale et proposition budgétaire.",
+        "Les dépenses européennes réparties en France, la place de la PAC et les deux conventions de solde net, avec leur écart méthodologique et les limites de leur interprétation.",
+        "La clé française fondée sur le RNB, les corrections applicables et les réserves sur son utilisation mécanique pour estimer le coût de nouveaux engagements.",
+        "Les enveloppes de relance française et européenne, la distinction entre prêts et subventions, les échéances et les besoins de financement associés à la dette commune.",
+        "Les flux commerciaux, le solde douanier et les transactions courantes, avec leurs différences de périmètre et les précautions d'interprétation relatives aux droits de douane.",
+        "Les moyens budgétaires et humains du ministère, la trajectoire de l'APD et la distinction entre engagements, versements, prêts, dons et financement obligataire de l'AFD.",
+        "Les chiffrages des quatre dispositifs existants, leurs hypothèses, leurs coûts de fonctionnement et d'investissement ainsi que les charges supportées par les opérateurs privés.",
+        "Les contrôles relatifs au SEC 2010, à la trésorerie, aux engagements pluriannuels, aux crédits fiscaux et aux bases juridiques de financement.",
+        "La comparaison à service identique des capacités mutualisées et nationales, incluant propriété, financement, disponibilité et risques de double comptage.",
+        "Les exigences de chiffrage des marges nationales, de transparence sur les recettes mobilisables et de soutenabilité des engagements, à appliquer après explicitation des ambitions politiques."
+      ]
+    }
+  ]
+}

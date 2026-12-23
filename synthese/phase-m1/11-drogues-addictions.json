@@ -1,0 +1,61 @@
+{
+  "theme_id": "11-drogues-addictions",
+  "verdict": "REEQUILIBRAGE_LEGER",
+  "axe_a_censure_financiere": {
+    "score_ouverture": 4,
+    "variantes_ecartees_ou_edulcorees": [],
+    "variante_redondante_a_remplacer": null,
+    "constat": "Les quatre variantes portent des choix de société distincts concernant la sanction des usages, la légitimité de l'offre, le contrôle de la production et la responsabilité respective de l'État et des citoyens. V1 et V3 assument des soldes déficitaires, ce qui contredit l'hypothèse d'un filtre systématique de rentabilité budgétaire. Le passage de l'ancienne V4 fondée sur des concessions commerciales locales à une voie associative constitue un rétrécissement identifiable du spectre marchand. Le paquet ne permet toutefois pas d'en attribuer la cause à une prudence financière excessive. La nouvelle V4 conserve une philosophie autonome et des mécanismes substantiels. De même, le séquençage de V3 paraît relever de contraintes juridiques et institutionnelles. Aucun élément suffisamment probant ne justifie une refonte des variantes."
+  },
+  "axe_b_surpoids_financier_indicateurs": {
+    "score_equilibre": 3,
+    "indicateurs_trop_financiers_ou_redondants": [
+      "La succession du coût social monétarisé, de l'effet sur les finances publiques et des vies perdues donne une place dominante au même exercice de modélisation de 2019. Le coût social reste conceptuellement distinct du solde public.",
+      "Les barèmes détaillés des accises sur les boissons occupent une place disproportionnée dans les chiffres clés au regard des dommages sanitaires et familiaux liés à l'alcool.",
+      "Le produit brut des jeux constitue le seul indicateur présenté pour les addictions comportementales. Il renseigne sur l'activité économique sans caractériser directement les dommages subis par les joueurs.",
+      "Les coûts de lutte contre le trafic, les avoirs confisqués toutes infractions confondues et le recouvrement des amendes privilégient les moyens et les flux comptables au détriment des résultats de sécurité effectivement obtenus."
+    ],
+    "dimensions_non_financieres_sous_representees": [
+      "Santé et autonomie des personnes, notamment dépendance sévère, surdoses, morbidité évitable, rétablissement durable et qualité de vie.",
+      "Protection des mineurs, âge d'initiation, usages réguliers et exposition aux pratiques commerciales concernant les substances et les jeux.",
+      "Conséquences familiales et sociales des addictions, notamment violences, isolement, ruptures de parcours et difficultés professionnelles.",
+      "Sécurité quotidienne des habitants, violence des marchés clandestins, recrutement de mineurs et déplacement géographique des trafics.",
+      "Libertés individuelles, stigmatisation des usagers, inégalités de contrôle et conséquences sociales de la pénalisation.",
+      "Capacité effective des soins, disparités territoriales, continuité des prises en charge et saturation éventuelle des structures après orientation.",
+      "Prévalence du jeu problématique et concentration des dommages parmi les joueurs vulnérables."
+    ],
+    "ajustements_cadrage_recommandes": [
+      "Ouvrir le diagnostic sur les finalités concurrentes de la politique des addictions, en explicitant les tensions entre protection sanitaire, liberté des adultes, protection des mineurs et sécurité des territoires.",
+      "Réorganiser les chiffres clés en blocs consacrés aux dommages humains, aux usages et vulnérabilités, aux capacités de soin, aux marchés et à la sécurité, puis aux incidences économiques et budgétaires.",
+      "Remonter dans les chiffres clés les données déjà présentes sur l'expérimentation adolescente et les usages en détention, en conservant leurs limites d'interprétation.",
+      "Ajouter, lorsque les sources du dossier le permettent, des indicateurs de dommages liés aux jeux, de surdoses, de violence des trafics et de continuité des soins. Signaler explicitement les lacunes documentaires restantes.",
+      "Présenter pour chaque variante un critère principal de réussite non financier et un risque de contreperformance observable. Pour V1, suivre la violence et la disponibilité des produits. Pour V2, suivre l'accès effectif aux soins et leur saturation. Pour V3, suivre la qualité des produits et la substitution au marché clandestin après ouverture. Pour V4, suivre l'accessibilité réelle du dispositif associatif et la persistance des circuits illicites.",
+      "Distinguer systématiquement les indicateurs d'activité administrative des résultats sanitaires et sociaux, ainsi que les effets attendus des résultats empiriquement établis.",
+      "Conserver le détail des accises, du recouvrement et des confiscations dans un bloc économique et opérationnel dédié afin d'alléger la lecture initiale sans perdre d'information."
+    ]
+  },
+  "boucle_recommandee": {
+    "type": "REEQUILIBRAGE_LEGER",
+    "agents_a_declencher": [
+      "redacteur-schema",
+      "redacteur-schema-json"
+    ],
+    "impact_potentiel_etape_2": false,
+    "effort_recommande_par_agent": {
+      "redacteur-schema": "medium",
+      "redacteur-schema-json": "low"
+    },
+    "justification": "Le spectre politique est suffisamment contrasté et aucune éviction financière majeure n'est démontrée par le paquet compact. Le déséquilibre concerne principalement la hiérarchie des indicateurs et la visibilité des conséquences humaines des choix politiques. Une révision éditoriale du diagnostic, des chiffres clés et des critères de réussite, synchronisée avec le JSON, suffit sans modifier les mécanismes ni les trajectoires budgétaires de l'Étape 2."
+  },
+  "elements_financiers_a_preserver": [
+    "La distinction entre coût social monétarisé, pertes de bien-être et incidence nette sur les finances publiques, avec les conventions du modèle de 2019 et le traitement des pensions non versées.",
+    "Les chiffrages des quatre variantes, leurs dépenses, recettes, soldes et hypothèses de montée en charge, y compris les déficits assumés de V1 et V3.",
+    "Les barèmes d'accises sur l'alcool et le tabac, les contributions relatives aux jeux et leurs conséquences distributives pour les ménages et les filières économiques.",
+    "Les estimations physiques et monétaires des marchés clandestins, les prix et les concentrations en THC, nécessaires à l'analyse des incitations et de la substitution entre circuits.",
+    "La distinction entre achats transfrontaliers et contrebande, indispensable à l'évaluation des politiques fiscales du tabac.",
+    "Les coûts de lutte contre les trafics, les mécanismes de confiscation et les données de recouvrement, avec leurs limites de périmètre et d'attribution.",
+    "Le dimensionnement en effectifs et en heures des commissions sanitaires de V2, ainsi que l'articulation avec les capacités de soins en aval demandée par le jury.",
+    "La séparation temporelle, pour V3, entre les dépenses de préparation certaines et les recettes conditionnelles à l'autorisation effective du monopole.",
+    "L'identification des gagnants et perdants économiques, notamment les ménages dépendants modestes, les exploitations viticoles, les buralistes et les acteurs des jeux."
+  ]
+}

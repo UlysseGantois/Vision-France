@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Phase -1 Audit de la Synthèse (Méta-programmes P1-P4 et cadrage éditorial)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "verdict_global",
+    "spectre_meta_programmes",
+    "reequilibrage_editorial",
+    "elements_macro_a_preserver",
+    "recommandation_etape_2"
+  ],
+  "properties": {
+    "verdict_global": {
+      "type": "string",
+      "enum": [
+        "OK",
+        "REEQUILIBRAGE_EDITORIAL",
+        "REFONTE_PARTIELLE_SYNTHESE",
+        "REFONTE_COMPLETE_SYNTHESE"
+      ]
+    },
+    "spectre_meta_programmes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score_ouverture_societale",
+        "compression_budgetaire_constatee",
+        "programmes_analyses",
+        "visions_societales_absentes_ou_comprimees",
+        "constat"
+      ],
+      "properties": {
+        "score_ouverture_societale": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "compression_budgetaire_constatee": {
+          "type": "boolean"
+        },
+        "programmes_analyses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "nom",
+              "identite_societale_lisible",
+              "biais_financier_observe",
+              "commentaire"
+            ],
+            "properties": {
+              "id": { "type": "string" },
+              "nom": { "type": "string" },
+              "identite_societale_lisible": { "type": "boolean" },
+              "biais_financier_observe": {
+                "type": "string",
+                "enum": ["faible", "modere", "fort"]
+              },
+              "commentaire": { "type": "string" }
+            }
+          }
+        },
+        "visions_societales_absentes_ou_comprimees": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "constat": { "type": "string" }
+      }
+    },
+    "reequilibrage_editorial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score_equilibre_editorial",
+        "sections_resume_a_reequilibrer",
+        "sections_scenarios_globaux_a_reequilibrer",
+        "actions_concretes"
+      ],
+      "properties": {
+        "score_equilibre_editorial": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "sections_resume_a_reequilibrer": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "sections_scenarios_globaux_a_reequilibrer": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "actions_concretes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "elements_macro_a_preserver": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "recommandation_etape_2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "relance_necessaire_si_zero_refonte_theme",
+        "type_intervention",
+        "justification"
+      ],
+      "properties": {
+        "relance_necessaire_si_zero_refonte_theme": { "type": "boolean" },
+        "type_intervention": {
+          "type": "string",
+          "enum": [
+            "REEQUILIBRAGE_EDITORIAL_SEUL",
+            "ETAPE_2_DIFFERENTIELLE",
+            "ETAPE_2_COMPLETE"
+          ]
+        },
+        "justification": { "type": "string" }
+      }
+    }
+  }
+}

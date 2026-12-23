@@ -1,0 +1,79 @@
+{
+  "theme_id": "08-sante-autonomie",
+  "verdict": "REFONTE_PARTIELLE",
+  "axe_a_censure_financiere": {
+    "score_ouverture": 3,
+    "variantes_ecartees_ou_edulcorees": [
+      {
+        "vision": "Grande Sécurité sociale avec assurance publique unifiée sur un large périmètre de soins courants, hospitaliers et pharmaceutiques, et recentrage des complémentaires sur les garanties supplémentaires.",
+        "presente_dans_debat_public": true,
+        "ou_releguee": "variante_edulcoree",
+        "motif_financier_suspecte": "Le payeur public unique est limité à un panier positif restreint, tandis que son financement est calibré pour dégager un solde central légèrement positif. La convergence des quatre variantes vers des dépenses additionnelles comprises entre 1,63 et 2,39 Md€ et des soldes presque nuls suggère une contrainte implicite de bouclage financier. Le paquet ne permet toutefois pas d'établir que cette contrainte a déterminé le périmètre retenu.",
+        "pourquoi_digne_de_variante": "Une assurance publique largement unifiée transforme la répartition des responsabilités entre assurance obligatoire, complémentaires, employeurs et ménages. Elle pose des choix structurants sur la solidarité entre actifs et retraités, la liberté contractuelle, la gouvernance des remboursements et la transition professionnelle des salariés des complémentaires. Son évaluation exige de distinguer transfert de financement, dépense sanitaire supplémentaire et économies réelles de gestion. La réfutation pertinente des économies intégrales de gestion ne suffit pas à instruire cette vision."
+      }
+    ],
+    "variante_redondante_a_remplacer": null,
+    "constat": "Les quatre variantes expriment de véritables divergences sur la répartition du pouvoir de décision entre État, assurance publique, territoires et personnes dépendantes. Aucune n'est franchement redondante. Le principal rétrécissement concerne la portée institutionnelle du payeur unique. Il justifie de rouvrir cette variante en conservant son panier actuel comme scénario de transition ou de comparaison. La proximité des enveloppes et des soldes constitue un indice de prudence excessive, sans démontrer à elle seule une censure. Les extraits disponibles ne permettent pas davantage d'attribuer à un motif financier l'absence d'une variante autonome de prévention ou de régulation de l'installation médicale."
+  },
+  "axe_b_surpoids_financier_indicateurs": {
+    "score_equilibre": 2,
+    "indicateurs_trop_financiers_ou_redondants": [
+      "Onze des dix-huit chiffres clés sont exclusivement ou principalement financiers, auxquels s'ajoutent deux indicateurs associant volumes et montants.",
+      "La succession DCSi, CSBM et dépenses de médecine générale détaille plusieurs périmètres comptables avant de présenter les résultats sanitaires et les capacités disponibles.",
+      "Le rendement d'un point de cotisation patronale relève du calibrage des recettes et occupe une place disproportionnée dans le diagnostic sanitaire.",
+      "La prévention et la santé mentale sont principalement décrites par leurs dépenses, sans indicateur comparable de couverture, de délai ou de résultat.",
+      "Le financement de la branche autonomie et le tarif plancher de l'APA renseignent les moyens mobilisés sans mesurer la satisfaction des besoins d'accompagnement.",
+      "Les extraits de critique et deux des trois défauts du jury privilégient les assiettes, les recettes et leur calendrier, ce qui renforce le cadrage comptable."
+    ],
+    "dimensions_non_financieres_sous_representees": [
+      "Accès effectif aux soins selon le territoire et le milieu social, délais de rendez-vous, renoncement et continuité du suivi.",
+      "Temps soignant disponible, postes vacants, fidélisation des professionnels, permanence nocturne et capacités hospitalières réellement opérationnelles.",
+      "Qualité et sécurité des soins, mortalité évitable, réhospitalisations et résultats fonctionnels pour les patients.",
+      "Prévention effective, couverture des populations vulnérables et inégalités d'espérance de vie en bonne santé.",
+      "Santé mentale, délais de première prise en charge, continuité thérapeutique et accès des jeunes aux soins.",
+      "Autonomie vécue, besoins d'aide non satisfaits, épuisement des proches aidants et possibilité effective de choisir son lieu de vie.",
+      "Sécurité d'approvisionnement pharmaceutique, durée des ruptures et disponibilité des traitements de substitution.",
+      "Responsabilité démocratique des décideurs territoriaux et capacité administrative à coordonner les parcours."
+    ],
+    "ajustements_cadrage_recommandes": [
+      "Ouvrir le diagnostic sur les résultats sanitaires, les inégalités d'accès, les besoins liés au vieillissement et les ressources humaines disponibles.",
+      "Organiser les chiffres clés en trois ensembles consacrés aux résultats et droits effectifs, aux capacités physiques et humaines, puis aux ressources financières.",
+      "Conserver les agrégats financiers structurants dans le diagnostic et déplacer les paramètres techniques de rendement fiscal vers une section de financement identifiable.",
+      "Associer à chaque dépense sectorielle mise en avant un indicateur de besoin, de couverture ou de résultat, à documenter lors de la reprise.",
+      "Présenter pour chaque variante une promesse vérifiable en matière de service rendu, ses contraintes de personnel et ses effets distributifs avant son solde budgétaire.",
+      "Comparer les variantes sur un socle commun comprenant notamment les délais d'accès, les heures de soins effectivement délivrées, la continuité des parcours et la charge des aidants.",
+      "Rendre explicite la distinction entre hausse des dépenses publiques, substitution à des paiements privés et consommation supplémentaire de ressources sanitaires."
+    ]
+  },
+  "boucle_recommandee": {
+    "type": "ETAPE_1_PARTIELLE",
+    "agents_a_declencher": [
+      "benchmark-voisins",
+      "architecte-variantes",
+      "avocat-du-diable",
+      "redacteur-schema",
+      "redacteur-schema-json"
+    ],
+    "impact_potentiel_etape_2": true,
+    "effort_recommande_par_agent": {
+      "benchmark-voisins": "medium",
+      "architecte-variantes": "high",
+      "avocat-du-diable": "high",
+      "redacteur-schema": "medium",
+      "redacteur-schema-json": "medium"
+    },
+    "justification": "La reprise doit rester ciblée sur la portée du payeur public unique et sur la hiérarchie des indicateurs. Les trois autres architectures méritent d'être conservées. Le benchmark devra examiner les conséquences institutionnelles d'une assurance largement unifiée. La contre-expertise devra tester les transferts entre financeurs, les risques de transition et les capacités administratives et soignantes. Une extension substantielle du périmètre public peut modifier les agrégats de dépenses et de prélèvements de l'Étape 2, même à consommation sanitaire inchangée. Le diagnostic existant contient suffisamment de dimensions physiques et démographiques pour éviter une reprise intégrale."
+  },
+  "elements_financiers_a_preserver": [
+    "Les périmètres distincts de la DCSi et de la CSBM et la ventilation des dépenses entre administrations publiques, complémentaires et ménages.",
+    "Les déficits de la branche maladie et des hôpitaux publics, avec leurs réserves méthodologiques.",
+    "Les assiettes de cotisation, leurs rendements, leur déductibilité et l'analyse de l'incidence économique sur les employeurs et les salariés.",
+    "Les charges de gestion des complémentaires et la distinction entre fonctions transférées, coûts persistants et économies réellement réalisables.",
+    "La compensation des pertes de TSA et son articulation avec le calendrier effectif des renouvellements de contrats.",
+    "Les chiffrages existants des quatre variantes, leurs dépenses, recettes et soldes centraux, y compris le panier public restreint comme référence comparative.",
+    "La distinction entre fonctionnement, investissements, transferts et besoin de financement, ainsi que les conventions de comptabilité nationale.",
+    "Les coûts unitaires et volumes d'activité relatifs à la psychothérapie, à l'aide à domicile, au répit et à l'adaptation des logements.",
+    "La distinction entre bénéfices sociaux de la prévention et économies effectivement récupérables dans l'ONDAM.",
+    "Les coûts transitoires de reconversion hospitalière, de liquidation publique et de systèmes d'information."
+  ]
+}

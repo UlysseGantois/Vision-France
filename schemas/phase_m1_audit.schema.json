@@ -1,0 +1,211 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Phase -1 Audit Thématique (Recadrage éditorial & rééquilibrage vision / finances)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "theme_id",
+    "verdict",
+    "axe_a_censure_financiere",
+    "axe_b_surpoids_financier_indicateurs",
+    "boucle_recommandee",
+    "elements_financiers_a_preserver"
+  ],
+  "properties": {
+    "theme_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "OK",
+        "REEQUILIBRAGE_LEGER",
+        "REFONTE_PARTIELLE",
+        "REFONTE_COMPLETE"
+      ]
+    },
+    "axe_a_censure_financiere": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score_ouverture",
+        "variantes_ecartees_ou_edulcorees",
+        "variante_redondante_a_remplacer",
+        "constat"
+      ],
+      "properties": {
+        "score_ouverture": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "variantes_ecartees_ou_edulcorees": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "vision",
+              "presente_dans_debat_public",
+              "ou_releguee",
+              "motif_financier_suspecte",
+              "pourquoi_digne_de_variante"
+            ],
+            "properties": {
+              "vision": {
+                "type": "string",
+                "minLength": 3
+              },
+              "presente_dans_debat_public": {
+                "type": "boolean"
+              },
+              "ou_releguee": {
+                "type": "string",
+                "enum": [
+                  "absente",
+                  "idee_recue",
+                  "variante_edulcoree",
+                  "mecanisme_retire"
+                ]
+              },
+              "motif_financier_suspecte": {
+                "type": "string",
+                "minLength": 5
+              },
+              "pourquoi_digne_de_variante": {
+                "type": "string",
+                "minLength": 5
+              }
+            }
+          }
+        },
+        "variante_redondante_a_remplacer": {
+          "type": ["string", "null"]
+        },
+        "constat": {
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    },
+    "axe_b_surpoids_financier_indicateurs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score_equilibre",
+        "indicateurs_trop_financiers_ou_redondants",
+        "dimensions_non_financieres_sous_representees",
+        "ajustements_cadrage_recommandes"
+      ],
+      "properties": {
+        "score_equilibre": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "indicateurs_trop_financiers_ou_redondants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "dimensions_non_financieres_sous_representees": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        },
+        "ajustements_cadrage_recommandes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      }
+    },
+    "boucle_recommandee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "agents_a_declencher",
+        "impact_potentiel_etape_2",
+        "effort_recommande_par_agent",
+        "justification"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "AUCUNE",
+            "REEQUILIBRAGE_LEGER",
+            "ETAPE_1_PARTIELLE",
+            "ETAPE_1_COMPLETE"
+          ]
+        },
+        "agents_a_declencher": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "etat-des-lieux",
+              "benchmark-voisins",
+              "architecte-variantes",
+              "avocat-du-diable",
+              "redacteur-schema",
+              "redacteur-schema-json"
+            ]
+          }
+        },
+        "impact_potentiel_etape_2": {
+          "type": "boolean"
+        },
+        "effort_recommande_par_agent": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "etat-des-lieux": {
+              "type": ["string", "null"],
+              "enum": ["low", "medium", "high", null]
+            },
+            "benchmark-voisins": {
+              "type": ["string", "null"],
+              "enum": ["low", "medium", "high", null]
+            },
+            "architecte-variantes": {
+              "type": ["string", "null"],
+              "enum": ["low", "medium", "high", null]
+            },
+            "avocat-du-diable": {
+              "type": ["string", "null"],
+              "enum": ["low", "medium", "high", null]
+            },
+            "redacteur-schema": {
+              "type": ["string", "null"],
+              "enum": ["low", "medium", "high", null]
+            },
+            "redacteur-schema-json": {
+              "type": ["string", "null"],
+              "enum": ["low", "medium", "high", null]
+            }
+          }
+        },
+        "justification": {
+          "type": "string",
+          "minLength": 15
+        }
+      }
+    },
+    "elements_financiers_a_preserver": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      }
+    }
+  }
+}

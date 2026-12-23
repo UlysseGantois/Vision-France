@@ -1,0 +1,82 @@
+{
+  "theme_id": "14-numerique-ia",
+  "verdict": "REFONTE_PARTIELLE",
+  "axe_a_censure_financiere": {
+    "score_ouverture": 3,
+    "variantes_ecartees_ou_edulcorees": [
+      {
+        "vision": "Régulation démocratique de l'espace numérique et limitation du pouvoir des grandes plateformes",
+        "presente_dans_debat_public": true,
+        "ou_releguee": "variante_edulcoree",
+        "motif_financier_suspecte": "Une préférence possible pour les dispositifs dont les dépenses publiques sont directement chiffrables a pu marginaliser les instruments réglementaires, dont les effets principaux concernent les modèles économiques privés et les libertés publiques. Le paquet ne permet toutefois pas d'établir une causalité financière.",
+        "pourquoi_digne_de_variante": "La régulation des plateformes, la protection des mineurs et la désinformation figurent explicitement dans le périmètre. Leur traitement visible se limite essentiellement à une coopération européenne secondaire en C. Une variante autonome pourrait articuler contrôle des systèmes de recommandation, protection des mineurs, accès des chercheurs aux données, interopérabilité et recours contre les décisions de modération. Elle ouvrirait des arbitrages majeurs entre liberté d'expression, protection des utilisateurs, pluralisme, innovation et pouvoir des autorités publiques."
+      },
+      {
+        "vision": "Souveraineté industrielle numérique offensive et développement d'une offre technologique européenne autonome",
+        "presente_dans_debat_public": true,
+        "ou_releguee": "variante_edulcoree",
+        "motif_financier_suspecte": "La restriction du calcul public à une liste étroite de charges civiles critiques et la proximité des enveloppes budgétaires des quatre variantes suggèrent une possible prudence excessive devant les investissements industriels de grande ampleur. Cette hypothèse reste à vérifier, car le ciblage peut également répondre à des contraintes techniques ou organisationnelles.",
+        "pourquoi_digne_de_variante": "La variante A privilégie une assurance de continuité pour certaines fonctions critiques. Une ambition industrielle plus large engagerait la France dans la constitution de capacités européennes de calcul, de cloud et de modèles, avec commande publique structurante, financement de long terme, accès des entreprises aux infrastructures et développement de logiciels ouverts. Elle assume le risque d'échec industriel, les coûts énergétiques et la possibilité de financer durablement des solutions moins compétitives en échange d'une autonomie stratégique accrue."
+      }
+    ],
+    "variante_redondante_a_remplacer": "continuite-numerique-territoriale",
+    "constat": "Les quatre variantes portent des différences institutionnelles réelles. B et C proposent notamment deux finalités distinctes, la diffusion productive de l'IA et l'accès effectif aux droits. A et D consacrent néanmoins deux places sur quatre à la continuité numérique publique, avec des échelles de gouvernance différentes. Cette proximité réduit l'espace disponible pour les choix de société relatifs au pouvoir des plateformes. La refonte proposée consiste à conserver les mécanismes territoriaux de D comme composante de la politique de résilience, à élargir A vers une souveraineté industrielle assumée et à consacrer la place libérée à la régulation démocratique. Les extraits de critique témoignent d'une forte vigilance comptable, mais ne démontrent ni suppression explicite d'une vision pour raison financière ni plafond budgétaire imposé. Le motif principal de la refonte est la lacune politique observable."
+  },
+  "axe_b_surpoids_financier_indicateurs": {
+    "score_equilibre": 4,
+    "indicateurs_trop_financiers_ou_redondants": [
+      "Les investissements annuels des opérateurs télécoms constituent un indicateur pertinent de moyens, à rapprocher de la qualité effective des raccordements et de la continuité du service.",
+      "Les trois indicateurs relatifs aux événements de cybersécurité, aux rançongiciels et à leurs victimes sont complémentaires, mais leur poids collectif contraste avec l'absence d'indicateurs sur la gouvernance des plateformes.",
+      "Les parts de revenus des fournisseurs de cloud renseignent utilement la concentration économique, sans mesurer directement la capacité de substitution des fournisseurs ni la maîtrise opérationnelle des services."
+    ],
+    "dimensions_non_financieres_sous_representees": [
+      "Pouvoir des plateformes, pluralisme informationnel, exposition des mineurs et contestabilité des décisions algorithmiques.",
+      "Autonomie technologique effective, portabilité des données, dépendances logicielles et capacité de migration entre fournisseurs.",
+      "Capacités industrielles de calcul accessibles aux chercheurs et aux entreprises, disponibilité des équipements et dépendances matérielles.",
+      "Qualité réelle des raccordements, fréquence des interruptions et délais de rétablissement des services essentiels.",
+      "Aboutissement des démarches administratives, non-recours aux droits, délais de correction et disponibilité des voies alternatives.",
+      "Effets de l'IA sur l'autonomie professionnelle, l'intensification du travail, les qualifications et la répartition des gains de productivité.",
+      "Contraintes électriques et hydriques territorialisées, notamment lors des pointes de consommation et des périodes de tension sur la ressource."
+    ],
+    "ajustements_cadrage_recommandes": [
+      "Conserver le socle actuel d'indicateurs, déjà largement physique, technologique et social. Le paquet ne révèle pas de domination générale des indicateurs financiers.",
+      "Faire apparaître dès le diagnostic les choix relatifs à la maîtrise des infrastructures, au pouvoir des intermédiaires numériques, aux droits des citoyens et à la transformation du travail.",
+      "Compléter les indicateurs de déploiement et de fréquentation par des mesures de résultat concernant la qualité du service, la restauration après incident et l'aboutissement effectif des démarches.",
+      "Introduire des indicateurs documentés sur la protection des mineurs, la transparence des recommandations et les recours contre les décisions des plateformes, en explicitant les limites de mesure.",
+      "Évaluer la souveraineté par des tests de migration, de restauration et de fonctionnement en situation de dépendance interrompue.",
+      "Présenter pour chaque variante les résultats sociaux, industriels, démocratiques et environnementaux recherchés, puis les ressources financières nécessaires et les risques de mise en œuvre.",
+      "Donner aux risques d'atteinte aux libertés, de capture réglementaire, d'échec industriel et de pénurie de compétences une place comparable aux contrôles budgétaires dans la critique contradictoire."
+    ]
+  },
+  "boucle_recommandee": {
+    "type": "ETAPE_1_PARTIELLE",
+    "agents_a_declencher": [
+      "benchmark-voisins",
+      "architecte-variantes",
+      "avocat-du-diable",
+      "redacteur-schema",
+      "redacteur-schema-json"
+    ],
+    "impact_potentiel_etape_2": true,
+    "effort_recommande_par_agent": {
+      "benchmark-voisins": "medium",
+      "architecte-variantes": "high",
+      "avocat-du-diable": "high",
+      "redacteur-schema": "high",
+      "redacteur-schema-json": "medium"
+    },
+    "justification": "Le diagnostic existant couvre déjà de nombreuses dimensions non financières et justifie sa conservation. La boucle doit compléter les comparaisons européennes sur la régulation des plateformes et les politiques industrielles numériques, reconstruire le couple A-D et préserver les finalités distinctes de B et C. La critique devra examiner les compétences nationales et européennes, les libertés publiques, les capacités d'exécution, les contraintes physiques et les risques industriels. L'enrichissement de A et le remplacement de D peuvent modifier sensiblement les investissements, les besoins énergétiques et les dépendances interthématiques de l'Étape 2. Le verdict repose exclusivement sur le paquet compact, dont les extraits tronqués ne permettent pas d'attribuer avec certitude les lacunes constatées à une censure financière."
+  },
+  "elements_financiers_a_preserver": [
+    "Les quatre chiffrages centraux existants, conservés comme scénarios de référence avec leurs hypothèses, y compris celui de la continuité territoriale si D cesse d'être une variante autonome.",
+    "La distinction entre dépenses, recettes et solde net, notamment pour C avec 0,336 Md€ de dépenses, 0,156 Md€ de recettes et un solde de −0,180 Md€ par an.",
+    "Les contrôles des assiettes fiscales, de l'égalité devant les charges publiques, des aides d'État, de la commande publique et du traitement comptable SEC 2010.",
+    "La distinction entre investissement initial, renouvellement des équipements, fonctionnement récurrent, transferts et financement des capacités de secours.",
+    "Le chiffrage des infrastructures de calcul à partir des charges critiques, des délais de reprise et des exigences de disponibilité.",
+    "L'identification des coûts fixes d'intégration de l'IA, du reste à charge des PME et des risques d'effet d'aubaine.",
+    "La reconnaissance du coût durable de l'accueil humain, du traitement des dossiers atypiques et de la correction des erreurs administratives.",
+    "Les mécanismes de péréquation territoriale et de participation des adhérents, ainsi que l'identification des acteurs qui supportent les coûts de mutualisation.",
+    "La prudence sur les effets nets de l'IA et de la transformation administrative sur le PIB et l'emploi, sans conversion automatique des gains locaux de productivité en économies budgétaires.",
+    "Les conventions de chiffrage en euros constants 2026, les fourchettes d'incertitude et la traçabilité des hypothèses nécessaires à la consolidation macro-budgétaire."
+  ]
+}

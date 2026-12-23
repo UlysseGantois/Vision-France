@@ -1,0 +1,60 @@
+{
+  "theme_id": "04-transports-mobilites",
+  "verdict": "REEQUILIBRAGE_LEGER",
+  "axe_a_censure_financiere": {
+    "score_ouverture": 4,
+    "variantes_ecartees_ou_edulcorees": [],
+    "variante_redondante_a_remplacer": null,
+    "constat": "Les quatre variantes portent des choix de société distincts : priorité au réseau ferroviaire existant, régulation de la circulation par les prix, garantie territoriale d'accès et maintien de l'autonomie automobile par l'électrification. La variante acces-garanti assume explicitement un coût élevé par usager en faible densité. Trois variantes acceptent un solde public négatif. Le spectre reste incomplet sur la réduction des distances parcourues, la redistribution de l'espace routier et l'expansion ferroviaire volontariste. L'aérien, le maritime et la concurrence ferroviaire occupent également peu de place dans les mécanismes présentés. Le paquet ne permet toutefois pas d'attribuer ces lacunes à une sélection financière. Les idées reçues sur la gratuité et les LGV contestent des promesses de résultats automatiques, sans démontrer que ces politiques ont été exclues pour leur coût. Aucune variante n'est suffisamment redondante pour justifier son remplacement."
+  },
+  "axe_b_surpoids_financier_indicateurs": {
+    "score_equilibre": 3,
+    "indicateurs_trop_financiers_ou_redondants": [
+      "La dépense nationale de transport et les dépenses publiques ouvrent les chiffres clés avant toute mesure de l'accessibilité effective.",
+      "Les concours publics par train-kilomètre, la couverture tarifaire et le produit du versement mobilité détaillent plusieurs dimensions du financement sans indicateurs équivalents de ponctualité, de fréquence ou de desserte.",
+      "Le produit des malus et les résultats des concessions autoroutières occupent une place importante au regard de leur contribution limitée à la description des conditions de déplacement.",
+      "La critique ouvre son verdict comparatif par les soldes annuels. Cette hiérarchie risque de faire du coût public le premier critère de comparaison des visions."
+    ],
+    "dimensions_non_financieres_sous_representees": [
+      "Accessibilité réelle des emplois, des soins et des formations sans voiture, notamment en horaires décalés et dans les territoires peu denses.",
+      "Temps de trajet, ponctualité, suppressions de services, fréquence et fiabilité des correspondances.",
+      "Sécurité routière, bruit, pollution atmosphérique et partage de l'espace public entre modes de déplacement.",
+      "Dépendance pétrolière, besoins électriques, disponibilité effective de la recharge et empreinte matérielle du renouvellement automobile.",
+      "Capacités de réalisation, notamment disponibilité des conducteurs, compétences ferroviaires, capacités de travaux et coordination des autorités organisatrices.",
+      "Place de l'aérien et du maritime dans les flux, les émissions et la desserte des territoires."
+    ],
+    "ajustements_cadrage_recommandes": [
+      "Ouvrir le diagnostic sur les possibilités effectives de déplacement, la dépendance automobile et les contraintes physiques de décarbonation. Présenter ensuite les ressources financières mobilisées.",
+      "Réorganiser les chiffres clés en distinguant accès et qualité de service, flux et infrastructures, impacts environnementaux et sanitaires, puis financement. Conserver toutes les données existantes.",
+      "Ajouter une grille comparative commune aux quatre variantes couvrant le temps gagné ou perdu, les populations desservies ou exclues, les kilomètres automobiles évités ou électrifiés, les émissions et les capacités nécessaires. Signaler les données indisponibles sans inventer de résultats.",
+      "Associer à chaque variante un critère principal de réussite vérifiable : régularité ferroviaire pour rail-fiable, congestion et reports de trafic pour route-tarifee, possibilité d'aller-retour vers les services essentiels pour acces-garanti, kilomètres thermiques effectivement remplacés pour kilometres-electrifies.",
+      "Rendre explicites les arbitrages entre autonomie automobile, réduction du trafic, égalité territoriale et concentration des investissements sur les corridors fréquentés. Présenter les soldes budgétaires après ces arbitrages.",
+      "Préciser que les limites observées de la quasi-gratuité et de certaines LGV ne tranchent pas à elles seules la légitimité de leurs objectifs sociaux ou territoriaux."
+    ]
+  },
+  "boucle_recommandee": {
+    "type": "REEQUILIBRAGE_LEGER",
+    "agents_a_declencher": [
+      "redacteur-schema",
+      "redacteur-schema-json"
+    ],
+    "impact_potentiel_etape_2": false,
+    "effort_recommande_par_agent": {
+      "redacteur-schema": "medium",
+      "redacteur-schema-json": "low"
+    },
+    "justification": "Le paquet contient déjà une majorité d'indicateurs physiques, modaux et environnementaux ainsi que quatre philosophies distinctes. Le déséquilibre tient surtout à la priorité éditoriale accordée aux soldes et au manque de mesures des résultats vécus par les usagers. Une réorganisation du diagnostic et de la comparaison suffit au regard des éléments disponibles. Aucun changement de mécanisme, de chiffrage ou de dépendance macroéconomique n'est recommandé."
+  },
+  "elements_financiers_a_preserver": [
+    "Distinction entre dépense nationale de transport et dépenses des administrations publiques.",
+    "Dépenses, recettes et soldes annuels de chaque variante, avec leurs conventions, fourchettes et hypothèses de calcul.",
+    "Concours publics ferroviaires, couverture tarifaire différenciée selon les territoires et assiette réelle du versement mobilité.",
+    "Rapprochement entre compensations régionales, péages ferroviaires et flux internes au secteur public afin de prévenir les doubles comptes.",
+    "Hypothèses de rendement de la tarification routière, exemptions, détours, compensations et coûts de collecte.",
+    "Coûts de desserte en faible densité, dimensionnement du transport à la demande et besoins en conducteurs.",
+    "Effets de l'électrification sur les recettes du malus, microsimulation et signalement des divergences documentaires.",
+    "Distinction entre recettes de péage, rentabilité des concessions et ressources effectivement récupérables par la puissance publique.",
+    "Vulnérabilité des ménages aux dépenses de carburant et répartition de la charge financière entre usagers, contribuables et entreprises.",
+    "Critique des scénarios forfaitaires de sensibilité à ±20 % et nécessité de tester les déterminants propres à chaque mécanisme."
+  ]
+}
