@@ -345,21 +345,21 @@
   .graph-filter-grid select { font-size: 13px; padding: 7px; }
   .graph-result-line { font-size: 13px; margin: 5px 0 8px; }
   .graph-map { padding: 8px; margin-bottom: 24px; }
-  .graph-map-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 4px; padding-bottom: 0; }
-  .graph-map-heading > div:first-child { display: contents; }
-  .graph-map-heading h2 { font-size: 22px; grid-column: 1 / -1; margin: 0; }
-  .graph-map-heading p { font-size: 12px; line-height: 1.25; }
-  .graph-map-tools { justify-content: space-between; gap: 8px; }
+  .graph-map-heading { display: block; padding-bottom: 0; }
+  .graph-map-heading h2 { font-size: 22px; width: 100%; margin: 0; }
+  .graph-map-heading p { font-size: 13px; line-height: 1.4; }
+  .graph-map-tools { justify-content: space-between; gap: 12px; }
   .graph-zoom, .graph-index-toggle { display: inline-flex !important; }
   .graph-map-inner { display: block; padding-top: 4px; }
   .graph-svg-scroll { overflow: hidden; }
   .graph-svg { max-height: none; }
   .graph-node circle { r: 25; stroke-width: 2; }
-  .graph-node text { font-size: 23px; }
+  .graph-node text { font-size: 26px; }
+  .graph-edge-target { stroke-width: 38px; }
   .graph-edge-control { r: 13; stroke-width: 2.7px; }
   .graph-svg-scroll.zoomed { overflow-x: auto; overscroll-behavior-x: contain; }
   .graph-svg-scroll.zoomed .graph-svg { width: 660px; min-width: 660px; }
-  .graph-legend { font-size: 11px; gap: 5px 14px; margin-top: 3px; }
+  .graph-legend { font-size: 13px; gap: 6px 12px; margin-top: 3px; }
   .graph-legend-line { width: 17px; }
   .graph-caption { font-size: 12px; margin-top: 6px; }
   .graph-index { display: none; padding-left: 0; border-left: 0; }

@@ -12,26 +12,104 @@ Rigueur 3,7 · Différenciation 4,1 · Transposition 3,7 · Traitement des objec
 
 Les notes mesurent la solidité de l’argumentation. Elles ne départagent pas les choix politiques. À moyenne égale, les numéros des thèmes fixent l’ordre de lecture.
 
-| Thème | Rigueur | Différenciation | Transposition | Critique | Chiffrage | Moyenne /5 | Verdict | Liens accessibles |
-|---|---:|---:|---:|---:|---:|---:|---|---:|
-| 05 · Logement et urbanisme | 3 | 4 | 3 | 3 | 2 | 3,0 | À renforcer | n.m. |
-| 11 · Drogues et addictions | 2 | 4 | 3 | 4 | 2 | 3,0 | À renforcer | n.m. |
-| 02 · Industrie et souveraineté économique | 3 | 4 | 3 | 4 | 3 | 3,4 | À renforcer | n.m. |
-| 03 · Défense et armées | 3 | 3 | 4 | 4 | 3 | 3,4 | À renforcer | n.m. |
-| 06 · Travail et retraites | 4 | 4 | 3 | 4 | 3 | 3,6 | À renforcer | n.m. |
-| 18 · Europe et politique étrangère | 4 | 4 | 3 | 4 | 3 | 3,6 | À renforcer | n.m. |
-| 01 · Énergie et climat | 4 | 4 | 4 | 4 | 3 | 3,8 | À renforcer | n.m. |
-| 07 · Éducation et recherche | 4 | 4 | 4 | 4 | 3 | 3,8 | À renforcer | n.m. |
-| 08 · Santé et autonomie | 4 | 4 | 4 | 4 | 3 | 3,8 | À renforcer | n.m. |
-| 04 · Transports et mobilités | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | n.m. |
-| 12 · Fiscalité et finances publiques | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | n.m. |
-| 13 · Agriculture et alimentation | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | n.m. |
-| 14 · Numérique et intelligence artificielle | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | n.m. |
-| 15 · Culture, tourisme et aménagement | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | n.m. |
-| 16 · Institutions et décentralisation | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | n.m. |
-| 17 · Immigration et intégration | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | n.m. |
-| 09 · Justice et prisons | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | n.m. |
-| 10 · Sécurité et maintien de l'ordre | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | n.m. |
+| Thème | Rigueur | Différenciation | Transposition | Critique | Chiffrage | Moyenne /5 | Verdict | 2xx/3xx | Accès limité | 404/410/DNS | Autres |
+|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|
+| 05 · Logement et urbanisme | 3 | 4 | 3 | 3 | 2 | 3,0 | À renforcer | 73,7 % | 2 | 7 | 1 |
+| 11 · Drogues et addictions | 2 | 4 | 3 | 4 | 2 | 3,0 | À renforcer | 72,0 % | 0 | 13 | 1 |
+| 02 · Industrie et souveraineté économique | 3 | 4 | 3 | 4 | 3 | 3,4 | À renforcer | 85,9 % | 5 | 0 | 5 |
+| 03 · Défense et armées | 3 | 3 | 4 | 4 | 3 | 3,4 | À renforcer | 76,7 % | 13 | 0 | 4 |
+| 06 · Travail et retraites | 4 | 4 | 3 | 4 | 3 | 3,6 | À renforcer | 61,5 % | 32 | 0 | 15 |
+| 18 · Europe et politique étrangère | 4 | 4 | 3 | 4 | 3 | 3,6 | À renforcer | 73,1 % | 16 | 0 | 2 |
+| 01 · Énergie et climat | 4 | 4 | 4 | 4 | 3 | 3,8 | À renforcer | 83,5 % | 13 | 0 | 1 |
+| 07 · Éducation et recherche | 4 | 4 | 4 | 4 | 3 | 3,8 | À renforcer | 49,4 % | 34 | 2 | 6 |
+| 08 · Santé et autonomie | 4 | 4 | 4 | 4 | 3 | 3,8 | À renforcer | 63,5 % | 15 | 1 | 11 |
+| 04 · Transports et mobilités | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 64,6 % | 28 | 1 | 6 |
+| 12 · Fiscalité et finances publiques | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 68,1 % | 16 | 0 | 7 |
+| 13 · Agriculture et alimentation | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 77,8 % | 10 | 1 | 5 |
+| 14 · Numérique et intelligence artificielle | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 85,7 % | 8 | 1 | 2 |
+| 15 · Culture, tourisme et aménagement | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 81,5 % | 12 | 0 | 3 |
+| 16 · Institutions et décentralisation | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 70,3 % | 13 | 1 | 5 |
+| 17 · Immigration et intégration | 4 | 4 | 4 | 4 | 4 | 4,0 | Solide | 74,6 % | 10 | 1 | 5 |
+| 09 · Justice et prisons | 4 | 4 | 4 | 5 | 4 | 4,2 | Solide | 65,7 % | 17 | 0 | 6 |
+| 10 · Sécurité et maintien de l'ordre | 4 | 5 | 4 | 4 | 4 | 4,2 | Solide | 64,5 % | 20 | 1 | 6 |
+
+## Contrôle des liens
+
+Sur 1 291 ressources distinctes, 1 204 ont renvoyé un code HTTP.
+
+| Résultat | Ressources | Part du corpus |
+|---|---:|---:|
+| Réponse 2xx ou redirection 3xx | 910 | 70,5 % |
+| Accès limité (401, 403, 429) | 262 | 20,3 % |
+| Introuvables (404, 410) ou DNS | 29 | 2,2 % |
+| Autres erreurs ou contrôles sans réponse | 90 | 7,0 % |
+
+HTTP 200 × 753 · HTTP 202 × 17 · HTTP 203 × 2 · HTTP 206 × 23 · HTTP 301 × 15 · HTTP 302 × 86 · HTTP 303 × 14 · HTTP 403 × 262 · HTTP 404 × 27 · HTTP 500 × 1 · HTTP 503 × 4.
+
+Les refus d’accès peuvent provenir d’une protection contre les robots. Un délai dépassé, un échec TLS et une erreur serveur restent à vérifier. Une erreur DNS indique que le nom ne se résolvait pas lors du contrôle.
+
+### Liens à remplacer par thème
+
+Chaque URL apparaît une fois par thème concerné et une fois dans le total global. Les fragments de page sont ignorés.
+
+#### 04 · Transports et mobilités (1)
+
+- 404 · <https://www.kimnet.nl/binaries/kimnet/documenten/publicaties/2019/11/5/the-bicycle%E2%80%91train-travellers-in-the-netherlands/The%2Bbicycle%E2%80%91train%2Btravellers%2Bin%2Bthe%2BNetherlands.pdf>
+
+#### 05 · Logement et urbanisme (7)
+
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJqj-mIHd6G6lO20QLBRa7JEZZaG8t4YHtQFQQnMYrmoNVmBmoxefuQBp2UPV5KnrfLg5x9kWaCp2bwK4IOLo4qBZAI-ow7d8YoYi8KnsCEErAx0LEpItIqdvvBMgEA1d3k0KzqUFdYviQ7vc-BgHlanj8ZJ9fgb65wIAHbWDNRKUNm6l02ZdBUsM4a1lZkxUb6HZpNAqJyzD3j4=>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENuDlwgeeVwSLYUVXJ2KcUisX0a-gtVgEGkaW98BnKH6c8Ab0z4BKJk7CN548llF5qmVmA192A7YxGt2I7_1Ap0awIkE5vkKd87jpBHtvTJz5RdyAbOG79zpR55AyaP_-9kGhAYem8ETN_saGT25G8Pn4WkZKZTg==>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETmt_-IVOte_TtyyqYfBU1Pf9ENS2zM5w-iiY5sPJ7W89F6TNqFEvQcrRxMRKdVB6S6muxImgRSaeqJ6xXaqmYBssBxy9pqzvMmw_PqwKdTorLb4UW-cz20fC4uozh--7bQSr-zSfyHg3mpVimFz_SqzS6hAQL4_EbQ==>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNTNhL30BSFME3mFx5xQGCy98pSA5ddZ7ShJHlLawYK28K9UhJL6L9-xSmjPmcwRu07wjG_h4jWOrxrSaE2iUDkT46X3osZk7z_IzsUmBqXwhbZHpdsbH7PKd1QeYwYpEhbjPGUEkK_-tGwxrQRv2hHOLwRoqXIoxtLm4ViKTlMeKMKAeHB54ubPF10dJhXexkYpb9jrY>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm71wQN0JuNYesPZcDXzuxyfjxWAINs4oxZYPMRBkrq9x9kKcXlz7X30fUInREVR3zWKWp1ykGaYz5eYOMS9MrbfT80ctRn7-IJdGqzyDlNifQihb1JvntydzxqNOOJnKdBx0qVDmc3vMcZJfkuoYkgZQcgmv0OpV7T0iW8VasAlKqglg>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqpn8hz7a4KlDhYXrNawnXwWruLyjfnB1uQb9Agk_sILw9JS7DMffTyrSJ0Qjj2NJfyv7jyHPUKSik0rUBywL8F_AfvDLzK7b7ZHesbE_cXRF6pkmt8yhhfVHLHzRk-0kDte_t6B_YT1lnqieZTXV8lLAS3vC2GWUKXyQ93eLEQ==>
+- 404 · <https://www.apur.org/fr/nos-travaux/encadrement-loyers-paris-effets-evaluation-paris-et-dans-5-autres-villes-regulees>
+
+#### 07 · Éducation et recherche (2)
+
+- 404 · <https://doi.org/10.48464/ni-26-52>
+- 404 · <https://www.education.gouv.fr/sites/default/files/2025-09/rers-2025-version-corrig-e-le-25-septembre-2025-441747.pdf>
+
+#### 08 · Santé et autonomie (1)
+
+- 404 · <https://www.anah.gouv.fr/sites/default/files/2025-04/202504_MPR-BilanTrimestriel-25T1.pdf>
+
+#### 10 · Sécurité et maintien de l'ordre (1)
+
+- DNS · <https://program-evaluation.ccomptes.fr/sites/default/files/2025-09/20250929-S2025-0802-Securite-JOP.pdf>
+
+#### 11 · Drogues et addictions (13)
+
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQgo1qG2Uyl7cn403EonL_ghpwndW5May05Imx55hn7L6yUCKOQgR-jhIgVQgHIHC_RR-kzKHAF-vnUd86CWySVbECAezBV_RibGuUu5GfPoyYU15BSe0sxY_odWP9JP6bd-5n88EWeIm21gzphS0hBV-61IKTO2J4JFKfLv7zUA7-UNJ4lQAa7ODCtGTpjogYvJt8K06fh0fEg38IKSSj9T6oEuihBx7>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXQ1N6scCnhpIQ10k1-tTpj2O4txKOc56I537QR30NEd6vSkgsEJt1AMAuJ07bJRJkHtdw6v9zQYRXY-y5Tb07vz_ddh_IU4ZUwtIvsdTd6oWQe_1JcbvoFkoq8Q5lIQLR9jO7dSRmk8yz2ZebkW7P4T2xHx-5HA==>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaIwBO8Zrisa9pFKx_cCdWJQpmctT14p1hQTSuHWYiq06qRqoAWHO2zQdEyGXK71gnbGS6hSIEsjRBbQfz9RWd2W_Pq7fXdQ0j1PvEJ5YhUQ5U3wXDx8p1x9XEu8Uj17Or4FLdXJi9W4q8B_2KMLkRYQ==>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMtx31yh8hHxtwLip4JVgjj--_JARljLuEJAQJIKRFvh8caHN6wIi7nRoNUkmAvCu8xptH8ugIOiDMUeLWA3c1rgnShZPLJ2Fsw0mBlzdc0QPzmAH-iiNtwd897_soMEf0Ho1dCaeZ7gfFj0rCn5PC-msMy6N0OEVVKo_H1eaPN21ncT5kytH7FQvPb6SVAt-FbDq734>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRRCt3_TLrOC9tp6zlZx35s7WNqUPmdL1bt59cKbk6iAJzrH35s7WNqUPmdL1bt59cKbk6iAJzrH-pFYqE0wJlB21U1qeCw9M4CjDgxA7qPzU6cM_yluapzBlv51Ct-xPUUaXe0HG4zmING435HDk3Yccn4VUJQ37mTBuM1wqs>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXsRxRPPucZAS7D4GCLCbWSvqb4T6eSCGtDzi3b4JOLk8hSeF5ATNvWeYcE5H4dN3PyTsGG6KzqHlLjwfPQq-kuB7RmWzLIIOXkvU6KzqHlLjwfPQq-kuB7RmWzLIIOXkvU6KzqHlLjwfPQq>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkb8PHBl12Ye5HmeiIRNCUTRkcjIKRz1vDM7W7N3hTmL87DKu5ZTuThQWXYZvj2_yVuc5GgeYyt2OJj2zKQXNPWFghMbYxmQCUVrY51L2hRWUauq54JchSJRTd3mD1KMjjpt3yPzdzIDks4_2jXVaN6AS6z9Nnh61CdlH2_Co5OmjdIJOcsTN2dyyW5IMDQVHe7dm9bs0MKi0IlOLQZyr5pxw4=>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmkoD6ihlRGVtEVka-Ny0YSMODgjyoQ0PUAjnQbZYoQErScD_PacAWdYuuhUruajOdZWdG6SXcq0v0RY146pzSXIhK0U6Teq2k3gnxj44LZAA-9wrU6n2vdm1OHuxRYU0jFJlgj712iUgBxCtwimAhy7OrvHA==>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlIv20EIEl3wIRNO7vC06wbcOIfNOKBy5YNQv07pifQe3P5PnKOGz8lo8nsrwWvXuaLNkMBM9n7iBRI5gMq269lOYePikcDNiGPbSk1u9-OPDGOPtu5DcJrm-BHGzdaW7SQa00WpIGR4MHU6wk22ekK7LHIJH_ytWiMweJi8GQV50xrKfzCA=>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOmqLCWPdaUriSkzrRqcTWMLxeM9eNvcHfHGACvbKtKSDQxevYKiC29eEnuNUHMzUxmXciXQjJ52DSv1nt1P3aSZQwvUFQU0T2yI_GF399ukEyDI3xo7WNUWy3BBdVzaZqa61QYZV-milSWOJorP3HL13ClabcJ__VMmDRPybv>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbx6fxTWvfS33sdW9t9Xa-HFUBLZY_xC9JzOPkEMjB60S6h510tSiT3aiM6fuHJIsBCl-GtH9sYrT7Ew2h-TlA6AKLOhP-g25uFMpU-H6g1qsV9Mq4SKOEwROL7RQg0I0uidY1X1LHS5K6wKbuBqobtTXXHTbfCCAiz3CYrmGY=>
+- 404 · <https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo3busWbJYDaeUrrmsNvbKoFrDIuz5tS2Xp3-4yffYXd9rlQqu2gdDfDIccUSBG7qNffqHjIrl5Oe7WlU9fJDKrv48hcNd4WtW31wg9_N09xyi55adzCyDFOpHab-T0P74IGAeZIp6DEuDmt4_a6Aiq7UGUlgpZLbtS70kGYjEZTTB5bafyg_cpWPNTmdxwRd6C5P6FQ==>
+- 404 · <https://www.ofdt.fr/publications/le-cout-social-des-drogues-estimation-en-france-en-2019>
+
+#### 13 · Agriculture et alimentation (1)
+
+- 404 · <https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/55_2025_cc.pdf>
+
+#### 14 · Numérique et intelligence artificielle (1)
+
+- DNS · <https://program-evaluation.ccomptes.fr/sites/default/files/2026-06/202606_RA2025_WEB.pdf>
+
+#### 16 · Institutions et décentralisation (1)
+
+- 404 · <https://www.efv.admin.ch/dam/efv/fr/dokumente/finanzausgleich/zahlen/2026/bericht-finanzausgleich-2026.pdf.download.pdf/bericht-fdk-2026-anhoerung-f.pdf>
+
+#### 17 · Immigration et intégration (1)
+
+- 404 · <https://www.sem.admin.ch/dam/sem/de/data/publiservice/berichte/monitoring-asyl/monitoring-asylsystem-2024.pdf.download.pdf/monitoring-asylsystem-2024-d.pdf>
 
 ## Méthode et limites
 
@@ -39,9 +117,7 @@ Chaque juré a examiné séparément le dossier, le manifeste et la quatrième n
 
 Le contrôle `validate_manifests.py --strict-all` a accepté les 18 thèmes. 5 références structurées sans URL. Les sources uniques sont les URL des dossiers et des manifestes, dédupliquées hors fragment. Le taux rapporte les premières réponses HTTP 2xx et 3xx à toutes les ressources citées, échecs DNS et délais dépassés compris. Une redirection ne certifie ni la destination ni le contenu. Un refus d’accès ne prouve pas qu’une page a disparu. Le contrôle ne valide pas les affirmations.
 
-Sur 1291 ressources, 0 réponses HTTP, dont 0 en 2xx ou 3xx. dns 2 · reseau_interdit 1289.
-
-**Mesure réseau incomplète.** La mention « n.m. » signale un taux non mesurable. Les restrictions locales ne sont pas imputables aux éditeurs des sources.
+Sur 1291 ressources, 1204 réponses HTTP, dont 910 en 2xx ou 3xx. 2xx 795 · 3xx 115 · acces_bloque 262 · connexion 22 · dns 2 · erreur_http 5 · introuvable 27 · timeout 57 · tls 6.
 
 - 05-logement-urbanisme · diagnostic_france.chiffres_cles[2] · SDES (Sitadel3)
 - 05-logement-urbanisme · diagnostic_france.chiffres_cles[3] · USH (RPLS) et Cour des comptes (RPA 2026)

@@ -7,9 +7,9 @@
   "scripts": {
     "launch": "npm install --no-fund --no-audit && npm run dev",
     "data": "uv run --no-sync python scripts/build_data.py",
-    "dev": "npm run data && vite --host 127.0.0.1 --open",
-    "build": "npm run data && tsc --noEmit && vite build",
-    "preview": "vite preview --host 127.0.0.1",
+    "dev": "npm run data && vite --configLoader runner --host 127.0.0.1 --open",
+    "build": "npm run data && tsc --noEmit && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner --host 127.0.0.1",
     "pretest": "npm run data",
     "test": "node --experimental-strip-types --test tests/engine.test.mjs",
     "qa": "node scripts/qa.mjs"

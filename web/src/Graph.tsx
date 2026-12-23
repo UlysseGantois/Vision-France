@@ -1,11 +1,10 @@
 import { useMemo, useRef, useState, type KeyboardEvent } from 'react'
-import { Heading, Modal, PoleMark, ThemeLink, ThemeSelect, data, themeById, themesIn, variantNames } from './shared'
+import { Heading, Modal, PoleMark, ThemeLink, ThemeSelect, data, themeById, themesIn, useNarrow, variantNames } from './shared'
 import { kinds, kindNames } from './engine'
 import type { Edge, Kind, Relations } from './types'
 import './graph.css'
 
 const labels: Record<Kind, string> = { conflit: 'Conflit bloquant', tension: 'Tension', synergie: 'Synergie' }
-const initialLimit = 12
 const pageSize = 20
 const number = (value: number) => value.toLocaleString('fr-FR')
 const themeTitle = (id: string) => themeById[id]?.title ?? id
@@ -50,16 +49,25 @@ function edgePath(bundle: Bundle) {
   }
   const length = Math.hypot(to.x - from.x, to.y - from.y)
   const bend = 12 + length * .09 + kinds.indexOf(bundle.kind) * 17
-  const control = {
-    x: (from.x + to.x) / 2 - (to.y - from.y) / length * bend,
-    y: (from.y + to.y) / 2 + (to.x - from.x) / length * bend,
+  const curve = (offset: number) => {
+    const control = {
+      x: (from.x + to.x) / 2 - (to.y - from.y) / length * offset,
+      y: (from.y + to.y) / 2 + (to.x - from.x) / length * offset,
+    }
+    const start = advance(from, control, nodeRadius + 2)
+    const end = advance(to, control, nodeRadius + 5)
+    const midpoint = { x: (start.x + 2 * control.x + end.x) / 4, y: (start.y + 2 * control.y + end.y) / 4 }
+    const path = `M ${start.x} ${start.y} Q ${control.x} ${control.y} ${end.x} ${end.y}`
+    return { path, midpoint }
   }
-  const start = advance(from, control, nodeRadius + 2)
-  const end = advance(to, control, nodeRadius + 5)
-  return {
-    path: `M ${start.x} ${start.y} Q ${control.x} ${control.y} ${end.x} ${end.y}`,
-    midpoint: { x: (start.x + 2 * control.x + end.x) / 4, y: (start.y + 2 * control.y + end.y) / 4 },
+  // Garder le bouton central hors des nœuds, y compris pour deux thèmes voisins.
+  for (const offset of [bend, -bend, 70, -70, 110, -110]) {
+    const candidate = curve(offset)
+    const { x, y } = candidate.midpoint
+    if (x > 34 && x < 670 && y > 14 && y < 500 &&
+        [...positions.values()].every(p => Math.hypot(p.x - x, p.y - y) > 39)) return candidate
   }
+  return curve(bend)
 }
 
 function activate(event: KeyboardEvent<SVGElement>, action: () => void) {
@@ -132,6 +140,8 @@ function LinkList({ links, page, setPage, open, name }: {
 }
 
 export function Graph({ relations }: { relations: Relations }) {
+  const mobile = useNarrow(700)
+  const initialLimit = mobile ? 6 : 12
   const [pole, setPole] = useState('')
   const [theme, setTheme] = useState('')
   const [kind, setKind] = useState<Kind | ''>('')
@@ -262,11 +272,11 @@ export function Graph({ relations }: { relations: Relations }) {
         <div className="graph-drawing">
           <div className={`graph-svg-scroll ${zoom ? 'zoomed' : ''}`}
             role={zoom ? 'region' : undefined} aria-label={zoom ? 'Carte agrandie, défilement horizontal' : undefined} tabIndex={zoom ? 0 : undefined}>
-          <svg className="graph-svg" viewBox="0 0 704 514" role="group" aria-labelledby="graph-svg-title graph-svg-description">
+          <svg className="graph-svg" viewBox={mobile ? '20 0 664 514' : '0 0 704 514'} role="group" aria-labelledby="graph-svg-title graph-svg-description">
             <title id="graph-svg-title">Réseau des thèmes politiques</title>
             <desc id="graph-svg-description">Les cercles représentent les thèmes. Les flèches regroupent les relations de même origine, cible et nature. Sélectionnez une flèche pour en lire les détails.</desc>
             <defs>{kinds.map(value => <marker key={value} id={`graph-head-${value}`}
-              markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+              viewBox="0 0 7 7" markerWidth={mobile ? 12 : 7} markerHeight={mobile ? 12 : 7} refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
               <path className={`graph-head ${value}`} d="M0,0 L7,3.5 L0,7 Z" />
             </marker>)}</defs>
             {sectors.map(({ pole: sector, start, end }) =>

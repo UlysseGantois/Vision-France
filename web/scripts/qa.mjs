@@ -8,7 +8,9 @@ const sizes = { desktop: { width: 1440, height: 900 }, mobile: { width: 390, hei
 
 export async function inspect(browser, url, prepare = null) {
   await mkdir(directory, { recursive: true })
-  const { programs } = JSON.parse(await readFile(new URL('../src/generated/catalog.json', import.meta.url), 'utf8'))
+  const { programs, http, themes } = JSON.parse(await readFile(new URL('../src/generated/catalog.json', import.meta.url), 'utf8'))
+  const rate = value => value.taux == null ? 'Non mesuré' :
+    (100 * value.taux).toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %'
   assert.equal(programs.length, 4)
   const results = { preview: prepare ? 'local hors Vite' : 'vite preview', consoleErrors: [], pageErrors: [], failedAssets: [], overflow: [], captures: [] }
   for (const [size, viewport] of Object.entries(sizes)) {
@@ -53,10 +55,21 @@ export async function inspect(browser, url, prepare = null) {
     try {
       await view('cockpit', 'cockpit')
       assert.equal(await page.locator('.topic-row').count(), 18)
+      assert.equal(await page.locator('.stats strong').nth(2).textContent(), rate(http))
+      for (const theme of themes) {
+        const row = page.locator('.topic-row[href="#theme/' + theme.id + '"]')
+        assert((await row.locator('.meta').textContent()).endsWith(rate(theme.audit.http)), theme.id)
+      }
+      if (!prepare) {
+        const script = await page.locator('script[type="module"][src]').first().getAttribute('src')
+        assert.match(script, /assets\/[^/]+\.js$/, 'Le script doit appartenir au bundle Vite')
+        results.bundle = script
+      }
       await snapshot('01-cockpit')
       const filter = page.locator('.check input')
       await filter.check()
       assert.equal(await page.locator('.topic-row .SOLID').count(), 0)
+      assert.equal(await page.locator('.topic-row').count(), themes.filter(t => t.audit.verdict !== 'SOLID').length)
       await filter.uncheck()
       await page.locator('.topic-row').first().click()
       await page.locator('[data-view="reader"]').waitFor()
@@ -87,8 +100,18 @@ export async function inspect(browser, url, prepare = null) {
       await page.keyboard.press('Escape')
       await page.locator('#tab2').click()
       await page.locator('.link-row').first().waitFor()
-      await page.locator('.detail label select').selectOption({ index: 1 })
-      assert(await page.locator('.link-row').count() > 0)
+      const sourceFilter = page.locator('.detail label select')
+      const allLinks = await page.locator('.link-row').count()
+      await page.locator('.detail h2').last().evaluate(el => el.scrollIntoView())
+      await snapshot('02-sources', false)
+      let filtered = 0
+      for (const value of await sourceFilter.locator('option').evaluateAll(options => options.map(o => o.value).filter(Boolean))) {
+        await sourceFilter.selectOption(value)
+        const n = await page.locator('.link-row').count()
+        assert(n > 0)
+        filtered += n
+      }
+      assert.equal(filtered, allLinks)
       await view('programme', 'program')
       assert.equal(await page.locator('.choice-row select').count(), 18)
       const presets = page.locator('[data-preset]')
@@ -139,6 +162,11 @@ export async function inspect(browser, url, prepare = null) {
       await snapshot('05-carte')
       await page.locator('.graph-map').evaluate(el => el.scrollIntoView({ block: 'center' }))
       await snapshot('05-reseau', false)
+      const covered = await page.locator('svg [data-edge]').evaluateAll(nodes => nodes.filter(node => {
+        const { x, y, width, height } = node.getBoundingClientRect()
+        return document.elementFromPoint(x + width / 2, y + height / 2) !== node
+      }).map(node => node.getAttribute('aria-label')))
+      assert.deepEqual(covered, [], 'Les boutons du réseau initial doivent être accessibles au pointeur')
       await page.locator('svg [data-edge]').first().click()
       await page.locator('dialog[open]').waitFor()
       await snapshot('05-detail', false)
@@ -174,7 +202,7 @@ export async function inspect(browser, url, prepare = null) {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { chromium } = await import('playwright')
   const { preview } = await import('vite')
-  const server = await preview({ preview: { host: '127.0.0.1', port: 4173, strictPort: true } })
+  const server = await preview({ configLoader: 'runner', preview: { host: '127.0.0.1', port: 4173, strictPort: true } })
   let browser
   try {
     browser = await chromium.launch({ channel: process.env.PW_CHANNEL || (process.platform === 'win32' ? 'msedge' : undefined) })

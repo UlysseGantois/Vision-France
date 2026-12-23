@@ -8,6 +8,23 @@ const { themes, programs, poles, ready } = read('src/generated/catalog.json')
 const relations = read('public/data/relations.json')
 const reference = read('public/data/comparison.json')
 
+test('mesures HTTP du catalogue et statuts par ressource conformes à l’audit', () => {
+  const audit = read('../synthese/audit-qualite.json')
+  const catalog = read('src/generated/catalog.json')
+  assert.deepEqual(catalog.http, audit.http)
+  assert.equal(catalog.date, audit.date_utc)
+  for (const t of themes) {
+    const grade = audit.themes.find(r => r.theme_id === t.id)
+    assert.deepEqual(t.audit.http, grade.http)
+    assert.equal(t.audit.verdict, grade.verdict)
+    assert.equal(t.audit.moyenne, grade.moyenne)
+    const { sources } = read('public/data/' + t.id + '.json')
+    assert.deepEqual(Object.keys(sources), grade.urls)
+    for (const [url, status] of Object.entries(sources))
+      assert.deepEqual(status, audit.liens[url.split('#')[0]])
+  }
+})
+
 test('18 dossiers complets, 72 options, 4 pôles', () => {
   assert.equal(themes.length, 18)
   assert.equal(poles.length, 4)

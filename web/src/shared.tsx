@@ -14,6 +14,18 @@ export const rate = (http: Coverage) => http.taux == null ? 'Non mesuré' : num(
 export const clean = (key: string) => key.replaceAll('_', ' ')
 export const verdicts = { SOLID: 'Solide', A_RENFORCER: 'À renforcer', A_REFAIRE: 'À refaire' }
 export const go = (path: string) => { window.location.hash = path }
+export function useNarrow(width = 720) {
+  const query = `(max-width: ${width}px)`
+  const [narrow, set] = useState(() => matchMedia(query).matches)
+  useEffect(() => {
+    const media = matchMedia(query)
+    const update = () => set(media.matches)
+    update()
+    media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [query])
+  return narrow
+}
 export function Badge({ value }: { value: Verdict }) {
   return <span className={'badge ' + value} title={value}>{verdicts[value]}</span>
 }
@@ -34,7 +46,7 @@ export function Heading({ kicker, children, description }: { kicker: string; chi
 
 export function Reference({ source }: { source: Source }) {
   return source.url && /^https?:\/\//i.test(source.url)
-    ? <a href={source.url} target="_blank" rel="noreferrer">{source.source} ↗</a>
+    ? <a href={source.url} target="_blank" rel="noreferrer">{source.source}&nbsp;↗</a>
     : <span>{source.source}</span>
 }
 

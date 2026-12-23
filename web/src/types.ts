@@ -6,7 +6,7 @@ export type Impact = Record<`depenses_${Level}` | `recettes_${Level}` | 'solde_n
 }
 export type Option = { id: string; name: string; axis: string; budget: Impact; macro: Record<string, string> }
 export type Verdict = 'SOLID' | 'A_RENFORCER' | 'A_REFAIRE'
-export type Coverage = { total: number; controles: number; accessibles: number; taux: number | null; statuts: Record<string, number> }
+export type Coverage = { total: number; controles: number; accessibles: number; taux: number | null; statuts: Partial<Record<string, number>> }
 export type Theme = {
   id: string; title: string; pole: string; options: Option[]
   audit: {

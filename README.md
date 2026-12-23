@@ -29,7 +29,7 @@ uv run --no-sync python scripts/aggregate_audit.py
 npm.cmd --prefix web run dev
 ```
 
-Le contrôle réseau traite au plus deux requêtes simultanées par hôte. Il conserve les diagnostics et retourne un code non nul si la mesure reste incomplète. Vérifier la sortie avant l’agrégation. Si les dossiers ou la synthèse ont changé, il faut actualiser les évaluations concernées et leurs empreintes. L’agrégation refuse de reporter automatiquement les anciennes notes.
+Le contrôle réseau traite au plus deux requêtes simultanées par hôte. Il conserve les diagnostics et retourne un code non nul si la mesure reste incomplète. Vérifier la sortie avant l’agrégation. Le [rapport par thème](synthese/rapport-audit.md#contrôle-des-liens) distingue les réponses 2xx/3xx, les refus d’accès, les erreurs 404/410 ou DNS et les autres incidents. Le champ `bilan_liens` du JSON donne les codes, les parts sur l’ensemble des ressources et les URL à remplacer. Si les dossiers ou la synthèse ont changé, il faut actualiser les évaluations concernées et leurs empreintes. L’agrégation refuse de reporter automatiquement les anciennes notes.
 
 ## Vérifier la livraison
 
@@ -40,6 +40,6 @@ npm.cmd --prefix web run build
 npm.cmd --prefix web run qa
 ```
 
-La commande de recette démarre la prévisualisation Vite sur le port 4173, parcourt les cinq vues dans Playwright, écrit les captures 1440 × 900 et 390 × 844 et le bilan dans [web/qa-screenshots](web/qa-screenshots/), puis ferme le navigateur et le serveur. Elle utilise Edge sous Windows. Sur les autres systèmes, installer Chromium depuis `web/` avec `npx playwright install chromium`. La variable `PW_CHANNEL` permet de choisir un autre canal disponible.
+Vite charge sa configuration avec `runner` pour fonctionner aussi dans un répertoire dont les parents ne sont pas tous lisibles. La commande de recette démarre la prévisualisation du build sur le port 4173, vérifie le script compilé et les 18 taux, parcourt les cinq vues dans Playwright, écrit les captures 1440 × 900 et 390 × 844 et le bilan dans [web/qa-screenshots](web/qa-screenshots/), puis ferme le navigateur et le serveur. Elle utilise Edge sous Windows. Sur les autres systèmes, installer Chromium depuis `web/` avec `npx playwright install chromium`. La variable `PW_CHANNEL` permet de choisir un autre canal disponible.
 
 L’[architecture éditoriale](web/DESIGN_SPEC.md) décrit les parcours et conventions. Les données compilées dans `web/src/generated/` et `web/public/data/` sont régénérables et exclues de Git.

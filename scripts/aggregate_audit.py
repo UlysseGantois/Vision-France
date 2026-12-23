@@ -1,10 +1,11 @@
 """Assembler les avis isolés des jurés sans réévaluer les réponses."""
 
 import json
+from collections import Counter
 from statistics import mean
 
 from audit_deterministe import (DETERMINISTIC, OUT, ROOT, SNAPSHOT, SYNTHESIS_FILES, THEME_FILES,
-                                fingerprints, summary, synthesis)
+                                fingerprints, resource, summary, synthesis)
 from audit_manifests import atomic_write, encode_json, invalid_number, unique_keys
 
 AXES = (
@@ -13,6 +14,39 @@ AXES = (
 )
 VERDICTS = {"SOLID": "Solide", "A_RENFORCER": "À renforcer", "A_REFAIRE": "À refaire"}
 PROFILE = ("gpt-6.3-astra", "xhigh")
+GROUPS = {
+    "ok": "Réponse 2xx ou redirection 3xx",
+    "acces_bloque": "Accès limité (401, 403, 429)",
+    "morts": "Introuvables (404, 410) ou DNS",
+    "autres": "Autres erreurs ou contrôles sans réponse",
+}
+
+
+def link_review(links, results, http):
+    """Calcul sur les ressources distinctes, y compris les échecs hors HTTP."""
+    counts, codes, broken = Counter(), Counter(), []
+    for url in sorted({resource(link) for link in links}):
+        result = results[url]
+        status = result["statut"]
+        if "http" in result:
+            codes[str(result["http"])] += 1
+        if status in ("2xx", "3xx"):
+            group = "ok"
+        elif status == "acces_bloque":
+            group = "acces_bloque"
+        elif status in ("introuvable", "dns"):
+            group = "morts"
+            broken.append({"url": url, "motif": str(result.get("http", "DNS"))})
+        else:
+            group = "autres"
+        counts[group] += 1
+    return {
+        "codes_http": dict(sorted(codes.items())),
+        "repartition": {k: {"nombre": counts[k],
+                             "taux": counts[k] / http["total"] if http["taux"] is not None else None}
+                        for k in GROUPS},
+        "urls_mortes": broken,
+    }
 
 
 def review(row, theme_id):
@@ -77,6 +111,8 @@ def verify_inputs(facts):
             raise ValueError(f"{tid} — décompte HTTP incohérent")
     if summary(links, facts["liens"]) != facts["http"]:
         raise ValueError("Décompte HTTP global incohérent")
+    if {resource(link) for link in links} != set(facts["liens"]):
+        raise ValueError("Les ressources contrôlées divergent du corpus")
 
 
 def assemble():
@@ -86,10 +122,12 @@ def assemble():
     if len(titles) != 18 or [r["theme_id"] for r in facts["themes"]] != list(titles):
         raise ValueError("Audit incompatible avec la taxonomie")
     verify_inputs(facts)
+    facts["bilan_liens"] = link_review(facts["liens"], facts["liens"], facts["http"])
     for row in facts["themes"]:
         tid = row["theme_id"]
         jury = review(read(OUT / "jury" / f"{tid}.json"), tid)
         row.update(jury, titre=titles[tid])
+        row["bilan_liens"] = link_review(row["urls"], facts["liens"], row["http"])
     facts["jury"] = {"profil": "jury-editorial", "modele": PROFILE[0], "effort": PROFILE[1],
                      "execution": "18 sous-agents natifs en contextes indépendants",
                      "protocole": "scripts/jury_editorial.md", "axes": list(AXES)}
@@ -104,6 +142,34 @@ def fr(n):
 
 def rate(http):
     return "n.m." if http["taux"] is None else fr(100 * http["taux"]) + " %"
+
+
+def network_report(facts):
+    review = facts["bilan_liens"]
+    total, checked = (format(facts["http"][key], ",").replace(",", " ") for key in ("total", "controles"))
+    lines = ["## Contrôle des liens", "",
+             f"Sur {total} ressources distinctes, {checked} ont renvoyé un code HTTP.", "",
+             "| Résultat | Ressources | Part du corpus |", "|---|---:|---:|"]
+    for key, title in GROUPS.items():
+        group = review["repartition"][key]
+        lines.append(f"| {title} | {group['nombre']} | {rate(group)} |")
+    if review["codes_http"]:
+        lines += ["", " · ".join(f"HTTP {code} × {n}" for code, n in review["codes_http"].items()) + "."]
+    lines += ["", "Les refus d’accès peuvent provenir d’une protection contre les robots. "
+              "Un délai dépassé, un échec TLS et une erreur serveur restent à vérifier. "
+              "Une erreur DNS indique que le nom ne se résolvait pas lors du contrôle.", "",
+              "### Liens à remplacer par thème", "",
+              "Chaque URL apparaît une fois par thème concerné et une fois dans le total global. "
+              "Les fragments de page sont ignorés.", ""]
+    for row in facts["themes"]:
+        broken = row["bilan_liens"]["urls_mortes"]
+        if broken:
+            lines += [f"#### {row['theme_id'][:2]} · {row['titre']} ({len(broken)})", ""]
+            lines.extend(f"- {item['motif']} · <{item['url']}>" for item in broken)
+            lines.append("")
+    if not review["urls_mortes"]:
+        lines += ["Aucune erreur 404, 410 ou DNS observée.", ""]
+    return lines
 
 
 def report(facts):
@@ -125,14 +191,17 @@ def report(facts):
         "## Ordre de reprise", "",
         "Les notes mesurent la solidité de l’argumentation. Elles ne départagent pas les choix politiques. "
         "À moyenne égale, les numéros des thèmes fixent l’ordre de lecture.", "",
-        "| Thème | Rigueur | Différenciation | Transposition | Critique | Chiffrage | Moyenne /5 | Verdict | Liens accessibles |",
-        "|---|---:|---:|---:|---:|---:|---:|---|---:|",
+        "| Thème | Rigueur | Différenciation | Transposition | Critique | Chiffrage | Moyenne /5 | Verdict | 2xx/3xx | Accès limité | 404/410/DNS | Autres |",
+        "|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|",
     ]
     for row in ranking:
         scores = " | ".join(str(row["axes"][k]["note"]) for k in AXES)
+        parts = row["bilan_liens"]["repartition"]
         lines.append(f"| {row['theme_id'][:2]} · {row['titre']} | {scores} | {fr(row['moyenne'])} "
-                     f"| {VERDICTS[row['verdict']]} | {rate(row['http'])} |")
-    lines += ["", "## Méthode et limites", "",
+                     f"| {VERDICTS[row['verdict']]} | {rate(row['http'])} | {parts['acces_bloque']['nombre']} "
+                     f"| {parts['morts']['nombre']} | {parts['autres']['nombre']} |")
+    lines += ["", *network_report(facts)]
+    lines += ["## Méthode et limites", "",
               "Chaque juré a examiné séparément le dossier, le manifeste et la quatrième note de critique. "
               "La moyenne arithmétique donne le même poids aux cinq axes. Un axe à 1 ou moins ou une moyenne "
               "sous 2,5 impose une refonte. Une moyenne d’au moins 4 sans note inférieure à 3 donne le verdict solide. "

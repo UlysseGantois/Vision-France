@@ -1,21 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
-import { Badge, BudgetTable, Modal, Reference, ThemeSelect, amount, clean, data, go, num, rate, themesIn } from './shared'
+import { Badge, BudgetTable, Modal, Reference, ThemeSelect, amount, clean, data, go, num, rate, themesIn, useNarrow } from './shared'
 import { budgetOf } from './engine'
 import type { Theme, Topic, Variant } from './types'
 import { Markdown } from './Markdown'
 
 const tabs = ['Comparateur de variantes', 'Dossier complet', 'Idées reçues & sources']
 const shortTabs = ['Variantes', 'Dossier', 'Idées & sources']
-function useNarrow() {
-  const [narrow, set] = useState(() => matchMedia('(max-width: 720px)').matches)
-  useEffect(() => {
-    const media = matchMedia('(max-width: 720px)')
-    const update = () => set(media.matches)
-    media.addEventListener('change', update)
-    return () => media.removeEventListener('change', update)
-  }, [])
-  return narrow
-}
 const axes: Record<string, string> = {
   rigueur_empirique: 'Rigueur empirique', differenciation_variantes: 'Différenciation des variantes',
   transposabilite_france: 'Transposition en France', integration_avocat_du_diable: 'Traitement des objections',
@@ -102,7 +92,7 @@ function Sources({ topic, theme }: { topic: Topic; theme: Theme }) {
       {[...new Set(links.map(([, v]) => v.statut))].map(s => <option key={s} value={s}>{statuses[s] ?? s}</option>)}</select></label>
     {links.filter(([, v]) => !filter || v.statut === filter).map(([url, v]) =>
       <div className="link-row" key={url}>
-        <a href={url} target="_blank" rel="noreferrer">{names.get(url) || url} ↗</a>
+        <a href={url} target="_blank" rel="noreferrer">{names.get(url) || url}&nbsp;↗</a>
         <span className="meta">{v.http} {statuses[v.statut] ?? v.statut}</span>
       </div>)}
     {references.filter(ref => !ref.url).map((ref, i) => <p key={i}>{ref.source} · URL non fournie</p>)}

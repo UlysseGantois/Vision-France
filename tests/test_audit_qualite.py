@@ -349,6 +349,30 @@ def test_dns_outage_does_not_count_as_http(modules):
     assert totals["taux"] is None
 
 
+def test_link_breakdown_separates_blocked_and_unconfirmed_failures(modules):
+    audit, aggregate = modules
+    results = {f"https://example.org/{code}": {"http": code, "statut": audit.status(code)}
+               for code in (200, 302, 401, 403, 429, 404, 410, 503)}
+    for key in ("dns", "timeout", "tls", "connexion"):
+        results[f"https://example.org/{key}"] = {"statut": key}
+    urls = [*results, "https://example.org/404#page=1", "https://example.org/404#page=2"]
+    review = aggregate.link_review(urls, results, audit.summary(urls, results))
+    assert review["codes_http"]["403"] == 1
+    assert sum(review["codes_http"].values()) == 8
+    assert review["repartition"] == {
+        "ok": {"nombre": 2, "taux": 2 / 12}, "acces_bloque": {"nombre": 3, "taux": 3 / 12},
+        "morts": {"nombre": 3, "taux": 3 / 12}, "autres": {"nombre": 4, "taux": 4 / 12},
+    }
+    assert review["urls_mortes"] == [
+        {"url": "https://example.org/404", "motif": "404"},
+        {"url": "https://example.org/410", "motif": "410"},
+        {"url": "https://example.org/dns", "motif": "DNS"},
+    ]
+    results["https://example.org/404"] = {"statut": "reseau_interdit"}
+    review = aggregate.link_review(urls, results, audit.summary(urls, results))
+    assert all(v["taux"] is None for v in review["repartition"].values())
+
+
 def test_hard_conflict_is_counted_and_rejected(modules):
     audit, _ = modules
     directory = audit.synthesis()
