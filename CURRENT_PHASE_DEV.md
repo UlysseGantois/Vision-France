@@ -2,7 +2,7 @@
 
 > **Rôle de ce fichier** : brief opérationnel vivant et autosuffisant pour l’orchestrateur **`Gemini Neon (Medium)`** (`agy`).  
 > **Branche Git active** : `feat/v2-recadrage-ux-politique` *(renommée depuis `feat/v2-ux-programmes-politiques`)*.  
-> **État actuel** : audits **`-1.0` → `-1.3` TERMINÉS** (`5982c7f`), **Vague 1 (`12`, `18`) VALIDÉE** (`dbc92a5`, contre-audit `Neon High` PASS), **Vague 2 (`01`, `03`, `06`, `08`, `13`, `14`, `17`) VALIDÉE** (`c029f22`) et **Vague 3 (`02`, `04`, `05`, `11`, `15`, `16`) VALIDÉE** (`89a8ed9`, `validate_manifests.py --strict-all` `18/18` OK, poussée sur `origin`). **Prochaine étape : Vague 4.**  
+> **État actuel** : **Phase -1 (Vagues 1 → 4) TERMINÉE** sur `feat/v2-recadrage-ux-politique` — audits **`-1.0` → `-1.3`** (`5982c7f`), **Vague 1** (`dbc92a5`), **Vague 2** (`c029f22`), **Vague 3** (`89a8ed9`) et **Vague 4** (`2a9f037` : Étape 2 différentielle + rééquilibrage Couche 1, `jury-editorial` V2 `7/9` `SOLID` et `8/9` à `5/5` en différenciation, `validate_manifests --strict-all` `18/18` OK, `check_synthese.py` OK, `passage_budgetaire.py` OK). **Point ouvert pour recalibrage dédié** : `simulate_macro_trajectories.py` et `tests/test_simulate_macro_trajectories.py` (invariants V1 `105` conditions / `P2-01=2,02` / `P2-12` CFE).  
 > **Périmètre interdit** : aucune modification dans `web/`, `politique/`, `HISTORIQUE.md` ou `TECHNICAL.md` (ces deux derniers portent des modifications locales de l’utilisateur).
 
 ---
@@ -83,4 +83,4 @@
 - [x] **Vague 1** (`12`, `18`) — `dbc92a5` (`12` : `17 217` mots, Axe A `2→5`, Axe B `2→4`, soldes `[−29,54 ; +35,0]` ; `18` : `17 742` mots, Axe A `2→4`, Axe B `1→4`, soldes `[−1,401 ; −4,102]` ; `validate_manifests.py` OK + contre-audit `Neon High` PASS).
 - [x] **Vague 2** (`01`, `03`, `06`, `08`, `13`, `14`, `17`) — `c029f22` (`7/7` thèmes `REFONTE_PARTIELLE` validés par `validate_manifests.py`, `7/7` en-têtes `## Résumé structuré (handoff)` vérifiés, poussé sur `origin/feat/v2-recadrage-ux-politique`).
 - [x] **Vague 3** (`02`, `04`, `05`, `11`, `15`, `16`) — `89a8ed9` (`6/6` thèmes `REEQUILIBRAGE_LEGER` validés, `validate_manifests.py --strict-all` = `18/18` OK, poussé sur `origin/feat/v2-recadrage-ux-politique`).
-- [ ] **Vague 4** (Étape 2 différentielle + rééquilibrage synthèse + suite de vérifications + jury final).
+- [x] **Vague 4** (Étape 2 différentielle + rééquilibrage synthèse + vérifications + jury V2) — `2a9f037` (Étape 2 différentielle publiée avec handoffs critiques, rééquilibrage Couche 1 de `_resume.md` et `scenarios-globaux.md`, `jury-editorial` V2 sur 9 thèmes refondus = `7/9` `SOLID` et `8/9` à `5/5` en différenciation, `validate_manifests --strict-all` `18/18` OK, `check_synthese.py` OK, `passage_budgetaire.py` OK ; point ouvert recalibrage dédié : `simulate_macro_trajectories.py` et `tests/test_simulate_macro_trajectories.py` encodant encore les invariants V1 `105` conditions / `P2-01=2,02` / `P2-12` CFE).
