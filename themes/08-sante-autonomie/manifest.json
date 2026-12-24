@@ -1,636 +1,530 @@
 {
   "theme_id": "08-sante-autonomie",
   "titre": "Santé et autonomie",
-  "date_generation": "2026-12-23",
+  "date_generation": "2026-12-21",
   "diagnostic_france": {
-    "constat_synthetique": "La France combine une mutualisation étendue du risque sanitaire et de bonnes performances curatives avec une pénurie territorialement concentrée de temps médical, des déficits hospitaliers récurrents et une fragmentation des responsabilités financières. La progression démographique de la perte d'autonomie accentue les besoins en personnel dans des activités difficilement automatisables. Les dépenses de santé représentent 11,8 % du PIB en 2025, mais l'accessibilité aux généralistes varie d'un facteur supérieur à quatre entre les déciles territoriaux extrêmes. Les principaux leviers structurels concernent la rémunération des capacités disponibles, la simplification du financement des soins courants, la coordination territoriale et l'organisation du maintien à domicile. Les effets budgétaires de la prévention, des substitutions ambulatoires et de la simplification administrative demeurent incertains. L'arbitrage normatif oppose quatre garanties prioritaires : présence effective des professionnels, égalité financière d'accès, continuité territoriale des parcours et liberté individuelle de choix des prestations d'autonomie. Les quatre variantes constituent des alternatives exclusives au droit constant.",
+    "constat_synthetique": "La France obtient de bons résultats moyens pour la mortalité évitable par les traitements, alors que les besoins médicaux insatisfaits déclarés dépassent la moyenne de l’OCDE. Le remboursement, la disponibilité d’une équipe et la continuité du suivi déterminent ensemble l’accès aux soins. Le vieillissement accentue la concurrence pour le temps des professionnels entre hôpital, médecine de ville, établissements et domicile. L’ampleur des recrutements possibles et du recours supplémentaire reste incertaine. Les quatre variantes exclusives privilégient respectivement la sécurité des permanences, l’égalité de couverture, la responsabilité locale de l’accès et le libre choix du lieu de vie. Le dossier emploie les identifiants reseau-hospitalier-etat, grande-securite-sociale, responsabilite-territoriale et autonomie-choisie. Le format de sortie imposé utilise une autre nomenclature pour le thème et les rubriques. Les références et les estimations proviennent du dossier fourni, sans vérification externe ni validation automatisée.",
     "chiffres_cles": [
       {
-        "indicateur": "Dépense courante de santé au sens international (DCSi)",
-        "valeur": "353,2 Md€, soit 11,8 % du PIB",
-        "annee": "2025",
-        "source": "DREES, Les dépenses de santé en 2025, édition 2026, fiche 1",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=24"
+        "indicateur": "Mortalité standardisée évitable par les traitements",
+        "valeur": "48 décès pour 100 000 habitants en France, contre 77 en moyenne OCDE",
+        "annee": "2025, année de publication",
+        "source": "OCDE, Health at a Glance 2025, fiche France",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/france_fea63dd5-en.html"
       },
       {
-        "indicateur": "Consommation de soins et de biens médicaux (CSBM)",
-        "valeur": "256,5 Md€, dont 203,3 Md€ financés par les administrations publiques",
-        "annee": "2025",
-        "source": "DREES, Les dépenses de santé en 2025, édition 2026",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=24"
+        "indicateur": "Besoins médicaux insatisfaits déclarés",
+        "valeur": "4,1 % en France, contre 3,4 % en moyenne OCDE",
+        "annee": "2025, année de publication",
+        "source": "OCDE, Health at a Glance 2025, fiche France",
+        "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/france_fea63dd5-en.html"
       },
       {
-        "indicateur": "Dépenses de soins de médecine générale",
-        "valeur": "12,072 Md€, dont 1,788 Md€ financés par les complémentaires et 0,782 Md€ par les ménages",
-        "annee": "2025",
-        "source": "DREES, Les dépenses de santé en 2025, édition 2026, tableau 5, p. 95",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=95"
+        "indicateur": "Patients sans médecin traitant dans le champ étudié du régime général",
+        "valeur": "12,2 %, soit 6,7 millions de patients, dont 714 000 en affection de longue durée. Le périmètre du régime a évolué depuis 2015.",
+        "annee": "2022-09",
+        "source": "Cour des comptes, Organisation territoriale des soins de premier recours, 2024, tableau 4",
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-05/20240513-Organisation_territoriale-soins-premier-recours.pdf#page=46"
       },
       {
-        "indicateur": "Charges de gestion des organismes complémentaires",
-        "valeur": "9,2 Md€",
-        "annee": "2025",
-        "source": "DREES, Les dépenses de santé en 2025, édition 2026, p. 183",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=183"
-      },
-      {
-        "indicateur": "Déficit de la branche maladie",
-        "valeur": "Environ 15,9 Md€",
-        "annee": "2025",
-        "source": "CNAM, Financement et comptes de l'Assurance maladie 2025",
-        "url": "https://www.assurance-maladie.ameli.fr/nous-connaitre/comment-lassurance-maladie-est-elle-financee"
-      },
-      {
-        "indicateur": "Rendement d'un point de cotisation patronale déplafonnée du secteur privé affilié au régime général",
-        "valeur": "7,4 Md€",
-        "annee": "2025",
-        "source": "Commission des comptes de la Sécurité sociale, rapport de mai 2026, p. 48",
-        "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf#page=48"
+        "indicateur": "Mortalité annuelle des hommes à 50 ans selon le niveau de vie",
+        "valeur": "8,3 ‰ parmi les 5 % les plus modestes et 1,2 ‰ parmi les 5 % les plus aisés",
+        "annee": "2020–2024",
+        "source": "Insee, longévité selon le niveau de vie, 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8679561"
       },
       {
         "indicateur": "Espérance de vie sans incapacité à 65 ans",
         "valeur": "11,8 ans pour les femmes et 10,5 ans pour les hommes",
         "annee": "2024",
-        "source": "DREES, Études et Résultats n° 1363, janvier 2026",
-        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-01/ER1363_esperance_de_vie_sans_incapacit%C3%A9_0.pdf#page=1"
+        "source": "DREES, Études et Résultats, 2026, espérance de vie sans incapacité",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-01/ER1363_esperance_de_vie_sans_incapacit%C3%A9_0.pdf#page=2"
       },
       {
-        "indicateur": "Accessibilité potentielle localisée aux médecins généralistes",
-        "valeur": "3,3 consultations accessibles par an et par habitant en moyenne. Déciles extrêmes de 1,3 et 5,7, rapport publié de 4,3 avant arrondi.",
+        "indicateur": "Capacités hospitalières en état d’accueillir des patients en fin d’année",
+        "valeur": "367 300 lits d’hospitalisation complète et 91 200 places d’hospitalisation partielle",
         "annee": "2024",
-        "source": "Insee-DREES, SP 2026, p. 146",
-        "url": "https://www.insee.fr/fr/statistiques/fichier/9032286/SP2026.pdf#page=146"
-      },
-      {
-        "indicateur": "Évolution annuelle du nombre de lits hospitaliers",
-        "valeur": "−2 000 lits, soit −0,5 %",
-        "annee": "2023-2024",
-        "source": "DREES, Statistique annuelle des établissements de santé, Études et Résultats n° 1353, novembre 2025",
+        "source": "DREES, Statistique annuelle des établissements de santé, 2025",
         "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-11/ER1353%20-%20SAE%20-%20MEL2.pdf#page=3"
       },
       {
-        "indicateur": "Déficit du budget principal des hôpitaux publics",
-        "valeur": "2,6 Md€, données provisoires",
-        "annee": "2025",
-        "source": "Cour des comptes, Rapport sur l'application des lois de financement de la sécurité sociale, mai 2026, p. 103",
-        "url": "https://www.ccomptes.fr/sites/default/files/2026-05/20260527-RALFSS-2026_0.pdf#page=103"
-      },
-      {
-        "indicateur": "Prévention, y compris produits immunisants",
-        "valeur": "9,2 Md€, environ 2,6 % de la DCSi",
-        "annee": "2025",
-        "source": "DREES, Les dépenses de santé en 2025, édition 2026",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=11"
-      },
-      {
-        "indicateur": "Dépenses remboursées associées à la santé mentale",
-        "valeur": "27,8 Md€",
-        "annee": "2023",
-        "source": "CNAM, Cartographie des pathologies et des dépenses, juillet 2025",
-        "url": "https://www.assurance-maladie.ameli.fr/presse/2025-07-11-infopresse-data-pathologies"
-      },
-      {
-        "indicateur": "Évolution projetée du nombre de personnes de 75 à 84 ans en perte d'autonomie",
-        "valeur": "+42 % entre 2021 et 2031",
-        "annee": "2021-2031",
-        "source": "Insee-DREES, Projections de perte d'autonomie, octobre 2025, p. 2",
+        "indicateur": "Évolution projetée du nombre de personnes de 75 à 84 ans en perte d’autonomie",
+        "valeur": "+42 % selon la projection Insee-DREES",
+        "annee": "2021–2031",
+        "source": "Insee-DREES, projections de perte d’autonomie, 2025",
         "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/IP_perte_autonomie.pdf#page=2"
       },
       {
-        "indicateur": "Financement de la branche autonomie, handicap compris",
-        "valeur": "Environ 42 Md€, financés à 88,8 % par la CSG",
+        "indicateur": "Besoins supplémentaires de personnel du grand âge à pratiques d’entrée inchangées et sans contrainte de places",
+        "valeur": "Projection de 202 000 équivalents temps plein supplémentaires, dont 60 000 aides à domicile et 142 000 aides-soignants en Ehpad",
+        "annee": "2021–2050",
+        "source": "DREES, modèle LIVIA, 2026",
+        "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-02/ER1365_LIVIA_MEL.pdf#page=6"
+      },
+      {
+        "indicateur": "Dépense courante de santé au sens international",
+        "valeur": "353,2 Md€ courants, soit 11,8 % du PIB, dont 69,9 Md€ de soins de longue durée et 9,2 Md€ de prévention institutionnelle",
         "annee": "2025",
-        "source": "CNSA, Journée de solidarité 2025",
-        "url": "https://www.cnsa.fr/presse/journee-de-solidarite-2025-un-engagement-collectif-renouvele-pour-lautonomie"
+        "source": "DREES, Les dépenses de santé en 2025, édition 2026, p. 24",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=24"
       },
       {
-        "indicateur": "Mon soutien psy, prix et nombre moyen de séances",
-        "valeur": "50 € par séance et six séances en moyenne par bénéficiaire. Les deux décomptes cumulés de patients du communiqué divergent et sont écartés.",
-        "annee": "2026",
-        "source": "CNAM, Dossier de presse Mon soutien psy, janvier 2026",
-        "url": "https://www.assurance-maladie.ameli.fr/presse/2026-01-16-dp-dispositif-mon-soutien-psy"
-      },
-      {
-        "indicateur": "Volume de travail associé à l'aide humaine à domicile",
-        "valeur": "19,7 millions d'heures mensuelles, environ 179 400 ETP et 23 minutes de travail connexe par heure d'intervention",
-        "annee": "2021",
-        "source": "DREES, Dossier n° 123, octobre 2024, p. 20",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2024-10/DD123MAJ071024.pdf#page=20"
-      },
-      {
-        "indicateur": "Tarif national plancher de l'APA à domicile",
-        "valeur": "25 €/heure de service. Majoration pour répit sous conditions de 583,52 €.",
-        "annee": "2026",
-        "source": "DGCS-CNSA, Tarifs APA au 1er janvier 2026",
-        "url": "https://www.cnsa.fr/sites/default/files/2026-01/Tarifs-APA-1er-janvier-2026.pdf#page=1"
-      },
-      {
-        "indicateur": "Logements adaptés et subvention moyenne d’adaptation",
-        "valeur": "36 740 logements, aide moyenne de 5 988 €. Le reste à payer n’est pas déduit de cette moyenne.",
+        "indicateur": "Financement de la consommation de soins et de biens médicaux",
+        "valeur": "203,3 Md€ courants pour les administrations publiques, 33,5 Md€ pour les complémentaires et 19,7 Md€ pour les ménages",
         "annee": "2025",
-        "source": "Anah, Les chiffres clés 2025 au service des ménages, édition 2026",
-        "url": "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages"
+        "source": "DREES, comptes de la santé 2025, édition 2026, fiche 4",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=39"
+      },
+      {
+        "indicateur": "Déficit de la branche maladie du régime général",
+        "valeur": "15,9 Md€ courants après 13,8 Md€ en 2024. Comptes certifiés avec réserves.",
+        "annee": "2025",
+        "source": "Cour des comptes, certification des comptes de la Sécurité sociale de 2025, 2026",
+        "url": "https://www.ccomptes.fr/sites/default/files/2026-05/20260513-Certification-comptes-Securite-sociale-2025_0.pdf#page=32"
       }
     ],
     "idees_recues_debunkees": [
       {
-        "idee_recue": "La France dépense beaucoup pour des résultats sanitaires médiocres.",
-        "realite_empirique": "Les résultats français en matière d'espérance de vie et de mortalité évitable par les soins sont favorables. Les insuffisances concernent particulièrement l'accès territorial, certains facteurs de risque et la santé mentale.",
-        "source": "OCDE, Panorama de la santé 2025, France, https://www.oecd.org/fr/publications/panorama-de-la-sante-2025_3e997212-fr/france_2f8a9e53-fr.html"
+        "idee_recue": "Une dépense élevée suffit à juger la qualité du système de santé.",
+        "realite_empirique": "La mortalité évitable par les traitements est inférieure à la moyenne OCDE, tandis que les besoins médicaux insatisfaits déclarés la dépassent. Les deux indicateurs décrivent des dimensions différentes du service rendu.",
+        "source": "OCDE, Health at a Glance 2025, France, 2025. https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/france_fea63dd5-en.html"
       },
       {
-        "idee_recue": "La suppression du numerus clausus résoudra rapidement les déserts médicaux.",
-        "realite_empirique": "La durée des formations crée une forte inertie démographique. La localisation des installations, la répartition des spécialités et le temps clinique disponible déterminent aussi l'accès effectif à horizon 2032.",
-        "source": "DREES, Projections des effectifs de médecins 2026-2070, https://data.drees.solidarites-sante.gouv.fr/explore/assets/projections-des-effectifs-de-medecins/"
+        "idee_recue": "Former davantage de médecins suffit à résorber les déserts médicaux.",
+        "realite_empirique": "Les projections nationales dépendent des délais de formation, des arrivées et des départs. La localisation des stages, les possibilités de remplacement et la fidélisation déterminent ensuite les heures disponibles dans chaque bassin.",
+        "source": "DREES, projections des effectifs de médecins, 2026. https://data.drees.solidarites-sante.gouv.fr/explore/assets/projections-des-effectifs-de-medecins/ · Cour des comptes, 2024. https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours"
       },
       {
-        "idee_recue": "Toute fermeture de lit constitue nécessairement une destruction de capacité de soins.",
-        "realite_empirique": "Une prise en charge ambulatoire adaptée peut se substituer à certains séjours. Cette substitution dépend de la sélection clinique des patients et de l'existence effective d'un aval médical et médico-social.",
-        "source": "Cour des comptes, La situation financière des hôpitaux publics après la crise sanitaire, 2023, https://www.ccomptes.fr/fr/publications/la-situation-financiere-des-hopitaux-publics-apres-la-crise-sanitaire"
+        "idee_recue": "La suppression du paiement au séjour garantit une permanence hospitalière opérationnelle.",
+        "realite_empirique": "Une dotation peut couvrir les frais fixes d’une garde à faible activité. Sa capacité à garantir le soin dépend des qualifications présentes, des refus, du transport et des places disponibles après l’intervention. Le codage des séjours reste utile pour contrôler les volumes et la gravité.",
+        "source": "Cour des comptes, tarification à l’activité, 2023. https://www.ccomptes.fr/fr/documents/66876"
       },
       {
-        "idee_recue": "La tarification à l'activité explique intégralement la crise hospitalière.",
-        "realite_empirique": "La T2A a amélioré la mesure des coûts tout en créant des incitations au volume. Les coûts fixes, les charges salariales, l'endettement et les tarifs administrés contribuent également aux déséquilibres financiers.",
-        "source": "Cour des comptes, Rapport sur la tarification à l'activité, 2023, https://www.ccomptes.fr/fr/documents/66876"
+        "idee_recue": "Les frais de gestion des complémentaires financeraient intégralement le passage à un payeur public unique.",
+        "realite_empirique": "Les complémentaires ont consacré 8,8 Md€ à la gestion en 2024. La caisse doit reprendre une partie des contrôles, de la liquidation et des réclamations. Le bénéficiaire des économies dépend de leur répercussion sur les primes et les prélèvements.",
+        "source": "DREES, comptes de la santé 2024, édition 2025, p. 140. https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024_MEL.pdf#page=140"
       },
       {
-        "idee_recue": "Les charges de gestion des complémentaires peuvent être intégralement converties en économies publiques.",
-        "realite_empirique": "Les fonctions de liquidation, de contrôle, de relation avec les assurés et de gestion informatique subsistent après un transfert au payeur public. Une réduction des charges privées ne constitue pas automatiquement une recette publique.",
-        "source": "DREES, Rapport sur la situation financière des organismes complémentaires, 2025, https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Rapport_OC_2025.pdf"
+        "idee_recue": "Chaque euro de prévention dégage automatiquement des économies pour l’Assurance maladie.",
+        "realite_empirique": "Le rendement social varie selon l’intervention et son horizon. Dans les essais sur les bilans généralistes systématiques, le risque relatif de mortalité totale est de 1,00 avec un intervalle de confiance de 0,97 à 1,03. Une économie budgétaire exige une charge effectivement supprimée après prise en compte du coût du programme.",
+        "source": "Masters et al., 2017. https://pmc.ncbi.nlm.nih.gov/articles/PMC5537512/ · Krogsbøll et al., Cochrane, 2019. https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality"
       },
       {
-        "idee_recue": "Chaque euro consacré à la prévention produit automatiquement plusieurs euros d'économies pour l'ONDAM.",
-        "realite_empirique": "Le rendement social médian de 14,3 pour 1 recensé dans la littérature agrège des effets sociaux, productifs et sanitaires dont une partie échappe au budget public. Les bilans de santé généralistes non ciblés n'ont par ailleurs pas démontré de réduction de la mortalité toutes causes.",
-        "source": "Masters et al., 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5537512/ ; revue Cochrane CD009009, 2019, https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality"
-      },
-      {
-        "idee_recue": "Les pénuries de médicaments résultent exclusivement des prix administrés français.",
-        "realite_empirique": "Les difficultés de production, la demande et les retards de livraison peuvent intervenir. Le nombre de molécules visées par un signalement de rupture ou de risque a baissé en 2024 et 2025.",
-        "source": "Sécurité sociale, Indicateur pénuries et ruptures de stocks, édition 2026, https://evaluation.securite-sociale.fr/home/maladie/2107-penuries-et-ruptures-de-sto.html"
+        "idee_recue": "Une baisse des admissions en établissement prouve que les personnes âgées vivent mieux chez elles.",
+        "realite_empirique": "Aux Pays-Bas, le recul des admissions après la réforme de 2015 s’est accompagné d’une hausse temporaire des hospitalisations aiguës. Il faut suivre les besoins essentiels, le consentement des proches et les possibilités d’admission souhaitée.",
+        "source": "Lancet Healthy Longevity, 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10316520/ · Age and Ageing, 2025. https://academic.oup.com/ageing/article/54/2/afaf018/7998364"
       }
     ]
   },
   "variantes": [
     {
-      "id": "disponibilite-nationale-soins",
-      "nom": "Service national de disponibilité des soins",
-      "axe_strategique": "Allocation nationale des moyens et garantie effective de capacités médicales disponibles",
-      "vision_directrice": "Garantir la présence effective d'équipes soignantes dans les bassins déficitaires par le financement national explicite du temps médical, des permanences hospitalières et des relais nocturnes d'autonomie. La puissance publique assume le coût des capacités momentanément sous-utilisées lorsque leur présence constitue une garantie sanitaire. Cette stratégie privilégie la disponibilité réelle des professionnels, la couverture territoriale et la continuité des soins. Elle accepte une réallocation des rémunérations hospitalières au détriment des établissements bénéficiant historiquement de forts volumes d'activité.",
+      "id": "reseau-hospitalier-etat",
+      "nom": "Réseau hospitalier d’État",
+      "axe_strategique": "Planification nationale des permanences et concentration conditionnelle des actes complexes",
+      "vision_directrice": "L’État garantit à chaque bassin une équipe capable de traiter les urgences à toute heure. Il peut concentrer les actes complexes et assume les pertes locales de proximité. En 2032, le délai entre l’appel et le traitement définitif doit avoir diminué au 90e percentile dans les bassins éloignés, y compris la nuit.",
       "mecanismes_concrets": [
         {
-          "nom": "Emploi public de premier recours",
-          "description": "Créer de 6 000 à 10 000 ETP salariés, avec une cible de 8 000 ETP à 100 000 € par an. Les équipes associent médecins, infirmiers et assistants. Les ouvertures sont conditionnées à l'augmentation mesurée des heures cliniques nettes des départs dans les structures voisines.",
+          "nom": "Contrat de garde par qualification",
+          "description": "Mandater chaque site pour des gardes définies par métier et par relève. Conserver une part variable par séjour, déduire les frais fixes déjà couverts et récupérer les doubles financements.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Dotations hospitalières de disponibilité",
-          "description": "De 200 à 400 lignes de médecine polyvalente d’urgence. Pour un médecin et un infirmier simultanément 24 h/24, financer sept médecins à 160 k€ et sept infirmiers à 75 k€ plus 355 k€ de majorations, remplacements et astreinte, soit 2 M€/ligne. Au centre, 300 lignes mobilisent 4 200 ETP. Retrancher dotations et composantes de garde déjà perçues. Contrôler les repos.",
+          "nom": "Épreuve nocturne avant conversion",
+          "description": "Tester en situation réelle le transport, l’accueil et la capacité du site receveur. Publier les délais, les refus et les conditions de réouverture si la sécurité se dégrade.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Rééquipement et maintenance des sites de proximité",
-          "description": "Rééquiper de 100 à 200 sites par an à 2 M€ par site, avec une cible de 150. Financer les consommables et la maintenance du parc opérationnel à hauteur de 200 000 € par site et par an. Chaque investissement suppose une équipe opérationnelle identifiée.",
+          "nom": "Équipement des sites de recours et de proximité",
+          "description": "Moderniser les plateaux de recours et financer la stabilisation, les consultations avancées et la réadaptation sur les sites convertis. Isoler les frais temporaires de reconversion.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Équipes publiques nocturnes d'autonomie",
-          "description": "Déployer de 400 à 800 équipes de nuit, avec une cible de 600 équipes coûtant chacune 1 M€ par an. Leur financement couvre les interventions additionnelles après déduction des heures déjà prises en charge au titre de l'APA. Par équipe, quatre infirmiers à 75 k€, quatre aides à 50 k€, 0,3 M€ de majorations et relève et 0,2 M€ de logistique assurent un binôme de 20 h à 8 h.",
-          "instrument": "organisation_etat"
+          "nom": "Contribution affectée aux permanences",
+          "description": "Prélever 0,25 % sur une assiette d’activité à préciser et publier le coût par garde tenue ainsi que les heures perdues dans les établissements d’origine.",
+          "instrument": "fiscalite"
         },
         {
-          "nom": "Contribution patronale de disponibilité sanitaire",
-          "description": "Instaurer une contribution patronale privée de 0,37 % en 2032 sur une assiette simulée de 754 Md€. Soumettre son financement à un contrôle parlementaire des délais, des permanences effectivement assurées et des postes vacants.",
-          "instrument": "fiscalite"
+          "nom": "Approvisionnement européen de secours",
+          "description": "Qualifier des fournisseurs indépendants de médicaments critiques, tester leur capacité de livraison et organiser les substitutions avant une rupture.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Allemagne",
-          "politique": "Introduction du financement hospitalier par groupes homogènes de séjours, puis réforme des dotations de capacité",
-          "resultat_observe": "L'introduction des DRG a accru d'environ 20 % les sorties hospitalières sur dix ans, sans effet statistiquement certain sur la durée moyenne des séjours. L'expérience révèle un risque d'inflation des volumes en présence de capacités excédentaires.",
-          "condition_transposition_france": "Isoler les coûts de permanence des prestations rémunérées à l'activité, contrôler les surcompensations et éviter de pérenniser les capacités historiques dépourvues de justification sanitaire.",
-          "source": "European Journal of Health Economics, étude quasi expérimentale sur les DRG allemands, 2024",
+          "politique": "Généralisation progressive des forfaits par séjour à partir de 2004",
+          "resultat_observe": "Sur dix ans, l’évaluation estime une hausse de plus de 20 % des sorties. La baisse attendue de la durée moyenne des séjours reste statistiquement incertaine. La rémunération d’une admission supplémentaire favorise les volumes et couvre difficilement certaines permanences peu sollicitées.",
+          "condition_transposition_france": "Financer les gardes réellement tenues, conserver le codage des séjours et auditer admissions, refus et fractionnement à gravité comparable. La pertinence de chaque admission supplémentaire reste à établir.",
+          "source": "Messerle et Schreyögg, European Journal of Health Economics, 2024",
           "url": "https://link.springer.com/article/10.1007/s10198-023-01645-z"
         },
         {
           "pays": "Danemark",
-          "politique": "Concentration des capacités hospitalières et réorganisation des établissements de soins aigus à partir de 2007",
-          "resultat_observe": "Le nombre d'hôpitaux de soins aigus est passé d'environ 40 à 21, parallèlement à une progression de la productivité supérieure à 2 % par an sur dix ans. La concentration s'est accompagnée de tensions périphériques et professionnelles. Son effet causal propre sur la productivité demeure incertain.",
-          "condition_transposition_france": "Mesurer les temps de déplacement, garantir les capacités locales de premier recours et organiser les parcours de sortie avant toute transformation hospitalière.",
+          "politique": "Regroupement régional et concentration des hôpitaux de soins aigus après 2007",
+          "resultat_observe": "En une décennie, le nombre de sites aigus passe d’environ 40 à 21. Les auteurs décrivent un gain annuel de productivité supérieur à 2 % à coûts stables, une pression accrue sur les personnels et des contestations dans les territoires éloignés. La modernisation concomitante limite l’attribution causale.",
+          "condition_transposition_france": "Vérifier de nuit le délai jusqu’au traitement, les capacités de transport et de réadaptation ainsi que les effectifs du site receveur avant toute conversion.",
           "source": "Christiansen et Vrangbæk, Health Policy, 2018",
           "url": "https://doi.org/10.1016/j.healthpol.2017.12.009"
-        },
-        {
-          "pays": "France",
-          "politique": "Aides financières dispersées à l'installation médicale, contre-exemple",
-          "resultat_observe": "Les aides isolées présentent des effets insuffisants et des risques d'aubaine. L'isolement professionnel, la charge de travail et les contraintes de permanence limitent leur efficacité.",
-          "condition_transposition_france": "Conditionner les financements à des équipes complètes, à la couverture des permanences et à la création nette de temps clinique dans les territoires bénéficiaires.",
-          "source": "Cour des comptes, L'organisation territoriale des soins de premier recours, 2024",
-          "url": "https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : habitants des bassins sous-dotés, patients nécessitant des soins nocturnes, professionnels recherchant un exercice collectif salarié et établissements assurant des missions de permanence coûteuses.",
-        "Perdants : établissements à fort volume perdant la fraction implicite de financement des gardes dans leurs tarifs et employeurs privés soumis à la contribution supplémentaire.",
-        "Sacrifice normatif : réduction de la latitude tarifaire et organisationnelle des établissements au profit d'une allocation nationale des capacités disponibles.",
-        "Risques politiques et sociaux : contestation des redéploiements hospitaliers, concurrence pour les recrutements, sous-utilisation de certaines équipes et opposition patronale au financement par les salaires."
+        "Les patients urgents et les équipes de nuit gagnent une garantie de présence indépendante du nombre de séjours.",
+        "Les petits sites peuvent perdre une activité spécialisée, des emplois qualifiés et des revenus. Les familles peuvent subir des trajets plus longs.",
+        "Les équipes de recours risquent la saturation si les lits d’aval manquent. La contestation locale peut contraindre l’État à rouvrir une activité."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.66,
-        "depenses_central": 2.39,
-        "depenses_max": 3.12,
-        "recettes_min": 2.153377,
-        "recettes_central": 2.441075,
-        "recettes_max": 2.746209,
-        "solde_net_central": 0.051075,
+        "depenses_min": 2.6,
+        "depenses_central": 4.2,
+        "depenses_max": 5.8,
+        "recettes_min": 2.5,
+        "recettes_central": 2.5,
+        "recettes_max": 2.5,
+        "solde_net_central": -1.7,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 6/8/10 milliers d’ETP × 100 k€, 200/300/400 lignes × 2 M€, 100/150/200 sites × 2 M€, entretien de 300/450/600 sites × 0,2 M€, 400/600/800 équipes × 1 M€. F/I/T au centre 2,090/0,300/0. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,370 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %). Au centre, produit brut 2,789800, perte d’IS 0,348725. Soldes croisés R min − D max / centre / R max − D min = −0,966623 / +0,051075 / +1,086209. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. Entretien sur parc cumulé de 30/90/180/300/450 puis 600/750/900/1 050/1 200 sites. Taux 2033–2037 de 0,37/0,38/0,38/0,39/0,39 %. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 7,1100 / 7,323225 / +0,213225 puis 12,4000 / 12,601225 / +0,201225. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Variations annuelles consolidées en Md€ constants 2026 en 2032, hors intérêts et transition. Fonctionnement de 2,00 / 3,00 / 4,00 pour 20 000 / 30 000 / 40 000 ETP à 80 000 €, plus 0,20 / 0,30 / 0,40 de transport et autant de disponibilité pharmaceutique. Investissement de 0,50 / 1,00 / 1,50 pour 25 / 50 / 75 opérations à 20 M€. Transferts de 0,10 / 0,20 / 0,30 pour 0,5 / 1 / 1,5 million de sorties accompagnées à 200 €. Recettes de 1 000 Md€ × 0,25 % avec recouvrement intégral. Une assiette privée de 740 Md€ ramène la recette à 1,85 et le solde central à −2,35. Une première vague de reconversion coûte séparément 0,14 Md€ pour 20 sites × 12 mois × 0,5 M€ et 2 000 agents × 10 000 €."
       },
       "impacts_macro": {
         "croissance_pib": {
           "tendance": "incertain",
-          "explication": "La disponibilité des soins peut réduire les incapacités et soutenir l'activité productive. Le renchérissement du travail privé et les contraintes de recrutement peuvent compenser ces bénéfices."
+          "explication": "Les travaux et les gardes supplémentaires soutiennent l’activité. Les transferts de personnel, les prélèvements et les temps de trajet peuvent réduire le gain net."
         },
         "inflation": {
-          "tendance": "positif",
-          "explication": "Pression haussière limitée sur les coûts salariaux et certains prix privés liée à la contribution patronale et à la concurrence pour les professionnels disponibles."
+          "tendance": "incertain",
+          "explication": "Les tensions de recrutement peuvent renchérir les gardes et les transports. Leur transmission aux prix à la consommation dépend des tarifs et du financement."
         },
         "emploi": {
-          "tendance": "incertain",
-          "explication": "Création directe de postes sanitaires et médico-sociaux, avec un effet net dépendant des départs depuis les structures existantes et de l'incidence de la contribution sur l'emploi privé."
+          "tendance": "positif",
+          "explication": "La demande de personnels de garde et de réadaptation augmente. Les créations nettes dépendent du recrutement hors des équipes déjà en tension."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "Le rapprochement de certaines capacités réduit potentiellement les déplacements des patients, tandis que le rééquipement et l'exploitation de nouveaux sites augmentent les consommations matérielles et énergétiques."
+          "explication": "Les transferts sanitaires et les travaux ajoutent des émissions. La modernisation des bâtiments et le maintien de suivis locaux peuvent en réduire une partie."
         },
         "inegalites": {
-          "tendance": "negatif",
-          "explication": "Réduction attendue des inégalités territoriales d'accès aux soins si les équipes déployées créent une capacité clinique additionnelle effective dans les bassins prioritaires."
+          "tendance": "incertain",
+          "explication": "Les patients éloignés gagnent si le traitement nocturne devient plus rapide. Les coûts de déplacement peuvent pénaliser les ménages sans véhicule."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "LFSS et dispositions législatives nécessaires pour instaurer la contribution et organiser les dotations.",
-          "Compensations de permanence versées aux cliniques privées soumises aux critères Altmark ou à la décision UE 2025/2630 concernant les services d'intérêt économique général, avec mandat préalable et contrôle des surcompensations.",
-          "Respect des durées de travail et de repos de la directive 2003/88/CE dans le dimensionnement des gardes.",
-          "Séparation comptable des dotations de disponibilité et des tarifs d'activité pour éviter le financement multiple des mêmes missions.",
-          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
+          "Motiver tout retrait d’activité par une analyse de sécurité et d’égalité d’accès. Assurer la traçabilité des alertes graves et des solutions de secours.",
+          "Définir la mission, les paramètres de compensation et la récupération des excédents. Vérifier les critères Altmark et la décision SIEG 2025/2630. Si une aide requiert notification, suspendre son exécution conformément à l’article 108, paragraphe 3, du TFUE.",
+          "Inscrire la contribution en loi de financement et appliquer des critères de fiabilité vérifiables et non discriminatoires aux achats de médicaments."
         ]
       },
       "dependances_entrantes": [
         {
-          "theme_cible": "06-travail-retraites",
-          "condition_requise": "Organisation compatible avec les repos obligatoires, la continuité nocturne, la fidélisation des soignants et l'attractivité des emplois salariés de premier recours.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Validation de l'assiette patronale par microsimulation Urssaf, de son interaction avec les allègements généraux et de la trajectoire de l'ONDAM.",
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Disposer d’équipes de transport de nuit capables de rejoindre le site receveur dans le délai testé.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "14-numerique-ia",
-          "condition_requise": "Agendas partagés, dossier patient interopérable et outils de mesure du temps clinique net dans les bassins bénéficiaires.",
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Organiser les gardes, les repos, les remplacements et les reconversions par qualification.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Vérifier que les sources de secours disposent de chaînes de production réellement indépendantes.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Coordonner les marchés de disponibilité et la gestion transfrontalière des pénuries.",
           "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "17-immigration-integration",
-          "nature": "synergie",
-          "description": "Les besoins de recrutement renforcent l'intérêt d'une reconnaissance encadrée des qualifications des professionnels formés à l'étranger et de leur intégration dans les bassins déficitaires."
-        },
-        {
-          "theme_affecte": "11-drogues-addictions",
-          "nature": "synergie",
-          "description": "Les permanences et équipes de proximité renforcent potentiellement l'accès aux soins somatiques et psychiatriques des personnes souffrant d'addictions."
-        },
-        {
-          "theme_affecte": "06-travail-retraites",
+          "theme_affecte": "15-culture-tourisme-amenagement",
           "nature": "tension",
-          "description": "La création de postes salariés et de gardes supplémentaires intensifie la concurrence pour une main-d'œuvre sanitaire rare et accroît le coût du travail privé."
+          "description": "La conversion de sites déplace des emplois qualifiés et allonge certains trajets familiaux dans les bassins éloignés."
         },
         {
           "theme_affecte": "12-fiscalite-finances-publiques",
           "nature": "tension",
-          "description": "La marge centrale de 0,051075 Md€ après perte d’IS disparaît si la masse salariale s’érode de 5 %. Les taux augmentent jusqu’à 0,39 % pour financer l’entretien en 2037."
+          "description": "Le besoin annuel central de 1,70 Md€ impose de consolider les charges de garde et le coût de la dette avec les autres priorités."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les contrats de disponibilité rémunèrent des capacités de secours vérifiables et rendent visibles les dépendances pharmaceutiques communes."
         }
       ],
       "objections_critiques_integrees": [
-        "Le recrutement de 8 000 ETP peut déplacer des professionnels déjà en activité. L'ouverture des équipes dépend donc de la création nette d'heures cliniques, mesurée à 12 et 24 mois.",
-        "Le seul poste médical théorique sous-estimait la garde. Deux postes simultanés demandent 2 × 8 760/1 400 = 12,51 ETP théoriques. On en finance 14 par ligne, soit 2 800/4 200/5 600 ETP. À 1 200 h mobilisables, prévoir 0,0705 Md€ de plus au centre.",
-        "Si la composition 30/45/25 % de médecins, infirmiers et assistants à 160/75/50 k€ passe à 45/35/20 %, le coût passe de 94 250 à 108 250 € avant 5 750 € de frais. À frais constants, 8 000 × 14 000 € = +0,112 Md€.",
-        "La modification des tarifs hospitaliers constitue une redistribution interne. Les 0,600 Md€ de gardes supplémentaires restent intégralement comptabilisés comme dépense additionnelle.",
-        "La maintenance et les consommables du parc rééquipé sont intégrés aux dépenses récurrentes, avec une correction spécifique du cumul quinquennal.",
-        "L’investissement est reporté si les heures nettes ou les moyens d’entretien manquent. Les recrutements publics ne justifient pas un refus automatique de conventionnement des cabinets voisins.",
-        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 0,966623 Md€. Reporter en priorité les investissements non engagés. La loi proposée régularise le taux annuel jusqu’à 0,537 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier."
+        "Une dotation peut rémunérer une garde incomplète. Contrôler chaque relève par qualification et rapprocher les présences des transferts et refus constatés.",
+        "Une concentration techniquement justifiée peut retarder le traitement des patients éloignés. Suspendre la conversion si le test nocturne échoue et prévoir la réouverture.",
+        "Un surcoût annuel de 15 000 € pour chacun des 30 000 ETP ajoute 0,45 Md€ et porte le besoin central à 2,15 Md€ à recettes constantes."
       ]
     },
     {
-      "id": "payeur-public-unique-essentiel",
-      "nom": "Panier essentiel à payeur public unique",
-      "axe_strategique": "Mutualisation nationale et garantie d'un droit individuel aux soins essentiels sans reste à charge",
-      "vision_directrice": "Garantir une prise en charge publique intégrale au tarif opposable pour un panier positif de soins essentiels comprenant la médecine générale, certains parcours psychothérapeutiques, la prévention ciblée et un droit standardisé au répit. La mutualisation publique supprime les barrières financières sur ce périmètre et simplifie sa liquidation. Les organismes complémentaires continuent de couvrir les prestations extérieures au panier. Cette variante privilégie l'égalité financière d'accès et assume le risque d'une demande additionnelle dans les territoires où l'offre reste contrainte.",
+      "id": "grande-securite-sociale",
+      "nom": "Grande Sécurité sociale",
+      "axe_strategique": "Assurance publique unifiée et panier national opposable au tarif couvert",
+      "vision_directrice": "Le Parlement définit un large socle de soins commun aux actifs, retraités et personnes sans complémentaire. L’Assurance maladie garantit le tiers payant et les recours. Les complémentaires se recentrent sur les garanties supplémentaires. Le choix collectif engage une redistribution entre ménages et employeurs, avec une exigence de rendez-vous disponibles au tarif couvert.",
       "mecanismes_concrets": [
         {
-          "nom": "Panier positif de médecine générale au tarif opposable",
-          "description": "Gratuité des consultations ordinaires de généraliste en cabinet, sans majoration, à 30 € dans le parcours coordonné. Le complément est de 11/9/2/0 € si 19/21/28/30 € étaient financés publiquement. Au centre, 100/5/20 M d’actes dans les trois classes non neutres et 5 M nouveaux à 30 € donnent 1,335 Md€. Le recours supplémentaire demande 1 250 ETP à 4 000 actes/an.",
+          "nom": "Panier de soins opposable",
+          "description": "Définir les indications, tarifs et dispositifs couverts en ville, à l’hôpital et en pharmacie. Inclure les participations et le forfait hospitalier du panier, puis expliciter les garanties résiduelles.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Psychothérapie et prévention ciblée",
-          "description": "Financer de 300 000 à 700 000 nouveaux parcours psychothérapeutiques comprenant six séances à 50 €, ainsi que de 200 000 à 400 000 parcours d’accompagnement individuel au sevrage tabagique à 100 €. Le scénario central suppose 500 000 parcours psychothérapeutiques et environ 2 727 ETP cliniques de psychothérapie. S’ajoutent 545 ETP de prévention et 100 ETP de liaison psychiatrique hospitalière pour évaluer et orienter 10 % des parcours sur deux heures à 100 €/h.",
+          "nom": "Caisse publique responsable du paiement",
+          "description": "Confier à la caisse le tiers payant, la liquidation et les réclamations. Motiver les décisions sur le panier, maintenir un accueil physique et téléphonique et publier les délais au tarif couvert.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Répit standardisé des aidants",
-          "description": "Le service mandaté remplace le proche aidant à domicile sur 20 demi-journées de 5 h à 30 €, hors créneaux déjà payés par l’APA. Pour 100/150/200 milliers de bénéficiaires, 10/15/20 millions d’heures nécessitent 7 582/11 373/15 165 ETP selon la convention DREES de 2024. Répit affecté à la relève du proche, sans conversion en espèces.",
-          "instrument": "reglementation"
+          "nom": "Conversion progressive des primes",
+          "description": "Synchroniser les prélèvements publics avec les renouvellements des contrats. Régler la participation patronale, la déductibilité, le remplacement de la taxe de solidarité additionnelle et les doubles charges.",
+          "instrument": "fiscalite"
         },
         {
-          "nom": "Liquidation publique unique et systèmes d'information",
-          "description": "Mobiliser de 2 000 à 4 000 ETP de liquidation et de contrôle à 100 000 € par an, ainsi que de 5 à 15 lots logiciels durables à 10 M€. La cible centrale correspond à 3 000 ETP et 10 lots logiciels. Organiser la transition prospective des contrats complémentaires. Au centre, 1 500 ETP de liquidation, 750 de contrôle, 300 de recours, 450 de relations avec les établissements. Le coût inclut 10 k€ de soutien informatique par poste et une procédure papier en cas de panne.",
+          "nom": "Migration réversible des remboursements",
+          "description": "Migrer les interfaces par lots, vérifier les rejets en double fonctionnement et financer la formation ou la mobilité des salariés concernés avant chaque fermeture de circuit.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Contribution patronale et compensation de la perte de TSA",
-          "description": "Instaurer une contribution patronale privée de 0,385 % en 2032 sur une assiette estimée à 754 Md€. Déduire des recettes publiques la perte indicative de taxe de solidarité additionnelle sur les primes complémentaires correspondant aux garanties transférées.",
-          "instrument": "fiscalite"
+          "nom": "Exercice des droits transfrontaliers",
+          "description": "Organiser la vérification des droits et les recours pour les soins européens. Publier les délais de décision lorsqu’une offre étrangère est plus accessible.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
-          "pays": "Pays-Bas",
-          "politique": "Concurrence régulée entre assureurs pour une couverture de base standardisée depuis 2006",
-          "resultat_observe": "En 2019, les quatre premiers groupes concentraient 85,9 % du marché, contre plus de 90 % en 2014. Cette concentration illustre les limites de la contestabilité d'un marché assurantiel fortement réglementé.",
-          "condition_transposition_france": "Définir précisément les garanties du panier essentiel et mesurer les coûts de liquidation transférés au secteur public. Organiser l'adaptation des contrats complémentaires à leur renouvellement.",
-          "source": "Observatoire européen des systèmes et politiques de santé, Health insurance reform in practice, données 2019",
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK577817/"
-        },
-        {
           "pays": "Suisse",
-          "politique": "Assurance maladie obligatoire assortie de franchises et de participations financières",
-          "resultat_observe": "Dans les enquêtes transversales genevoises de 2007 à 2019 chez les 20–74 ans, les franchises élevées sont associées au renoncement. La sélection de la franchise selon l’état de santé peut biaiser l’estimation.",
-          "condition_transposition_france": "Suivre simultanément le renoncement, les délais et le recours additionnel selon le revenu. L'élasticité française de la demande à la gratuité nécessite une estimation spécifique.",
-          "source": "JAMA Network Open, étude sur les franchises et le renoncement aux soins, 2021",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8261614/"
+          "politique": "Assurance obligatoire avec franchises variables et aides au paiement des primes",
+          "resultat_observe": "À Genève, une enquête sur 11 872 personnes entre 2007 et 2019 associe une franchise élevée à davantage de renoncement après ajustement. La sélection des assurés selon leur franchise limite l’interprétation causale.",
+          "condition_transposition_france": "Mesurer l’effort par niveau de revenu en réunissant prélèvements, primes résiduelles, franchises et dépassements. Repérer les personnes qui renoncent aux soins ou aux aides.",
+          "source": "Sandoval et al., JAMA Network Open, 2021",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2781621"
         },
         {
           "pays": "Royaume-Uni",
-          "politique": "NHS Talking Therapies pour l'anxiété et la dépression",
-          "resultat_observe": "En 2023-2024, le dispositif a enregistré 1,83 million d'orientations, 671 648 parcours achevés contre 672 193 en 2022–2023. Le rétablissement atteint 50,1 % sur les parcours terminés évaluables. Les orientations et les achèvements correspondent à des flux annuels distincts.",
-          "condition_transposition_france": "Définir des protocoles cliniques, garantir une capacité suffisante de psychothérapeutes et mesurer séparément l'attente, l'entrée en traitement, l'achèvement et le rétablissement.",
-          "source": "NHS England, NHS Talking Therapies Annual Report 2023-2024",
+          "politique": "Accès public aux psychothérapies en Angleterre dans le programme NHS Talking Therapies",
+          "resultat_observe": "Entre 2022–2023 et 2023–2024, les accès passent de 1,22 à 1,26 million et les parcours terminés de 672 193 à 671 648. Parmi les parcours terminés, la part ayant commencé dans les six semaines passe de 89,3 % à 90,5 %. Les flux annuels portent sur des cohortes différentes.",
+          "condition_transposition_france": "Suivre chaque cohorte depuis la demande jusqu’au traitement, y compris les refus et abandons. Contractualiser des créneaux au tarif opposable avant d’étendre le panier.",
+          "source": "NHS England, NHS Talking Therapies, rapport annuel 2023–2024",
           "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24"
         },
         {
-          "pays": "Revue internationale d'essais cliniques",
-          "politique": "Bilans de santé généralistes non ciblés, contre-exemple",
-          "resultat_observe": "La revue de 11 essais comprenant 233 298 adultes estime un risque relatif de mortalité toutes causes de 1,00, avec un intervalle de confiance à 95 % de 0,97 à 1,03. Aucun bénéfice de mortalité toutes causes n'est démontré.",
-          "condition_transposition_france": "Inscrire au panier uniquement des interventions préventives dont le bénéfice clinique est documenté et éviter toute économie automatique imputée à la prévention.",
-          "source": "Cochrane, General health checks for reducing illness and mortality, 2019",
-          "url": "https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality"
+          "pays": "Pays-Bas",
+          "politique": "Panier obligatoire commun géré par plusieurs assureurs avec compensation des risques",
+          "resultat_observe": "Les quatre principaux groupes passent de plus de 90 % du marché en 2014 à 85,9 % en 2019. Deux initiatives d’entrée échouent en 2014 et 2016, notamment sous l’effet des exigences de capital et d’agrément.",
+          "condition_transposition_france": "La France dispose déjà d’un régime public de base étendu. Définir les garanties communes, contrôler les tâches transférées et suivre la concentration du marché complémentaire résiduel.",
+          "source": "Observatoire européen des systèmes et des politiques de santé, Pays-Bas, 2021",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK577817/"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : ménages exposés au renoncement financier, retraités et inactifs insuffisamment couverts, patients nécessitant une psychothérapie et aidants bénéficiant d'un répit supplémentaire.",
-        "Perdants : organismes complémentaires perdant une partie de leur activité, salariés dont les fonctions deviennent redondantes et employeurs assujettis à la contribution.",
-        "Sacrifice normatif : réduction de la diversité des garanties complémentaires sur le panier essentiel et augmentation du financement collectif par les prélèvements sur le travail.",
-        "Risques politiques et sociaux : opposition des assureurs et employeurs, reconversions professionnelles, augmentation des files d'attente et déplacement de certains dépassements vers les prestations extérieures au panier."
+        "Les retraités aux primes individuelles élevées, les ménages sous-couverts et les malades chroniques peuvent gagner en revenu disponible et en continuité des soins.",
+        "Les salariés bénéficiant d’une forte participation patronale peuvent perdre si la prime libérée leur revient peu et si leurs contributions augmentent.",
+        "Les complémentaires perdent des activités de vente et de gestion. Les salariés concernés supportent le risque de reconversion et les professionnels pratiquant des dépassements peuvent perdre des revenus.",
+        "Le Parlement assume la contestation des exclusions du panier et le risque d’attentes prolongées si la demande augmente plus vite que l’offre."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.644,
-        "depenses_central": 2.375,
-        "depenses_max": 3.166,
-        "recettes_min": 2.087806,
-        "recettes_central": 2.414636,
-        "recettes_max": 2.857542,
-        "solde_net_central": 0.039636,
+        "depenses_min": 19.05,
+        "depenses_central": 28.8,
+        "depenses_max": 39.05,
+        "recettes_min": 20.6,
+        "recettes_central": 20.6,
+        "recettes_max": 20.6,
+        "solde_net_central": -8.2,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 80/100/120 M d’actes à 11 € + 2/5/8 M à 9 € + 10/20/30 M à 2 € + 2/5/10 M nouveaux × 30 €. 300/500/700 k parcours × 6 × 50 € et 10 % × 2 h × 100 € de liaison hospitalière. 200/300/400 k parcours préventifs × 100 €, 100/150/200 k aidants × 100 h × 30 €, 2/3/4 k ETP × 100 k€ et 5/10/15 lots logiciels × 10 M€. F/I/T au centre 0,310/0,100/1,965. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,385 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %) − TSA. Au centre, produit brut 2,902900, perte d’IS 0,3628625. Soldes croisés R min − D max / centre / R max − D min = −1,078194 / +0,039636 / +1,213542. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. TSA au centre 105 M × 9 € × 13,27 % = 0,1254015. Perte 0 en recette haute si primes constantes, 0,1528704 en recette basse si répercussion de 128 M × 9 €. Remplacement de 2/4/6/8/10 lots après cinq ans. Taux 2033–2037 de 0,370/0,375/0,375/0,380/0,385 %. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 7,125000 / 7,243908 / +0,118908 puis 11,675000 / 11,809280 / +0,134280. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, panier large. Transferts de soins existants de 32 × 50 / 70 / 90 % + 20 × 10 / 20 / 30 %, soit 18,00 / 26,40 / 34,80. Recours nouveaux de 10 / 30 / 60 millions d’unités × 50 €, soit 0,50 / 1,50 / 3,00. Fonctionnement de 0,45 / 0,70 / 0,95 pour 5 000 / 8 000 / 11 000 ETP à 75 000 € et 0,075 / 0,100 / 0,125 de gestion. Investissement de 0,10 / 0,20 / 0,30 pour 10 / 20 / 30 lots à 10 M€. Recettes de 1 000 × (1,20 % employeur + 0,80 % salarié) + 300 × 0,60 % sur les pensions − 8 × 15 % de déductibilité. La perte de taxe de solidarité additionnelle sur 16 / 23 / 30 Md€ de primes à 13,27 % suppose un remplacement externe intégral et synchronisé. Sans ce remplacement, le besoin central atteint 11,25 Md€. Retrancher symétriquement des dépenses et recettes les ventes publiques reclassées. La première migration de 0,28 Md€ est ponctuelle. Le panier restreint sert de comparateur interne."
       },
       "impacts_macro": {
         "croissance_pib": {
           "tendance": "incertain",
-          "explication": "La réduction du renoncement peut améliorer la santé et la participation à l'activité, tandis que la contribution patronale et les coûts de transition peuvent peser sur la production privée."
+          "explication": "Au centre, 26,40 Md€ changent le financeur de soins existants. L’effet réel dépend du recours supplémentaire, du temps administratif libéré et de la répartition des contributions."
         },
         "inflation": {
           "tendance": "incertain",
-          "explication": "La diminution des dépenses privées de couverture et de soins peut modérer certains prix supportés par les ménages. Le prélèvement patronal et les tensions sur l'offre médicale exercent une pression inverse."
+          "explication": "La baisse des primes et des paiements directs peut alléger le coût pour certains ménages. Les hausses de contributions et les tensions sur les créneaux peuvent se répercuter sur les prix."
         },
         "emploi": {
           "tendance": "incertain",
-          "explication": "Aux nouveaux postes de psychothérapie et de liquidation s’ajoutent les effectifs du répit, de prévention et de liaison psychiatrique. Leur faisabilité dépend des recrutements nets et des emplois touchés dans les organismes complémentaires."
+          "explication": "Les caisses et les équipes cliniques doivent recruter. Les suppressions de fonctions commerciales et administratives privées peuvent précéder les possibilités de reconversion."
         },
         "emissions_ges": {
-          "tendance": "neutre",
-          "explication": "La réforme porte essentiellement sur le financement et la liquidation des prestations. Aucun effet net significatif sur les émissions nationales n'est chiffré, hors modification des déplacements médicaux."
+          "tendance": "incertain",
+          "explication": "Le changement de payeur laisse le volume initial de soins inchangé. Les recours supplémentaires, les déplacements et les systèmes informatiques déterminent l’effet marginal."
         },
         "inegalites": {
-          "tendance": "negatif",
-          "explication": "Le transfert vers une couverture publique intégrale réduit les écarts financiers d'accès au panier essentiel, sous réserve de préserver l'accessibilité effective des soins pour les ménages modestes."
+          "tendance": "positif",
+          "explication": "Le panier commun peut réduire les écarts de couverture liés au statut professionnel si les ménages modestes trouvent des créneaux au tarif opposable et supportent un effort total moindre."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Modification législative explicite des règles de participation forfaitaire en tenant compte de la décision du Conseil constitutionnel 2004-504 DC.",
-          "Adaptation prospective des garanties collectives minimales et des contrats complémentaires lors de leur renouvellement, conformément aux exigences constitutionnelles relatives aux contrats en cours.",
-          "Respect des droits aux soins transfrontaliers et des règles de remboursement de l'article 7 de la directive 2011/24/UE.",
-          "Définition opposable du panier positif, des conditions d'éligibilité et des modalités de financement des droits ouverts.",
-          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
+          "Modifier les obligations de couverture collective et organiser la transition des conventions en cours en respectant la liberté contractuelle et l’égalité devant les charges publiques.",
+          "Qualifier juridiquement les nouveaux prélèvements, leur déductibilité et le remplacement externe de la taxe de solidarité additionnelle.",
+          "Distinguer le régime légal solidaire des garanties concurrentielles et contrôler toute aide sélective. Respecter les droits de circulation et les recours prévus pour les soins transfrontaliers."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Microsimulation de la contribution patronale, des allègements généraux et de la perte de taxe de solidarité additionnelle associée aux garanties reprises.",
+          "condition_requise": "Microsimuler les assiettes, les exonérations, la déductibilité et le remplacement de la taxe par cohorte contractuelle.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "14-numerique-ia",
-          "condition_requise": "Industrialisation de la liquidation publique, sécurisation des échanges de données et extraction des consultations éligibles par acte et régime de prise en charge.",
-          "criticite": "forte"
+          "condition_requise": "Garantir la continuité des droits et la reprise des remboursements en cas de défaillance d’une interface.",
+          "criticite": "bloquante"
         },
         {
-          "theme_cible": "06-travail-retraites",
-          "condition_requise": "Vérifier dans chaque bassin le recrutement net de 11 373 ETP de répit au centre et des personnels de soins, sans dégrader les services voisins.",
-          "criticite": "bloquante"
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Assurer la coordination des droits et les recours pour les soins transfrontaliers.",
+          "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "06-travail-retraites",
           "nature": "tension",
-          "description": "La réduction du périmètre des complémentaires expose certains emplois assurantiels à des restructurations et nécessite l'adaptation prospective des garanties collectives obligatoires."
-        },
-        {
-          "theme_affecte": "11-drogues-addictions",
-          "nature": "synergie",
-          "description": "L'accès facilité à la psychothérapie peut améliorer la prise en charge précoce des troubles associés aux addictions, avec nécessité de préserver les filières psychiatriques spécialisées."
-        },
-        {
-          "theme_affecte": "13-agriculture-alimentation",
-          "nature": "synergie",
-          "description": "Une extension éventuelle de la prévention à la nutrition requerrait un arbitrage distinct. Le budget actuel de B2 couvre le sevrage tabagique."
+          "description": "La conversion des primes modifie la négociation salariale, le revenu des retraités et les besoins de reconversion dans les complémentaires."
         },
         {
           "theme_affecte": "12-fiscalite-finances-publiques",
           "nature": "tension",
-          "description": "La perte de TSA et le caractère ouvert des prestations créent un risque de dépassement budgétaire supérieur à celui d'une enveloppe de capacités prédéfinie."
+          "description": "Le besoin annuel central atteint 8,20 Md€ avec remplacement intégral de la taxe perdue. Sa consolidation mobilise des ressources fiscales durables."
+        },
+        {
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "Les référentiels communs peuvent réduire les doubles saisies si les caisses vérifient le temps administratif réellement économisé."
         }
       ],
       "objections_critiques_integrees": [
-        "Les 0,945 Md€ de tickets repris au centre, contre 1,788 Md€ versés par toutes les complémentaires pour les généralistes en 2025, constituent une hypothèse. La perte de TSA ne concerne que les tickets effectivement assurés et retirés des primes.",
-        "Pour les classes non neutres du test, 3,900 Md€ après réforme moins 2,565 Md€ déjà publics donnent 1,335 Md€. Vérifier chaque code, ALD, C2S et plafond de participation dans les liquidations annuelles. Dix millions d’actes reclassés de 19 à 28 € réduisent le coût de 0,090 Md€. Les autres taux requièrent un calcul sur le remboursement antérieur effectif.",
-        "L'extension aux spécialistes chroniques est différée jusqu'à obtention de données CNAM suffisamment détaillées sur les actes, les ALD et la complémentaire santé solidaire.",
-        "Les charges de gestion des complémentaires ne sont pas assimilées à des recettes publiques. Des dépenses propres de liquidation, de contrôle et de logiciels sont intégrées.",
-        "La perte de TSA est comptabilisée pour chaque scénario de reprise des garanties. La répercussion effective sur les primes et l'assiette fiscale reste soumise à vérification.",
-        "La gratuité peut accentuer les files d'attente. La publication préalable du panier et le suivi des délais, des refus et des dépassements doivent accompagner chaque étape de montée en charge.",
-        "Le répit est ramené à 3 000 € additionnels par bénéficiaire, nets des prestations existantes, afin de limiter les chevauchements de financement avec l'APA.",
-        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 1,078194 Md€. Les droits ouverts sont payés intégralement. La loi proposée régularise le taux annuel jusqu’à 0,571 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier.",
-        "Les 15 M h de répit exigent 15 M × 1,38/(151,67 × 12) ≈ 11 373 ETP, voire 14 786 à 1 400 h mobilisables. Vérifier les plannings nets avant ouverture. La liaison avec la psychiatrie sévère est financée séparément, sans présumer la disponibilité du traitement de suite.",
-        "Le prix complet de 50 € ne s’applique qu’aux séances nouvelles. Pour une séance déjà couverte à 60 % ou 100 %, l’écart serait 20 € ou zéro, hors programmation. Le cumul de patients incohérent du communiqué est écarté."
+        "Le tiers payant peut déplacer le rationnement vers les délais. Publier les refus et le 90e percentile d’attente au tarif couvert par territoire et par revenu.",
+        "Les 30 millions d’unités supplémentaires représentent environ 8 333 ETP cliniques à vingt minutes par unité et 1 200 heures directes par an. Les 8 000 ETP de gestion remplissent une autre fonction.",
+        "Le coût des tâches reprises par la caisse réduit les gains de gestion. Attribuer chaque économie au ménage, à l’employeur ou à l’organisme qui en bénéficie effectivement.",
+        "Un prélèvement anticipé peut doubler temporairement la charge des assurés. Ajuster les appels aux dates d’extinction des primes et régulariser les écarts."
       ]
     },
     {
-      "id": "budget-territorial-soins",
-      "nom": "Budget territorial de soins et d'autonomie",
-      "axe_strategique": "Responsabilité territoriale de l'allocation et garantie de continuité des parcours par une enveloppe expérimentale",
-      "vision_directrice": "Confier à un responsable de bassin une enveloppe additionnelle permettant de financer les capacités manquantes entre l'hôpital, la médecine de ville, le domicile et l'approvisionnement pharmaceutique. La coordination des parcours constitue la responsabilité centrale de cette gouvernance territoriale. La stratégie assume la différenciation des organisations locales et la transformation de certains établissements hospitaliers, dans le respect des droits individuels nationaux. Les expérimentations sont limitées dans le temps et chaque redéploiement financier demeure conditionné à une base juridique explicite.",
+      "id": "responsabilite-territoriale",
+      "nom": "Responsabilité territoriale de l’accès aux soins",
+      "axe_strategique": "Délégation au bassin de vie des moyens de premier recours, de prévention et de santé mentale",
+      "vision_directrice": "Chaque bassin de vie reçoit une enveloppe ajustée aux besoins et répond publiquement des demandes sans solution. Les habitants participent aux arbitrages entre équipes, prévention et santé mentale. La priorité va aux heures nettes gagnées dans les zones sous-dotées, à la continuité des maladies chroniques et au deuxième rendez-vous des jeunes en souffrance.",
       "mecanismes_concrets": [
         {
-          "nom": "Gouvernance territoriale expérimentale et financement dédié",
-          "description": "De 50 à 100 bassins et 75 au centre. Par bassin, 16 ETP à 100 k€ et 0,4 M€ de systèmes d’information, d’audit et d’appui juridique. La contribution atteint 0,31 % en 2032. Le bassin peut demander une modulation avant notification limitée à 10 % de la plus petite ligne C2/C4, uniquement après loi spécifique et inscription en LFSS.",
+          "nom": "Dotation territoriale réallouable",
+          "description": "Pondérer les crédits par âge, morbidité, précarité et éloignement. Confier les réallocations aux élus, patients et professionnels avec publication des décisions, déports et recours.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Équipes de liaison sans forfait individuel de sortie",
-          "description": "500/750/1 000 équipes à 0,4 M€ (4 ETP à 85 k€ et 60 k€ de logistique) pour les seuls relais défaillants sans autre couverture. Pour chaque tâche déjà financée, conserver le paiement existant et fixer le nouveau forfait à 0 €. La dotation est réduite de tout temps ou toute recette déjà couvert. Les actes non dissociables sont exclus.",
-          "instrument": "organisation_etat"
+          "nom": "Paiement mixte et installation sous conditions",
+          "description": "Associer paiement à l’acte, patientèle ajustée et forfait de continuité. Expérimenter le conventionnement sélectif des nouvelles installations en zone surdotée si les écarts persistent.",
+          "instrument": "reglementation"
         },
         {
-          "nom": "Conversion hospitalière avec fonctionnement transitoire",
-          "description": "Transformer de 50 à 100 sites par an à un coût d'investissement de 8 M€ par site, avec une cible de 75. Ajouter six mois de coexistence des anciens et nouveaux dispositifs à 500 000 € par site. Conditionner la conversion à la validation opérationnelle des transports, de la permanence nocturne et des conditions de réadmission. Ajouter 80 k€ d’entretien annuel par unité à partir de la réception à mi-année. Vérifier 20 ETP redéployés par unité et l’absence de second loyer.",
+          "nom": "Centres salariés et suivi psychologique",
+          "description": "Aménager des centres dans les bassins où les équipes volontaires manquent. Réserver du temps de supervision, des deuxièmes rendez-vous pour les jeunes et un suivi après dépistage.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Relais territoriaux à domicile sept jours sur sept",
-          "description": "500/750/1 000 relais, y compris via des services existants autorisés. Par relais, 14 ETP à 75 k€ et 150 k€ de régulation et transport permettent deux présences simultanées 24 h/24 et 7j/7, soit 19 600 h mobilisables pour 17 520 h de présence. Retirer les recettes d’actes individuels rémunérant les mêmes coûts.",
-          "instrument": "incitation_marche"
+          "nom": "Solidarité nationale entre bassins",
+          "description": "Lever une contribution de 0,20 % sur l’assiette d’activité conventionnelle et répartir son produit selon les besoins locaux indépendamment du potentiel fiscal des communes.",
+          "instrument": "fiscalite"
         },
         {
-          "nom": "Contrats de continuité pharmaceutique additionnelle",
-          "description": "Financer de 100 à 200 lots annuels de sécurisation des médicaments critiques à 250 000 € par lot. Chaque lot comprend le portage d'un mois de stock supplémentaire au-delà des obligations existantes et la qualification ou le maintien contrôlé d’une source indépendante. Le fournisseur conserve la propriété économique du stock. Les marchés appliquent des critères objectifs de robustesse.",
-          "instrument": "reglementation"
+          "nom": "Parcours frontaliers réciproques",
+          "description": "Négocier avec les équipes voisines la garde, les consultations et la transmission du compte rendu. Mesurer les heures de soins gagnées et cédées de chaque côté de la frontière.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Portugal",
-          "politique": "Déploiement d'unités de santé familiale depuis 2006",
-          "resultat_observe": "L’évaluation sur 276 communes entre 2000 et 2015 ne constate aucune réduction statistiquement significative des hospitalisations évitables dans leur ensemble. Une baisse apparaît pour les infections urinaires.",
-          "condition_transposition_france": "Financer explicitement les équipes de parcours et leur évaluation. Exclure les économies anticipées d'hospitalisations évitables des prévisions budgétaires.",
+          "politique": "Unités volontaires de médecine familiale autonomes avec rémunération mixte à partir de 2006",
+          "resultat_observe": "L’évaluation sur 276 communes entre 2000 et 2015 couvre 448 unités dans 126 communes et plus de 1,27 million d’hospitalisations potentiellement évitables. La baisse générale attendue de ces hospitalisations reste statistiquement indétectable. Le volontariat des équipes limite la généralisation des résultats.",
+          "condition_transposition_france": "Ajuster les forfaits à la complexité, mesurer les refus et la continuité et ouvrir un centre salarié si le volontariat laisse des habitants sans suivi. Vérifier les pertes des communes voisines.",
           "source": "Dimitrovová, Perelman et Serrano-Alarcón, Social Science & Medicine, 2020",
           "url": "https://doi.org/10.1016/j.socscimed.2020.112908"
         },
         {
-          "pays": "Danemark",
-          "politique": "Réorganisation territoriale et concentration hospitalière depuis 2007",
-          "resultat_observe": "Passage d'environ 40 à 21 hôpitaux aigus et augmentation concomitante de la productivité supérieure à 2 % annuels sur dix ans. Des tensions professionnelles et des difficultés d'acceptation dans les zones périphériques ont accompagné la réforme.",
-          "condition_transposition_france": "Intégrer les temps de trajet ruraux, l'articulation des ARS avec les collectivités et le financement de la coexistence transitoire avant toute reconversion. Les gains danois ne sont pas repris en hypothèses budgétaires françaises.",
-          "source": "Christiansen et Vrangbæk, Health Policy, 2018",
-          "url": "https://doi.org/10.1016/j.healthpol.2017.12.009"
-        },
-        {
-          "pays": "Pays-Bas",
-          "politique": "Décentralisation de certaines responsabilités relatives à la dépendance en 2015",
-          "resultat_observe": "Les admissions en établissement ont diminué d'environ 20 % et la survie après admission s'est réduite d'environ deux semaines. Ces évolutions soulignent la possibilité d'une entrée plus tardive et à un stade de dépendance plus avancé.",
-          "condition_transposition_france": "Observer conjointement les hospitalisations, les admissions en institution, la charge des aidants et les transferts entre financeurs. Maintenir les capacités institutionnelles nécessaires aux situations lourdes.",
-          "source": "MacNeil Vroomen et al., Age and Ageing, 2025",
-          "url": "https://academic.oup.com/ageing/article/54/2/afaf018/7998364"
-        },
-        {
-          "pays": "Allemagne",
-          "politique": "Financement hospitalier par DRG, contre-exemple d'incitation excessive au volume",
-          "resultat_observe": "La hausse d'environ 20 % des sorties hospitalières sur dix ans après l'introduction des DRG illustre les effets possibles d'une rémunération centrée sur les séjours, sans réduction certaine de leur durée moyenne.",
-          "condition_transposition_france": "Évaluer les ruptures indépendamment du volume. Conserver les actes existants à leur payeur et écarter toute rémunération nouvelle des mêmes tâches.",
-          "source": "European Journal of Health Economics, 2024",
-          "url": "https://link.springer.com/article/10.1007/s10198-023-01645-z"
+          "pays": "Royaume-Uni",
+          "politique": "Suivi des enfants orientés vers les services de santé mentale en Angleterre",
+          "resultat_observe": "Entre 2022–2023 et 2023–2024, la part des enfants orientés encore en attente en fin d’exercice passe de 28 % à 33 %, soit environ 270 300 puis 320 000 enfants. La file d’attente expose les jeunes à une rupture de suivi avant le début du traitement.",
+          "condition_transposition_france": "Conserver dans les indicateurs les demandes en attente et les abandons. Désigner une équipe responsable du deuxième contact, de la réponse aux crises et du passage en psychiatrie adulte.",
+          "source": "Children’s Commissioner for England, Children’s mental health annual briefing, 2025, p. 12",
+          "url": "https://assets.childrenscommissioner.gov.uk/wpuploads/2025/05/cco-childrens-mental-health-annual-briefing-may-2025.pdf#page=12"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : patients confrontés à des sorties complexes, aidants, services ambulatoires, opérateurs du domicile et établissements capables de développer des activités de coordination.",
-        "Perdants : établissements et personnels directement concernés par les reconversions hospitalières, opérateurs dépendant de volumes historiques de séjours et employeurs assujettis à la contribution patronale.",
-        "Sacrifice normatif : acceptation d'organisations territorialement différenciées et de transformations de sites historiquement implantés, avec maintien des droits individuels nationaux.",
-        "Risques politiques et sociaux : résistance locale aux reconversions, conflits entre financeurs, inégalités de capacité administrative des bassins et discontinuité de parcours en cas d'échec de coordination."
+        "Les habitants sans équipe habituelle, les patients complexes et les jeunes en attente gagnent si le bassin assume la continuité jusqu’au soin reçu.",
+        "Les professionnels souhaitant s’installer en zone attractive peuvent perdre l’accès au conventionnement. Une commune voisine peut perdre son cabinet au profit d’un centre salarié.",
+        "Les bassins administrativement fragiles risquent de prendre du retard. Les conflits d’intérêts locaux et le surcodage de la morbidité peuvent détourner les dotations."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.36,
-        "depenses_central": 2.04,
-        "depenses_max": 2.72,
-        "recettes_min": 1.804181,
-        "recettes_central": 2.045225,
-        "recettes_max": 2.300878,
-        "solde_net_central": 0.005225,
+        "depenses_min": 1.6,
+        "depenses_central": 3.2,
+        "depenses_max": 4.8,
+        "recettes_min": 2,
+        "recettes_central": 2,
+        "recettes_max": 2,
+        "solde_net_central": -1.2,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 50/75/100 bassins × 2 M€, 500/750/1 000 équipes de liaison × 0,4 M€, 50/75/100 sites × (8 M€ de travaux et équipement + 0,5 M€ de coexistence), 125/187,5/250 unités-années × 80 k€ d’entretien supplémentaire, 500/750/1 000 relais × 1,2 M€, 100/150/200 lots × (10 M€/12 × 12 % + 0,15 M€). F/I/T au centre 1,440/0,600/0, dont 0,0375 de coexistence dans F. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,310 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %). Au centre, produit brut 2,337400, perte d’IS 0,2921750. Soldes croisés R min − D max / centre / R max − D min = −0,915819 / +0,005225 / +0,940878. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. Entretien de 7,5/30/67,5/120/187,5 unités-années, soit 0,033 Md€ sur cinq ans. Après vote de pérennisation, fin des travaux et de la coexistence en 2032, puis 1,3875 + 225 × 80 k€ = 1,4055/an à 0,215 %. À défaut, financement résiduel des seules charges irréversibles à vérifier. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 6,108000 / 6,135675 / +0,027675 puis 7,027500 / 7,092313 / +0,064813. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 0,90 / 1,80 / 2,70 pour 10 000 / 20 000 / 30 000 ETP × 75 000 € et 150 / 300 / 450 programmes × 1 M€ hors personnel déjà compté. Investissement de 0,20 / 0,40 / 0,60 pour 100 / 200 / 300 centres aménagés dans l’année × 2 M€. Transferts de 0,50 / 1,00 / 1,50 pour 4 / 8 / 12 millions de séances libérales nouvelles × 50 € et 1 / 2 / 3 millions de patients hors centres × 300 €. Recettes de 1 000 Md€ × 0,20 % à recouvrement intégral. Sur 740 Md€ de base privée, la recette tombe à 1,48 et le besoin central atteint 1,72. Une réserve de 2 000 ETP × 85 000 € ajouterait 0,17 Md€."
       },
       "impacts_macro": {
         "croissance_pib": {
           "tendance": "incertain",
-          "explication": "La coordination peut améliorer l'allocation des capacités sanitaires et la participation économique des aidants. Les gains de productivité causaux et les conséquences des transformations hospitalières restent incertains."
+          "explication": "Une meilleure continuité peut limiter les interruptions d’activité. Le gain dépend des heures réellement créées et des résultats différés de la prévention."
         },
         "inflation": {
-          "tendance": "positif",
-          "explication": "Pressions haussières potentielles et limitées associées à la contribution patronale, aux recrutements spécialisés et aux coûts des travaux de reconversion."
+          "tendance": "incertain",
+          "explication": "La concurrence pour les généralistes, psychologues et superviseurs peut relever les coûts locaux. Les rémunérations négociées limitent la transmission directe aux patients."
         },
         "emploi": {
-          "tendance": "incertain",
-          "explication": "Les emplois de liaison, de domicile et de coordination augmentent, tandis que certaines activités hospitalières peuvent être transformées. L'effet agrégé dépend des redéploiements et des recrutements effectivement additionnels."
+          "tendance": "positif",
+          "explication": "Les centres salariés et les parcours psychologiques augmentent la demande de travail. Les déplacements de professionnels entre communes réduisent les créations nettes."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "La reconversion de sites et le développement du domicile peuvent limiter certaines consommations hospitalières. Les travaux, déplacements professionnels et distances accrues pour certains patients peuvent exercer un effet inverse."
+          "explication": "Des consultations plus proches peuvent réduire les trajets des patients. Les travaux, les tournées et les consultations supplémentaires augmentent les besoins matériels."
         },
         "inegalites": {
-          "tendance": "incertain",
-          "explication": "La péréquation et l'adaptation locale peuvent améliorer l'accès dans les bassins défavorisés. Les différences de capacité administrative et d'organisation peuvent néanmoins accentuer certaines disparités territoriales."
+          "tendance": "positif",
+          "explication": "La péréquation peut réduire les écarts d’accès si les bassins moins dotés obtiennent des heures supplémentaires et accueillent effectivement les patients complexes."
         }
       },
       "contraintes_juridiques": {
-        "niveau_normatif": "droit_ue_ou_traites",
+        "niveau_normatif": "legislatif",
         "blocages_identifies": [
-          "L.162-31-1 du CSS exige une dérogation prévue au II et prévoit cinq ans au plus d’expérimentation. Aucun tarif dérogatoire n’étant retenu, adopter une loi expérimentale propre sur le fondement de l’article 37-1 de la Constitution, de 2028 à 2032.",
-          "Toute fongibilité entre secteurs au sein même de l'enveloppe additionnelle suppose une dérogation identifiée ou une habilitation législative préalable. Aucune compétence nouvelle ne résulte d'une simple convention locale.",
-          "Une fongibilité générale entre sous-objectifs de l'ONDAM, financements CNSA et budgets obligatoires des départements exige une habilitation législative expresse. Les débiteurs légaux des droits existants conservent leurs obligations.",
-          "Articulation des expérimentations avec les articles 37-1, 72 et 72-2 de la Constitution concernant l'expérimentation et les compétences territoriales.",
-          "Respect des articles 18 et 67 de la directive 2014/24/UE et des dispositions pertinentes du TFUE concernant les marchés publics, la concurrence et les aides publiques. Les critères pharmaceutiques doivent être objectifs et non discriminatoires.",
-          "Le décret 2021-349 impose déjà des obligations de stock de sécurité pour les médicaments d'intérêt thérapeutique majeur. Les contrats financent exclusivement des prestations additionnelles.",
-          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
+          "Une loi doit préciser le zonage, la durée, les recours et la sortie du conventionnement sélectif au regard de la liberté d’installation protégée par l’article L. 162-2 du Code de la sécurité sociale.",
+          "Déterminer le régime d’expérimentation applicable au titre des articles 37-1 ou 72 de la Constitution selon l’autorité compétente.",
+          "Vérifier la cohérence, la nécessité et la proportionnalité des restrictions au regard de l’article 49 du TFUE et de l’arrêt Hartlauer. Prévoir une solution de salariat et de remplacement si la restriction échoue à ce contrôle."
         ]
       },
       "dependances_entrantes": [
         {
-          "theme_cible": "06-travail-retraites",
-          "condition_requise": "Disponibilité des personnels de liaison et de domicile, organisation des reconversions professionnelles et conditions adaptées à la continuité des services sept jours sur sept.",
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Définir les compétences de réallocation, les règles de déport et une autorité de recours accessible.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Ouvrir des terrains de stage et dégager du temps de supervision pour les équipes et les psychologues.",
           "criticite": "forte"
         },
         {
           "theme_cible": "14-numerique-ia",
-          "condition_requise": "Interopérabilité effective entre ville, hôpital et domicile, partage sécurisé des informations nécessaires aux sorties et mesure longitudinale des résultats des parcours.",
+          "condition_requise": "Suivre les demandes, les refus et les rendez-vous successifs en conservant un accès assisté.",
           "criticite": "forte"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Assiette patronale validée, règles de péréquation entre bassins et neutralisation des flux internes aux administrations publiques selon SEC 2010.",
+          "condition_requise": "Garantir la péréquation nationale et vérifier le rendement consolidé de la contribution.",
           "criticite": "bloquante"
         }
       ],
@@ -638,214 +532,187 @@
         {
           "theme_affecte": "11-drogues-addictions",
           "nature": "synergie",
-          "description": "Les équipes de coordination et les relais territoriaux facilitent la continuité des soins lors des sorties psychiatriques complexes comportant des troubles addictifs."
+          "description": "Les équipes territoriales peuvent coordonner psychiatrie et addictologie pour éviter une rupture après une crise ou une hospitalisation."
         },
         {
-          "theme_affecte": "17-immigration-integration",
+          "theme_affecte": "13-agriculture-alimentation",
           "nature": "synergie",
-          "description": "Le développement des relais de soins accentue l'intérêt de procédures encadrées de reconnaissance et d'intégration des professionnels formés à l'étranger."
+          "description": "Les programmes locaux de prévention nutritionnelle peuvent cibler les publics exposés et assurer le traitement après une anomalie."
         },
         {
           "theme_affecte": "06-travail-retraites",
           "nature": "tension",
-          "description": "Les conversions hospitalières nécessitent des mobilités professionnelles et des reconversions. Les éventuels gains de disponibilité des aidants dépendent de la continuité réelle des services à domicile."
-        },
-        {
-          "theme_affecte": "02-industrie-souverainete",
-          "nature": "synergie",
-          "description": "Les contrats de sécurisation pharmaceutique encouragent la qualification de sources indépendantes et la robustesse des chaînes d'approvisionnement sur des critères compatibles avec le droit européen."
-        },
-        {
-          "theme_affecte": "16-institutions-decentralisation",
-          "nature": "tension",
-          "description": "La gouvernance expérimentale impose une articulation explicite des compétences des ARS, caisses et départements ainsi qu'un encadrement législatif de chaque transfert autorisé."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "Les reconversions supposent une phase de coexistence budgétairement financée et une surveillance des transferts de charges entre administrations et territoires."
+          "description": "Le recrutement salarié concurrence les cabinets voisins et exige des conditions de remplacement compatibles avec la fidélisation."
         }
       ],
       "objections_critiques_integrees": [
-        "Les compétences et obligations budgétaires des caisses et départements sont préservées. Chaque redéploiement, même à l'intérieur de l'enveloppe additionnelle, nécessite une base légale identifiée avant engagement.",
-        "La limite de cinq ans des expérimentations implique une évaluation et une décision explicite de pérennisation ou d'arrêt à leur échéance.",
-        "L'échec portugais à démontrer une baisse des hospitalisations évitables interdit d'inscrire une économie automatique d'hospitalisation dans le financement de la réforme.",
-        "Les dépenses de coexistence des anciens et nouveaux dispositifs sont intégrées à hauteur de 0,0375 Md€ au scénario central de 2032. Les conversions sont subordonnées à un exercice opérationnel de sortie.",
-        "Le financement pharmaceutique est limité au stock supplémentaire et à la qualification d'une source indépendante au-delà des obligations du décret 2021-349, afin d'éviter l'effet d'aubaine.",
-        "La propriété économique des stocks demeure chez les fournisseurs. Les montants correspondants sont comptabilisés comme achats de services, sans ajout d'une acquisition publique de stocks.",
-        "Le suivi des réhospitalisations à trente jours, des soins hors bassin et de la charge des aidants vise à identifier les reports de coûts et les ruptures de parcours.",
-        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 0,915819 Md€. Reporter en priorité les investissements non engagés. La loi proposée régularise le taux annuel jusqu’à 0,468 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier.",
-        "La lettre de sortie financée dans le séjour, Prado, la consultation à 30 €, la coordination infirmière MCI à 5 € si éligible, l’aide, le transport et la pharmacie ne sont pas repris en C2. Chaque ligne conserve son payeur, montant ancien supprimé 0 €, nouveau forfait 0 €. Des 0,300 Md€ de liaison, exclure tout temps ou recette préexistants, facture par facture. Cette enveloppe est un plafond sans certification locale.",
-        "Le test de sortie inclut retrait possible du proche, nuit, médicament, visite du lendemain, transport et réadmission. Toute dégradation des indicateurs impose une revue indépendante avant nouvelle vague. Les dossiers immobiliers lourds restent hors autorisation avant devis.",
-        "À compter de 2033, le coût des 225 unités passe de 450 à 468 M€/an, avec 4 500 ETP redéployés. Un poste supplémentaire par unité à 80 k€ ajouterait 18 M€ et porterait le taux régularisé à 0,216 %. Sans pérennisation, l’entretien résiduel seul demande 0,003 % si les autres charges cessent."
+        "Une hausse des inscriptions peut masquer une perte de temps clinique. Mesurer les heures nettes après supervision et départs des communes voisines, puis la fidélisation à deux et cinq ans.",
+        "La pondération par la morbidité peut encourager le surcodage. Confier l’audit des dossiers à une instance indépendante et publier les refus des cas complexes.",
+        "Huit millions de séances nouvelles supposent environ 8 421 ETP à 950 séances annuelles par praticien. Distinguer les séances additionnelles des remboursements majorés sur les séances existantes.",
+        "Une restriction d’installation peut déplacer les pénuries. Comparer les résultats avec le salariat ciblé et les remplacements avant de prolonger l’expérimentation."
       ]
     },
     {
-      "id": "droit-tirage-domicile",
-      "nom": "Droit de tirage local pour vivre à domicile",
-      "axe_strategique": "Liberté individuelle de choix et garantie locale d'un droit additionnel au maintien à domicile",
-      "vision_directrice": "Accorder aux personnes en perte d'autonomie un droit additionnel mobilisable auprès de services autorisés, avec maîtrise des horaires, choix du prestataire, soutien à l'adaptation du logement et garantie publique de remplacement. L'organisation locale doit permettre la livraison effective des heures accordées, notamment dans les zones isolées. La stratégie privilégie l'autonomie décisionnelle du bénéficiaire et accepte des coûts supplémentaires de coordination et de déplacement. La prise en charge institutionnelle demeure disponible pour les formes lourdes de dépendance.",
+      "id": "autonomie-choisie",
+      "nom": "Autonomie choisie",
+      "axe_strategique": "Droit individuel au choix du lieu de vie et responsabilité départementale de l’aide effectivement délivrée",
+      "vision_directrice": "La personne choisit entre domicile, accueil temporaire et établissement et peut réviser sa décision. La solidarité nationale finance un socle commun et le département répond de son exécution jusqu’à la visite ou l’admission. Le droit tient compte du consentement des proches, du coût des tournées rurales et de la disponibilité d’une relève.",
       "mecanismes_concrets": [
         {
-          "nom": "Droit individuel additionnel de 120 heures annuelles",
-          "description": "Ouvrir progressivement un droit de 120 heures supplémentaires par an pour 200 000 à 400 000 personnes, à raison de 30 € par heure d'intervention. Au central, 300 000 bénéficiaires représentent 36 millions d'heures annuelles et environ 27 296 ETP selon la convention de travail utilisée par la DREES. Les usagers fixent leurs horaires et prestataires, sans nouvelle prescription pour chaque changement.",
+          "nom": "Droit révisable et consentement des aidants",
+          "description": "Organiser une évaluation fonctionnelle indépendante, recueillir séparément le consentement de l’aidant et maintenir le plan existant pendant la réévaluation avec décision motivée et recours.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Supplément de desserte et garantie de remplacement",
-          "description": "Remplacer le paiement par déplacement par un complément de desserte au surcoût réel plafonné à 800 €/personne/an (40 h au-delà des trajets ordinaires × 20 €/h) pour 100/150/200 milliers d’usagers isolés. Regrouper les passages et partager les trajets communs. Pour 100/150/200 secteurs, réserver 6 ETP à 55 k€ plus 70 k€ de logistique, déduction faite des actes déjà payés. Dans chaque secteur, maintenir deux places temporaires et deux durables en établissement public à 219 k€/an pour les quatre places, dont un infirmier à 75 k€, deux aides à 50 k€ et 44 k€ de frais. Conditionner l’ouverture à la capacité de nuit et au test de trois tournées simultanément défaillantes.",
-          "instrument": "incitation_marche"
-        },
-        {
-          "nom": "Adaptation du logement",
-          "description": "Pour 20/30/40 milliers de logements par an, rembourser le minimum de 3 000 € et du montant restant après l’Anah et tous les autres cofinancements. La distribution des restes à charge est à établir sur les factures.",
-          "instrument": "investissement_public"
-        },
-        {
-          "nom": "Accompagnement du choix et recours",
-          "description": "Mobiliser de 1 000 à 2 000 conseillers à 100 000 € par an et de 5 à 15 lots logiciels durables à 10 M€. Mettre en place un registre sécurisé des refus, une publication exclusivement agrégée, une procédure de recours et des voies d'accès physiques et téléphoniques. L’enveloppe par conseiller inclut 20 k€ de gestion et de maintenance. Accompagnement indépendant et tiers de confiance choisi.",
+          "nom": "Responsabilité départementale de la relève",
+          "description": "Confier à la CNSA le socle et la péréquation. Charger le département de trouver un remplaçant en cas de visite manquée et intégrer trajets, nuits et dimanches dans les tarifs.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Contribution patronale autonomie",
-          "description": "Financer l'extension des droits par une contribution patronale privée de 0,250 % en 2032 sur une assiette simulée de 754 Md€. Adapter le calendrier d'ouverture des droits en fonction des recrutements vérifiés et des capacités des prestataires autorisés.",
+          "nom": "Répit, accueil permanent et logement adapté",
+          "description": "Équiper des capacités d’accueil temporaire, préserver l’accès aux places permanentes et financer les adaptations achevées. Coordonner la sortie hospitalière avec la première visite et les équipements.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Contribution nationale pour l’autonomie",
+          "description": "Prélever 0,30 % sur les revenus d’activité et les pensions après abattements. Publier le coût résiduel par ménage et les effets de l’harmonisation des plans départementaux.",
           "instrument": "fiscalite"
+        },
+        {
+          "nom": "Continuité transfrontalière de l’aide",
+          "description": "Convenir du règlement au prestataire dans les situations couvertes par les accords applicables. Vérifier qualification, disponibilité du remplaçant et règles de cumul avant l’ouverture du service.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Pays-Bas",
-          "politique": "Réforme du financement de la dépendance et développement du maintien à domicile en 2015",
-          "resultat_observe": "La réforme s'est accompagnée d'une diminution d'environ 20 % des admissions en établissement et d'une réduction d'environ deux semaines de la survie après admission. Le profil de dépendance à l'entrée peut devenir plus lourd.",
-          "condition_transposition_france": "Suivre les heures effectivement fournies, l'état de santé des bénéficiaires et la charge des proches. Préserver les places institutionnelles nécessaires avant toute substitution de capacité.",
-          "source": "MacNeil Vroomen et al., Age and Ageing, 2025",
+          "politique": "Restriction de l’accès aux établissements et répartition des responsabilités de longue durée à partir de 2015",
+          "resultat_observe": "Sur 402 350 personnes suivies de 2011 à 2019, le taux mensuel ajusté d’entrée passe de 88,80 à 69,82 pour 100 000. La survie après admission sur trois ans se raccourcit d’environ deux semaines. Une gravité accrue à l’entrée peut contribuer à cet écart.",
+          "condition_transposition_france": "Évaluer le besoin indépendamment du financeur, documenter les heures assumées par la famille et conserver une voie d’entrée effective en établissement lorsque la personne le souhaite.",
+          "source": "Age and Ageing, étude néerlandaise des entrées en établissement, 2025",
           "url": "https://academic.oup.com/ageing/article/54/2/afaf018/7998364"
         },
         {
           "pays": "Pays-Bas",
-          "politique": "Recours à l'aide informelle pour différer l'entrée en établissement, contre-exemple",
-          "resultat_observe": "Bergeot et Tenand exploitent la composition par sexe des enfants comme instrument de l’aide informelle. Pour des limitations sévères, l’entrée en institution à trois ans et les frais d’aide formelle augmentent. L’effet sur l’admission reste incertain pour les limitations légères.",
-          "condition_transposition_france": "Dimensionner explicitement l'offre professionnelle, mesurer les contributions informelles et éviter de financer la réforme sur la base de réductions supposées des dépenses institutionnelles.",
-          "source": "Étude sur données liées relative à l'aide informelle et à l'entrée en établissement, 2023, PubMed 37913647",
+          "politique": "Recours à l’aide informelle des proches pour accompagner les personnes âgées ayant des limitations fonctionnelles",
+          "resultat_observe": "Chez les personnes sévèrement limitées, l’étude trouve davantage d’entrées en établissement à trois ans et des coûts professionnels à domicile plus élevés. Un proche peut faciliter une admission appropriée. L’interprétation dépend de la validité de l’instrument fondé sur la composition de la fratrie.",
+          "condition_transposition_france": "Mesurer le consentement, les nuits assumées et la charge professionnelle des aidants. Financer les relèves et reconnaître une admission choisie comme un résultat favorable.",
+          "source": "Étude néerlandaise sur l’aide informelle et le recours aux soins de longue durée, 2023, PubMed 37913647",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37913647/"
         },
         {
-          "pays": "France",
-          "politique": "Aide à l'adaptation des logements MaPrimeAdapt'",
-          "resultat_observe": "En 2025, l’Anah recense 36 740 logements adaptés, avec une subvention moyenne de 5 988 €. Cette moyenne ne décrit pas le solde de la facture après cofinancements.",
-          "condition_transposition_france": "Plafonner l'aide additionnelle à 3 000 € nets des autres financements et contrôler le reste à charge effectivement supporté pour éviter un surfinancement.",
-          "source": "Anah, Les chiffres clés 2025 au service des ménages, édition 2026",
-          "url": "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages"
+          "pays": "Danemark",
+          "politique": "Réorganisation hospitalière et transfert d’une partie de l’accompagnement vers les services de proximité après 2007",
+          "resultat_observe": "En une décennie, les sites aigus passent d’environ 40 à 21. Une partie des trajets et du travail se déplace hors de l’hôpital, avec une pression accrue sur les personnels et des contestations liées à l’éloignement.",
+          "condition_transposition_france": "Vérifier avant la sortie la disponibilité du service local, de la réadaptation et de la première relève. Suivre les temps de trajet et la charge familiale ajoutée.",
+          "source": "Christiansen et Vrangbæk, Health Policy, 2018",
+          "url": "https://doi.org/10.1016/j.healthpol.2017.12.009"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : personnes dépendantes souhaitant rester chez elles, aidants familiaux, services d'aide autorisés et ménages ayant besoin d'une adaptation de leur logement.",
-        "Perdants : employeurs supportant la contribution additionnelle et opérateurs institutionnels susceptibles de perdre certaines admissions substituables, sous réserve du maintien des capacités pour les dépendances lourdes.",
-        "Sacrifice normatif : renoncement à une optimisation exclusivement centralisée des tournées et acceptation de coûts supplémentaires pour garantir le choix des prestataires et des horaires.",
-        "Risques politiques et sociaux : droit impossible à exercer dans les territoires déficitaires, pénurie de personnel, augmentation des tarifs, surcharge persistante des familles et contestations relatives aux refus de prestation."
+        "Les personnes isolées et les aidants dont la santé ou l’emploi se dégradent gagnent une possibilité de relève et un choix révisable du lieu de vie.",
+        "Les professionnels à domicile gagnent si les trajets et les horaires difficiles sont rémunérés. Les établissements peuvent perdre des salariés et des résidents tout en conservant leurs coûts fixes.",
+        "Certains ménages risquent de perdre un avantage départemental lors de l’harmonisation. Les actifs et retraités contributeurs financent aussi les capacités de secours peu utilisées.",
+        "Le département s’expose à des recours et à une perte de confiance si les droits accordés progressent plus vite que les heures livrées."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.0719,
-        "depenses_central": 1.63285,
-        "depenses_max": 2.1938,
-        "recettes_min": 1.454984,
-        "recettes_central": 1.649375,
-        "recettes_max": 1.855547,
-        "solde_net_central": 0.016525,
+        "depenses_min": 3.38,
+        "depenses_central": 6.12,
+        "depenses_max": 8.86,
+        "recettes_min": 3.9,
+        "recettes_central": 3.9,
+        "recettes_max": 3.9,
+        "solde_net_central": -2.22,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, variation SEC 2010 en 2032. 200/300/400 k usagers × 120 h × 30 €, desserte de 100/150/200 k usagers × 800 € maximum, 100/150/200 secteurs × (0,4 M€ de remplacement + 0,219 M€ pour quatre places institutionnelles), 20/30/40 k logements × 3 000 € maximum, 1/1,5/2 k conseillers × 100 k€, 5/10/15 lots logiciels × 10 M€. F/I/T au centre 0,24285/0,100/1,290 dont 0,090 de transferts en capital. Assiette privée du régime général simulée S = 7,4/0,01 × 1,019 ≈ 754 Md€ (CCSS, mai 2026), ±5 %. Taux t = 0,250 %. Recettes croissantes pour S = 716,3/754/791,7 et p = 75/50/25 % de la charge réduisant un profit imposé à 25 %. R = S × t × (1 − p × 25 %). Au centre, produit brut 1,885000, perte d’IS 0,2356250. Soldes croisés R min − D max / centre / R max − D min = −0,738816 / +0,016525 / +0,783647. Avant régularisation. Préparation 2027 à moyens constants, montée 20/40/60/80/100 % en 2028–2032. Remplacement de 2/4/6/8/10 lots logiciels après cinq ans. Taux 2033–2037 de 0,236/0,239/0,242/0,246/0,250 %. Les 600 places institutionnelles au centre constituent un stock, renouvelé sans cumul annuel. Cumuls dépenses / recettes nettes / solde en 2028–2032 puis 2033–2037 de 4,898550 / 4,948125 / +0,049575 puis 7,964250 / 8,002768 / +0,038518. Hors déficit antérieur, croissance démographique spontanée, gains hospitaliers et transferts internes."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 0,30 / 0,60 / 0,90 pour 5 000 / 10 000 / 15 000 ETP de coordination × 60 000 €. Investissement de 0,20 / 0,40 / 0,60 pour 100 / 200 / 300 équipements × 2 M€. Aide à domicile de 2,56 / 4,48 / 6,40 pour 80 / 140 / 200 millions d’heures livrées × 32 €. Répit de 0,20 / 0,40 / 0,60 pour 2 / 4 / 6 millions de journées × 100 €. Transferts en capital de 0,12 / 0,24 / 0,36 pour 20 000 / 40 000 / 60 000 logements × 6 000 €. Recettes de (1 000 + 300) Md€ × 0,30 % après abattements et à recouvrement intégral. Une base de 740 + 300 Md€ ramène la recette à 3,12. Avec cette base, une heure à 40 € et 0,40 Md€ de fonctionnement permanent additionnel, le besoin central atteint 4,52 Md€."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "incertain",
-          "explication": "La formalisation de l'aide à domicile et une meilleure disponibilité des aidants peuvent soutenir l'activité économique. Les besoins élevés en main-d'œuvre et le financement patronal limitent la visibilité du résultat agrégé."
+          "tendance": "positif",
+          "explication": "La professionnalisation d’une partie de l’aide familiale accroît l’activité rémunérée et peut permettre aux aidants de conserver leur emploi. Le recrutement conditionne cet effet."
         },
         "inflation": {
-          "tendance": "positif",
-          "explication": "Un volume supplémentaire important de prestations à domicile peut accroître les tensions salariales et tarifaires dans un secteur contraint. La contribution patronale ajoute une pression modérée sur les coûts privés."
+          "tendance": "incertain",
+          "explication": "La demande de personnel et de travaux d’adaptation peut augmenter les prix locaux. L’incidence sur les ménages dépend des tarifs financés et des restes à charge."
         },
         "emploi": {
           "tendance": "positif",
-          "explication": "Le besoin central de 27 296 ETP d’aide directe et connexe est majoré de 3 297 ETP de trajets exceptionnels au plafond, 900 de réserve, 450 en établissement et 1 500 de conseil. Le remplacement de dépenses privées et les transferts de salariés réduiraient les créations nettes."
+          "explication": "La cible centrale requiert 140 000 ETP directs à 1 000 heures annuelles par agent, auxquels s’ajoute la coordination. Les départs des Ehpad réduiraient le gain net."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "Les interventions supplémentaires augmentent potentiellement les déplacements professionnels. Les effets liés à l'adaptation du logement et aux éventuelles substitutions de séjours demeurent insuffisamment documentés."
+          "explication": "Les tournées rurales et les travaux augmentent certains postes d’émissions. Le résultat dépend des distances, des véhicules et des déplacements familiaux évités."
         },
         "inegalites": {
-          "tendance": "negatif",
-          "explication": "Les heures additionnelles, l'aide à l'adaptation du logement et les compensations de desserte peuvent réduire les inégalités liées au revenu, à la dépendance et à l'isolement géographique si les prestations sont effectivement délivrées."
+          "tendance": "positif",
+          "explication": "Le financement des trajets, du répit et des remplacements peut réduire les écarts liés à l’isolement et aux ressources familiales si les visites sont effectivement assurées."
         }
       },
       "contraintes_juridiques": {
-        "niveau_normatif": "droit_ue_ou_traites",
+        "niveau_normatif": "legislatif",
         "blocages_identifies": [
-          "La loi proposée confie au département l’évaluation et le paiement du nouveau droit sur concours intégral de la CNSA, sans chevauchement avec l’APA.",
-          "Respect du régime d'autorisation des services autonomie prévu aux articles L.313-1-3 et suivants du Code de l'action sociale et des familles.",
-          "Séparation juridique de l'adhésion ouverte des services autorisés et des marchés sélectifs de remplacement soumis aux règles de commande publique et, le cas échéant, au régime SIEG.",
-          "Protection de la dignité et de la vie privée dans les décisions individuelles au regard de l'article 8 de la CEDH et de la jurisprudence McDonald c. Royaume-Uni de 2014, avec évaluation et recours effectifs.",
-          "Protection des données personnelles du registre nominatif des refus, dont les publications doivent être exclusivement agrégées.",
-          "Vote préalable d’une contribution déductible, hors allègements généraux, à acomptes et régularisation annuelle plafonnée. Vérifier la capacité de trésorerie et le fondement de chaque traitement des données de santé avant déploiement."
+          "La loi doit définir le droit, la responsabilité du département, la péréquation et les recours. Distinguer transfert et extension de compétence pour fixer les ressources au titre de l’article 72-2 de la Constitution.",
+          "Garantir une évaluation individuelle et le respect du cadre applicable à l’aide nocturne lors de toute réduction de prestation, compte tenu de l’arrêt McDonald c. Royaume-Uni de 2014.",
+          "Examiner la coordination des prestations au titre du règlement 883/2004, notamment son article 34. Les aides quotidiennes de longue durée sont exclues du champ de la directive 2011/24/UE lorsqu’elles en constituent l’objet principal."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "06-travail-retraites",
-          "condition_requise": "Amélioration de l'attractivité des métiers du domicile, rémunération et organisation des déplacements, gestion des horaires fractionnés et recrutement progressif d'environ 27 300 ETP au scénario central.",
+          "condition_requise": "Rendre les horaires, les rémunérations, les trajets payés et les remplacements compatibles avec la fidélisation des équipes.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Validation de l'assiette de contribution, du financement de l'extension des droits et des modalités de concours financiers aux départements.",
-          "criticite": "bloquante"
+          "theme_cible": "17-immigration-integration",
+          "condition_requise": "Organiser la reconnaissance des qualifications et la supervision des professionnels recrutés à l’étranger.",
+          "criticite": "moderee"
         },
         {
-          "theme_cible": "14-numerique-ia",
-          "condition_requise": "Système sécurisé de liquidation des prestations et de suivi des refus, interopérable avec les organismes concernés et accessible par des voies non numériques.",
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Assurer les tournées rurales et les interventions de nuit ou de fin de semaine.",
           "criticite": "forte"
+        },
+        {
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Mobiliser des artisans et un parc adaptable en tenant compte des aides déjà attribuées.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Attribuer la responsabilité de la prestation manquée et garantir les ressources départementales et les recours.",
+          "criticite": "bloquante"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "06-travail-retraites",
           "nature": "synergie",
-          "description": "La livraison effective d'heures d'aide peut permettre aux aidants de maintenir ou de reprendre une activité professionnelle et créer des emplois formels dans les services à domicile."
+          "description": "Des relèves régulières peuvent éviter une réduction d’activité ou un départ anticipé des aidants en emploi."
         },
         {
           "theme_affecte": "06-travail-retraites",
           "nature": "tension",
-          "description": "Le recrutement de près de 27 300 ETP peut accentuer les difficultés de main-d'œuvre dans les EHPAD et les autres secteurs médico-sociaux. La contribution patronale renchérit également le travail privé."
-        },
-        {
-          "theme_affecte": "17-immigration-integration",
-          "nature": "synergie",
-          "description": "Le besoin structurel de personnels d'accompagnement renforce l'intérêt de parcours d'intégration professionnelle, de formation linguistique et de reconnaissance des qualifications adaptées."
+          "description": "Les recrutements à domicile peuvent désorganiser les établissements si les départs de personnel dépassent les remplacements."
         },
         {
           "theme_affecte": "05-logement-urbanisme",
           "nature": "synergie",
-          "description": "Les aides additionnelles à l'adaptation de 30 000 logements par an au scénario central renforcent l'accessibilité du parc résidentiel et doivent s'articuler avec les aides existantes."
+          "description": "Les adaptations financées augmentent le parc accessible. Déduire les aides déjà acquises et vérifier l’usage après travaux."
         },
         {
           "theme_affecte": "12-fiscalite-finances-publiques",
           "nature": "tension",
-          "description": "L'ouverture d'un droit individuel mobilisable peut entraîner des dépassements si les volumes ou les coûts unitaires excèdent les hypothèses, alors que la marge budgétaire centrale est faible."
+          "description": "Le besoin central récurrent de 2,22 Md€ augmente si les tournées coûtent davantage ou si de nouvelles places permanentes ouvrent."
         }
       ],
       "objections_critiques_integrees": [
-        "Le droit initial est ramené de 300 à 120 heures annuelles afin de réduire le besoin central de main-d'œuvre d'environ 68 240 à 27 296 ETP. Chaque étape de montée en charge dépend de capacités de recrutement vérifiées.",
-        "Une heure d'intervention implique environ 1,38 heure travaillée selon la convention retenue. Un tarif de 30 € correspond ainsi à environ 21,74 € par heure travaillée avant frais de structure, ce qui impose un contrôle de soutenabilité des services.",
-        "3 000 € est un plafond politique. Le complément est limité aux dépenses effectivement supportées après toutes les aides. À 2 000 € nets moyens au centre, D3 tombe à 0,060 Md€.",
-        "La disponibilité de dernier recours est contractualisée distinctement des actes liquidés au titre du droit individuel, afin d'éviter la double rémunération des mêmes prestations.",
-        "Les capacités d'EHPAD et de répit institutionnel nécessaires aux dépendances lourdes sont explicitement préservées. Aucune économie automatique de substitution institutionnelle n'est inscrite.",
-        "Le registre des refus reste nominatif et sécurisé pour le traitement interne. Les publications utilisent exclusivement des données agrégées et les démarches disposent d'une alternative physique ou téléphonique.",
-        "Le ratio central de 200 bénéficiaires par conseiller constitue une hypothèse opérationnelle tendue qui doit être contrôlée au regard des délais de traitement et de la complexité des situations.",
-        "Le rendement brut de la contribution sur les salaires surestime les recettes si les bénéfices imposables baissent. Au haut des dépenses, avec base réduite de 5 % et 75 % de charge imputée au taux normal, le besoin avant correction atteint 0,738816 Md€. Les droits ouverts sont payés intégralement. La loi proposée régularise le taux annuel jusqu’à 0,377 % au total. Au-delà, LFSS rectificative. Les effets sur salaires, tarifs, emploi et trésorerie restent à vérifier.",
-        "Le forfait par déplacement créait une prime au fractionnement. Le trajet raisonnable est fixé par tournée et non par passage. Le risque d’évitement en zone isolée impose un opérateur de dernier recours et un suivi des refus.",
-        "Pour D1, 24/36/48 M h demandent 18 197/27 296/36 395 ETP selon la convention DREES. Avec les 6 M h de détour D2 au centre et 900 ETP de réserve, le test à 1 400 h opérationnelles mobilise jusqu’à 40 672 ETP à domicile et 450 en établissement, soit 41 122 ETP avant conseil. Les recrutements locaux restent à établir.",
-        "Par secteur, les 8 400 h de relève couvrent au plus 2,26 % des 371 200 h de travail. À 3 % de défaillances, deux renforts par secteur coûtent 0,0165 Md€ au centre. Les deux places temporaires offrent au plus 52 séjours de 14 jours par secteur. Un troisième besoin simultané exige un repli vérifié, distinct des places durables occupées. Sans solution adaptée, reporter l’ouverture de la vague suivante."
+        "À 850 heures directes par agent, la cible centrale exige environ 164 706 ETP. Conditionner le déploiement aux recrutements nets et suivre les postes perdus en établissement.",
+        "Une visite accordée peut rester inexécutée. Mesurer séparément heures nécessaires, accordées et livrées, puis déclencher la relève départementale dès une défaillance.",
+        "Le maintien à domicile peut imposer des nuits aux proches. Recueillir leur accord séparément et préserver la possibilité d’une admission souhaitée.",
+        "Les équipements financés couvrent l’investissement. Le fonctionnement supplémentaire de 10 000 places permanentes à 40 000 € par an ajouterait 0,40 Md€ au budget annuel."
       ]
     }
   ]

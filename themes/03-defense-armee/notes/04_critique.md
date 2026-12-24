@@ -1,255 +1,406 @@
-# 03 — Défense et armées — Audit contradictoire des quatre variantes
+## Résumé structuré (handoff)
 
-*Note préparatoire à la rédaction du dossier final — 21 décembre 2026 — Horizon 2027–2037.*
+- **`objections_bloquantes`**
+  - **V1 — Autonomie de haute intensité.** La relève d’une division figure déjà dans les objectifs de 2030. Les 11,60 Md€ supplémentaires ne démontrent ni une capacité additionnelle identifiable, ni le remplacement des pertes, ni l’autonomie des soutiens indispensables.
+  - **V2 — Spécialisation européenne.** Aucun accord opposable ne garantit les moyens mutualisés en crise simultanée. La brigade promise demeure conditionnelle. Renoncer aux capacités nationales avant qualification du secours créerait une rupture capacitaire.
+  - **V3 — Projection limitée et réserve volontaire.** Le droit ordinaire d’absence ne garantit pas les journées supplémentaires envisagées. Les crédits de réserve proposés pour 2027 diminuent malgré la hausse des effectifs recherchés. La capacité de remplacement civil reste à démontrer.
+  - **V4 — Mobilisation obligatoire.** Une loi est indispensable. La sélection, les recours et l’objection de conscience nécessitent des garanties substantielles. Le scénario central exige 50 000 places occupées en moyenne et sous-dimensionne potentiellement les rappels successifs.
+- **`risques_chiffrage`** — Les additions des quatre scénarios sont exactes. Leur caractère additionnel reste incertain. Les tranches d’investissement ne constituent pas des devis. Assiette fiscale positive de 100 Md€ non observée, maintenance future incomplète, double emploi des cadres, indemnisation patronale forfaitaire, transition industrielle et rattachement SEC 2010 à reprendre. SAFE représente un emprunt maximal de 15,091 Md€, préfinancement compris.
+- **`angles_morts_intersectoriels`** — Concurrence pour les compétences et l’énergie (`01-energie-climat`, `02-industrie-souverainete`, `07-education-recherche`, `14-numerique-ia`), transports et casernement (`04-transports-mobilites`, `05-logement-urbanisme`), emploi et disponibilité sanitaire (`06-travail-retraites`, `08-sante-autonomie`), répartition des missions territoriales (`10-securite-maintien-ordre`), dette et fiscalité (`12-fiscalite-finances-publiques`), contrôle démocratique (`16-institutions-decentralisation`), engagements alliés (`18-europe-politique-etrangere`). Les cinq autres identifiants sectoriels restent à contrôler dans la taxonomie.
 
-## 1. Verdict général et corrections transversales
+# Audit contradictoire — Défense et armées
 
-**Les quatre variantes présentent des philosophies défendables, mais aucune ne constitue encore une programmation militaire entièrement financée et exécutable.** A achète une capacité administrative sans démontrer son rendement stratégique. B finance la coordination sans identifier précisément les capacités nationales abandonnées. C repose sur une disponibilité professionnelle hypothétique. D équilibre son budget grâce à des économies immobilières sans assiette documentée.
+*Phase −1 — Horizon 2027–2037 — Vérifications documentaires du 24 décembre 2026.*
 
-La variante D présente une anomalie budgétaire bloquante. Les trois autres nécessitent principalement une consolidation des hypothèses de volume, de transition et de rendement fiscal.
+**Verdict.** Les quatre contrats proposés constituent désormais des choix de société suffisamment distincts pour être conservés. Leur faiblesse principale réside dans l’écart entre les capacités promises et les moyens supplémentaires effectivement démontrés. Le risque le plus grave serait de présenter un budget correctement additionné comme la preuve qu’une mission militaire pourra être tenue.
 
-*Périmètre documentaire — La lecture locale du dépôt étant bloquée, cet audit utilise les trois notes et la charte reproduites dans la commande. Les identifiants intersectoriels sont limités à ceux présents dans ces documents. Leur concordance exhaustive avec `taxonomy.json` reste à contrôler.*
+La question politique centrale reste entière. Quelle part de sa liberté d’action la France accepte-t-elle de sacrifier pour préserver les ressources civiles, limiter les pertes professionnelles ou éviter d’imposer une obligation militaire à ses citoyens ?
 
-### 1.1. Programmation militaire et phasage
+**Limite documentaire.** Les notes 01, 02, 03 et 05 ainsi que la charte ont été examinées dans leur version fournie. Le contrôle automatique de l’environnement a refusé la lecture locale de la taxonomie et de l’historique Git. Les quatre anciens chiffrages équilibrés demeurent donc des références à conserver impérativement, dont les valeurs et mécanismes exacts ne peuvent être authentifiés ici. Les simulations nouvelles sont auditées séparément. Aucun fichier n’a été modifié.
 
-La [loi n° 2026-791 du 16 août 2026, article 3](https://www.legifrance.gouv.fr/eli/loi/2026/8/16/ARMD2602476L/jo/texte) confirme les crédits de paiement actualisés, hors pensions, de 57,1 Md€ en 2026, 63,3 en 2027, 69,5 en 2028, 72,6 en 2029 et 75,7 en 2030. Le total légal atteint 435,7 Md€ sur 2024–2030. Les annuités affichées donnent 435,9 Md€ par addition, conséquence des arrondis explicitement signalés dans la loi.
+## 1. Le scénario commun révèle les véritables renoncements
 
-**Correction arithmétique.** `[Estimation ordre de grandeur]` À inflation conventionnelle de 2 %, `75,7 / 1,02⁴ = 69,9351`, soit **69,94 Md€ 2026**, au lieu de 69,93. Cette reconduction en volume après 2030 demeure une convention. Elle pourrait sous-estimer les engagements industriels déjà contractés et la progression des coûts de maintenance.
+### 1.1. Menaces et contrat opérationnel
 
-La [Cour des comptes, décembre 2026](https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Moyens-politique-de-Defense.pdf#page=17) constate 8,1 Md€ de charges reportées fin 2025. Toute programmation supplémentaire doit distinguer apurement des charges anciennes, crédits nouveaux et paiements liés aux autorisations d'engagement antérieures.
+L’épreuve proposée combine une agression conventionnelle en Europe, une dégradation des communications spatiales et numériques, une perturbation du ravitaillement ultramarin et une demande concurrente de moyens alliés. Elle permet de tester trois dépendances distinctes, humaine, industrielle et politique.
 
-Le phasage proposé représente `10 % + 25 % + 50 % + 75 % = 160 %` d'une annuité avant 2031.
+Il faut ajouter une hypothèse décisive au scénario. Une partie des matériels engagés devient indisponible pendant que les personnels doivent être relevés. Le test doit donc porter simultanément sur la première intervention, la continuité territoriale et la régénération des forces.
 
-| Variante | Dépenses brutes cumulées 2027–2030 | Dépenses annuelles centrales dès 2031 |
-|---|---:|---:|
-| A | 2,88 | 1,80 |
-| B | 1,44 | 0,90 |
-| C | 0,72 | 0,45 |
-| D | 1,44 | 0,90 |
+**Faits établis.** Le Sénat rapporte pour 2027 un objectif de certification à trente jours d’une division de 19 000 personnes et 7 000 véhicules, puis une capacité de relève en 2030. ORION 2026 a associé 12 000 militaires et treize ministères. Cet exercice renseigne sur la coordination interministérielle. Son ampleur ne suffit pas à valider la relève divisionnaire. [Sénat, préparation et emploi des forces, PLF 2027, 2026](https://www.senat.fr/rap/a26-158-5/a26-158-5_mono.html).
 
-`[Estimation ordre de grandeur]` Md€ constants 2026, dépenses brutes centrales multipliées par 1,6 pour le cumul. Ces suppléments doivent être explicitement intégrés aux lois de finances successives. Leur compatibilité avec les plans de recrutement et les commandes existantes reste indémontrée.
+**Incertitudes.** Les données publiques examinées ne permettent pas d’établir des jours de stocks utilisables, un taux de pertes soutenable, une disponibilité technique exhaustive ou une probabilité de maintien du soutien allié. Toute valeur précise attribuée à ces grandeurs sans document habilité serait fictive.
 
-### 1.2. L'équilibre fiscal est construit par hypothèse
+**Choix normatif.** La dépense militaire devient excessive lorsque la collectivité préfère supporter un risque stratégique supplémentaire pour préserver un autre emploi de ses ressources. Le Parlement doit pouvoir identifier les missions abandonnées, les populations davantage exposées et les moyens civils préservés.
 
-La [DGFiP, statistiques n° 53, novembre 2026](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf) recense désormais 20,1 millions de foyers imposés et 92,6 Md€ d'impôt net sur les revenus 2025. Actualiser le repère de la note 03.
+### 1.2. Comparaison contradictoire en 2032
 
-L'assiette pertinente est la somme des cotisations individuelles positives après avantages fiscaux, avant acomptes, diminuée des pertes de recouvrement et réactions comportementales. L'impôt net agrégé comprend des restitutions. La DGFiP inclut également certaines contributions spécifiques dont le traitement dans la majoration proposée doit être défini.
+Les délais constituent des objectifs politiques soumis à vérification. Aucun ne vaut constat de disponibilité.
 
-Les hypothèses de 80 / 90 / 100 Md€ restent utilisables comme simulations. Leur présentation comme assiette recouvrable nécessiterait une microsimulation détaillée, notamment sur les revenus mobiliers et les possibilités de décalage temporel.
+| Critère commun | V1 — Autonomie | V2 — Intégration | V3 — Projection | V4 — Mobilisation |
+|---|---|---|---|---|
+| Réaction promise | Division à J+30 | Brigade lourde à J+30 avec appuis convenus | Premier détachement professionnel à J+7 | Premier renfort territorial à J+7 |
+| Endurance à J+90 | Relève nationale distincte et remplacement des pertes | Rotation multinationale | Réduction de la participation continentale | Rotation territoriale et projection professionnelle limitée |
+| Défaillance alliée | Maintien de la mission prioritaire sous réserve des moyens nationaux réellement disponibles | Activation d’un second accord ou réduction du contingent | Priorité aux évacuations et aux outre-mer | Maintien de la protection locale |
+| Liberté de décision | Forte, avec dépendances industrielles résiduelles | Partagée pour les soutiens | Forte sur les missions limitées | Forte sur le territoire, moindre capacité extérieure |
+| Pertes assumées | Exposition prolongée des professionnels | Exposition conditionnée aux soutiens de coalition | Concentration sur les spécialistes et personnels projetables | Exposition territoriale d’une fraction de la jeunesse |
+| Contrainte civile | Compétences, investissements et financement | Disponibilité promise aux partenaires | Absences volontaires concentrées | Temps obligatoire et interruptions de parcours |
+| Coût brut central annuel | 11,60 Md€ | 3,30 Md€ | 1,525 Md€ | 2,94 Md€ |
+| Besoin central après fiscalité illustrative | 6,60 Md€ | 1,30 Md€ | 0,525 Md€ | 1,44 Md€ |
 
-La majoration accroît aussi la valeur marginale de certaines réductions fiscales pour les contribuables restant imposables. Son rendement dépend donc des politiques simultanées de `12-fiscalite-finances-publiques`.
+**Objection commune.** J+7 pour un détachement ou une unité territoriale et J+30 pour une division mesurent des prestations différentes. Il faut publier en parallèle, pour chaque contrat, la contribution disponible à J+7, J+30 et J+90, la mission simultanément suspendue et les soutiens indispensables encore disponibles.
 
-En droit constitutionnel, conserver une appréciation cohérente des facultés contributives du foyer et contrôler les effets cumulés des prélèvements. La [décision n° 2012-662 DC du Conseil constitutionnel](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147057) fournit un avertissement pertinent. La [CEDH, *Arnaud et autres c. France*, 2015](https://hudoc.echr.coe.int/app/conversion/docx/html/body?id=001-150301&library=ECHR) impose également d'éviter une charge individuelle excessive. Aucun élément disponible ne démontre une incompatibilité intrinsèque des taux proposés.
+Le seuil de pertes acceptables relève d’une décision politique réexaminable selon la mission. Aucun quota abstrait de décès ne peut servir d’algorithme de poursuite. Une rupture du soutien sanitaire, l’impossibilité de relever les personnels ou la disparition d’une capacité essentielle doivent déclencher un nouvel examen gouvernemental et une information parlementaire adaptée au secret de la défense.
 
-### 1.3. Déficit public, emprunts européens et engagements alliés
+## 2. Socle de préparation et de souveraineté à préserver
 
-Trois corrections sont indispensables.
+| Dimension | Référence vérifiée ou limitation | Contrepartie physique exigible |
+|---|---|---|
+| Préparation | Certification divisionnaire visée en 2027, relève en 2030 | Unités exercées avec leurs soutiens, exercices annulés, disponibilité rapportée au besoin |
+| Endurance industrielle | 2,4 Md€ de munitions en 2026 et plus de 4 Md€ annoncés pour 2027 | Lots acceptés, délai de livraison, délai de reconstitution, pièces effectivement réparées |
+| Ressources humaines | Ancienneté moyenne au départ des militaires du rang de 4,3 ans en 2023 | Fidélisation par spécialité, postes vacants, encadrement disponible, nuits hors domicile |
+| Réserve | Objectifs de 52 000 fin 2026, 57 500 fin 2027 et 80 000 en 2030 | Unités constituées, présence au rappel, qualifications et dotations valides |
+| Dissuasion | 6,89 Md€ en 2025, près de 7,92 Md€ de CP proposés pour 2027 | Continuité attestée, jalons de renouvellement, compétences critiques conservées |
+| Espace et cyberdéfense | PLF 2027 supérieur à 1 Md€ pour l’espace et l’alerte avancée, supérieur à 0,5 Md€ pour le cyber | Rétablissement constaté des communications et du commandement lors d’exercices |
+| Outre-mer | Délai consolidé de rétablissement indisponible dans les pièces examinées | Continuité portuaire, évacuations sanitaires et ravitaillement exercés en mode dégradé |
 
-- **SEC 2010.** Les [chapitres 3](https://ec.europa.eu/eurostat/esa2010/chapter/view/3) et [20 d'Eurostat](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/) distinguent entretien courant, amélioration durable, acquisition militaire et opération financière. Les travaux immobiliers doivent être ventilés selon leur nature économique. Un décalage entre paiement et livraison modifie la trésorerie et potentiellement la dette sans produire simultanément une dépense équivalente.
-- **SAFE.** Le [Conseil de l'UE, 10 avril 2026](https://www.consilium.europa.eu/fr/press/press-releases/2026/04/10/safe-final-green-light-for-financial-assistance-to-czechia-and-france/) a approuvé pour la France un prêt maximal d'environ 15,09 Md€, comprenant un préfinancement d'environ 2,26 Md€. Le [règlement 2025/1106](https://eur-lex.europa.eu/eli/reg/2025/1106/oj/fra/pdf#page=11) limite la période d'approbation des versements au 31 décembre 2030. Vérifier les opérations déjà couvertes. Un emprunt procure de la liquidité, augmente la dette et entraîne des intérêts. Son principal ne constitue aucune recette budgétaire.
-- **Clause dérogatoire.** La France demeure absente de la [liste des activations du Conseil, actualisée en novembre 2026](https://www.consilium.europa.eu/en/policies/national-escape-clause-for-defence-expenditure-nec/). La flexibilité maximale de 1,5 % du PIB jusqu'en 2028 exige une activation. Certaines recommandations autorisent des livraisons ultérieures sous conditions, comme celle concernant le [Danemark, juillet 2025](https://eur-lex.europa.eu/eli/C/2025/3963/oj/eng). Aucune marge française correspondante ne doit être inscrite.
+Sources croisées — [Sénat, audition ministérielle du 27 octobre 2026](https://www.senat.fr/compte-rendu-commissions/20261026/etra.html), [Sénat, équipement des forces, 2026](https://www.senat.fr/rap/a26-158-7/a26-158-7_mono.html), [Sénat, attractivité des armées, 2024](https://www.senat.fr/rap/r24-049/r24-049_mono.html), [Ministère des Armées, chiffres clés 2025, p. 10](https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2025_FR.pdf#page=10).
 
-Enfin, la [déclaration OTAN de La Haye, 2025](https://nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration) distingue dépenses principales et résilience. Aucun tableau fourni ne permet d'établir la contribution exacte des variantes aux engagements de 2035.
+La continuité civile et militaire doit rester un socle transversal, avec un responsable identifié pour chaque infrastructure. Son ancien module `continuite-civile-militaire` conserve ses données historiques. Sa reprise financière doit être imputée une seule fois dans chaque contrat.
 
-## 2. Variante A — Autonomie de décision nationale
+Pour les munitions, la relation pertinente est `stock final = stock initial + réceptions conformes − consommations − cessions − autres sorties`. Le délai de reconstitution ne peut être positif et fini que si le flux disponible permet de résorber le prélèvement. Les annonces de capacité industrielle et les exportations ne renseignent pas directement sur les réceptions françaises.
 
-**Verdict — Cohérence stratégique plausible, rendement capacitaire insuffisamment démontré.**
+Pour les drones et l’IA, comparer le coût complet d’un effet militaire vérifié, avec formation, communications, maintenance, renouvellement et performances en environnement perturbé. Un prix unitaire faible ne suffit pas à établir une substitution aux plateformes lourdes.
 
-### 2.1. Effets pervers et captation
+## 3. Variante 1 — Autonomie conventionnelle de haute intensité
 
-Les intégrateurs historiques peuvent transformer les obligations documentaires en prestations propriétaires coûteuses, contrôler la certification des repreneurs et facturer plusieurs fois les mêmes connaissances. Les organismes de formation peuvent maximiser les inscriptions en privilégiant les qualifications faciles. Les ateliers publics risquent de reproduire des capacités privées sous-utilisées.
+### 3.1. Effets pervers et stratégie des acteurs
 
-Le nombre de dossiers contrôlés mesure une activité administrative. Il ne garantit aucune capacité supplémentaire de décision indépendante.
+Le programme risque de rémunérer une disponibilité théorique. Un industriel titulaire d’un contrat long peut sécuriser son chiffre d’affaires, privilégier les commandes les plus rentables et conserver une dépendance propriétaire sur les pièces ou les logiciels. Les administrations peuvent améliorer leurs indicateurs en concentrant les moyens sur les seules unités certifiées.
 
-### 2.2. Audit budgétaire
+Le danger politique est de financer une première division exemplaire en prélevant les mécaniciens, matériels ou soutiens nécessaires à sa relève. Le gouvernement pourrait alors afficher deux unités nominales dont les capacités ne sont jamais simultanément disponibles.
 
-Les additions sont correctes. `[Estimation ordre de grandeur]` Fonctionnement central de `3 000 × 100 000 € + 30 000 × 10 000 € + 30 × 10 M€ = 0,90 Md€`, auquel s'ajoutent 0,90 Md€ immobiliers.
+### 3.2. Chiffrage et additionnalité
 
-Trois assiettes manquent. Identifier les qualifications réellement supplémentaires, les ateliers exclus des programmations existantes et les droits de maintenance déjà acquis. Le ratio de dix parcours annuels par poste public créé exige une définition explicite des bénéficiaires industriels.
+**[Estimation ordre de grandeur]** Le scénario central est arithmétiquement cohérent.
 
-Les frais d'habilitation, l'équipement des ateliers, les systèmes informatiques et la maintenance des bâtiments successivement rénovés sont absents. Une même enveloppe annuelle ne peut absorber indéfiniment l'entretien d'un parc croissant.
+- Fonctionnement de 3,50 Md€ résultant de 20 000 emplois chargés à 100 000 € et de 15 millions d’heures externes à 100 €.
+- Investissement de 6 Md€ correspondant à douze tranches de 500 M€.
+- Accumulation nette de stocks de 2 Md€.
+- Transferts familiaux de 0,10 Md€ correspondant à 20 000 foyers à 5 000 €.
 
-### 2.3. Transposition étrangère
+**Objection majeure.** Les emplois supplémentaires représentent un changement de format considérable. Un recrutement annuel brut ne mesure pas une augmentation nette des effectifs. Les refus de renouvellement à l’initiative des militaires sont passés de 1 680 en 2019 à 2 920 en 2023. [Sénat, rapport sur l’attractivité, 2024](https://www.senat.fr/rap/r24-049/r24-049_mono.html).
 
-Le [National Audit Office britannique, Ajax, 2022](https://www.nao.org.uk/reports/the-ajax-programme/) documente des échéances manquées en 2020 puis 2021 malgré un contrat à prix ferme, avec des problèmes de bruit et de vibrations. Cet échec justifie des essais indépendants. Il ne démontre aucun rendement causal particulier de 3 000 recrutements français.
+**[Estimation ordre de grandeur]** Atteindre 20 000 emplois nets nouveaux en cinq ans exige 4 000 créations nettes annuelles en moyenne, auxquelles s’ajoute le remplacement des départs. Les 15 millions d’heures de maintenance représentent environ 9 375 équivalents temps plein à raison de 1 600 heures productives conventionnelles. Vérifier les chevauchements entre emplois directs et prestations externalisées.
 
-### 2.4. Droit national et européen
+La relève déjà recherchée pour 2030 interdit de présenter automatiquement les 11,60 Md€ comme son coût additionnel. La différence doctrinale doit porter sur l’autonomie des soutiens, la disponibilité simultanée des deux échelons et le remplacement durable des pertes.
 
-L'[article 346 TFUE](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_346/oj/fra) exige une nécessité liée aux intérêts essentiels de sécurité. Une préférence nationale générale serait juridiquement fragile. La [directive 2009/81/CE, articles 22 et 23](https://eur-lex.europa.eu/eli/dir/2009/81/oj?locale=fr) offre des instruments relatifs à la confidentialité et à la sécurité d'approvisionnement.
+**Pivot de robustesse.** [Estimation ordre de grandeur] Une variation de 20 € du tarif horaire de maintenance déplace le coût de 0,30 Md€. Une maintenance annuelle de 3 à 5 % appliquée, à titre de sensibilité, à 30 Md€ d’actifs supplémentaires livrés sur cinq exercices représente 0,9 à 1,5 Md€ récurrents. Déduire les prestations déjà comprises dans les 3,50 Md€ de fonctionnement avant toute majoration.
 
-Privilégier des obligations fonctionnelles vérifiables. Une reprise forcée de droits industriels préexistants exigerait un fondement distinct et une analyse patrimoniale. Encadrer contractuellement les nouveaux droits et rémunérer les licences nécessaires.
+### 3.3. Échec étranger et transposition
 
-### 2.5. Exécution et acceptabilité
+Le Royaume-Uni fournit un contre-exemple directement pertinent. Le programme Ajax devait atteindre sa capacité initiale en juillet 2020. Les difficultés techniques, notamment les vibrations et le bruit, ont retardé cette étape jusqu’à l’annonce de novembre 2025. Le NAO avait également constaté en 2023 un écart prévisionnel de 16,9 Md£ dans le plan décennal d’équipement. [NAO, Ajax, 2022](https://www.nao.org.uk/reports/the-ajax-programme/), [Ministry of Defence, novembre 2025](https://www.gov.uk/government/news/thousands-of-british-workers-deliver-world-class-armoured-fighting-vehicle-to-the-british-army), [NAO, Equipment Plan 2023–2033](https://www.nao.org.uk/reports/equipment-plan-2023-to-2033/).
 
-L'État risque de recruter chez ses propres fournisseurs, ralentissant les livraisons qu'il souhaite sécuriser. Les grands groupes résisteront à l'ouverture des données techniques. Les PME peuvent gagner des marchés tout en perdant leurs ingénieurs les plus expérimentés.
+La France peut reprendre les exigences de réception indépendante et de consolidation des coûts futurs. Sa dissuasion à deux composantes et ses responsabilités ultramarines rendent toute comparaison globale des formats particulièrement fragile.
 
-### 2.6. Angles morts intersectoriels
+### 3.4. Droit national et européen
 
-**Entrées** — `07-education-recherche` pour les formateurs et `14-numerique-ia` pour les outils de reprise. **Sorties** — concurrence avec `01-energie-climat` sur les compétences nucléaires et avec `02-industrie-souverainete` sur les spécialistes de production.
+Une préférence générale pour toute entreprise française exposerait les marchés à des contestations. La directive 2009/81/CE permet des exigences spécifiques de confidentialité et de sécurité d’approvisionnement. L’article 346 TFUE autorise des mesures nécessaires à la protection d’intérêts essentiels de sécurité, sous conditions. L’arrêt *Insinööritoimisto InsTiimi* rappelle les limites de la dérogation pour des équipements susceptibles d’usages civils. [Directive 2009/81/CE, 2009](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0081), [CJUE, C-615/10, 7 juin 2012](https://eur-lex.europa.eu/legal-content/FR/SUM/?uri=CELEX%3A62010CJ0615).
 
-## 3. Variante B — Spécialisation alliée
+Chaque soutien industriel sélectif doit être examiné au regard des articles 107 et 108 TFUE. Documenter le besoin militaire, l’absence de solution moins restrictive, le prix de marché et le régime applicable aux activités duales. Une avance récupérable à conditions anormalement favorables peut elle-même constituer un avantage économique. [TFUE, article 108, version consolidée 2016](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A12016E108).
 
-**Verdict — Le sacrifice stratégique annoncé reste abstrait tant qu'aucune fonction nationale réellement mutualisée n'est désignée.**
+### 3.5. Exécution, incidence et interdépendances
 
-### 3.1. Effets pervers et comportements stratégiques
+**Gagnants.** Personnels qualifiés, fournisseurs, bassins industriels et unités de relève. **Perdants.** Familles exposées aux rotations, contribuables, entreprises civiles concurrentes et partenaires privés de certaines présences françaises.
 
-Chaque partenaire peut conserver les activités industrielles rentables, transférer les charges de soutien et réserver ses capacités disponibles à ses propres forces pendant une crise. Une procédure arbitrale efficace après plusieurs mois peut être inutile pendant une indisponibilité immédiate.
+Les ingénieurs, électroniciens et spécialistes nucléaires mobilisés par la défense manqueront potentiellement à `01-energie-climat`, `02-industrie-souverainete`, `07-education-recherche` et `14-numerique-ia`. Le logement familial dépend de `05-logement-urbanisme`. Les projections suspendues affectent `18-europe-politique-etrangere`.
 
-Les consortiums dominants bénéficieront de marchés élargis et pourront imposer leurs référentiels aux fournisseurs plus petits.
+**Garde-fous**
 
-### 3.2. Audit budgétaire
+1. Faire certifier la disponibilité simultanée du premier échelon et de sa relève, avec publication d’agrégats non sensibles.
+2. Inscrire dans chaque grand contrat le coût complet, les droits de maintenance, les critères de réception et les remèdes aux immobilisations prolongées.
+3. Déclencher une revue de format lorsque les recrutements nets, les livraisons ou la disponibilité des soutiens s’écartent durablement du contrat opérationnel.
 
-`[Estimation ordre de grandeur]` Les 0,90 Md€ centraux comprennent 0,54 de fonctionnement et 0,36 d'investissements. La migration représente `18 × 10 M€ = 0,18 Md€` annuels. Elle doit disparaître après la dernière cohorte identifiée.
+## 4. Variante 2 — Intégration européenne et spécialisation assumée
 
-À volumes constants, hors migration et sans charges nouvelles, la dépense récurrente deviendrait **0,576 / 0,720 / 0,864 Md€**. Cette économie éventuelle dépend de l'extinction effective des contrats transitoires.
+### 4.1. Effets pervers et dépendance stratégique
 
-La coexistence des anciens et nouveaux services, les indemnités de sortie et les adaptations immobilières restent sans devis. Une quote-part versée à un opérateur étranger exige également une qualification SEC précise selon la propriété économique et les prestations effectivement reçues.
+Chaque partenaire a intérêt à obtenir une garantie ferme de ses voisins tout en conservant une faculté nationale de rappel. La spécialisation devient particulièrement fragile lorsque les crises sont corrélées. Le même moyen de transport ou de soutien médical peut figurer dans plusieurs plans nationaux et multinationaux.
 
-### 3.3. Transposition étrangère
+La variante demeure insuffisamment différenciée si elle se limite à renoncer au soutien d’une seconde grande projection que la France ne serait déjà pas certaine de pouvoir assurer. Elle doit identifier les renouvellements nationaux effectivement abandonnés et préciser la contribution garantie en échange.
 
-Les forces danoises documentent l'[arrivée des premiers F-35 en septembre 2023](https://www.forsvaret.dk/da/nyheder/2023/danmarks-f-35-er-landet/) et le [retrait des F-16 en janvier 2026](https://www.forsvaret.dk/da/nyheder/2026/efter-artiers-tro-tjeneste-f-16-takker-af/). Cette transition pluriannuelle démontre la nécessité d'une coexistence temporaire. Elle ne mesure aucune économie française de mutualisation. Les missions ultramarines et aéronavales françaises augmentent le coût d'une indisponibilité alliée.
+### 4.2. Audit financier
 
-### 3.4. Obstacles juridiques
+**[Estimation ordre de grandeur]** Le central de 3,30 Md€ additionne six lots de services à 250 M€, six tranches d’actifs à 200 M€ et six contributions à 100 M€. Ces trois produits sont exacts. Le contenu des lots reste indéterminé.
 
-L'[article 53 de la Constitution](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527534/) impose une autorisation législative pour certains accords engageant les finances de l'État. Une signature gouvernementale peut donc être insuffisante.
+Un même programme commun peut donner lieu à une contribution internationale, à un droit d’utilisation et à des livraisons physiques. La qualification économique dépend de la propriété, du contrôle, des risques et de la prestation fournie. Enregistrer simultanément l’intégralité de ces trois flux comme charges indépendantes créerait un double compte.
 
-L'[article 35](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356/2026-08-23) maintient l'information parlementaire sous trois jours après le début d'une intervention extérieure et l'autorisation de sa prolongation au-delà de quatre mois. Aucun accord de soutien ne doit contourner ces compétences.
+**[Estimation ordre de grandeur]** Si la solution de secours nécessite deux lots supplémentaires à 250 M€ et si les reconversions concernent 5 000 salariés à 40 000 € ponctuels, le besoin additionnel atteint 0,50 Md€ récurrent et 0,20 Md€ transitoire. Le central passe alors à 3,80 Md€ annuels, avant éventuelles économies effectivement réalisées.
 
-Les exclusions de la directive 2009/81/CE, notamment son [article 13](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32009L0081#page=19), sont circonscrites. Le [règlement EDIP 2025/2643](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025R2643#page=27) prévoit une enveloppe initiale jusqu'en 2027. Aucun financement automatique de la maintenance ultérieure ne peut être retenu.
+Le gain de spécialisation doit être calculé programme par programme, après pénalités de résiliation, coûts de conservation des compétences et financement de la transition.
 
-### 3.5. Exécution et acceptabilité
+### 4.3. Échec documenté et biais de transposition
 
-Les 1 800 postes de coordination restent sans décomposition par spécialité. Les salariés, élus locaux et sous-traitants des sites menacés disposent d'incitations puissantes pour maintenir une duplication permanente. Le contribuable paierait alors simultanément l'autonomie résiduelle et la mutualisation.
+La mobilité militaire européenne offre une expérience défavorable vérifiable. L’enveloppe de 1,7 Md€ pour 2021–2027 était déjà entièrement attribuée fin 2023. Les auditeurs européens signalent une évaluation préalable insuffisante des besoins et une discontinuité de financement. [Cour des comptes européenne, rapport spécial 04/2025](https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2025-04/en/body.html).
 
-### 3.6. Angles morts intersectoriels
+Le SCAF confirme le risque industriel. Les difficultés de gouvernance étaient documentées dès 2020. Le rapport budgétaire de 2026 rapporte l’échec de la médiation et le retrait allemand annoncé en juin. [Sénat, rapport SCAF, 2020](https://www.senat.fr/rap/r19-642-1/r19-642-1_mono.html), [Sénat, mission Défense, PLF 2027](https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html).
 
-**Entrées** — `18-europe-politique-etrangere` pour les engagements réciproques. **Sorties** — besoins logistiques de `04-transports-mobilites`, reconversions dans `06-travail-retraites`, perte éventuelle de compétences dans `02-industrie-souverainete`.
+Un mécanisme de coopération efficace en temps ordinaire ne garantit donc pas la disponibilité en guerre. Les enseignements espagnols et danois de la note 05 doivent conserver cette limite de transposition.
 
-## 4. Variante C — Réserve volontaire territoriale
+### 4.4. Droit des alliances et souveraineté
 
-**Verdict — Instrument mesurable et relativement réversible, dont l'efficacité dépend du coût supporté hors du budget militaire.**
+L’article 42, paragraphe 7, TUE impose une assistance en cas d’agression armée contre un État membre sur son territoire. L’article 5 du traité de l’Atlantique Nord laisse à chaque allié le choix des actions qu’il juge nécessaires. Ces instruments ne garantissent pas la délivrance d’un matériel déterminé dans un délai contractuel précis. [TUE, article 42, version 2016](https://eur-lex.europa.eu/eli/treaty/teu_2016/art_42/oj/eng), [Traité de Washington, 1949, articles 5 et 6](https://www.nato.int/fr/about-us/official-texts-and-resources/official-texts/1949/04/04/the-north-atlantic-treaty).
 
-### 4.1. Effets pervers
+Les articles 15, 20 et 21 de la Constitution organisent les responsabilités nationales. L’article 35 impose l’information du Parlement au plus tard trois jours après le début d’une intervention extérieure et son autorisation pour la prolongation au-delà de quatre mois. Les engagements internationaux visés par l’article 53 nécessitent une autorisation législative de ratification ou d’approbation. Une incompatibilité constitutionnelle constatée au titre de l’article 54 appellerait une révision préalable. [Assemblée nationale, Constitution du 4 octobre 1958, texte consolidé](https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html).
 
-Les employeurs peuvent demander une indemnisation pour des absences déjà acceptées. Les unités peuvent requalifier des journées auparavant financées. Les volontaires les plus disponibles capteront les nouvelles possibilités, tandis que les métiers civils indispensables resteront sous-représentés.
+Une délégation de commandement opérationnel doit maintenir une chaîne de responsabilité nationale identifiable. La décision nucléaire française demeure explicitement réservée.
 
-### 4.2. Audit du chiffrage
+### 4.5. Exécution et interdépendances
 
-Le [Sénat, avis budgétaire 2027, 2026](https://www.senat.fr/rap/a26-158-6/a26-158-6-syn.pdf#page=10) relève une baisse des crédits de réserve de 318,8 à 277,4 M€, malgré une hypothèse de 36 jours d'activité et une cible de 80 000 réservistes en 2030. Il faut reconstruire le tendanciel avant de promettre des journées additionnelles.
+**Gagnants.** Alliés, unités spécialisées et industriels sélectionnés pour les programmes communs. **Perdants.** Filières françaises abandonnées, salariés concernés et gouvernement confronté à une indisponibilité alliée.
 
-`[Estimation ordre de grandeur]` Sur `50 000 × 15 = 750 000` journées supplémentaires, seulement 250 000 remplacements sont financés. Le taux de couverture atteint un tiers. Les 500 000 journées restantes peuvent comprendre des jours non travaillés ou des absences absorbées sans remplacement. Leur coût professionnel demeure inconnu.
+Le premier blocage viendra des arbitrages de souveraineté et de localisation industrielle. `18-europe-politique-etrangere` doit négocier les priorités réciproques. `04-transports-mobilites` et `08-sante-autonomie` doivent garantir les capacités civiles résiduelles. `02-industrie-souverainete` absorbe les reconversions.
 
-La solde et le remplacement correspondent à deux dépenses distinctes. En revanche, exclure tout remboursement d'un coût déjà pris en charge par une autre administration. Ajouter transport, hébergement, équipement, instruction et traitement des demandes.
+**Garde-fous**
 
-### 4.3. Transposition étrangère
+1. Subordonner chaque abandon capacitaire à un accord identifiant moyens, priorités, préavis, rappel national et recours indépendant.
+2. Organiser un exercice de demande simultanée avec retrait simulé du fournisseur principal avant toute fermeture irréversible.
+3. Publier le coût de sortie, les emplois touchés et les économies constatées séparément des promesses de mutualisation.
 
-Le [rapport RH des forces suédoises, 2024, page 11](https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/arsredovisningar/2024/forsvarsmaktens-arsredovisning-2024-bilaga-1-2-och-5.pdf#page=11) constate 2 532 recrutements et 2 403 fins de contrat, contre environ 1 700 sorties en 2023. Le manque de temps domine les motifs de départ. Le mécanisme est pertinent pour la France, mais l'effet d'une indemnité de remplacement sur la fidélisation reste à établir.
+## 5. Variante 3 — Projection limitée et réserve volontaire
 
-### 4.4. Droit du travail et aides publiques
+### 5.1. Comportements stratégiques
 
-Le [Code du travail, articles L.3142-89 et suivants](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000047919932/?anchor=LEGIARTI000047926123) prévoit dix jours ouvrés, avec limitation possible à cinq pour certaines entreprises de moins de cinquante salariés. Le [préavis supplétif est d'un mois](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054703435). Au-delà du droit applicable, le [Code de la défense, article L.4221-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006540370), encadre l'accord patronal et impose la motivation du refus sous quinze jours.
+Une prime uniforme de fidélisation rémunère aussi les militaires qui seraient restés. Les employeurs les mieux organisés peuvent capter les indemnités de remplacement. Les indépendants, petites structures et établissements sans personnel substituable risquent de rester exclus.
 
-Les remboursements sélectifs aux entreprises doivent être examinés au regard des [articles 107](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/art_107/oj?eliuri=eli%3Atreaty%3Atfeu_2016%3Aart_107%3Aoj&locale=fr) et [108 TFUE](https://eur-lex.europa.eu/legal-content/FR/TXT/?qid=1785118298904&uri=CELEX%3A12016E108). Vérifier avantage économique, sélectivité, incidence sur les échanges et régime d'exemption éventuel.
+Le volontariat concentre la contrainte sur les mêmes familles. Une unité comptant suffisamment de volontaires sur le papier peut être inutilisable si ses spécialistes travaillent simultanément dans des infrastructures civiles essentielles.
 
-### 4.5. Exécution et acceptabilité
+### 5.2. Crédits de réserve et coût réel des absences
 
-L'hôpital, les artisans et les petites entreprises peuvent manquer de remplaçants même intégralement indemnisés. Mille postes supplémentaires ne garantissent pas la disponibilité des médecins et instructeurs nécessaires. Les collègues non réservistes supporteront une partie de la charge.
+Le Sénat indique que les crédits de réserve passent de **318,8 M€ en 2026 à 277,4 M€ proposés pour 2027**, avec 36 jours moyens d’activité sous-jacents. La baisse atteint environ 13 %. L’avis consacré au soutien comporte une incohérence de millésime sur la cible de 57 500 réservistes. L’avis sur la préparation et le rapport financier permettent de retenir fin 2027. [Sénat, soutien de la politique de défense, 2026](https://www.senat.fr/rap/a26-158-6/a26-158-6_mono.html), [Sénat, préparation des forces, 2026](https://www.senat.fr/rap/a26-158-5/a26-158-5_mono.html).
 
-### 4.6. Angles morts intersectoriels
+**[Estimation ordre de grandeur]** La division mécanique de 277,4 M€ par `57 500 × 36` donne environ 134 € par journée. L’effectif de fin d’année diffère de l’effectif moyen rémunéré et les périmètres de coûts divergent. Cette valeur sert d’alerte, sans valider ni invalider le forfait de 200 €.
 
-**Entrées** — `06-travail-retraites` et `08-sante-autonomie`. **Sorties** — concurrence avec les réserves de `10-securite-maintien-ordre` et les personnels indispensables à `01-energie-climat`. Un même spécialiste ne peut être comptabilisé simultanément dans plusieurs dispositifs de crise.
+Le central de 1,525 Md€ comprend 300 M€ de fidélisation, 150 M€ pour 750 000 journées, 1 Md€ d’actifs et 75 M€ d’indemnisation patronale.
 
-## 5. Variante D — Continuité civile et militaire
+**[Estimation ordre de grandeur]** Rapportées à 80 000 réservistes, les 750 000 journées représentent 9,375 jours supplémentaires par personne. Si la référence demeure 36 jours, l’activité moyenne atteindrait 45,375 jours. La formation et l’emploi doivent être séparés.
 
-**Verdict — Rejeter le solde central présenté tant que les suppressions immobilières ne sont pas individualisées.**
+L’Insee mesure en 2025 un coût horaire moyen de 44,7 € dans le secteur marchand étudié, dont 47,7 € dans l’industrie. [Insee, salaires et coût du travail en Europe, publication 2026](https://www.insee.fr/fr/statistiques/8733109?sommaire=8733125).
 
-### 5.1. Effets pervers
+**[Estimation ordre de grandeur]** Sept heures à 44,7 € représentent 312,90 € aux prix de 2025. Pour 375 000 remplacements, ce repère donne 117,3 M€, soit 42,3 M€ de plus que l’indemnité prévue, avant actualisation, recrutement temporaire et majorations éventuelles. Il faut retrancher les rémunérations éventuellement économisées et mesurer le coût marginal réel. Pour un spécialiste introuvable, le coût pertinent comprend l’activité civile perdue.
 
-Les collectivités peuvent rebaptiser des rénovations ordinaires en projets de résilience. Les opérateurs ont intérêt à retenir des indicateurs de continuité faciles à satisfaire. Les cabinets d'évaluation peuvent devenir les principaux bénéficiaires du dispositif.
+### 5.3. Biais d’importation
 
-### 5.2. Audit budgétaire et correction bloquante
+Les simulations allemandes d’ifo suggèrent qu’une rémunération plus attractive peut réduire le coût économique global du recrutement volontaire. Le résultat dépend de la réaction des candidats, du marché du travail et des possibilités de substitution. [ifo, comparaison des modes de recrutement, 2025](https://www.ifo.de/pressemitteilung/2025-03-20/hoehere-wehrdienst-gehaelter-besser-als-wehrpflicht).
 
-Les cent campagnes d'évaluation coûtent autant que les cent prestations de continuité. Avec les 1 000 postes, l'évaluation et la maîtrise d'ouvrage absorbent un tiers de l'enveloppe centrale. Aucun comparatif ne justifie cette proportion.
+L’expérience suédoise mentionnée dans les notes appelle une vérification complémentaire de sa série annuelle. Une seule année de flux bruts ne suffit pas à estimer une trajectoire française de fidélisation.
 
-Les suppressions annoncées représentent `25 × 10 M€ + 40 × 5 M€ = 0,45 Md€`. Il manque la liste des opérations, leurs crédits tendanciels, les engagements existants et les coûts évités nets.
+### 5.4. Droit du travail et traitement des employeurs
 
-`[Estimation ordre de grandeur]` En retenant provisoirement **zéro économie certifiée**, le tableau devient le suivant.
+Le Code du travail prévoit en principe dix jours ouvrés d’absence annuelle. Les entreprises de moins de cinquante salariés peuvent, pour préserver leur fonctionnement, limiter cette autorisation à cinq jours dans les cas prévus par le texte. Les régimes exceptionnels de mobilisation sont distincts. [Code du travail, article L3142-89, version 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047926112/2026-07-20).
 
-| Md€ 2026/an | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement | 0,40 | 0,50 | 0,60 |
-| Investissement | 0,32 | 0,40 | 0,48 |
-| Recette fiscale | 0,50 | 0,45 | 0,40 |
-| **Solde public corrigé** | **−0,22** | **−0,45** | **−0,68** |
+Une moyenne de 36 jours militaires n’implique donc pas 36 jours ouvrés opposables à chaque employeur. Identifier les week-ends, congés, conventions plus favorables, absences négociées et régimes de crise. Les délais de préavis et clauses de réactivité doivent être compatibles avec le rappel annoncé.
 
-Une suppression de travaux reportés, transférés aux collectivités ou suivis de réparations plus coûteuses ne constitue aucune économie intégrale.
+Une indemnisation sélective des entreprises appelle aussi un examen des aides d’État. Fixer des critères objectifs de perte supplémentaire, prévenir la surcompensation et examiner la situation des travailleurs mobiles et des indépendants.
 
-### 5.3. Transposition étrangère
+### 5.5. Exécution et interdépendances
 
-La [Cour des comptes européenne, rapport spécial 04/2025](https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2025-04/en/body.html) constate l'épuisement dès 2023 des crédits de mobilité militaire 2021–2027 et une sélection insuffisamment coordonnée. Cet échec justifie l'évaluation des chaînes complètes. Il ne valide ni les prix unitaires français ni la dépense systématique de 2 M€ par campagne.
+**Gagnants.** Professionnels fidélisés, volontaires, territoires ultramarins, jeunes conservant le choix de leur parcours. **Perdants.** Employeurs fragiles, familles des personnels projetés et alliés attendant une relève prolongée.
 
-### 5.4. Droit constitutionnel et européen
+Les conventions dépendent de `06-travail-retraites`. Les logements relèvent de `05-logement-urbanisme`. Les personnels de `08-sante-autonomie`, `04-transports-mobilites` et `14-numerique-ia` peuvent être simultanément indispensables au civil. La réduction des missions militaires intérieures reporte des contraintes vers `10-securite-maintien-ordre`.
 
-Les [articles 72 et 72-2 de la Constitution](https://www.legifrance.gouv.fr/loda/texte_lc/LEGITEXT000006071194/) imposent de respecter la libre administration et les obligations financières liées aux transferts ou extensions de compétences. Distinguer contractualisation volontaire et obligation nouvelle.
+**Garde-fous**
 
-La [directive 2014/24/UE, article 16](https://eur-lex.europa.eu/eli/dir/2014/24/2024-01-01/fra) encadre les marchés mixtes. L'usage militaire partiel ne dispense pas automatiquement des procédures applicables aux travaux civils. Une subvention bénéficiant à un exploitant concurrentiel exige aussi un examen des aides d'État.
+1. Rémunérer la fidélisation par spécialité, avec comparaison des départs évités et du coût par année de service conservée.
+2. Tester les rappels collectifs en recensant les absences simultanées par établissement et les remplacements réellement trouvés.
+3. Prévoir une indemnisation graduée sur justificatifs et une protection spécifique des indépendants, avec évaluation annuelle du coût privé résiduel.
 
-### 5.5. Exécution et acceptabilité
+## 6. Variante 4 — Défense territoriale de masse et obligation militaire
 
-Les collectivités les mieux dotées en ingénierie risquent de capter les enveloppes. Les territoires ultramarins peuvent subir des coûts logistiques et des délais incompatibles avec les forfaits nationaux. Les administrations perdant leurs rénovations chercheront à les reclasser en dépenses obligatoires.
+### 6.1. Sélection et effets pervers
 
-### 5.6. Angles morts intersectoriels
+Le tirage au sort intervient après la définition des catégories d’aptitude. Le principal risque de contournement se déplace vers les certificats, reports d’études, qualifications reconnues et exceptions professionnelles. Les familles disposant des meilleurs moyens d’information peuvent obtenir plus facilement un aménagement.
 
-**Entrées** — `16-institutions-decentralisation` et `12-fiscalite-finances-publiques`. **Sorties** — chevauchements avec `01-energie-climat`, `04-transports-mobilites`, `08-sante-autonomie` et `14-numerique-ia`. Chaque investissement partagé doit avoir un propriétaire budgétaire unique dans la synthèse macroéconomique.
+Une aide forfaitaire identique de 2 000 € compense très différemment un étudiant, un salarié, un apprenti ou un jeune parent. L’obligation commune aux deux sexes exige des installations adaptées, une prévention effective des violences et des procédures indépendantes de signalement.
 
-## 6. Arbitrages finaux et garde-fous
+### 6.2. Capacité physique et budget
 
-### 6.1. Variantes insuffisamment différenciées
+**[Estimation ordre de grandeur]** Le scénario central se décompose en 900 M€ pour 60 000 incorporés pendant dix mois à 1 500 €, 600 M€ pour 6 000 cadres supplémentaires, 120 M€ pour 600 000 journées de rappel, 1,20 Md€ d’actifs et 120 M€ d’aide de transition.
 
-**A et B** financent toutes deux des administrations contractuelles, des installations et des prestations de vérification. Exiger que A conserve une compétence nationale précisément désignée et que B accepte explicitement d'en mutualiser une autre.
+Trois insuffisances doivent être corrigées.
 
-**C et D** contribuent toutes deux à la résilience territoriale. Leur distinction devient robuste si C mesure exclusivement la disponibilité humaine additionnelle et D la continuité effective d'un service.
+**Hébergement.** [Estimation ordre de grandeur] `60 000 × 10/12` exige 50 000 places occupées en moyenne, davantage en cas d’incorporations concentrées. Avec seulement 1,20 Md€ d’investissement annuel, le ratio apparent atteint 24 000 € par place moyenne si toute l’enveloppe finance l’accueil. Les équipements collectifs et les installations d’instruction réduisent cette disponibilité.
 
-Les quatre variantes demeurent des compléments relativement limités à la LPM. Elles ne permettent pas, seules, d'arbitrer le format global des forces, la profondeur des stocks ou la trajectoire nucléaire après 2030.
+**Encadrement.** Les 6 000 emplois supplémentaires sont incompatibles avec une économie comptée simultanément sur des cadres réaffectés. Distinguer les créations nettes des transferts depuis les unités projetables. Le prélèvement sur l’active a un coût opérationnel même lorsqu’il ne crée aucune dépense supplémentaire.
 
-### 6.2. Sources faibles et vérifications complémentaires
+**Rappels.** [Estimation ordre de grandeur] Avec cinq promotions de 60 000 personnes conservées intégralement, 600 000 journées représentent deux jours par ancien appelé. Dix jours annuels demanderaient trois millions de journées, soit 600 M€ à 200 € par jour. L’écart atteint 480 M€ annuels. Ce calcul maximaliste doit être corrigé des départs, exemptions et durées effectives d’affectation.
 
-- Réconcilier les différentes éditions statistiques OTAN utilisées dans les notes 01 et 02 avant toute comparaison internationale.
-- Obtenir les coûts complets actualisés des programmes majeurs, les échéanciers d'engagement après 2030 et la ventilation française des financements SAFE.
-- Documenter les prix de formation, de rénovation, de certification et de migration par des marchés comparables effectivement attribués.
-- Vérifier les journées de réserve réalisées par catégorie professionnelle et le coût complet des remplacements.
-- Exiger l'inventaire immobilier contradictoire de D et une microsimulation fiscale commune aux quatre variantes.
+Le programme volontaire existant fournit un contrôle utile. Le ministère identifie 119 M€ en 2026 puis environ 225 M€ en 2027 pour le service national, avec 4 000 volontaires attendus en 2027. Pour cet exercice, 37 M€ concernent les rémunérations, 79 M€ les équipements et activités et 108 M€ les infrastructures. Les cadres sont financés ailleurs. [Sénat, mission Défense, PLF 2027, section consacrée au service national](https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html).
 
-### 6.3. Garde-fous opérationnels
+Ces dépenses comprennent des coûts de lancement. Leur multiplication mécanique par quinze serait trompeuse. Inversement, les crédits déjà programmés pour le volontariat doivent être isolés si l’obligation les remplace.
 
-**A — Autonomie nationale**
+**Pivot de robustesse.** [Estimation ordre de grandeur] Avec dix jours de rappel sur cinq promotions et un coût mensuel porté à 1 800 €, le central atteint `2,94 + 0,48 + 60 000 × 10 × 300 / 10⁹ = 3,60 Md€`, hors éventuel surcoût immobilier. Cette ambition reste compatible avec une défense de masse dès lors que la collectivité assume son financement.
 
-1. Conditionner chaque extension des recrutements à une réduction mesurée de dépendance contractuelle, vérifiée par un tiers habilité.
-2. Financer les qualifications sur certification obtenue et insertion constatée.
-3. Exiger un essai réel de reprise avant le paiement intégral des prestations de réversibilité.
+### 6.3. Échec de fidélisation et coût social
 
-**B — Spécialisation alliée**
+Le recensement suisse de 2026 relève chaque année entre 12,0 et 12,5 % de départs pendant l’instruction de base entre 2021 et 2025. Les causes médicales dominent. Le système recherche également un sureffectif d’environ 40 % pour répondre notamment aux indisponibilités. [Armée suisse, Recensement 2026, figures 2.4 et 2.5](https://www.vtg.admin.ch/dam/fr/sd-web/bwS-J3ke-2Ab/20261102_PersA_Armeeausz%C3%A4hlung_2026_Kurzversion_f.pdf#page=11).
 
-1. Identifier avant signature le service national destiné à être remplacé et son coût complet.
-2. Tester contractuellement l'accès simultané des partenaires en situation de demande exceptionnelle.
-3. Fixer une échéance de fermeture des dispositifs transitoires, avec vote explicite de toute prolongation.
+La Suisse dispose d’institutions de milice durablement entretenues. Ces coefficients ne peuvent être appliqués directement à une France qui reconstruirait son appareil d’incorporation.
 
-**C — Réserve volontaire**
+Les simulations allemandes d’ifo associent l’appel de 5 % d’une génération à une perte de revenu national brut de 0,1 %, contre 0,4 % pour environ un quart et 1,6 % pour une génération entière. Ces résultats modélisés ne fournissent aucun coefficient français directement utilisable. [ifo, étude commandée par le ministère allemand des Finances, 2024](https://www.ifo.de/en/press-release/2024-07-10/reintroducing-military-conscription).
 
-1. Comparer les journées supplémentaires à une cohorte témoin et mesurer la fidélisation à deux ans.
-2. Plafonner l'indemnisation au coût supplémentaire justifié, déduction faite des autres remboursements.
-3. Suspendre localement l'extension lorsque les absences dégradent un service civil essentiel.
+**[Estimation ordre de grandeur]** Les 600 000 mois de service centraux représentent 50 000 années-personnes. À une valeur conventionnelle du temps civil de 1 000 à 2 000 € mensuels, l’exposition brute atteint 0,6 à 1,2 Md€ annuels. Elle doit être corrigée de l’emploi contrefactuel, des qualifications acquises et des effets différés sur les études. Elle ne s’additionne pas intégralement au déficit public.
 
-**D — Continuité territoriale**
+### 6.4. Constitution et Convention européenne des droits de l’homme
 
-1. Retenir zéro redéploiement avant certification indépendante des économies.
-2. Prévoir un format initial autofinancé. `[Estimation ordre de grandeur]` Dix tranches de travaux à 20 M€, cinquante prestations à 2 M€, vingt-cinq évaluations à 2 M€ et 1 000 postes à 100 000 € représentent **0,36 / 0,45 / 0,54 Md€** annuels, selon les hypothèses de prix communes.
-3. Conditionner les extensions au rétablissement vérifié du service, au financement de l'entretien futur et à l'absence de double financement.
+L’article L112-2 du Code du service national prévoit le rétablissement de l’appel par la loi lorsque les nécessités de défense ou les objectifs des armées le justifient. Une décision réglementaire autonome serait insuffisante. [Code du service national, article L112-2, version d’octobre 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006555910/2026-10-14).
 
-### 6.4. Bilan épistémologique
+Le législateur doit définir les obligations fondamentales, les critères de sélection, les reports, les sanctions et les voies de recours. Le tirage au sort entre personnes comparables peut constituer une technique défendable. Sa constitutionnalité dépendra de la justification du périmètre et des différences de traitement. Aucune validation juridictionnelle anticipée ne doit être annoncée.
 
-**Faits établis.** La programmation augmente fortement, les engagements antérieurs contraignent les crédits futurs et les instruments européens distinguent emprunts, subventions et flexibilité budgétaire.
+L’article 4 § 3 b de la Convention exclut le service militaire du champ ordinaire du travail forcé. L’arrêt *Bayatyan c. Arménie* protège, sous conditions, l’objection fondée sur un conflit grave et insurmontable de conscience au titre de l’article 9. Prévoir une procédure impartiale et un véritable service civil alternatif, sans caractère punitif. [CEDH, Grande Chambre, 7 juillet 2011](https://hudoc.echr.coe.int/eng?i=001-105611).
 
-**Incertitudes.** Le rendement stratégique des recrutements, les économies de mutualisation, l'élasticité de disponibilité des réservistes et les économies immobilières restent insuffisamment documentés.
+Les Français résidant dans un autre État membre, les doubles nationaux et les travailleurs frontaliers nécessitent un traitement explicite. Contrôler les restrictions de mobilité, la reconnaissance des services déjà accomplis et la protection des données de santé. Une exemption générale fondée sur la seule résidence créerait une forte incitation au déplacement stratégique.
 
-**Choix normatifs.** Le prix acceptable de l'indépendance nationale, la dépendance consentie envers les alliés, la mobilisation du travail civil et la priorité accordée aux infrastructures partagées doivent faire l'objet d'arbitrages politiques explicites. Aucun équilibre comptable construit par hypothèse ne permet de les trancher.
+### 6.5. Acceptabilité et interdépendances
+
+**Gagnants.** Territoires renforcés et professionnels relevés de certaines missions territoriales. **Perdants.** Jeunes sélectionnés, familles modestes, employeurs et unités d’active privées de cadres.
+
+Les ruptures de scolarité affectent `07-education-recherche`, les carrières `06-travail-retraites`, les casernes `05-logement-urbanisme`, les visites médicales `08-sante-autonomie`, les recours `16-institutions-decentralisation` et les engagements extérieurs `18-europe-politique-etrangere`.
+
+**Garde-fous**
+
+1. Voter simultanément la loi d’appel, les critères de sélection, l’alternative civile, les protections professionnelles et les recours effectifs.
+2. Autoriser chaque promotion à hauteur des places ouvertes, des cadres formés et des équipements réceptionnés, en publiant les capacités extérieures sacrifiées.
+3. Financer les rappels sur plusieurs promotions et mesurer séparément l’incorporation, la qualification, l’affectation et la présence réelle.
+
+## 7. Encadré financier — Réconciliation des périmètres et des engagements
+
+### 7.1. La programmation acquise
+
+| CP hors pensions, Md€ courants | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| LPM initiale | 47,2 | 50,5 | 53,7 | 56,9 | 60,4 | 63,9 | 67,4 |
+| LPM actualisée | 47,2 | 50,5 | 57,1 | 63,3 | 69,5 | 72,6 | 75,7 |
+
+La LPM initiale distingue 413,3 Md€ de besoins programmés et 400 Md€ de crédits budgétaires. L’actualisation porte ces derniers à **435,7 Md€**. Les lignes annuelles affichées sont arrondies. Leur somme de 435,9 Md€ ne doit pas remplacer le total légal calculé à partir des montants non arrondis. [Loi n° 2026-791 du 16 août 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054694832?fonds=ALL&init=true&page=1&query=2026-791&searchField=ALL), [article 4 consolidé de la LPM](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054701202/2026-09-25).
+
+En LFI 2025, le tableau ministériel détaillé donne **50,65 Md€ hors pensions**, dont 13,87 Md€ de masse salariale, 5,43 Md€ hors équipement et 31,35 Md€ d’équipement. Les pensions ajoutent 9,47 Md€, portant le total à **60,12 Md€**. Conserver parallèlement les 50,5 Md€ de programmation. L’entretien inclus dans l’agrégat équipement interdit son assimilation intégrale à l’investissement fixe. [Ministère des Armées, chiffres clés 2025](https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2025_FR.pdf#page=10).
+
+Le PLF 2027 étudié par le Sénat atteint **73,15 Md€ pensions comprises** et environ **63,4 Md€ hors pensions à périmètre courant**. La différence avec les 63,3 Md€ programmés doit être rapprochée notamment du transfert de crédits de recherche duale. Ces montants restent identifiés comme prévisions du PLF dans le présent audit. [Sénat, rapport financier Défense, 2026](https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html).
+
+### 7.2. OTAN et programmation nationale
+
+La définition OTAN inclut notamment certaines pensions et cotisations. L’estimation initiale de 2025 donne 2,05 % du PIB pour la France et 1,82 % en 2014. Les publications successives révisent certaines estimations nationales. Conserver le millésime de chaque série comparative. [OTAN, dépenses de défense 2025](https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf), [OTAN, définition des dépenses](https://www.nato.int/fr/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment).
+
+L’engagement politique de La Haye vise 5 % en 2035, comprenant au moins 3,5 % de dépenses principales et jusqu’à 1,5 % de dépenses connexes. La loi française actualisée fixe également un objectif national d’au moins 2,5 % en 2030 et vise 3,5 % en 2035. Les objectifs internationaux, les objectifs législatifs et les crédits annuels doivent rester séparés. [OTAN, déclaration du 25 juin 2025](https://nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration), [Sénat, programmation actualisée, 2026](https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html).
+
+**[Estimation ordre de grandeur]** Aux prix courants de 2025, `2 991,1 × (cible − 2,05 %)` conserve les écarts de 13,5 / 28,4 / 43,4 Md€ pour les cibles de 2,5 / 3 / 3,5 %. La convention distincte `3 000 × (cible − 2 %)` donne 15 / 30 / 45 Md€ constants 2026. Aucune série ne s’ajoute mécaniquement à la LPM croissante. [Insee, comptes nationaux 2025, publication 2026](https://www.insee.fr/fr/statistiques/8988793).
+
+### 7.3. Reports, restes à payer, SAFE et SEC 2010
+
+La Cour des comptes mesure 8,0763 Md€ de reports de charges fin 2025, contre 3,8777 Md€ fin 2022. Les intérêts moratoires atteignent 64,2 M€ en 2025. Les engagements restant à payer atteignent 117,45 Md€ fin 2025, contre 98,98 Md€ fin 2024. Le ministère envisage 141 Md€ fin 2026 et 144 Md€ en 2027. [Cour des comptes, exécution Défense 2025, tableau 9](https://www.ccomptes.fr/sites/default/files/2026-07/NEB-2026-Defense.pdf#page=33), [Cour des comptes, moyens de la défense, décembre 2026](https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Moyens-politique-de-Defense.pdf), [Sénat, PLF 2027](https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html).
+
+| Opération | Traitement contradictoire |
+|---|---|
+| Autorisation d’engagement | Capacité juridique d’engager, à distinguer du paiement et de la livraison |
+| Engagement restant à payer | Engagement juridique non couvert par les CP correspondants, incluant des prestations futures |
+| Report de charges | Paiement reporté, à rapprocher des engagements concernés sans addition automatique |
+| Intérêts moratoires | Charge distincte liée au retard de paiement |
+| Actif militaire durable | Investissement fixe selon le transfert de propriété économique, généralement approché par la livraison |
+| Munitions consommables | Consommation et variation de stocks selon leur nature et leur utilisation |
+| Avance fournisseur | Opération financière jusqu’au fait générateur pertinent, sous réserve des modalités du contrat |
+| Emprunt et remboursement du principal | Opérations financières, avec intérêts courus imputés séparément |
+
+Référence méthodologique — [Eurostat, Manual on Government Deficit and Debt, édition 2022, chapitre sur les équipements militaires](https://ec.europa.eu/eurostat/documents/3859598/16029761/KS-GQ-23-002-EN-N.pdf/77a75b07-61c3-7d34-5243-70d09bc00e44?t=1677163672121&version=3.0#page=130).
+
+La décision européenne SAFE autorise pour la France un prêt maximal de **15 090 941 144 €**, dont **2 263 641 171,60 € de préfinancement**, soit 15 %. Le montant maximal restant après préfinancement est donc de 12,8273 Md€, sous réserve des conditions de versement. L’autorisation ne prouve pas le tirage effectif. Aucun des deux montants ne constitue une recette définitive. [Conseil de l’Union européenne, décision d’exécution 2026/844 du 10 avril 2026](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32026D0844).
+
+## 8. Coûts bruts, fiscalité et trajectoire de dette
+
+### 8.1. Contrôle des quatre scénarios nouveaux
+
+**[Estimation ordre de grandeur]** Md€ constants 2026 par an, régime de croisière 2032, `min / central / max`. Les calculs reprennent les hypothèses de la note 03 avant les sensibilités proposées dans cet audit.
+
+| Flux | V1 | V2 | V3 | V4 |
+|---|---:|---:|---:|---:|
+| Fonctionnement | 2,50 / 3,50 / 4,50 | 1 / 1,50 / 2 | 0,300 / 0,450 / 0,600 | 1,08 / 1,62 / 2,16 |
+| Actifs durables | 4 / 6 / 8 | 0,80 / 1,20 / 1,60 | 0,60 / 1 / 1,40 | 0,80 / 1,20 / 1,60 |
+| Stock net | 1 / 2 / 3 | 0 | 0 | 0 |
+| Transferts | 0,05 / 0,10 / 0,15 | 0,40 / 0,60 / 0,80 | 0,050 / 0,075 / 0,100 | 0,08 / 0,12 / 0,16 |
+| **Brut** | **7,55 / 11,60 / 15,65** | **2,20 / 3,30 / 4,40** | **0,950 / 1,525 / 2,100** | **1,96 / 2,94 / 3,92** |
+| Recette illustrative fixe | 5 | 2 | 1 | 1,5 |
+| **Besoin net** | **2,55 / 6,60 / 10,65** | **0,20 / 1,30 / 2,40** | **−0,050 / 0,525 / 1,100** | **0,46 / 1,44 / 2,42** |
+
+Les sommes sont exactes. Les bornes supposent une variation coordonnée des volumes, sans aléa de prix indépendant. Elles sous-estiment potentiellement le risque lorsque pénurie de main-d’œuvre, inflation industrielle et retard de livraison se matérialisent ensemble.
+
+La variation nette positive des stocks de V1 doit être limitée dans le temps ou justifiée par une augmentation continue de la cible. Une fois le stock constitué, les dépenses de renouvellement et de consommation subsistent. La dépense de 2 Md€ ne peut rester indéfiniment une accumulation nette sans trajectoire physique correspondante.
+
+### 8.2. Assiette fiscale réelle et financement de rechange
+
+La DGFiP établit pour les revenus 2025 un impôt net déclaré de **92,6 Md€**, contre 91,7 Md€ pour 2024. Sur 42,1 millions de foyers déclarants, 20,1 millions sont imposés. Les revenus déclarés totalisent 1 553 Md€. Les 10 % de foyers aux revenus fiscaux de référence par part les plus élevés représentent environ 73 % de l’impôt net. [DGFiP Statistiques n° 53, novembre 2026](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf).
+
+L’impôt net agrège des cotisations positives et des restitutions. La base pertinente d’une surtaxe sur cotisations positives est `Σ max(IR net du foyer, 0)`, après définition exacte des crédits, contributions exceptionnelles et revenus concernés. Les 100 Md€ simulés ne sont pas une statistique fiscale authentifiée.
+
+**[Estimation ordre de grandeur]** Sur une base de sensibilité de 95 Md€, aux prix conventionnels de 2026, les taux initiaux de 5 / 2 / 1 / 1,5 % rapporteraient 4,75 / 1,90 / 0,95 / 1,425 Md€. Les besoins centraux atteindraient alors 6,85 / 1,40 / 0,575 / 1,515 Md€.
+
+| Financement annuel central | V1 | V2 | V3 | V4 |
+|---|---:|---:|---:|---:|
+| Taux équilibrant sur base simulée de 100 Md€ | 11,60 % | 3,30 % | 1,525 % | 2,94 % |
+| Taux équilibrant sur base de sensibilité de 95 Md€ | 12,21 % | 3,47 % | 1,61 % | 3,09 % |
+| Taux additionnel sur 1 553 Md€ de revenus déclarés pour couvrir le résiduel après surtaxe initiale sur 95 Md€ | 0,441 % | 0,090 % | 0,037 % | 0,098 % |
+
+Cette dernière ligne constitue un pivot de dimensionnement, calculé par `besoin résiduel / revenus déclarés`. Il faut actualiser les prix, neutraliser les doubles impositions et simuler une franchise protectrice. Avec une assiette effectivement taxable réduite de 20 %, les taux correspondants augmenteraient de 25 %. Les ménages modestes auparavant non imposables pourraient être touchés par l’élargissement.
+
+Le législateur doit apprécier les facultés contributives au niveau pertinent du foyer et les effets cumulés des prélèvements. La décision 2012-662 DC constitue un avertissement contre une contribution exceptionnelle insuffisamment articulée avec les charges familiales et les autres impositions. [Conseil constitutionnel, décision du 29 décembre 2012](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147057).
+
+Une hausse des cotisations sociales patronales nécessiterait un chiffrage sur la masse salariale effectivement soumise, après exonérations, et une analyse de l’incidence sur les salaires et l’emploi. Aucun rendement social autonome n’est retenu faute d’assiette consolidée vérifiée dans cette passe.
+
+### 8.3. Phasage, déficit et soutenabilité
+
+L’Insee établit pour 2025 un déficit public de 5,1 % du PIB et une dette de 115,7 %. [Insee, comptes publics, août 2026](https://www.insee.fr/fr/statistiques/2381414).
+
+**[Estimation ordre de grandeur]** Pour distinguer montée en charge et régime permanent, retenir 2027 comme année de préparation, puis 20 / 40 / 60 / 80 / 100 % du coût et de la recette centrale entre 2028 et 2032. Le cumul vaut trois années à plein régime. Les investissements anticipés ou les recettes décalées devront modifier ce profil.
+
+| Cumul supplémentaire, Md€ constants 2026 | V1 | V2 | V3 | V4 |
+|---|---:|---:|---:|---:|
+| Coûts bruts 2028–2032 | 34,80 | 9,90 | 4,575 | 8,82 |
+| Besoin cumulé après fiscalité illustrative | 19,80 | 3,90 | 1,575 | 4,32 |
+| Cinq années déjà à plein régime | 33,00 | 6,50 | 2,625 | 7,20 |
+| Intérêts annuels sur le cumul progressif à un taux conventionnel de 3,5 % | 0,693 | 0,137 | 0,055 | 0,151 |
+
+Les intérêts sont une sensibilité statique. Le besoin SEC, les décaissements, les émissions d’OAT et la variation de dette peuvent diverger. La trajectoire complète doit intégrer maturités, refinancements, avances, inflation, amortissements et éventuels engagements hors bilan.
+
+La clause dérogatoire européenne de défense permet, après activation, une déviation temporaire plafonnée à 1,5 % du PIB jusqu’en 2028. La France ne figure pas dans la liste des activations publiée par le Conseil consultée pour cet audit. Aucune flexibilité automatique ne peut donc être inscrite au scénario central français. [Conseil de l’Union européenne, clause dérogatoire nationale pour la défense](https://www.consilium.europa.eu/en/policies/national-escape-clause-for-defence-expenditure-nec/).
+
+Un emprunt temporaire peut financer une montée en capacité productive ou un investissement durable. Les rémunérations permanentes et les promotions successives exigent une trajectoire de financement récurrente. Les retombées fiscales de la croissance, de l’innovation et des exportations demeurent incertaines. Aucun autofinancement automatique n’est retenu.
+
+De même, la suppression hypothétique de la dissuasion ne libérerait pas immédiatement la totalité de ses crédits. Contrats, démantèlement, sûreté, maintien des compétences et capacités conventionnelles de substitution doivent être intégrés à toute réorientation doctrinale.
+
+## 9. Arbitrages éditoriaux et vérifications restant nécessaires
+
+### 9.1. Différenciation définitive des quatre visions
+
+Les quatre contrats doivent être maintenus. Deux frontières nécessitent encore un durcissement.
+
+- **V1 et V2** doivent nommer les capacités que la France conserve intégralement dans le premier cas et qu’elle accepte réellement d’abandonner dans le second. Une coopération d’acquisition accessible aux deux contrats ne suffit pas à les départager.
+- **V3 et V4** doivent préciser la différence de format professionnel, de profondeur territoriale et d’exposition des citoyens. Si les appelés reproduisent simplement les missions des volontaires avec une dépense supérieure, l’obligation devient difficile à justifier.
+
+Le mécanisme transversal de continuité civile et militaire reste acquis dans les quatre contrats. Aucune cinquième variante n’est nécessaire.
+
+### 9.2. Points à vérifier avant consolidation
+
+| Priorité | Pièce ou affirmation fragile | Correction attendue |
+|---|---|---|
+| Bloquante | Quatre modules historiques à financement équilibré | Extraire coûts bruts, taux, assiettes, bénéficiaires et URLs depuis l’ancienne version, puis rapprocher chaque ligne des nouveaux contrats |
+| Bloquante | Caractère additionnel des moyens V1 et V4 | Produire la correspondance avec les capacités et effectifs déjà programmés jusqu’en 2030 |
+| Bloquante | Prix des actifs, maintenance et remplacement civil | Obtenir marchés comparables, devis, coûts de possession et calendrier des livraisons |
+| Haute | Base positive d’impôt sur le revenu | Microsimuler les cotisations positives par foyer et l’incidence distributive, avec réactions comportementales |
+| Haute | Service obligatoire et droits individuels | Expertiser le projet de loi, la sélection, les recours, les doubles nationalités et la mobilité européenne |
+| Haute | Disponibilité alliée | Documenter les droits de rappel, priorités réciproques et coûts de secours dans les accords envisagés |
+| Haute | Capacités industrielles et benchmarks | Recontrôler les documents primaires espagnols, suédois et la commande DGA mentionnée dans la note 05, dont l’accès direct n’a pas abouti |
+| Haute | Effets macroéconomiques | Recontrôler le chapitre du FMI cité dans la note 02 avant de retenir un multiplicateur numérique |
+| Haute | Couverture intersectorielle | Vérifier les dix-sept identifiants dans `themes/taxonomy.json` et réconcilier les dépenses duales avec les autres thèmes |
+| Haute | Situation budgétaire définitive de 2027 | Remplacer les données du PLF par les crédits effectivement promulgués et documenter les écarts de périmètre |
+
+**Conclusion contradictoire.** La V1 assume le coût d’une capacité nationale de durée. La V2 accepte une dépendance politique et opérationnelle réciproque. La V3 limite les engagements pour préserver le volontariat et la projection rapide. La V4 transfère une partie de la charge militaire vers les citoyens au prix d’une contrainte générationnelle explicite.
+
+Leur comparaison doit rester ouverte au financement fiscal, au redéploiement et à l’emprunt temporaire. Le critère éliminatoire légitime est l’impossibilité démontrée de tenir la mission promise, une violation juridique non corrigée ou une incohérence physique et comptable persistante. Le montant de la dépense appelle un arbitrage collectif explicite. Il ne justifie pas, à lui seul, l’effacement d’une vision stratégique.

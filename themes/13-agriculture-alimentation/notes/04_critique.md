@@ -1,637 +1,525 @@
-# 04 — Audit contradictoire des variantes agricoles et alimentaires
+## Résumé structuré (handoff)
 
-**Thème** · `13-agriculture-alimentation`  
-**Date de l’audit** · 21 décembre 2026  
-**Horizon** · 2027–2037, avec point de contrôle budgétaire en 2032
+- **`objections_bloquantes`** : **V1** — L’unité phytosanitaire proposée n’a aucune correspondance fiscale établie. Les émissions animales taxables exigent un registre opposable et une méthode de contre-expertise. **V2** — Le paiement redistributif actuel de la PAC reste assis sur les hectares. Un paiement national par actif exige un fondement distinct. Les aides industrielles moyennes de 10 M€ dépassent le seuil européen d’exemption agricole applicable aux projets concernés. **V3** — La majoration centrale de 15 centimes/m³ dépasse les plafonds ordinaires de 2026. Le plafond physique exige des autorisations individuelles contrôlables. **V4** — Les 850 000 repas quotidiens supplémentaires sur 200 jours ne correspondent à aucune capacité nationale disponible démontrée. Une desserte volontaire ne garantit pas un droit universel.
+- **`risques_chiffrage`** : Les quatre simulations nouvelles présentent des besoins centraux de 0,670 / 0,584 / 0,740 / 0,705 Md€/an. Les quatre décompositions historiques, dont les besoins s’échelonnent entre 0,465 et 0,760 Md€, restent à rapprocher du manifeste initial. Risques dominants de double comptage des aides, surestimation des assiettes environnementales et foncières, sous-financement du remplacement agricole, confusion entre flux et stocks fonciers, sous-évaluation des cuisines et de la logistique. Des scénarios dégradés portent les besoins annuels respectivement à 1,070 / 1,572 / 0,915 / 1,255 Md€.
+- **`angles_morts_intersectoriels`** : `01-energie-climat` — eau, méthane, prairies et concurrence énergétique pour les terres. `02-industrie-souverainete` — sous-utilisation des ateliers et dépendance aux équipements. `04-transports-mobilites` — collecte et dernier kilomètre alimentaire. `06-travail-retraites` — remplacement et patrimoine des cédants. `07-education-recherche` — formation, restauration scolaire et recherche agronomique. `08-sante-autonomie` — exposition professionnelle, nutrition et portage. `12-fiscalite-finances-publiques` — rendement, SEC 2010 et fiscalité compensatoire. `15-culture-tourisme-amenagement` — concentration foncière, paysages et désertification commerciale. `16-institutions-decentralisation` — responsabilités locales et péréquation. `18-europe-politique-etrangere` — PAC, concurrence, aides d’État et importations. Les sept autres identifiants doivent être contrôlés dans la taxonomie avant intégration.
 
-> **Convention épistémologique.** Les faits établis reposent sur les publications et textes identifiés dans cet audit. Les simulations prospectives constituent des **[Estimation ordre de grandeur]**. Les hypothèses de comportement, les volumes de déploiement et les seuils de décision proposés restent à éprouver. Les arbitrages redistributifs relèvent du choix politique.
+# Audit contradictoire — Agriculture et alimentation
 
-## 1. Verdict général
+**Thème** `13-agriculture-alimentation`  
+**Phase −1 — Horizon 2027–2037**  
+**Date de référence** 24 décembre 2026
 
-Les quatre variantes reposent sur des mécanismes économiquement distincts. Aucune ne peut toutefois être reprise intégralement dans un programme gouvernemental sans correction.
+## 1. Verdict sur la reconstruction des quatre visions
 
-La faiblesse principale de la première version tient au traitement des assiettes. Plusieurs recettes sont obtenues en multipliant un nombre hypothétique de contribuables par une base moyenne elle-même hypothétique. La cohérence arithmétique masque alors l’absence de démonstration économique.
+La question décisive est celle de l'exploitation que pourra effectivement reprendre une personne dépourvue de patrimoine agricole familial. Aura-t-elle accès à un bail durable, à une ressource en eau compatible avec les sécheresses, à des débouchés négociables et à des conditions de travail permettant de rester dans le métier ? Symétriquement, quelle proportion de la population pourra effectivement consommer les aliments produits ?
 
-| Variante | Verdict | Obstacle déterminant | Correction prioritaire |
-|---|---|---|---|
-| A — Fiscalité des dommages | Révision majeure | Rendement phytosanitaire insuffisamment fondé et méthane difficilement individualisable | Adosser la fiscalité aux substances effectivement déclarées et différer la recette méthane |
-| B — Capacités de filière | Révision majeure | Régime européen des aides, solvabilité fiscale et risque de surinvestissement | Sélectionner les capacités additionnelles et plafonner les engagements par groupe |
-| C — Contrats de bassin | Révision majeure | Supplément hydrique disproportionné au regard des tarifs existants et engagements pluriannuels sous-estimés | Réduire le pivot fiscal et contractualiser les surcoûts additionnels |
-| D — Service de repas | Révision majeure | Assiette fiscale mal caractérisée, coût complet et fréquentation incertains | Simuler la contribution sur données fiscales et expérimenter le service avant construction |
+La reconstruction de V2 corrige la principale lacune du paquet initial. Elle réintroduit le partage du pouvoir économique entre propriétaires, producteurs, transformateurs et distributeurs. Sa réussite suppose d'accepter des pertes patrimoniales, des transferts substantiels entre bénéficiaires de la PAC et éventuellement des prix alimentaires supérieurs.
 
-**Conclusion budgétaire.** La variante A paraît artificiellement peu coûteuse parce que ses recettes sont les plus spéculatives. La variante C repose sur un prélèvement hydrique qui implique une rupture législative et économique considérable. La variante D sous-estime le risque d’exploitation. La variante B présente le solde initial le plus facilement vérifiable, sous réserve de la conformité des aides et de la capacité réelle d’imputation fiscale.
+Les quatre visions correspondent désormais à quatre arbitrages distincts.
 
----
-
-## 2. Contrôles transversaux préalables
-
-### 2.1. Actualisation des données et limites des assiettes
-
-Les publications disponibles en 2025–2026 confirment l’existence de marges d’intervention importantes. Elles ne suffisent pas à établir les rendements annoncés.
-
-| Assiette ou indicateur | Observation vérifiée | Conséquence pour le chiffrage |
+| Variante | Principe organisateur | Sacrifice politique assumé |
 |---|---|---|
-| Produits phytosanitaires | 70 100 tonnes de substances vendues en 2024, dont 16 % classées CMR | Distinguer masse totale, substances imposables et valeur commerciale |
-| Méthane agricole | 43 MtCO₂e en 2024, dont 86 % attribuables à la fermentation entérique | Décomposer les émissions par catégorie animale puis par exploitation |
-| Eau agricole | 2,8 milliards de m³ prélevés en métropole en 2023 | Identifier les seuls volumes estivaux mesurés dans les zones retenues |
-| Revenus fiscaux | 88,90 Md€ de RFR par part cumulés pour le dernier centième des foyers en 2024 | Reconstituer les excédents individuels au-dessus du seuil proposé |
-| Contribution exceptionnelle sur les hauts revenus | 1,98 Md€ en 2024 | Fournit une assiette fiscale de comparaison effectivement recouvrée |
-| Finances publiques | Déficit public de 5,1 % du PIB en 2025 | Exiger un financement explicite des dépenses permanentes |
+| V1 — Fiscalité environnementale | Faire supporter aux décisions productives une partie de leurs dommages | Rentabilité de certaines productions et stabilité des territoires spécialisés |
+| V2 — Producteurs autonomes | Redistribuer les droits économiques, fonciers et contractuels | Liberté d’agrandissement, rentes existantes et recherche systématique du prix minimal |
+| V3 — Gouvernance par bassin | Faire respecter une disponibilité physique opposable | Reconduction des prélèvements historiques et valeur de certains équipements |
+| V4 — Service public alimentaire | Garantir matériellement une possibilité de restauration | Liberté complète de consommation, ressources fiscales et certains débouchés commerciaux privés |
 
-Sources vérifiées en session — [SDES, ventes phytosanitaires, juillet 2026](https://www.statistiques.developpement-durable.gouv.fr/infographies/9606), [Citepa, Secten 2026, p. 20 et 145](https://www.citepa.org/wp-content/uploads/2026/06/Citepa_Secten-2026-1.pdf#page=145), [SDES, prélèvements d’eau en 2023, juillet 2026](https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?dossier=1028185&rubrique=), [DGFiP, Statistiques n° 41, novembre 2025, tableau 2](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2025/num41_11/dgfip_stat_41.pdf#page=4), [Insee, compte des administrations publiques en 2025, 2026](https://www.insee.fr/fr/statistiques/8997691).
+**Réserve documentaire déterminante.** La politique d’exécution a bloqué la lecture locale de `taxonomy.json` et du manifeste, y compris par une commande de consultation simple. L’audit exploite la charte et les notes 01, 02, 03 et 05 reproduites dans le mandat. Il conserve les références historiques disponibles sans inventer les montants individuels manquants.
 
-Les observations historiques restent exprimées aux prix de leur année. Les scénarios prospectifs utilisent les euros constants 2026. Aucune revalorisation automatique d’une assiette historique ne vaut prévision pour 2032.
+## 2. Diagnostic préalable aux arbitrages financiers
 
-Le diagnostic doit également abandonner l’expression « première bénéficiaire nette de la PAC » tant qu’aucune convention d’imputation de la contribution française au budget européen n’a été établie. Le rang des bénéficiaires bruts répond à une autre question.
+### 2.1. Transmission, concentration et autonomie réelle
 
-### 2.2. Droit européen commun aux quatre variantes
+**Faits établis.** En 2024, la MSA recense 12 661 installations. Sur le périmètre plus large des chefs d’exploitation ou d’entreprise, elle relève 20 340 entrées et 28 844 sorties, soit un taux de remplacement de 70,5 %. Le calcul `12 661 / 28 844` serait méthodologiquement incorrect.
 
-**Fait juridique établi.** L’article 42 du TFUE prévoit un régime particulier d’application des règles de concurrence à l’agriculture. Cette disposition ne procure aucune immunité générale aux subventions nationales agricoles ou agroalimentaires.
+En 2020, les 5 % d’exploitations les plus étendues cultivent 25 % de la surface agricole utilisée. Cette concentration de l’usage des terres laisse ouverte celle de leur propriété et de leur contrôle économique.
 
-Les articles 107 et 108 imposent d’examiner l’avantage sélectif, son financement public, son incidence concurrentielle et ses effets potentiels sur les échanges. Lorsqu’une notification préalable est requise, l’aide ne peut être exécutée avant la décision applicable de la Commission.
+Les conditions de travail constituent une autre barrière à l’installation. En 2019, les agriculteurs déclarent 55 heures hebdomadaires dans leur emploi principal. Parmi les exploitants, 76,1 % déclarent ne pas disposer de 48 heures consécutives de repos par semaine.
 
-Les articles 34 et 110 interdisent respectivement les restrictions injustifiées aux importations et les impositions intérieures discriminatoires. L’article 101 constitue une contrainte supplémentaire si les mécanismes de contractualisation facilitent des ententes sur les prix.
+Sources — [MSA, installations 2024, publication 2026](https://statistiques.msa.fr/publication/le-recul-du-nombre-dinstallations-amorce-un-an-plus-tot-sintensifie-en-2024/), [MSA, Chiffres utiles 2025, p. 7](https://grandsud.msa.fr/lfp/documents/11566/48464/Les%2Bchiffres%2Butiles%2Bde%2Bla%2BMSA%2B2025.pdf#page=7), [Insee–SSP, concentration des surfaces, 2024](https://www.insee.fr/fr/statistiques/7728893), [Insee, enquête Emploi 2019 publiée en 2020](https://www.insee.fr/fr/statistiques/4806717), [Insee–SSP, conditions de travail, 2024](https://www.insee.fr/fr/statistiques/7728867?sommaire=7728903).
 
-Source — [TFUE consolidé, 2016, articles 34, 42, 101 et 107 à 110](https://eur-lex.europa.eu/legal-content/FR-EN/ALL/?uri=CELEX%3A12016E%2FTXT).
+**Objection.** Une politique qui améliore les installations enregistrées tout en accélérant le démantèlement des fermes ou l’épuisement des repreneurs peut afficher une réussite statistique et manquer son objectif social.
 
-Le règlement agricole d’exemption par catégorie 2022/2472 constitue une voie possible pour certaines aides. Il distingue les secteurs, les bénéficiaires, les coûts admissibles, l’effet incitatif et les règles de cumul. Sa période d’application vérifiée s’achève le **31 décembre 2029**.
+Il faut suivre simultanément les reprises additionnelles, les hectares libérés attribués aux entrants, les installations maintenues cinq ans, les entreprises sous contrôle commun, le revenu horaire après annuités et les jours de remplacement effectivement obtenus.
 
-Source — [Commission européenne, règlement 2022/2472 consolidé, articles 1, 4 à 8 et 64](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A02022R2472-20231213).
+### 2.2. Ressources physiques et besoins alimentaires
 
-**Conséquence bloquante pour 2032.** Toute variante mobilisant ce règlement doit comporter une clause de réexamen avant 2030. Les engagements nouveaux postérieurs restent conditionnés au cadre alors applicable ou à une décision individuelle de compatibilité. Une reconduction automatique de l’exemption actuelle serait juridiquement imprudente.
+Trois distinctions doivent rester opposables aux chiffrages.
 
-### 2.3. Constitution, égalité devant les charges publiques et protection des biens
+- **Eau.** En 2023, les prélèvements agricoles représentent 2,8 milliards de m³, soit 9,8 % des prélèvements métropolitains. La note 01 documente une part de 61 % de la consommation nette. Le SDES précise également que 23 % du volume agricole prélevé en 2023 repose sur une estimation forfaitaire. Cette dernière donnée fragilise directement V3. [SDES, prélèvements de 2023, publication 2026](https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?dossier=1028185&rubrique=) · [SDES, consommation nette, édition 2026, p. 39](https://www.statistiques.developpement-durable.gouv.fr/media/9280/download?inline=#page=39).
+- **Pesticides.** Le HRI1 atteint 53 en 2024, pour une référence 100 en 2011–2013. Il pondère les ventes selon des catégories de risque. L’exposition professionnelle, la fréquence des traitements, les résidus et la contamination des milieux exigent des séries complémentaires. [Ministère de l’Agriculture, Écophyto, 2026](https://agriculture.gouv.fr/les-indicateurs-de-suivi-de-la-strategie-ecophyto-2030).
+- **Climat.** Les émissions agricoles territoriales atteignent 77,5 MtCO₂e en 2024. Le Citepa estime provisoirement celles de 2025 à 76,6 MtCO₂e. L’effet mondial dépend des substitutions importées, des prairies, des aliments animaux et des changements d’usage des sols. [Citepa, Secten 2026](https://www.citepa.org/le-rapport-secten-edition-2026-est-en-ligne/).
 
-La loi doit déterminer les éléments essentiels des prélèvements proposés, conformément à l’article 34 de la Constitution. Une agence technique peut calculer une valeur selon une méthode légalement encadrée. Lui abandonner la définition discrétionnaire des contribuables et des exonérations créerait un risque sérieux d’incompétence négative.
+Début 2025, 11,2 % des personnes en logement ordinaire en métropole déclarent manquer des moyens nécessaires pour manger viande, poisson ou équivalent végétarien tous les deux jours, contre 7,3 % en 2020. En 2021, environ 23 % des adultes de France hexagonale déclaraient consommer des légumes secs au moins deux fois par semaine.
 
-La décision n° 2009-599 DC constitue le précédent central pour A et C. Le Conseil constitutionnel a censuré la contribution carbone de 2009 en raison de l’ampleur des exonérations et de leur contradiction avec l’objectif environnemental poursuivi.
+La première série mesure une restriction financière. La seconde renseigne une composante du régime alimentaire. Aucune ne fournit directement le nombre de places de restauration à créer.
 
-Sources — [Constitution du 4 octobre 1958, articles 34 et 72-2, Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html), [Conseil constitutionnel, commentaire de la décision 2009-599 DC](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2009-599-dc).
+Sources — [Insee, privations matérielles et sociales, 2026](https://www.insee.fr/fr/statistiques/8967255), [Santé publique France, Baromètre 2021, publication 2025](https://beh.santepubliquefrance.fr/beh/2025/8/2025_8_1.html).
 
-La jurisprudence européenne relative à l’article 1 du premier protocole additionnel à la CEDH impose également un équilibre entre l’intérêt général et les charges individuelles. L’arrêt *Waldner c. France* illustre les risques associés à une majoration fiscale insuffisamment proportionnée.
+### 2.3. Bloc économique à préserver
 
-Source — [CEDH, Waldner c. France, 7 décembre 2023](https://hudoc.echr.coe.int/?i=001-229323).
+Les montants historiques restent exprimés aux prix de leur millésime.
 
-Ces précédents ne condamnent pas par principe les prélèvements environnementaux. Ils exigent une justification documentée des franchises, différences de traitement et méthodes forfaitaires.
-
-### 2.4. SEC 2010, trésorerie et doubles comptes
-
-La première version respecte correctement plusieurs principes comptables. La réduction fiscale non remboursable de B constitue une moindre recette. Les subventions aux équipements privés constituent normalement des transferts en capital. Les ventes de repas de D constituent une recette publique dans l’hypothèse retenue d’une régie non marchande.
-
-Le SEC 2010 impose néanmoins quatre distinctions supplémentaires.
-
-1. Un investissement public est enregistré selon l’acquisition économique de l’actif et l’avancement pertinent des travaux.
-2. Une autorisation d’engagement pluriannuelle ne constitue pas intégralement une dépense de l’année de signature.
-3. Un prêt remboursable consenti aux conditions appropriées peut accroître le besoin de trésorerie sans détériorer immédiatement le solde B.9. Une subvention déguisée en prêt exige une requalification.
-4. Les crédits fiscaux remboursables et les avantages non remboursables connaissent des traitements différents.
-
-Source — [Union européenne, règlement 549/2013 établissant le SEC 2010, annexe A, chapitre 20](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A02013R0549-20250901).
-
-Le besoin de financement au sens des comptes nationaux correspond au solde B.9 négatif. Le besoin brut de trésorerie inclut aussi les opérations financières et les décalages d’encaissement. Les colonnes de la future consolidation doivent identifier explicitement cette différence.
-
-Enfin, aucun supplément d’activité, aucune économie médicale future, aucune réduction potentielle des aides de crise et aucune recette de PAC postérieure à 2027 ne doit être crédité au scénario central sans démonstration autonome.
-
----
-
-## 3. Variante A — Faire payer les dommages agricoles
-
-### 3.1. Effets pervers et comportements stratégiques
-
-La fiscalité proposée modifie simultanément le choix des substances, les pratiques agronomiques, la localisation de la production et les prix alimentaires.
-
-Une taxe proportionnelle à la valeur commerciale des phytosanitaires peut pénaliser une solution innovante coûteuse et relativement peu dangereuse davantage qu’une substance ancienne bon marché. Une taxation exclusivement massique présente le défaut inverse lorsque des molécules très actives s’appliquent à faible dose.
-
-La modulation doit donc intégrer le danger, la persistance, les conditions d’emploi et les possibilités de substitution. Elle doit surveiller les achats anticipés, le recours aux fournisseurs étrangers, les semences traitées et la substitution vers des préparations échappant au barème.
-
-Pour le méthane, la franchise fixe crée plusieurs stratégies possibles. Un exploitant peut fractionner son activité entre structures juridiquement distinctes, transférer temporairement des animaux ou modifier les dates de déclaration. Un élevage qui réduit son cheptel puis transmet son activité pose la question de la propriété de la franchise historique.
-
-Le risque agricole principal concerne les systèmes allaitants extensifs. Une taxe fondée sur le nombre de bovins peut accélérer leur disparition, alors que certaines prairies dépendent de leur maintien. Une réduction des émissions territoriales pourrait ainsi coexister avec une hausse des importations et une conversion des terres.
-
-### 3.2. Audit fiscal et budgétaire
-
-#### Produits phytosanitaires
-
-L’article L. 213-10-8 du code de l’environnement prévoit déjà une redevance pour pollutions diffuses. Son assiette repose sur la masse de substances classées contenues dans les produits. Plusieurs tarifs existent, notamment 9, 5,1, 3 et 0,9 €/kg selon les catégories pertinentes.
-
-Source — [Légifrance, code de l’environnement, article L. 213-10-8, version 2026](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074220/LEGISCTA000006195230/2026-05-08/).
-
-Le pivot de 2 Md€ de ventes taxables à 10 % ne se déduit donc ni de l’assiette fiscale existante ni des statistiques de quantités vendues. Les 70 100 tonnes nationales comprennent notamment des substances utilisables en agriculture biologique ou en biocontrôle.
-
-**Pivot de remplacement — [Estimation ordre de grandeur].** Instaurer une majoration du dispositif existant, différenciée par catégorie de danger.
-
-| Paramètre | Min | Central | Max |
-|---|---:|---:|---:|
-| Masse effectivement imposable après adaptation, millions de kg | 20 | 30 | 40 |
-| Majoration moyenne pondérée, €/kg | 2 | 3 | 4 |
-| Rendement brut additionnel, Md€ | 0,040 | 0,090 | 0,160 |
-| Moindre rendement de la redevance existante par substitution, Md€ | −0,005 | −0,010 | −0,020 |
-| **Rendement net additionnel, Md€** | **0,035** | **0,080** | **0,140** |
-
-Les masses et pertes de recettes constituent des hypothèses à confronter aux déclarations par substance. La recette actuelle ne doit jamais être réinscrite comme financement nouveau.
-
-#### Méthane agricole
-
-La recette centrale initiale exige 12 MtCO₂e imposables après franchise, soit environ 28 % du méthane agricole national observé en 2024.
-
-Si une franchise neutralisait effectivement 60 % d’une base de référence représentative, obtenir 12 Mt taxables supposerait environ 30 Mt d’émissions initialement couvertes, avant réaction comportementale.
-
-`12 Mt ÷ 40 % = 30 MtCO₂e`
-
-Ce calcul simplifié révèle l’ampleur du dispositif. Il faudrait couvrir une fraction considérable des émissions agricoles tout en établissant des coefficients opposables pour des dizaines de milliers d’exploitations.
-
-**Pivot prudent — [Estimation ordre de grandeur].** Retenir une recette méthane nulle dans le budget ferme jusqu’à la validation des déclarations à blanc. Inscrire séparément une sensibilité conditionnelle de 4 / 8 / 12 Mt taxables × 25 €/t, soit **0,100 / 0,200 / 0,300 Md€**.
-
-#### Solde corrigé
-
-| Md€ constants 2026 par an en 2032 | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement | 0,050 | 0,075 | 0,100 |
-| Investissement public | 0,050 | 0,075 | 0,100 |
-| Transferts alimentaires | 0,360 | 0,540 | 0,720 |
-| Contrats de conversion | 0,100 | 0,150 | 0,200 |
-| **Dépenses** | **0,560** | **0,840** | **1,120** |
-| Recettes phytosanitaires nettes | 0,035 | 0,080 | 0,140 |
-| Recette méthane ferme | 0 | 0 | 0 |
-| **Solde SEC 2010 prudent** | **−0,525** | **−0,760** | **−0,980** |
-| Solde si la recette méthane conditionnelle se réalise | −0,425 | −0,560 | −0,680 |
-
-Au centre, le financement prudent dépasse de **0,420 Md€** celui de la première version.
-
-### 3.3. Biais de transposition
-
-La fiscalité danoise du méthane demeure prospective. Le Conseil danois du climat estime en novembre 2026 que des réductions supplémentaires pouvant atteindre 1,4 MtCO₂e pourraient être nécessaires pour atteindre l’objectif agricole de 2030.
-
-Source — [Danish Council on Climate Change, The Climate target of the Green Tripartite Agreement, 2026](https://klimaraadet.dk/en/analysis/climate-target-green-tripartite-agreement).
-
-Les facteurs d’émission, la disponibilité des additifs et les structures d’élevage françaises imposent une adaptation spécifique. Une solution distribuée dans une ration quotidienne contrôlée bénéficie difficilement aux troupeaux pâturant une grande partie de l’année.
-
-L’expérience américaine *Healthy Incentives Pilot* établit une hausse de consommation des produits ciblés d’environ 26 % avec une incitation de 30 cents par dollar admissible. L’extrapolation à une remise française forfaitaire de 180 € reste incertaine.
-
-Source — [USDA, Evaluation of the Healthy Incentives Pilot, 2014](https://fns-prod.azureedge.us/sites/default/files/ops/HIP-Final_Findings.pdf).
-
-### 3.4. Obstacles juridiques
-
-Les franchises doivent correspondre à des différences objectives de capacité de mesure ou de réduction. Exonérer durablement les élevages politiquement les plus sensibles fragiliserait la cohérence constitutionnelle du prélèvement.
-
-Une taxe nationale sur la production française de méthane ne permet pas de soumettre unilatéralement les viandes étrangères à un prélèvement compensatoire discriminatoire. Toute extension aux produits commercialisés exige une architecture distincte, compatible avec les articles 34 et 110 du TFUE.
-
-Les contrats de conversion présentent également un risque d’aide d’État. Leur indépendance à l’égard du montant de taxe acquitté réduit les incitations perverses, mais leur caractère temporaire et forfaitaire ne suffit pas à démontrer leur compatibilité européenne.
-
-Pour les catégories impossibles à mesurer correctement, le repli crédible consiste à maintenir les déclarations expérimentales et à financer les réductions vérifiées dans l’enveloppe existante des contrats de conversion.
-
-### 3.5. Exécution et acceptabilité
-
-Les 750 ETP centraux doivent couvrir le recouvrement, les contrôles d’élevage, le traitement des contestations et la gestion du titre alimentaire. Avec trois millions de bénéficiaires effectifs, l’automatisation du contrôle des droits et des transactions devient indispensable.
-
-Il faut définir l’unité de droit. Trois millions de personnes, trois millions de foyers et trois millions de ménages correspondent à des dépenses et à des effets distributifs différents.
-
-Le plafond de 180 € effectivement consommés implique aussi une population éligible plus large si le recours est incomplet. À 75 % de recours, obtenir trois millions d’utilisateurs exige quatre millions d’éligibles.
-
-**[Estimation ordre de grandeur]** Si les frais de paiement et de conventionnement représentent 2 % des remises consommées, leur coût central atteint 0,0108 Md€. Il doit être démontré que cette charge entre dans les 0,075 Md€ de fonctionnement.
-
-Les principaux opposants seront les éleveurs disposant de peu de possibilités d’adaptation, les distributeurs phytosanitaires et les ménages immédiatement au-dessus du seuil de ressources.
-
-### 3.6. Angles morts intersectoriels
-
-- **Entrants.** `01-energie-climat` doit fournir les facteurs d’émission et prévenir le double crédit des réductions. `08-sante-autonomie` doit définir les catégories nutritionnelles et toxicologiques. `12-fiscalite-finances-publiques` doit vérifier les interactions avec les prélèvements existants.
-- **Sortants.** `02-industrie-souverainete` devra répondre à la demande de biocontrôle et d’équipements. `15-culture-tourisme-amenagement` supportera les conséquences paysagères d’une contraction de l’élevage. `18-europe-politique-etrangere` devra surveiller les fuites commerciales.
-
-**Choix politique réel.** Accepter une diminution éventuelle de certaines productions animales et renoncer à la promesse d’autofinancement de la compensation alimentaire.
-
----
-
-## 4. Variante B — Reconstruire les filières de transformation et de protéines
-
-### 4.1. Effets pervers et captation industrielle
-
-Le diagnostic du débouché manquant est crédible. La réponse proposée risque toutefois de récompenser les acteurs déjà capables de présenter les meilleurs dossiers.
-
-Une coopérative dominante peut obtenir une subvention pour moderniser un outil qu’elle aurait financé elle-même. L’entreprise renforce alors son pouvoir de marché et impose ses propres standards de qualité, ses frais logistiques et ses délais de paiement.
-
-Une plateforme supplémentaire peut également déplacer les volumes d’un établissement voisin. Le nombre d’ateliers inaugurés mesure alors principalement une redistribution géographique des capacités existantes.
-
-L’autonomie protéique doit être évaluée en protéines digestibles utilisables par espèce, après prise en compte du coût des autres composants nécessaires à la ration. Subventionner un tonnage de graines sans vérifier sa substituabilité nutritionnelle peut augmenter simultanément la production nationale et les importations d’autres intrants.
-
-### 4.2. Audit des investissements et de l’assiette fiscale
-
-Les trente projets privés centraux représentent 600 M€ de travaux éligibles annuels et 180 M€ de subventions. Les investisseurs doivent donc apporter 420 M€ sur cette seule catégorie.
-
-Le volet fiscal suppose parallèlement 375 M€ d’équipements distincts mis en service.
-
-`30 × 20 M€ + 750 × 0,5 M€ = 975 M€`
-
-La variante repose donc sur près d’un milliard d’euros d’investissements privés éligibles supplémentaires chaque année au centre. Les notes ne démontrent ni l’existence de cette demande solvable ni la disponibilité des équipements.
-
-La réduction fiscale non remboursable de 75 M€ suppose aussi que tous les bénéficiaires disposent d’un impôt suffisant après imputation des avantages concurrents. Les jeunes sociétés déficitaires et certaines structures coopératives pourraient n’utiliser qu’une fraction du dispositif.
-
-**Pivot de remplacement — [Estimation ordre de grandeur].** Conserver la réduction fiscale sous contingent explicite de 200 / 300 / 400 équipements effectivement imputables par an.
-
-`200 / 300 / 400 × 500 000 € × 20 % = 0,020 / 0,030 / 0,040 Md€`
-
-Le plafond doit être géré avant engagement de l’investissement. Une réduction fiscale de guichet sans mécanisme de contingentement ne garantit aucun plafond budgétaire.
-
-| Md€ constants 2026 par an en 2032 | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement | 0,040 | 0,060 | 0,080 |
-| Investissement public | 0,080 | 0,120 | 0,160 |
-| Subventions industrielles en capital | 0,120 | 0,180 | 0,240 |
-| Aides aux repreneurs | 0,050 | 0,075 | 0,100 |
-| **Dépenses** | **0,290** | **0,435** | **0,580** |
-| Variation des recettes fiscales | −0,020 | −0,030 | −0,040 |
-| **Solde SEC 2010 corrigé** | **−0,310** | **−0,465** | **−0,620** |
-
-La qualification de l’aide aux repreneurs en transfert en capital suppose un lien suffisant avec la formation ou l’acquisition d’actifs. Une prime générale compensant des charges courantes doit être ventilée différemment.
-
-### 4.3. Biais de transposition
-
-La performance néerlandaise associe production, logistique portuaire, transformation et réexportations. Une politique française de construction d’ateliers ne reproduit pas mécaniquement cet ensemble.
-
-L’exemple britannique révèle également la fragilité des gains contractuels. En 2026, les fournisseurs déclarant un problème relevant du code commercial sont passés de 30 % à 32 %. La conformité moyenne perçue demeure élevée, alors que les difficultés commerciales persistent.
-
-Source — [Groceries Code Adjudicator, enquête annuelle, avril 2026](https://www.gov.uk/government/news/high-code-compliance-maintained-as-some-supplier-issues-increase).
-
-Le contrôle doit remonter jusqu’à la marge du producteur. Une amélioration des relations entre distributeur et industriel n’établit aucun transfert automatique de revenu à l’exploitation.
-
-### 4.4. Obstacles juridiques et européens
-
-Le règlement 2022/2472 fixe pour les investissements relevant de son article 17 un seuil de notification individuelle de 7,5 M€ par entreprise et projet. Une subvention de 6 M€ se situe sous ce seuil. Cela ne démontre pas à elle seule son éligibilité.
-
-Il faut notamment vérifier le statut de PME, la nature agricole des produits concernés, les coûts admissibles et le cumul avec d’autres financements. Certaines grandes entreprises ou transformations conduisant à des produits hors champ nécessiteront une autre base juridique.
-
-**Point bloquant supplémentaire.** Les articles 1 et 12 prévoient un régime d’évaluation pour certaines aides dépassant 150 M€ sur une année ou 750 M€ sur leur durée cumulée. La seule enveloppe centrale de subventions industrielles atteint 180 M€ annuels.
-
-L’exemption peut alors cesser après six mois si les conditions de prolongation liées au plan d’évaluation ne sont pas satisfaites. Le projet de plan doit être préparé dès la conception du régime.
-
-Source — [Commission européenne, règlement 2022/2472, articles 1, 4, 6, 8, 12, 17 et 18](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A02022R2472-20231213).
-
-Le crédit fiscal et la subvention doivent être cumulés au niveau du projet économique, même lorsque les factures sont distinctes mais financent des coûts qui se recouvrent. Une déclaration par filiale est insuffisante.
-
-Les clauses contractuelles doivent préserver l’autonomie commerciale des opérateurs. L’État peut exiger une formule de révision et contrôler les remises. La coordination horizontale de prix entre acheteurs concurrents exposerait le dispositif au droit des ententes.
-
-### 4.5. Capacité d’exécution et acceptabilité
-
-Le centre prévoit six plateformes publiques livrées en 2032. Leur coût de fonctionnement se cumule avec celui des générations antérieures. Le tableau initial finance trente équipes sans établir combien de plateformes sont encore actives ni leurs besoins de maintenance.
-
-**[Estimation ordre de grandeur]** Avec une montée en charge conduisant à dix-huit plateformes cumulées fin 2032, un entretien annuel hypothétique de 3 % du capital installé représenterait :
-
-`18 × 20 M€ × 3 % = 0,0108 Md€/an`
-
-Cette charge doit être absorbée par les crédits de fonctionnement ou inscrite en supplément.
-
-Les pénuries possibles portent sur les ingénieurs de procédés, les responsables qualité, les techniciens frigoristes, les spécialistes de la maintenance et les conducteurs de lignes.
-
-L’aide de 25 000 € aux repreneurs résout une faible partie du financement d’une exploitation fortement capitalisée. Elle risque d’être incorporée au prix de cession ou de financer une transmission déjà organisée.
-
-### 4.6. Angles morts intersectoriels
-
-- **Entrants.** `02-industrie-souverainete` conditionne les équipements et la transformation. `01-energie-climat` détermine la viabilité du séchage et des besoins thermiques. `06-travail-retraites` doit assurer la disponibilité des salariés et des repreneurs.
-- **Sortants.** `04-transports-mobilites` subira les flux de collecte supplémentaires. `15-culture-tourisme-amenagement` devra traiter la concentration territoriale des emplois. `18-europe-politique-etrangere` arbitre les régimes d’aide et la concurrence européenne.
-
-**Choix politique réel.** Accepter la concentration des moyens sur des bassins capables d’atteindre une taille industrielle viable, avec des perdants territoriaux clairement identifiés.
-
----
-
-## 5. Variante C — Acheter des résultats écologiques par bassin
-
-### 5.1. Effets pervers et manipulation des références
-
-Une enchère de services environnementaux permet aux exploitants de révéler une partie de leurs coûts. Elle encourage aussi les stratégies de référence.
-
-Une exploitation peut surdéclarer ses besoins historiques d’irrigation, reporter une conversion déjà décidée ou présenter comme menacée une prairie qu’elle n’envisageait pas de retourner. Les exploitants les plus sobres disposent de moins de réductions supplémentaires à vendre.
-
-La mesure des résultats doit distinguer prélèvement, évapotranspiration, restitution aux nappes et consommation nette. La seule diminution des volumes distribués peut refléter une amélioration technique sans gain écologique équivalent.
-
-La mise en concurrence risque enfin de produire des rentes dans les bassins où peu d’exploitants détiennent les parcelles déterminantes pour la qualité de l’eau.
-
-### 5.2. Audit de la recette hydrique
-
-Le supplément initial de 0,20 €/m³ représente 8 000 € annuels pour un point prélevant 40 000 m³ taxables.
-
-L’article L. 213-10-9 du code de l’environnement, dans sa version modifiée en février 2026, prévoit pour l’irrigation non gravitaire des plafonds de référence de 5,04 et 10,08 centimes par m³ selon la catégorie de ressource, avec règles d’indexation et dispositions spécifiques.
-
-Certaines retenues et certains prélèvements gérés collectivement relèvent de la catégorie tarifaire la moins élevée. Les possibilités de majoration territoriale existantes sont elles-mêmes encadrées.
-
-Source — [Légifrance, code de l’environnement, article L. 213-10-9, version 2026](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006195231).
-
-Le supplément proposé atteint environ deux à quatre fois les plafonds ordinaires de référence, avant même addition de la redevance existante. Il suppose donc une intervention législative substantielle.
-
-Les 600 millions de m³ taxables correspondent à environ 21 % des prélèvements agricoles métropolitains observés en 2023. La restriction aux zones tendues, aux périodes estivales et aux volumes correctement mesurés rend cette assiette particulièrement incertaine.
-
-**Pivot de remplacement — [Estimation ordre de grandeur].** Conserver un supplément légal saisonnier de 0,02 €/m³ au centre, avec différenciation hydrologique et vérification des marges tarifaires existantes.
-
-| Paramètre | Min | Central | Max |
-|---|---:|---:|---:|
-| Volumes estivaux effectivement taxables, millions de m³ | 300 | 600 | 800 |
-| Supplément moyen, €/m³ | 0,01 | 0,02 | 0,03 |
-| **Recettes additionnelles, Md€** | **0,003** | **0,012** | **0,024** |
-
-Même ce pivot suppose de déterminer la compétence tarifaire et, si nécessaire, de modifier la loi. Il ne faut pas présumer que toutes les agences disposent aujourd’hui de la marge requise.
-
-| Md€ constants 2026 par an en 2032 | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement | 0,040 | 0,060 | 0,080 |
-| Investissement public | 0,050 | 0,075 | 0,100 |
-| Transferts environnementaux | 0,300 | 0,450 | 0,600 |
-| **Dépenses** | **0,390** | **0,585** | **0,780** |
-| Recettes hydriques additionnelles | 0,003 | 0,012 | 0,024 |
-| **Solde SEC 2010 corrigé** | **−0,387** | **−0,573** | **−0,756** |
-
-L’écart central avec la première version atteint 0,108 Md€ par an.
-
-### 5.3. Biais de transposition et échecs documentés
-
-L’OCDE documente en Espagne des situations dans lesquelles les gains techniques ont favorisé l’extension des surfaces irriguées et réduit les restitutions aux milieux. Le bassin du Guadalquivir a introduit un moratoire sur l’extension des surfaces irriguées dans sa planification 2022–2027.
-
-Source — [OCDE, Environmental sustainability, Policies for the Future of Farming and Food in Spain, 2023](https://www.oecd.org/en/publications/policies-for-the-future-of-farming-and-food-in-spain_a93d26be-en/full-report/component-7.html).
-
-Le précédent néerlandais de l’azote apporte une seconde alerte. En 2019, le programme PAS a été invalidé parce que les réductions futures invoquées ne garantissaient pas suffisamment la protection des habitats concernés.
-
-Source — [RIVM, Nitrogen and PFAS suddenly big societal issues in the Netherlands, 2020](https://www.rivm.nl/en/newsletter/content/2020/issue1/nitrogen-pfas-in-NL).
-
-Dans les deux cas, la conséquence française est précise. Les contrats volontaires peuvent améliorer une situation hydrologique. Ils ne doivent pas servir de justification anticipée à des autorisations supplémentaires lorsque l’amélioration reste hypothétique.
-
-### 5.4. Obstacles juridiques
-
-L’arrêt *Weser* impose, sous réserve des dérogations applicables, de refuser un projet susceptible de détériorer l’état d’une masse d’eau de surface ou de compromettre les objectifs de qualité.
-
-Source — [CJUE, 1er juillet 2015, C-461/13, Weser](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A62013CJ0461).
-
-La rémunération environnementale doit également respecter les lignes directrices européennes relatives aux aides agricoles. Les points 200 à 215 autorisent notamment les systèmes fondés sur des résultats, tout en encadrant les engagements volontaires, les surcoûts, les pertes de revenu et les coûts induits.
-
-La durée ordinaire des engagements agroenvironnementaux y est fixée entre cinq et sept ans, avec possibilités d’adaptation prévues par le cadre applicable.
-
-Source — [Commission européenne, lignes directrices agricoles 2022/C 485/01, points 198 à 215](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=oj%3AJOC_2022_485_R#page=39).
-
-Le paiement forfaitaire moyen de 15 000 € ne peut donc constituer un droit automatique. Une offre compétitive doit encore être confrontée à une méthode de calcul admissible.
-
-Le bilan après trois étés peut déclencher une évaluation intermédiaire et suspendre les nouveaux appels. Une résiliation générale des contrats de cinq ans après trois ans créerait un contentieux et déplacerait le risque sur les exploitations.
-
-### 5.5. Capacité d’exécution et engagements futurs
-
-Au centre, soixante unités doivent gérer trente mille contrats actifs, soit cinq cents contrats par unité, en plus de la mesure hydrologique, de l’instruction des offres et des recours.
-
-Le calendrier doit prévoir la qualification des compteurs, le contrôle des prélèvements collectifs, les méthodes de correction météorologique et les modalités de contestation scientifique.
-
-**[Estimation ordre de grandeur]** Avec six mille contrats supplémentaires chaque année de 2028 à 2032, d’une durée de cinq ans et rémunérés 15 000 € par an :
-
-- Chaque cohorte engage 0,450 Md€ sur cinq ans.
-- Les paiements annuels passent de 0,090 à 0,450 Md€.
-- Le cumul des paiements de 2028 à 2032 atteint 1,350 Md€.
-- Les obligations contractuelles restant à payer après 2032 atteignent 0,900 Md€, en l’absence de rupture ou d’indexation.
-
-Cette dernière somme correspond aux engagements futurs des cohortes déjà signées. Elle ne constitue pas une dépense SEC supplémentaire de 2032.
-
-### 5.6. Angles morts intersectoriels
-
-- **Entrants.** `01-energie-climat` doit établir les scénarios hydrologiques. `16-institutions-decentralisation` doit séparer pouvoir tarifaire, attribution des aides et contrôle. `18-europe-politique-etrangere` doit assurer la compatibilité des contrats avec la PAC.
-- **Sortants.** `08-sante-autonomie` bénéficiera éventuellement d’une moindre exposition des captages. `02-industrie-souverainete` pourrait subir la baisse d’activité des transformateurs dépendants de cultures irriguées. `15-culture-tourisme-amenagement` devra accompagner les reconversions locales.
-
-**Choix politique réel.** Accepter une redistribution durable entre bassins et la contraction de productions devenues incompatibles avec les ressources disponibles.
-
----
-
-## 6. Variante D — Garantir un repas accessible
-
-### 6.1. Effets pervers et incidence distributive
-
-Un service alimentaire territorial peut répondre à une incapacité matérielle de cuisiner, à l’isolement ou à la pauvreté. Son efficacité dépend de la présence effective des publics visés.
-
-Une cuisine ouverte principalement à midi peut attirer des actifs déjà capables de se nourrir convenablement et laisser de côté les travailleurs décalés, les parents isolés ou les personnes dépendantes.
-
-Le tarif moyen de 2 € risque également de déplacer une partie de la clientèle des commerces et restaurants indépendants. Une collectivité fortement subventionnée peut fragiliser les derniers points de restauration privés d’une commune.
-
-Le service doit mesurer les repas additionnels effectivement consommés, les repas antérieurement achetés ailleurs, les déplacements imposés aux usagers et les pertes alimentaires.
-
-### 6.2. Audit de l’assiette fiscale
-
-La formule correcte de la contribution proposée est :
-
-`0,002 × Σ max(RFR du foyer − 100 000 € × nombre de parts, 0)`
-
-La DGFiP publie pour 2024 un RFR moyen par part de 213 672 € dans le dernier centième des foyers et un montant cumulé de RFR par part de 88,90 Md€ dans cette catégorie.
-
-Ces données impliquent approximativement 416 000 foyers dans le dernier centième.
-
-`88,90 Md€ ÷ 213 672 € ≈ 416 000 foyers`
-
-Pour ce seul groupe, l’excédent théorique agrégé des RFR par part au-dessus de 100 000 € est au minimum voisin de 47,3 Md€, avant multiplication par les nombres individuels de parts.
-
-`88,90 − 0,416 million × 100 000 € ≈ 47,3 Md€`
-
-Cette opération fournit un contrôle d’échelle, sous les conventions statistiques retenues. Elle ne reconstitue pas l’assiette légale complète.
-
-Source — [DGFiP, L’impôt sur le revenu 2024, Statistiques n° 41, novembre 2025](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2025/num41_11/dgfip_stat_41.pdf#page=4).
-
-La recette centrale de 150 M€ est donc plausible en ordre de grandeur. Les 750 000 redevables et l’excédent moyen de 100 000 € ne sont pas établis.
-
-La simulation doit intégrer les revenus exceptionnels, les foyers à plusieurs parts, les interactions avec les autres contributions sur les hauts revenus et les arbitrages de distribution des bénéfices.
-
-**Pivot alternatif — [Estimation ordre de grandeur].** Si la microsimulation du RFR reste indisponible, étudier une majoration proportionnelle à la cotisation de contribution exceptionnelle sur les hauts revenus, sous réserve de son articulation avec le droit fiscal en vigueur.
-
-`1,98 Md€ observés en 2024 × 5 % / 7,5 % / 10 % ≈ 0,099 / 0,149 / 0,198 Md€`
-
-Cette solution modifie la population contributrice. Elle concentre davantage l’effort sur les revenus les plus élevés et reste sensible aux revenus du capital.
-
-### 6.3. Coût complet et sous-fréquentation
-
-Les 7 € initiaux comprennent seulement 1,50 € pour les locaux, la gestion et la distribution. Ce montant doit couvrir des dépenses hétérogènes, notamment l’énergie, le nettoyage, les assurances, les contrôles sanitaires, le transport, le remplacement des matériels et les pertes.
-
-**Pivot corrigé — [Estimation ordre de grandeur].** Retenir 8 € par repas consommé au centre, décomposés en 2,50 € de denrées, 3,50 € de personnel chargé et 2 € de fonctionnement hors personnel. Les investissements restent comptabilisés séparément.
-
-| Md€ constants 2026 par an en 2032 | Min | Central | Max |
-|---|---:|---:|---:|
-| Repas consommés, millions | 50 | 100 | 150 |
-| Coût courant unitaire, € | 7,50 | 8 | 9 |
-| Fonctionnement | 0,375 | 0,800 | 1,350 |
-| Investissement public | 0,050 | 0,100 | 0,150 |
-| **Dépenses** | **0,425** | **0,900** | **1,500** |
-| Ventes de repas à 2 € | 0,100 | 0,200 | 0,300 |
-| Contribution fiscale, rendement conditionnel arrondi | 0,100 | 0,150 | 0,200 |
-| **Solde SEC 2010 corrigé** | **−0,225** | **−0,550** | **−1,000** |
-
-Le fonctionnement central mobilise 350 M€ de personnel. Avec un coût employeur hypothétique de 45 000 € par ETP, cela représente environ 7 800 ETP.
-
-La contrainte est autant physique que financière. Cent millions de repas servis en deux cents jours représentent cinq cent mille repas quotidiens. Avec six cents sites cumulés, la moyenne dépasse huit cents repas par site et par jour.
-
-Une baisse de fréquentation ne réduit pas proportionnellement la masse salariale ni les coûts immobiliers. Si 0,450 Md€ de charges restent fixes et 0,350 Md€ varient avec les volumes, une fréquentation limitée à 70 millions de repas entraîne un coût courant de 0,695 Md€, soit 9,93 € par repas.
-
-### 6.4. Biais de transposition
-
-Les évaluations américaines des aides à l’achat ne permettent pas de conclure à l’efficacité d’un service public de restauration.
-
-La remise modifie les prix relatifs de produits choisis par le bénéficiaire. La cuisine collective impose un menu, des horaires et une distance d’accès. Les deux instruments répondent à des contraintes différentes.
-
-L’expérimentation devrait comparer plusieurs territoires admissibles recevant successivement une remise alimentaire, un service de repas ou les dispositifs existants. L’indicateur principal doit être l’amélioration de la sécurité alimentaire à coût public comparable.
-
-### 6.5. Droit constitutionnel, commande publique et exécution
-
-L’article 147 de la loi du 29 juillet 1998 autorise une modulation des tarifs des services publics administratifs facultatifs selon les ressources et la composition du foyer.
-
-Source — [Légifrance, loi n° 98-657 du 29 juillet 1998, article 147](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006658042).
-
-Une résidence obligatoire doit être justifiée par le lien avec le service et ses contraintes de capacité. Une exclusion rigide des personnes sans domicile stable ou travaillant dans la commune compromettrait l’objectif social.
-
-L’article 72-2 de la Constitution exige de traiter explicitement les ressources accompagnant une création ou une extension de compétences locales. Le volontariat des collectivités constitue une première voie. Une obligation nationale généralisée nécessiterait une architecture financière différente.
-
-Les marchés alimentaires doivent respecter la directive 2014/24/UE. L’allotissement, les critères de performance et les caractéristiques liées à l’objet du marché sont mobilisables. Un rayon géographique maximal utilisé comme préférence locale déguisée serait juridiquement exposé.
-
-Source — [Directive 2014/24/UE, articles 42, 46 et 67](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32014L0024).
-
-Le code rural impose déjà des obligations d’approvisionnement à la restauration collective. La version d’août 2026 de l’article L. 230-5-1 maintient notamment des seuils de 50 % de produits répondant aux conditions légales et de 20 % pour la catégorie biologique, avec une exigence complémentaire de 30 % portant sur certaines catégories regroupées.
-
-Source — [Légifrance, article L. 230-5-1 du code rural, version en vigueur depuis le 20 août 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043978730/).
-
-Le coût des denrées doit intégrer ces obligations et les capacités concrètes des fournisseurs.
-
-### 6.6. Angles morts intersectoriels
-
-- **Entrants.** `08-sante-autonomie` définit les objectifs nutritionnels et sanitaires. `04-transports-mobilites` conditionne les tournées. `16-institutions-decentralisation` détermine les compétences locales. `12-fiscalite-finances-publiques` doit intégrer la contribution dans l’ensemble des prélèvements.
-- **Sortants.** `06-travail-retraites` devra répondre aux besoins de personnel. `02-industrie-souverainete` recevra une demande de préparation et de conservation. `15-culture-tourisme-amenagement` devra évaluer l’éviction commerciale.
-
-**Choix politique réel.** Préférer un service collectif préparé, plus coûteux et institutionnellement exigeant, lorsque la contrainte principale tient au temps, à l’équipement domestique ou à l’accès physique.
-
----
-
-## 7. Phasage, cumul et consolidation à cinq ans
-
-### 7.1. Convention temporelle
-
-L’année 2027 constitue l’année de conception législative et administrative. Les cinq exercices de déploiement sont 2028 à 2032. Il faut éviter de présenter six exercices budgétaires comme une montée en charge de cinq ans.
-
-**[Estimation ordre de grandeur]** Pour comparer les variantes, retenir à titre illustratif une montée en charge des dépenses de 20 %, 40 %, 60 %, 80 % et 100 % du niveau central corrigé. Les coûts préparatoires de 2027 sont présentés séparément.
-
-Pour A et C, les recettes prudentes suivent le déploiement. Pour B, la moindre recette fiscale suit les mises en service. Pour D, les ventes suivent la fréquentation et la contribution fiscale atteint son rendement central à compter de 2029.
-
-| Coût net annuel central, Md€ constants 2026 | 2028 | 2029 | 2030 | 2031 | 2032 | Cumul 2028–2032 |
-|---|---:|---:|---:|---:|---:|---:|
-| A, sans recette méthane | 0,152 | 0,304 | 0,456 | 0,608 | 0,760 | **2,280** |
-| B, avantage fiscal contingenté | 0,093 | 0,186 | 0,279 | 0,372 | 0,465 | **1,395** |
-| C, supplément hydrique réduit | 0,115 | 0,229 | 0,344 | 0,458 | 0,573 | **1,719** |
-| D, coût courant révisé | 0,140 | 0,130 | 0,270 | 0,410 | 0,550 | **1,500** |
-
-Les cumuls sont calculés avant arrondis. Aucun cumul ne représente une prévision officielle.
-
-Prévoir séparément en 2027 une enveloppe préparatoire indicative de 0,005 / 0,010 / 0,020 Md€ par variante retenue, correspondant par exemple à 50 / 100 / 200 ETP-années à 100 000 € tout compris pour la conception, l’expertise et les systèmes initiaux.
-
-### 7.2. Après 2032
-
-Les investissements annuels ne peuvent être reconduits jusqu’en 2037 sans déterminer le stock cible.
-
-- A doit distinguer l’installation initiale des capteurs et leur renouvellement.
-- B doit fixer une capacité industrielle nationale cible et fermer les appels lorsque le déficit de transformation est résorbé.
-- C doit couvrir les paiements contractuels restant dus après 2032.
-- D doit financer durablement le personnel, les denrées et la maintenance des cuisines existantes.
-
-Un maintien du même flux annuel d’investissements pendant dix ans produirait un stock d’actifs croissant et des coûts récurrents supplémentaires. Le niveau 2032 constitue donc un point de contrôle à cinq ans. Le véritable régime permanent exige un second calcul.
-
-### 7.3. Comparaison des soldes corrigés
-
-| Variante | Coût net initial central | Coût net corrigé min / central / max | Écart central |
-|---|---:|---:|---:|
-| A | 0,340 | 0,525 / 0,760 / 0,980 | +0,420 |
-| B | 0,510 | 0,310 / 0,465 / 0,620 | −0,045 |
-| C | 0,465 | 0,387 / 0,573 / 0,756 | +0,108 |
-| D | 0,450 | 0,225 / 0,550 / 1,000 | +0,100 |
-
-Montants en Md€ constants 2026 par an en 2032, **[Estimation ordre de grandeur]**. Les scénarios représentent des combinaisons de déploiement. Ils ne constituent pas des intervalles statistiques de confiance.
-
-L’absence de recettes nouvelles dans B ne constitue pas une anomalie comptable. Elle oblige à identifier un financement extérieur au thème. Les quatre variantes présentent un besoin structurel de financement, même après correction.
-
----
-
-## 8. Différenciation politique et sujets insuffisamment traités
-
-### 8.1. Proximité entre variantes
-
-A et C risquent de converger vers une même politique de prélèvements environnementaux recyclés sous forme de contrats. Leur distinction doit rester nette.
-
-- **A** conserve un signal-prix national, une liberté technique individuelle et un soutien alimentaire indépendant.
-- **C** fixe une limite physique territoriale puis rémunère les services additionnels réellement nécessaires.
-
-B et D partagent une logique de création de débouchés et de capacités de transformation.
-
-- **B** assume une politique industrielle concurrentielle fondée sur les coûts, les volumes et l’autonomie protéique.
-- **D** assume un service public alimentaire dont la fréquentation des populations vulnérables constitue le critère premier.
-
-La matrice initiale reste défendable sous réserve de conserver ces différences dans les cinq mécanismes de chaque variante.
-
-### 8.2. Angles morts communs
-
-Le périmètre du brief demeure partiellement couvert.
-
-**Transmission foncière.** Seule B dispose d’une aide explicite aux repreneurs. Les autres variantes doivent expliquer comment leurs prélèvements et engagements affectent la valeur de cession, les fermages et l’accès au capital.
-
-**Partage de la valeur.** La protection contractuelle doit couvrir les frais, les volumes refusés, les exigences de qualité et les délais de paiement. La littérature institutionnelle française documente les difficultés de mise en œuvre d’Égalim, sans permettre de créditer une hausse générale des revenus.
-
-Source — [Sénat, Suivi des lois Égalim, rapport n° 156, 2024](https://www.senat.fr/rap/r24-156/r24-1563.html).
-
-**Assiettes sociales.** Aucune variante ne propose de cotisation sociale nouvelle ni de modification chiffrée des cotisations agricoles existantes. Aucun rendement MSA supplémentaire ne peut donc être inscrit. Les coûts de personnel doivent comprendre les charges employeur. Une éventuelle transformation de D en assurance alimentaire contributive exigerait un nouvel audit des assiettes sociales et de leurs interactions avec `06-travail-retraites`.
-
-**Innovation agronomique.** Les quatre variantes doivent préciser leurs choix concernant la robotique, les variétés résistantes, le biocontrôle et les rotations. Une référence générale à l’innovation ne démontre aucune rentabilité ni aucune réduction effective des intrants.
-
-**PAC après 2027.** Chaque scénario doit expliciter son fonctionnement en cas de diminution des soutiens européens. Aucun redéploiement hypothétique ne doit être compté simultanément dans `13-agriculture-alimentation` et `18-europe-politique-etrangere`.
-
----
-
-## 9. Garde-fous à intégrer impérativement
-
-### Variante A
-
-1. **Déclarations opposables.** Publier les coefficients par système d’élevage, organiser deux campagnes à blanc et ouvrir une procédure de rectification avant tout prélèvement.
-2. **Financement indépendant.** Budgéter les remises alimentaires sans dépendre de la recette méthane et publier chaque année les effets sur les redevances existantes.
-3. **Contrôle des fuites.** Examiner simultanément les émissions territoriales, les volumes importés, les prairies maintenues et la marge agricole par système.
-
-### Variante B
-
-1. **Condition d’additionnalité.** Exiger une analyse des capacités existantes et des contrats de débouchés avant toute sélection.
-2. **Cumul consolidé.** Contrôler les aides par unité économique, appliquer les règles européennes d’évaluation et suspendre les engagements dépourvus de couverture juridique après 2029.
-3. **Paiement conditionnel.** Subordonner une tranche finale à l’utilisation effective des installations, à la marge nette des fournisseurs et au contrôle réel de l’exploitation par le repreneur.
-
-### Variante C
-
-1. **Plafond préalable.** Rendre opposables les limites hydrologiques avant les enchères et neutraliser tout droit automatique à réutiliser les volumes économisés.
-2. **Référence indépendante.** Calculer les résultats sur plusieurs campagnes météorologiquement comparables et contrôler les engagements déjà financés sur chaque parcelle.
-3. **Engagement pluriannuel.** Publier les paiements futurs par cohorte, réserver les crédits nécessaires et dissocier l’évaluation intermédiaire de la résiliation contractuelle.
-
-### Variante D
-
-1. **Expérimentation comparative.** Comparer le service préparé à une remise alimentaire et mesurer l’insécurité alimentaire, le recours et le coût complet.
-2. **Investissement progressif.** Commencer par les cuisines existantes, puis conditionner les travaux aux volumes consommés et à la fréquentation des publics prioritaires.
-3. **Neutralité concurrentielle et fiscale.** Vérifier les marchés, publier les subventions par repas, mesurer l’effet sur les commerces et réaliser la microsimulation fiscale avant inscription définitive des recettes.
-
----
-
-## 10. Vérifications complémentaires hiérarchisées
-
-| Priorité | Vérification encore nécessaire | Conséquence en son absence |
+| Indicateur | Série de référence | Précaution |
 |---|---|---|
-| Bloquante | Extraction des masses réellement soumises à la redevance phytosanitaire, par catégorie et tarif | Maintenir le rendement A au statut de simulation |
-| Bloquante | Distribution des émissions d’élevage par exploitation, franchise et système de production | Recette méthane nulle dans le budget ferme |
-| Bloquante | Identification du régime européen applicable aux bénéficiaires de B et aux nouveaux engagements après 2029 | Engagements suspendus pour les catégories non couvertes |
-| Bloquante | Décomposition des volumes hydriques saisonniers et des tarifs existants par agence | Recette C conditionnelle à la validation territoriale |
-| Bloquante | Microsimulation du RFR par parts et cumul des contributions sur les hauts revenus | Recette D conditionnelle ou recours au pivot fiscal alternatif |
-| Élevée | Coûts complets des cuisines françaises par taille et densité territoriale | Conserver une fourchette large de fonctionnement |
-| Élevée | Taux d’utilisation des capacités industrielles existantes et disponibilité des protéines digestibles | Refuser les investissements sans débouchés documentés |
-| Élevée | Évaluation causale française d’Égalim et suivi du prix net agricole | Ne créditer aucun gain général de revenu |
-| Élevée | Évolution des indicateurs de danger et de fréquence des traitements | Ne pas assimiler baisse du HRI1 et diminution des usages |
-| Élevée | Vérification exhaustive des correspondances avec les dix-sept autres thèmes dans la taxonomie locale | Conserver exclusivement les identifiants déjà attestés dans les notes fournies |
+| Concours publics agricoles | 16,6 Md€ en 2022, 15,1 en 2023 et 16,1 en 2024 | En 2024, environ 5,5 Md€ hors PAC et 10,6 Md€ relevant de la PAC |
+| Programmation agricole | PSN de 9,1 Md€/an, PAC élargie de 9,4 Md€/an | Périmètres déjà partiellement inclus dans les concours publics |
+| Modernisation productive | 1,858 Md€ programmés, soit 4 % des financements du PSN selon la Cour | Enveloppe pluriannuelle |
+| Production agricole 2025 | 93,8 Md€ hors subventions, dont 46,4 végétales et 38,1 animales | Compte provisoire conservé |
+| Valeur ajoutée au coût des facteurs | 44,4 Md€ en 2025 | Ne mesure directement ni le revenu disponible ni la rémunération horaire |
+| Foncier | 6 400 €/ha en 2024 pour les terres et prés libres non bâtis | Forte dispersion territoriale |
+| Pauvreté | 17,7 % des exploitants en 2020, contre 14,4 % de la population | Niveau de vie du ménage |
+| Consommation alimentaire | 192,8 Md€ en 2025, soit 12,5 % de la dépense de consommation des ménages | Hors restauration |
+| Commerce extérieur | Excédent agricole et agroalimentaire de 0,181 Md€ en 2025 | Les soldes par filière et les volumes doivent compléter cet agrégat |
 
-La consultation directe des fichiers locaux étant bloquée par l’environnement, l’audit repose sur la charte et les trois notes intégralement reproduites dans la demande. Les relations intersectorielles utilisent exclusivement les identifiants présents dans ces documents. La couverture exhaustive des dix-sept autres thèmes reste à contrôler dans `themes/taxonomy.json`.
+Sources — [Cour des comptes, PAC, septembre 2026, p. 25](https://www.ccomptes.fr/sites/default/files/2026-09/20260903-Mise-en-oeuvre-PAC-par-la-France_0.pdf#page=25), [Cour des comptes, modernisation, p. 64](https://www.ccomptes.fr/sites/default/files/2026-09/20260903-Mise-en-oeuvre-PAC-par-la-France_0.pdf#page=64), [Ministère de l’Agriculture, soutien aux filières, 2023](https://agriculture.gouv.fr/le-soutien-aux-exploitations-et-aux-filieres), [Insee, compte agricole provisoire 2025 publié en 2026](https://www.insee.fr/fr/statistiques/9019229?sommaire=9019233), [SAFER, marché foncier 2024, édition 2025](https://www.safer.fr/app/uploads/2025/05/2025-PDT2024-03-TerresPr%C3%A9s.pdf), [Insee, pauvreté agricole, 2025](https://www.insee.fr/fr/statistiques/8376591), [Insee, consommation des ménages, 2026](https://www.insee.fr/fr/statistiques/2830276), [Ministère de l’Agriculture, performances commerciales, 2026](https://agriculture.gouv.fr/telecharger/156831).
 
----
+## 3. V1 — Faire payer les dommages environnementaux
 
-## 11. Bilan épistémologique final
+### 3.1. Une taxe peut sélectionner les exploitations les plus capitalisées
 
-### Faits établis
+**Objection économique.** La fiscalité fonctionne lorsque l’exploitant dispose d’une alternative accessible. Une exploitation capable de financer immédiatement un équipement peut réduire sa contribution. Une ferme endettée, placée devant la même réglementation, peut perdre sa capacité d’investissement et devenir candidate à la reprise par un voisin.
 
-Les quatre variantes restent déficitaires au regard des dépenses et recettes qu’elles proposent. Le droit français comporte déjà une fiscalité phytosanitaire massique et des plafonds de redevance hydrique. Les aides agricoles nationales sont soumises à des conditions européennes de compatibilité et de cumul. Le régime d’exemption examiné dispose d’une échéance juridique antérieure à 2032. Les données fiscales permettent de contrôler l’échelle de la contribution de D. Les précédents étrangers montrent des risques documentés de rebond hydrique, de fragilité juridique et de contournement commercial.
+Les restitutions calculées sur une référence historique favorisent potentiellement les anciens gros utilisateurs. Une installation récente peut supporter une taxe sans bénéficier de la même compensation. Les achats anticipés déplacent les recettes entre exercices. Les achats transfrontaliers et le remplacement d’un produit fortement pondéré par plusieurs traitements faiblement pondérés compliquent l’évaluation.
 
-### Incertitudes économiques et scientifiques
+Pour l’élevage, un abattement proportionnel au cheptel courant risque de subventionner implicitement le maintien des animaux. Une référence figée peut, inversement, pénaliser les entrants et récompenser des réductions de cheptel antérieures à la réforme.
 
-Le rendement après adaptation des exploitations, l’assiette individuelle du méthane, la substitution des importations, les économies nettes d’eau, la viabilité des capacités industrielles, le recours alimentaire et la rentabilité sociale des cuisines demeurent insuffisamment établis. Les pivots proposés permettent une décision budgétaire prudente et doivent rester explicitement balisés comme estimations.
+### 3.2. Les deux assiettes centrales restent insuffisamment établies
 
-### Choix normatifs irréductibles
+**Fait juridique.** La redevance française pour pollutions diffuses possède déjà un barème par kilogramme de substance. Plusieurs tarifs applicables en 2026 atteignent respectivement 9,17, 5,19, 3,06 et 0,92 €/kg selon les catégories concernées. [Légifrance, arrêté tarifaire, article 10-6, version 2026](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053322813/2026-07-24).
 
-A privilégie la responsabilité environnementale des producteurs et la compensation ciblée des consommateurs. B privilégie la concentration du capital productif sur des filières jugées stratégiques. C privilégie la responsabilité territoriale sur les ressources naturelles et accepte de rémunérer différemment les exploitants. D privilégie la solidarité alimentaire en nature et assume une intervention publique directe dans la restauration.
+L’hypothèse de huit millions d’unités pondérées à 20 € ne permet pas de retrouver une quantité observable de substances, un redevable déterminé ou un rendement additionnel net des recettes existantes.
 
-**Conclusion contradictoire.** Le classement initial par coût budgétaire doit être abandonné. L’arbitrage gouvernemental doit porter sur le résultat prioritaire recherché, les groupes qui supporteront effectivement la transition et la capacité administrative à vérifier les engagements. Toute promesse simultanée de souveraineté accrue, de baisse des prix alimentaires, de maintien intégral des revenus agricoles et de réduction rapide des externalités resterait infondée sans identification du financeur et des productions susceptibles de se contracter.
+Il faut reconstruire le produit substance par substance selon la formule suivante.
+
+`Quantité annuelle assujettie × majoration unitaire × maintien de l’assiette × taux de recouvrement`
+
+Pour le méthane, les 12 MtCO₂e taxables centrales restent une hypothèse. L’inventaire territorial ne fournit directement ni les émissions attribuables à chaque contribuable, ni les réductions reconnues, ni l’assiette subsistant après abattements.
+
+**[Estimation ordre de grandeur] — Md€ constants 2026/an**
+
+| Test | Calcul | Besoin résiduel |
+|---|---|---:|
+| Central de la note 03 | 1,070 − 0,240 − 0,160 | 0,670 |
+| Érosion générale de 25 % | 1,070 − 0,400 × 75 % | 0,770 |
+| Méthane divisé par deux et phytosanitaire réduit de moitié | 1,070 − 0,120 − 0,080 | 0,870 |
+| Assiettes reportées pendant le déploiement | 1,070 − 0 | 1,070 |
+
+La diminution du produit fiscal peut traduire une réussite environnementale. Le financement permanent des services de conseil doit donc disposer d’une ressource indépendante.
+
+### 3.3. Constitution, concurrence européenne et transposition danoise
+
+La censure de la contribution carbone de 2009 rappelle le risque constitutionnel d’exemptions si étendues qu’elles contredisent l’objectif environnemental poursuivi. Chaque abattement devra être justifié par les caractéristiques mesurables du système productif, la disponibilité des alternatives et le traitement des situations comparables.
+
+Le législateur doit déterminer les éléments essentiels de l’assiette et du recouvrement. Les coefficients techniques devront être publiés, contestables et régulièrement révisés.
+
+Sources — [Conseil constitutionnel, commentaire de la décision 2009-599 DC](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2009-599-dc-0), [Assemblée nationale, Constitution du 4 octobre 1958, article 34](https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution).
+
+Une taxation discriminatoire des produits européens concurrents exposerait la France aux articles 34 et 110 du TFUE. Les restitutions sélectives et les subventions aux équipements doivent être examinées au regard des articles 107 et 108 et du régime agricole pertinent. [Union européenne, TFUE consolidé, 2012](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012E/TXT).
+
+Le Danemark fournit une architecture de taxation phytosanitaire différenciée. Sa taxe agricole climatique annoncée pour 2030 reste prospective. En 2026, le Conseil danois du climat estime que jusqu’à 1,4 MtCO₂e supplémentaires pourraient être nécessaires pour atteindre l’objectif agricole convenu. Les exploitations françaises pâturantes disposent de possibilités différentes d’administration régulière des additifs.
+
+Sources — [Agence danoise de l’environnement, taxation phytosanitaire](https://eng.mst.dk/chemicals/pesticides/pesticide-tax), [Gouvernement danois, accord de 2024](https://regeringen.dk/aktuelt/nyheder/2024/regeringen-og-parterne-i-groen-trepart-indgaar-historisk-aftale-om-et-groent-danmark/), [Conseil danois du climat, évaluation 2026](https://klimaraadet.dk/en/analysis/climate-target-green-tripartite-agreement).
+
+### 3.4. Exécution et incidence
+
+Les 900 ETP centraux doivent couvrir conseil, instruction, contrôle, expertise animale, contentieux et gestion des restitutions. Leur ventilation manque. Une même équipe rémunérée pour accompagner les producteurs et chargée de les redresser fiscalement risque de perdre leur confiance.
+
+Les producteurs déjà économes en intrants et les équipementiers peuvent gagner. Les fermes endettées et les salariés des filières en contraction supportent les pertes initiales. Les distributeurs arbitrent entre répercussion sur les prix et substitution importée.
+
+**Arbitrage à conserver.** Maintenir le signal marginal environnemental, même lorsque son rendement déçoit. Financer séparément la transition par le prélèvement général décrit en section 7.
+
+## 4. V2 — Transmettre des fermes de producteurs autonomes
+
+### 4.1. La contractualisation peut déplacer la domination commerciale
+
+Un prix calculé à partir des coûts ne protège le revenu que si le volume, la qualité reconnue, le calendrier de collecte et les débouchés sont également sécurisés. Un industriel peut respecter une formule tarifaire puis réduire les commandes, modifier les critères de classement ou exiger de nouvelles prestations.
+
+**[Estimation ordre de grandeur]** Une hausse de 8 % du prix agricole accompagnée d’une réduction de 12 % des volumes donne `1,08 × 0,88 = 0,9504`. Le chiffre d’affaires baisse de 4,96 %, avant ajustement des charges. Une exploitation fortement capitalisée conserve ses annuités.
+
+La formule contractuelle doit distinguer charges externes, rémunération conventionnelle du travail et rémunération du capital. La référence aux coûts moyens risque d’évincer les fermes confrontées à des handicaps physiques. L’indexation sur les coûts individuels peut réduire l’incitation aux gains d’efficacité.
+
+Le suivi d’Égalim documente des possibilités de déplacement de la négociation vers les autres composantes du prix. L’évaluation doit reconstituer les transactions effectives et les quantités refusées. [Sénat, suivi des lois Égalim, 2024](https://www.senat.fr/rap/r24-156/r24-156_mono.html) · [FranceAgriMer, rapports de l’OFPM, édition 2026](https://www.franceagrimer.fr/chiffre-et-analyses-economiques/rapports-de-lobservatoire-de-la-formation-des-prix-et-des-marges-0).
+
+### 4.2. Actualisation juridique majeure de la négociation collective
+
+La version 2024 du règlement citée dans le complément 05 est insuffisante pour définir le dispositif futur.
+
+Le règlement européen 2026/1739 du 8 juillet 2026 a modifié l’organisation commune des marchés. Dans la version consolidée du 18 août 2026, l’article 149 prévoit notamment, pour les négociations collectives concernées dans le lait cru, des plafonds de **7 % de la production européenne et 36 % de la production nationale**, avec des conditions distinctes pour les volumes produits et livrés.
+
+Le lait déjà soumis à certaines obligations coopératives de livraison reste exclu du mécanisme. Les organisations doivent satisfaire aux conditions de reconnaissance et de notification. L’autorité de concurrence peut intervenir dans certaines situations en deçà des plafonds.
+
+Sources — [Union européenne, règlement 2026/1739, p. 14](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32026R1739#page=14), [Organisation commune des marchés, version consolidée du 18 août 2026, articles 148–152](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A02013R1308-20260818).
+
+Un prix minimal national coordonné entre organisations indépendantes présente un risque sérieux au regard de l’article 101 du TFUE. L’arrêt *Endives* impose de distinguer les pratiques nécessaires aux missions d’une organisation reconnue des concertations dépassant ce cadre. [CJUE, 14 novembre 2017, C-671/15](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX:62015CJ0671).
+
+**Pivot juridique.** Rendre obligatoires, dans les filières juridiquement admissibles, la présentation d’indicateurs vérifiables, les clauses de révision et la justification des refus. Confier la négociation économique aux organisations habilitées, avec contrôle du mandat et interdiction des échanges anticoncurrentiels entre structures concurrentes.
+
+### 4.3. Les références étrangères ne démontrent aucun revenu garanti
+
+En Allemagne, les négociations collectives couvraient 45 % des livraisons laitières en 2014 et 42 % en 2015. Deux associations concentraient déjà 42 % des volumes négociés collectivement en 2015. Une organisation puissante peut réduire la liberté des petits adhérents.
+
+Au Royaume-Uni, la proportion des fournisseurs signalant un problème relevant du code commercial est passée de 30 % en 2025 à 32 % en 2026. L’enquête porte sur les fournisseurs directs et reste exposée aux biais déclaratifs.
+
+Sources — [Commission européenne, rapport sur le paquet lait, 2016, tableau 2](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52016DC0724), [GCA, enquête 2025](https://www.gov.uk/government/news/gca-survey-shows-continued-improved-treatment-of-grocery-suppliers), [GCA, enquête 2026](https://www.gov.uk/government/news/high-code-compliance-maintained-as-some-supplier-issues-increase).
+
+Le test français décisif est le nombre d’acheteurs réellement accessibles après prise en compte des coûts de collecte, de la périssabilité et des obligations contractuelles. Une faculté de sortie sans autre collecteur disponible reste théorique.
+
+### 4.4. Redistribution de la PAC et captation foncière
+
+L’article 29 du règlement 2021/2115 organise actuellement la redistribution sous forme de paiement découplé par hectare admissible. En France, l’aide concerne les 52 premiers hectares, avec transparence applicable aux GAEC totaux. La fiche ministérielle indique un montant de référence de 50,26 €/ha pour 2024, susceptible de réévaluation.
+
+Sources — [Union européenne, règlement 2021/2115, version 2026, article 29](https://eur-lex.europa.eu/eli/reg/2021/2115/2026-01-01/fra), [Ministère de l’Agriculture, fiche PAC relative à l’aide redistributive](https://agriculture.gouv.fr/telecharger/135192).
+
+Une redistribution de 900 M€ constitue un arbitrage majeur. Il faut préciser s’il s’agit du montant total du dispositif redistributif ou d’un transfert supplémentaire depuis d’autres aides. Seule la seconde interprétation correspond pleinement à l’ambition affichée.
+
+**[Estimation ordre de grandeur]** Sur 12 millions d’hectares primés supposés, une redistribution additionnelle de 0,900 Md€ représente `900 millions / 12 millions = 75 €/ha`. Une ferme bénéficiant de 52 hectares recevrait 3 900 € supplémentaires avant diminution éventuelle des autres paiements.
+
+Trois effets doivent être simulés sur les bénéficiaires individuels.
+
+1. Perte nette des exploitations extensives possédant beaucoup de surfaces et peu de revenu disponible.
+2. Scissions opportunistes de sociétés créant plusieurs plafonds apparents.
+3. Capitalisation partielle du supplément d’aide dans les prix de reprise, les parts sociales ou les actifs associés.
+
+Le paiement directement fondé sur le travail relève d’une négociation européenne ou d’un dispositif national compatible avec les règles applicables. Les paramètres de la programmation postérieure à 2027 doivent rester conditionnels.
+
+### 4.5. Le foncier constitue le point de rupture budgétaire
+
+**Fait nouveau.** En 2025, les SAFER recensent 92 340 ventes de terres et prés, représentant 424 500 hectares et 5,4 Md€. Elles ont également enregistré environ 9 300 déclarations d’opérations sociétaires, dont 552 soumises à autorisation et 85 soumises à autorisation et préemption.
+
+Source — [Fédération nationale des SAFER, rapport d’activité 2025, édition 2026](https://mag.safer.fr/wp-content/uploads/2026/11/Rapport-dactivite-des-Safer-2025_Edition-2026_BD.pdf#page=38).
+
+L’assiette centrale de 3 Md€ représenterait 55,6 % de la valeur de l’ensemble du marché des terres et prés pris comme référence. Une contribution portant uniquement sur la tranche dépassant un seuil de concentration paraît particulièrement exposée à la surestimation. Les cessions de parts peuvent élargir le périmètre, sous réserve d’identifier la composante foncière et les opérations déjà comptées.
+
+**[Estimation ordre de grandeur]** Avec une fraction taxable de 25 % du marché de référence, une érosion comportementale de 20 % et un taux de 2 %, le rendement devient `5,4 × 25 % × 80 % × 2 % = 0,0216 Md€`, contre 0,060 Md€ au central.
+
+La contribution encourage le report vers les baux, les participations minoritaires et les restructurations intragroupes. Une partie de son incidence peut peser sur le prix reçu par le cédant.
+
+Le contrôle administratif des mouvements de titres existe déjà. Toute extension doit être articulée avec les procédures actuelles. La censure constitutionnelle de 2017 concernant la préemption de parts sociales et la jurisprudence européenne imposent une attention particulière au lien entre intervention, contrôle effectif, objectif poursuivi et voies de recours.
+
+Sources — [Ministère de l’Agriculture, instruction 2023-152](https://info.agriculture.gouv.fr/gedei/site/bo-agri/instruction-2023-152/telechargement#page=6), [Conseil constitutionnel, décision 2017-748 DC, commentaire](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2017-748-dc), [CEDH, Hentrich c. France, 1994](https://hudoc.echr.coe.int/eng?i=001-62458), [TFUE, article 63](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012E/TXT).
+
+### 4.6. Portage, remplacement et installations additionnelles
+
+Acheter 20 000 hectares par an représente environ 4,7 % des surfaces échangées en 2025. Concentrer les acquisitions sur quelques bassins pourrait renchérir les terres précisément là où l’accès est le plus difficile.
+
+**[Estimation ordre de grandeur]** Avec 50 hectares portés par reprise, le dispositif central accompagne `20 000 / 50 = 400` reprises annuelles. Les 25 000 bénéficiaires de transferts constituent un stock distinct. Il serait trompeur de leur attribuer collectivement un accès foncier garanti.
+
+L’expérience écossaise révèle également une faiblesse des baux tremplins. Parmi huit locataires interrogés en 2022, un seul avait obtenu un nouveau bail au bilan publié en 2023. Les candidatures concurrentes offrant davantage de loyer et l’enracinement familial limitaient la mobilité. [Gouvernement écossais et SRUC, évaluation 2023](https://www.gov.scot/publications/review-scotlands-starter-farm-initiative-tenant-insights-scotlands-starter-farm-initiative/pages/2/).
+
+Le remplacement agricole nécessite une enveloppe identifiable.
+
+**[Estimation ordre de grandeur]** `25 000 bénéficiaires × 10 journées × 200 € = 0,050 Md€/an`. Cette dépense s’ajoute au central si les 800 ETP prévus assurent exclusivement instruction, contrôle, négociation et gestion du foncier. Elle doit être déduite des coûts déjà couverts lorsque des conventions de remplacement existent.
+
+### 4.7. Investissements protéiques et aides d’État
+
+Le règlement agricole d’exemption 2022/2472 fixe notamment un seuil de 7,5 M€ par entreprise et projet pour certaines aides aux investissements de transformation et commercialisation agricoles. Les 10 M€ moyens envisagés dépassent ce seuil lorsque ce régime est applicable.
+
+Le dépassement exige d’instruire une autre base de compatibilité ou une notification préalable. Le fractionnement artificiel d’un projet ne sécurise pas l’aide. La nature du produit transformé, la taille de l’entreprise et le cumul des aides doivent être établis.
+
+Source — [Commission européenne, règlement 2022/2472, article 4 et article 17](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32022R2472#page=18).
+
+| Bassin et filière | Capacité documentée | Objection et donnée manquante |
+|---|---|---|
+| Sud-Ouest, soja fourrager | Sojalim déclare 38 000 t/an triturées, dont 13 000 bio, après extension en 2023 | Volume traité, disponibilité des lignes, débouchés des tourteaux et concurrence des importations |
+| Charente, légumes secs alimentaires | 150 t/an dans l’enquête historique du GIE de Chassagne | Débit actuel du décorticage, du tri et du conditionnement par espèce |
+| Vendée, haricots et lentilles | 2 500 t de stockage supplémentaire, ventes proches de 4 000 t en 2015 | Rotation des stocks, saturation hebdomadaire et capacité disponible chez les voisins |
+
+Sources — [Avril, rapport 2024, p. 38](https://presse.avril.com/wp-content/uploads/2025/06/6e6582dfa58bdd09b4b510fafb601f54.pdf#page=38), [Réseau Action Climat et Solagro, enquête 2016, p. 31–34, associations favorables à la transition écologique](https://agriculture.gouv.fr/sites/default/files/f77_publi-legumes-secs-web-2.pdf#page=31).
+
+Aucune de ces observations ne démontre un déficit national justifiant dix-huit nouveaux projets annuels. Les taux d’auto-approvisionnement de 130 % pour le pois, 120 % pour la féverole et 50 % pour la graine de soja ne fournissent aucune capacité industrielle disponible. [FranceAgriMer, bilans 2022–2024, mars 2026](https://www.franceagrimer.fr/sites/default/files/2026-03/DIA-MUL-Souverainete_alimentaire-MAJ_2022-2024.pdf#page=3).
+
+**[Estimation ordre de grandeur]** Une subvention de 10 M€ pour une ligne de 20 000 t/an fonctionnant quinze ans équivaut à 41,67 €/t à 80 % d’utilisation, contre 83,33 €/t à 40 %. Ce calcul exclut les coûts privés, l’énergie, le financement et l’entretien.
+
+L’instruction doit comparer une ligne neuve, une équipe supplémentaire et l’utilisation d’un atelier voisin. La condition politique propre à V2 est l’ouverture d’un débouché effectivement négociable par les producteurs.
+
+### 4.8. Verdict financier de V2
+
+**[Estimation ordre de grandeur] — Md€ constants 2026/an**
+
+| Situation | Besoin |
+|---|---:|
+| Simulation centrale remaniée | 0,584 |
+| Contribution foncière divisée par deux | 0,614 |
+| Contribution recalée à 0,0216 Md€ et remplacement additionnel de 0,050 Md€ | 0,6724 |
+| Même situation avec substitution nationale intégrale aux 0,900 Md€ de redistribution européenne refusée | 1,5724 |
+
+La dernière ligne constitue une décision politique de rechange, soumise au droit des aides d’État. Elle maintient la priorité donnée au travail agricole et explicite le coût d’un éventuel refus européen.
+
+Les gagnants potentiels sont les entrants sans capital familial, les fermiers et les exploitants dépendants d’un acheteur. Les propriétaires cédants, les bénéficiaires des paiements surfaciques réduits et certains intermédiaires perdent des revenus ou du pouvoir. Les ménages modestes peuvent également supporter une hausse du panier alimentaire.
+
+## 5. V3 — Rendre opposables les limites physiques des bassins
+
+### 5.1. Le plafond doit résister à une année sèche
+
+Attribuer des volumes à partir des prélèvements historiques récompense les consommations passées et peut exclure durablement les nouveaux entrants. Une allocation fondée exclusivement sur le chiffre d’affaires favorise les cultures à forte valeur marchande, même lorsque leur intérêt alimentaire ou écologique est limité.
+
+Le bilan par sous-bassin doit expliciter la recharge, les débits écologiques, les usages prioritaires, les prélèvements, les restitutions différées, l’évaporation et les incertitudes de mesure.
+
+**[Estimation ordre de grandeur]** Un exploitant prélevant 100 unités et en restituant 30 consomme 70 unités nettes. Après modernisation, il prélève 85 unités et en restitue 10. Les prélèvements diminuent de 15 %, tandis que la consommation nette augmente de 7,1 %.
+
+Le financement d’équipements économes sans révision des volumes autorisés peut donc aggraver la pression collective.
+
+### 5.2. La recette de 150 M€ exige une modification législative
+
+Les tarifs plafonds ordinaires applicables en 2026 à l’irrigation non gravitaire atteignent 5,133 et 10,266 centimes/m³ selon la catégorie de ressource. Pour l’irrigation gravitaire, ils atteignent 0,713 et 1,426 centime/m³.
+
+Source — [Légifrance, arrêté tarifaire, article 10-7, version 2026](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053322815/2026-01-01).
+
+Les 15 centimes supplémentaires du central ne peuvent être obtenus par simple décision tarifaire ordinaire des agences. Il faut relever les plafonds ou instaurer un prélèvement distinct, déterminer l’affectataire et documenter l’incidence sur les redevances existantes.
+
+**[Estimation ordre de grandeur] — Md€ constants 2026/an**
+
+| Hypothèse | Recette additionnelle | Besoin |
+|---|---:|---:|
+| Central proposé | 1 milliard de m³ × 0,15 € = 0,150 | 0,740 |
+| Sécheresse divisant par deux l’assiette | 0,075 | 0,815 |
+| Majoration effective limitée à 0,03 €/m³ sur 1 milliard de m³ | 0,030 | 0,860 |
+| Aucune majoration disponible | 0 | 0,890 |
+
+À défaut de réforme fiscale immédiate, le budget général peut assurer les 150 M€ nécessaires. Le plafond physique doit conserver sa force indépendamment du rendement.
+
+### 5.3. Droit européen et échec de la compensation anticipée
+
+L’arrêt *Weser* impose, sous réserve des dérogations prévues, de refuser un projet susceptible de détériorer l’état d’une masse d’eau de surface ou de compromettre les objectifs pertinents. Une moyenne favorable à l’échelle du bassin n’autorise pas automatiquement chaque aménagement.
+
+Source — [CJUE, 1er juillet 2015, C-461/13, notamment point 51](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A62013CJ0461#page=11).
+
+L’Espagne fournit un précédent défavorable aux politiques exclusivement technologiques. Dans le Guadalquivir, la modernisation a contribué à permettre l’intensification et l’extension de cultures irriguées. La planification 2022–2027 a intégré un moratoire sur l’extension des surfaces.
+
+Aux Pays-Bas, le programme azote engagé en 2015 a permis de fonder certaines autorisations sur des réductions futures dont les garanties ont été jugées insuffisantes en 2019. Les conséquences ont dépassé le secteur agricole.
+
+Sources — [OCDE, performances environnementales de l’agriculture espagnole, 2023](https://www.oecd.org/en/publications/policies-for-the-future-of-farming-and-food-in-spain_a93d26be-en/full-report/component-7.html), [RIVM, crise néerlandaise de l’azote, 2020](https://www.rivm.nl/en/newsletter/content/2020/issue1/nitrogen-pfas-in-NL).
+
+### 5.4. Risques administratifs et distributifs
+
+Les 900 ETP et 200 opérations annuelles doivent couvrir des réseaux de mesure, des contrôles contradictoires, des expertises hydrogéologiques et des contentieux. La part des prélèvements forfaitaires établit l’existence d’un chantier préalable de mesure.
+
+Les 60 000 contrats de reconversion représentent davantage qu’un dispositif marginal. Ils exigent une définition des pertes admissibles et des services écologiques supplémentaires. Une obligation réglementaire déjà applicable ne peut devenir automatiquement une prestation indemnisable.
+
+**[Estimation ordre de grandeur]** Si une sécheresse réduit les recettes à 0,075 Md€ et que 10 000 contrats supplémentaires de 10 000 € sont nécessaires, le besoin atteint `0,890 + 0,100 − 0,075 = 0,915 Md€`.
+
+Les usagers de l’aval et les milieux bénéficient d’une ressource mieux protégée. Les irrigants historiques, certains propriétaires et les unités agroalimentaires privées de matière première supportent des pertes. Une réserve d’eau pour les entrants doit être incluse dans l’enveloppe disponible avant attribution.
+
+## 6. V4 — Garantir un service territorial de repas
+
+### 6.1. Un droit alimentaire sans places disponibles devient une liste d’attente
+
+Le scénario central exige 150 millions de repas additionnels en régie et 20 millions achetés auprès de prestataires.
+
+**[Estimation ordre de grandeur]**
+
+| Jours d’ouverture annuels | Régie supplémentaire par jour | Prestataires par jour | Total quotidien |
+|---|---:|---:|---:|
+| 180 | 833 333 | 111 111 | 944 444 |
+| 200 | 750 000 | 100 000 | 850 000 |
+| 250 | 600 000 | 80 000 | 680 000 |
+
+Les périodes de vacances, les horaires décalés et les repas du soir demandent des équipes différentes. Un service essentiellement scolaire risque d’exclure les ménages dont les besoins sont les moins couverts.
+
+Pour chaque circuit, la capacité additionnelle vérifiable est le minimum des capacités libres en production, refroidissement, stockage, livraison, remise en température, personnel disponible et accueil des convives.
+
+Le décompte doit soustraire les repas déjà fournis par des collectivités, des associations ou des prestataires. Une réinternalisation peut améliorer la qualité sans accroître le nombre de personnes servies.
+
+### 6.2. Montpellier révèle le coût des véritables infrastructures
+
+La cuisine historique de Montpellier, conçue pour environ 8 500 repas quotidiens, a atteint ponctuellement 12 800 repas. La collectivité a externalisé jusqu’à 3 000 repas par jour. Le remplacement annoncé pour 2028 doit atteindre 16 000 repas quotidiens et représente un projet de 60 M€, comprenant également des fonctions éducatives.
+
+Source — [Ville de Montpellier, présentation de la Cité de l’alimentation, décembre 2025](https://encommun.montpellier.fr/articles/2025-12-06-la-cite-de-lalimentation-fournira-16-000-repas-dans-les-cantines-de-montpellier).
+
+Il serait incorrect d’attribuer automatiquement 7 500 places supplémentaires au nouvel équipement. Une partie du gain correspond au traitement de la saturation existante et à la reprise des volumes externalisés.
+
+**[Estimation ordre de grandeur]** Le projet représente `60 M€ / 16 000 = 3 750 €` par unité de capacité quotidienne brute. Cette référence locale inclut des fonctions annexes et ne constitue pas un coût national standard.
+
+Le central V4 finance 200 opérations de 1 M€ chaque année. Sur cinq années au rythme maximal, cela représente 1 Md€. Rapporté à 750 000 repas quotidiens supplémentaires en régie, le financement atteint 1 333 € par place quotidienne.
+
+La cohérence suppose donc une forte mobilisation de capacités existantes, des travaux ciblés et une faible proportion de constructions intégrales. Ces hypothèses restent à démontrer territoire par territoire.
+
+### 6.3. Le coût courant de 5 € constitue la variable dominante
+
+Le coût doit intégrer les achats alimentaires, la préparation, les cotisations employeur, les congés, les remplacements, la distribution, le lavage, les équipements de protection, l’énergie, les pertes et les tournées insuffisamment remplies.
+
+**[Estimation ordre de grandeur] — Md€ constants 2026/an**
+
+| Coût courant en régie | Dépenses totales | Besoin après recettes centrales |
+|---|---:|---:|
+| 5 €/repas | 1,030 | 0,705 |
+| 6 €/repas | 1,180 | 0,855 |
+| 7 €/repas | 1,330 | 1,005 |
+| 8 €/repas | 1,480 | 1,155 |
+
+Une hausse de 1 € par repas représente 150 M€/an. Un coût de 8 € combiné à l’absence des 100 M€ attendus sur les hauts revenus porte le besoin à 1,255 Md€/an.
+
+La faiblesse du recours n’économise pas proportionnellement les charges. Une cuisine et ses équipes restent mobilisées même lorsque les inscriptions diminuent. Le coût unitaire doit être recalculé sur les repas effectivement consommés.
+
+### 6.4. Hauts revenus, commande publique et responsabilités territoriales
+
+La contribution de 0,5 % sur 20 Md€ suppose une assiette résiduelle précisément identifiée. La contribution exceptionnelle sur les hauts revenus s’applique déjà au-delà de 250 000 € de revenu fiscal de référence pour une personne seule et 500 000 € pour un couple, avec des taux de 3 % puis 4 %. La contribution différentielle mobilise une définition retraitée du revenu.
+
+Le Sénat relève en 2026 un rendement de cette dernière inférieur aux simulations statiques. La DGFiP observe également une baisse de 28 % du produit de la contribution exceptionnelle sur les revenus 2025, dans un contexte de recul des revenus mobiliers.
+
+Sources — [Sénat, imposition des hauts patrimoines, 2026](https://www.senat.fr/rap/r25-760/r25-76029.html), [DGFiP, statistiques de l’impôt sur les revenus 2025, publication 2026](https://www.impots.gouv.fr/dgfip-statistiques-limpot-sur-le-revenu-2025-une-progression-de-10-comparable-linflation-09).
+
+Une majoration nationale doit intégrer cette interaction, les effets de seuil, les revenus exceptionnels et le traitement des contribuables comparables.
+
+La commande publique peut privilégier des performances nutritionnelles, des exigences de fraîcheur justifiées, la qualité de livraison et des conditions environnementales liées au marché. Une préférence territoriale automatique expose les contrats à des recours. [Union européenne, directive 2014/24/UE, articles 18, 42 et 67](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A02014L0024-20240101).
+
+Enfin, une collectivité volontaire peut organiser un service conventionné. La généralisation d’une obligation nouvelle exige de préciser le responsable, les ressources et les mécanismes de péréquation au regard des articles 72 et 72-2 de la Constitution. [Assemblée nationale, Constitution du 4 octobre 1958](https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution).
+
+### 6.5. Le bénéfice nutritionnel reste à démontrer
+
+L’expérience américaine *Healthy Incentives Pilot* a établi une augmentation de 26 % de la consommation ciblée de fruits et légumes. Elle portait sur une incitation à l’achat. Sa transposition à une prestation française de restauration reste incertaine. [USDA, évaluation expérimentale finale, 2014](https://fns-prod.azureedge.us/sites/default/files/ops/HIP-Final_Findings.pdf).
+
+L’évaluation de V4 doit comparer les repas consommés, les restrictions évitées, la diversité alimentaire et le temps de déplacement avec ceux de ménages comparables bénéficiant d’une aide monétaire.
+
+Les gagnants seront les personnes précaires effectivement desservies et les fournisseurs capables d’assurer les livraisons. Les contribuables, les collectivités et les usagers payants financent le dispositif. Les petites entreprises de restauration peuvent perdre des clients. Les habitants éloignés peuvent rester contributeurs sans bénéficier d’une solution accessible.
+
+## 7. Consolidation financière et solutions de rechange
+
+### 7.1. Conservation impérative des références
+
+**[Estimation ordre de grandeur] — Md€ constants 2026/an en 2032**
+
+| Poste central | V1 | V2 remaniée | V3 | V4 |
+|---|---:|---:|---:|---:|
+| Fonctionnement | 0,090 | 0,080 | 0,090 | 0,750 |
+| Investissement public direct | 0 | 0 | 0,200 | 0,200 |
+| Aides aux investissements productifs privés | 0,180 | 0,180 | 0 | 0 |
+| Acquisitions nettes de terrains | 0 | 0,140 | 0 | 0 |
+| Transferts courants ou alimentaires | 0,800 | 0,250 | 0,600 | 0,080 |
+| Dépenses fiscales nouvelles explicites | 0 | 0 | 0 | 0 |
+| **Dépenses additionnelles** | **1,070** | **0,650** | **0,890** | **1,030** |
+| Recettes fiscales ou redevances | 0,400 | 0,060 | 0,150 | 0,100 |
+| Fermages ou tarifs | 0 | 0,006 | 0 | 0,225 |
+| **Recettes additionnelles** | **0,400** | **0,066** | **0,150** | **0,325** |
+| **Solde SEC simulé** | **−0,670** | **−0,584** | **−0,740** | **−0,705** |
+| Besoin min / central / max | 0,530 / 0,670 / 0,830 | 0,318 / 0,584 / 0,898 | 0,490 / 0,740 / 1,000 | 0,390 / 0,705 / 1,070 |
+
+L’arithmétique des simulations fournies est correcte. Les assiettes et les capacités ne disposent pas du même niveau de preuve.
+
+**Série historique distincte à conserver intégralement** — besoins résiduels centraux compris entre **0,465 et 0,760 Md€/an**. Les décompositions individuelles antérieures ne figurent pas dans les pièces reproduites. Les quatre simulations précédentes ne peuvent leur être substituées lors de la consolidation.
+
+Pour V2, la variation du besoin central vaut `0,584 − besoin historique V2`, avant corrections d’audit. Les anciens concours industriels doivent être rapprochés projet par projet. Les 900 M€ redistribués au sein de la PAC ne constituent aucune recette nationale supplémentaire.
+
+### 7.2. Phasage, cumul et engagements postérieurs à 2032
+
+**[Estimation ordre de grandeur]** Un test commun de montée en charge entre 2028 et 2032 utilise des dépenses à 20 / 40 / 60 / 80 / 100 % du central et des recettes fiscales à 0 / 25 / 50 / 75 / 100 %. Les fermages et les tarifs suivent leurs propres volumes. L’année 2027 est consacrée à la préparation juridique et technique, dont les crédits restent à chiffrer.
+
+| Variante | Dépenses cumulées 2028–2032 | Recettes cumulées | Besoin cumulé |
+|---|---:|---:|---:|
+| V1 | 3,210 | 1,000 | 2,210 |
+| V2 | 1,950 | 0,162 | 1,788 |
+| V3 | 2,670 | 0,375 | 2,295 |
+| V4 | 3,330 | 0,925 | 2,405 |
+
+Pour V2, les acquisitions successives de 4 000, 8 000, 12 000, 16 000 et 20 000 hectares produisent un parc final de 60 000 hectares hors cessions. Les fermages reposent sur les surfaces déjà détenues en début d’exercice, soit 80 000 hectares-années cumulés à 150 €.
+
+Pour V4, les investissements sont avancés selon une trajectoire de 40 / 80 / 100 / 100 / 100 % afin de rendre possible l’ouverture progressive des services.
+
+Après 2032, les dépenses de transition V1 doivent disposer d’une règle d’extinction explicite. Les aides V2 nécessitent un calendrier de sortie par cohorte. Les engagements environnementaux V3 et les personnels V4 produisent des obligations durables. Le maintien des acquisitions V2 jusqu’en 2037 ajouterait 100 000 hectares et 0,700 Md€ de décaissements bruts au prix central, hors reventes.
+
+### 7.3. SEC 2010, trésorerie et doubles comptes
+
+Le cadre applicable est le [règlement européen 549/2013 établissant le SEC 2010](https://eur-lex.europa.eu/eli/reg/2013/549/oj?locale=fr).
+
+| Opération | Traitement à sécuriser |
+|---|---|
+| Équipement détenu par une administration | Formation brute de capital fixe P.51g si les critères sont remplis |
+| Subvention à un équipement appartenant à une entreprise privée | Transfert en capital D.92, sans addition du financement privé |
+| Achat net de terres par un opérateur classé en administrations publiques | Acquisition nette de ressources naturelles NP.1 affectant le solde B.9 |
+| Prêt réellement recouvrable | Opération financière F.4, avec besoin de trésorerie et traitement distinct des éventuelles pertes |
+| Repas produits en régie | Coûts de production du service, avec recettes tarifaires distinctes |
+| Repas achetés et fournis directement aux ménages | Transferts sociaux en nature D.632 lorsque les conditions correspondantes sont réunies |
+| Garanties | Distinguer actes ponctuels, garanties standardisées, provisions pertinentes et appels |
+| Financement européen | Vérifier le bénéficiaire final, le rattachement temporel et le traitement des flux transitant par les administrations |
+| Allègement fiscal | Publier le coût différentiel net et distinguer réduction d’impôt, crédit payable et transfert |
+
+La classification des opérateurs fonciers et des cuisines doit précéder le chiffrage définitif. Un véhicule juridiquement autonome peut relever du secteur des administrations publiques.
+
+Chaque investissement doit comporter un identifiant unique rapprochant crédits nationaux, FEADER, concours régionaux et participations privées. Les transferts entre administrations sont consolidés. Une avance de trésorerie ne devient pas une seconde dépense SEC lors du remboursement européen.
+
+### 7.4. Pivot fiscal commun à l’échelle des visions
+
+La DGFiP évalue l’impôt net établi sur les revenus de 2025 à 92,6 Md€, après 91,7 Md€ pour 2024. Ce produit observé offre un repère vérifiable de dimensionnement. Une contribution additionnelle proportionnelle à l’impôt effectivement positif devrait être microsimulée sur les foyers concernés, après traitement des réductions, crédits et mécanismes différentiels.
+
+Source — [DGFiP, impôt sur les revenus de 2025, novembre 2026](https://www.impots.gouv.fr/dgfip-statistiques-limpot-sur-le-revenu-2025-une-progression-de-10-comparable-linflation-09).
+
+**[Estimation ordre de grandeur]** En conservant conventionnellement 90 % du produit de référence après interactions, comportements et non-recouvrement, la base indicative atteint `92,6 × 90 % = 83,34 Md€`. Un supplément de 1 % du montant d’impôt représente ainsi environ 0,833 Md€/an. Ce pourcentage porte sur la cotisation, sans constituer un point supplémentaire du barème de revenu.
+
+| Vision | Besoin central | Supplément indicatif de cotisation | Besoin dégradé retenu | Supplément indicatif dégradé |
+|---|---:|---:|---:|---:|
+| V1 | 0,670 | 0,81 % | 1,070 | 1,29 % |
+| V2 | 0,584 | 0,71 % | 1,572 | 1,89 % |
+| V3 | 0,740 | 0,89 % | 0,915 | 1,10 % |
+| V4 | 0,705 | 0,85 % | 1,255 | 1,51 % |
+
+Ces taux constituent des équivalences budgétaires arrondies par excès. Les quatre options sont alternatives. La contribution générale élargirait l’incidence aux ménages imposés, contrairement à un financement intégralement concentré sur les hauts revenus.
+
+Aucune modification de cotisations MSA ne doit être inscrite sans assiette de revenus professionnels vérifiée, simulation par statut et traitement de la compensation éventuelle des régimes sociaux.
+
+Un financement temporaire par emprunt reste envisageable pour les investissements. **[Estimation ordre de grandeur]** Un encours moyen additionnel de 2 Md€ à 3 / 4 / 5 % entraînerait 0,060 / 0,080 / 0,100 Md€ d’intérêts annuels. Ces taux constituent des sensibilités conventionnelles. Aucun multiplicateur, supplément de PIB potentiel ou gain sanitaire futur n’est porté en recette certaine.
+
+## 8. Grille contradictoire commune à cinq ans
+
+Les effets suivants sont des hypothèses à éprouver par comparaison entre bassins et filières, avec suivi des fermes disparues et des ménages sans accès au dispositif.
+
+| Critère vérifiable | V1 — Prix | V2 — Autonomie | V3 — Bassins | V4 — Repas |
+|---|---|---|---|---|
+| Revenu et partage de la valeur | Incidence nette de taxe par heure travaillée | Prix net de cotisations, volumes refusés et marge agricole | Perte de marge liée aux restrictions | Part de la commande revenant aux producteurs |
+| Pouvoir de décision | Liberté technique conditionnée au capital | Deuxième acheteur accessible et mandat révocable | Choix culturaux bornés par les droits | Dépendance aux marchés de restauration |
+| Renouvellement | Reprises abandonnées pour coût de conversion | Installations additionnelles maintenues cinq ans | Entrants disposant réellement d’eau | Petites fermes accédant aux commandes |
+| Concentration foncière | Rachats après contraction des marges | Surfaces sous contrôle commun et baux attribués | Capitalisation des droits hydriques | Effets indirects des volumes commandés |
+| Travail et pénibilité | Heures supplémentaires liées aux alternatives | Remplacements obtenus et repos effectif | Pénibilité des reconversions | Horaires des fournisseurs, cuisiniers et livreurs |
+| Sécurité alimentaire | Hausse du panier et importations | Répercussion des coûts et déréférencements | Ruptures saisonnières | Repas supplémentaires réellement consommés |
+| Eau et sécheresse | Réaction indirecte aux prix | Ressource disponible lors de la reprise | Consommation nette d’étiage opposable | Empreinte hydrique des approvisionnements |
+| Climat | Émissions absolues et substitutions importées | Prairies, cheptels et autonomie protéique | Déplacement de production hors bassin | Menus, cuisson, froid et gaspillage |
+| Sols et biodiversité | Danger, doses et contamination observée | Rotations rendues économiquement viables | Zones humides, sols et résilience | Pratiques réelles des fournisseurs |
+| Liberté individuelle | Choix selon solvabilité | Agrandissements davantage encadrés | Restrictions physiques contraignantes | Menus, horaires et solutions alternatives |
+| Capacité d’exécution | Mesure et recouvrement | Négociateurs, foncier, remplacement | Hydrologues, compteurs et recours | Personnel, équipements et tournées |
+
+Le suivi agronomique commun doit mesurer le carbone organique à profondeur comparable, la diversité des rotations, les oiseaux agricoles, les traitements, les résidus et l’écart de rendement des années sèches à la tendance locale. L’évolution d’un seul indice ne suffit à établir un bénéfice écologique global.
+
+## 9. Conditions de robustesse avant rédaction consolidée
+
+### V1 — Trois garde-fous
+
+1. Publier une simulation fiscale par substance et système d’élevage, avec rapprochement des recettes existantes, test d’évitement et déclaration expérimentale avant recouvrement.
+2. Garantir une restitution transitoire indépendante des consommations courantes, accessible aux entrants, avec calendrier d’extinction et analyse des pertes par décile.
+3. Financer les services permanents sur crédits généraux et suivre conjointement émissions territoriales, importations, expositions et disparition d’exploitations.
+
+### V2 — Trois garde-fous
+
+1. Sécuriser contractuellement prix, volumes, qualité et collecte, avec représentation des petites exploitations, contrôle des mandats et publication des prix nets.
+2. Établir un registre des contrôles économiques fonciers, proposer des baux durables et publier les pertes individuelles simulées de PAC avant changement du dispositif.
+3. Conditionner chaque aide industrielle à une capacité manquante documentée, à des créneaux ouverts, à un test d’additionnalité et à une base européenne de compatibilité identifiée.
+
+### V3 — Trois garde-fous
+
+1. Publier les plafonds saisonniers avec marges d’incertitude, réserve pour entrants et comptage contradictoire des volumes déterminants.
+2. Subordonner tout ouvrage à un bilan hydrologique net, à un examen juridique par masse d’eau et à une comparaison avec les changements de cultures.
+3. Garantir une enveloppe pluriannuelle de reconversion indépendante du rendement variable des redevances, avec contrôle des doubles indemnisations.
+
+### V4 — Trois garde-fous
+
+1. Contractualiser des capacités supplémentaires par tournée et créneau, assorties de tests de livraison, d’effectifs de remplacement et de comptages indépendants.
+2. Publier le coût complet par repas consommé, les refus d’inscription, les jours sans desserte et les restrictions alimentaires évitées.
+3. Organiser une péréquation nationale et une solution de substitution pour les territoires sans équipement accessible, avec marchés ouverts et critères nutritionnels vérifiables.
+
+## 10. Conclusion et vérifications encore indispensables
+
+**Différenciation des visions.** V1 et V3 resteraient trop proches si la première devenait une politique de quotas déguisée ou si la troisième se limitait à renchérir l’eau. La distinction doit rester explicite entre liberté d’ajustement au prix et impossibilité de dépasser une limite physique. V2 doit conserver la redistribution du pouvoir économique comme objectif central. V4 doit conserver la fourniture effective d’un service alimentaire.
+
+**Échecs à retenir.** Les premières générations d’Écophyto montrent qu’un potentiel agronomique peut rester inexploité pendant une décennie. Le précédent néerlandais illustre les conséquences juridiques de réductions environnementales anticipées. Les baux tremplins écossais révèlent la difficulté de transformer une entrée temporaire en installation durable. [Cour des comptes, bilan Écophyto, 2020](https://www.ccomptes.fr/fr/publications/le-bilan-des-plans-ecophyto) · [RIVM, 2020](https://www.rivm.nl/en/newsletter/content/2020/issue1/nitrogen-pfas-in-NL) · [SRUC, 2023](https://www.gov.scot/publications/review-scotlands-starter-farm-initiative-tenant-insights-scotlands-starter-farm-initiative/pages/2/).
+
+**Points documentaires non soldés :**
+
+- Récupérer les quatre triplets budgétaires historiques, la décomposition industrielle initiale de V2 et les sept identifiants intersectoriels absents des pièces fournies.
+- Contrôler directement les cellules du fichier Insee des comptes agricoles provisoires 2025 et la page du SDES relative aux 61 % de consommation nette. Les références originales sont conservées malgré une extraction incomplète.
+- Réconcilier la synthèse Secten 2026 avec ses tableaux détaillés. Le commentaire associé au passage de 77,5 à 76,6 MtCO₂e présente une variation absolue incompatible avec ces deux niveaux.
+- Extraire les ventes phytosanitaires détaillées, les redevances nettes existantes, les assiettes d’émissions animales après abattement et les volumes hydriques réellement facturables.
+- Obtenir les distributions de transactions foncières par seuil de concentration, les valeurs des cessions de contrôle et les simulations individuelles de redistribution PAC.
+- Actualiser les capacités de transformation en Charente et Vendée, établir les créneaux disponibles par bassin et mesurer les coûts complets des cuisines, véhicules et personnels.
+- Vérifier les dates d’application différées des dispositions européennes modifiées en 2026 et les régimes d’aides disponibles à compter de 2028. Aucun financement européen futur ne peut être considéré comme acquis à ce stade.
+
+**Verdict final.** Les quatre visions méritent d’être maintenues. La refonte de V2 est substantiellement justifiée. Son coût pourrait dépasser largement les références historiques si la France doit financer elle-même la redistribution recherchée. V4 présente un risque comparable lorsque les équipements et les personnels sont intégralement valorisés. Ces écarts doivent devenir des arbitrages fiscaux et distributifs explicites. Leur existence ne justifie aucune réduction préalable de l’ambition politique.

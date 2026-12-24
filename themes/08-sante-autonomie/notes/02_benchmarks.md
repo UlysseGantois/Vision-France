@@ -1,263 +1,402 @@
 # Benchmarks internationaux — 08-sante-autonomie
 
-## 1. Synthèse de la littérature scientifique et des évaluations d'impact
+## 1. Diagnostic comparé — Qui reçoit les soins nécessaires, où et dans quels délais ?
 
-### 1.1. Dépenses de santé, capacité de production et résultats sanitaires
+La France conjugue une mortalité évitable par les soins relativement basse, des difficultés croissantes d’accès au premier recours et de forts écarts de longévité selon le revenu. Le vieillissement accroît les besoins d’aide quotidienne au moment où les hôpitaux et les services à domicile doivent fidéliser leurs équipes. Pour comparer les réformes, il faut donc suivre simultanément les personnes qui attendent, les heures de soins réellement disponibles et la charge laissée aux proches.
 
-Selon le *Panorama de la santé 2025* de l'OCDE, la France consacre 11,5 % de son PIB à la santé en 2024, contre 12,3 % en Allemagne et 9,4 % au Danemark. Les capacités hospitalières divergent considérablement, avec respectivement 5,4, 7,7 et 2,3 lits pour 1 000 habitants en 2023 ou année disponible la plus proche.
+### 1.1. Résultats sanitaires et droits effectifs
 
-Ces écarts traduisent des organisations différentes de la production de soins. La performance dépend notamment de l'articulation entre médecine générale, spécialistes, établissements hospitaliers, prévention et accompagnement médico-social.
+| Indicateur | Fait établi | Interprétation et limite |
+|---|---|---|
+| Mortalité évitable en France | L’OCDE rapporte 114 décès évitables par la prévention et 48 par les traitements pour 100 000 habitants, contre respectivement 145 et 77 en moyenne dans l’OCDE. | Ces taux standardisés éclairent deux dimensions de la performance. Ils dépendent aussi de l’exposition passée aux risques et des conditions de vie. [OCDE, fiche France, 2025](https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/france_fea63dd5-en.html) |
+| Besoins médicaux non satisfaits | Dans les données réunies par l’OCDE en 2025, 4,1 % des personnes en France déclarent des besoins de soins non satisfaits, contre 3,4 % en moyenne dans l’OCDE. | Distinguer coût, distance, attente et impossibilité de trouver un professionnel. Les enquêtes dépendent aussi de la perception des besoins. [OCDE, fiche France, 2025](https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/france_fea63dd5-en.html) |
+| Continuité du premier recours | Dans le champ suivi par la Cour des comptes, la part de patients sans médecin traitant passe de 9,3 % fin 2015 à 12,2 % en septembre 2022. Parmi les 6,7 millions de patients concernés en 2022, 714 000 ont une affection de longue durée. | Le champ du régime général a évolué. Une inscription administrative doit être complétée par le délai de rendez-vous et la possibilité de revoir la même équipe. [Cour des comptes, 2024, tableau 4](https://www.ccomptes.fr/sites/default/files/2024-05/20240513-Organisation_territoriale-soins-premier-recours.pdf#page=46) |
+| Inégalités sociales de longévité | En 2020–2024, l’écart d’espérance de vie à la naissance entre les 5 % les plus aisés et les 5 % les plus modestes atteint 13 ans chez les hommes et 8 ans chez les femmes, en chiffres arrondis. | L’écart cumule les effets du travail, du logement, des expositions environnementales, des comportements et de l’accès aux soins. [Insee, 2025](https://www.insee.fr/fr/statistiques/8679561) |
+| Vie sans incapacité | En 2024, à 65 ans, les femmes peuvent espérer vivre encore 11,8 ans sans incapacité et les hommes 10,5 ans, sur respectivement 23,6 et 19,9 années de vie restantes. | L’incapacité déclarée et le besoin d’aide professionnelle recouvrent des réalités différentes. Ventiler aussi par milieu social et territoire. [DREES, 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-01/ER1363_esperance_de_vie_sans_incapacit%C3%A9_0.pdf#page=2) |
+| Continuité des traitements | L’ANSM a reçu 3 825 signalements de rupture ou de risque de rupture de médicaments d’intérêt thérapeutique majeur en 2024, contre 4 925 en 2023. | Un signalement peut être anticipé ou résolu par substitution. Mesurer les jours sans traitement approprié, les territoires touchés et les incidents cliniques. [Ministère chargé de la santé, réponse au Sénat, 2025](https://www.senat.fr/questions/jopdf/2025/2025-07-17_seq_20250029_0001_p000.pdf#page=124) |
 
-L'espérance de vie en bonne santé dépend également de facteurs extérieurs au système curatif, notamment les conditions de travail, les comportements alimentaires, les inégalités sociales et l'environnement.
+**Incertitude.** La comparaison des espérances de vie sans incapacité dépend des questionnaires et des pratiques déclaratives. La place de la France varie avec l’âge, le sexe et le comparateur. Pour juger la politique de santé, suivre les écarts sociaux d’années vécues sans limitation, la récupération après maladie et les besoins d’aide insatisfaits.
 
-**Consensus robuste.** Augmenter indistinctement les ressources ne garantit pas une amélioration proportionnelle des résultats sanitaires. Il convient d'identifier les capacités effectivement saturées et les dépenses dont la productivité marginale est faible.
+### 1.2. Capacités physiques et humaines
 
-Source : [OCDE, Health at a Glance 2025 — Country dashboards and major trends](https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/indicator-overview-country-dashboards-and-major-trends_368ac397.html).
+| Pays | Lits hospitaliers pour 1 000 habitants | Médecins en exercice pour 1 000 habitants | Personnel infirmier en exercice pour 1 000 habitants |
+|---|---:|---:|---:|
+| France | 5,4 | 3,9 | 8,8 |
+| Allemagne | 7,7 | 4,7 | 12,2 |
+| Danemark | 2,3 | 4,5 | 10,5 |
 
-### 1.2. Démographie médicale et transfert de compétences
+Données 2023 ou année disponible la plus proche. Les champs professionnels nationaux et les modes de comptage diffèrent. Le Danemark associe une capacité hospitalière plus concentrée à des densités médicales et infirmières supérieures aux densités françaises. Reproduire sa seule réduction du nombre de lits laisserait ouverte la question de la prise en charge en aval. [OCDE, *Health at a Glance 2025*, tableaux de bord](https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/indicator-overview-country-dashboards-and-major-trends_368ac397.html)
 
-La revue Cochrane de Laurant et al. (2018) conclut que des infirmiers suffisamment formés peuvent assurer certaines consultations de premier recours avec des résultats cliniques comparables, parfois supérieurs, à ceux des médecins. Les patients expriment généralement une satisfaction élevée. Les consultations infirmières peuvent cependant être plus longues et les consultations de suivi plus fréquentes.
+En France, la DREES recense **367 300 lits d’hospitalisation complète en état d’accueillir des patients** fin 2024, en baisse de 0,5 % après 1,2 % en 2023. Le décompte annuel doit être complété par les lits ouverts à chaque relève, les heures infirmières par journée, la présence médicale nocturne, les fermetures temporaires et les transferts faute de personnel. [DREES, enquête annuelle des établissements de santé, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-11/ER1353%20-%20SAE%20-%20MEL2.pdf#page=1)
 
-L'effet sur les dépenses demeure incertain. L'économie salariale théorique doit intégrer les formations supplémentaires, la supervision, les réorientations et les éventuels examens complémentaires.
+Pour l’autonomie, la DREES projette **150 000 à 200 000 emplois supplémentaires** à l’horizon 2050 selon les possibilités d’entrée en établissement et l’organisation du domicile. Dans le scénario à pratiques d’entrée inchangées et sans contrainte de places, le besoin atteint 202 000 équivalents temps plein supplémentaires entre 2021 et 2050, dont 60 000 aides à domicile et 142 000 aides-soignants en Ehpad. Cette projection éclaire les capacités de formation à engager pendant 2027–2037. Une interpolation linéaire donnerait une précision trompeuse sur les besoins à cinq ans. [DREES, modèle LIVIA, 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-02/ER1365_LIVIA_MEL.pdf#page=6)
 
-Les mécanismes les plus plausibles concernent le suivi des pathologies chroniques stabilisées, la prévention, le renouvellement de certains traitements et le traitement protocolisé d'affections courantes.
+**Mesure commune de capacité.** Calculer les heures supplémentaires de présence directe auprès des patients en retranchant des heures rémunérées les absences non remplacées, les trajets, la formation, la supervision et les tâches administratives. Publier séparément ces temps indispensables. Déduire aussi les heures perdues dans les services d’origine lorsqu’un recrutement correspond à une mobilité interne.
 
-**Implication française.** L'augmentation du nombre de médecins doit s'accompagner d'une redistribution des compétences et d'une organisation territoriale des équipes. La capacité de formation, le temps médical effectivement disponible et la répartition géographique constituent trois contraintes distinctes.
+### 1.3. Ressources financières et périmètres comptables
 
-Source : [Laurant et al., Nurses as substitutes for doctors in primary care, Cochrane, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6367893/).
+| Agrégat | Valeur observée ou estimée par la source | Besoin ou résultat à mettre en regard |
+|---|---|---|
+| Dépense courante de santé au sens international, DCSi, appelée **DCSi** par la DREES | France, 332,6 Md€ courants en 2024, soit 11,4 % du PIB dans les comptes publiés en 2025. Elle inclut notamment la consommation de soins et de biens médicaux, les soins de longue durée, la prévention institutionnelle et la gestion. | Espérance de vie sans incapacité, mortalité évitable, autonomie fonctionnelle et couverture des besoins. [DREES, comptes de la santé 2024, édition 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf) |
+| Consommation de soins et de biens médicaux, **CSBM** | Environ 255 Md€ courants en 2024, soit 8,7 % du PIB. Administrations publiques 79,4 %, complémentaires 12,8 %, ménages 7,8 %. | Renoncement, délais, reste à charge après remboursement et effort total incluant les primes. Ces parts portent sur la CSBM. [DREES, comptes 2024, synthèse, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf#page=10) |
+| Dépenses de santé comparables entre pays | En 2024, l’OCDE publie 11,5 % du PIB en France, 12,3 % en Allemagne et 9,4 % au Danemark. | Comparer à champ et millésime constants. Conserver l’écart entre les publications OCDE et DREES tant que les révisions du PIB et des dépenses ne sont pas réconciliées. [OCDE, tableaux de bord, 2025](https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/indicator-overview-country-dashboards-and-major-trends_368ac397.html) |
+| Soins de longue durée au sens des comptes de la santé | 52,2 Md€ courants en 2024. Ce champ diffère du budget de la branche autonomie et du coût complet de la dépendance pour les familles. | Heures d’aide nécessaires et réalisées, journées à domicile choisies, admissions subies, reste à charge et temps des proches. [DREES, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf#page=10) |
+| Branche maladie du régime général | Déficit de 13,8 Md€ en 2024 et 15,9 Md€ en 2025. Comptes certifiés avec réserves. | Délais, couverture des soins indispensables et continuité des traitements. Le solde de branche dépend aussi des recettes affectées et des transferts. [Cour des comptes, certification 2025, 2026](https://www.ccomptes.fr/sites/default/files/2026-05/20260513-Certification-comptes-Securite-sociale-2025_0.pdf#page=32) |
+| Hôpitaux publics | Déficit global de 2,9 Md€ en 2024 après 2,4 Md€ en 2023, soit 2,7 % des recettes en 2024 selon la série publiée en 2026. | Postes vacants, permanences tenues, capacité réellement ouverte, reports opératoires et qualité. Les comptes des établissements et ceux de la branche maladie comportent des flux réciproques à consolider. [DREES, secteur hospitalier, 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2010%20-%20Le%20secteur%20hospitalier.pdf#page=8) |
 
-### 1.3. Tarification hospitalière et incitations économiques
+Les montants historiques restent aux prix et aux périmètres de leurs publications. Pour les décisions à cinq ans, l’unité commune est le **milliard d’euros constants 2026 par an**, avec une fourchette `min / central / max`. Le solde de la branche maladie, le résultat des établissements et le besoin de financement consolidé des administrations publiques répondent à trois questions différentes. Leur addition brute compterait plusieurs fois certains flux.
 
-La tarification à l'activité rémunère les séjours selon leur catégorie clinique et leur coût théorique. Elle encourage la production hospitalière, la comparaison des coûts et la réduction des durées de séjour lorsque des gains organisationnels sont possibles.
+## 2. Ce que les évaluations permettent d’attribuer aux réformes
 
-L'expérience allemande montre cependant qu'elle peut augmenter fortement les volumes sans amélioration démontrée de certains indicateurs d'efficience. À l'inverse, une dotation globale mal calibrée peut encourager le rationnement des admissions et l'allongement des délais.
+### 2.1. Couverture publique, recours aux soins et gestion
 
-**Débat académique ouvert.** Quelle combinaison entre financement des capacités disponibles, rémunération des actes, dotations populationnelles et rémunération de la qualité minimise simultanément la sous-production, les actes inutiles et les inégalités territoriales ?
+**Accès financier.** En France, Guthmuller et Wittwer exploitent le seuil de ressources de la CMU-C par régression sur discontinuité. Dans leur échantillon local, ils ne détectent pas d’effet significatif sur le nombre de consultations pour l’ensemble de la population étudiée. Chez les moins de 30 ans, l’éligibilité accroît le recours aux spécialistes. La portée de l’étude est locale, autour d’un seuil où une partie des personnes dispose déjà d’une couverture complémentaire. [Guthmuller et Wittwer, *Health Economics*, 2017](https://pubmed.ncbi.nlm.nih.gov/28321959/)
 
-Source : [Country-level effects of diagnosis-related groups, European Journal of Health Economics, 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z).
+**Médicaments essentiels.** Après infarctus, l’essai randomisé MI FREEE mesure une amélioration de l’observance de 4 à 6 points lorsque les médicaments étudiés sont intégralement couverts. Le critère principal, premier événement vasculaire majeur ou revascularisation, reste statistiquement incertain, avec un rapport des risques de 0,93 et un intervalle de confiance à 95 % de 0,82 à 1,04. Certains critères secondaires s’améliorent. Le faible recours initial et le contexte assurantiel américain limitent l’extrapolation. [Choudhry et al., *New England Journal of Medicine*, 2011](https://pubmed.ncbi.nlm.nih.gov/22080794/)
 
-### 1.4. Prévention et rendement économique
+**Risque de sous-consommation.** Au Québec, une série temporelle contrôlée relève, après introduction d’une participation financière, une baisse de l’usage de médicaments essentiels de 9,12 % chez les personnes âgées et de 14,42 % chez les bénéficiaires de l’aide sociale. Les événements graves associés à cette diminution passent de 5,8 à 12,6 pour 10 000 personnes-mois chez les personnes âgées. La politique de franchise doit être évaluée sur les traitements interrompus et les complications, en plus du nombre de prescriptions. [Tamblyn et al., *JAMA*, 2001](https://jamanetwork.com/journals/jama/fullarticle/1108322)
 
-Masters et al. (2017) recensent 52 évaluations économiques d'interventions de santé publique dans les pays à revenu élevé. Le rendement médian estimé atteint 14,3 unités monétaires par unité investie.
+**Organisation des financeurs.** Une comparaison des régimes de financement de l’OCDE relève des dépenses administratives plus élevées lorsque plusieurs payeurs obligatoires coexistent, et des frais particulièrement élevés dans l’assurance privée volontaire. Les différences de fonctions, de périmètre et de réglementation limitent l’interprétation causale. En France, la réduction des doubles liquidations est plus directement vérifiable que l’économie totale à attendre d’un changement d’architecture. [Hagenaars et al., *Health Policy*, 2017](https://pubmed.ncbi.nlm.nih.gov/29024036/)
 
-Les bénéfices comprennent des économies sanitaires et des gains économiques plus larges. Leur réalisation dépend du délai d'apparition des effets, des hypothèses de valorisation et des populations ciblées. Cette médiane serait donc une base insuffisante pour inscrire directement des économies dans l'ONDAM.
+**Implication pour la Grande Sécurité sociale.** Trois effets doivent être estimés séparément. Le changement de payeur s’observe sur les remboursements d’actes déjà réalisés. La levée d’un obstacle financier s’observe sur les recours nouveaux, particulièrement parmi les personnes mal couvertes. La simplification se mesure en heures administratives et en dépenses effectivement supprimées, après prise en compte des activités reprises par le régime public. Une couverture publique large peut se justifier par la solidarité et la lisibilité des droits même si les gains nets de gestion se révèlent modestes.
 
-Le sous-investissement préventif peut résulter de trois mécanismes :
+### 2.2. Premier recours, continuité et temps soignant
 
-- Décalage temporel entre dépense immédiate et bénéfice futur.
-- Dispersion des bénéfices entre Assurance maladie, employeurs, collectivités et ménages.
-- Faible visibilité politique des maladies évitées comparativement aux capacités hospitalières nouvelles.
+La revue Cochrane de Laurant et al. rassemble 18 essais randomisés. Pour certaines activités de premier recours, des infirmiers formés obtiennent des résultats cliniques comparables ou parfois meilleurs et une satisfaction généralement élevée. Les consultations sont souvent plus longues et les retours plus fréquents. Les économies restent incertaines. En France, les indications à tester comprennent le suivi stabilisé, la prévention ciblée, certains renouvellements et les affections courantes protocolisées. Mesurer la supervision, les réorientations et les examens complémentaires. [Laurant et al., Cochrane, 2018, texte intégral](https://pmc.ncbi.nlm.nih.gov/articles/PMC6367893/) · [Synthèse Cochrane, 2018](https://www.cochrane.org/evidence/CD001271_nurses-substitutes-doctors-primary-care)
 
-Une stratégie préventive crédible distingue les interventions économiquement rentables, celles qui améliorent la santé moyennant un coût acceptable et celles dont l'efficacité reste insuffisamment établie.
+Une étude de registres norvégiens associe une relation durable avec le généraliste à une moindre utilisation des urgences, à moins d’hospitalisations aiguës et à une mortalité plus faible. La stabilité des patients et celle des cabinets peuvent expliquer une partie de l’association. Une politique de rendez-vous rapides doit donc aussi suivre la continuité avec l’équipe habituelle. [Sandvik et al., *British Journal of General Practice*, 2022](https://pubmed.ncbi.nlm.nih.gov/34607797/)
 
-Source : [Masters et al., Return on investment of public health interventions: a systematic review, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5537512/).
+L’élargissement des promotions médicales agit avec un délai de formation. Son effet territorial dépend des stages, des possibilités d’exercice collectif, des remplacements et de la localisation des emplois. Pour départager incitation et conventionnement territorial, comparer les heures nettes gagnées dans les zones déficitaires aux heures perdues dans les bassins voisins, puis mesurer le maintien en poste après la fin des aides. [Cour des comptes, 2024](https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours)
 
-### 1.5. Assurance maladie et coûts administratifs
+### 2.3. Hôpital, sécurité et sorties
 
-La DREES évalue les dépenses françaises de gestion du système de santé à 16,9 Md€ courants en 2024, soit 5,1 % de la dépense courante de santé au sens international. Les organismes complémentaires représentent 52 % de ces dépenses de gestion.
+Dans le Queensland, une étude prospective compare l’évolution d’hôpitaux soumis à des ratios infirmiers à celle d’établissements témoins entre 2016 et 2018. Une baisse d’un patient par infirmier est associée à des rapports de cotes de 0,93 pour la mortalité et de 0,93 pour les réadmissions. La réforme n’a pas été attribuée aléatoirement. Les spécialités et les qualifications disponibles déterminent sa transposabilité. Une norme française doit intégrer les gardes, les remplacements et les réductions de capacité qui pourraient survenir pendant la montée en charge. [McHugh et al., *The Lancet*, 2021](https://pubmed.ncbi.nlm.nih.gov/33989553/)
 
-Leurs charges atteignent environ 8,8 Md€ courants, soit 18,8 % des cotisations. Ce ratio atteint 20,7 % pour les contrats individuels et 17 % pour les contrats collectifs.
+La revue Cochrane sur la préparation individualisée des sorties relève chez les patients hospitalisés pour une affection médicale une réduction moyenne de séjour de 0,73 jour et une baisse des réadmissions à environ trois mois, avec un risque relatif de 0,89, IC à 95 % de 0,81 à 0,97, sur 17 essais et 5 126 participants pour ce second critère. Une journée libérée peut servir à accueillir un autre patient. Sa valeur budgétaire dépend du coût réellement évité. [Gonçalves-Bradley et al., Cochrane, 2022](https://pubmed.ncbi.nlm.nih.gov/35199849/)
 
-La superposition de deux financeurs pour une même prestation implique des opérations de gestion supplémentaires. La concurrence commerciale génère également des frais d'acquisition et de renouvellement des contrats.
+La tarification à l’activité rend les volumes visibles et encourage la production. Une dotation de disponibilité protège les missions à faible fréquence. Une dotation mal calibrée peut aussi allonger les files d’attente. Contrôler simultanément les admissions, les refus, la gravité, les retours non programmés, les résultats fonctionnels et le coût complet du parcours. [Messerle et Schreyögg, *European Journal of Health Economics*, 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z)
 
-Une consolidation du financement pourrait réduire certaines dépenses administratives. L'économie nette dépendrait des fonctions effectivement transférées, des coûts de transition, de l'évolution des garanties et de la redistribution entre actifs, retraités et employeurs.
+### 2.4. Prévention, santé mentale et autonomie
 
-Source : [DREES, Les dépenses de santé en 2024, édition 2025, fiches relatives aux dépenses de gestion](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf).
+**Prévention.** Masters et al. recensent 52 évaluations économiques et obtiennent un rendement médian de 14,3 unités par unité investie. Le rendement varie selon le niveau d’intervention, la durée de suivi et la valorisation des bénéfices. Une partie revient aux ménages et aux employeurs sous forme de santé, de temps et de production préservés. Pour l’ONDAM, retenir seulement les prestations et charges effectivement évitées, nettes du coût du programme et au moment de leur réalisation. [Masters et al., 2017, texte intégral](https://pmc.ncbi.nlm.nih.gov/articles/PMC5537512/) · [Résumé indexé, 2017](https://pubmed.ncbi.nlm.nih.gov/28356325/)
 
-## 2. Six études de cas étrangers
+**Santé mentale.** L’accès, la poursuite du traitement et l’amélioration clinique nécessitent chacun un dénominateur propre. Les séries anglaises permettent d’observer ces étapes. Pour les jeunes, documenter séparément les orientations sans suite, l’attente avant le deuxième contact, les crises pendant l’attente et les ruptures lors du passage en psychiatrie adulte. [NHS England, 2023–2024](https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24) · [Children’s Commissioner for England, 2025](https://assets.childrenscommissioner.gov.uk/wpuploads/2025/05/cco-childrens-mental-health-annual-briefing-may-2025.pdf#page=12)
 
-### 2.1. Allemagne — Les limites du financement hospitalier à l'activité
+**Autonomie.** La revue Cochrane sur l’évaluation gériatrique globale des personnes fragiles vivant dans la communauté estime un risque relatif d’hospitalisation non programmée de 0,83, IC à 95 % de 0,70 à 0,99, pour six études et 1 716 participants, avec une faible certitude. La capacité à se laver, se déplacer, préparer ses repas et choisir son lieu de vie doit être suivie directement, de même que les heures et la santé des aidants. [Briggs et al., Cochrane, 2022](https://www.cochrane.org/evidence/CD012705_comprehensive-geriatric-assessment-older-people-community-risk-poor-health-outcomes)
 
-**Contexte et réforme.** À partir de 2004, l'Allemagne généralise progressivement les *Diagnosis-Related Groups* (DRG), substituant aux remboursements par journée d'hospitalisation un financement forfaitaire par séjour. L'objectif est de stimuler l'efficience et d'harmoniser les pratiques de financement.
+## 3. Six études de cas étrangers
 
-**Résultats mesurés.** Une étude quasi expérimentale publiée en 2024, mobilisant plusieurs méthodes économétriques et des données internationales, estime que la réforme a accru les sorties hospitalières d'environ 20 % sur dix ans. L'effet sur la durée moyenne des séjours demeure statistiquement incertain.
+### 3.1. Allemagne — Payer les séjours ou garantir une capacité disponible ?
 
-L'Allemagne conserve ainsi une forte orientation hospitalière. En 2024, le gouvernement engage une nouvelle réforme, entrée en vigueur fin 2024, combinant financement des capacités disponibles et rémunération des traitements effectués. Le ministère fédéral présente une architecture cible comportant 60 % de financement des capacités et 40 % lié aux cas traités.
+**Réforme et résultats.** L’Allemagne généralise progressivement à partir de 2004 le paiement forfaitaire par séjour selon le diagnostic, en remplacement du paiement à la journée. Une évaluation quasi expérimentale utilisant plusieurs méthodes et des comparaisons internationales estime une hausse de plus de 20 % des sorties sur dix ans. Elle ne trouve pas d’effet statistiquement établi sur la durée moyenne des séjours. L’analyse agrégée ne permet pas de classer chaque admission supplémentaire selon sa pertinence. [Messerle et Schreyögg, 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z)
 
-**Effets secondaires.** Une capacité hospitalière excédentaire facilite l'augmentation des volumes lorsque chaque admission génère des recettes. Les établissements assurant des missions indispensables mais peu fréquentes sont exposés à des difficultés financières.
+**Effets secondaires.** Les établissements dotés de capacités disponibles ont intérêt à produire davantage de séjours. Les équipes qui assurent une permanence indispensable avec peu de cas ont du mal à financer leurs coûts fixes. La réforme entrée en vigueur fin 2024 prévoit une rémunération de la disponibilité. Le ministère présente une répartition cible d’environ 60 % indépendants de l’activité et 40 % liés aux cas. Le financement infirmier spécifique existe depuis 2020. Ces paramètres décrivent une architecture en déploiement. [Ministère fédéral allemand de la santé, réforme hospitalière, 2024 et actualisations](https://www.bundesgesundheitsministerium.de/themen/krankenhaus/krankenhausreform)
 
-**Transposabilité à la France.** Introduire davantage de financement indépendant des volumes pour les urgences, la réanimation et les missions territoriales, tout en conservant la mesure médico-économique des séjours. Les dotations doivent reposer sur les besoins futurs, les obligations de service et l'accessibilité géographique. Une simple reconduction des recettes historiques protégerait durablement les structures surdimensionnées.
+**Transposition française.** Contractualiser la présence nocturne, le délai de mobilisation et la capacité de transfert des urgences, de la réanimation et des maternités. Maintenir le codage des séjours et auditer les changements de gravité déclarée. Les ARS doivent pouvoir réviser les dotations selon les besoins et les temps de trajet. Reconduire les seules recettes historiques favoriserait les établissements déjà les mieux dotés. Le ratio allemand fournit un point de comparaison pour tester plusieurs répartitions françaises.
 
-Les agences régionales de santé disposent d'un cadre de planification différent de celui des Länder allemands. Peuvent également être expérimentés des paiements couvrant des parcours complets associant ville, hôpital et réadaptation.
+### 3.2. Pays-Bas — Assurance concurrentielle et responsabilités dispersées dans le grand âge
 
-Sources :
+**Assurance.** Depuis 2006, des assureurs concurrents proposent un panier obligatoire commun avec acceptation des assurés et compensation des risques. La part des quatre principaux groupes est passée de plus de 90 % en 2014 à 85,9 % en 2019. Deux initiatives d’entrée ont échoué en 2014 et 2016 du fait notamment des besoins en capital et des procédures d’agrément. Une entrée par acquisition a eu lieu en 2018, suivie d’une autre en 2019. [Observatoire européen des systèmes et politiques de santé, *Health insurance reform in practice*, 2021](https://www.ncbi.nlm.nih.gov/books/NBK577817/)
 
-- [European Journal of Health Economics, évaluation causale des DRG allemands, 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z).
-- [Bundesministerium für Gesundheit, présentation de la réforme hospitalière allemande](https://www.bundesgesundheitsministerium.de/themen/krankenhaus/krankenhausreform).
+**Autonomie.** La réforme de 2015 resserre l’accès aux établissements et redistribue les tâches entre communes, assureurs et régime national. Une série temporelle interrompue portant sur 402 350 personnes de 65 ans ou plus en 2011–2019 relève un taux mensuel ajusté d’entrée en établissement passant de 88,80 à 69,82 pour 100 000, soit un rapport de taux de 0,80, IC à 95 % de 0,74 à 0,86. La survie moyenne après admission sur trois ans se raccourcit d’environ deux semaines. L’entrée plus tardive de personnes plus dépendantes peut expliquer cet écart. [*Age and Ageing*, 2025](https://academic.oup.com/ageing/article/54/2/afaf018/7998364) · [Résumé de l’étude nationale, 2025](https://pubmed.ncbi.nlm.nih.gov/39902847/)
 
-### 2.2. Pays-Bas — Concurrence régulée des assureurs et réforme de la dépendance
+**Effets secondaires.** Une autre série temporelle relève une hausse temporaire des hospitalisations aiguës après la réforme, puis une tendance à la baisse. La durée des séjours reste perturbée plus longtemps. Réduire les entrées en établissement peut ainsi déplacer l’activité vers l’hôpital, les services de proximité et les proches. [*The Lancet Healthy Longevity*, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10316520/)
 
-**Contexte et réforme sanitaire.** En 2006, les Pays-Bas instaurent une assurance maladie obligatoire fournie par des assureurs concurrents. Le panier réglementaire est commun, l'acceptation des assurés est obligatoire et une compensation des risques vise à réduire les incitations à sélectionner les personnes en bonne santé.
+**Transposition française.** Pour l’assurance, la standardisation du panier et la compensation des risques supposent une autorité capable de contrôler les contrats, les refus et les réseaux. La France dispose déjà d’un opérateur public de base de grande taille. Pour l’autonomie, confier l’évaluation à une équipe indépendante de celui qui finance la place, donner aux départements et à l’Assurance maladie des objectifs communs et ouvrir un recours opposable lorsque l’aide promise n’est pas délivrée. Évaluer les journées à domicile souhaitées et sûres, y compris pour les personnes sans famille disponible.
 
-**Résultats mesurés.** La concurrence s'est accompagnée d'une concentration importante. En 2019, les quatre principaux groupes d'assurance contrôlaient 85,9 % du marché. Deux tentatives d'entrée, en 2014 et 2016, ont échoué, notamment en raison des exigences financières et des procédures d'agrément.
+### 3.3. Suisse — Bons résultats sanitaires, primes élevées et renoncement
 
-**Réforme de l'autonomie.** En 2015, les Pays-Bas resserrent les conditions d'accès aux établissements de long séjour et transfèrent certaines prestations d'accompagnement vers les communes et les assureurs.
+**Organisation et résultats.** La LAMal du 18 mars 1994 organise une couverture obligatoire auprès d’assureurs concurrents, avec franchises et réductions de primes pour certains ménages. L’OCDE rapporte en 2025 une espérance de vie de 84,3 ans et une mortalité évitable par les traitements de 34 pour 100 000, contre 77 dans l’OCDE. Ces résultats nationaux reflètent aussi les revenus, les conditions de vie et les ressources médicales du pays. [Confédération suisse, LAMal, 1994](https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/en) · [OCDE, Suisse, 2025](https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025-country-notes_2f94481e/switzerland_366ce195.html)
 
-Une étude publiée en 2025, utilisant des données nationales de 2011 à 2019, estime que la réforme est associée à une diminution d'environ 20 % du taux d'admission en établissement. La survie moyenne après admission diminue d'environ deux semaines, résultat compatible avec une entrée en institution plus tardive et à un stade de dépendance plus avancé.
+**Trajectoire et effets secondaires.** L’Office fédéral de la santé publique a annoncé une prime moyenne mensuelle de 378,70 CHF pour 2025, en hausse de 6 %, puis de 393,30 CHF pour 2026, avec une hausse annoncée de 4,4 %. Les variations publiées utilisent les bases de comparaison de chaque campagne. À Genève, une enquête auprès de 11 872 personnes entre 2007 et 2019 associe les franchises hautes à un renoncement plus fréquent, après ajustements socio-économiques et cliniques. Le choix de la franchise reste une source possible de biais. [OFSP, primes 2025, 2024](https://www.bag.admin.ch/fr/nsb?id=102592) · [OFSP, primes 2026, 2025](https://www.bag.admin.ch/de/newnsb/d2okh_kUK_OFhmMDfpyiy) · [Sandoval et al., *JAMA Network Open*, 2021](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2781621) · [Texte intégral](https://pmc.ncbi.nlm.nih.gov/articles/PMC8261614/)
 
-**Effets secondaires.** La concentration limite la contestabilité du marché assurantiel. Dans l'autonomie, la fragmentation des responsabilités financières peut encourager les collectivités à orienter certains bénéficiaires vers les établissements financés nationalement.
+**Transposition française.** Simuler le coût cumulé des cotisations, primes, franchises, dépassements et impôts pour les actifs, retraités, familles et personnes atteintes de maladies chroniques. Une prime par personne et une contribution liée au revenu déplacent la charge entre ces groupes. Une protection ciblée exige des données de revenu à jour et un versement accessible aux personnes qui ne réclament pas spontanément leurs droits. Comparer les soins utiles abandonnés aux actes de faible valeur évités.
 
-**Transposabilité à la France.** Le modèle néerlandais offre des enseignements sur la standardisation des garanties, la compensation des risques et la contractualisation avec les professionnels. Une transposition intégrale modifierait profondément le rôle de la CNAM.
+### 3.4. Danemark — Concentration des plateaux techniques et continuité locale
 
-Pour l'autonomie, les mécanismes prioritaires seraient une évaluation indépendante des besoins, un financement coordonné des interventions à domicile et une responsabilisation commune des financeurs sanitaires et médico-sociaux.
+**Réforme et résultats.** En 2007, treize comtés sont regroupés en cinq régions et 271 communes deviennent 98 municipalités. Sur la décennie suivante, les hôpitaux assurant les soins aigus passent d’environ quarante à vingt et un. Les auteurs décrivent une croissance annuelle de la productivité hospitalière supérieure à 2 % à coûts stables. La modernisation technique, les réorganisations et la concentration ont eu lieu simultanément. [Christiansen et Vrangbæk, *Health Policy*, 2018](https://doi.org/10.1016/j.healthpol.2017.12.009) · [Article de l’éditeur](https://www.sciencedirect.com/science/article/pii/S0168851017303500)
 
-Sources :
+**Effets secondaires.** Les auteurs rapportent une pression accrue sur les personnels et des oppositions dans les territoires éloignés. Les gains mesurés à l’hôpital laissent hors champ une partie des trajets et des tâches reprises par les communes, les équipes de ville et les familles. [Christiansen et Vrangbæk, 2018](https://pubmed.ncbi.nlm.nih.gov/29475739/)
 
-- [Observatoire européen des systèmes et politiques de santé, Health insurance reform in practice](https://www.ncbi.nlm.nih.gov/books/NBK577817/).
-- [Age and Ageing, Utilisation of nursing home care before and after the 2015 Dutch national reform, 2025](https://academic.oup.com/ageing/article/54/2/afaf018/7998364).
+**Transposition française.** Concentrer les interventions complexes lorsque la sécurité dépend de l’expérience de l’équipe. Avant une conversion de site, mettre en service les transports, les consultations avancées, l’imagerie, la réadaptation et la permanence locale. Publier le délai entre appel et traitement définitif, notamment la nuit. Pour chaque fermeture ou reconversion, désigner l’autorité qui doit rendre compte des pertes d’accès et financer la coexistence temporaire des deux organisations.
 
-### 2.3. Suisse — Couverture obligatoire, qualité sanitaire et pression sur les ménages
+### 3.5. Portugal — Équipes de médecine familiale autonomes et rémunération mixte
 
-**Contexte et réforme.** La loi fédérale sur l'assurance-maladie (LAMal), adoptée en 1994, établit une couverture obligatoire reposant sur des assureurs concurrents. Les ménages choisissent notamment leur franchise, tandis que des dispositifs de réduction des primes soutiennent les revenus modestes.
+**Réforme et résultats.** Depuis 2006, des équipes volontaires de médecins, d’infirmiers et de personnels administratifs constituent des unités de santé familiale bénéficiant d’autonomie et, selon leur régime, de capitation et de rémunération à la performance. Une évaluation par différences de différences portant sur 276 communes entre 2000 et 2015 suit la création de 448 unités dans 126 communes et plus de 1,27 million d’hospitalisations potentiellement évitables. La baisse attendue de ces hospitalisations n’est pas statistiquement détectée. [Dimitrovová, Perelman et Serrano-Alarcón, *Social Science & Medicine*, 2020](https://doi.org/10.1016/j.socscimed.2020.112908)
 
-**Résultats mesurés.** Selon l'OCDE (2025), l'espérance de vie suisse atteint 84,3 ans. La mortalité évitable par les soins est de 34 décès pour 100 000 habitants, contre 77 pour la moyenne de l'OCDE.
+**Effets secondaires.** L’OCDE rapporte en 2023 davantage d’inscrits par médecin dans ces unités. L’auto-sélection des équipes peut expliquer une partie de cette différence. Les difficultés d’inscription demeurent fortes dans la région de Lisbonne et en Algarve. Une liste plus longue peut aller de pair avec une attente accrue. [OCDE, *Études économiques du Portugal*, 2023](https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2023_2b8ee40a-en/full-report/component-5.html)
 
-La pression financière demeure importante. L'Office fédéral de la santé publique annonçait pour 2025 une prime mensuelle moyenne de 378,70 CHF et une augmentation moyenne de 6 %. Pour 2026, la prime annoncée atteint 393,30 CHF, avec une hausse prévue de 4,4 %.
+**Transposition française.** Négocier une rémunération mixte avec les professionnels libéraux, ajustée sur la complexité clinique et la précarité. Prévoir un recrutement salarié là où l’exercice volontaire ne couvre pas la population. Tester le conventionnement sélectif dans les bassins déjà bien pourvus avec suivi des départs, des reports vers les communes voisines et de la fidélisation après trois et cinq ans. Confier aux élus et aux usagers un droit de regard sur l’attribution des moyens et l’examen des recours.
 
-**Effets secondaires.** Une étude genevoise publiée en 2021, portant sur 11 872 participants entre 2007 et 2019, identifie une association significative entre franchises élevées et renoncement aux soins, après prise en compte du statut socio-économique et de plusieurs facteurs cliniques. Le caractère observationnel de l'étude limite l'interprétation causale.
+### 3.6. Royaume-Uni — Assurance publique large, psychothérapies et prévention
 
-**Transposabilité à la France.** La transparence des garanties et la protection ciblée des ménages modestes sont transposables. Le financement par prime individuelle implique cependant un arbitrage redistributif majeur par rapport aux prélèvements sociaux français.
+**Organisation et accès.** Le NHS anglais donne à une même autorité publique des responsabilités de financement et d’organisation qui vont au-delà du remboursement. Son programme de psychothérapies pour l’anxiété et la dépression, développé depuis 2008, permet de suivre le passage de la demande à la fin du traitement.
 
-Une responsabilisation financière des patients devrait être évaluée selon la pertinence des soins évités et l'effet sur les maladies chroniques.
+| Angleterre, NHS Talking Therapies | 2022–2023 | 2023–2024 |
+|---|---:|---:|
+| Orientations reçues | 1,76 million | 1,83 million |
+| Orientations ayant donné lieu à un accès au service | 1,22 million | 1,26 million |
+| Parcours terminés | 672 193 | 671 648 |
+| Séances moyennes par traitement selon le rapport | 8,1 | 8,2 |
+| Accès en six semaines parmi les parcours terminés | 89,3 % | 90,5 % |
+| Passage sous le seuil clinique parmi les parcours éligibles au calcul | 49,9 % | 50,1 % |
 
-Sources :
+Les flux annuels relèvent de cohortes qui se chevauchent. Diviser les fins de traitement par les orientations de la même année produirait un taux d’abandon biaisé. Le rétablissement mesuré par questionnaires concerne les personnes répondant aux conventions cliniques du programme. Une estimation causale exigerait un groupe de comparaison crédible. [NHS England, rapport annuel 2023–2024, 2024](https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24)
 
-- [Confédération suisse, LAMal du 18 mars 1994](https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/en).
-- [OCDE, Health at a Glance 2025: Switzerland](https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025-country-notes_2f94481e/switzerland_366ce195.html).
-- [OFSP, primes 2025](https://www.bag.admin.ch/fr/nsb?id=102592).
-- [OFSP, primes 2026](https://www.bag.admin.ch/de/newnsb/d2okh_kUK_OFhmMDfpyiy).
-- [JAMA Network Open, franchises et renoncement aux soins, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8261614/).
+**Jeunes.** En Angleterre, la part des enfants orientés encore en attente de traitement à la fin de l’exercice passe de 28 % en 2022–2023 à 33 % en 2023–2024, soit environ 270 300 puis 320 000 enfants. Cette statistique porte sur les services pour enfants et adolescents, distincts du programme précédent. Une couverture collective étendue peut laisser subsister une file d’attente importante. [Children’s Commissioner for England, 2025](https://assets.childrenscommissioner.gov.uk/wpuploads/2025/05/cco-childrens-mental-health-annual-briefing-may-2025.pdf#page=12)
 
-### 2.4. Danemark — Concentration hospitalière et virage ambulatoire
+**Prévention.** Après l’introduction en 2018 de la contribution britannique modulée selon le sucre des boissons, une série temporelle interrompue estime, dix-neuf mois plus tard, une prévalence de l’obésité inférieure de 1,6 point à la tendance contrefactuelle chez les filles de 10–11 ans. L’effet est plus marqué dans les zones défavorisées. Aucun recul global comparable n’est observé chez les garçons du même âge ou les plus jeunes. Les changements concomitants et les stratégies commerciales compliquent l’attribution. [Rogers et al., *PLOS Medicine*, 2023](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1004160)
 
-**Contexte et réforme.** En 2007, le Danemark remplace ses treize comtés par cinq régions et fusionne ses communes. Cette réorganisation permet une concentration des plateaux techniques hospitaliers et s'accompagne d'un renforcement des responsabilités municipales en santé publique.
+**Transposition française.** Une assurance publique unifiée peut conserver des professionnels libéraux et des établissements de statuts différents. Elle doit rendre visible le rationnement éventuel par le délai. Publier les demandes refusées, l’attente avant première et deuxième séances, les abandons et les résultats à distance. Prévoir des capacités spécialisées pour les jeunes et les troubles graves. Pour la prévention nutritionnelle, articuler avec `13-agriculture-alimentation` le suivi de la reformulation, des substitutions et des écarts sociaux.
 
-**Résultats mesurés.** Christiansen et Vrangbæk (2018) documentent le passage d'environ quarante hôpitaux assurant des soins aigus à vingt et un. Durant la décennie suivant la réforme, la productivité hospitalière augmente de plus de 2 % par an, avec une stabilité des coûts rapportée par les auteurs.
+## 4. Quatre échecs documentés et critères de correction
 
-Ces évolutions descriptives ne permettent pas d'attribuer l'intégralité des gains à la seule concentration des établissements.
+### 4.1. France — Les aides dispersées à l’installation n’ont pas rétabli l’accès territorial
 
-**Effets secondaires.** Certains territoires périphériques expriment un sentiment d'abandon. La pression de travail sur les personnels hospitaliers augmente également.
+**Résultat.** Entre fin 2015 et septembre 2022, la part de patients sans médecin traitant du champ étudié passe de 9,3 % à 12,2 %. La Cour constate en 2024 une dégradation des conditions d’accès et une multiplication d’interventions peu coordonnées. Les changements de population assurée et l’évolution des besoins interdisent d’attribuer la totalité de cette dégradation aux aides. L’échec porte sur l’objectif national d’accès. [Cour des comptes, 2024, rapport](https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours) · [Données et précautions, tableau 4](https://www.ccomptes.fr/sites/default/files/2024-05/20240513-Organisation_territoriale-soins-premier-recours.pdf#page=46)
 
-**Transposabilité à la France.** Concentrer les interventions techniquement complexes lorsque les volumes nécessaires à la sécurité clinique le justifient. Transformer les établissements de proximité en structures articulant consultations spécialisées, médecine générale, imagerie, réadaptation et soins non programmés.
+**Mécanisme et correction.** Une prime peut déplacer une installation déjà prévue ou compenser temporairement l’isolement. Comparer les aides à une offre d’équipe, de secrétariat, de garde et de remplacement. Conditionner le renouvellement des dispositifs aux heures gagnées dans les zones déficitaires, au maintien en activité et à l’accès des patients précaires. Tenir compte des pertes dans les territoires voisins.
 
-Les distances rurales françaises, la démographie médicale et la fragmentation entre financement sanitaire et collectivités imposent de prévoir des capacités alternatives avant toute fermeture. La mesure de l'accessibilité en temps de trajet doit compléter les indicateurs de productivité.
+### 4.2. Prévention — Les bilans généralistes systématiques ne réduisent pas la mortalité
 
-Source : [Christiansen et Vrangbæk, Hospital centralization and performance in Denmark — Ten years on, Health Policy, 2018](https://doi.org/10.1016/j.healthpol.2017.12.009).
+**Résultat.** Sur 17 essais randomisés de bilans généraux, 11 essais réunissant 233 298 participants documentent la mortalité totale. Le risque relatif est de 1,00, IC à 95 % de 0,97 à 1,03. Les essais ne font pas apparaître de réduction de la mortalité par cancer ou d’amélioration convaincante de la mortalité cardiovasculaire. [Krogsbøll et al., Cochrane, 2019](https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality)
 
-### 2.5. Portugal — Équipes de médecine familiale et rémunération mixte
+**Mécanisme et correction.** Des anomalies de portée incertaine peuvent susciter des examens supplémentaires tandis que les patients déjà suivis bénéficient d’une partie de la prévention en consultation courante. Cibler les interventions selon le risque, suivre les personnes éloignées du soin jusqu’au traitement et comptabiliser les faux positifs, les complications et le temps professionnel mobilisé.
 
-**Contexte et réforme.** À partir de 2006, le Portugal développe les unités de santé familiale (*Unidades de Saúde Familiar*). Elles regroupent volontairement des équipes pluridisciplinaires disposant d'une autonomie organisationnelle et combinent plusieurs modalités de rémunération, dont la capitation et les primes de performance.
+### 4.3. Allemagne — La hausse des séjours a dépassé le gain d’efficience démontré
 
-**Résultats mesurés.** Une évaluation par différences de différences portant sur 276 communes entre 2000 et 2015 et plus de 1,27 million d'hospitalisations potentiellement évitables ne détecte pas de réduction statistiquement significative de ces admissions attribuable au déploiement des unités.
+**Résultat.** L’évaluation des forfaits par séjour trouve plus de 20 % de sorties supplémentaires sur dix ans et un effet incertain sur la durée moyenne. Une partie de cette activité a pu répondre à des besoins antérieurement non couverts. La hausse de production ne suffit donc à établir ni un gain d’efficience ni la proportion d’actes inutiles. [Messerle et Schreyögg, 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z)
 
-L'OCDE observe néanmoins en 2023 que les unités de santé familiale présentent généralement davantage de patients suivis par médecin que les centres traditionnels. Cette comparaison organisationnelle peut être influencée par la sélection des professionnels.
+**Mécanisme et correction.** Quand une admission supplémentaire apporte une recette immédiate, les établissements ont intérêt à utiliser leurs capacités. En France, financer les obligations de disponibilité, auditer les admissions de pertinence incertaine et surveiller les refus, transferts, complications et réadmissions. Réviser la dotation si la baisse d’activité s’accompagne d’une perte de chance.
 
-**Effets secondaires.** La coexistence d'équipes réorganisées et de structures traditionnelles entretient des différences territoriales de fonctionnement. Des difficultés d'inscription auprès d'un médecin généraliste persistent, notamment à Lisbonne et en Algarve.
+### 4.4. Pays-Bas — Compter sur les proches pour éviter systématiquement l’institutionnalisation
 
-**Transposabilité à la France.** Développer une responsabilité populationnelle des maisons de santé et contractualiser les disponibilités effectives. La rémunération devrait intégrer la complexité des patients suivis, la continuité des soins et la coopération avec les infirmiers.
+**Résultat.** Une étude utilisant la composition par sexe de la fratrie des enfants comme instrument de la disponibilité de l’aide informelle trouve, chez les personnes aux limitations sévères, davantage d’entrées en établissement à trois ans et des coûts professionnels à domicile plus élevés. Pour les limitations légères, certains coûts baissent et le report de l’entrée reste incertain. Les dépenses hospitalières et certains recours après hospitalisation diminuent. La validité causale dépend notamment de l’hypothèse que l’instrument agit sur l’admission par l’aide reçue. [*Does informal care delay nursing home entry?*, 2023](https://pubmed.ncbi.nlm.nih.gov/37913647/)
 
-Le statut libéral dominant en France nécessite une négociation conventionnelle adaptée et des possibilités d'exercice salarié dans les territoires où l'installation volontaire demeure insuffisante.
+**Mécanisme et correction.** Les proches peuvent faciliter le repérage d’un besoin d’hébergement et l’obtention d’une place. Leur intervention peut aussi améliorer la continuité après une hospitalisation. Garantir une relève professionnelle, mesurer les heures familiales contraintes et maintenir une possibilité d’accueil temporaire ou permanent. Une admission choisie et adaptée peut constituer une amélioration du service rendu.
 
-Sources :
+## 5. Quatre visions françaises pour 2027–2037
 
-- [Dimitrovová, Perelman et Serrano-Alarcón, Social Science & Medicine, 2020](https://doi.org/10.1016/j.socscimed.2020.112908).
-- [OCDE, Economic Surveys: Portugal 2023 — Improving health outcomes](https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2023_2b8ee40a-en/full-report/component-5.html).
+Les promesses suivantes sont des **choix politiques à éprouver**. Les évaluations étrangères identifient les mécanismes et leurs limites. Les objectifs français portent sur les résultats observables, avec une situation initiale à établir en 2027 et une première comparaison à cinq ans.
 
-### 2.6. Royaume-Uni — Psychothérapies accessibles et prévention par la fiscalité
+### 5.1. Variante 1 — L’État garantit un réseau hospitalier opérationnel
 
-**Contexte et réformes.** L'Angleterre développe depuis 2008 un programme public de psychothérapies pour les troubles anxieux et dépressifs, désormais appelé NHS Talking Therapies. Le Royaume-Uni introduit également en 2018 une contribution fiscale modulée selon la concentration en sucre des boissons.
+**Promesse vérifiable.** Réduire le délai d’accès au traitement urgent, y compris la nuit, les transferts faute d’équipe et les reports opératoires. Vérifier que la mortalité ajustée, les complications et les résultats fonctionnels évoluent favorablement dans les bassins les plus éloignés.
 
-**Résultats mesurés.** En 2023-2024, NHS Talking Therapies enregistre 1,83 million d'orientations. Environ 672 000 parcours thérapeutiques sont achevés, un volume stable par rapport à l'année précédente. Le taux de rétablissement rapporté atteint 50,1 %, contre 49,9 % en 2022-2023.
+**Mécanismes.**
 
-Une étude publiée en 2023 associe par ailleurs la taxe sur les boissons sucrées à une diminution de 1,6 point de pourcentage de la prévalence de l'obésité chez les filles de dix à onze ans, dix-neuf mois après son introduction, relativement à la tendance contrefactuelle.
+1. Financer par dotation les capacités de garde, les urgences, les soins critiques et les missions territoriales indispensables.
+2. Conserver la rémunération des séjours et le suivi des coûts, avec contrôle de la pertinence et des réadmissions.
+3. Concentrer les actes complexes lorsque la sécurité clinique le justifie et ouvrir les solutions locales de substitution avant la conversion du site.
+4. Contractualiser les effectifs par relève, les transports, la réadaptation et le retour à domicile.
+5. Intégrer aux achats de médicaments critiques la fiabilité des fournisseurs, la redondance des sources et les délais de substitution.
 
-**Effets secondaires.** En santé mentale, la différence entre orientations, accès et parcours achevés révèle des limites de couverture. Les taux de rétablissement décrivent les patients évalués selon les conventions statistiques du programme.
+**Personnel et distribution.** Les patients urgents et les équipes de garde gagnent une capacité garantie. Les établissements à faible activité technique peuvent perdre des actes, des emplois spécialisés et de l’autonomie. Les habitants éloignés risquent des trajets supplémentaires. Financer le reclassement, la formation et la mobilité avant de constater des économies immobilières ou salariales.
 
-Concernant la fiscalité nutritionnelle, les effets observés varient selon l'âge et le sexe. Les industriels adaptent leurs produits et leurs stratégies commerciales.
+**Responsabilité.** L’État et les ARS répondent des temps d’accès et de la sécurité. Rendre publics les motifs de conversion, les solutions alternatives, leurs horaires réels et les conditions de réouverture.
 
-**Transposabilité à la France.** Structurer l'accès remboursé aux psychothérapies autour d'indications cliniques, de professionnels formés et d'une évaluation standardisée des résultats. Les patients présentant des troubles sévères doivent disposer de parcours spécialisés.
+### 5.2. Variante 2 — Grande Sécurité sociale et assurance publique unifiée
 
-Pour la nutrition, privilégier une fiscalité incitant à la reformulation et mesurer ses conséquences sanitaires et distributives avec `13-agriculture-alimentation`.
+**Promesse vérifiable.** Garantir l’accès à un large panier de soins courants, hospitaliers et pharmaceutiques au tarif couvert, avec un seul circuit de remboursement de base. Réduire le renoncement financier, l’avance de frais, les interruptions de traitement et les écarts d’effort entre actifs, ménages sans contrat collectif et retraités.
 
-Sources :
+**Mécanismes.**
 
-- [NHS England, Talking Therapies Annual Report 2023-2024](https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24).
-- [PLOS Medicine, évaluation de la taxe britannique sur les boissons sucrées, 2023](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1004160).
+1. Confier à l’assurance publique la définition opposable et la liquidation du large panier, y compris les consultations, examens, soins hospitaliers et médicaments retenus après évaluation. Expliciter séparément le traitement du forfait hospitalier, des franchises, des participations, des dépassements et des actes hors nomenclature.
+2. Réserver les complémentaires aux garanties supplémentaires. Revoir les obligations de couverture collective et négocier la conversion de la participation patronale en contribution publique, salaire ou garantie supplémentaire.
+3. Généraliser le tiers payant sur le panier et donner aux assurés un relevé unique, un délai de réponse et une voie de recours. Associer patients, professionnels, représentants des salariés, employeurs et Parlement aux décisions de couverture.
+4. Organiser la reprise des flux de liquidation, des contrôles, du service aux assurés et des systèmes d’information. Prévoir mobilité, formation et accompagnement des salariés des complémentaires.
+5. Faire coïncider extension du panier, réduction effective des primes privées, compensation fiscale et contrôle des tarifs. Le **panier public restreint** sert de première étape ou de comparaison à garanties constantes au sein de cette variante.
 
-## 3. Quatre échecs ou contre-exemples documentés
+**Personnel et distribution.** La demande de soins peut augmenter rapidement là où le prix freine le recours. Il faut donc ouvrir des créneaux, garantir la disponibilité des médicaments et renforcer l’accueil. Les personnes mal couvertes et les retraités exposés à des primes individuelles élevées peuvent gagner. Des salariés bénéficiant d’un contrat collectif généreux et certains ménages à revenus élevés peuvent contribuer davantage. Les salariés de la gestion commerciale et les organismes dont l’activité dépend du panier transféré supportent le risque professionnel.
 
-### 3.1. France — Les aides dispersées à l'installation médicale
+**Responsabilité.** La gouvernance publique assume le choix du panier, la négociation des tarifs et les délais. Publier les demandes rejetées, le recours aux garanties supplémentaires et les restes à charge par décile, âge et état de santé. Le risque politique principal est une contestation du nouveau prélèvement lorsque les primes privées tardent à baisser ou que les délais s’allongent.
 
-La Cour des comptes constate en 2024 que les politiques successives d'incitation à l'installation des professionnels n'ont pas résolu les difficultés territoriales d'accès aux soins.
+### 5.3. Variante 3 — Les territoires répondent de l’accès et de la prévention
 
-**Mécanisme d'échec.** Une subvention ponctuelle compense imparfaitement l'isolement professionnel, la charge de travail, les contraintes familiales et l'insuffisance des services locaux. Des effets d'aubaine peuvent également réduire l'efficacité du dispositif.
+**Promesse vérifiable.** Réduire le délai de premier rendez-vous et le nombre de patients sans suivi dans les bassins les moins desservis. Raccourcir l’attente des jeunes en souffrance psychique et augmenter la couverture préventive des ménages qui cumulent les obstacles.
 
-Une politique territoriale doit agir conjointement sur l'organisation du travail, la formation, la permanence des soins et la répartition des installations.
+**Mécanismes.**
 
-Source : [Cour des comptes, Organisation territoriale des soins de premier recours, 2024](https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours).
+1. Attribuer une dotation par habitant pondérée par l’âge, la précarité, la morbidité et l’éloignement. Confier un contrat de service public local à une équipe identifiable.
+2. Combiner capitation, actes et rémunération de la continuité. Organiser les remplacements, les soins non programmés et les consultations infirmières protocolisées.
+3. Ouvrir des centres salariés et expérimenter le conventionnement sélectif dans les zones surdotées lorsque les écarts persistent. Évaluer les effets sur les territoires voisins.
+4. Financer un premier accès psychologique, une deuxième séance dans un délai suivi, une orientation psychiatrique en cas de gravité et une continuité entre services pour adolescents et adultes.
+5. Confier aux instances territoriales une enveloppe de prévention ciblée et un pouvoir de correction. Publier les décisions, les délais de recours et le bilan devant élus et usagers.
 
-### 3.2. Prévention — L'inefficacité des bilans de santé généralistes systématiques
+**Personnel et distribution.** Les habitants sans médecin, les jeunes et les patients chroniques isolés sont prioritaires. Les professionnels acceptent davantage d’obligations géographiques et de partage des tâches. Certaines zones attractives perdent des possibilités de conventionnement. Les collectivités disposant de peu d’ingénierie risquent de prendre du retard, ce qui justifie une équipe d’appui mutualisée et une péréquation nationale.
 
-Une revue Cochrane publiée en 2019 analyse les examens de santé généralistes proposés aux adultes. Pour la mortalité toutes causes, onze essais regroupant 233 298 participants aboutissent à un risque relatif de 1,00, avec un intervalle de confiance à 95 % compris entre 0,97 et 1,03.
+**Responsabilité.** Le contrat désigne qui répond d’une demande refusée et quelle autorité peut réaffecter des moyens. Les habitants doivent pouvoir comparer les résultats au niveau du bassin de vie et obtenir une réponse à leur recours.
 
-**Mécanisme plausible d'échec.** Des examens non ciblés mobilisent du temps médical, détectent des anomalies de pertinence variable et engendrent potentiellement des investigations supplémentaires.
+### 5.4. Variante 4 — La personne en perte d’autonomie choisit son lieu de vie
 
-La prévention doit privilégier les interventions dont le bénéfice clinique est établi pour une population définie.
+**Promesse vérifiable.** Augmenter les heures d’aide réellement délivrées et la part des personnes vivant dans le lieu de leur choix. Réduire les besoins essentiels non couverts, les interruptions de visite et l’épuisement des proches, y compris lorsque la personne choisit un établissement.
 
-Source : [Cochrane, General health checks for reducing illness and mortality, 2019](https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality).
+**Mécanismes.**
 
-### 3.3. Allemagne — L'augmentation de l'activité malgré la recherche d'efficience
+1. Ouvrir un droit individualisé fondé sur une évaluation indépendante des besoins fonctionnels, du logement et des préférences.
+2. Financer les heures à domicile, les trajets, les remplacements, les nuits et les week-ends. Prévoir un service de relève lorsqu’un prestataire fait défaut.
+3. Garantir un accès au répit et à l’accueil temporaire. Recueillir séparément le consentement et les contraintes de l’aidant.
+4. Adapter le logement et coordonner les sorties d’hôpital avec la première visite, les équipements et les traitements nécessaires.
+5. Maintenir des places accessibles en établissement et une réévaluation rapide lorsque l’état de santé ou le souhait de la personne change.
 
-La réforme des DRG illustre les limites d'un financement essentiellement proportionnel à l'activité. L'évaluation quasi expérimentale précédemment citée établit une hausse substantielle des hospitalisations, avec un effet incertain sur la durée des séjours.
+**Personnel et distribution.** Les personnes seules, les proches aidants et les salariés bénéficiant de temps de trajet rémunérés peuvent gagner. Le recrutement à domicile peut accroître les vacances de postes en établissement. Les départements les moins dotés risquent des plans d’aide impossibles à exécuter. Les ménages qui disposent déjà de prestations généreuses peuvent perdre si l’harmonisation abaisse leurs droits.
 
-**Mécanisme d'échec.** Les recettes associées aux admissions supplémentaires favorisent la mobilisation des capacités disponibles, y compris lorsque la pertinence médicale marginale est discutable.
+**Responsabilité.** La personne dispose d’un interlocuteur chargé de trouver une solution en cas de visite manquée. La branche autonomie et les départements rendent compte des décisions, des heures délivrées et des choix de lieu de vie non réalisés.
 
-Cette expérience justifie d'associer les tarifs à des instruments de contrôle de la pertinence et de planification des capacités.
+## 6. Comparer les quatre variantes sur le service rendu
 
-### 3.4. Pays-Bas — Le soutien familial comme substitut aux établissements
+### 6.1. Tableau de bord commun
 
-Une étude néerlandaise publiée en 2023, reliant données administratives et enquêtes, examine l'effet des soins informels sur l'entrée en établissement.
+Publier les niveaux initiaux, les variations annuelles et les écarts entre groupes. Croiser autant que possible bassin de vie, ruralité, quartier prioritaire, revenu, âge, sexe, maladie chronique, handicap et présence d’un proche disponible. Présenter les effectifs et les intervalles d’incertitude. Regrouper les petites populations lorsque la confidentialité ou la précision l’exige.
 
-L'aide familiale réduit les coûts de prise en charge pour certaines personnes présentant des limitations légères, mais son effet sur le report de l'institutionnalisation demeure incertain dans cette population.
+| Dimension | Mesure commune et dénominateur | Dépense ou décision évaluée |
+|---|---|---|
+| Accès effectif | Médiane et 90e percentile du délai entre demande et consultation réalisée, par degré d’urgence. Part des demandes refusées ou sans réponse, renoncement par motif, temps de trajet de nuit. | Permanence, transports, centres de santé, remboursement élargi. |
+| Temps soignant | Heures directes délivrées pour 1 000 habitants ajustés des besoins, postes vacants en équivalents temps plein, maintien à deux et cinq ans, gardes couvertes et lits réellement ouverts par relève. | Recrutement, formation, revalorisation, dotations de disponibilité. |
+| Continuité | Part des patients ayant une équipe habituelle, suivi après sortie à sept et trente jours, interruptions de traitement, réadmissions non programmées à trente jours. | Coordination, financement au parcours, systèmes d’information. |
+| Qualité et sécurité | Mortalité évitable, mortalité ajustée à trente jours, infections et complications, récupération fonctionnelle et qualité de vie déclarée à trois et douze mois. | Concentration des activités, effectifs infirmiers, réadaptation. |
+| Prévention | Part de la population éligible effectivement couverte, puis suivie après résultat anormal. Écarts sociaux et territoriaux d’incidence et d’espérance de vie sans incapacité. | Prévention ciblée, dépistage, interventions de proximité. |
+| Santé mentale | Délai de premier contact et de début de traitement, deuxième séance, abandon, amélioration clinique et fonctionnelle, retour en crise. Suivi distinct des mineurs et des 18–25 ans. | Séances, supervision, équipes spécialisées et permanence de crise. |
+| Autonomie vécue | Heures nécessaires, accordées et réalisées, visites manquées, besoins essentiels insatisfaits, choix du lieu de vie réalisé, chutes et hospitalisations non programmées. | Aide professionnelle, adaptation du logement, accueil temporaire et places en établissement. |
+| Proches aidants | Heures d’aide non rémunérées, nuits interrompues, santé déclarée, arrêt ou réduction d’activité, jours de répit demandés et obtenus. | Répit, remplacement, accompagnement des aidants. |
+| Médicaments | Jours de rupture par produit critique et bassin, journées-patients sans alternative adaptée, délai de substitution, incidents de traitement. | Stocks, achats diversifiés, prix et capacité de substitution. |
+| Solidarité | Reste à charge, primes, prélèvements et perte d’avantages fiscaux rapportés au revenu disponible. Séparer actifs couverts collectivement, retraités, indépendants et ménages sans couverture. | Panier public, garanties supplémentaires et cotisations. |
+| Responsabilité territoriale | Délai de décision et de recours, proportion des dossiers résolus, plans exécutés, temps administratif par parcours, publication des votes et suites données aux plaintes. | Coordination, évaluation des besoins et gouvernance locale. |
 
-**Mécanisme d'échec potentiel.** La disponibilité des proches diminue lorsque les besoins deviennent continus ou techniquement complexes. Une économie publique apparente peut prendre la forme d'une augmentation du travail familial non rémunéré.
+Les délais doivent inclure les demandes restées sans rendez-vous, en les signalant comme observations encore en attente. Un indicateur calculé uniquement sur les patients traités peut s’améliorer lorsque les personnes les plus difficiles à prendre en charge disparaissent du suivi.
 
-Source : [Does informal care delay nursing home entry? Evidence from Dutch linked survey and administrative data, 2023](https://pubmed.ncbi.nlm.nih.gov/37913647/).
+### 6.2. Évaluation entre 2027 et 2037
 
-## 4. Cadre juridique structurant
+- **2027 — Point de départ.** Définir les bassins, reconstruire les séries antérieures, apparier demandes et soins réalisés, mesurer les besoins non exprimés par enquête. Recenser les heures vacantes et les capacités de remplacement avant d’engager les transformations.
+- **2028–2030 — Déploiement.** Tirer au sort l’ordre d’ouverture entre territoires prêts lorsque les capacités sont limitées et que les droits le permettent. Sinon, comparer les évolutions entre territoires précoces et tardifs, vérifier les tendances avant réforme et mesurer les déplacements de patients et de personnels.
+- **2032 — Régime de croisière à cinq ans.** Publier les résultats cliniques, distributifs, professionnels et budgétaires. Pour le panier unifié national, comparer les soins dont le remboursement change fortement à ceux déjà largement couverts, en tenant compte des réformes tarifaires concomitantes. Identifier séparément l’effet des renouvellements de contrats et celui du droit public.
+- **2037 — Effets différés.** Réexaminer la mortalité évitable, les résultats fonctionnels, les années de vie sans incapacité, la fidélisation des soignants et l’activité des aidants. Maintenir un suivi des résidents déplacés et des patients sortis des fichiers de prise en charge.
 
-| Texte | Portée pour une réforme française |
+Les seuils de correction relèvent d’un choix politique à publier avant déploiement. Une dégradation des délais urgents, une rupture de permanence, une hausse des besoins essentiels non couverts ou des événements graves impose une analyse locale et une décision motivée sur les moyens ou le calendrier.
+
+## 7. Financement — Distinguer le changement de payeur des ressources supplémentaires
+
+### 7.1. Trois comptes pour une même réforme
+
+| Mouvement | Effet sur les administrations publiques | Effet sur les ménages et employeurs | Ressources sanitaires consommées |
+|---|---|---|---|
+| L’assurance publique reprend un remboursement complémentaire existant | Dépense publique en hausse à prestation constante. | Prime privée susceptible de baisser à l’échéance. | Identiques pour le soin déjà délivré. Le traitement administratif change. |
+| L’assurance publique reprend un reste à charge déjà payé | Dépense publique en hausse. | Paiement direct en baisse pour le patient concerné. | Identiques à volume et tarif constants. |
+| Un patient auparavant empêché reçoit un soin | Hausse correspondant à la part couverte. | Gain d’accès, avec éventuel paiement résiduel. | Temps clinique, médicaments et équipements supplémentaires, ou déplacement d’un autre patient en cas de saturation. |
+| Une double liquidation disparaît | Les coûts publics peuvent augmenter si l’opérateur reprend des tâches. | Les coûts privés diminuent selon les fonctions supprimées et la baisse réelle des primes. | Gain net limité au travail et aux autres moyens effectivement libérés. |
+| Une prestation d’aide remplace des heures familiales | Dépense publique ou paiement privé professionnel en hausse. | Temps libéré pour l’aidant, participation éventuelle du ménage. | Hausse du travail professionnel et baisse du travail informel à comptabiliser séparément. |
+
+**Identité de calcul.** À tarifs et volumes de départ connus, le transfert brut vers le public est la somme, par acte, du volume initial multiplié par l’augmentation du remboursement public unitaire. Le supplément de soins est la variation du volume effectivement délivré multipliée par le coût marginal complet. Isoler ensuite les changements de prix, de qualité, de codage et de composition des patients.
+
+### 7.2. Grande Sécurité sociale — Périmètre large et référence restreinte
+
+**Périmètre large.** L’assurance publique devient le financeur de référence des soins courants, des séjours hospitaliers et des médicaments compris dans le panier. La décision publique porte sur les tarifs opposables, la couverture des affections chroniques, les participations résiduelles et le traitement des dépassements. Les garanties supplémentaires conservent une possibilité de contractualisation. Un remboursement intégral du tarif de référence peut laisser subsister un écart important avec le prix facturé.
+
+**Référence restreinte.** Le panier public limité conserve son rôle de transition et de comparaison. L’évaluer sur les mêmes bénéficiaires, avec les mêmes conventions de prix et de volumes. Pour passer à la couverture large, ajouter les postes transférés, retrancher les garanties déjà publiques, réestimer les primes résiduelles et calculer la demande supplémentaire par décile et territoire. Les deux périmètres correspondent à la même variante institutionnelle.
+
+**Repère français documenté.** Dans le scénario d’extension des remboursements étudié en 2022 par le HCAAM, les simulations de la DREES donnent 18,8 Md€ de remboursements publics supplémentaires, y compris les participations forfaitaires et franchises dans l’hypothèse citée, pour un coût total de 22,5 Md€ pour les finances publiques. La perte de taxe de solidarité additionnelle (TSA) atteint 3,6 Md€ et l’effet net des dispositifs d’incitation à la complémentaire environ 0,13 Md€. Le HCAAM retient aussi une restitution annuelle aux ménages de 5,4 Md€ de frais de gestion sous ses hypothèses. Ces valeurs historiques sont arrondies et dépendent du panier et des conventions de la simulation. Elles ne constituent ni un chiffrage en euros 2026 ni une recette publique acquise. [HCAAM, rapport de janvier 2022](https://www.strategie-plan.gouv.fr/publications/quatre-scenarios-polaires-devolution-de-larticulation-entre-securite-sociale-assurance) · [Simulations DREES pour le HCAAM, annexe financière, 2022](https://www.strategie-plan.gouv.fr/files/files/Publications/2021%20SP/2022-01-14%20-%20HCAAM%20-%20Quatre%20sc%C3%A9narios%20polaires%20d%27%C3%A9volution%20de%20l%27articulation/rapport_hcaam-_quatre_scenarios_articulation_amo-amc_-_janvier_2022_0.pdf#page=134) · [Audition au Sénat, 2022](https://www.senat.fr/compte-rendu-commissions/20220228/commissions.pdf#page=139)
+
+### 7.3. Gestion des complémentaires et transition professionnelle
+
+En 2024, les dépenses de gestion du système de santé atteignent 16,9 Md€ courants, soit 5,1 % de la DCSi. Les complémentaires en représentent 52 %. Leurs charges de gestion atteignent 8,8 Md€, soit 18,8 % des cotisations, avec 20,7 % pour les contrats individuels et 17 % pour les contrats collectifs. En proportion des cotisations, la DREES distingue environ 3,9 % de gestion des prestations, 7,7 % d’acquisition et 7,3 % d’administration. Les arrondis expliquent l’écart avec le total. [DREES, comptes 2024, dépenses de gestion, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024_MEL.pdf#page=140) · [DREES, ventilation des frais, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf#page=142)
+
+| Fonction | Devenir possible | Mesure de l’économie effective |
+|---|---|---|
+| Acquisition, publicité et renouvellement | Réduction sur les garanties disparues, maintien sur le marché supplémentaire. | Dépenses évitées après extinction des contrats et éventuel redéploiement commercial. |
+| Liquidation, contrôle et réclamations | Suppression de certains doubles traitements et reprise publique des fonctions nécessaires. | Coût avant réforme moins coût public supplémentaire et coût privé résiduel, à volume comparable. |
+| Accueil, prévention, réseaux, lutte contre la fraude | Maintien, transfert ou remplacement selon le panier. | Comparer les coûts à service et délai équivalents, y compris le temps administratif des professionnels. |
+| Systèmes d’information et emplois | Double fonctionnement temporaire, reprise des historiques, formation, reclassement et départs. | Distinguer investissements, dépenses temporaires de personnel, indemnités et coûts récurrents de maintenance. |
+
+**[Estimation ordre de grandeur]** Économie annuelle nette de gestion à régime stabilisé = charges privées réellement supprimées − coûts publics additionnels de liquidation et de contrôle − nouvelles charges de coordination hors des deux financeurs. Les dépenses de transition figurent dans les exercices où elles interviennent. Les 8,8 Md€ constituent le montant observé de l’activité de gestion complémentaire en 2024. Affecter d’office cette totalité au financement de la réforme surestimerait les ressources disponibles.
+
+### 7.4. Assiettes, rendement, incidence et calendrier des recettes
+
+**Cotisations.** Distinguer l’assiette salariale déplafonnée soumise au prélèvement, les revenus professionnels des indépendants, les pensions et les autres revenus éventuellement retenus. Pour chaque assiette, préciser les exonérations, seuils, plafonds, abattements, recouvrements et compensations. Le rendement d’un point sur une assiette nette de 100 Md€ est de 1 Md€ avant interactions fiscales. Ce calcul d’unité ne préjuge pas du montant de l’assiette française mobilisable.
+
+**[Estimation ordre de grandeur]** Rendement brut annuel en Md€ 2026 = somme des assiettes nettes en Md€ 2026 × taux additionnels × fractions d’année applicables × taux de recouvrement. Rendement consolidé = rendement brut − pertes d’impôt liées à la déductibilité − baisses d’autres prélèvements + recettes récupérées sur les anciens avantages − compensations versées hors administrations publiques. Traiter séparément les effets de comportement.
+
+**Déductibilité et incidence.** Le régime français prévoit une participation minimale de l’employeur à la couverture collective obligatoire. Le traitement fiscal distingue les contributions patronales de santé et les cotisations salariales obligatoires déductibles sous conditions et plafonds. Le nouveau prélèvement doit préciser son propre régime fiscal. Simuler séparément l’effet immédiat sur le salaire net, le revenu imposable, le coût employeur et les pensions. À moyen terme, l’évolution des salaires, des marges, des prix et de l’emploi détermine qui supporte la charge. [Code de la sécurité sociale, article L. 911-7, version 2026](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006745462/2026-12-12) · [Code général des impôts, article 83, version consultée en 2026](https://www.legifrance.gouv.fr/WAspad/UnArticleDeCode?art=83&code=CGIMPO00.rcv)
+
+**Compensation de la TSA.** Le taux de droit commun de référence des contrats santé responsables est de 13,27 %. Le rendement perdu dépend de la baisse des cotisations taxables effectivement émises et du taux applicable à chaque contrat. [Sécurité sociale, annexe au PLACSS 2024, 2025, p. 413](https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLACSS/2024/PLACSS2024-Annexe2.pdf#page=413)
+
+**[Estimation ordre de grandeur]** Perte annuelle de TSA = somme, par catégorie de contrat et mois d’effet, de la baisse de cotisations hors taxe × taux de TSA applicable × fraction de l’exercice concernée. Conserver dans l’assiette les garanties supplémentaires. Caler la compensation sur les échéances, avenants, résiliations et régularisations observés. Distinguer la perte en droits constatés du décalage d’encaissement. La recette de remplacement doit démarrer au rythme de la perte effective. Pendant la coexistence des contrats et du nouveau prélèvement, publier le cumul payé par ménage et par employeur.
+
+### 7.5. Coûts unitaires, volumes et contrôle de la prestation
+
+Les volumes ci-dessous servent à convertir des besoins en ressources. Les exemples arithmétiques ne fixent aucun plafond politique aux quatre visions.
+
+| Poste | Référence vérifiée et calcul | Indicateur de service rendu |
+|---|---|---|
+| Psychothérapie de ville | Mon soutien psy rémunère 50 € la séance, avec une évaluation et jusqu’à onze suivis par parcours annuel initial. **[Estimation ordre de grandeur]** 1 million de séances supplémentaires × 50 € = 0,050 Md€ de prestations au tarif indiqué. Déduire les séances déjà couvertes et distinguer la part publique de la part complémentaire. [Assurance maladie, tarif depuis juin 2024](https://www.ameli.fr/assure/remboursements/rembourse/remboursement-seance-psychologue-mon-soutien-psy) · [Assurance maladie, 2025](https://www.assurance-maladie.ameli.fr/presse/2025-04-01-cp-mon-soutien-psy) | Personnes commençant un traitement, délai entre séances, parcours terminés, amélioration et accès des jeunes. |
+| Aide à domicile | La CNSA publie en 2026 un tarif de 25 € par heure pour le service prestataire au titre de la PCH. **[Estimation ordre de grandeur]** 10 millions d’heures × 25 € = 0,250 Md€. Tester le coût complet propre à l’APA, aux nuits, aux trajets et aux territoires peu denses. [CNSA, tarifs PCH, décembre 2026](https://www.cnsa.fr/sites/default/files/2026-12/Tarifs-PCH-1er-decembre-2026.pdf#page=1) | Heures réalisées et payées, visites manquées, amplitude horaire, heures restant à la charge des familles. |
+| Répit | La majoration maximale annuelle d’APA pour le répit de l’aidant atteint 583,52 € au 1er janvier 2026. **[Estimation ordre de grandeur]** 100 000 majorations intégralement consommées × 583,52 € = 0,0584 Md€. Pour un droit en jours, calculer séparément journées délivrées × coût complet de la modalité retenue. [CNSA, barèmes APA, 2026](https://www.cnsa.fr/sites/default/files/2026-01/Tarifs-APA-1er-janvier-2026.pdf#page=1) | Délai de relève, jours réellement pris, épuisement et activité professionnelle des proches. |
+| Adaptation des logements | L’Anah rapporte 37 069 logements adaptés et 207,5 M€ d’aides en 2024, soit 5 596 € d’aide moyenne par logement. **[Estimation ordre de grandeur]** 10 000 logements supplémentaires × 5 596 € = 0,056 Md€ aux prix de 2024 avant actualisation. Distinguer aide publique et coût total des travaux. [Anah, chiffres clés 2024, 2025](https://www.anah.gouv.fr/document/chiffres-cles-2024#page=2) | Logements achevés, délai avant travaux, capacité à utiliser le logement, chutes et maintien à domicile souhaité. |
+| Reconversion hospitalière | **[Estimation ordre de grandeur]** Sites transformés × coût des travaux et équipements + mois de coexistence × charges mensuelles supplémentaires + agents concernés × coût de formation et mobilité. | Capacité de remplacement ouverte avant conversion, trajets, sécurité nocturne et maintien des personnels. |
+| Liquidation publique et informatique | **[Estimation ordre de grandeur]** Flux repris × coût marginal de traitement + dossiers complexes × temps de gestion × coût horaire + interfaces à migrer × coût unitaire + durée du double fonctionnement × coût mensuel. | Délai de remboursement, rejets erronés, interruptions de droits et temps administratif des cabinets. |
+| Sécurité pharmaceutique | **[Estimation ordre de grandeur]** Quantités sécurisées × surcoût contractuel de fiabilité + stockage + pertes par péremption + coût de qualification des fournisseurs supplémentaires. Isoler la variation initiale des stocks. | Journées-patients sans traitement, durée des ruptures et disponibilité d’une substitution clinique adaptée. |
+
+Les montants unitaires officiels correspondent à des tarifs, plafonds ou aides moyennes de champs différents. Pour chaque mesure, publier le volume de départ, le volume additionnel, le coût complet, le taux de réalisation et la fraction supportée par les administrations publiques. Convertir les valeurs antérieures à 2026 avec l’indice correspondant au poste avant agrégation.
+
+### 7.6. Lecture consolidée des quatre chiffrages
+
+**Limite documentaire.** La note V1 fournie ne contient ni les montants des quatre variantes ni les assiettes propres au panier restreint. L’accès en lecture au dossier et au manifeste a été bloqué. Les dépenses, recettes, soldes centraux et fourchettes du corpus restent donc à rapprocher de la grille ci-dessous. Les repères du HCAAM et les exemples unitaires ne peuvent pas leur être substitués.
+
+| Variante | Dépenses à reprendre en `min / central / max` | Recettes et redéploiements à reprendre | Solde central du corpus |
+|---|---|---|---|
+| 1. Réseau hospitalier d’État | Gardes, équipes, médicaments, reconversions, équipements et double fonctionnement. | Ressources affectées, tarifs remplacés et dépenses réellement évitées après conversion. | Non vérifiable dans la V1 transmise. |
+| 2. Grande Sécurité sociale | Panier restreint de référence, puis extension aux soins courants, hospitaliers et pharmaceutiques. Isoler substitution, recours nouveau, gestion et transition. | Cotisations par assiette, compensation de TSA, incidence fiscale et économies publiques nettes documentées. | Non vérifiable pour le panier restreint. Extension large à chiffrer sur assiettes françaises actualisées. |
+| 3. Responsabilité territoriale | Équipes, centres salariés, délégations, prévention, psychothérapies et coordination. | Ressources affectées, aides remplacées et économies de soins observées dans les exercices concernés. | Non vérifiable dans la V1 transmise. |
+| 4. Autonomie choisie | Heures professionnelles, répit, adaptation, établissements, formation et remplacement. | Recettes d’autonomie, concours locaux et redéploiements consolidés. | Non vérifiable dans la V1 transmise. |
+
+**Conventions macro-budgétaires.** Présenter les flux annuels de fonctionnement, les investissements en actifs durables, les transferts et les recettes supplémentaires en Md€ constants 2026. Décrire séparément le coût temporaire cumulé, le pic annuel de trésorerie et le régime de croisière à cinq ans. Pour chaque scénario cohérent, calculer la variation de solde public par `recettes supplémentaires − dépenses supplémentaires nettes des dépenses supprimées`. Une valeur négative augmente le besoin de financement. Documenter les droits constatés, consolider les transferts internes aux administrations et distinguer la production publique des prestations achetées pour les ménages. L’investissement pèse sur le besoin de financement à sa réalisation selon les conventions de comptabilité nationale. [Eurostat, SEC 2010, chapitre 20, comptes des administrations publiques](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/)
+
+Pour la prévention, conserver trois colonnes distinctes dans chaque simulation. La première mesure les années de vie et incapacités évitées. La deuxième valorise les bénéfices sociaux, dont l’activité des proches et les journées de travail préservées. La troisième recense les dépenses récupérables dans l’ONDAM, après coût du programme, avec échéance et financeur. Une baisse des admissions peut d’abord réduire l’attente ou libérer des soignants. Seule la fraction qui réduit effectivement une dépense entre dans le solde.
+
+## 8. Cadre juridique et conditions de mise en œuvre
+
+| Texte vérifié | Portée pour une réforme française |
 |---|---|
-| [Loi n° 2019-774 du 24 juillet 2019](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000038821260/2026-02-09) | Réorganisation des études médicales et transformation du système de santé. |
-| [Loi n° 2020-992 du 7 août 2020](https://www.legifrance.gouv.fr/eli/loi/2020/8/7/2020-992/jo/texte) | Création juridique de la branche autonomie. |
-| [Décret n° 2021-349 du 30 mars 2021](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT00004330627) | Obligations de stocks de sécurité et gestion des pénuries de médicaments. |
-| [Directive 2011/24/UE](https://eur-lex.europa.eu/eli/dir/2011/24/oj?locale=fr) | Droits des patients bénéficiant de soins transfrontaliers. |
-| [Règlement UE 2022/123](https://eur-lex.europa.eu/eli/reg/2022/123/oj?locale=fr) | Renforcement du rôle européen de surveillance et de gestion des pénuries sanitaires. |
-| [Règlement UE 2025/327](https://eur-lex.europa.eu/eli/reg/2025/327/oj/fra) | Espace européen des données de santé, interopérabilité et encadrement de leur réutilisation. |
+| [Loi n° 2019-774 du 24 juillet 2019, version du 9 février 2026](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000038821260/2026-02-09) | Réorganisation des études médicales et transformation du système de santé. Distinguer capacités universitaires, terrains de stage, durée de formation et localisation des professionnels. |
+| [Loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l’autonomie](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042219376/) | Création de la branche autonomie et reconnaissance du soutien à l’autonomie. Préciser les responsabilités respectives de la CNSA et des départements dans l’exécution des droits. |
+| [Décret n° 2021-349 du 30 mars 2021](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT00004330627) | Stocks de sécurité pour le marché national. Articuler les obligations avec la criticité, les alternatives et la durée de remise en production. |
+| [Directive 2011/24/UE](https://eur-lex.europa.eu/eli/dir/2011/24/oj?locale=fr) | Droits des patients en matière de soins transfrontaliers. Intégrer autorisations, remboursement et information dans le nouveau panier public. |
+| [Règlement (UE) 2022/123](https://eur-lex.europa.eu/eli/reg/2022/123/oj?locale=fr) | Rôle de l’Agence européenne des médicaments dans la préparation aux crises et la surveillance des pénuries. Coordonner les remontées nationales et européennes. |
+| [Règlement (UE) 2025/327](https://eur-lex.europa.eu/eli/reg/2025/327/oj/fra) | Espace européen des données de santé. Prévoir l’application progressive des obligations d’interopérabilité, d’accès et de réutilisation des données. |
 
-Pour le médicament, la politique tarifaire doit intégrer la sécurité d'approvisionnement. Les économies immédiates obtenues sur les prix peuvent fragiliser les incitations à maintenir des capacités industrielles redondantes. Des obligations de stocks proportionnées à la criticité et des marchés valorisant la fiabilité des fournisseurs constituent deux instruments distincts à évaluer.
+Pour les médicaments, séparer trois décisions. Le prix rémunère le produit. Le contrat d’achat peut rémunérer une capacité de secours vérifiable. Le stock couvre une période de rupture. Évaluer chacun selon les journées de traitement sécurisées, le nombre de sources réellement indépendantes, les délais de reprise et les pertes par péremption. Vérifier que les alternatives disposent elles-mêmes de volumes suffisants lorsqu’une rupture déplace la demande.
 
-## 5. Bilan épistémologique et implications pour 2027–2037
+## 9. Dépendances et effets de bord
+
+| Identifiant officiel | Dépendances entrantes | Effets sortants à consolider |
+|---|---|---|
+| `06-travail-retraites` | Formation, rémunération, horaires de nuit, pénibilité, mobilité et fidélisation. | Effets des cotisations sur les salaires, reconversion des salariés des complémentaires et des hôpitaux, emploi des proches aidants. |
+| `11-drogues-addictions` | Prévention et accompagnement des personnes exposées aux addictions. | Activité des urgences et de la psychiatrie, continuité après hospitalisation, dépenses évitées à attribuer une seule fois. |
+| `12-fiscalite-finances-publiques` | Assiettes, déductibilité, compensation de TSA, trajectoire de l’ONDAM et financement des transitions. | Variation des prélèvements, substitution aux primes privées, besoin de financement consolidé et effets redistributifs. |
+| `13-agriculture-alimentation` | Fiscalité nutritionnelle, reformulation et accès à une alimentation adaptée. | Évolution des maladies chroniques, écarts sociaux de prévention et délais d’apparition des gains sanitaires. |
+| `14-numerique-ia` | Interopérabilité, identité, disponibilité des systèmes et accès assisté aux démarches. | Coûts de migration, temps administratif libéré, suivi des ruptures de parcours et des stocks. |
+| `17-immigration-integration` | Reconnaissance des qualifications, accompagnement linguistique et accès à l’exercice. | Fidélisation des professionnels recrutés, charge de supervision et effets sur les territoires d’origine. |
+
+## 10. Bilan épistémologique et arbitrages pour 2027–2037
 
 ### Faits établis
 
-- Les modalités de rémunération influencent les volumes de soins produits.
-- Le transfert encadré de certaines tâches médicales est cliniquement viable.
-- Plusieurs interventions préventives présentent un rendement socio-économique élevé.
-- La réduction du recours aux établissements implique des besoins supplémentaires d'accompagnement à domicile.
+- Les modalités de paiement influencent les volumes hospitaliers. Les sorties et la durée moyenne de séjour peuvent évoluer différemment.
+- Des infirmiers formés peuvent assurer certaines consultations de premier recours avec des résultats cliniques comparables. Le temps par consultation et la fréquence des suivis peuvent augmenter.
+- La baisse du reste à charge améliore certains recours et l’observance dans des populations identifiées. Les effets sur les résultats cliniques dépendent de l’indication et de l’offre disponible.
+- La préparation des sorties réduit modestement les réadmissions dans les populations étudiées. Le maintien à domicile exige des interventions professionnelles et familiales dont la répartition varie avec la gravité.
+- Les dépenses publiques peuvent augmenter fortement lors d’un changement de payeur alors que les mêmes soins continuent d’être produits. Une économie réelle suppose la suppression d’une tâche, d’un achat ou d’une capacité devenue superflue.
 
-### Incertitudes
+### Incertitudes à lever
 
-- Économies nettes d'une unification des financeurs français.
-- Proportion optimale du financement hospitalier indépendante de l'activité.
-- Effets durables d'une régulation contraignante des installations médicales.
-- Capacité réelle des familles et des services professionnels à absorber le vieillissement démographique.
+- Quel panier unifié réduit le plus les inégalités de recours, compte tenu des dépassements, de l’offre disponible et de la baisse effective des primes ?
+- Combien d’heures de gestion peuvent être libérées après reprise des fonctions indispensables et quelle part de ces gains revient aux ménages, aux employeurs ou aux administrations ?
+- Quelle part de financement indépendant des volumes garantit les gardes et la sécurité sans allonger l’attente ?
+- Dans quels bassins la régulation des installations augmente-t-elle durablement le temps soignant, une fois pris en compte les déplacements de professionnels ?
+- Quelle quantité d’aide à domicile peut être produite, à quels horaires et avec quelle charge résiduelle pour les proches ?
+- Quels gains de prévention se traduisent à cinq ou dix ans par une dépense évitée, une capacité disponible ou une amélioration de la santé sans réduction budgétaire ?
 
-### Arbitrages normatifs
+### Choix normatifs
 
-- Liberté d'installation des professionnels et égalité territoriale d'accès.
-- Proximité hospitalière et concentration des compétences spécialisées.
-- Solidarité fiscale et responsabilité financière individuelle.
-- Financement collectif de l'autonomie et contribution des familles.
+La **garantie hospitalière d’État** privilégie la permanence et la sécurité collective, au prix d’une concentration de certaines compétences et de décisions nationales sur les sites. La **Grande Sécurité sociale** privilégie la solidarité par le revenu et l’unité des droits, au prix d’une réduction du rôle contractuel des complémentaires et d’une redistribution entre ménages et employeurs. La **responsabilité territoriale** confie aux équipes et aux élus une part du pouvoir d’organisation, avec des obligations nouvelles pour les professionnels et un risque de disparités administratives. L’**autonomie choisie** donne priorité aux préférences de la personne et à la protection des proches, avec un besoin durable de main-d’œuvre et de financement collectif.
 
-Les variantes françaises devront intégrer les contraintes de main-d'œuvre (`06-travail-retraites`, `17-immigration-integration`), de financement (`12-fiscalite-finances-publiques`), de prévention (`11-drogues-addictions`, `13-agriculture-alimentation`) et d'interopérabilité numérique (`14-numerique-ia`). Les résultats étrangers éclairent les mécanismes envisageables, tandis que leurs effets budgétaires français nécessitent une estimation propre des populations concernées, des coûts unitaires et des transferts entre financeurs.
+Le choix entre ces quatre visions engage la répartition du pouvoir de décision et des contraintes de temps. La comparaison doit rendre visibles, pour chaque groupe social et chaque territoire, les soins obtenus, les délais subis, le travail professionnel et familial mobilisé, puis la contribution demandée à chacun.

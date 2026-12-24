@@ -1,600 +1,429 @@
-# 08 — Santé et autonomie — Audit contradictoire des quatre variantes
+## Résumé structuré (handoff)
 
-**Note 04 · Décembre 2026 · Horizon 2027–2037**
+- **`objections_bloquantes`**
+  - **V1 — Réseau hospitalier d’État.** Les 30 000 ETP centraux ne garantissent aucune permanence sans ventilation par qualification et par relève. Une reconversion sans capacité de secours éprouvée expose les patients à une perte de chance. Les compensations hospitalières doivent respecter le nouveau régime européen des services d’intérêt économique général.
+  - **V2 — Grande Sécurité sociale.** Le panier large est institutionnellement défendable. Sa borne haute excède les remboursements complémentaires observés sur les postes explicitement désignés. L’assiette salariale de 1 000 Md€ dépasse celle des seuls employeurs privés du régime général. La suppression des couvertures collectives exige une transition législative et contractuelle.
+  - **V3 — Responsabilité territoriale.** Le conventionnement sélectif suppose une base législative, une démonstration de proportionnalité et un dispositif cohérent. Les 8 millions de séances psychologiques supplémentaires exigent une capacité professionnelle distincte des centres salariés.
+  - **V4 — Autonomie choisie.** Les 140 millions d’heures centrales mobilisent environ 140 000 ETP directs sous l’hypothèse retenue. Le financement des places permanentes, des remplacements et du coût complet des tournées demeure insuffisamment démontré.
+- **`risques_chiffrage`**
+  - Les quatre soldes centraux V1 sont arithmétiquement cohérents sous leurs hypothèses, respectivement −1,70 / −8,20 / −1,20 / −2,22 Md€ 2026/an. Leur rendement fiscal, leur exécution physique et leur trajectoire cumulée restent conditionnels.
+  - V2 concentre les risques de double compte entre transfert de payeur, primes privées, TSA, gestion et recours nouveaux. V4 concentre le risque d’écart entre droit accordé et prestation livrée. V1 et V3 peuvent rémunérer deux fois des capacités existantes.
+- **`angles_morts_intersectoriels`**
+  - Recrutement, formation, salaires et mobilité avec `06-travail-retraites`, `07-education-recherche`, `17-immigration-integration`. Financement et gouvernance avec `12-fiscalite-finances-publiques`, `16-institutions-decentralisation`, `14-numerique-ia`.
+  - Implantations, transports, logement et approvisionnement avec `02-industrie-souverainete`, `04-transports-mobilites`, `05-logement-urbanisme`, `15-culture-tourisme-amenagement`, `18-europe-politique-etrangere`. Prévention et psychiatrie avec `11-drogues-addictions`, `13-agriculture-alimentation`. Quatre identifiants supplémentaires restent à contrôler dans la taxonomie inaccessible en lecture.
 
-> **Avis général : révision substantielle avant rédaction définitive.** Les quatre philosophies sont défendables. Les quatre équilibres financiers présentés reposent cependant sur une assiette sociale sous-évaluée. Le panier B reprend des prestations insuffisamment identifiées, le budget C suppose une fongibilité juridique et comptable à construire, et le droit D exige une augmentation considérable de la main-d’œuvre disponible. A reste la variante dont les engagements peuvent le plus facilement être ajustés aux capacités effectivement constatées.
+# Audit contradictoire — 08-sante-autonomie
 
-Les références statistiques historiques ci-dessous sont exprimées en euros courants de leur millésime. Les simulations prospectives sont exprimées en **Md€ constants 2026 par an, en 2032**, sauf mention explicite d’un cumul. Toutes les simulations sont des `[Estimation ordre de grandeur]`. Les contre-propositions constituent des hypothèses de programmation soumises à arbitrage.
+*Phase −1 — Horizon 2027–2037. Audit des quatre visions et des simulations de la note 03. Actualisation documentaire de décembre 2026.*
 
-L'audit repose sur la charte et les trois notes reproduites dans le dossier transmis. La lecture directe du dépôt et de `themes/taxonomy.json` étant bloquée, les interdépendances utilisent exclusivement les identifiants attestés dans le brief. L'exhaustivité des correspondances avec les dix-sept autres thèmes reste à contrôler.
+**Avis général.** Les quatre visions méritent de rester en compétition. La Grande Sécurité sociale doit conserver son ambition institutionnelle intégrale. Le principal défaut du dossier est l’absence de démonstration du passage entre argent mobilisé, professionnels disponibles et soins effectivement délivrés. La qualité du programme dépendra de sa capacité à rendre ces trois grandeurs simultanément vérifiables.
 
----
+**Réserve documentaire.** Les lectures locales de `AGENTS.md`, `taxonomy.json` et du répertoire thématique ont été bloquées. L’audit repose sur la charte et les trois notes intégralement reproduites dans le mandat. Il conserve les simulations transmises. Les anciens chiffrages absents de ces notes, notamment celui du panier restreint, restent à rapprocher du corpus original. Aucun montant de remplacement ne leur est attribué artificiellement.
 
-## 1. Conclusions exécutives
+## 1. Diagnostic contradictoire — Que produit le système de santé ?
 
-| Variante | Défaut déterminant | Gravité | Décision proposée |
-|---|---|---|---|
-| A — Disponibilité nationale | Absence de démonstration des recrutements nets et du coût complet des gardes | Élevée | Conserver avec ouverture conditionnelle des capacités |
-| B — Payeur public unique | Assiette des remboursements repris incompatible avec le cas courant, fiscalité des contrats insuffisamment documentée | Bloquante | Reconstruire le panier prestation par prestation |
-| C — Budget territorial | Confusion entre coordination contractuelle, transfert de compétence et liberté de redéploiement | Bloquante | Expérimenter une enveloppe marginale dérogatoire, sécuriser les droits existants |
-| D — Droit de tirage local | Besoin de main-d’œuvre disproportionné, subvention logement surévaluée, absence de véritable garantie de remplacement | Bloquante | Réduire les heures garanties et financer explicitement la continuité |
+### 1.1. Résultats sanitaires et droits effectifs
 
-### Trois conclusions qui modifient l’arbitrage politique
+La France obtient des résultats favorables sur plusieurs indicateurs de mortalité. Elle laisse simultanément une partie de sa population sans recours effectif. La coexistence de ces deux observations doit structurer le diagnostic.
 
-1. **Le principal obstacle financier commun tient au calibrage du prélèvement.** La Commission des comptes de la Sécurité sociale évalue à 7,4 Md€ le rendement théorique d'un point de cotisation patronale déplafonnée du secteur privé relevant du régime général en 2025. Les simulations utilisent implicitement 6 Md€. L'écart modifie substantiellement les soldes.
-2. **L'assurance ne crée aucune capacité médicale par elle-même.** Une consultation rendue gratuite dans un bassin saturé peut augmenter les délais, la sélection des patients et le recours aux dépassements hors convention. Un droit au domicile peut accroître les prix avant d'augmenter les heures disponibles.
-3. **La transformation de l'hôpital en système de parcours suppose de financer simultanément l'ancien et le nouveau dispositif pendant la transition.** Aucun des quatre tableaux ne reconstitue suffisamment cette période.
-
----
-
-## 2. Audit transversal des comptes, du financement et du droit
-
-### 2.1. Actualiser le diagnostic à partir des comptes 2025
-
-La [DREES, *Les dépenses de santé en 2025*, édition 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=24), constitue désormais la référence principale pour calibrer les transferts entre financeurs.
-
-| Agrégat | Observation | Conséquence pour les variantes |
-|---|---:|---|
-| Dépense courante de santé au sens international, 2025 | 353,2 Md€ | Ne constitue pas une assiette intégralement mobilisable par l'Assurance maladie |
-| Financement public de la DCSi, 2025 | 273,5 Md€, soit 77,4 % | Distinguer financement public, financement obligatoire et remboursement des soins |
-| Financement public de la CSBM, 2025 | 203,3 Md€, environ 79 % | Utiliser le millésime 2025 pour reconstruire B |
-| Soins de généralistes, 2025 | 12,072 Md€ | Plafond pertinent pour contrôler la vraisemblance du premier bloc |
-| Part complémentaire des soins de généralistes | 1,788 Md€ | Inférieure aux 2,25 Md€ repris au centre de B1 |
-| Part finale des ménages sur ces soins | 0,782 Md€ | Comprend des éléments qui ne disparaissent pas automatiquement au tarif opposable |
-| Gestion des organismes complémentaires, 2025 | 9,2 Md€ | Gisement brut privé, sans recette publique automatique |
-
-Sources détaillées : [DREES, 2026, financement des soins de généralistes, tableau 5](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=95) et [DREES, 2026, dépenses de gestion](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=183).
-
-**Correction indispensable.** Les stocks de déficits hospitaliers, les dépenses de santé mentale, la prévention institutionnelle et les dépenses médico-sociales ne doivent jamais être additionnés comme autant de besoins supplémentaires indépendants. Une dépense de psychothérapie peut déjà relever des comptes de ville. Une aide à la sortie peut déjà être financée par une caisse ou un département.
-
-### 2.2. L'assiette sociale de 600 Md€ doit être remplacée
-
-La [Commission des comptes de la Sécurité sociale, rapport de mai 2026, fiche 1.2](https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf#page=48), fournit un rendement théorique de 7,4 Md€ par point patronal privé en 2025, contre 10,8 Md€ pour l'ensemble des régimes de base. Elle anticipait une progression de 1,9 % de la masse salariale privée en 2026.
-
-**[Estimation ordre de grandeur]** Assiette implicite approchée pour 2026 :
-
-- Assiette 2025 équivalente à un point de cotisation déplafonnée = 7,4 / 0,01 = **740 Md€**.
-- Actualisation indicative = 740 × 1,019 = **754,06 Md€**.
-- Assiette de travail arrondie = **754 Md€**, maintenue constante en volume jusqu'en 2032 par prudence.
-
-Cette reconstruction demeure une approximation. La valeur théorique du point est arrondie, la prévision de printemps peut être révisée et le rendement d'une nouvelle contribution dépend de son champ légal.
-
-Il faut préciser le traitement de l'agriculture, des particuliers employeurs, des rémunérations exonérées, des travailleurs détachés, des plafonds éventuels et des allègements généraux. La réforme des allègements intervenue en 2026 impose notamment de vérifier si le nouveau prélèvement entre dans leur calcul. Une exonération supplémentaire peut déplacer une partie du coût vers le budget de l'État.
-
-#### Recalcul mécanique aux taux de la note 03
-
-**[Estimation ordre de grandeur]** Assiette commune de 754 Md€. Dépenses initiales inchangées. Pour B, application illustrative du taux ordinaire de TSA de 13,27 % aux primes supposées retirées.
-
-| Flux annuel 2032 | A | B | C | D |
-|---|---:|---:|---:|---:|
-| Taux patronal initial | 0,40 % | 0,85 % | 0,35 % | 0,65 % |
-| Produit brut recalculé | 3,016 | 6,409 | 2,639 | 4,901 |
-| Dépenses centrales initiales | 2,300 | 4,650 | 2,100 | 3,850 |
-| Perte centrale de TSA | 0 | 0,299 | 0 | 0 |
-| **Solde central recalculé** | **+0,716** | **+1,460** | **+0,539** | **+1,051** |
-| Solde au déploiement minimal | +1,416 | +3,210 | +1,239 | +2,351 |
-| Solde au déploiement maximal | +0,016 | −0,289 | −0,161 | −0,249 |
-
-Les excédents apparents ne constituent aucune économie d'efficience. Ils résultent d'un prélèvement supérieur au coût simulé. Le programme doit choisir entre diminution du taux, constitution d'une marge de sécurité et contribution explicite au redressement des comptes sociaux.
-
-La fiscalité des complémentaires doit être reconstituée par type de contrat. La [DREES, rapport 2025 sur les organismes complémentaires, principaux enseignements](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Principaux%20enseignements.pdf#page=3), documente le taux de 13,27 % dans le cas général. Il ne faut pas le présenter comme le taux effectif universel de toutes les garanties en 2032.
-
-### 2.3. Le coût économique du financement patronal reste occulté
-
-Les quatre variantes font payer le même facteur de production, le travail salarié privé. Les établissements privés de soins, les associations d'aide à domicile et les entreprises employant des salariés modestes contribuent donc eux-mêmes au financement de l'expansion sanitaire.
-
-**[Estimation ordre de grandeur]** Pour une rémunération annuelle brute de 30 000 €, hors interaction avec les exonérations, la charge directe supplémentaire atteint respectivement 120 €, 255 €, 105 € et 195 € par salarié.
-
-Trois effets doivent être simulés avec `06-travail-retraites` et `12-fiscalite-finances-publiques` :
-
-- ralentissement éventuel de la croissance des salaires bruts et de l'emploi ;
-- répercussion sur les tarifs facturés aux financeurs publics par les prestataires médico-sociaux ;
-- diminution éventuelle du bénéfice imposable des employeurs, avec incidence sur l'impôt sur les sociétés.
-
-Le rendement statique constitue donc un produit brut de premier tour. Il serait imprudent de retenir une élasticité uniforme ou de financer l'équilibre par des gains futurs de productivité encore inconnus.
-
-### 2.4. SEC 2010, investissement et besoin de financement
-
-La distinction essentielle porte sur le **besoin de financement au sens de la comptabilité nationale** et le besoin de trésorerie. Le premier correspond au solde B.9 lorsqu'il est négatif. Le déficit public et le besoin de financement des administrations publiques au sens SEC ne constituent donc pas deux charges à additionner.
-
-[Eurostat, *Government finance statistics*, rubrique méthodologique](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Government_finance_statistics), confirme que les dépenses en capital, notamment la formation brute de capital fixe, entrent dans le calcul du solde public. Voir également [Insee, méthodologie des comptes nationaux, compte de capital et solde B.9, 2018](https://recherche-naf.insee.fr/fr/metadonnees/source/fichier/Tome_2_CRM_base_2014_20181022.pdf#page=19).
-
-| Opération | Traitement à retenir |
+| Fait établi | Interprétation et épreuve à imposer |
 |---|---|
-| Salaire d'une équipe publique | Rémunération des salariés, fonctionnement consolidé |
-| Achat de prestations de santé auprès d'un producteur marchand pour un assuré | Transfert social en nature selon le circuit institutionnel |
-| Dotation d'une caisse à un hôpital public classé en APU | Élimination du flux interne et comptabilisation des dépenses finales |
-| Équipement public durable et logiciel immobilisable | Formation brute de capital fixe, avec effet sur le solde de l'exercice concerné |
-| Maintenance et abonnement informatique | Consommation intermédiaire, fonctionnement |
-| Subvention pour adapter un logement privé | Transfert en capital si les conditions correspondantes sont réunies |
-| Stock appartenant économiquement au fournisseur | Achat du service de disponibilité, sous réserve de la réalité du transfert de risques |
-| Prêt remboursable à conditions normales | Opération financière, sauf composante assimilable à un transfert |
+| L’OCDE rapporte 114 décès évitables par la prévention et 48 par les traitements pour 100 000 habitants en France, contre 145 et 77 en moyenne. Les besoins médicaux insatisfaits concernent toutefois 4,1 % des personnes, contre 3,4 % en moyenne. [OCDE, 2025](https://www.oecd.org/en/publications/health-at-a-glance-2025_15a55280-en/france_fea63dd5-en.html) | Décomposer le renoncement entre prix, distance, attente et absence d’offre. Mesurer les complications et les incapacités liées au retard de traitement. |
+| À 65 ans, l’espérance de vie sans incapacité atteint 11,8 ans chez les femmes et 10,5 ans chez les hommes en 2024. [DREES, 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-01/ER1363_esperance_de_vie_sans_incapacit%C3%A9_0.pdf#page=1) | Suivre les années vécues avec limitation, l’autonomie fonctionnelle et les écarts sociaux. Une hausse de la survie peut également accroître les besoins d’accompagnement. |
+| Les écarts de longévité selon le niveau de vie demeurent considérables. En 2020–2024, à 50 ans, la mortalité masculine annuelle atteint 8,3 ‰ parmi les 5 % les plus modestes contre 1,2 ‰ parmi les 5 % les plus aisés. [Insee, 2025](https://www.insee.fr/fr/statistiques/8679561) | Ajuster les comparaisons territoriales sur l’âge et la morbidité. Conserver séparément les écarts bruts qui décrivent l’inégalité vécue. |
 
-La note 03 résiste globalement au test de l'amortissement et des transferts internes. Elle échoue toutefois à démontrer que tous les producteurs concernés sont correctement sectorisés et que toutes les factures remplacées sont effectivement supprimées.
+**Incertitude causale.** Une amélioration nationale de la longévité ne permet pas d’attribuer un résultat à la seule organisation médicale. Travail, alimentation, exposition environnementale, logement et revenu interviennent conjointement. L’évaluation doit préserver les résultats finaux tout en suivant des mécanismes intermédiaires plus directement attribuables aux réformes.
 
-Une reprise de dette hospitalière, une garantie publique ou une avance de trésorerie devraient faire l'objet d'un tableau supplémentaire. Leur absence dans le projet permet de retenir zéro opération nouvelle de cette nature. Elle ne démontre aucunement l'absence de tension de trésorerie.
+### 1.2. Capacités physiques et humaines
 
-### 2.5. Le calendrier 2027–2032 n'est pas un budget quinquennal
+Fin 2024, la France dispose de 367 300 lits d’hospitalisation complète et de 91 200 places d’hospitalisation partielle. Les lits diminuent de 0,5 % en un an. Ces effectifs administratifs renseignent imparfaitement sur les capacités disponibles pendant une garde difficile. [DREES, enquête SAE, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-11/ER1353%20-%20SAE%20-%20MEL2.pdf#page=3)
 
-Le lancement en 2027 suivi de l'année pleine 2032 couvre six exercices calendaires. La convention recommandée est une préparation en 2027, puis cinq exercices de montée en charge entre 2028 et 2032.
+Entre 2021 et 2031, le nombre de personnes de 75 à 84 ans en perte d’autonomie progresserait de 42 %. À pratiques d’entrée en établissement inchangées, la DREES projette 202 000 ETP supplémentaires entre 2021 et 2050, dont 60 000 aides à domicile et 142 000 aides-soignants en Ehpad. Les hypothèses de V4 dépassent donc très rapidement les besoins supplémentaires de domicile de cette trajectoire particulière. Cette divergence doit être expliquée par l’intensification du service, les substitutions et le rattrapage des besoins insatisfaits. [Insee-DREES, 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/IP_perte_autonomie.pdf#page=2) · [DREES, modèle LIVIA, 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-02/ER1365_LIVIA_MEL.pdf#page=6)
 
-**[Estimation ordre de grandeur]** Test standardisé sur les dépenses centrales initiales. Hypothèse de réalisation de 20 %, 40 %, 60 %, 80 % et 100 % du flux terminal. Le cumul vaut trois fois la dépense annuelle de 2032.
+**Exigence commune.** Reconstituer, par bassin et qualification, les heures payées, les heures directement consacrées aux patients, les vacances de postes, les départs, les remplacements et les pertes dans les services d’origine. Un infirmier recruté par un centre territorial peut simultanément détériorer la permanence hospitalière.
 
-| Variante | Dépenses 2032 | Cumul indicatif 2028–2032 | Dépenses 2033–2037 à régime constant |
-|---|---:|---:|---:|
-| A | 2,30 | 6,90 | 11,50 |
-| B | 4,65 | 13,95 | 23,25 |
-| C | 2,10 | 6,30 | 10,50 |
-| D | 3,85 | 11,55 | 19,25 |
+### 1.3. Ressources financières et périmètres
 
-Ces cumuls excluent les coûts préparatoires de 2027, les doubles fonctionnements temporaires et les variations démographiques. Ils illustrent la différence entre flux terminal et engagements pluriannuels. Une reconstruction par cohorte reste indispensable, notamment pour l'immobilier, les logiciels et les droits individuels.
+| Agrégat historique en euros courants | Contrôle associé |
+|---|---|
+| DCSi 2025 de 353,2 Md€, soit 11,8 % du PIB, dont 256,5 Md€ de CSBM. La DCSi inclut également 69,9 Md€ de soins de longue durée, 9,2 Md€ de prévention et 17,6 Md€ de gestion. | Rapprocher respectivement ces enveloppes des recours effectifs, des besoins d’aide, de la couverture préventive et des délais administratifs. [DREES, comptes 2025, édition 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=39) |
+| CSBM 2025 financée à hauteur de 203,3 Md€ par les administrations publiques, 33,5 Md€ par les complémentaires et 19,7 Md€ par les ménages. Sur la DCSi entière, les montants correspondants atteignent 273,5, 43,4 et 34,1 Md€, auxquels s’ajoutent 2,2 Md€ d’entreprises. | Construire le transfert de V2 par acte et financeur. La dépense publique fonctionnelle COFOG de santé atteint pour sa part 268 Md€. [DREES, 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=39) · [Insee, décembre 2026](https://www.insee.fr/fr/statistiques/9164148) |
+| Ancien millésime 2024 de 332,6 Md€ de DCSi, environ 255 Md€ de CSBM, 52,2 Md€ de soins de longue durée et 16,9 Md€ de gestion. Répartition de la CSBM de 79,4 % / 12,8 % / 7,8 %. | Conserver ces séries avec leur édition. Les modifications méthodologiques empêchent de déduire une explosion annuelle des besoins à partir du rapprochement brut. [DREES, édition 2025](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf#page=10) · [Insee, 2025](https://www.insee.fr/fr/statistiques/8612570) |
+| Branche maladie du régime général déficitaire de 13,8 Md€ en 2024 et 15,9 Md€ en 2025, comptes certifiés avec réserves. | Documenter les droits servis, la fiabilité des remboursements et les délais de prise en charge. [Cour des comptes, certification 2025, 2026](https://www.ccomptes.fr/sites/default/files/2026-05/20260513-Certification-comptes-Securite-sociale-2025_0.pdf#page=32) |
+| Déficit global hospitalier public de 2,4 Md€ en 2023, 2,9 Md€ en 2024 et première estimation de 2,3 Md€ en 2025. Le budget principal présente séparément une estimation provisoire de déficit de 2,6 Md€ en 2025. | Suivre reports, postes vacants, gardes découvertes et investissement. Conserver les deux estimations 2025 avec leurs champs. [DREES, secteur hospitalier, 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2010%20-%20Le%20secteur%20hospitalier.pdf#page=8) · [Cour des comptes, mai 2026](https://www.ccomptes.fr/sites/default/files/2026-05/20260527-RALFSS-2026_0.pdf#page=103) |
+| Santé mentale associée à 27,8 Md€ de remboursements en 2023. Branche autonomie dotée de 42 Md€ de ressources prévisionnelles en 2025, dont 88,8 % de CSG. | Mesurer le deuxième rendez-vous psychologique, les crises, les heures d’aide et le répit obtenu. Le champ autonomie comprend le handicap. [CNAM, 2025](https://www.assurance-maladie.ameli.fr/presse/2025-07-11-infopresse-data-pathologies) · [CNSA, 2025](https://www.cnsa.fr/presse/journee-de-solidarite-2025-un-engagement-collectif-renouvele-pour-lautonomie) |
 
-Les recettes doivent suivre un calendrier explicite. Lever immédiatement la totalité du prélèvement face à un recrutement progressif produit des excédents transitoires. Reporter sa perception après l'ouverture des droits produit un besoin de financement temporaire. Aucun multiplicateur macroéconomique documenté ne justifie ici une hypothèse générale d'autofinancement.
+**Correction indispensable.** L’édition 2026 des comptes de la santé décrit notamment une révision de 9,5 Md€ liée à la classification des soins de longue durée et l’intégration de dispositifs publics supplémentaires. Publier une série rétropolée avant toute attribution politique de la hausse. [DREES, annexe méthodologique, 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=232)
 
----
+## 2. V1 — Réseau hospitalier d’État
 
-## 3. Variante A — Service national de disponibilité des soins
+### 2.1. La permanence peut devenir une rente institutionnelle
 
-### 3.1. Effets pervers et comportements stratégiques
+**Promesse vérifiable.** Réduire le délai entre appel et traitement définitif, particulièrement la nuit dans les bassins éloignés, tout en améliorant les résultats cliniques.
 
-La capacité garantie rémunère une disponibilité difficile à observer. Un établissement peut déclarer une ligne de garde indispensable, affecter le personnel à plusieurs dispositifs simultanés ou transformer des heures déjà travaillées en capacité additionnelle subventionnée.
+L’ARS peut acheter une capacité fictive. Un établissement conserve une ligne de garde, présente un tableau prévisionnel complet et organise en pratique des transferts répétés. À l’inverse, la dotation de disponibilité peut inciter à réduire le nombre de patients accueillis lorsque chaque admission supplémentaire occasionne principalement des coûts.
 
-Les centres salariés peuvent recruter les médecins des cabinets voisins. Le bassin bénéficiaire gagne alors une enseigne publique, tandis que le temps clinique total demeure inchangé. Le même phénomène menace les équipes de nuit A4 si elles débauchent les salariés déjà nécessaires aux établissements ou aux services de jour.
+Le maintien d’une part variable de T2A conserve les incitations au surcodage et au fractionnement des séjours. L’établissement peut cumuler une dotation de permanence et une rémunération par séjour incorporant les mêmes charges fixes.
 
-La [Cour des comptes, *Organisation territoriale des soins de premier recours*, 2024](https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours), documente les limites de politiques territoriales insuffisamment coordonnées. Le passage au salariat réduit certaines contraintes professionnelles, sans éliminer les problèmes de logement, de conjoint, d'école, de spécialisation ou d'isolement.
+**Gagnants potentiels.** Patients urgents, équipes nocturnes et territoires où une faible activité justifie néanmoins une capacité de secours.
 
-### 3.2. Audit du chiffrage et double compte hospitalier
+**Perdants et opposition prévisible.** Petits plateaux techniques, élus des sites convertis, personnels dont la qualification ne correspond plus aux activités locales, familles contraintes de se déplacer. Les établissements de recours peuvent subir une surcharge durable.
 
-Le coût moyen de 100 000 € par ETP A1 doit être décomposé.
+### 2.2. Le personnel constitue la contrainte déterminante
 
-**[Estimation ordre de grandeur]** Une composition illustrative de 30 % de médecins à 160 000 €, 45 % d'infirmiers à 75 000 € et 25 % d'assistants à 50 000 € donne 94 250 € par ETP. Il reste 5 750 € pour les frais courants non compris, les remplacements et l'encadrement. La marge paraît faible dans les territoires où le recrutement exige des primes et des déplacements.
+`[Estimation ordre de grandeur]` Une présence continue sur un poste mobilise 8 760 heures annuelles. Avec 1 400 heures effectivement mobilisables par ETP, il faut 6,26 ETP pour tenir ce poste toute l’année. Les 30 000 ETP centraux représentent au maximum environ 4 795 postes simultanés continus avant séparation des métiers et des autres missions.
 
-Si la part médicale passe à 45 %, avec 35 % d'infirmiers et 20 % d'assistants, le coût atteint 108 250 € avant frais supplémentaires. Pour 8 000 ETP, l'écart annuel avec le budget initial représente 0,066 Md€.
+Une équipe réunissant plusieurs qualifications impose autant de calculs distincts. Un chirurgien supplémentaire ne permet aucune intervention sans anesthésiste, infirmiers, bloc disponible et capacité d’aval.
 
-A2 contient une ambiguïté plus grave. La réduction des tarifs existants destinée à financer les gardes actuelles est une redistribution. Les 300 lignes supplémentaires coûtant 0,60 Md€ doivent rester intégralement identifiées comme une dépense nouvelle. Tout rendement supplémentaire de la réforme tarifaire doit être démontré établissement par établissement.
+L’hypothèse centrale de 80 000 € par ETP mélange des qualifications très différentes. `[Estimation ordre de grandeur]` Une hausse de 15 000 € du coût chargé moyen augmente le fonctionnement de 30 000 × 15 000 € = **0,45 Md€ par an**. Le déficit additionnel central passe alors de 1,70 à 2,15 Md€, à recettes inchangées.
 
-Une ligne ouverte en permanence suppose 8 760 heures annuelles de couverture. **[Estimation ordre de grandeur]** À 1 400 heures réellement mobilisables par ETP, une présence continue nécessite 6,26 ETP pour un seul poste simultané. Trois cents lignes représentent approximativement 1 877 ETP par poste simultané, avant prise en compte des équipes pluriprofessionnelles. La durée quotidienne et les spécialités couvertes doivent être précisées.
+### 2.3. Importation étrangère et sécurité juridique
 
-A3 omet le coût récurrent des équipements livrés lors des exercices précédents. Une enveloppe d'investissement constante de 0,30 Md€ par an ne saurait financer indéfiniment l'entretien du parc cumulé.
+L’évaluation allemande constate une hausse supérieure à 20 % des sorties sur dix ans après généralisation des forfaits par séjour, sans effet établi sur la durée moyenne. Une enveloppe de disponibilité française doit donc conserver une surveillance clinique indépendante des volumes. [Messerle et Schreyögg, 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z)
 
-**Pivot proposé.** Ajouter 300 / 450 / 600 sites déjà opérationnels × 0,2 M€ de maintenance, consommables et soutien technique, soit **0,06 / 0,09 / 0,12 Md€** par an, après vérification de l'absence de recouvrement avec A1.
+La centralisation danoise doit être appréciée avec ses transformations organisationnelles et ses capacités de proximité. Copier la géographie hospitalière sans reproduire les services de secours et d’aval expose les bassins éloignés. [Christiansen et Vrangbæk, 2018](https://www.sciencedirect.com/science/article/pii/S0168851017303500)
 
-### 3.3. Biais de transposition
+**Droit européen.** Lorsqu’une activité hospitalière constitue une activité économique, examiner les articles 106 et 107 TFUE et les conditions cumulatives d’*Altmark*. La compensation peut relever du régime des aides compatibles. La décision (UE) 2025/2630 du 16 décembre 2025 remplace la décision 2012/21/UE et couvre les hôpitaux chargés de missions de service public. Formaliser le mandat, les paramètres de calcul, les recettes imputables et la récupération des surcompensations. [CJUE, rappel des critères Altmark](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62022CJ0186#page=10) · [Commission européenne, décision 2025/2630](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32025D2630#page=9)
 
-L'[évaluation quasi expérimentale des DRG allemands, publiée en 2024](https://link.springer.com/article/10.1007/s10198-023-01645-z), constate une augmentation de l'activité hospitalière d'environ 20 %, sans réduction certaine de la durée moyenne des séjours. Elle établit la sensibilité de la production aux règles tarifaires. Elle ne détermine ni le niveau optimal d'une dotation française ni la valeur sanitaire d'une garde supplémentaire.
+La CEDH distingue les défaillances médicales ordinaires des circonstances exceptionnelles susceptibles d’engager la responsabilité de l’État au titre de l’article 2. Une fermeture documentée comme dangereuse exige une réponse traçable et une enquête effective en cas d’accident grave. [CEDH, *Lopes de Sousa Fernandes c. Portugal*, 2017](https://hudoc.echr.coe.int/?i=001-179556)
 
-Le contre-exemple portugais est tout aussi important. [Dimitrovová, Perelman et Serrano-Alarcón, 2020](https://doi.org/10.1016/j.socscimed.2020.112908), ne trouvent pas de réduction significative des hospitalisations évitables attribuable au développement des équipes familiales entre 2000 et 2015. L'économie d'hospitalisation doit donc rester fixée à zéro dans le budget.
+### 2.4. Médicament et coûts de transition
 
-### 3.4. Obstacles juridiques et européens
+Les 0,30 Md€ centraux consacrés à la fiabilité pharmaceutique ne garantissent aucune diversification si deux fournisseurs dépendent du même principe actif. Distinguer stock initial, stockage, péremption, capacité de reprise et qualification de fournisseurs indépendants.
 
-La compensation versée à une clinique privée pour assurer une permanence relève potentiellement du droit des aides d'État. L'[arrêt Altmark, CJCE, C-280/00, 2003](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=celex%3A62000CJ0280#page=33), impose des conditions cumulatives, notamment une mission clairement définie, des paramètres préalables, l'absence de surcompensation et une sélection ou une référence de coût appropriée.
+En 2025, les signalements de ruptures effectives reculent de 1 008 à 988, tandis que les signalements de risque augmentent de 4 %. Le nombre de molécules concernées atteint 785. La mesure décisive demeure la durée pendant laquelle un patient ne dispose d’aucune alternative appropriée. [Sécurité sociale, indicateur 2026](https://evaluation.securite-sociale.fr/home/maladie/2107-penuries-et-ruptures-de-sto.html)
 
-Lorsque ces conditions ne sont pas toutes réunies, examiner la [décision UE 2025/2630 du 16 décembre 2025](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32025D2630#page=9), qui remplace la décision de 2012 et prévoit un régime applicable notamment aux compensations hospitalières répondant à ses conditions. Le mandat écrit, les modalités de récupération et le contrôle de surcompensation restent essentiels.
+Les marchés doivent privilégier des critères vérifiables de continuité, conformément aux exigences européennes de concurrence et d’égalité de traitement. Une préférence géographique automatique nécessite une justification juridique distincte. [Directive 2014/24/UE](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32014L0024) · [Règlement 2022/123](https://eur-lex.europa.eu/eli/reg/2022/123/oj/fra)
 
-La [directive 2003/88/CE, articles 3, 6 et 17](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32003L0088), encadre repos quotidien, durée moyenne hebdomadaire et dérogations. Construire la permanence sur des rappels systématiques de personnels ayant déjà effectué leur service expose l'organisation à un risque juridique et clinique.
+`[Estimation ordre de grandeur]` La vague initiale de reconversion conserve son coût de 0,14 Md€ cumulés, soit 20 sites × 12 mois × 0,5 M€ + 2 000 agents × 10 000 €. Cinq vagues identiques atteindraient 0,70 Md€, hors travaux déjà inscrits. La durée réelle de coexistence constitue le paramètre sensible.
 
-### 3.5. Capacité d'exécution et acceptabilité
+**Interdépendances.** Les exigences de disponibilité engagent `04-transports-mobilites` et `06-travail-retraites`. Les achats engagent `02-industrie-souverainete` et `18-europe-politique-etrangere`. Les reconversions affectent `15-culture-tourisme-amenagement`.
 
-Les syndicats hospitaliers contesteront des gardes supplémentaires si les repos compensateurs désorganisent le travail de jour. Les cliniques recevant moins de recettes d'activité contesteront la méthode de calcul. Les libéraux locaux pourront dénoncer une concurrence salariale financée par leurs prélèvements.
+## 3. V2 — Grande Sécurité sociale
 
-Le premier indicateur doit mesurer les heures supplémentaires de soins effectivement disponibles dans l'ensemble du bassin, y compris les fermetures induites chez les opérateurs voisins.
+### 3.1. Conserver intégralement le choix institutionnel
 
-### 3.6. Angles morts intersectoriels
+**Promesse vérifiable.** Une personne assurée accède sans avance de frais à un large panier de soins courants, hospitaliers et pharmaceutiques au tarif opposable. Les complémentaires conservent les garanties supplémentaires. La gouvernance publique assume le panier, les tarifs et les recours.
 
-- **Entrants.** `06-travail-retraites` pour les horaires et les remplacements, `14-numerique-ia` pour les agendas et le dossier partagé, `12-fiscalite-finances-publiques` pour le coût consolidé.
-- **Sortants.** `17-immigration-integration` pour la reconnaissance des qualifications, `11-drogues-addictions` pour les équipes d'urgence et de psychiatrie.
-- **Sacrifice assumé.** Les établissements capables de produire de nombreux séjours perdent une partie de leur liberté tarifaire. Les territoires déficitaires gagnent uniquement si les équipes existent réellement.
+La réforme transforme la solidarité entre actifs, retraités, travailleurs indépendants et ménages disposant de contrats collectifs. Sa justification demeure recevable même si les économies administratives nettes sont modestes.
 
-**Verdict A.** Architecture conservable. Budget corrigé provisoire de **1,66 / 2,39 / 3,12 Md€**, sous réserve du chiffrage des recrutements et du contrôle des lignes de garde.
+**Gagnants potentiels.** Retraités supportant des primes individuelles élevées, patients mal couverts, ménages dont les dépenses médicales sont importantes relativement au revenu.
 
----
+**Perdants potentiels.** Salariés bénéficiant de garanties collectives généreuses, contribuables fortement sollicités, professionnels dépendant des dépassements, salariés des complémentaires dont les fonctions disparaissent. Les employeurs peuvent conserver une partie de la baisse des primes dans leurs marges.
 
-## 4. Variante B — Panier essentiel à payeur public unique
+### 3.2. Le panier large exige une reconstruction par acte
 
-### 4.1. Effets pervers et comportements stratégiques
+Les comptes révisés permettent de tester directement les masses privées.
 
-Un tarif opposable intégralement remboursé peut provoquer une séparation entre secteur conventionné saturé et secteur libre plus rapidement accessible. Les praticiens peuvent réduire les créneaux réservés au panier, sélectionner des patients simples ou développer des prestations annexes facturées séparément.
-
-Les complémentaires peuvent maintenir leurs primes en renforçant les garanties résiduelles, les chambres particulières ou les dépassements. Les économies supposées des employeurs deviennent alors très différentes selon les accords collectifs.
-
-Le paiement au parcours psychologique favorise également les admissions de cas susceptibles de s'améliorer rapidement. Les troubles complexes risquent d'être réorientés vers la psychiatrie publique déjà sollicitée.
-
-### 4.2. Audit du chiffrage : B1 ne peut pas être validé
-
-L'[Assurance maladie, participation forfaitaire, actualisation du 3 décembre 2026](https://www.ameli.fr/assure/remboursements/reste-charge/participation-forfaitaire-2-euros), précise qu'une consultation de généraliste à 30 € est remboursée à 70 %, soit 21 €, puis 19 € après participation forfaitaire de 2 € dans le cas ordinaire concerné.
-
-La décomposition d'une consultation au tarif opposable est alors :
-
-| Financeur | Montant usuel dans le cas illustré |
-|---|---:|
-| Assurance maladie après participation | 19 € |
-| Complémentaire couvrant le ticket modérateur | 9 € |
-| Participation restant au patient | 2 € |
-| **Dépense publique supplémentaire pour une gratuité intégrale** | **11 €** |
-
-La note 03 retient 15 € de reprise complémentaire et 10 € de reste final sur des volumes différents. Ces moyennes nécessiteraient un panier comportant d'autres actes explicitement identifiés. Elles sont incompatibles avec une extrapolation directe de la consultation courante.
-
-Le contrôle agrégé confirme l'anomalie. Les complémentaires ont financé 1,788 Md€ de soins de généralistes en 2025. La reprise centrale de 2,25 Md€ dépasse cette totalité de 0,462 Md€. Le dépassement peut théoriquement provenir du suivi spécialisé des maladies chroniques ou de la croissance future des volumes. Aucune ventilation ne le démontre.
-
-Il faut séparer trois populations :
-
-1. les soins déjà partiellement remboursés, pour lesquels seule la part supplémentaire est reprise ;
-2. les droits déjà couverts à un niveau supérieur, notamment selon les situations d'ALD et de complémentaire santé solidaire ;
-3. les nouvelles consultations suscitées par le dispositif, dont l'intégralité du remboursement public constitue une dépense additionnelle en l'absence de substitution.
-
-Le troisième point est décisif. Une consultation supplémentaire auparavant inexistante peut coûter 30 € au financeur public, tandis qu'une consultation précédemment remboursée à 19 € coûte 11 € supplémentaires.
-
-#### Pivot B1 et B2
-
-**[Estimation ordre de grandeur]** Limiter le premier bloc aux consultations de premier recours correspondant au cas tarifaire explicitement défini. Reporter l'extension spécialisée après extraction des données de remboursement.
-
-| Poste annuel | Formule min / central / max | Min | Central | Max |
-|---|---|---:|---:|---:|
-| B1, consultations déjà consommées | 80 / 100 / 120 millions × 11 € | 0,880 | 1,100 | 1,320 |
-| B1, recours entièrement additionnel | 2 / 5 / 10 millions × 30 € | 0,060 | 0,150 | 0,300 |
-| B2, psychothérapie additionnelle | 300 000 / 500 000 / 700 000 × 6 séances × 50 € | 0,090 | 0,150 | 0,210 |
-| B2, prévention ciblée | 200 000 / 300 000 / 400 000 parcours × 100 € | 0,020 | 0,030 | 0,040 |
-| B3, répit additionnel | 100 000 / 150 000 / 200 000 × 100 heures × 30 € | 0,300 | 0,450 | 0,600 |
-| B4, fonctionnement | Hypothèses initiales | 0,200 | 0,300 | 0,400 |
-| B4, investissement logiciel | Hypothèses initiales | 0,050 | 0,100 | 0,150 |
-| **Dépenses révisées** | | **1,600** | **2,280** | **3,020** |
-
-Les volumes sont des hypothèses de programme. Les 11 € ne s'appliquent qu'aux consultations correspondant effectivement au cas retenu. Les bénéficiaires exonérés doivent faire l'objet d'un calcul distinct.
-
-L'[Assurance maladie, bilan Mon soutien psy du 16 janvier 2026](https://www.assurance-maladie.ameli.fr/presse/2026-01-16-dp-dispositif-mon-soutien-psy), documente un tarif de 50 €, jusqu'à douze séances annuelles et six séances en moyenne par bénéficiaire. Elle recense 381 000 patients depuis le lancement du dispositif. Ajouter 500 000 nouveaux parcours chaque année représente déjà une augmentation considérable de la capacité nécessaire.
-
-Le répit B3 doit être articulé avec la majoration existante des plans APA. La [DGCS et la CNSA, barèmes APA au 1er janvier 2026](https://www.cnsa.fr/sites/default/files/2026-01/Tarifs-APA-1er-janvier-2026.pdf#page=1), indiquent un montant de 583,52 € pour l'aide au répit dans le cadre prévu. Le droit initial de 6 000 € par bénéficiaire était donc d'une ampleur institutionnelle majeure. Le pivot le ramène à 3 000 € supplémentaires, toujours sous condition de service effectivement rendu.
-
-#### Fiscalité et gestion des contrats
-
-**[Estimation ordre de grandeur]** À prime hors taxe retirée égale au ticket modérateur repris, la perte indicative de TSA devient :
-
-- minimum = 80 millions × 9 € × 13,27 % = **0,096 Md€** ;
-- central = 100 millions × 9 € × 13,27 % = **0,119 Md€** ;
-- maximum = 120 millions × 9 € × 13,27 % = **0,143 Md€**.
-
-Cette hypothèse doit être confrontée aux contrats réellement détenus. La suppression d'un remboursement ne conduit pas nécessairement à une baisse identique de prime. Il faut également examiner les effets sur les régimes fiscal et social des contributions patronales complémentaires.
-
-### 4.3. Biais de transposition
-
-Le [NHS England, rapport 2023–2024](https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24), recense 1,83 million d'orientations et 671 648 parcours achevés, contre 672 193 l'exercice précédent. Ces flux annuels mesurent des étapes différentes. Leur quotient ne constitue pas un taux individuel d'abandon.
-
-Le système anglais fournit une infrastructure de définition des parcours et de mesure des résultats. Sa généralisation en France exige un accord tarifaire, des professionnels disponibles et un débouché pour les cas sévères.
-
-La comparaison suisse sur le renoncement aux soins est également fragile. Une franchise annuelle importante et une participation forfaitaire de faible montant créent des incitations différentes. On ne peut en déduire une élasticité française de la demande.
-
-### 4.4. Obstacles constitutionnels et européens
-
-Le [Conseil constitutionnel, décision 2004-504 DC du 12 août 2004](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000625160), a admis des mécanismes de participation financière sous réserve du respect de la protection constitutionnelle de la santé. La gratuité intégrale constitue un choix politique supplémentaire. Elle nécessite notamment de traiter expressément la participation forfaitaire encore applicable aux actes concernés.
-
-La [décision 2013-672 DC du 13 juin 2013](https://www.legifrance.gouv.fr/juri/id/CONSTEXT000027546415) a censuré un dispositif de désignation obligatoire d'organismes complémentaires portant une atteinte disproportionnée aux libertés contractuelle et d'entreprendre. Cette jurisprudence ne prohibe pas l'extension d'un régime légal solidaire. Elle invite à éviter la réécriture rétroactive et indiscriminée des contrats privés.
-
-Le dispositif doit modifier les obligations relatives aux garanties collectives minimales, organiser les renouvellements et prévoir une information transparente des salariés. Le remboursement d'un soin transfrontalier doit également respecter les conditions de la [directive 2011/24/UE, notamment article 7](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32011L0024).
-
-Le terme « payeur unique » devrait être réservé au panier effectivement repris. Les assurances résiduelles et les soins hors panier continueront d'exister.
-
-### 4.5. Capacité d'exécution et acceptabilité
-
-**[Estimation ordre de grandeur]** Le scénario central révisé implique trois millions de séances psychologiques supplémentaires. À 1 100 séances effectivement réalisées par professionnel et par an, environ 2 730 ETP cliniques supplémentaires sont nécessaires.
-
-Les 3 000 ETP administratifs B4 doivent être ventilés entre liquidation, contrôle, contentieux et gestion des établissements. Le droit national doit rester valable lorsque les logiciels sont indisponibles.
-
-Les salariés bien couverts par leur entreprise peuvent perdre davantage en rémunération négociable qu'ils ne gagnent en reste à charge. Les retraités et les personnes sans couverture collective pourraient davantage bénéficier de la réforme, sous condition de baisse effective de leurs primes individuelles.
-
-### 4.6. Angles morts intersectoriels
-
-- **Entrants.** `12-fiscalite-finances-publiques` pour la TSA et les exonérations collectives, `14-numerique-ia` pour la liquidation et la protection des données.
-- **Sortants.** `06-travail-retraites` pour les emplois des complémentaires et les négociations salariales, `11-drogues-addictions` pour l'orientation psychiatrique, `13-agriculture-alimentation` pour la prévention nutritionnelle.
-- **Sacrifice assumé.** Une partie de la pluralité des garanties disparaît au profit de l'égalité tarifaire. La capacité de choix financier des entreprises recule.
-
-**Verdict B.** Réécriture obligatoire. Le pivot proposé représente **1,60 / 2,28 / 3,02 Md€ de dépenses**, auxquels s'ajoutent les pertes fiscales. Il réduit explicitement le périmètre initial et ne prétend pas chiffrer une suppression générale de l'assurance complémentaire.
-
----
-
-## 5. Variante C — Budget territorial de soins et d'autonomie
-
-### 5.1. Effets pervers et comportements stratégiques
-
-La fongibilité territoriale peut améliorer la coordination. Elle donne aussi au responsable du bassin une incitation à déplacer les patients coûteux vers des services extérieurs, des établissements nationaux ou les familles.
-
-Une dotation ajustée aux limitations fonctionnelles encourage la surdéclaration des besoins si les classifications déterminent directement les ressources. À l'inverse, une enveloppe fortement contrainte encourage la sous-évaluation des besoins individuels lors de l'ouverture des droits.
-
-Le forfait de sortie peut rémunérer des tâches déjà réalisées et accélérer les sorties avant que la situation clinique soit stabilisée. Une réhospitalisation dans un établissement extérieur peut échapper aux indicateurs locaux.
-
-### 5.2. Audit du chiffrage et de la transition hospitalière
-
-C1 prévoit 2 M€ par bassin pour la gestion, l'évaluation et les recours. **[Estimation ordre de grandeur]** À 100 000 € de coût complet, cela représente vingt ETP par bassin avant achats logiciels et prestations juridiques. L'enveloppe devient insuffisante si elle doit également absorber la gestion des risques, les autorisations sanitaires et les négociations tarifaires.
-
-Le forfait C2 ne peut être considéré comme neutre avant identification des actes, des intervenants et des paiements effectivement remplacés. Une consultation de transition et une intervention à domicile doivent avoir des responsables financiers distincts lorsque leurs objets diffèrent.
-
-C3 représente 75 reconversions par an au centre. Un rythme maintenu cinq ans concernerait 375 opérations. La liste des unités éligibles, les contraintes immobilières et les effectifs redéployables sont absents.
-
-**[Estimation ordre de grandeur]** Ajouter six mois de coexistence des activités anciennes et nouvelles à raison de 1 M€ de fonctionnement annuel transitoire par site, soit 50 / 75 / 100 sites × 0,5 M€ = **0,025 / 0,0375 / 0,050 Md€** par an pendant les vagues de reconversion.
-
-Ce montant couvre une transition limitée. Les opérations lourdes de désamiantage, de remise aux normes, de relogement ou de déménagement requièrent un devis séparé.
-
-#### C5 — La continuité pharmaceutique est surpayée tant que le service n'est pas défini
-
-Le [décret 2021-349 du 30 mars 2021](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT00004330627) a notamment instauré une obligation de stock de sécurité de deux mois pour les médicaments d'intérêt thérapeutique majeur, avec des mécanismes de modification.
-
-Rémunérer une obligation réglementaire existante constituerait un effet d'aubaine. Les appels d'offres doivent identifier la prestation supplémentaire : stock dédié au-delà du minimum applicable, qualification d'une source indépendante, capacité de substitution ou délai de livraison garanti.
-
-**Pivot C5 — [Estimation ordre de grandeur].** Pour un lot représentant 10 M€ d'achats annuels, supposer un mois de réserve supplémentaire, un coût annuel de portage et de dépréciation de 12 %, puis 0,15 M€ de qualification et de disponibilité logistique.
-
-- Portage = 10 M€ / 12 × 12 % = 0,10 M€.
-- Service additionnel total = 0,10 + 0,15 = 0,25 M€ par lot.
-- Pour 100 / 150 / 200 lots = **0,025 / 0,0375 / 0,050 Md€**.
-
-La proposition initiale à 1 M€ par lot doit être réservée aux situations où la criticité et le coût industriel le justifient. Une réduction uniforme du prix serait tout aussi arbitraire.
-
-### 5.3. Biais de transposition
-
-La concentration hospitalière danoise s'inscrit dans une réorganisation territoriale dont la France ne possède pas spontanément les conditions institutionnelles. Les gains constatés dans les établissements peuvent être annulés par les transports, la saturation des services d'aval et l'augmentation du travail familial.
-
-Aux Pays-Bas, [MacNeil Vroomen et al., *Age and Ageing*, 2025](https://academic.oup.com/ageing/article/54/2/afaf018/7998364), observent sur 2011–2019 une diminution des admissions après la réforme de 2015 et une réduction d'environ deux semaines de la survie moyenne après admission. L'évolution du profil des personnes admises interdit d'interpréter cette dernière observation comme un effet causal direct de la fermeture des établissements.
-
-La France doit mesurer l'ensemble du parcours, depuis l'attente hospitalière jusqu'aux heures de soins formels et informels à domicile. Une baisse des entrées en établissement ne suffit pas à démontrer une amélioration.
-
-### 5.4. Obstacles constitutionnels et européens
-
-**La convention locale ne crée pas une compétence nouvelle.** L'[article L.162-31-1 du Code de la sécurité sociale, dispositions relatives aux expérimentations](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006172519), permet des expérimentations dérogatoires encadrées, pour une durée maximale de cinq ans. Il impose de définir les dérogations juridiquement disponibles. Il ne permet pas de présumer une fongibilité générale de l'ONDAM, des crédits d'autonomie et des budgets départementaux.
-
-Les [articles 37-1, 72 et 72-2 de la Constitution, texte de référence actualisé en 2024](https://qpc360.conseil-constitutionnel.fr/constitution-4-octobre-1958), imposent d'identifier le véhicule expérimental approprié, les compétences concernées et les conditions financières applicables. Un transfert de compétence et une extension de compétence n'emportent pas exactement les mêmes obligations de financement.
-
-Le pivot juridiquement prudent consiste à préserver les caisses et départements comme débiteurs des droits existants. Une enveloppe additionnelle est contractualisée avec des possibilités limitativement énumérées de redéploiement. Chaque dérogation doit comporter une durée, un territoire, une évaluation indépendante et une règle de sortie.
-
-Pour C5, les [articles 18 et 67 de la directive 2014/24/UE, texte consolidé en 2024](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A02014L0024-20240101#page=67), permettent de travailler sur des critères de qualité liés à l'objet du marché. Une préférence générale pour la nationalité française du fabricant serait difficilement défendable. Retenir la robustesse vérifiable des approvisionnements, les capacités de livraison et la traçabilité des sites.
-
-Les [articles 49, 56, 106 à 108 et 168 du TFUE](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12012E%2FTXT) imposent également de concilier compétence sanitaire nationale, liberté d'établissement, prestation de services et contrôle des aides publiques.
-
-### 5.5. Capacité d'exécution et acceptabilité
-
-Les maires combattant une fermeture, les directions hospitalières perdant des budgets et les départements craignant un transfert de charges constituent une coalition de blocage prévisible.
-
-Chaque conversion doit être précédée d'un exercice réel de sortie comprenant transport, prise en charge du soir, disponibilité des médicaments, visite du lendemain et solution de réadmission. L'accord d'un proche doit pouvoir être retiré sans faire disparaître l'accès à une solution professionnelle.
-
-Le risque est particulièrement élevé en psychiatrie, où les ruptures de suivi et l'insuffisance des capacités d'accueil peuvent alimenter une succession d'urgences.
-
-### 5.6. Angles morts intersectoriels
-
-- **Entrants.** `14-numerique-ia` pour l'interopérabilité, `06-travail-retraites` pour les mobilités professionnelles, `12-fiscalite-finances-publiques` pour les règles de péréquation.
-- **Sortants.** `11-drogues-addictions` pour les sorties complexes et les relais ambulatoires, `17-immigration-integration` pour les recrutements dans les bassins déficitaires.
-- **Sacrifice assumé.** Certains territoires perdent une activité hospitalière historique. Les patients nécessitant une intervention spécialisée peuvent accepter davantage de déplacements en échange d'une continuité locale renforcée.
-
-**Verdict C.** Expérimentation possible après sécurisation du périmètre. En remplaçant C5 et en ajoutant la coexistence transitoire des sites, le budget annuel pendant les vagues de déploiement atteint **1,35 / 2,025 / 2,70 Md€**. Le maximum de cinq ans applicable aux expérimentations impose une décision explicite de généralisation ou d'arrêt avant reconduction pérenne.
-
----
-
-## 6. Variante D — Droit de tirage local pour vivre à domicile
-
-### 6.1. Effets pervers et comportements stratégiques
-
-L'ouverture d'un crédit individuel à offre de travail rigide peut transformer un marché de pénurie en marché de rente. Les prestataires privilégieront les tournées denses, les interventions longues et les bénéficiaires capables de négocier. Les personnes isolées, atteintes de troubles cognitifs ou nécessitant des horaires atypiques risquent d'être les dernières servies.
-
-Un paiement par déplacement crée une incitation à fractionner les visites. Un supplément uniforme de 20 € peut être excessif dans certaines tournées et insuffisant dans les zones les plus dispersées.
-
-Les ménages solvables peuvent également remplacer une dépense qu'ils finançaient déjà par une prestation publique. Ce transfert est redistributif, mais il réduit le volume d'aide réellement supplémentaire obtenu pour chaque euro dépensé.
-
-### 6.2. Audit du chiffrage : un choc de recrutement massif
-
-La [DREES, dossier 123, octobre 2024, estimation des besoins d'aide humaine](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2024-10/DD123MAJ071024.pdf#page=20), évalue sur données 2021 les heures consommées au titre de l'APA à domicile à environ 19,7 millions par mois, représentant 179 400 ETP selon sa convention de calcul. Elle ajoute 23 minutes de travail connexe par heure d'intervention.
-
-Le scénario central D1 ajoute 90 millions d'heures annuelles, soit environ 38 % du volume annuel consommé dans cette référence historique. Cette comparaison illustre l'échelle de la mesure. Elle ne constitue pas une estimation du volume disponible en 2026.
-
-**[Estimation ordre de grandeur]** Reprise de la convention DREES :
-
-ETP nécessaires = heures d'intervention × 1,38 / (151,67 × 12).
-
-| Déploiement initial | Heures annuelles | Besoin supplémentaire approximatif |
+| CSBM 2025, Md€ courants | Complémentaires | Ménages |
 |---|---:|---:|
-| Minimum | 60 millions | 45 500 ETP |
-| Central | 90 millions | 68 200 ETP |
-| Maximum | 120 millions | 91 000 ETP |
+| Soins hospitaliers | 4,9 | 2,8 |
+| Soins courants en ville | 14,1 | 7,7 |
+| Activités techniques et auxiliaires | 2,2 | 1,0 |
+| Médicaments ambulatoires | 3,8 | 4,6 |
+| Dispositifs médicaux | 8,4 | 3,6 |
+| **Total publié, avec arrondis** | **33,5** | **19,7** |
 
-Ces besoins s'ajoutent aux remplacements des salariés quittant le secteur et aux évolutions tendancielles de la dépendance. Pour le scénario central, un étalement linéaire sur cinq ans implique environ 13 650 ETP nets supplémentaires chaque année.
+Source primaire du tableau — [DREES, comptes 2025, fiche 4, édition 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=39).
 
-Le tarif de 30 € par heure est supérieur au [plancher national de 25 € applicable au 1er janvier 2026, CNSA](https://www.cnsa.fr/sites/default/files/2026-01/Tarifs-APA-1er-janvier-2026.pdf#page=3). Le plancher réglementaire ne garantit cependant aucune rentabilité du service de nuit ou de fin de semaine.
+`[Estimation ordre de grandeur]` Les quatre premières lignes représentent environ **25 Md€ de remboursements complémentaires** et 16,1 Md€ de paiements directs. La simulation centrale reprend 22,4 Md€ auprès des complémentaires, soit près de 90 % de ces remboursements observés. La borne haute de 28,8 Md€ exige d’intégrer des dispositifs médicaux, une croissance substantielle des montants ou une extension explicite des garanties.
 
-**[Estimation ordre de grandeur]** Avec 1,38 heure travaillée par heure d'intervention, 30 € de financement représentent 21,74 € par heure de travail connexe comprise, avant couverture des frais restant à la charge de l'opérateur. Le supplément D2 doit être calibré après examen des coûts déjà couverts dans ce tarif.
+Certaines dépenses correspondent à des dépassements, du confort ou des produits exclus. Le volume effectivement transférable au tarif opposable peut donc être inférieur au total comptable.
 
-#### D3 — Le reste à financer des travaux est surévalué
+**Correction proposée.** Établir la nomenclature complète des prestations communes, inclure explicitement les dispositifs médicalement nécessaires, préciser les conditions de remboursement du dentaire, de l’optique et de l’audiologie. Conserver le panier restreint comme étape de migration interne.
 
-L'[Anah, bilan MaPrimeAdapt' du premier trimestre 2025, page 22](https://www.anah.gouv.fr/sites/default/files/2025-04/202504_MPR-BilanTrimestriel-25T1.pdf#page=22), indique une subvention moyenne d'environ 6 026 € et un reste à charge moyen de 3 405 € hors cofinancements pour les dossiers concernés.
+Le passage entre les deux périmètres doit être calculé sur les mêmes patients et volumes. Additionner les deux budgets compterait deux fois les garanties communes.
 
-Financer 10 000 € **après** les aides existantes sur 60 000 logements suppose donc une population de travaux beaucoup plus lourds que celle observée dans ce bilan. Cela doit être documenté par la distribution des devis. Le simple cumul de l'aide nationale, de la participation départementale et du nouveau crédit serait un double compte.
+Le scénario HCAAM de 2022 demeure un contrôle historique essentiel. Sa simulation mobilise 18,8 Md€ de remboursements publics supplémentaires, 3,6 Md€ de TSA perdue et environ 0,13 Md€ de pertes nettes liées aux dispositifs incitatifs, pour 22,5 Md€ de coût public arrondi. Les 5,4 Md€ de frais de gestion potentiellement restitués aux ménages dépendent d’hypothèses spécifiques. [HCAAM, simulations DREES, janvier 2022](https://www.strategie-plan.gouv.fr/files/files/Publications/2021%20SP/2022-01-14%20-%20HCAAM%20-%20Quatre%20sc%C3%A9narios%20polaires%20d%27%C3%A9volution%20de%20l%27articulation/rapport_hcaam-_quatre_scenarios_articulation_amo-amc_-_janvier_2022_0.pdf#page=134)
 
-#### Pivot D — Droit garanti plus limité et garantie de remplacement financée
+### 3.3. L’unification peut déplacer le rationnement
 
-**[Estimation ordre de grandeur]**
+Au centre, les 28,80 Md€ de dépenses publiques nouvelles comprennent 26,40 Md€ de remboursements déjà financés autrement. Le supplément clinique simulé atteint 1,50 Md€. Les 0,90 Md€ restants financent fonctionnement et investissement publics.
 
-| Poste annuel | Formule min / central / max | Min | Central | Max |
-|---|---|---:|---:|---:|
-| D1, interventions | 200 000 / 300 000 / 400 000 × 120 h × 30 € | 0,720 | 1,080 | 1,440 |
-| D2, desserte | 4 / 6 / 8 millions de déplacements × 20 € | 0,080 | 0,120 | 0,160 |
-| D2, capacité de remplacement | 100 / 150 / 200 secteurs × 0,4 M€ | 0,040 | 0,060 | 0,080 |
-| D3, logement | 20 000 / 30 000 / 40 000 × 3 000 € nets | 0,060 | 0,090 | 0,120 |
-| D4, fonctionnement | 1 000 / 1 500 / 2 000 ETP × 100 000 € | 0,100 | 0,150 | 0,200 |
-| D4, investissement | Hypothèses initiales | 0,050 | 0,100 | 0,150 |
-| **Dépenses révisées** | | **1,050** | **1,600** | **2,150** |
+`[Estimation ordre de grandeur]` Si les 30 millions d’unités supplémentaires représentent en moyenne vingt minutes de présence clinique, elles nécessitent 10 millions d’heures, soit 8 333 ETP à 1 200 heures directes annuelles. Cette conversion illustrative doit être remplacée par une ventilation entre consultations, examens, hospitalisation et médicaments.
 
-Le maintien de dix heures supplémentaires mensuelles au centre exige encore 36 millions d'heures par an, soit environ **27 300 ETP** selon la convention précédente. La capacité de remplacement doit rémunérer la disponibilité résiduelle. Les actes déjà liquidés au titre de D1 sont déduits des compensations contractuelles correspondantes.
+La suppression des franchises peut améliorer l’observance. Elle peut aussi accroître les demandes peu prioritaires. Une offre rigide permet aux professionnels de déplacer leur activité vers les prestations privées, de réduire leurs créneaux au tarif opposable ou de privilégier les patients rapides à traiter.
 
-### 6.3. Biais de transposition
+L’expérience anglaise illustre l’intérêt de suivre séparément entrée et achèvement du traitement. Entre 2022–2023 et 2023–2024, les orientations en psychothérapie passent de 1,76 à 1,83 million, les accès de 1,22 à 1,26 million et les parcours terminés de 672 193 à 671 648. Ces flux annuels relèvent de cohortes différentes. Ils ne permettent aucun calcul direct d’abandon. [NHS England, rapport 2023–2024](https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports/2023-24)
 
-L'expérience néerlandaise étudiée dans la note 02 montre les risques d'une politique qui retarde les admissions en établissement sans mesurer les conditions de vie antérieures à l'admission. La France doit tenir compte de la dispersion des prestataires, de la capacité départementale d'évaluation et de l'inégale disponibilité des aidants.
+### 3.4. Gestion, emploi et transition professionnelle
 
-Le maintien à domicile peut être souhaitable pour une personne autonome sur certains gestes et dangereusement insuffisant pour une autre nécessitant une surveillance continue. Les résultats étrangers ne permettent pas de fixer une quantité uniforme d'heures susceptible de remplacer une place médicalisée.
+Les complémentaires supportaient en 2024 des charges de gestion de 8,8 Md€, soit 18,8 % des cotisations. Les comptes 2025 attribuent 9,2 Md€ de gestion aux organismes complémentaires. Rapprocher les conventions avant de conclure sur leur évolution. [DREES, rapport sur les complémentaires, 2025](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Rapport_OC_2025.pdf#page=46) · [DREES, comptes 2025, 2026](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf#page=39)
 
-### 6.4. Obstacles juridiques et jurisprudence européenne
+La liquidation, les réclamations, les contrôles et les historiques migrent partiellement. L’acquisition commerciale diminue avec les garanties supprimées. Les activités supplémentaires subsistent.
 
-L'adhésion ouverte prévue en D2 ne dispense pas des autorisations applicables. Le [Code de l'action sociale et des familles, articles L.313-1-3 et suivants](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000006157633/2026-02-26/), encadre les services autonomie à domicile. Les [dispositions relatives à l'autorisation et à l'agrément](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000006174400/?anchor=LEGIARTI000037670437) prévoient notamment les exigences particulières applicables pour intervenir auprès des bénéficiaires de l'APA.
+`[Estimation ordre de grandeur]` Si 25 / 40 / 55 % des 8,8 Md€ historiques disparaissent réellement, avec 0,70 Md€ de fonctionnement public repris et 0,20 Md€ de coordination additionnelle, le gain économique annuel illustratif ressort à **1,30 / 2,62 / 3,94 Md€**, avant actualisation des prix et investissements. La recette publique directement acquise demeure nulle tant qu’aucun mécanisme ne capte ces économies.
 
-Il faut distinguer le libre choix parmi des prestataires légalement admissibles et le marché sélectif par lequel le département achète une capacité de remplacement. Le second requiert une analyse propre au regard de la commande publique et, le cas échéant, des compensations de service public.
+Les 8 000 ETP publics centraux doivent être rapprochés d’un inventaire des tâches reprises. La transition initiale reste évaluée à 0,28 Md€ cumulés pour 20 interfaces × 5 M€, douze mois de coexistence × 10 M€ et 5 000 salariés × 12 000 €. Les indemnités de départ, la mobilité géographique, les engagements immobiliers et les systèmes abandonnés exigent des provisions distinctes.
 
-La directive 2011/24/UE exclut de son champ certains services de longue durée ayant principalement pour objet l'assistance aux actes ordinaires de la vie. Cette exclusion ne fait pas disparaître les autres obligations européennes.
+### 3.5. Constitution, concurrence européenne et liberté contractuelle
 
-La [CEDH, *McDonald c. Royaume-Uni*, 20 mai 2014](https://hudoc.echr.coe.int/app/conversion/pdf/?filename=003-4764304-5797184.pdf&id=003-4764304-5797184&library=ECHR#page=1), a constaté une violation de l'article 8 pendant la période où une réduction de l'assistance nocturne manquait de base légale. Elle a admis ensuite une marge d'appréciation dans l'allocation des ressources. La leçon française porte sur la base légale, l'évaluation individualisée, la dignité et les voies de recours. L'arrêt ne fonde aucun droit général à une présence nocturne illimitée.
+La protection de la santé garantie par le Préambule de 1946 autorise une politique ambitieuse de solidarité. Le législateur doit simultanément préserver l’égalité devant les charges publiques, la liberté d’entreprendre et les garanties attachées aux conventions en cours. [Assemblée nationale, bloc constitutionnel](https://www.assemblee-nationale.fr/dyn/15/divers/texte_reference/01_constitution.html)
 
-Enfin, D4 doit prévoir un registre interne nominatif sécurisé et une publication exclusivement agrégée. Un registre public individualisant les refus et les interventions exposerait les bénéficiaires à une divulgation de données particulièrement sensibles.
+La décision 2013-672 DC censure les clauses de désignation imposant certaines relations contractuelles d’assurance privée. Sa portée ne permet pas de déduire une interdiction générale d’étendre un régime légal obligatoire. L’obligation de migration forcée vers un opérateur commercial déterminé serait particulièrement exposée. [Conseil constitutionnel, commentaire de la décision du 13 juin 2013](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2013-672-dc-0)
 
-### 6.5. Capacité d'exécution et acceptabilité
+La jurisprudence *Poucet et Pistre* admet que des organismes gérant un régime légal fondé sur la solidarité échappent, dans les conditions considérées, à la qualification d’entreprise. Maintenir une séparation comptable entre mission solidaire et garanties concurrentielles. [CJCE, 17 février 1993](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A61991CJ0159)
 
-Avec 300 000 bénéficiaires et 1 500 conseillers, le scénario central implique 200 personnes par conseiller. Ce ratio peut devenir intenable lorsque les refus de service exigent une médiation quotidienne.
+La compétence nationale d’organisation des soins, reconnue par l’article 168 TFUE, coexiste avec les libertés de circulation. Prévoir information, remboursement transfrontalier, autorisations justifiées et décisions susceptibles de recours. [TFUE consolidé](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012E/TXT) · [Directive 2011/24/UE](https://eur-lex.europa.eu/eli/dir/2011/24/oj?locale=fr)
 
-Les départements contesteront une prestation nationale dont le coût réel dépend de la géographie et de décisions salariales extérieures. Les associations existantes contesteront un tarif insuffisant pour les interventions morcelées. Les aidants risquent de considérer l'offre de dix heures mensuelles comme dérisoire pour les troubles lourds.
+**Interdépendances.** La transition mobilise `14-numerique-ia`, `06-travail-retraites`, `12-fiscalite-finances-publiques` et `18-europe-politique-etrangere`. Le financement doit rester coordonné avec les engagements de retraite et les négociations salariales.
 
-Le programme doit conserver explicitement des solutions de répit institutionnel et d'hébergement durable. Toute fermeture d'EHPAD anticipée sur la base d'heures théoriques à domicile serait prématurée.
+## 4. V3 — Responsabilité territoriale
 
-### 6.6. Angles morts intersectoriels
+### 4.1. La décentralisation peut reproduire les inégalités de capacité administrative
 
-- **Entrants.** `06-travail-retraites` pour les carrières, déplacements et horaires fractionnés, `12-fiscalite-finances-publiques` pour les concours départementaux, `14-numerique-ia` pour le suivi des prestations.
-- **Sortants.** `17-immigration-integration` pour les recrutements éventuels à l'étranger, `06-travail-retraites` pour le maintien en emploi des aidants.
-- **Sacrifice assumé.** Le choix individuel augmente les coûts de coordination, réduit les possibilités d'optimisation centralisée des tournées et exige une intervention publique de dernier recours.
+**Promesse vérifiable.** Réduire le délai de premier rendez-vous dans les bassins les moins bien desservis, assurer une équipe habituelle aux patients chroniques et organiser un second contact rapide en santé mentale.
 
-**Verdict D.** Refuser l'ouverture immédiate du droit de 300 heures annuelles. Le pivot à 120 heures représente déjà un effort conséquent de recrutement. Aucun engagement supérieur ne devrait être présenté comme garanti avant vérification de l'offre.
+Les territoires disposant d’une ingénierie expérimentée prépareront plus rapidement leurs demandes. Les bassins les plus fragiles risquent de recevoir tardivement leurs moyens. La pondération par morbidité crée une incitation au surcodage, tandis que la capitation encourage la sélection des patients nécessitant peu de temps.
 
----
+Une instance associant élus, professionnels et usagers peut être captée par les producteurs locaux. Tout membre participant à l’attribution d’une enveloppe dont sa structure bénéficie doit déclarer ses intérêts et se déporter.
 
-## 7. Comparaison budgétaire après propositions correctives
+**Gagnants.** Habitants sans suivi, jeunes, infirmiers et équipes capables d’organiser les parcours.
 
-### 7.1. Décomposition des dépenses
+**Perdants.** Professionnels souhaitant s’installer librement en zone attractive, collectivités anciennement favorisées par les dotations historiques, cabinets voisins concurrencés par les centres salariés.
 
-**[Estimation ordre de grandeur]** Flux centraux des pivots en Md€ constants 2026 par an. Les montants ne sont pas cumulables entre variantes.
+### 4.2. Échec documenté et risque de transposition
 
-| Catégorie économique | A | B | C | D |
+Au Portugal, 448 unités de santé familiale ont été implantées dans 126 communes au cours de la période étudiée. L’évaluation sur 276 communes entre 2000 et 2015 ne détecte aucune réduction générale statistiquement significative des hospitalisations évitables. La rémunération à la performance n’a pas davantage produit l’effet attendu sur les hospitalisations ciblées. [Dimitrovová, Perelman et Serrano-Alarcón, 2020](https://doi.org/10.1016/j.socscimed.2020.112908)
+
+L’échec concerne un résultat déterminé. La réforme peut conserver une valeur sur l’accès, la coordination et les conditions d’exercice. L’autosélection des équipes volontaires limite toutefois la transposition aux zones françaises durablement délaissées.
+
+Les bilans généralistes systématiques constituent un second avertissement. Onze essais réunissant 233 298 participants ne démontrent pas de réduction de la mortalité totale. Privilégier les interventions ciblées et financer l’accompagnement après anomalie. [Krogsbøll et al., Cochrane, 2019](https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality)
+
+### 4.3. Capacité de psychothérapie et coûts cachés
+
+Le tarif de *Mon soutien psy* est de 50 € par séance, généralement remboursée à 60 % par l’Assurance maladie. Le parcours ordinaire comprend jusqu’à douze séances. Des exceptions existent désormais pour certains mineurs atteints d’une affection de longue durée. [Assurance maladie, dispositif en vigueur en 2026](https://www.ameli.fr/assure/remboursements/rembourse/remboursement-seance-psychologue-mon-soutien-psy)
+
+`[Estimation ordre de grandeur]` Les 4 / 8 / 12 millions de séances supplémentaires représentent 0,20 / 0,40 / 0,60 Md€ en financement intégral. À huit séances par parcours, le scénario central ouvre un million de parcours. Avec 950 séances annuelles par praticien équivalent temps plein, il mobilise environ **8 420 ETP**.
+
+Il faut exclure les séances déjà délivrées dans les centres salariés et les substitutions à des soins auparavant financés par les ménages. Un million de séances existantes passant de 60 à 100 % de prise en charge publique occasionne seulement 0,020 Md€ de transfert supplémentaire, à tarif constant.
+
+Les 200 centres aménagés chaque année au centre impliquent potentiellement 1 000 ouvertures sur cinq ans. Une capacité de 20 000 ETP correspondrait alors à vingt salariés par centre en moyenne si tous y étaient affectés. Il manque la ventilation entre généralistes, infirmiers, psychologues, personnel administratif et supervision.
+
+`[Estimation ordre de grandeur]` Pour financer une réserve supplémentaire de 2 000 ETP de supervision et de remplacement à 85 000 €, ajouter 0,17 Md€ annuels. Le besoin central passe à 1,37 Md€, avant correction des recettes.
+
+### 4.4. Conventionnement sélectif et responsabilité démocratique
+
+L’article L. 162-2 du Code de la sécurité sociale protège la liberté d’installation des médecins sous réserve des dispositions législatives applicables. Un simple contrat territorial ne suffit pas à créer un régime général de restriction. [Code de la sécurité sociale, version 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006741332/2026-10-20)
+
+L’article 49 TFUE et l’arrêt *Hartlauer* imposent d’examiner la cohérence, la nécessité et la proportionnalité des restrictions. Une régulation applicable aux nouveaux cabinets individuels mais aisément contournable par des structures collectives comparables serait fragile. [TFUE, article 49](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E049) · [CJUE, *Hartlauer*, 2009](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62007CJ0169)
+
+Distinguer expérimentation nationale à durée limitée et dérogation territoriale sur le fondement des articles 37-1 et 72 de la Constitution. Désigner l’autorité décisionnaire, le recours, les critères du zonage et les conditions de sortie. [Constitution française](https://www.assemblee-nationale.fr/dyn/15/divers/texte_reference/01_constitution.html)
+
+**Interdépendances.** La délégation requiert `16-institutions-decentralisation`, les formations `07-education-recherche`, le suivi `14-numerique-ia`. Les parcours psychiatriques et nutritionnels interfèrent avec `11-drogues-addictions` et `13-agriculture-alimentation`.
+
+## 5. V4 — Autonomie choisie
+
+### 5.1. Un droit portable peut masquer une pénurie organisée
+
+**Promesse vérifiable.** Augmenter les heures effectivement reçues, permettre un choix révisable du lieu de vie et diminuer les nuits de veille imposées aux proches.
+
+La réforme échoue si les départements accordent des plans qu’aucun prestataire ne peut exécuter. Ils peuvent rationner par les délais d’évaluation, sous-estimer les besoins nocturnes ou constater une disponibilité familiale sans recueillir le consentement de l’aidant.
+
+Les opérateurs peuvent sélectionner les tournées denses et abandonner les visites rurales courtes. L’évaluation indépendante peut elle-même devenir une file d’attente supplémentaire.
+
+**Gagnants.** Personnes isolées, proches aidants, salariés bénéficiant d’horaires continus et de trajets rémunérés.
+
+**Perdants possibles.** Ehpad concurrencés sur les recrutements, départements historiquement généreux, ménages dont le plan d’aide serait réduit lors d’une harmonisation, salariés exposés à des amplitudes horaires excessives.
+
+### 5.2. Le chiffrage physique est plus fragile que le chiffrage monétaire
+
+| Paramètre | Minimum | Central | Maximum |
+|---|---:|---:|---:|
+| Millions d’heures supplémentaires | 80 | 140 | 200 |
+| ETP pour 1 000 heures directes annuelles | 80 000 | 140 000 | 200 000 |
+| ETP pour 850 heures directes annuelles | 94 118 | 164 706 | 235 294 |
+| Coût à 32 €/heure, Md€ | 2,56 | 4,48 | 6,40 |
+| Coût à 40 €/heure, Md€ | 3,20 | 5,60 | 8,00 |
+
+`[Estimation ordre de grandeur]` ETP = heures délivrées / heures directes annuelles. Dépense = heures délivrées × coût complet public.
+
+Le scénario central exige 28 000 créations nettes d’ETP par an sur cinq ans si la progression est régulière, en plus du remplacement des départs. La reconversion d’agents hospitaliers ou administratifs ne garantit aucune capacité immédiate dans l’accompagnement de personnes dépendantes.
+
+La CNSA publie un tarif prestataire PCH de 25 €/heure en décembre 2026. Dix millions d’heures représentent 0,250 Md€. Ce repère administratif doit être distingué du coût complet des interventions APA, notamment rurales et nocturnes. [CNSA, tarifs PCH, décembre 2026](https://www.cnsa.fr/sites/default/files/2026-12/Tarifs-PCH-1er-decembre-2026.pdf#page=1)
+
+À 40 €/heure, les 140 millions d’heures centrales augmentent le besoin annuel de 1,12 Md€. Le déficit additionnel atteint **3,34 Md€**, à recettes initiales inchangées.
+
+### 5.3. Répit, logement et accès aux établissements
+
+`[Estimation ordre de grandeur]` Quatre millions de journées de répit à 100 € représentent 0,40 Md€. Si toutes sont délivrées en accueil avec hébergement et que le taux d’occupation atteint 85 %, il faut environ 12 893 places équivalentes disponibles toute l’année. La répartition entre accueil temporaire, relayage à domicile et accueil de jour modifie radicalement ce besoin.
+
+La majoration annuelle maximale d’APA pour répit de 583,52 € correspond à 0,0584 Md€ pour 100 000 majorations intégralement consommées. Son plafond ne valide aucun tarif journalier de 100 €. [CNSA, barèmes APA, 2026](https://www.cnsa.fr/sites/default/files/2026-01/Tarifs-APA-1er-janvier-2026.pdf#page=1)
+
+L’Anah rapporte 37 069 logements adaptés pour 207,5 M€ d’aides en 2024, soit environ 5 598 € par logement selon les valeurs agrégées arrondies. La référence antérieure de 5 596 € reste du même ordre. Le scénario de 40 000 logements supplémentaires à 6 000 € représente 0,24 Md€ par an. Il exige pratiquement de doubler le volume historique considéré, avec disponibilité des artisans et ergothérapeutes. [Anah, chiffres clés 2024](https://www.anah.gouv.fr/document/chiffres-cles-2024#page=2)
+
+**Omission majeure.** Les 0,40 Md€ d’investissement public central ne renseignent pas sur le coût récurrent des places permanentes ouvertes. `[Estimation ordre de grandeur]` Une garantie de 10 000 places additionnelles à 40 000 € de financement public annuel par place représente 0,40 Md€ de fonctionnement supplémentaire, hors construction. Cette hypothèse doit être confrontée aux coûts observés avant inscription définitive.
+
+### 5.4. Comparaison néerlandaise et droit applicable
+
+Aux Pays-Bas, le taux mensuel ajusté d’entrée en établissement passe de 88,80 à 69,82 pour 100 000 personnes âgées après la réforme étudiée. La survie après admission diminue également. Le changement de sévérité des personnes admises peut expliquer une partie de cette évolution. La réduction des entrées constitue donc un indicateur ambigu. [Étude nationale néerlandaise, *Age and Ageing*, 2025](https://academic.oup.com/ageing/article/54/2/afaf018/7998364)
+
+La CEDH a constaté dans *McDonald c. Royaume-Uni* une violation de l’article 8 pendant la période où la réduction de l’aide nocturne ne respectait pas le cadre juridique applicable. Le financement d’un plan modifié exige une réévaluation régulière, une motivation et un recours. [CEDH, 20 mai 2014](https://hudoc.echr.coe.int/app/conversion/pdf/?filename=003-4764284-5797158.pdf&id=003-4764284-5797158&library=ECHR#page=2)
+
+L’article 72-2 de la Constitution distingue transfert de compétence et création ou extension de compétence. L’obligation départementale d’exécution doit recevoir des ressources définies par la loi. Une péréquation nationale est nécessaire pour limiter les écarts de service. [Constitution française, article 72-2](https://www.assemblee-nationale.fr/dyn/15/divers/texte_reference/01_constitution.html)
+
+La directive 2011/24/UE exclut de son champ les soins de longue durée principalement destinés à l’accomplissement des activités quotidiennes. La portabilité transfrontalière exige une analyse séparée du règlement 883/2004, notamment de son article 34 sur le cumul des prestations en espèces et en nature. [Directive 2011/24/UE](https://eur-lex.europa.eu/eli/dir/2011/24/oj?locale=fr) · [Règlement 883/2004](https://eur-lex.europa.eu/eli/reg/2004/883/oj?locale=fr)
+
+**Interdépendances.** Les tournées mobilisent `04-transports-mobilites`, les adaptations `05-logement-urbanisme`, le recrutement `06-travail-retraites` et `17-immigration-integration`, l’exécution départementale `16-institutions-decentralisation`.
+
+## 6. Audit financier transversal
+
+### 6.1. Conservation intégrale des simulations fournies
+
+`[Estimation ordre de grandeur]` Md€ constants 2026 par an en 2032. Chaque cellule présente `min / central / max`. Le solde correspond aux recettes moins les dépenses.
+
+| Variante | Fonctionnement | Investissement public | Transferts | Dépenses | Recettes nettes | Variation de solde |
+|---|---|---|---|---|---|---|
+| V1 | 2 / 3 / 4 | 0,5 / 1 / 1,5 | 0,1 / 0,2 / 0,3 | 2,6 / 4,2 / 5,8 | 2,5 / 2,5 / 2,5 | −0,1 / −1,7 / −3,3 |
+| V2 large | 0,45 / 0,70 / 0,95 | 0,10 / 0,20 / 0,30 | 18,5 / 27,9 / 37,8 | 19,05 / 28,80 / 39,05 | 20,6 / 20,6 / 20,6 | +1,55 / −8,20 / −18,45 |
+| V3 | 0,9 / 1,8 / 2,7 | 0,2 / 0,4 / 0,6 | 0,5 / 1 / 1,5 | 1,6 / 3,2 / 4,8 | 2 / 2 / 2 | +0,4 / −1,2 / −2,8 |
+| V4 | 0,3 / 0,6 / 0,9 | 0,2 / 0,4 / 0,6 | 2,88 / 5,12 / 7,36 | 3,38 / 6,12 / 8,86 | 3,9 / 3,9 / 3,9 | +0,52 / −2,22 / −4,96 |
+
+Le panier restreint demeure le comparateur interne de V2. Son chiffrage d’origine est absent des notes accessibles. Les colonnes représentent des niveaux de déploiement. Elles ne constituent pas des intervalles statistiques de confiance.
+
+### 6.2. Assiettes réelles, déductibilité et rendement
+
+La Commission des comptes de la Sécurité sociale estime en mai 2026 qu’un point déplafonné rapporte théoriquement 10,8 Md€ en 2025 tous régimes de base confondus, dont 7,4 Md€ pour les employeurs privés du régime général, 1,7 Md€ pour le secteur public et 1,1 Md€ pour les indépendants. Les autres catégories et les arrondis complètent le total. La série REPSS situe séparément le point maladie du régime général à 10,7 Md€. [CCSS, mai 2026](https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf#page=48) · [Sécurité sociale, REPSS 2026](https://evaluation.securite-sociale.fr/home/financement/1-4-1-valeur-du-point-de-csg-et.html)
+
+La même CCSS évalue pour 2026, à titre prévisionnel, un point de CSG à 11,71 Md€ sur l’activité, 4,02 Md€ sur le remplacement, 1,94 Md€ sur le capital et 17,77 Md€ toutes assiettes confondues. Les pensions constituent la majeure partie du remplacement, qui inclut également d’autres prestations. L’assiette de 300 Md€ de pensions après abattements demeure une hypothèse. [CCSS, mai 2026, tableau 6](https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf#page=55)
+
+**Conséquence.** Une assiette arrondie de 1 000 Md€ est envisageable sur un champ large. Son emploi pour un prélèvement limité aux entreprises privées surestime le rendement. Une contribution payée par les employeurs publics occasionne parallèlement une dépense publique à consolider.
+
+`[Estimation ordre de grandeur]` Test de restriction à 740 Md€ de masse privée, en maintenant conventionnellement les 300 Md€ de pensions et la valeur historique du point sans croissance réelle.
+
+| Variante | Recette recalculée | Besoin central recalculé |
+|---|---:|---:|
+| V1 | 740 × 0,25 % = 1,85 | 2,35 |
+| V2 | 740 × 2 % + 300 × 0,60 % − 740 × 0,80 % × 15 % = 15,71 | 13,09 |
+| V3 | 740 × 0,20 % = 1,48 | 1,72 |
+| V4 | (740 + 300) × 0,30 % = 3,12 | 3,00 |
+
+Ce test conserve le remplacement intégral de TSA. Il isole un risque de périmètre et ne constitue aucune prévision officielle de 2032.
+
+Le droit actuel impose une participation patronale minimale à la couverture collective. L’article 83 du CGI encadre les déductions. La suppression d’anciennes cotisations salariales déductibles, la disparition d’une participation patronale imposable et son éventuelle conversion salariale modifient simultanément l’impôt. [CSS, article L. 911-7](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006745462/2026-12-12) · [CGI, article 83, version 2026](https://www.legifrance.gouv.fr/WAspad/UnArticleDeCode?art=83&code=CGIMPO00.rcv)
+
+Le taux conventionnel de 15 % appliqué aux 8 Md€ de cotisations salariales explique les 1,20 Md€ d’interaction fiscale de V2. Simuler les ménages individuellement, y compris les couples, les indépendants, les pensions exonérées et les contrats familiaux.
+
+Le Conseil constitutionnel a censuré en 2014 une réduction dégressive de cotisations salariales laissant inchangés les droits au sein du même régime. Distinguer juridiquement cotisation ouvrant des droits et imposition de solidarité avant de construire les abattements. [Conseil constitutionnel, décision 2014-698 DC](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2014-698-dc-0)
+
+### 6.3. TSA et calendrier des contrats
+
+Le taux courant de 13,27 % s’applique sous conditions. Des régimes particuliers et majorations existent. La base pertinente est la prime taxable contractuelle. [CSS, article L. 862-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006745432)
+
+`[Estimation ordre de grandeur]` Les primes éteintes de 16 / 23 / 30 Md€ donnent bien 2,12 / 3,05 / 3,98 Md€ de TSA perdue. Au centre, la compensation additionnelle représente environ 0,305 point sur 1 000 Md€ ou 0,412 point sur 740 Md€.
+
+Si les contrats représentant la moitié de la masse centrale sont révisés au 1er janvier et les autres au 1er juillet, la perte de première année atteint 23 × 13,27 % × 75 % = **2,29 Md€**. Un prélèvement compensateur intégral dès janvier collecterait environ 0,76 Md€ de plus que la perte correspondante.
+
+La compensation doit donc suivre les avenants, renouvellements, résiliations et régularisations. Une dotation d’État à la caisse constitue un transfert interne. En l’absence de recette externe, le déficit central initial de V2 passe mécaniquement de 8,20 à **11,25 Md€**.
+
+### 6.4. Pivots fiscaux compatibles avec chaque vision
+
+`[Estimation ordre de grandeur]` Les calibrages suivants utilisent les valeurs prévisionnelles de point 2026 avant comportement, recouvrement et déductibilité supplémentaire. Ils illustrent des arbitrages indépendants.
+
+| Variante | Arbitrage de financement envisageable | Rendement annuel brut |
+|---|---|---:|
+| V1 | Compléter la contribution privée par 0,14 point de CSG large pour sécuriser les gardes. | 17,77 × 0,14 = 2,49 Md€ |
+| V2 | Conserver la conversion des primes collectives et financer la solidarité élargie par 0,75 point de CSG large. | 17,77 × 0,75 = 13,33 Md€ |
+| V3 | Affecter 0,15 point supplémentaire de CSG d’activité à la péréquation territoriale. | 11,71 × 0,15 = 1,76 Md€ |
+| V4 | Financer le droit à l’autonomie par 0,20 point de CSG sur activité et remplacement. | (11,71 + 4,02) × 0,20 = 3,15 Md€ |
+
+Pour V4, si le coût horaire atteint 40 € et que 0,40 Md€ de fonctionnement permanent s’ajoute, le besoin recalculé de 3,00 Md€ atteint 4,52 Md€. Une contribution de 0,29 point sur activité et remplacement produirait approximativement 4,56 Md€ avant interactions.
+
+Ces leviers déplacent la charge vers les actifs, les retraités ou les détenteurs de capital selon l’assiette. Publier les effets par décile et statut. La capacité contributive mobilisée doit être retranchée des ressources disponibles pour les autres thèmes.
+
+### 6.5. SEC 2010, cumul et trésorerie
+
+Le solde B.9 mesure la différence entre recettes et dépenses non financières des administrations publiques. Il se distingue du résultat comptable des établissements, du déficit de branche et du besoin de trésorerie. [Eurostat, SEC 2010, chapitre 20, paragraphes 20.112 et suivants](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/)
+
+- Consolider les flux entre administrations. Pour les prestations hospitalières publiques, vérifier la disparition éventuelle de recettes publiques de vente aux ménages ou aux complémentaires. La reprise des paiements privés peut se traduire différemment selon le secteur institutionnel du producteur.
+- Classer les logiciels durables et les équipements éligibles en formation brute de capital fixe. Les frais courants de maintenance, formation et migration restent à distinguer.
+- Enregistrer les adaptations d’actifs appartenant aux ménages comme transferts en capital lorsque les conditions comptables sont réunies.
+- Séparer constitution initiale des stocks et achats récurrents. Identifier les dépréciations et les pertes par péremption.
+- Traiter le principal d’une avance effectivement remboursable comme opération financière. Réexaminer toute avance sans perspective crédible de récupération.
+
+`[Estimation ordre de grandeur]` Pour une montée en charge simultanée des dépenses et recettes de 20 / 40 / 60 / 80 / 100 % entre 2028 et 2032, le cumul représente trois années de régime plein.
+
+| Variante | Dépenses cumulées 2028–2032 | Recettes cumulées | Besoin cumulé | Transition illustrative additionnelle |
 |---|---:|---:|---:|---:|
-| Fonctionnement et services opérationnels | 2,090 | 0,300 | 1,425 | 0,210 |
-| Investissement public durable | 0,300 | 0,100 | 0,600 | 0,100 |
-| Transferts sociaux en nature | 0 | 1,880 | 0 | 1,200 |
-| Transferts en capital aux ménages | 0 | 0 | 0 | 0,090 |
-| **Total des dépenses** | **2,390** | **2,280** | **2,025** | **1,600** |
-| Moindres recettes de TSA | 0 | 0,119 | 0 | 0 |
-| **Financement supplémentaire recherché** | **2,390** | **2,399** | **2,025** | **1,600** |
+| V1 | 12,60 | 7,50 | 5,10 | 0,14 par vague initiale |
+| V2 | 86,40 | 61,80 | 24,60 | 0,28 par vague initiale |
+| V3 | 9,60 | 6,00 | 3,60 | À documenter |
+| V4 | 18,36 | 11,70 | 6,66 | À documenter |
 
-La ligne de fonctionnement A comprend les services de disponibilité achetés. Leur classification SEC détaillée dépend du contrat et du secteur institutionnel du producteur. C comprend une enveloppe de coexistence temporaire. D distingue la disponibilité de remplacement des heures directement consommées.
+L’hypothèse est particulièrement optimiste pour les investissements préalables, les systèmes d’information et le répit. Reconstituer annuellement les actifs livrés et les recrutements, mensuellement les taxes et paiements de transition. Calculer le pic de trésorerie par le maximum du cumul des décaissements nets.
 
-### 7.2. Taux de financement révisés
+Aucun multiplicateur, supplément de PIB potentiel ou produit fiscal lié à la reprise d’activité des aidants ne peut être crédité sans évaluation. Pour les déficits maintenus, transmettre à l’économiste macro les flux annuels, leur financement, la charge d’intérêts et leur articulation avec la trajectoire européenne. L’emprunt transitoire reste une option politique à instruire.
 
-**[Estimation ordre de grandeur]** Taux d'équilibre théorique = besoin de financement supplémentaire / 754 Md€. Les taux proposés ci-dessous sont arrondis en conservant une faible marge centrale.
+## 7. Tableau de bord commun et interdépendances
 
-| Indicateur | A | B | C | D |
-|---|---:|---:|---:|---:|
-| Dépenses min / central / max | 1,66 / 2,39 / 3,12 | 1,60 / 2,28 / 3,02 | 1,35 / 2,025 / 2,70 | 1,05 / 1,60 / 2,15 |
-| Taux central d'équilibre approximatif | 0,317 % | 0,318 % | 0,269 % | 0,212 % |
-| **Taux proposé pour simulation** | **0,32 %** | **0,32 %** | **0,27 %** | **0,215 %** |
-| Recettes brutes | 2,413 | 2,413 | 2,036 | 1,621 |
-| Solde au déploiement minimal | +0,753 | +0,717 | +0,686 | +0,571 |
-| **Solde central** | **+0,023** | **+0,013** | **+0,011** | **+0,021** |
-| Solde au déploiement maximal | −0,707 | −0,751 | −0,664 | −0,529 |
+### 7.1. Épreuve de service rendu
 
-Les soldes de B intègrent les pertes de TSA recalculées. Les écarts d'arrondi sont inférieurs à 0,001 Md€ sur les résultats présentés.
+Les seuils proposés ci-dessous constituent des **choix normatifs de pilotage**. Leur adoption exige un niveau initial en 2027 et une vérification de faisabilité territoriale.
 
-**Conséquence politique.** Les taux d'équilibre centraux ne suffisent pas à financer simultanément un emballement du recours et une dégradation de l'assiette. Une diminution de 5 % du rendement statique retire approximativement 0,121 Md€ à A et B, 0,102 Md€ à C et 0,081 Md€ à D. Toutes les marges centrales disparaissent.
-
-Pour A et C, les nouvelles vagues d'investissement peuvent être reportées avant engagement. Pour B et D, une fois les droits légalement ouverts, un dépassement ne peut être traité comme une simple sous-exécution discrétionnaire. La loi de financement doit identifier le mécanisme de couverture de ce risque.
-
-### 7.3. Ce que ces simulations ne financent pas
-
-Aucune variante ne résorbe automatiquement le déficit antérieur de la branche maladie. Aucune ne fournit une trajectoire complète du financement de la dépendance jusqu'en 2037. Aucune ne chiffre une réforme générale des prix pharmaceutiques ou des capacités industrielles.
-
-La présentation définitive doit donc distinguer :
-
-- le financement du droit existant et de son évolution spontanée ;
-- le financement des mesures supplémentaires ;
-- le coût de transition, avec un échéancier des paiements ;
-- les besoins résiduels du système de santé après réforme.
-
----
-
-## 8. Différenciation politique et angles morts communs
-
-### 8.1. A et C restent trop proches dans leurs instruments
-
-A et C financent toutes deux des équipes publiques, des reconversions de sites et des interventions à domicile. Elles risquent de devenir deux versions administratives d'un même programme de recrutement.
-
-**Différenciation recommandée.** A doit conserver une obligation nationale de capacité, selon des normes minimales de permanence, avec financement fléché et contrôle des horaires. C doit laisser au bassin la liberté de choisir le producteur et la combinaison des services, avec une enveloppe marginale plafonnée et des résultats opposables en matière de continuité. C4 devrait donc pouvoir contractualiser avec des services autorisés existants lorsque le recrutement public dupliquerait leur activité.
-
-### 8.2. B et D doivent assumer des risques différents
-
-B garantit un prix national pour une liste médicale précise. D garantit une possibilité de choix dans une enveloppe individuelle de services. Le répit B3 rapproche artificiellement les deux architectures.
-
-Conserver B3 comme droit national limité et standardisé de récupération des aidants. Réserver à D la liberté d'arbitrer entre horaires, intervenants et équipement du logement. L'utilisateur de D doit pouvoir répartir ses heures sans devoir obtenir une validation médicale de chaque décision quotidienne.
-
-### 8.3. Couverture inégale du brief
-
-| Domaine insuffisamment traité | Risque | Correction attendue |
+| Dimension | Mesure obligatoire en 2032 | Signal de correction |
 |---|---|---|
-| Santé mentale sévère | Déplacement des files d'attente vers les équipes spécialisées | Identifier le circuit d'escalade et ses effectifs |
-| Prévention | Financement de bilans sans bénéfice mesurable | Sélectionner des interventions et populations précises |
-| Régulation de l'installation | Persistance des déserts malgré les financements | Documenter les conditions de conventionnement et les solutions de remplacement |
-| Prix du médicament | Confusion entre prix facial et sécurité d'approvisionnement | Séparer négociation tarifaire, disponibilité et diversification industrielle |
-| EHPAD | Maintien à domicile utilisé comme économie implicite | Conserver une trajectoire de capacités pour les dépendances lourdes |
-| ONDAM | Nouveaux crédits déconnectés des dépenses existantes | Identifier les sous-objectifs et les transferts effectivement modifiés |
+| Accès | Médiane et 90e percentile du délai demande-soin, refus, renoncement par motif et revenu. | Dégradation du décile territorial le moins doté malgré une amélioration nationale. |
+| Temps soignant | Heures directes nettes pour 1 000 habitants ajustés, vacances de postes, maintien à deux et cinq ans. | Recrutements locaux compensés par les pertes des bassins voisins. |
+| Continuité | Équipe habituelle, suivi à sept et trente jours, interruptions thérapeutiques. | Hausse des sorties sans relais ou des parcours interrompus. |
+| Qualité | Mortalité ajustée, réadmissions à trente jours, complications et résultats fonctionnels à trois et douze mois. | Dégradation clinique après reconversion ou changement de financement. |
+| Prévention | Couverture des personnes éligibles vulnérables et suivi après résultat anormal. | Progression concentrée sur les populations déjà suivies. |
+| Santé mentale | Première et deuxième séances, abandon, crises et amélioration clinique, avec suivi spécifique des jeunes. | Réduction du premier délai accompagnée d’un allongement du deuxième. |
+| Autonomie | Heures nécessaires, accordées et réalisées, choix de résidence, visites et répit manqués. | Progression des plans administratifs sans hausse des heures délivrées. |
+| Aidants | Heures contraintes, nuits interrompues, santé déclarée et réduction d’activité. | Substitution de travail familial à une prestation supprimée. |
+| Médicaments | Journées-patients sans alternative, durée des ruptures et capacité de substitution. | Amélioration du nombre de signalements accompagnée de ruptures plus longues. |
+| Démocratie | Votes, conflits d’intérêts, délai des recours, proportion de décisions exécutées. | Responsabilité dispersée ou recours résolus sans solution effective. |
 
-Sur la prévention, la [revue Cochrane de 2019 consacrée aux bilans généralistes](https://www.cochrane.org/evidence/CD009009_general-health-checks-reducing-illness-and-mortality) constitue un contre-exemple utile. Elle ne met pas en évidence de réduction de la mortalité générale susceptible de justifier un déploiement indifférencié. Le rendement social de certaines interventions ne permet pas d'inscrire une économie budgétaire globale.
+Les personnes toujours en attente restent dans les cohortes. Publier leur ancienneté, les demandes abandonnées et les refus. En 2037, examiner les effets différés sur la mortalité évitable, l’incapacité, les trajectoires professionnelles et les écarts sociaux.
 
----
+Pour chaque intervention préventive, distinguer résultat sanitaire, bénéfice social valorisé et économie effectivement récupérable dans l’ONDAM. Une journée d’hospitalisation libérée peut servir immédiatement à un patient en attente. L’économie correspond seulement aux charges supprimées, datées et nettes du coût de prévention.
 
-## 9. Vérifications complémentaires indispensables avant rédaction définitive
+### 7.2. Interdépendances à arbitrer
 
-| Priorité | Affirmation fragile | Vérification demandée |
+| Identifiant documenté | Dépendance entrante | Effet sortant ou conflit |
 |---|---|---|
-| Bloquante | Rendement effectif des nouvelles contributions | Microsimulation Urssaf par rémunération, employeur, régime et interaction avec les allègements 2026 |
-| Bloquante | Volumes et tarifs du panier B | Extraction CNAM par acte, exonération, ALD, complémentaire santé solidaire et dépassement |
-| Bloquante | Perte de TSA | Décomposition des primes par type de garantie, répercussion et régime fiscal applicable |
-| Bloquante | Fongibilité de C | Inventaire article par article des dérogations autorisées et nécessitant une loi supplémentaire |
-| Bloquante | Neutralité de la réforme hospitalière | Rapprochement entre tarifs, dotations existantes, tableaux de garde et nouvelles obligations |
-| Bloquante | Effectifs disponibles pour D | Actualisation des heures APA consommées, des vacances de postes et des temps de déplacement |
-| Élevée | Coût pharmaceutique C5 | Liste des produits, obligations réglementaires consolidées en 2026, devis et concentration des fournisseurs réels |
-| Élevée | Plafond de D3 | Distribution annuelle complète des restes à charge MaPrimeAdapt' et cofinancements locaux |
-| Élevée | Gains de productivité danois | Réexamen de l'étude originale et des effets observés sur les soins municipaux |
-| Élevée | Transposition suisse et aide informelle néerlandaise | Vérification des populations, de la méthode d'identification et des limites causales |
-| Élevée | Gouvernance des données médicales | Analyse juridique des traitements, habilitations, conservation et publication territoriale |
+| `02-industrie-souverainete` | Capacités pharmaceutiques indépendantes. | Coût et concurrence entre achats publics. |
+| `04-transports-mobilites` | Secours nocturnes et tournées rurales. | Besoins de véhicules et de personnel. |
+| `05-logement-urbanisme` | Parc adaptable et disponibilité des travaux. | Concurrence avec les aides existantes. |
+| `06-travail-retraites` | Formation continue, pénibilité et fidélisation. | Salaires, cotisations, activité des aidants et transitions professionnelles. |
+| `07-education-recherche` | Stages et capacités de supervision. | Concurrence entre formations sanitaires. |
+| `11-drogues-addictions` | Prévention et suivi psychiatrique. | Hospitalisations évitées à attribuer une seule fois. |
+| `12-fiscalite-finances-publiques` | Assiettes, TSA, fiscalité salariale et ONDAM. | Besoin B.9, concurrence entre prélèvements et trajectoire de dette. |
+| `13-agriculture-alimentation` | Expositions nutritionnelles et reformulation. | Effets différés sur les maladies chroniques. |
+| `14-numerique-ia` | Identité, interopérabilité et continuité informatique. | Coûts de migration et charge administrative. |
+| `15-culture-tourisme-amenagement` | Organisation des bassins de vie. | Emploi et attractivité des sites reconvertis. |
+| `16-institutions-decentralisation` | Compétences, financement et recours. | Responsabilité politique des disparités territoriales. |
+| `17-immigration-integration` | Reconnaissance des qualifications et supervision. | Dépendance au recrutement extérieur. |
+| `18-europe-politique-etrangere` | Coordination des droits et approvisionnements. | Contraintes de concurrence et mobilité transfrontalière. |
 
-Les liens originaux danois, genevois et relatifs à l'aide informelle néerlandaise de la note 02 n'ont pas tous permis de consulter intégralement les travaux pendant cette vérification. Leurs coefficients ne sont utilisés dans aucun contre-chiffrage. Les projections locales de recrutement, les tarifs de garde et les coûts industriels demeurent des hypothèses de programme.
+Les quatre autres thèmes nécessitent la lecture effective de `taxonomy.json`. L’absence de correspondance vérifiée interdit d’inventer leurs identifiants ou de déclarer l’audit intersectoriel exhaustif.
 
----
+## 8. Verdict de différenciation et garde-fous
 
-## 10. Garde-fous définitifs par variante
+### 8.1. Les quatre visions restent distinctes
 
-### A — Garantir la présence
+V1 et V3 présentent le risque de convergence le plus élevé si toutes deux aboutissent à des dotations territoriales administrées par les ARS. Maintenir une différence de pouvoir opposable. En V1, l’État décide de la carte des permanences et répond de la sécurité. En V3, le bassin dispose d’une enveloppe réallouable et d’une responsabilité démocratique propre.
 
-1. **Conditionner les ouvertures au recrutement net.** Mesurer les heures cliniques du bassin et des territoires voisins avant l'ouverture puis à douze et vingt-quatre mois.
-2. **Séparer les financements de permanence et d'activité.** Mandat explicite, retrait documenté des composantes tarifaires redondantes, contrôle indépendant et récupération des surcompensations.
-3. **Interdire les investissements sans équipe opérationnelle identifiée.** Publier les ouvertures, les vacances de postes, les repos compensateurs et le coût complet des équipements.
+V2 et V4 garantissent toutes deux des droits individuels. Leur distinction tient à l’objet du droit et à l’institution qui arbitre. V2 socialise largement le financement du soin. V4 donne priorité au choix de vie et aux moyens humains permettant de l’exercer.
 
-### B — Garantir le prix
+La prévention et la régulation des installations doivent conserver une place structurante dans V3. Les sources disponibles ne démontrent pas que leur absence comme visions autonomes ait résulté d’une censure financière.
 
-1. **Inscrire un panier positif et vérifiable.** Pour chaque acte, publier le tarif, le remboursement antérieur, le supplément public et le traitement des participations.
-2. **Ouvrir les blocs successifs après contrôle de l'offre.** Mesurer les délais, les refus, les dépassements hors panier et les orientations psychiatriques complexes.
-3. **Organiser la transition contractuelle.** Comparaison obligatoire des garanties avant et après renouvellement, suivi de la TSA et absence de toute récupération budgétaire fictive des frais privés.
+### 8.2. Trois garde-fous par variante
 
-### C — Garantir la continuité
+| Variante | Garde-fous à inscrire dans la rédaction finale |
+|---|---|
+| **V1** | 1. Contrat de disponibilité contrôlé par relève, avec récupération des doubles financements. 2. Essai nocturne des transports et de l’aval avant conversion, accompagné d’une clause de réouverture. 3. Qualification indépendante des fournisseurs pharmaceutiques et suivi des journées sans traitement. |
+| **V2** | 1. Nomenclature opposable du panier large et maintien du panier restreint comme comparateur interne. 2. Synchronisation législative des droits, primes, contributions, déductions et TSA, avec régularisation des doubles charges. 3. Migration informatique réversible, plan de reconversion professionnelle et surveillance des délais au tarif couvert. |
+| **V3** | 1. Péréquation fondée sur les besoins, assistance mutualisée et contrôle des conflits d’intérêts. 2. Conventionnement géographique expérimental, motivé, contestable et évalué sur les heures nettes gagnées. 3. Financement de parcours psychologiques complets et suivi des personnes vulnérables après dépistage. |
+| **V4** | 1. Droit à une prestation exécutée avec relève garantie et recours rapide. 2. Tarification territoriale du coût complet, incluant trajets, nuits et remplacements. 3. Consentement distinct de l’aidant, maintien des droits pendant la réévaluation et capacité financée d’accueil temporaire ou permanent. |
 
-1. **Donner une autonomie limitée à l'enveloppe nouvelle.** Maintenir les débiteurs légaux des prestations existantes et interdire toute réduction implicite des droits individuels.
-2. **Subordonner chaque conversion à une démonstration d'aval.** Tester transport, disponibilité du domicile, relais de nuit et solution de repli avant modification des capacités.
-3. **Mesurer les transferts de charges.** Suivre les réhospitalisations à trente jours, les recours hors bassin, les heures accomplies par les proches et les ruptures pharmaceutiques effectives.
+### 8.3. Réserves documentaires et recherches complémentaires prioritaires
 
-### D — Garantir le choix
+1. **Corpus original.** Récupérer les triplets historiques des quatre variantes, le détail du panier restreint et la taxonomie complète. Conserver les simulations présentes dans une série distincte jusqu’au rapprochement.
+2. **Accessibilité territoriale.** La série fournie de 3,3 consultations potentielles, avec 1,3 et 5,7 dans les déciles extrêmes, demeure à confirmer directement dans le tableau Insee-DREES dont l’accès documentaire a échoué.
+3. **Prélèvements.** Obtenir une microsimulation DSS-Urssaf-DGFiP distinguant salariés privés, employeurs publics, indépendants, pensions, exonérations et déductibilité. Actualiser les prévisions CCSS de mai 2026 avec les derniers comptes disponibles.
+4. **Panier unifié.** Extraire les remboursements par acte, les dépassements, les garanties collectives et les échéanciers réels de primes. Documenter les emplois supprimés, transférables et créés. Les études étrangères sur les franchises éclairent certains comportements sans fournir une élasticité française générale.
+5. **Capacités humaines.** Reconstituer les heures directes et qualifications disponibles dans chacun des bassins. Les ETP de la simulation, les coûts unitaires de reconversion et les prix du répit restent des hypothèses.
+6. **Évaluation internationale.** Réexaminer les séries anglaises concernant spécifiquement les mineurs, les hospitalisations néerlandaises après réforme, les résultats des délégations infirmières et les rendements sociaux de prévention avant toute reprise chiffrée supplémentaire.
+7. **Droit et comptabilité.** Soumettre les projets de dispositions au contrôle juridique des compétences, de l’égalité, des contrats et des aides publiques. Faire valider par les comptables nationaux le traitement des remboursements hospitaliers remplacés, des investissements numériques et des compensations entre administrations.
 
-1. **Commencer par 120 heures annuelles supplémentaires.** Augmenter progressivement le plafond après démonstration des recrutements et du taux de réalisation dans les zones isolées.
-2. **Financer un opérateur de dernier recours.** Distinguer la compensation de disponibilité, les interventions liquidées et les déplacements vérifiés.
-3. **Protéger les personnes incapables d'exercer seules leur choix.** Assurer un accompagnement indépendant, une voie non numérique, un recours effectif et une solution institutionnelle lorsque le domicile devient dangereux.
-
----
-
-## 11. Bilan épistémologique et avis final
-
-### Faits établis
-
-Le point de cotisation patronale privée publié pour 2025 vaut sensiblement davantage que celui retenu dans les simulations initiales. Le remboursement conventionnel courant d'une consultation de généraliste permet de reconstruire précisément son coût additionnel dans le cas standard. Les heures de domicile nécessaires à D représentent une augmentation considérable par rapport au volume historique d'aide humaine. Les compensations hospitalières et les expérimentations territoriales disposent de cadres juridiques identifiables, assortis de conditions précises.
-
-### Incertitudes économiques et scientifiques
-
-Le recrutement net de professionnels, la réponse des patients à la gratuité, la répercussion des baisses de garanties sur les primes, les effets d'une reconversion hospitalière et le développement d'une offre concurrentielle à domicile restent incertains. Les hypothèses de financement révisées n'intègrent aucune recette dynamique issue d'un meilleur état de santé, d'une diminution de l'absentéisme ou d'une réduction automatique des hospitalisations.
-
-### Choix normatifs
-
-A privilégie la présence territoriale, quitte à rémunérer des capacités irrégulièrement utilisées. B privilégie la solidarité financière, quitte à transférer une part supplémentaire de la consommation privée vers les prélèvements obligatoires. C privilégie l'autonomie de décision locale, quitte à accepter des organisations différentes entre bassins. D privilégie la maîtrise individuelle du quotidien, quitte à supporter les coûts de coordination et de garantie d'un marché insuffisamment dense.
-
-**Avis final.** Conserver les quatre orientations pour l'arbitrage politique. Retenir A comme scénario de référence pour tester la faisabilité des recrutements, B comme scénario de transformation du financement, C comme expérimentation institutionnelle et D comme extension progressive des droits d'autonomie. Les quatre tableaux initiaux doivent être remplacés ou explicitement corrigés avant consolidation macro-budgétaire. Aucun excédent recalculé ne devrait être affecté à un autre thème avant confirmation de l'assiette, des coûts de transition et du rythme d'ouverture des droits.
+**Conclusion.** La décision politique oppose quatre garanties légitimes et coûteuses en ressources différentes. La permanence hospitalière mobilise des équipes spécialisées. L’assurance publique unifiée redistribue le financement et transforme les droits contractuels. La responsabilité territoriale impose de partager le pouvoir et de réguler les installations. L’autonomie choisie exige une mobilisation massive de travail humain. La comparaison finale doit rendre visibles les patients effectivement servis, les personnes laissées en attente, les professionnels mobilisés, les contributions demandées et les sacrifices propres à chaque vision.

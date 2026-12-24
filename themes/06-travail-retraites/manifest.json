@@ -1,901 +1,531 @@
 {
   "theme_id": "06-travail-retraites",
   "titre": "Travail et retraites",
-  "date_generation": "2026-12-23",
+  "date_generation": "2026-12-21",
   "diagnostic_france": {
-    "constat_synthetique": "L'emploi des 60–64 ans progresse en France et reste inférieur à celui observé en Allemagne. Le temps partiel et le cumul emploi-retraite imposent de distinguer emplois, heures et départs différés. Les dispositifs de soutien à l'emploi et de formation représentent des dépenses importantes, mais leur fragmentation complique l'évaluation de leur efficacité et leur accès demeure socialement inégal. Le système de retraite protège relativement bien contre la pauvreté, tout en subissant une dégradation financière structurelle liée à la démographie. Les quatre variantes répondent à des problèmes distincts de sécurisation des parcours professionnels. Le redressement général des comptes de la répartition constitue un arbitrage budgétaire séparé. Les rendements fiscaux prospectifs, les effets sur l'emploi et les gains sanitaires restent incertains. Le partage des risques entre employeurs, salariés, retraités et collectivité relève de choix normatifs explicites.",
+    "constat_synthetique": "En France, la durée habituelle à temps complet atteint 39,9 heures par semaine en 2024. En 2025, 61,7 % des 55–64 ans travaillent. Aux conditions de 2024, une génération fictive passe 2,3 années hors emploi, retraite et préretraite entre 53 et 69 ans. La capacité à travailler plus longtemps dépend de la santé, des postes disponibles et des possibilités de reconversion. Les quatre variantes exclusives privilégient respectivement le temps libre en cours de carrière, la retraite précoce, la prolongation de l’activité avec épargne professionnelle ou le maintien du revenu entre deux emplois. Les recrutements réalisables, les dates de liquidation et les effets sur les salaires restent incertains. Les sources et les URL sont reprises du dossier fourni, sans vérification web indépendante. Le format de réponse imposé emploie les clés theme_id et variantes ainsi que des identifiants intersectoriels différents de ceux du schéma Draft-07 fourni, ce qui empêche la conformité à ce dernier.",
     "chiffres_cles": [
       {
-        "indicateur": "Taux d'emploi des 15–64 ans",
+        "indicateur": "Taux d’emploi des 15–64 ans",
         "valeur": "69,3 %",
         "annee": "2025",
-        "source": "Insee, 2026",
+        "source": "Insee, taux d’emploi, publication 2026",
         "url": "https://www.insee.fr/fr/statistiques/8901327"
       },
       {
-        "indicateur": "Taux de chômage au sens du BIT",
-        "valeur": "7,7 % en moyenne annuelle",
+        "indicateur": "Taux de chômage au sens du BIT parmi les actifs",
+        "valeur": "7,7 %",
         "annee": "2025",
-        "source": "Insee, juillet 2026",
+        "source": "Insee, chômage au sens du BIT, publication 2026",
         "url": "https://www.insee.fr/fr/statistiques/8733053"
-      },
-      {
-        "indicateur": "Taux de chômage au sens du BIT au troisième trimestre",
-        "valeur": "8,2 %",
-        "annee": "2026",
-        "source": "Insee, novembre 2026",
-        "url": "https://www.insee.fr/fr/statistiques/9118603"
-      },
-      {
-        "indicateur": "Taux d'emploi des 55–64 ans",
-        "valeur": "61,7 %, dont 2,8 points en cumul emploi-retraite",
-        "annee": "2025",
-        "source": "Dares, Les seniors sur le marché du travail en 2025, juillet 2026",
-        "url": "https://dares.travail-emploi.gouv.fr/publication/les-seniors-sur-le-marche-du-travail-en-2025"
-      },
-      {
-        "indicateur": "Part du temps partiel parmi les personnes en emploi",
-        "valeur": "17,7 %, en hausse de 0,2 point",
-        "annee": "2025",
-        "source": "Insee, 2026",
-        "url": "https://www.insee.fr/fr/statistiques/8901327"
       },
       {
         "indicateur": "Durée hebdomadaire habituelle de travail à temps complet",
         "valeur": "39,9 heures",
         "annee": "2024",
-        "source": "Insee, 2025",
+        "source": "Insee, durées et conditions de travail, 2025",
         "url": "https://www.insee.fr/fr/statistiques/8612534"
       },
       {
-        "indicateur": "Salaires du secteur privé en équivalent temps plein",
-        "valeur": "Médiane de 2 238 € nets mensuels et moyenne de 3 693 € bruts mensuels",
-        "annee": "2025",
-        "source": "Insee, Salaires dans le secteur privé, 2026",
-        "url": "https://www.insee.fr/fr/statistiques/9087193"
-      },
-      {
-        "indicateur": "SMIC mensuel brut",
-        "valeur": "1 897,35 € en décembre",
-        "annee": "2026",
-        "source": "Insee, série historique du SMIC, décembre 2026",
-        "url": "https://www.insee.fr/fr/statistiques/1375188"
-      },
-      {
-        "indicateur": "Coût horaire du travail dans les secteurs marchands non agricoles",
-        "valeur": "44,7 €/heure",
-        "annee": "2025",
-        "source": "Insee, 2026",
-        "url": "https://www.insee.fr/fr/statistiques/8733109"
-      },
-      {
-        "indicateur": "Productivité du travail par personne",
-        "valeur": "1,1 point sous le niveau de 2019, estimation provisoire",
-        "annee": "2025",
-        "source": "Insee, 2026",
-        "url": "https://www.insee.fr/fr/statistiques/8996926"
-      },
-      {
-        "indicateur": "Dépenses de l'assurance chômage",
-        "valeur": "Environ 45 Md€, dont 5 Md€ de contribution à France Travail",
-        "annee": "2025",
-        "source": "Unédic, financement de l’assurance chômage, données 2025",
-        "url": "https://www.unedic.org/lassurance-chomage-en-france/decryptage/l-assurance-chomage-finance-t-elle-uniquement-les-allocations-chomage"
-      },
-      {
-        "indicateur": "Dépenses publiques en faveur de l'emploi et du marché du travail",
-        "valeur": "193,4 Md€, dont 95 Md€ d'incitations et allègements, 50,2 Md€ de soutien au revenu et 29,2 Md€ de formation",
-        "annee": "2024",
-        "source": "Dares, Dépenses en faveur de l'emploi et du marché du travail en 2024, 2026",
-        "url": "https://dares.travail-emploi.gouv.fr/publication/depenses-en-faveur-de-lemploi-et-du-marche-du-travail-en-2024"
-      },
-      {
-        "indicateur": "Dépense nationale de formation continue et d'apprentissage",
-        "valeur": "56,6 Md€",
-        "annee": "2024",
-        "source": "Dares, Jaune budgétaire Formation professionnelle, PLF 2026",
-        "url": "https://dares.travail-emploi.gouv.fr/sites/default/files/46a194b135dcca11d81dd0ea29938c00/Jaune2026_Formation_Professionnelle.pdf"
-      },
-      {
-        "indicateur": "Accès à la formation non formelle selon la catégorie professionnelle",
+        "indicateur": "Accès des personnes en emploi à une formation non formelle à finalité professionnelle",
         "valeur": "68 % des cadres, 39 % des employés et 33 % des ouvriers",
         "annee": "2022",
-        "source": "Dares, Quel recours à la formation pour les adultes en 2022 ?, 2024",
-        "url": "https://dares.travail-emploi.gouv.fr/sites/default/files/c2b1fdca24d949ba12c91842d0331c78/Dares_DA_FLV.pdf#page=3"
+        "source": "Dares et Insee, enquête sur la formation tout au long de la vie, 2022–2023",
+        "url": "https://dares.travail-emploi.gouv.fr/sites/default/files/604a2027221ba02aa633e7797df0d6f4/DA_FLV.pdf"
       },
       {
-        "indicateur": "Épargne salariale",
-        "valeur": "27,2 Md€ de primes et d’abondements dans le privé non agricole",
-        "annee": "2024",
-        "source": "Dares, L’épargne salariale en 2024, 2026",
-        "url": "https://dares.travail-emploi.gouv.fr/publication/lepargne-salariale-en-2024"
+        "indicateur": "Salariés exposés à au moins trois contraintes physiques",
+        "valeur": "64 % des ouvriers et 7 % des cadres",
+        "annee": "2019",
+        "source": "Insee, contraintes physiques et autonomie au travail, 2023",
+        "url": "https://www.insee.fr/fr/statistiques/7456903"
       },
       {
-        "indicateur": "Entreprises d'au moins dix salariés ayant négocié collectivement",
-        "valeur": "17,2 %",
-        "annee": "2024",
-        "source": "Dares, La négociation collective d'entreprise, 2026",
-        "url": "https://dares.travail-emploi.gouv.fr/donnees/la-negociation-collective-dentreprise"
-      },
-      {
-        "indicateur": "Entreprises de 10 à 49 salariés dépourvues d'instance représentative du personnel",
+        "indicateur": "Entreprises de 10 à 49 salariés sans instance représentative du personnel",
         "valeur": "71,5 %",
         "annee": "2024",
-        "source": "Dares, Les instances de représentation des salariés dans les entreprises en 2024, 2026",
+        "source": "Dares, instances représentatives du personnel en 2024, publication 2026",
         "url": "https://dares.travail-emploi.gouv.fr/sites/default/files/9fde26ad748d72bdf856f865b834b0ca/Dares_DR_IRP_2024.pdf"
       },
       {
-        "indicateur": "Dépenses du système de retraite et solde hors charges et produits financiers",
-        "valeur": "422,2 Md€, soit 14,1 % du PIB, et solde de −5,1 Md€",
+        "indicateur": "Dépenses en faveur de l’emploi et du marché du travail",
+        "valeur": "193,4 Md€ courants, dont 95 Md€ d’incitations à l’embauche",
+        "annee": "2024",
+        "source": "Dares, dépenses en faveur de l’emploi et du marché du travail en 2024, publication 2026",
+        "url": "https://dares.travail-emploi.gouv.fr/publication/depenses-en-faveur-de-lemploi-et-du-marche-du-travail-en-2024"
+      },
+      {
+        "indicateur": "Taux d’emploi des 55–64 ans",
+        "valeur": "61,7 %, dont 2,8 points en cumul emploi-retraite",
         "annee": "2025",
-        "source": "Conseil d'orientation des retraites, Rapport annuel 2026",
+        "source": "Dares, Les seniors sur le marché du travail en 2025, publication 2026",
+        "url": "https://dares.travail-emploi.gouv.fr/publication/les-seniors-sur-le-marche-du-travail-en-2025"
+      },
+      {
+        "indicateur": "Âge conjoncturel de départ à la retraite",
+        "valeur": "63,1 ans",
+        "annee": "2025",
+        "source": "Conseil d’orientation des retraites, rapport annuel 2026",
         "url": "https://www.cor-retraites.fr/sites/default/files/2026-07/RA_2026_def_1.pdf"
       },
       {
-        "indicateur": "Solde projeté du système de retraite",
-        "valeur": "−6,8 Md€ courants en 2030, selon les hypothèses du COR 2026",
-        "annee": "2030 (projection 2026)",
-        "source": "Conseil d'orientation des retraites, synthèse du rapport annuel 2026",
+        "indicateur": "Durée hors emploi, retraite et préretraite entre 53 et 69 ans pour une génération fictive",
+        "valeur": "2,3 années, potentiellement discontinues",
+        "annee": "2024",
+        "source": "DREES, Les retraités et les retraites, édition 2026, situations de fin de carrière",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026_0.pdf#page=191"
+      },
+      {
+        "indicateur": "Écart de pension brute moyenne de droit direct entre femmes et hommes résidant en France",
+        "valeur": "Pension des femmes inférieure de 37 % à celle des hommes",
+        "annee": "2024",
+        "source": "DREES, Les retraités et les retraites, édition 2026, fiche 5",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026_0.pdf#page=62"
+      },
+      {
+        "indicateur": "Dépenses du système de retraite",
+        "valeur": "422,2 Md€ courants, estimation",
+        "annee": "2025",
+        "source": "Conseil d’orientation des retraites, rapport annuel 2026, page 67",
+        "url": "https://www.cor-retraites.fr/sites/default/files/2026-07/RA_2026_def_1.pdf#page=67"
+      },
+      {
+        "indicateur": "Rapport entre cotisants et retraités de droit direct",
+        "valeur": "1,8 en 2025 et 1,3 en 2070 selon la projection de référence",
+        "annee": "2025 et projection 2070",
+        "source": "Conseil d’orientation des retraites, synthèse du rapport annuel 2026",
         "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026_0.pdf"
-      },
-      {
-        "indicateur": "Retraités de droit direct",
-        "valeur": "17,3 millions, dont 16,4 millions résidant en France",
-        "annee": "2024",
-        "source": "DREES, Les retraités et les retraites, édition 2026",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026.pdf#page=9"
-      },
-      {
-        "indicateur": "Pension mensuelle brute moyenne de droit direct des résidents, majorations pour trois enfants ou plus incluses",
-        "valeur": "1 752 €",
-        "annee": "2024",
-        "source": "DREES, Les retraités et les retraites, édition 2026",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026.pdf#page=58"
-      },
-      {
-        "indicateur": "Part des retraités de droit direct résidents dont la pension dépasse 3 000 € bruts mensuels",
-        "valeur": "8 % selon l'EIR 2020",
-        "annee": "2020",
-        "source": "DREES, Les retraités et les retraites, édition 2026, exploitation de l'EIR 2020",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026.pdf#page=63"
-      },
-      {
-        "indicateur": "Taux de pauvreté des retraités",
-        "valeur": "10,1 %, contre 15,4 % pour toute la population et 17,8 % pour les retraités sans conjoint, avec ou sans enfant",
-        "annee": "2023",
-        "source": "DREES, Les retraités et les retraites, édition 2026, fiche 09",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2009%20-%20Le%20niveau%20de%20vie%20des%20retrait%C3%A9s.pdf"
-      },
-      {
-        "indicateur": "Groupements d'employeurs hors agriculture",
-        "valeur": "Environ 900 structures, pour un volume d’emploi de 25 000 salariés",
-        "annee": "2021",
-        "source": "Dares, Les groupements d'employeurs, 2022",
-        "url": "https://dares.travail-emploi.gouv.fr/sites/default/files/1cb53087a081846a90c881a80d45622c/DF_Groupements%20employeurs.pdf"
-      },
-      {
-        "indicateur": "Retraite supplémentaire",
-        "valeur": "21,4 Md€ de cotisations et 8,9 Md€ de prestations, soit 2,2 % des prestations de retraite",
-        "annee": "2024",
-        "source": "DREES, Les retraités et les retraites, édition 2026, p. 15",
-        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026_0.pdf#page=15"
       }
     ],
     "idees_recues_debunkees": [
       {
-        "idee_recue": "Les Français travaillent seulement 35 heures par semaine.",
-        "realite_empirique": "En 2024, les personnes en emploi à temps complet déclarent 39,9 heures habituelles par semaine. Il faut distinguer les durées habituelles et effectives.",
-        "source": "Insee, 2025 et 2026 — https://www.insee.fr/fr/statistiques/8612534 ; https://blog.insee.fr/les-allemands-travaillent-ils-plus-que-les-francais/"
+        "idee_recue": "Les Français à temps complet travaillent habituellement 35 heures par semaine.",
+        "realite_empirique": "La durée habituelle atteint 39,9 heures en 2024. L’effet d’une baisse du seuil légal dépend des heures supplémentaires, de l’annualisation et de la charge effectivement retirée.",
+        "source": "Insee, durées et conditions de travail, 2025. https://www.insee.fr/fr/statistiques/8612534"
       },
       {
-        "idee_recue": "Les exonérations patronales sont des cadeaux sans effet sur l'emploi.",
-        "realite_empirique": "Les évaluations établissent des effets favorables à l'emploi autour du SMIC. Leur efficacité aux niveaux salariaux supérieurs et leur contribution causale aux trappes salariales demeurent incertaines.",
-        "source": "Mission Bozio-Wasmer, 2024 — https://www.vie-publique.fr/files/rapport/pdf/295596.pdf"
+        "idee_recue": "Les 95 Md€ d’incitations à l’embauche sont intégralement récupérables en supprimant les allègements généraux.",
+        "realite_empirique": "Cette catégorie regroupe plusieurs instruments. Les évaluations trouvent des effets sur l’emploi plus souvent près du SMIC que plus haut dans la distribution. Le rendement dépend des lignes supprimées et des réactions des entreprises.",
+        "source": "Dares, dépenses pour l’emploi en 2024, 2026. https://dares.travail-emploi.gouv.fr/publication/depenses-en-faveur-de-lemploi-et-du-marche-du-travail-en-2024 • Bozio et Wasmer, 2024. https://www.vie-publique.fr/files/rapport/pdf/295596.pdf"
       },
       {
-        "idee_recue": "Baisser les allocations chômage crée automatiquement de l'emploi durable.",
-        "realite_empirique": "Pour les allocataires affectés par le calcul du SJR, l’Unédic estime une baisse moyenne de 18 % de l’allocation journalière. L’IPP mesure jusqu’à 10 % selon le profil. Le retour plus rapide concerne surtout les contrats courts.",
-        "source": "Dares, Comité d'évaluation de la réforme de l'assurance chômage, 2025 — https://dares.travail-emploi.gouv.fr/sites/default/files/acde87a70c0a51b2ddd98635b6009cfd/RF_%20%C3%A9valuation_RAC.pdf#page=23"
+        "idee_recue": "Une baisse de l’allocation chômage garantit un meilleur emploi à la reprise.",
+        "realite_empirique": "En France, les reprises accélérées chez les personnes exposées à la réforme étudiée se concentrent sur des contrats courts. En Autriche, une prolongation des droits a amélioré modestement le salaire retrouvé pour certains assurés proches d’un seuil d’âge.",
+        "source": "Comité d’évaluation de la réforme de l’assurance chômage, Dares, 2025. https://dares.travail-emploi.gouv.fr/sites/default/files/acde87a70c0a51b2ddd98635b6009cfd/RF_%20%C3%A9valuation_RAC.pdf • Nekoei et Weber, 2017. https://www.aeaweb.org/articles?id=10.1257%2Faer.20150528"
       },
       {
-        "idee_recue": "Reculer l'âge de la retraite ne crée aucun emploi senior.",
-        "realite_empirique": "Selon l’IFS, le passage de 65 à 66 ans au Royaume-Uni accroît l’emploi à 65 ans de 7,4 points chez les hommes et de 8,5 points chez les femmes. En France, la hausse observée de 8,2 points chez les 60–64 ans de 2022 à 2025 ne mesure pas l’effet propre de la réforme.",
-        "source": "Dares, 2026 — https://dares.travail-emploi.gouv.fr/publication/les-seniors-sur-le-marche-du-travail-en-2025 ; IFS, 2022 — https://ifs.org.uk/publications/labour-market-effects-increase-state-pension-age-65-66"
+        "idee_recue": "Chaque année de report de la retraite ajoute une année entière d’emploi.",
+        "realite_empirique": "En Autriche, le report de l’âge anticipé a accru à la fois l’emploi et le chômage enregistré. En France, les trajectoires comprennent aussi des mois sans emploi ni pension. Le résultat dépend de la situation professionnelle et de la santé avant le report.",
+        "source": "Staubli et Zweimüller, 2013. https://pmc.ncbi.nlm.nih.gov/articles/PMC3851570/ • DREES, situations de fin de carrière, 2026. https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026_0.pdf#page=191"
       },
       {
-        "idee_recue": "La capitalisation résout immédiatement le financement des retraites.",
-        "realite_empirique": "Le transfert de cotisations de la répartition vers la capitalisation crée un besoin immédiat de financement des pensions courantes. Une épargne véritablement supplémentaire permet une diversification progressive des revenus futurs, au terme de plusieurs décennies d'accumulation.",
-        "source": "DREES, Les retraités et les retraites, édition 2026 — https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026_0.pdf#page=15"
+        "idee_recue": "La capitalisation finance immédiatement les pensions en répartition.",
+        "realite_empirique": "Rediriger une cotisation existante réduit les ressources immédiatement disponibles pour les pensions courantes. Une cotisation additionnelle préserve ces recettes et réduit le revenu ou la marge disponible. En 2024, la retraite supplémentaire française a collecté 21,4 Md€ et versé 8,9 Md€.",
+        "source": "DREES, Les retraités et les retraites, édition 2026, vue d’ensemble. https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026_0.pdf#page=15"
       },
       {
-        "idee_recue": "La faiblesse syndicale empêche toute négociation collective.",
-        "realite_empirique": "Plus de 107 000 textes d'entreprise ont été enregistrés en 2023 et 17,2 % des entreprises d'au moins dix salariés ont négocié collectivement en 2024. La faiblesse de la représentation dans les petites entreprises limite toutefois l'effectivité du dialogue social.",
-        "source": "Dares, 2024 et 2026 — https://dares.travail-emploi.gouv.fr/publication/les-textes-et-accords-collectifs-dentreprise-en-2023 ; https://dares.travail-emploi.gouv.fr/donnees/la-negociation-collective-dentreprise"
-      },
-      {
-        "idee_recue": "Le taux de pauvreté des retraités excède celui de la population générale.",
-        "realite_empirique": "En 2023, le taux est de 10,1 % chez les retraités contre 15,4 % dans la population générale. Il atteint 17,8 % chez les retraités sans conjoint, avec ou sans enfant.",
-        "source": "DREES, édition 2026, fiche 09 — https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2009%20-%20Le%20niveau%20de%20vie%20des%20retrait%C3%A9s.pdf"
+        "idee_recue": "Tous les retraités ont la même capacité à contribuer davantage.",
+        "realite_empirique": "En 2023, la pauvreté monétaire touche 10,1 % des retraités et 17,8 % de ceux vivant seuls avec ou sans enfant. La composition du foyer modifie l’incidence d’un prélèvement assis sur la pension individuelle.",
+        "source": "DREES, Le niveau de vie des retraités, 2026. https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2009%20-%20Le%20niveau%20de%20vie%20des%20retrait%C3%A9s.pdf"
       }
     ]
   },
   "variantes": [
     {
-      "id": "reconversion-assuree",
-      "nom": "Assurance nationale de reconversion",
-      "axe_strategique": "Mutualisation nationale du risque professionnel et mobilité choisie entre employeurs",
-      "vision_directrice": "Organiser une assurance portable de reconversion permettant aux actifs confrontés à une rupture contractuelle d'acquérir les compétences recherchées par plusieurs employeurs. La collectivité sécurise temporairement les revenus et finance l'accompagnement vers des débouchés identifiés. Le risque de transition est mutualisé par une contribution patronale concentrée sur les rémunérations intermédiaires. Le volume de droits effectivement ouverts dépend de la capacité administrative et des recettes constatées, avec une priorité donnée à la qualité de l'emploi retrouvé.",
+      "id": "semaine-trente-deux-heures",
+      "nom": "Semaine de 32 heures et maîtrise des horaires",
+      "axe_strategique": "Réduire la durée collective du travail et financer les relèves nécessaires à la continuité des services",
+      "vision_directrice": "Donner aux salariés davantage de temps disponible pendant les années où se cumulent emploi, enfants et aide aux proches. La priorité va aux heures réellement libérées et à la prévisibilité des horaires. Les cotisants, les actionnaires et les employeurs financent une partie du changement, avec un besoin public durable pour les services continus.",
       "mecanismes_concrets": [
         {
-          "nom": "Entretien individuel précoce",
-          "description": "Proposer un entretien France Travail sous quinze jours à 60 000–100 000 actifs par an, avec une cible centrale de 80 000 parcours à 800 € et environ 800 ETP mobilisés. Prioriser les ruptures de contrats courts et les reconversions sectorielles.",
-          "instrument": "organisation_etat"
-        },
-        {
-          "nom": "Formations certifiantes à débouchés documentés",
-          "description": "Acheter 30 000–50 000 places additionnelles à 6 000 € par an, sous convention avec les régions. Exiger des besoins de recrutement documentés auprès de plusieurs employeurs indépendants et exclure les formations relevant de l'obligation patronale d'adaptation au poste.",
-          "instrument": "organisation_etat"
-        },
-        {
-          "nom": "Relais temporaire de revenu",
-          "description": "France Travail verse au plus quatre mensualités de max(0, 1 200 € moins droits concurrents) après examen du complément de formation et de la rémunération de fin de formation. Sur 12 000 à 20 000 dossiers, la moyenne simulée atteint 2 100 €. Journal de liquidation, contrôle d’assiduité et recours spécifique.",
+          "nom": "Passage progressif aux 32 heures",
+          "description": "Fixer la référence à 34 heures en 2028, 33 en 2030 et 32 en 2032. Adapter les forfaits-jours et l’annualisation, garantir le salaire mensuel brut au SMIC et négocier sa compensation au-dessus. Donner aux temps partiels un choix écrit entre maintien des heures revalorisées et maintien de la quotité.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Contribution patronale marginale sur la tranche de deux à quatre SMIC",
-          "description": "Créer une imposition affectée de 0,40 % sur la fraction de rémunération brute comprise entre deux et quatre SMIC proratisés. Valider préalablement l'assiette par microsimulation DSN et contrôler l'interaction avec la dégressivité de la réduction générale des cotisations patronales. L’Urssaf régularise l’imposition par employeur privé, primes assujetties incluses. Taux croissant de 0,08 point par an entre 2028 et 2032.",
+          "nom": "Contrôle des plannings et de la charge",
+          "description": "Prévoir quatorze jours de prévenance ordinaire et compenser les changements urgents. Publier avant chaque palier les heures retirées, les postes pourvus et les plages d’ouverture. Ouvrir un mandat territorial de négociation aux petites entreprises.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Financement par la paie et les distributions",
+          "description": "Prélever 0,5 point sur la paie privée assujettie et 2 % sur les distributions nettes éligibles aux personnes physiques. Consolider les opérations intragroupe et recalculer la référence des allègements à quotité constante.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Portabilité des droits et expérimentation territoriale",
-          "description": "Expérimenter le dispositif par bassin d'emploi, motiver les refus, garantir les voies de recours et contrôler la conformité des achats de formation et des éventuels avantages économiques aux règles européennes. Évaluer les résultats à 12, 24 et 36 mois.",
-          "instrument": "reglementation"
-        }
-      ],
-      "benchmarks_references": [
-        {
-          "pays": "Danemark",
-          "politique": "Entretiens précoces et accompagnement dans le cadre de la flexisécurité",
-          "resultat_observe": "Une expérimentation randomisée de 2005–2006 a réduit la durée médiane du chômage de 14 à 11,5 semaines et augmenté d'environ 30 % le taux de retour à l'emploi. Les bénéfices des programmes d'activation demeurent hétérogènes selon les publics.",
-          "condition_transposition_france": "Disposer d'une capacité suffisante de conseillers France Travail, adapter l'intensité de l'accompagnement aux profils et aux vacances d'emploi locales et évaluer la qualité des emplois retrouvés.",
-          "source": "Graversen et van Ours, Journal of Public Economics, 2008",
-          "url": "https://www.sciencedirect.com/science/article/pii/S0047272708000777"
-        },
-        {
-          "pays": "Autriche",
-          "politique": "Prolongation de l'assurance chômage et qualité de l'appariement professionnel",
-          "resultat_observe": "L’étude autrichienne sur un seuil d’âge identifie un effet positif sur le salaire retrouvé et un allongement de la recherche. Son effet ne se transpose pas directement à un revenu de formation.",
-          "condition_transposition_france": "Cibler la sécurisation du revenu sur les transitions présentant un potentiel d'amélioration de l'emploi et surveiller les effets sur la durée d'indemnisation.",
-          "source": "Nekoei et Weber, American Economic Review, 2017",
-          "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20150528"
-        },
-        {
-          "pays": "Danemark",
-          "politique": "Activation intensive des jeunes demandeurs d'emploi peu qualifiés, contre-exemple",
-          "resultat_observe": "Après 150 semaines, les jeunes bénéficiaires avaient travaillé environ trois semaines de moins que le groupe témoin. Une intensification uniforme de l'accompagnement peut donc dégrader les résultats de certains publics.",
-          "condition_transposition_france": "Conditionner les achats de formation à des débouchés vérifiés, adapter les parcours aux qualifications initiales et mesurer les effets de déplacement sur les non-bénéficiaires.",
-          "source": "J-PAL, expérimentation de 2009–2010, suivi sur 150 semaines",
-          "url": "https://www.povertyactionlab.org/evaluation/can-active-labor-market-policies-combat-youth-unemployment-denmark?lang=en"
-        }
-      ],
-      "arbitrages_et_perdants": [
-        "Gagnants directs. Les actifs subissant une rupture contractuelle bénéficient de droits de reconversion et d'une sécurisation temporaire de revenu. Les secteurs confrontés à des besoins de recrutement accèdent à une offre de compétences mieux ciblée.",
-        "Perdants directs. Les entreprises employant des techniciens et cadres intermédiaires supportent une contribution supplémentaire. Les organismes de formation dépourvus de débouchés professionnels documentés perdent des financements potentiels.",
-        "Risque salarial et industriel. La contribution se superpose à la dégressivité des exonérations patronales jusqu'à trois SMIC, ce qui peut réduire certaines augmentations de salaire ou pénaliser des recrutements qualifiés.",
-        "Arbitrage de couverture. Le taux de contribution reste fixé à 0,40 % et le déploiement est ramené à 40 % des volumes initialement envisagés, limitant le nombre de bénéficiaires.",
-        "Risque politique et administratif. Le plafonnement des admissions selon les recettes disponibles peut créer des files d'attente et des écarts territoriaux d'accès au dispositif."
-      ],
-      "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.2532,
-        "depenses_central": 0.3376,
-        "depenses_max": 0.422,
-        "recettes_min": 0.2553,
-        "recettes_central": 0.3582,
-        "recettes_max": 0.4611,
-        "solde_net_central": 0.0206,
-        "type_depense": "mixte",
-        "horizon_effet": "moyen_terme_3_5ans",
-        "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. Fonctionnement 0,228/0,304/0,380 pour 60/80/100 milliers de parcours × 800 € (12 h × 80 000 €/1 200 h) et la moitié en formations × 300 h × 20 €. Investissement récurrent nul. Transfert de 0,0252/0,0336/0,0420 pour 12/16/20 milliers de stagiaires × 3 mois moyens (moitié deux, moitié quatre) × (1 200 € − 2/3 × 750 € de droits concurrents). Assiette brute par employeur privé, somme des max(0, min(W, 4S) − 2S), S proratisé. Faute de DSN, 17 millions d’EQTP × 22 214,62 € × intégration indicative des quantiles nets en SMIC (0,193163/0,271020/0,348878). Bases 72,9/102,4/131,8 Md€ avant validation. Produit à 0,40 % sur bases non arrondies de 0,2918/0,4094/0,5270, moins IS simulé de 12,5 % du produit (50 % × 25 %). Soldes appariés +0,0021/+0,0206/+0,0391. Bornes croisées −0,1667/+0,2079 avant limitation des admissions. Point mort central 96,46 Md€. De 2028 à 2032, volumes et taux progressent par cinquièmes. Amorçage ponctuel 2027–2028 de 100/200/300 années-personnes × 100 000 €, soit 0,010/0,020/0,030 Md€ hors croisière. Aucun gain d’emploi anticipé. Limite de 0,350 Md€ au centre en équivalent année pleine, relevable après évaluation pour le déploiement haut. Les droits ouverts sont provisionnés. Solde central cumulé 2028–2032 hors préparation de +0,0619 Md€."
-      },
-      "impacts_macro": {
-        "croissance_pib": {
-          "tendance": "positif",
-          "explication": "L'amélioration de l'appariement entre qualifications et postes disponibles peut relever la productivité à moyen terme. L'effet agrégé demeure modeste compte tenu du nombre de parcours et du prélèvement patronal."
-        },
-        "inflation": {
-          "tendance": "neutre",
-          "explication": "La contribution augmente marginalement certains coûts salariaux, tandis que la réduction des difficultés de recrutement peut atténuer les tensions sectorielles. L'effet sur l'inflation agrégée devrait rester limité."
-        },
-        "emploi": {
-          "tendance": "incertain",
-          "explication": "Après rupture, mesurer les retours et leur durée, les candidatures évincées et l’effet du prélèvement sur les embauches. Comparer à 12, 24 et 36 mois personnes en emploi dans le bassin et heures travaillées en EQTP, y compris chez les non-bénéficiaires."
-        },
-        "emissions_ges": {
-          "tendance": "incertain",
-          "explication": "L'effet dépend des secteurs de reconversion, des nouvelles localisations professionnelles et des déplacements associés. Aucun volume de réduction des émissions ne peut être déduit du dispositif général."
-        },
-        "inegalites": {
-          "tendance": "negatif",
-          "explication": "La sécurisation des revenus après rupture et l'accès ciblé à la formation peuvent réduire les inégalités de parcours, sous réserve de prévenir la sélection des candidats les plus faciles à placer et les effets salariaux du financement."
-        }
-      },
-      "contraintes_juridiques": {
-        "niveau_normatif": "droit_ue_ou_traites",
-        "blocages_identifies": [
-          "Création législative de l'imposition affectée, avec assiette, taux, affectation et modalités de recouvrement explicitement définis.",
-          "Convention région–France Travail obligatoire pour les achats collectifs au titre de l'article L. 6121-4 du Code du travail.",
-          "Exclusion des formations relevant de l'obligation patronale d'adaptation au poste prévue par l'article L. 6321-1 du Code du travail.",
-          "Encadrement des expérimentations territoriales par l'article 37-1 de la Constitution et respect du principe d'égalité.",
-          "Respect des articles 18 et 67 de la directive 2014/24/UE sur les marchés publics et contrôle des aides économiques au regard des articles 107–108 TFUE.",
-          "Actualisation du droit de référence après promulgation et entrée en vigueur des dispositions du PLFSS 2027."
-        ]
-      },
-      "dependances_entrantes": [
-        {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Obtenir une microsimulation DSN non publique de l'assiette brute admissible, évaluer l'interaction avec les exonérations générales et intégrer l'incidence indirecte sur l'IS avant le vote.",
-          "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "07-education-recherche",
-          "condition_requise": "Garantir la lisibilité et la reconnaissance professionnelle des certifications mobilisées en formation continue auprès de plusieurs employeurs.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Disposer de prévisions de recrutement et de besoins de compétences documentés par secteur et bassin d'emploi pour sélectionner les formations financées.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Identifier les restrictions de santé susceptibles de compromettre les reconversions et organiser un accompagnement adapté dans le respect du secret médical.",
-          "criticite": "moderee"
-        },
-        {
-          "theme_cible": "04-transports-mobilites",
-          "condition_requise": "Vérifier l’accès réel aux centres et aux employeurs avant prescription, sans réutiliser de budget de mobilité déjà engagé.",
-          "criticite": "moderee"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Contrôler le régime d’aides, les bénéficiaires et les cumuls au jour de l’attribution. À défaut de base légale, attendre l’autorisation requise.",
-          "criticite": "forte"
-        }
-      ],
-      "effets_de_bord_sortants": [
-        {
-          "theme_affecte": "02-industrie-souverainete",
-          "nature": "tension",
-          "description": "Le prélèvement sur les rémunérations intermédiaires augmente le coût des techniciens et cadres, notamment dans les activités industrielles employant des qualifications recherchées."
-        },
-        {
-          "theme_affecte": "02-industrie-souverainete",
-          "nature": "synergie",
-          "description": "Les reconversions vers des métiers présentant des besoins de recrutement vérifiés peuvent réduire les pénuries de compétences et améliorer les capacités de production."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "L’IS simulé est déjà défalqué du produit pour 0,0512 Md€ au centre. Neutraliser toute seconde déduction en consolidation et tester l’interaction avec les exonérations."
-        },
-        {
-          "theme_affecte": "17-immigration-integration",
-          "nature": "synergie",
-          "description": "La reconnaissance des compétences et l'accès aux parcours de reconversion peuvent faciliter l'insertion professionnelle des travailleurs étrangers autorisés à travailler."
-        }
-      ],
-      "objections_critiques_integrees": [
-        "L'assiette initiale de 225 Md€ reposait sur une tranche taxable moyenne supérieure au plafond individuel de référence. Elle est remplacée par une intégration indicative des quantiles salariaux donnant 102,4 Md€ au centre, avec validation DSN obligatoire avant vote.",
-        "Le taux de 0,40 % est conservé et les volumes ramenés à 40 % de la proposition initiale afin de limiter les effets sur le coût du travail intermédiaire.",
-        "A2. Le produit est désormais net d’IS simulé. Le relais initial de 4 000 € aurait laissé un solde de −0,0098 Md€. À 2 100 € après droits concurrents, le solde central est +0,0206. À l’assiette basse et dépenses centrales, il tombe à −0,0823. Les admissions sont plafonnées sur les recettes disponibles après provision des droits ouverts.",
-        "Les effets d'aubaine et la sélection des candidats sont traités par des exigences de débouchés multi-employeurs, des paiements ajustés aux profils d'entrée et un suivi à 12, 24 et 36 mois.",
-        "La juxtaposition avec les obligations de formation des entreprises et les programmes régionaux est corrigée par une convention obligatoire et l'exclusion des dépenses déjà financées ou légalement imputables à l'employeur.",
-        "A3 à A6. Tester la capacité de 800 ETP, la faisabilité des trajets et la garde. Ajuster 10 % du prix au résultat à douze mois en fonction du profil et mesurer l’éviction des non-bénéficiaires. Les coûts horaires CPF n’établissent pas les prix locaux des marchés."
-      ]
-    },
-    {
-      "id": "fin-carriere-amenagee",
-      "nom": "Droit national à une fin de carrière aménagée",
-      "axe_strategique": "Maintien en emploi et solidarité intergénérationnelle ciblée sur l'usure professionnelle",
-      "vision_directrice": "Ouvrir le droit opposable au diagnostic et à une réponse motivée à tous les salariés du champ privé dans chaque bassin retenu à compter de son ouverture. Expérimenter de 2028 à 2031 et conditionner la généralisation en 2032 au vote de la loi et des crédits. Réserver la compensation aux pertes constatées sous exposition grave, indépendamment de l’âge et de la branche. Les pensions personnelles élevées financent une solidarité envers les actifs exposés. Le droit à l’examen subsiste même sans prestation.",
-      "mecanismes_concrets": [
-        {
-          "nom": "Droit opposable au diagnostic et à une réponse motivée",
-          "description": "Dès le 1er janvier de la vague territoriale, droit opposable à tous les salariés du privé hors APU rattachés au bassin ouvert, sans seuil de gravité ni d’âge. Réponse écrite sous deux mois, seconde expertise et recours. Agents publics, hôpitaux et remplacements sur dotation publique exclus, y compris en 2032.",
-          "instrument": "reglementation"
-        },
-        {
-          "nom": "Renforcement de l'expertise ergonomique et médicale",
-          "description": "Au centre, 20/40/60/80/100 secteurs de 1 500 dossiers par an, avec 5 ETP d’expertise et 2,5 d’instruction chacun. En 2032, 110 000 autres demandes et 40 000 suivis dont 16 000 ouvertures. Par dossier, 4 h × 100 € d’expertise, 2 h × 75 € de gestion et 50 € de logistique. L’employeur ne reçoit que les restrictions utiles.",
-          "instrument": "organisation_etat"
-        },
-        {
-          "nom": "Prestation différentielle de réduction d'activité",
-          "description": "Si exposition grave documentée et aménagement à temps inchangé impossible, verser au salarié la perte restante après pension progressive, C2P et maintien conventionnel effectif, plafonnée à 500 €/mois pendant 36 mois et au revenu net perdu. La liquidation provisoire reste compatible, la définitive clôt le droit. Contrôle mensuel et recours.",
-          "instrument": "reglementation"
-        },
-        {
-          "nom": "Équipements ergonomiques prêtés aux TPE et PME",
-          "description": "Acquérir 3 000–8 000 équipements durables annuels à 10 000 € l'unité, distincts des aides existantes de l'Assurance maladie. Conditionner leur mise à disposition au contrôle préalable des régimes européens d'aides d'État, de leurs plafonds et de leurs cumuls.",
+          "nom": "Relèves et équipements publics",
+          "description": "Financer par paliers jusqu’à 240 000 équivalents temps plein de relève dans le scénario central. Acheter les équipements nécessaires aux rotations et vérifier les heures de service assurées dans chaque établissement.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Contribution marginale sur les pensions personnelles élevées",
-          "description": "Prélever 2 % sur le dépassement annuel individuel de 36 000 € bruts de pensions obligatoires de droit direct admissibles, après consolidation de tous les régimes et proratisation éventuelle du seuil. Exclure les réversions et prévoir un instrument fiscal de repli à chiffrer séparément en cas de censure.",
-          "instrument": "fiscalite"
+          "nom": "Aide unique aux entreprises réorganisées",
+          "description": "Verser 10 000 € par établissement entrant sur preuve du temps libéré et du service assuré. Récupérer l’aide si le recours régulier aux heures supplémentaires annule la réduction déclarée.",
+          "instrument": "incitation_marche"
         }
       ],
       "benchmarks_references": [
         {
-          "pays": "Royaume-Uni",
-          "politique": "Relèvement de l'âge d'ouverture de la pension publique de 65 à 66 ans",
-          "resultat_observe": "Le taux d'emploi à 65 ans a augmenté de 7,4 à 8,5 points selon les populations étudiées. Le recul de l'âge de liquidation peut donc accroître la participation des seniors au marché du travail.",
-          "condition_transposition_france": "Adapter les conditions de travail et organiser des protections ciblées pour les salariés exposés à l'usure professionnelle, aux incapacités et aux difficultés de maintien en emploi.",
-          "source": "Institute for Fiscal Studies, Labour market effects of the increase in state pension age from 65 to 66, 2022",
-          "url": "https://ifs.org.uk/publications/labour-market-effects-increase-state-pension-age-65-66"
-        },
-        {
-          "pays": "Royaume-Uni",
-          "politique": "Conséquences distributives du passage de l'âge de retraite de 65 à 66 ans, contre-exemple",
-          "resultat_observe": "La pauvreté absolue des personnes de 65 ans a augmenté de 14 points pour atteindre environ 24 % fin 2020, concernant approximativement 100 000 personnes supplémentaires.",
-          "condition_transposition_france": "Évaluer les revenus des personnes incapables de prolonger leur activité, identifier les sorties précoces de l'emploi et articuler les dispositifs de maintien avec la couverture des incapacités.",
-          "source": "Institute for Fiscal Studies, juin 2022",
-          "url": "https://ifs.org.uk/news/latest-increase-state-pension-age-65-66-led-income-poverty-rates-among-65-year-olds-more"
+          "pays": "Portugal",
+          "politique": "Réduction de la durée normale maximale de 44 à 40 heures.",
+          "resultat_observe": "La part des salariés au-dessus de 40 heures passe de 38 % en octobre 1997 à 9 % un an après. Les salariés concernés conservent approximativement leur revenu mensuel. Les heures supplémentaires absorbent une partie du gain et les salariés initialement sous le seuil semblent davantage exposés aux pertes d’emploi dans les entreprises très touchées.",
+          "condition_transposition_france": "Suivre les heures de toute l’entreprise, y compris les temps partiels et les prestataires. Mesurer séparément la relève exigée par les soins continus et les gains de productivité accessibles dans les bureaux ou ateliers.",
+          "source": "Raposo et van Ours, IZA Discussion Paper 3723, 2008",
+          "url": "https://docs.iza.org/dp3723.pdf"
         },
         {
           "pays": "Pays-Bas",
-          "politique": "Temps partiel et répartition de la durée du travail",
-          "resultat_observe": "En 2024, environ 51 % des femmes en emploi travaillent à temps partiel aux Pays-Bas, presque trois fois la proportion masculine. L’écart d’heures limite la transposition à des droits de carrière égaux.",
-          "condition_transposition_france": "Permettre les réductions d'activité choisies en préservant les droits sociaux et en surveillant la répartition des pertes de revenu et de droits à retraite selon le sexe.",
-          "source": "OCDE, Review of Digital Education Policy in the Netherlands, 2025, contexte du marché du travail",
-          "url": "https://www.oecd.org/en/publications/oecd-review-of-digital-education-policy-in-the-netherlands_91118813-en/full-report/overview-of-the-school-system-and-digital-education-in-the-netherlands_7b5c444d.html"
+          "politique": "Réorganisation négociée du travail et développement du temps partiel après l’accord de Wassenaar de 1982.",
+          "resultat_observe": "Selon le bilan de 2002, plus des deux tiers des emplois créés depuis 1982 sont à temps partiel. La concentration des horaires réduits chez les femmes expose les carrières concernées à de moindres droits lorsque ceux-ci dépendent du salaire.",
+          "condition_transposition_france": "Garantir un choix individuel sur les heures et publier les conséquences sur la rémunération, les droits à pension et la répartition des contraintes familiales. Le temps partiel néerlandais fournit un repère distinct de la baisse collective française.",
+          "source": "OCDE, Études économiques des Pays-Bas, 2002",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2002/01/oecd-economic-surveys-netherlands-2002_g1ghg6c0/eco_surveys-nld-2002-en.pdf"
         }
       ],
       "arbitrages_et_perdants": [
-        "Les salariés encore en poste et gravement exposés peuvent recevoir une compensation, sans critère d’âge. Tout salarié du champ peut demander le diagnostic.",
-        "Perdants directs. Les retraités percevant des pensions personnelles admissibles supérieures à 3 000 € bruts mensuels en année pleine supportent une contribution sur la fraction excédentaire.",
-        "Limite distributive. Les personnes déjà sorties de l'emploi avant l'ouverture du droit et certains salariés exposés peuvent rester en dehors du bénéfice effectif de la prestation.",
-        "Risque organisationnel. La réduction des horaires d'un salarié peut reporter les tâches pénibles vers ses collègues lorsque l'employeur ne réorganise pas l'activité ou ne procède pas à des remplacements suffisants.",
-        "Risque politique. Le transfert ciblé des retraités aux actifs exposés peut susciter une contestation de la nouvelle contribution et du choix du seuil fiscal individuel.",
-        "Arbitrage de périmètre. Une extension aux agents publics et hospitaliers exige un financement distinct des remplacements et une évaluation spécifique des contraintes de continuité du service."
+        "Gagnants potentiels parmi les salariés dont les heures diminuent effectivement, les aidants bénéficiant d’horaires prévisibles et les personnes recrutées en relève.",
+        "Perdants parmi les salariés soumis à la contribution, les actionnaires concernés, les entreprises à faible marge et les salariés qui renoncent à des augmentations futures.",
+        "Risque social de travail intensifié et de fermetures de services si les équipes qualifiées manquent. Les usagers des établissements en tension supportent une partie du coût."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.21,
-        "depenses_central": 0.332,
-        "depenses_max": 0.464,
-        "recettes_min": 0.27,
-        "recettes_central": 0.435,
-        "recettes_max": 0.64,
-        "solde_net_central": 0.103,
+        "depenses_min": 8.1,
+        "depenses_central": 13.95,
+        "depenses_max": 16,
+        "recettes_min": 4.3,
+        "recettes_central": 4.7,
+        "recettes_max": 5,
+        "solde_net_central": -9.25,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. Fonctionnement 0,060/0,090/0,120 (100/150/200 milliers de dossiers × 600 €), investissement 0,030/0,050/0,080 (3/5/8 milliers de matériels sous contrôle public × 10 000 €), transfert 0,120/0,192/0,264 (25/40/55 milliers d’EQAP × 4 800 €). Sur perte nette de 6 000 €, 20 000 sans droit, 10 000 avec pension progressive de 3 000 €, 5 000 avec C2P de 1 500 € et 5 000 avec indemnité convertie de 2 100 €, soit 0,240 − 0,048 = 0,192. Entrées centrales 8/8/8/16/16 milliers en 2028–2032 pendant trois ans, stocks 8/16/24/32/40. Contribution sur les pensions obligatoires personnelles des résidents imposables en France, hors réversions, solidarité, régimes privés et exonérations. Base par personne = max(0, droits bruts consolidés − 36 000 € × mois distincts/12). 1,5/2/2,5 millions × 10/12/14 milliers € = 15/24/35 Md€ à valider par appariement fiscal interrégimes. Produit brut à 2 % de 0,300/0,480/0,700 moins 10/15/20 milliers de réductions induites × 7 500 € bruts × 40 %. Soldes appariés +0,060/+0,103/+0,176. À charges centrales constantes −0,077/+0,103/+0,323. Seuil 18,85 Md€. Extrêmes croisés −0,224/+0,460. Amorçage ponctuel 150/250/400 années-personnes × 100 000 €, soit 0,015/0,025/0,040. Aucune économie future intégrée. Un EQAP représente douze mois d’aménagement, même si le C2P neutralise le paiement certains mois. Réduire de 20 % un salaire brut de 37 500 € supprime 7 500 € bruts ou 6 000 € nets de 20 % de retenues. Ajouter 20 % de cotisations patronales pour le test de pertes sociales. Solde central cumulé 2028–2032 hors préparation de +0,309 Md€. En 2028, 30 000 dossiers × 600 € + 1 000 matériels × 10 000 € + 8 000 EQAP × 4 800 € = 0,0664. À 0,4 % sur 24 ou 15 Md€ moins 0,009 de pertes sociales, soldes +0,0206 ou −0,0154 avant 0,0125 de préparation. Réserve de crédits de 20 % des diagnostics, soit 0,0036 en 2028, comptée uniquement si utilisée. À 150 000 dossiers dès 2028, surcoût de 0,072 incluant la réserve, soldes −0,0514 ou −0,0874 avant préparation."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Fonctionnement de 12,15 pour 240 000 relèves et 3 000 postes de contrôle à 50 000 € chacun. Investissement de 0,60 pour 3 000 projets à 200 000 €. Transferts de 1,20 pour 120 000 établissements à 10 000 €. Recettes de 2 % × 45 Md€ de distributions et 0,5 % × 760 Md€ de paie. Les scénarios associent 16 de dépenses à 4,30 de recettes et 8,10 à 5,00, soit des soldes de −11,70 à −3,10. Le besoin central cumulé atteint 27,90 Md€ sur 2027–2032. Le coût privé de réorganisation reste à établir par branche."
       },
       "impacts_macro": {
         "croissance_pib": {
           "tendance": "incertain",
-          "explication": "Le maintien de salariés expérimentés et la prévention des sorties précoces peuvent soutenir la production. La réduction du temps de travail de salariés qui auraient poursuivi leur activité à temps complet peut compenser une partie de ces gains."
+          "explication": "La production dépend des heures effectivement retirées, des recrutements et de la productivité horaire. Une relève incomplète peut limiter les volumes produits."
         },
         "inflation": {
-          "tendance": "neutre",
-          "explication": "Les transferts ciblés de revenu et les achats d'équipements ergonomiques ont une ampleur macroéconomique limitée. Des tensions sectorielles peuvent néanmoins apparaître si les remplacements sont difficiles."
-        },
-        "emploi": {
-          "tendance": "incertain",
-          "explication": "Le maintien en poste peut éviter une sortie ou subventionner un temps partiel déjà prévu. Mesurer à 12, 24 et 36 mois les maintiens, les remplacements, les personnes en emploi dans le bassin et la variation des heures travaillées en EQTP face aux témoins."
-        },
-        "emissions_ges": {
-          "tendance": "neutre",
-          "explication": "Le dispositif agit essentiellement sur l'organisation du travail, les revenus et la prévention de l'usure professionnelle. Aucun changement structurel des émissions nationales n'est identifié."
-        },
-        "inegalites": {
-          "tendance": "negatif",
-          "explication": "Le transfert marginal des pensions élevées vers les travailleurs exposés peut réduire les inégalités de revenu et de conditions de travail, avec une efficacité limitée par les exclusions de salariés déjà sortis de l'emploi."
-        }
-      },
-      "contraintes_juridiques": {
-        "niveau_normatif": "droit_ue_ou_traites",
-        "blocages_identifies": [
-          "Respect de la directive 2000/78/CE concernant les différences de traitement liées à l'âge et justification objective des critères d'éligibilité.",
-          "Articulation avec le cadre de la retraite progressive et l'obligation de réponse motivée prévue par l'article L. 3123-4-1 du Code du travail.",
-          "Respect du secret médical, de l'article L. 4624-3 du Code du travail et des articles 5, 6, 9 et 35 du RGPD.",
-          "Éviter le cumul indu de la prestation différentielle avec la retraite progressive, le C2P et les droits conventionnels mobilisables. La liquidation provisoire de retraite progressive doit rester compatible avec le différentiel.",
-          "Contrôle constitutionnel de l'égalité devant les charges publiques et des facultés contributives de la nouvelle imposition.",
-          "Vérification de la compétence fiscale française, des conventions fiscales, du règlement européen 883/2004 et de la jurisprudence de Ruyter pour les situations transfrontalières.",
-          "Contrôle de la proportionnalité de l'atteinte éventuelle aux droits patrimoniaux au regard de la CEDH.",
-          "Contrôle préalable des aides d'État pour les prêts d'équipements ergonomiques. Le règlement de minimis 2023/2831 expire fin 2030. Un régime applicable en 2032 ou une autorisation préalable doit être vérifié avant toute attribution.",
-          "Instrument fiscal de repli envisageable par majoration d'impôt sur le revenu des foyers retraités, sous réserve d'une simulation DGFiP et d'un chiffrage budgétaire autonome.",
-          "Loi d’expérimentation au titre de l’article 37-1 de la Constitution pour 2028–2031. Publier l’ordre des vagues, justifier l’égalité de traitement face au prélèvement national et conditionner la généralisation au 1er janvier 2032 à l’évaluation, à la loi et aux crédits. Garantir les engagements ouverts."
-        ]
-      },
-      "dependances_entrantes": [
-        {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Consolider les pensions personnelles admissibles par individu à partir des données interrégimes appariées aux données fiscales, valider le rendement et vérifier le seuil de financement de 18,85 Md€ au scénario central.",
-          "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Disposer des capacités de médecine du travail et d'expertise ergonomique nécessaires pour réaliser les diagnostics, avec une coordination opérationnelle des aides existantes de l'Assurance maladie. En 2028, vérifier par bassin les 100 ETP d’expertise et 50 d’instruction, plus les renforts mobilisables de 20 et 10 ETP. À 150 000 dossiers immédiats, il faudrait 500 et 250 ETP au total.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Permettre la réorganisation des postes et des équipes dans les activités à horaires décalés ou à forte exposition physique, en limitant le report de pénibilité.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "07-education-recherche",
-          "condition_requise": "Faciliter l'accès à des certifications et formations continues permettant l'adaptation des travailleurs exposés à des postes moins pénibles.",
-          "criticite": "moderee"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Contrôler le régime d’aides, les bénéficiaires et les cumuls au jour de l’attribution. À défaut de base légale, attendre l’autorisation requise.",
-          "criticite": "forte"
-        }
-      ],
-      "effets_de_bord_sortants": [
-        {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "synergie",
-          "description": "L'adaptation ergonomique et la compensation de réductions d'activité peuvent prévenir certaines incapacités professionnelles et améliorer la santé en fin de carrière. Les économies sanitaires éventuelles restent hors chiffrage."
-        },
-        {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "tension",
-          "description": "Une extension aux personnels hospitaliers pourrait accentuer les besoins de remplacement et les coûts de continuité des soins. Elle nécessiterait un chiffrage spécifique."
-        },
-        {
-          "theme_affecte": "02-industrie-souverainete",
-          "nature": "tension",
-          "description": "Les restrictions horaires et les aménagements de postes peuvent compliquer le fonctionnement des équipes industrielles en travail posté et augmenter les besoins de personnel."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "La création d'une contribution supplémentaire sur les pensions élevées réduit l'espace politique et fiscal disponible pour un éventuel ajustement ultérieur du financement général des retraites."
-        },
-        {
-          "theme_affecte": "17-immigration-integration",
-          "nature": "tension",
-          "description": "Les besoins de remplacement dans les secteurs exposés peuvent accroître la demande de main-d'œuvre, notamment dans des métiers connaissant déjà des difficultés de recrutement."
-        }
-      ],
-      "objections_critiques_integrees": [
-        "L'assiette initiale de 36 Md€ est remplacée par des scénarios de 15 à 35 Md€, dont 24 Md€ au centre. Les effectifs et dépassements moyens sont explicitement hypothétiques jusqu'à la réalisation de l'appariement administratif avant vote. La distribution des dépassements après exclusions par centile reste indisponible dans les données publiques utilisées.",
-        "La contribution s'applique une seule fois par individu après consolidation des droits directs obligatoires admissibles. Les pensions de réversion sont exclues et le seuil annuel est proratisé selon la période admissible.",
-        "La prestation différentielle est comptabilisée en stock équivalent année pleine. Au centre, 40 000 bénéficiaires utilisant le droit pendant trois ans correspondent à environ 13 300 entrées annuelles en régime permanent.",
-        "B1 et B2. Au centre, 20 000 bénéficiaires avec maintien existant et 5 000 autres auraient déjà réduit leur activité. Les 15 000 réductions additionnelles donnent 0,045 Md€ de pertes sociales. À 40 000 réductions induites, le solde serait +0,028 à base centrale ou −0,152 à base basse. Tester le contrefactuel, les embauches de remplacement et les droits déclenchés avant extension.",
-        "La propriété publique des équipements ergonomiques ne supprime pas l'avantage économique accordé aux entreprises. Toute mise à disposition est subordonnée à un régime d'aide compatible applicable ou à une autorisation préalable.",
-        "Le risque de report de pénibilité est traité par le suivi de l'exposition de l'ensemble des équipes. L'extension aux agents publics et hospitaliers demeure conditionnée à une évaluation budgétaire distincte.",
-        "B2.3 et B7. Le diagnostic reste ouvert à tous les salariés du champ privé dès l’ouverture de leur bassin. Les volumes projetés ne plafonnent pas ce droit. Les 4 800 € sont une moyenne simulée, à confronter aux liquidations mensuelles. Pour 10 000 pensions progressives induites de 3 000 €, ajouter 0,030 Md€ de coût consolidé.",
-        "B4 à B6. Sous 18,85 Md€ d’assiette au coût central, suspendre la généralisation sans crédit complémentaire. Si le prélèvement individuel échoue, aucune recette de repli n’est acquise. Le test à droits constants donne alors −0,377 Md€. Le coût des remplacements privés supplémentaires est estimé à 3 000 × (47 000 − 45 000) = 0,006 Md€ hors APU."
-      ]
-    },
-    {
-      "id": "groupements-employeurs",
-      "nom": "Continuité d'emploi entre entreprises",
-      "axe_strategique": "Mutualisation professionnelle du risque de saisonnalité et continuité salariale territoriale",
-      "vision_directrice": "Permettre à des entreprises aux calendriers d'activité complémentaires de partager des salariés employés durablement par un groupement. Le risque des périodes creuses est pris en charge par les employeurs mutualisés grâce à une réserve privée et à une facturation intégrant les heures non utilisées. La politique publique facilite la constitution des groupements, l'organisation multisite et les formations directement nécessaires au contrat garanti. Une expérimentation de taille limitée permet d'évaluer la continuité réelle de revenu et la robustesse financière des structures avant toute généralisation.",
-      "mecanismes_concrets": [
-        {
-          "nom": "Déploiement de CDI au sein de groupements d'employeurs",
-          "description": "Sélectionner 50/100/150 groupements existants, 20 CDI garantis par structure type. Contrat écrit opposable, heures, salaire mensuel, déplacements et convention applicable. Vérifier la direction réelle du travail et la répartition statutaire de la solidarité. Le privilège de créances ne garantit aucune liquidité immédiate.",
-          "instrument": "reglementation"
-        },
-        {
-          "nom": "Réserve privée préalable et diversification des employeurs",
-          "description": "Trois mois de paie chargée sur le stock garanti, réévalués mensuellement. Sur deux comptes récents et le grand livre par acheteur lié, retirer le premier client puis les deux premiers sur douze mois. Refuser les engagements sans liquidités suffisantes ou couverture privée. À 15 % d’heures non facturées, tarif plancher 1,314 fois le coût salarial, frais et pédagogie inclus hors coût du capital.",
-          "instrument": "incitation_marche"
-        },
-        {
-          "nom": "Gestion multisite des horaires et de la prévention",
-          "description": "Assurer le suivi cumulé des horaires, des périodes de repos et des expositions professionnelles sur tous les sites, dans le respect des règles d'annualisation du temps de travail et de sécurité. Prévenir les situations susceptibles de relever juridiquement du travail intérimaire.",
-          "instrument": "reglementation"
-        },
-        {
-          "nom": "Appui territorial et formation à cofinancement paritaire",
-          "description": "Appui régional de 30 000 € par structure. L’État rembourse la moitié des formations accessoires au CDI garanti, à raison de 1 500 € publics et 1 500 € patronaux pour 400/800/1 200 salariés. Exclure les obligations légales, les concours CPF et OPCO, vérifier le cadre européen de l’aide.",
-          "instrument": "organisation_etat"
-        },
-        {
-          "nom": "Certification préalable des économies de redéploiement",
-          "description": "Crédits nouveaux pour le pilote. Toute extension exige un contrôle des engagements, pénalités et cofinancements. Pour compenser 0,0042 Md€, il faudrait pouvoir annuler 840 places à 5 000 € effectivement évitables, ou 1 400 à 3 000 €. Aucune économie inscrite.",
-          "instrument": "organisation_etat"
-        }
-      ],
-      "benchmarks_references": [
-        {
-          "pays": "Espagne",
-          "politique": "Réforme contractuelle de 2021 favorisant les contrats à durée indéterminée",
-          "resultat_observe": "Dans l’emploi salarié, les contrats permanents passent d’environ 74 % au T4 2021 à 84 % au T1 2024. Moins d’un cinquième de la hausse tient aux contrats intermittents. Les interruptions possibles imposent de mesurer les jours réellement payés.",
-          "condition_transposition_france": "Mesurer la continuité effective de la paie mensuelle, les heures garanties et la stabilité du revenu, en complément de la qualification juridique du contrat.",
-          "source": "OCDE, Employment Outlook 2026, bilan de la réforme espagnole",
-          "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/component-10.html"
-        },
-        {
-          "pays": "Pays-Bas",
-          "politique": "Temps partiel et répartition de la durée du travail",
-          "resultat_observe": "En 2024, environ 51 % des femmes en emploi travaillent à temps partiel aux Pays-Bas, presque trois fois la proportion masculine. L’écart d’heures limite la transposition à des droits de carrière égaux.",
-          "condition_transposition_france": "Adapter les calendriers aux besoins complémentaires des entreprises tout en maintenant un revenu mensuel garanti et des droits sociaux continus, avec un suivi des effets de genre et de qualification.",
-          "source": "OCDE, Review of Digital Education Policy in the Netherlands, 2025, contexte du marché du travail",
-          "url": "https://www.oecd.org/en/publications/oecd-review-of-digital-education-policy-in-the-netherlands_91118813-en/full-report/overview-of-the-school-system-and-digital-education-in-the-netherlands_7b5c444d.html"
-        },
-        {
-          "pays": "Danemark",
-          "politique": "Activation intensive des jeunes demandeurs d'emploi peu qualifiés, contre-exemple",
-          "resultat_observe": "Après 150 semaines, les bénéficiaires avaient travaillé environ trois semaines de moins que le groupe témoin. Les mesures d'accompagnement et de formation peuvent échouer en présence de débouchés insuffisants.",
-          "condition_transposition_france": "Attacher la formation à des contrats de travail effectivement garantis et à des besoins identifiés chez les entreprises membres. Éviter la constitution de programmes de formation sans activité productive correspondant aux compétences acquises.",
-          "source": "J-PAL, expérimentation de 2009–2010, suivi sur 150 semaines",
-          "url": "https://www.povertyactionlab.org/evaluation/can-active-labor-market-policies-combat-youth-unemployment-denmark?lang=en"
-        }
-      ],
-      "arbitrages_et_perdants": [
-        "Gagnants directs. Les salariés saisonniers et intermittents bénéficient d'une paie mensuelle continue et de droits sociaux stabilisés. Les PME peuvent accéder à des compétences dont elles ont besoin à temps partiel.",
-        "Perdants directs. Les entreprises membres supportent les périodes creuses et une exposition financière aux défaillances des autres membres, dans les limites des règles de solidarité applicables.",
-        "Les acteurs traditionnels de l'intérim peuvent perdre une partie de leur activité au profit des groupements lorsque les besoins temporaires présentent une complémentarité prévisible.",
-        "Risque économique. Des chocs simultanés sur plusieurs entreprises membres peuvent épuiser la réserve de trois mois, particulièrement lorsque leurs activités sont fortement corrélées.",
-        "Risque social. La mobilité entre sites peut dégrader les conditions de travail, augmenter les temps de déplacement et compliquer la prévention des risques professionnels.",
-        "Arbitrage de financement. L'échelle expérimentale et le cofinancement privé réduisent les besoins publics, au prix d'une couverture géographique et professionnelle initialement limitée."
-      ],
-      "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.0021,
-        "depenses_central": 0.0042,
-        "depenses_max": 0.0063,
-        "recettes_min": 0,
-        "recettes_central": 0,
-        "recettes_max": 0,
-        "solde_net_central": -0.0042,
-        "type_depense": "mixte",
-        "horizon_effet": "moyen_terme_3_5ans",
-        "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. 50/100/150 structures existantes. Fonctionnement 0,0015/0,0030/0,0045 à 0,25 ETP × 80 000 € + 0,10 ETP × 100 000 € par structure. Investissement récurrent nul. Transfert de 0,0006/0,0012/0,0018 pour 8 stagiaires distincts par structure × 100 h × 30 € × 50 %, autant à la charge des employeurs. Recettes et redéploiements certifiés nuls. Soldes −0,0021/−0,0042/−0,0063. Cinq cohortes annuelles de 10/20/30 structures en 2028–2032. Stock de 1 000/2 000/3 000 CDI × 3 000 € chargés × 12 mois = 0,036/0,072/0,108 de paie. Trois mois de réserve donnent un stock privé de 0,009/0,018/0,027 Md€ et non une charge annuelle. Au centre, 1 600 CDI initiaux moins 320 sorties plus 320 remplaçants et 400 entrants (240 CDI existants, 80 conversions et 80 postes nouveaux). Flux annuel de 800 formés dont 640 premières formations et 160 renouvellements. Préparation ponctuelle 30/60/100 années-personnes × 100 000 €, soit 0,003/0,006/0,010 hors croisière. Solde central cumulé 2028–2032 hors préparation de −0,0126 Md€."
-      },
-      "impacts_macro": {
-        "croissance_pib": {
           "tendance": "positif",
-          "explication": "La mutualisation des compétences et la continuité des relations professionnelles peuvent améliorer la productivité des PME. L'effet agrégé attendu demeure faible à l'échelle expérimentale."
-        },
-        "inflation": {
-          "tendance": "neutre",
-          "explication": "La prise en charge des périodes creuses augmente certains tarifs de mise à disposition, tandis que les gains d'utilisation des compétences peuvent réduire les coûts unitaires. Les répercussions nationales devraient être limitées."
+          "explication": "À salaire mensuel constant, le passage effectif de 35 à 32 heures relève le coût horaire de 9,375 %. Une partie peut passer dans les prix si les gains horaires et les marges disponibles sont faibles."
         },
         "emploi": {
-          "tendance": "incertain",
-          "explication": "La garantie de paie peut stabiliser le revenu sans créer de poste. Isoler transferts, conversions et remplacements. Comparer à 12, 24 et 36 mois les personnes en emploi dans le bassin, les heures travaillées en EQTP et les heures payées sans mission."
+          "tendance": "positif",
+          "explication": "Les besoins de relève soutiennent les embauches si les qualifications sont disponibles. Le recours aux heures supplémentaires ou la fermeture d’établissements réduiraient le gain net."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "Le partage de salariés entre plusieurs sites peut accroître les déplacements domicile-travail ou permettre une meilleure organisation locale. Le sens de l'effet dépend de la géographie et des calendriers des groupements."
+          "explication": "Les trajets peuvent diminuer si les heures sont regroupées sur moins de jours. Les déplacements de loisir et les rotations des équipes peuvent compenser cette baisse."
         },
         "inegalites": {
-          "tendance": "negatif",
-          "explication": "La garantie de rémunération mensuelle peut réduire la précarité des travailleurs à activité saisonnière. Le bénéfice demeure concentré sur les bassins et métiers présentant des complémentarités suffisantes."
+          "tendance": "incertain",
+          "explication": "La garantie au SMIC protège les bas salaires bruts. Le prélèvement salarial et les différences de maîtrise des horaires modifient la répartition du gain de temps et de revenu."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Respect des articles L. 1253-1 et suivants du Code du travail relatifs aux groupements d'employeurs, à leur objet et à l'égalité de traitement des salariés.",
-          "Application du cadre de solidarité financière et du privilège de créances prévu par l'article L. 1253-8-2 introduit par la loi du 26 mai 2026.",
-          "Encadrement contractuel et collectif de l'annualisation du temps de travail conformément à l'article L. 3121-44 du Code du travail.",
-          "Respect des responsabilités en matière de sécurité multisite, de la directive 2003/88/CE et de la jurisprudence CJUE C-55/18 sur la mesure du temps de travail.",
-          "Prévention des situations relevant de la directive sur le travail intérimaire au regard de la jurisprudence Omnitel, CJUE C-441/23.",
-          "Vérification de la compatibilité des aides publiques à la formation avec l'article 31 du règlement général d'exemption par catégorie et les régimes effectivement applicables à la date d'attribution.",
-          "Le règlement de minimis 2023/2831 expire fin 2030. Son renouvellement ou sa disponibilité en 2032 ne peut être présumé. L'attribution d'une aide reste conditionnée à une base juridique européenne valide."
+          "Prévoir une transition législative pour les accords existants, les forfaits et la rémunération au regard de la liberté d’entreprendre et de la sécurité des accords. Conseil constitutionnel, 99-423 DC, 2000. https://www.legifrance.gouv.fr/juri/id/CONSTEXT000017668250",
+          "Garantir les repos et le maximum moyen de travail, heures supplémentaires comprises. Directive 2003/88/CE, 2003. https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32003L0088",
+          "Mettre en place une mesure objective, fiable et accessible des heures. CJUE, C-55/18, 2019. https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=ecli%3AECLI%3AEU%3AC%3A2019%3A402#page=10",
+          "Vérifier l’égalité de traitement des distributions et la compatibilité des aides privées. Pour les aides soumises à notification, suspendre les versements jusqu’à autorisation. TFUE, articles 63, 65, 107 et 108, version consolidée de 2016. https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0009.01%2FDOC_3#page=25"
         ]
       },
       "dependances_entrantes": [
         {
-          "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Identifier des entreprises dont les calendriers d'activité et les besoins en compétences sont suffisamment complémentaires, tout en vérifiant la diversification des risques économiques.",
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Identifier les relèves qualifiées par établissement, spécialité et plage de garde avant chaque palier.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Financer les dépenses publiques expérimentales et établir une procédure d'annulation certifiée des marchés de formation avant toute comptabilisation d'économies compensatoires.",
-          "criticite": "forte"
+          "condition_requise": "Microsimuler les distributions et la paie assujetties puis financer le besoin récurrent et les intérêts.",
+          "criticite": "bloquante"
         },
         {
-          "theme_cible": "07-education-recherche",
-          "condition_requise": "Disposer de formations continues courtes, reconnues et directement liées aux postes garantis par les groupements d'employeurs.",
-          "criticite": "moderee"
-        },
-        {
-          "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Organiser le suivi des expositions professionnelles cumulées lorsque les salariés travaillent successivement pour plusieurs entreprises utilisatrices.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Contrôler le régime d’aides, les bénéficiaires et les cumuls au jour de l’attribution. À défaut de base légale, attendre l’autorisation requise.",
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Coordonner les horaires des collectivités, les remplacements et le mandat territorial de négociation.",
           "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "02-industrie-souverainete",
-          "nature": "synergie",
-          "description": "Les PME industrielles peuvent partager des compétences techniques spécialisées et mieux lisser leurs besoins de main-d'œuvre au cours de l'année."
-        },
-        {
-          "theme_affecte": "04-transports-mobilites",
           "nature": "tension",
-          "description": "La pluralité des lieux de travail peut accroître les besoins de mobilité quotidienne et les coûts de déplacement des salariés, particulièrement dans les bassins d'emploi peu desservis."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "Charge annuelle additionnelle centrale de 0,0042 Md€, avant toute économie certifiée."
+          "description": "La hausse du coût horaire peut réduire les marges des sites exposés à la concurrence et modifier les cycles d’utilisation des équipements."
         },
         {
           "theme_affecte": "17-immigration-integration",
-          "nature": "synergie",
-          "description": "Les contrats garantis et la mutualisation des besoins locaux peuvent faciliter l'insertion durable des travailleurs étrangers autorisés à travailler dans les activités saisonnières."
-        },
-        {
-          "theme_affecte": "08-sante-autonomie",
           "nature": "tension",
-          "description": "Les affectations multisites peuvent fragmenter le suivi de la santé au travail et cumuler des expositions physiques ou horaires si les informations nécessaires ne sont pas coordonnées."
+          "description": "Les besoins locaux de relève peuvent accélérer les demandes de reconnaissance des qualifications étrangères dans les métiers en tension."
         }
       ],
       "objections_critiques_integrees": [
-        "C2.1. Les 50 formations annuelles par structure sont ramenées à huit, distinctes du stock de 20 CDI. Actualiser emplois, cessations, impayés et couverture par DSN avant déploiement. Le repère Dares de 2021 ne garantit pas l’existence de 100 structures admissibles.",
-        "Les économies supposées issues de la suppression de 16 000 places de formation sont intégralement retirées du chiffrage. Seule une annulation effective de dépenses identifiées pourra améliorer le solde public.",
-        "L'indicateur principal de continuité d'emploi repose sur la paie mensuelle effective et les heures garanties, afin d'éviter une amélioration purement statutaire comparable au développement des CDI intermittents espagnols.",
-        "C2.2 et C3. Une perte annuelle de 25 % des factures sur 804 000 € laisse 21 000 € au-delà des 180 000 € de réserve. Sous ce choc hypothétique, deux comptes publics français anciens montrent un résultat d’exploitation négatif. Aucun pilote n’est identifié. Vérifier les parts réelles et liquidités mois par mois, sans présumer la solvabilité ni la garantie publique.",
-        "La formation est strictement accessoire au CDI garanti et cofinancée à 50 % par les employeurs. Cette délimitation évite le recouvrement avec les parcours de reconversion de la première variante.",
-        "Les risques de requalification en intérim et de non-conformité des aides sont traités par un contrôle juridique des modalités effectives de mise à disposition et des régimes européens applicables."
+        "Sur 2,56 millions de postes exposés, le calcul à productivité constante donne 2 560 000 × 3/32, soit 240 000 relèves. Le scénario à 140 000 exige des gains démontrés ou une réduction explicite du service.",
+        "Contrôler ensemble les heures majorées, les pauses prises, les accidents, les arrêts et les ouvertures pour détecter les transferts de charge vers les salariés ou les usagers.",
+        "Les distributions taxables restent sensibles aux reports et aux changements de résidence. Une extraction fiscale doit établir l’assiette avant le vote."
       ]
     },
     {
-      "id": "pacte-retraite-branche",
-      "nom": "Pacte de carrière et retraite professionnelle de branche",
-      "axe_strategique": "Mutualisation professionnelle de l'épargne différée et partage de la gouvernance économique",
-      "vision_directrice": "Construire par la négociation de branche un complément de patrimoine-retraite financé par une cotisation supplémentaire, associé à une représentation salariale renforcée dans les entreprises et à des droits autonomes de gestion du temps de carrière. Le financement des pensions courantes de la répartition est préservé. Les salariés assument le risque financier de l'épargne accumulée, avec une pluralité de gestionnaires, des frais encadrés et une information sur les rentes réellement envisageables. Les trois dimensions du pacte disposent de véhicules juridiques distincts afin de respecter les compétences de la négociation collective et les règles de concurrence.",
+      "id": "retraite-soixante-deux-ans",
+      "nom": "Retraite à 62 ans financée par la répartition",
+      "axe_strategique": "Avancer la liquidation et mutualiser son coût entre salariés, employeurs et titulaires de revenus élevés",
+      "vision_directrice": "Accorder davantage d’années de retraite en bonne santé, notamment aux personnes qui ont déjà perdu leur emploi et aux aidants. Le droit combine un âge d’ouverture plus bas, une durée réduite pour le taux plein et des droits pour soins. Son financement sollicite aussi les actifs modestes et peut accélérer les départs dans des métiers rares.",
       "mecanismes_concrets": [
         {
-          "nom": "Séparation juridique du pacte en trois dispositifs",
-          "description": "Créer un accord de branche sur les cotisations et le cahier des charges des gestionnaires, adopter une loi autonome sur la représentation salariale au tiers des conseils selon la taille et la forme des entreprises, et organiser un compte épargne-temps autonome dans son cadre juridique existant.",
+          "nom": "Ouverture à 62 ans et durée réduite",
+          "description": "Avancer l’ouverture par paliers maximaux de 3, 6, 12, 18 puis 24 mois de 2028 à 2032, avec plancher à 62 ans et maintien des dérogations plus favorables. Réduire de quatre trimestres la durée requise pour le taux plein de chaque génération.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Pluralité de gestionnaires agréés et portabilité",
-          "description": "Sélection ouverte à plusieurs organismes agréés, contrôle prudentiel selon leur statut, actifs séparés et placements diversifiés. Préserver les droits acquis et organiser les transferts légalement ouverts. Demander l’avis de classement de l’Insee, puis d’Eurostat si nécessaire, avant toute consolidation.",
-          "instrument": "incitation_marche"
-        },
-        {
-          "nom": "Cotisation supplémentaire sans déduction fiscale à l'entrée",
-          "description": "Instaurer une retenue exclusivement salariale de 0,5 % la première année d'affiliation puis de 1 % sur la fraction du salaire brut dépassant 1,3 SMIC. Prévoir une dérogation législative expresse à l'article 83 du CGI et adapter la fiscalité des rentes à la sortie pour éviter la double imposition économique.",
+          "nom": "Cotisation partagée et contribution sur les hauts revenus",
+          "description": "Lever 1,5 point sur la paie privée, à parts égales entre salariés et employeurs. Prélever 2 % sur les fractions de pensions dépassant 3 000 € bruts mensuels et de revenus nets de capital imposables dépassant 20 000 € annuels par adulte. Indexer les seuils et intégrer un correctif familial.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Contrôle public financé directement par le budget de l'État",
-          "description": "Inscrire les moyens de supervision, d'instruction et de contrôle au budget public, à hauteur de 50 à 150 ETP pour un coût complet de 100 000 € par ETP. Supprimer la redevance forfaitaire initialement envisagée.",
+          "nom": "Droits résiduels pour les aidants",
+          "description": "Reconnaître jusqu’à huit trimestres d’interruption attestée pour soins à un proche. Rapprocher les périodes déjà validées et attribuer le droit résiduel le plus favorable par trimestre civil.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Information sur les frais et les revenus futurs",
-          "description": "Publier frais en euros, en part des versements et de l’encours, interdire les frais fixes sur petites cotisations. Sur une tranche de 15 000 € avec première année à demi-taux, capital après 40 ans aux rendements réels nets de −2/0/+2 % de 4 123/5 925/8 898 €. Aucune garantie publique.",
-          "instrument": "reglementation"
+          "nom": "Simulation individuelle avant liquidation",
+          "description": "Équiper les caisses pour rapprocher les carrières multirégimes. Notifier pour plusieurs dates le taux, la proratisation et les pensions de base et complémentaires, puis suivre les corrections et les délais de paiement.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Carrières européennes",
+          "description": "Échanger les justificatifs en amont de la liquidation pour totaliser les périodes européennes et calculer la part due par chaque régime national.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Allemagne",
-          "politique": "Cogestion par la représentation salariale au tiers du conseil de surveillance",
-          "resultat_observe": "L’écart de capital de 40 à 50 % est propre aux cohortes de sociétés par actions allemandes comparées autour d’août 1994. Aucun effet salarial détectable, aucune élasticité transposable aux entreprises françaises.",
-          "condition_transposition_france": "Adopter une loi spécifique adaptée à la taille et à la forme sociale des entreprises, former les représentants salariés et préserver la cohérence des responsabilités de gouvernance.",
-          "source": "Jäger, Schoefer et Heining, Labor in the Boardroom, NBER WP 26519, 2019–2021",
-          "url": "https://www.nber.org/papers/w26519"
+          "politique": "Ouverture anticipée sans décote pour certaines carrières longues.",
+          "resultat_observe": "Les assurés éligibles ont avancé leur liquidation de sept à huit mois en moyenne. Sur 2014–2017, les auteurs estiment le coût public cumulé à 18 Md€ courants, dont 9 Md€ de dépenses supplémentaires de retraite.",
+          "condition_transposition_france": "Simuler par génération les dates de départ françaises, les droits complémentaires et les cotisations perdues. La population allemande sélectionnée pour carrière longue limite la portée du résultat pour une ouverture générale.",
+          "source": "Dolls et Krolage, IZA Discussion Paper 16116, 2023",
+          "url": "https://docs.iza.org/dp16116.pdf"
         },
         {
           "pays": "Royaume-Uni",
-          "politique": "Inscription automatique aux dispositifs de retraite professionnelle",
-          "resultat_observe": "La participation des salariés du secteur privé aux dispositifs professionnels est passée de 34 % en 2012 à 79 % en 2024. L'augmentation du taux de couverture ne renseigne directement ni sur le niveau futur des rentes ni sur leur suffisance.",
-          "condition_transposition_france": "L’inscription britannique avec faculté de renonciation ne mesure pas l’acceptation d’une retenue obligatoire en France. Vérifier les régimes déjà ouverts et préserver la répartition.",
-          "source": "Second Pensions Commission, Evidence Pack, 2026, p. 18",
-          "url": "https://assets.publishing.service.gov.uk/media/6a2bd5f61f6fa5c3377e5e51/second-pensions-commission-report-evidence-pack.pdf"
-        },
-        {
-          "pays": "Pays-Bas",
-          "politique": "Retraite professionnelle collective par capitalisation",
-          "resultat_observe": "Le stock d'actifs affectés à la retraite atteint environ 1 800 Md$ fin 2024, reflétant plusieurs décennies d'accumulation institutionnelle. Les montants disponibles restent sensibles aux marchés financiers.",
-          "condition_transposition_france": "Constituer progressivement une épargne additionnelle et définir des règles de portabilité, de diversification et de partage du risque financier. L'importance du stock néerlandais suppose une longue durée d'accumulation.",
-          "source": "OCDE, Pensions at a Glance 2025, Assets earmarked for retirement",
-          "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/assets-earmarked-for-retirement_089c3f13.html"
-        },
-        {
-          "pays": "Suède",
-          "politique": "Comptes notionnels, composante capitalisée et pilotage actuariel des retraites",
-          "resultat_observe": "Le ratio d’équilibre de la répartition suédoise est évalué à 1,17 en 2024. Il ne mesure pas le rendement de l’épargne capitalisée.",
-          "condition_transposition_france": "Reprendre les principes de transparence comptable, de suivi actuariel et d'information des affiliés, tout en traitant séparément les paramètres de la répartition française et son financement.",
-          "source": "Pensionsmyndigheten, Orange Report 2024",
-          "url": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-rapport-2024/"
-        },
-        {
-          "pays": "Suède",
-          "politique": "Ajustement automatique des pensions après la crise financière de 2008, contre-exemple distributif",
-          "resultat_observe": "Après la crise, la correction automatique pèse sur l’indexation. La période d’équilibrage prend fin en 2018. Il n’y a pas eu de baisse uniforme chaque année.",
-          "condition_transposition_france": "Expliciter les risques financiers supportés par les affiliés, conserver un socle de solidarité publique et éviter de promettre une stabilité des revenus futurs que les mécanismes financiers ne garantissent pas.",
-          "source": "Pensionsmyndigheten, Orange Report 2019",
-          "url": "https://www.pensionsmyndigheten.se/content/dam/pensionsmyndigheten/blanketter---broschyrer---faktablad/publikationer/%C3%A5rsredovisningar/annual-reports-of-the-swedish-pension-system/Orange%20report%20-%20annual%20report%20of%20the%20swedish%20pension%20system%202019.pdf"
+          "politique": "Relèvement de 65 à 66 ans de l’âge de pension publique entre 2018 et 2020.",
+          "resultat_observe": "L’évaluation estime une hausse de 14 points de la pauvreté absolue à 65 ans, qui atteint 24 % fin 2020. Les locataires, les personnes seules et les moins diplômés supportent davantage la perte de revenu avant liquidation.",
+          "condition_transposition_france": "Mesurer les mois que l’ouverture française à 62 ans convertirait en pension pour les personnes déjà sans salaire. Comparer les prestations existantes et les revenus du ménage avant toute extrapolation en sens inverse.",
+          "source": "Cribb et O’Brien, Institute for Fiscal Studies, 2022",
+          "url": "https://ifs.org.uk/news/latest-increase-state-pension-age-65-66-led-income-poverty-rates-among-65-year-olds-more"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants directs. Les salariés disposant de carrières longues et de rémunérations supérieures à 1,3 SMIC peuvent constituer progressivement un patrimoine-retraite supplémentaire. Les représentants salariés obtiennent une influence accrue lorsque la loi de gouvernance s'applique.",
-        "Perdants directs. Les actifs proches de la retraite disposent d'une durée d'accumulation limitée, tandis que les branches aux rémunérations faibles génèrent des droits supplémentaires modestes.",
-        "Les épargnants supportent un effort financier immédiat et une exposition aux fluctuations de marché. Selon l'incidence réelle de la cotisation, la rémunération disponible ou les marges patronales peuvent être réduites.",
-        "Les actionnaires concernés par la représentation salariale au tiers acceptent un partage supplémentaire des sièges et de l'influence sur les décisions stratégiques.",
-        "Risque distributif. L'accumulation patrimoniale proportionnelle aux rémunérations au-delà du seuil peut accroître les écarts de revenu futur entre salariés à carrière continue et travailleurs modestes ou précaires.",
-        "Risque politique. La faiblesse des premières rentes et les pertes éventuelles sur les marchés peuvent susciter des demandes de garantie publique ou de compensation fiscale, en contradiction avec l'équilibre financier retenu."
+        "Gagnants parmi les assurés pouvant liquider plus tôt une pension suffisante, les aidants obtenant des droits résiduels et les seniors déjà sans salaire.",
+        "Perdants parmi les salariés cotisants, les employeurs et les titulaires de pensions ou de revenus de capital dépassant les seuils proposés.",
+        "Risque distributif pour les carrières courtes qui liquident une pension faible et pour les actifs modestes appelés à financer des pensions supérieures à leur salaire.",
+        "Risque de départs concentrés dans les métiers où plusieurs années sont nécessaires pour transmettre les savoir-faire."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.005,
-        "depenses_central": 0.01,
-        "depenses_max": 0.015,
-        "recettes_min": 0,
-        "recettes_central": 0,
-        "recettes_max": 0,
-        "solde_net_central": -0.01,
-        "type_depense": "fonctionnement",
+        "depenses_min": 4.3164,
+        "depenses_central": 8.5828,
+        "depenses_max": 16.2956,
+        "recettes_min": 9.4152,
+        "recettes_central": 11.0733,
+        "recettes_max": 12.1538,
+        "solde_net_central": 2.4905,
+        "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. SOLDE CONDITIONNEL. Avant toute consolidation, demander à l’Insee, puis si nécessaire à Eurostat, un avis écrit sur l’autonomie, le contrôle effectif, la gouvernance, les droits et le portage des risques. Scénario hors S.13 à cotisations définies, pertes intégralement supportées par les affiliés, sans garantie publique. Aucun avis acquis. Si classement S.13, recalculer B.9 sur comptes complets sans ajouter les versements bruts aux recettes. Sous cette réserve et la loi de non-déductibilité, fonctionnement = 50/100/150 ETP × 100 000 €, investissement et transfert récurrents nuls, aucune redevance, soldes −0,005/−0,010/−0,015. À 2/4/6 millions de cotisants effectifs, 15 000 € de tranche au-delà de 1,3 SMIC proratisé × 0,9 % en moyenne = 0,270/0,540/0,810 Md€ de versements en attente de classement. Exemple central, 6 millions couverts moins 1,5 million sans tranche et 0,5 million déjà sous régime équivalent, moyenne de 50 % × 5 000 + 25 % × 15 000 + 25 % × 35 000 €. Cinq cohortes de 0,8 million en 2028–2032 à 0,5 % puis 1 %. Flux 0,060/0,180/0,300/0,420/0,540. Cumul 1,500 avant frais, rendement et sorties. 0,600 en 2033 à effectif inchangé sans rotation. Sans dérogation, 0,540 × 80 % × 15 % = 0,0648 de moindre IR, solde −0,0748. CET distinct de 25/50/75 milliers × 1 000 € = 0,025/0,050/0,075 de rémunération privée différée. Amorçage ponctuel de 100/250/400 années-personnes × 100 000 €, soit 0,010/0,025/0,040 hors croisière. Solde central cumulé 2028–2032 hors préparation de −0,030 Md€."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Transferts de 718 000 × 6 mois × 1 600 € + 400 000 × 3 000 € + 200 000 × 1 200 €, soit 8,3328 Md€. Fonctionnement de 3 000 × 50 000 € et investissement de 100 lots × 1 M€. Recettes nettes de 1,5 % × 784,38 Md€ + 2 % × 30 Md€ − 718 000 × 6 × 50 % × 600 €. Les scénarios à 12 et 3 mois avancés donnent respectivement −6,8804 et +7,8374. Le cumul central 2027–2032 atteint +10,6259 Md€. Après 2032, le stock de pensions doit être recalculé par cohorte."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "incertain",
-          "explication": "L'épargne professionnelle peut financer des actifs productifs et la représentation salariale peut favoriser certains investissements de long terme. Les effets dépendent de l'additionnalité de l'épargne, de son allocation et de l'incidence sur la consommation et les marges."
+          "tendance": "negatif",
+          "explication": "Les départs de personnes encore en poste réduisent les heures disponibles. Le remplacement et la transmission des qualifications déterminent l’ampleur de la baisse de production."
         },
         "inflation": {
-          "tendance": "neutre",
-          "explication": "L'effort d'épargne réduit marginalement la demande disponible, avec de possibles effets sur les coûts salariaux selon le partage de l'incidence. L'ampleur du programme rend ces effets agrégés limités."
+          "tendance": "incertain",
+          "explication": "La cotisation patronale peut relever les coûts de production. La baisse de revenu disponible des cotisants peut freiner la demande."
         },
         "emploi": {
-          "tendance": "incertain",
-          "explication": "Le partage de la gouvernance et les droits de gestion du temps de carrière peuvent favoriser la stabilité professionnelle. Les coûts supplémentaires éventuels de rémunération peuvent peser sur certains recrutements."
+          "tendance": "negatif",
+          "explication": "Les liquidations anticipées réduisent l’emploi des seniors encore en poste. Les embauches de remplacement dépendent des qualifications et de la demande locale."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "L'effet environnemental dépend de l'allocation des actifs par les gestionnaires et des investissements réalisés. Aucun objectif ou mandat de placement climatique particulier ne justifie une direction déterminée."
+          "explication": "Les changements de trajets professionnels et de consommation à la retraite ont un bilan carbone indéterminé."
         },
         "inegalites": {
           "tendance": "incertain",
-          "explication": "La constitution d'un patrimoine financier supplémentaire peut élargir l'accès des salariés à l'épargne-retraite. Les différences de salaire, de durée de cotisation et d'exposition professionnelle peuvent toutefois accroître les écarts de patrimoine et de rente."
+          "explication": "Les droits pour soins et la pension avancée protègent certains ménages sans salaire. Les actifs modestes contribuent aussi, et les carrières incomplètes peuvent conserver une faible pension."
         }
       },
       "contraintes_juridiques": {
-        "niveau_normatif": "droit_ue_ou_traites",
+        "niveau_normatif": "legislatif",
         "blocages_identifies": [
-          "Respect des compétences de la négociation collective et des conditions de validité et d'extension des accords de branche prévues par les articles L. 2232-6 et L. 2261-15 du Code du travail et l'article L. 911-1 du Code de la sécurité sociale.",
-          "Interdiction de fonder le pacte sur une désignation exclusive juridiquement fragile, au regard de la décision constitutionnelle 2013-672 DC et des jurisprudences européennes Albany et UNIS.",
-          "Adoption d'une loi autonome sur la représentation des salariés dans les conseils, adaptée à la taille et à la forme sociale des entreprises concernées, notamment par évolution de l'article L. 225-27-1 du Code de commerce.",
-          "Maintien d'un cadre juridique autonome pour le compte épargne-temps, conformément aux articles L. 3151-1 à L. 3153-2 du Code du travail.",
-          "Respect des exigences prudentielles et de portabilité applicables, notamment des directives 2016/2341 IORP II et 2014/50/UE ainsi que de l'article L. 224-6 du Code monétaire et financier.",
-          "Dérogation législative expresse à la déductibilité de l'article 83, 2° du CGI, complétée par un traitement cohérent de la fiscalité des rentes afin d'éviter la double imposition économique.",
-          "Abandon de la redevance forfaitaire insuffisamment reliée au service rendu, à la lumière de la décision du Conseil d'État n° 491124 du 21 mai 2025.",
-          "Absence de garantie publique implicite de rendement et nécessité de tenir compte des régimes professionnels supplémentaires préexistants dans les obligations de cotisation.",
-          "Avis de classement institutionnel préalable avant consolidation, recueilli auprès de l’Insee avec Eurostat si besoin. Revoir cet avis si l’État reprend des risques ou modifie les pouvoirs des affiliés."
+          "Répartir les dispositions entre loi de financement et loi ordinaire selon leur objet et associer les partenaires sociaux pour les droits complémentaires. Conseil constitutionnel, 2023-849 DC, 2023. https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047445125",
+          "Justifier l’individualisation des seuils et vérifier l’égalité devant les charges publiques pour les foyers de même revenu. Conseil constitutionnel, 2012-662 DC, 2012. https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147057/",
+          "Articuler les droits pour soins avec les plafonds de validation et coordonner les périodes européennes selon le règlement 883/2004, 2004. https://eur-lex.europa.eu/eli/reg/2004/883/oj?locale=fr"
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Adopter la dérogation expresse à l'article 83 du CGI, déterminer la fiscalité cohérente des rentes et vérifier par extraction DSN les assiettes et affiliations effectivement additionnelles. Obtenir avant consolidation l’avis de classement de l’Insee, avec Eurostat si nécessaire, sur l’autonomie de chaque véhicule et le partage des risques.",
+          "condition_requise": "Microsimuler la paie restante et les fractions excédentaires de pensions et de capital après correctif familial.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Adapter la représentation salariale des conseils aux catégories d'entreprises concernées et organiser la formation économique nécessaire à l'exercice des fonctions de gouvernance.",
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Définir les justificatifs de soins familiaux et suivre les droits des personnes en incapacité ou déjà sorties de l’emploi.",
           "criticite": "forte"
         },
         {
           "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Assurer la conformité du dispositif aux règles de concurrence, de supervision des institutions de retraite professionnelle et de portabilité des droits dans l'Union européenne.",
+          "condition_requise": "Obtenir les relevés des périodes cotisées à l’étranger avant la mise en paiement des carrières européennes.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Des départs rapprochés peuvent interrompre la transmission des compétences dans les métiers industriels rares."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "Des aidants peuvent dégager davantage de temps pour les soins familiaux. Le suivi doit mesurer l’aide effectivement assurée et les prestations utilisées."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Un mois moyen supplémentaire avancé coûte 718 000 × (1 600 € + 50 % × 600 €), soit 1,3642 Md€. Le surplus central disparaît vers 7,83 mois à autres hypothèses constantes.",
+        "Calculer avant la date de référence les pensions avancées, puis uniquement l’écart de pension après cette date. Imputer en dernier les trimestres de soins pour éviter les doubles comptes.",
+        "Publier l’effet sur le revenu de chaque génération par sexe, métier et décile, avec une simulation de la proratisation et de la décote avant la décision de départ."
+      ]
+    },
+    {
+      "id": "vie-active-prolongee",
+      "nom": "Vie active prolongée et retraite professionnelle",
+      "axe_strategique": "Lier progressivement l’âge de départ à la longévité et ajouter une épargne professionnelle obligatoire",
+      "vision_directrice": "Affecter une partie des gains de longévité au travail rémunéré et diversifier les pensions futures. La collectivité finance l’adaptation des postes et protège les salariés exposés. Les actifs et les employeurs assument une contribution supplémentaire, tandis que les affiliés supportent le risque de marché sur leur épargne.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Règle démographique avec préavis",
+          "description": "Dès la génération 1969, affecter à l’âge d’ouverture deux tiers de la hausse positive de l’espérance de vie à 60 ans par rapport à 2015–2019. Utiliser cinq tables définitives, arrondir au mois inférieur et plafonner à trois mois par génération et douze mois cumulés. Prévenir cinq ans à l’avance et maintenir les dérogations pour incapacité ou exposition reconnue.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Exposition, reclassement et recours",
+          "description": "Ouvrir en milieu de carrière un relevé d’exposition contestable. Avant une rupture pour inaptitude, instruire sous trois mois les solutions d’aménagement, de reclassement ou de départ dérogatoire, sous réserve des urgences médicales.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Adaptation des postes",
+          "description": "Équiper les postes publics et cofinancer sur facture les adaptations privées. Vérifier la réalisation des prescriptions et le maintien en emploi à un an.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Cotisation additionnelle et crédit remboursable",
+          "description": "Prélever 2 % de la paie couverte, à parts égales entre employeur et salarié. Rembourser au maximum la part salariale acquittée dans la limite de 300 € par an, intégralement jusqu’à 1,2 SMIC puis de façon dégressive jusqu’à 1,6 SMIC. Éviter la double déduction fiscale.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Portabilité et maîtrise des frais",
+          "description": "Organiser la conservation des droits professionnels en cas de mobilité européenne. Diversifier la gestion par défaut, réduire l’exposition au risque près de la retraite et plafonner les frais complets à 0,35 % de l’encours annuel.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Affiliation automatique à une retraite professionnelle avec faculté de renonciation depuis 2012.",
+          "resultat_observe": "Entre 2012 et 2024, la participation passe de 47 % à 82 % parmi les salariés concernés et de 34 % à 79 % dans le privé. La couverture laisse ouverte la question de la rente accessible après des carrières courtes ou interrompues.",
+          "condition_transposition_france": "Distinguer l’affiliation britannique avec renonciation de la cotisation obligatoire française. Publier les cotisations réellement additionnelles, le revenu disponible après crédit et la rente nette de frais par génération.",
+          "source": "Second Pensions Commission, Evidence Pack, 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6a2bd5f61f6fa5c3377e5e51/second-pensions-commission-report-evidence-pack.pdf"
+        },
+        {
+          "pays": "Autriche",
+          "politique": "Relèvement de l’âge d’accès à la retraite anticipée.",
+          "resultat_observe": "Pour une année de report, l’emploi augmente de 9,75 points chez les hommes concernés et de 11 points chez les femmes. Le chômage enregistré augmente aussi, de 12,5 et 11,8 points respectivement. Une partie des dépenses se déplace vers d’autres prestations.",
+          "condition_transposition_france": "Rapprocher mois d’emploi, chômage, invalidité et mois sans revenu par métier. Comparer les conditions d’accès aux prestations et les dérogations avant de projeter un rendement français.",
+          "source": "Staubli et Zweimüller, Journal of Public Economics, 2013",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3851570/"
+        },
+        {
+          "pays": "Royaume-Uni",
+          "politique": "Passage de 65 à 66 ans de l’âge de pension publique entre 2018 et 2020.",
+          "resultat_observe": "L’emploi à 65 ans augmente de 7,4 points chez les hommes et de 8,5 points chez les femmes. Des assurés qui restent hors emploi perdent une partie de leur revenu en attendant la pension.",
+          "condition_transposition_france": "Examiner séparément les seniors déjà en poste et ceux en recherche d’emploi. Conditionner le palier suivant au suivi des mois sans ressources dans les professions exposées.",
+          "source": "Institute for Fiscal Studies, Labour market effects of the increase in the state pension age from 65 to 66, 2022",
+          "url": "https://ifs.org.uk/publications/labour-market-effects-increase-state-pension-age-65-66"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants potentiels parmi les salariés durablement employés sur un poste adapté et les entreprises qui conservent des compétences rares.",
+        "Perdants parmi les seniors licenciés avant la liquidation, les aidants aux carrières discontinues et les générations proches du départ qui cotisent avec peu de temps pour accumuler.",
+        "Les employeurs et les salariés versent ensemble 10 Md€ annuels privés au central en 2032. Les affiliés supportent les pertes de marché et le risque de faibles rendements après frais.",
+        "Risque politique de prolonger les périodes sans salaire ni pension dans les métiers où l’aménagement reste matériellement difficile."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 1.2,
+        "depenses_central": 2.05,
+        "depenses_max": 2.9,
+        "recettes_min": 0,
+        "recettes_central": 0,
+        "recettes_max": 0,
+        "solde_net_central": -2.05,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Transferts de 4,5 millions × 200 € de crédit remboursable et 50 000 × 10 000 € d’adaptations privées. Investissement de 50 000 × 10 000 € sur postes publics et fonctionnement de 3 000 × 50 000 €. Premier report en 2033 au plus tôt, donc zéro économie de pension et zéro recette publique de maintien en emploi en 2032. Les dépenses varient avec 3 à 6 millions de bénéficiaires et 25 000 à 75 000 adaptations de chaque catégorie. Cotisations privées hors solde sous réserve de classement institutionnel, soit 2 % × 500 Md€ = 10 Md€ au central. Besoin public cumulé de 6,20 Md€ en 2027–2032."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les postes adaptés peuvent préserver des compétences et accroître la production après 2032. L’effort d’épargne supplémentaire peut réduire la consommation ou les marges durant la transition."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "La part patronale peut augmenter les prix, tandis que la part salariale réduit la demande disponible. Leur incidence dépend des négociations salariales."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "L’adaptation des postes peut maintenir des seniors au travail. Le report de l’âge peut aussi prolonger le chômage ou l’invalidité à partir de 2033."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Le bilan dépend des déplacements supplémentaires, des équipements de poste et des investissements effectivement financés par les fonds professionnels."
+        },
+        "inegalites": {
+          "tendance": "positif",
+          "explication": "Les carrières continues permettent d’accumuler davantage de droits. Les interruptions et les pertes de marché proches du départ peuvent creuser les écarts malgré le crédit remboursable."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Définir dans la loi les tables, le préavis, les dérogations et les protections des droits constitués. Conseil constitutionnel, 2023-849 DC, 2023. https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047445125",
+          "Déterminer le véhicule prudentiel, les règles de gouvernance et les modalités de transfert selon le champ de la directive IORP II, 2016. https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32016L2341",
+          "Confirmer l’autonomie institutionnelle des fonds et le porteur du risque avant de classer les cotisations hors administrations publiques. Eurostat, SEC 2010 consolidé en 2025. https://eur-lex.europa.eu/eli/reg/2013/549/2025-09-01/fra/pdf#page=173",
+          "Vérifier les aides privées à l’adaptation des postes et respecter la suspension préalable si une notification est requise. TFUE, articles 107 et 108, version consolidée de 2016. https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A9e8d52e1-2c70-11e6-b497-01aa75ed71a1.0009.01%2FDOC_3#page=25"
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Rendre opérationnelles la reconnaissance des expositions, la médecine du travail et les voies de reclassement ou de dérogation.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Financer le démarrage avant 2033, simuler le crédit sur les paies et confirmer le classement comptable des fonds.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Rapprocher les employeurs multiples, les périodes cotisées et les expositions avec rectification humaine des dossiers.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Organiser la supervision prudentielle et la conservation des droits lors des mobilités transfrontalières.",
           "criticite": "forte"
         }
       ],
@@ -903,34 +533,172 @@
         {
           "theme_affecte": "02-industrie-souverainete",
           "nature": "synergie",
-          "description": "La représentation salariée et l'accumulation d'une épargne longue peuvent soutenir certains investissements productifs et la stabilité des stratégies d'entreprise, selon l'allocation effective du capital."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "L’absence de dérogation fiscale dégraderait le solde public de 0,0648 Md€ au centre. Maintenir les versements en attente de classement, sans financer les pensions courantes."
+          "description": "Le maintien de salariés expérimentés facilite la transmission des qualifications lorsque les postes peuvent être adaptés."
         },
         {
           "theme_affecte": "08-sante-autonomie",
-          "nature": "synergie",
-          "description": "Le compte épargne-temps autonome peut faciliter des congés préfinancés et certains aménagements de fin de carrière, avec des effets sanitaires éventuels qui demeurent hors chiffrage."
-        },
-        {
-          "theme_affecte": "17-immigration-integration",
-          "nature": "synergie",
-          "description": "La transférabilité des droits professionnels supplémentaires peut préserver l'épargne des salariés ayant des carrières transfrontalières et faciliter leur mobilité au sein des marchés du travail européens."
+          "nature": "tension",
+          "description": "Les reports vers la maladie ou l’invalidité et la moindre disponibilité des aidants peuvent accroître les besoins de prise en charge."
         }
       ],
       "objections_critiques_integrees": [
-        "L'architecture initiale est séparée en trois véhicules juridiques indépendants. L'accord de branche sur l'épargne, la loi de représentation salariale et le compte épargne-temps disposent ainsi de leurs compétences et procédures propres.",
-        "La désignation exclusive des gestionnaires est abandonnée au profit d'une pluralité d'organismes agréés et soumis à un cahier des charges commun, afin de traiter les incompatibilités constitutionnelles et européennes identifiées.",
-        "La redevance forfaitaire de contrôle est supprimée en raison de sa fragilité juridique. Le coût public de supervision est inscrit directement au budget de l'État, avec une dépense centrale de 0,010 Md€ par an.",
-        "D2.2. Versements de 0,540 Md€ en 2032 et 0,600 Md€ en 2033 sans rotation. Les 1,500 Md€ cumulés en cinq exercices ne sont ni un encours garanti ni des ressources publiques disponibles.",
-        "Les quatre millions de cotisants centraux désignent des salariés effectivement contributeurs au-delà du seuil. Les simples affiliés, les quotités de travail et les couvertures préexistantes doivent être distingués pour mesurer l'épargne additionnelle nette.",
-        "La dérogation fiscale à l'article 83 du CGI constitue une condition du solde annoncé. Son absence dégraderait le solde public central d'environ 0,065 Md€ par an.",
-        "D2.5. Après cinq ans, le capital versé atteint 675 €. Après quarante ans à 2 % réels nets, la première année à demi-taux ramène le capital à 8 898 €, soit 37,07 € par mois sur vingt ans sans rendement supplémentaire, avant fiscalité.",
-        "D7 et § 9. Aucun avis de classement reçu. Saisir l’Insee et si nécessaire Eurostat sur les statuts, pouvoirs publics de nomination et de décision, contrôle des actifs, garanties et prise en charge des pertes. Suspendre extension et consolidation avant décision. Aucun prélèvement sur la répartition ni financement de son déficit.",
-        "D1 et D4. Les secteurs peu rémunérateurs peuvent rester sans offre viable. Vérifier les frais et l’éviction de l’épargne existante. Comptes de congés autonomes, revalorisation des jours et garantie d’insolvabilité. Limiter la première loi de représentation aux SA déjà soumises à L. 225-27-1."
+        "Le préavis de cinq ans reporte le premier effet démographique à 2033 au plus tôt. Le coût des adaptations et du crédit remboursable précède les économies éventuelles.",
+        "Publier les mois sans emploi ni pension par métier et soumettre le palier suivant au réexamen parlementaire si les périodes sans ressources augmentent dans les professions exposées.",
+        "Une perte de 20 % sur 30 Md€ d’encours retrancherait 6 Md€ au patrimoine des affiliés. Réduire le risque près du départ et publier les rentes nettes de frais par génération.",
+        "Réserver la cotisation professionnelle à des versements additionnels pour éviter de priver la répartition de 10 Md€ annuels au central."
+      ]
+    },
+    {
+      "id": "continuite-emploi-salaire",
+      "nom": "Continuité de revenu entre deux emplois et progression salariale",
+      "axe_strategique": "Garantir un revenu de reconversion et modifier le coût des promotions et des ruptures répétées",
+      "vision_directrice": "Donner au salarié les moyens de quitter un emploi sans perspective et de préparer une qualification reconnue. La collectivité garantit une partie du revenu pendant la transition. Les employeurs qui multiplient les ruptures supportent une contribution accrue et les secteurs qui perdent des allègements financent une partie de la progression salariale près du SMIC.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Révision des allègements et contribution mutualisée",
+          "description": "Conserver l’allègement au SMIC, ralentir sa dégressivité juste au-dessus, restaurer des cotisations plus haut et ramener progressivement le coefficient à zéro à trois SMIC. Lever 0,5 point sur la paie privée retenue et publier le coût d’une hausse de 100 € par tranche.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Bonus-malus et emplois mutualisés",
+          "description": "Moduler les cotisations sur trois années de ruptures imputables suivies de réinscription. Comparer les employeurs par taille et secteur, prévoir une franchise et un recours. Autoriser les groupements à mutualiser des CDI avec un minimum contractuel de jours payés.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Garantie mensuelle de transition",
+          "description": "Ouvrir après rupture ou admission en reconversion jusqu’à cinq mois de garantie sur douze. Sur le salaire net moyen des douze mois antérieurs, viser 80 % avec plancher de 1 100 € et plafond de 1 800 € en euros 2026, dans la limite du salaire de référence. France Travail verse la différence positive après déduction des montants imputables effectivement payés pour le mois.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Formation continue et suivi des parcours",
+          "description": "Acheter des places correspondant aux besoins locaux, payer les formations vérifiées et équiper les services publics pour suivre jours payés et rémunérations à six, douze et vingt-quatre mois. Ajuster l’évaluation au profil initial des bénéficiaires.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Reconnaissance des parcours frontaliers",
+          "description": "Convenir avec les administrations voisines des justificatifs de périodes d’emploi et de reconnaissance des certifications. Limiter les échanges aux données nécessaires au suivi des réembauches.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Danemark",
+          "politique": "Accompagnement intensif des jeunes demandeurs d’emploi engagé en 2009–2010.",
+          "resultat_observe": "Sur 150 semaines, les jeunes sans qualification exposés ont travaillé environ trois semaines de moins que le groupe témoin. L’évaluation ne détecte aucun gain d’emploi chez les diplômés. Les obligations supplémentaires peuvent absorber du temps de recherche sans résoudre le déficit de qualification.",
+          "condition_transposition_france": "Adapter les entretiens aux obstacles individuels et aux débouchés du bassin. Évaluer les heures de conseil disponibles et les jours rémunérés retrouvés avant de généraliser les obligations.",
+          "source": "J-PAL, Can Active Labor Market Policies Combat Youth Unemployment in Denmark?, expérimentation de 2009–2010",
+          "url": "https://www.povertyactionlab.org/evaluation/can-active-labor-market-policies-combat-youth-unemployment-denmark"
+        },
+        {
+          "pays": "Espagne",
+          "politique": "Restriction du recours aux contrats temporaires et développement du contrat permanent intermittent à partir de 2021.",
+          "resultat_observe": "La part des contrats permanents dans l’emploi salarié passe d’environ 74 % fin 2021 à 84 % début 2024. Les intermittents représentent environ 40 % de la progression dans le premier bilan. Les périodes sans salaire peuvent persister et la reprise économique complique l’attribution des effets.",
+          "condition_transposition_france": "Garantir des jours payés dans les groupements, mesurer les délais de rappel et suivre le revenu annuel et les réinscriptions au chômage après chaque rupture.",
+          "source": "OCDE, Perspectives de l’emploi, 2026, chapitre sur les réformes du marché du travail",
+          "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/component-10.html"
+        },
+        {
+          "pays": "Autriche",
+          "politique": "Prolongation de neuf semaines des droits potentiels à l’assurance chômage à certains seuils d’âge.",
+          "resultat_observe": "La recherche se prolonge modérément et le salaire de réembauche augmente d’environ 0,5 % pour les populations proches des seuils étudiés. Le délai avant la reprise pèse sur le revenu cumulé.",
+          "condition_transposition_france": "Comparer les revenus cumulés sur deux ans selon le salaire antérieur, les ressources du ménage et l’offre locale d’emploi. Tester séparément l’effet de la formation et celui du complément de revenu.",
+          "source": "Nekoei et Weber, American Economic Review, 2017",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20150528"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants potentiels parmi les salariés alternant contrats courts et chômage, les personnes en reconversion et les entreprises qui stabilisent leurs équipes.",
+        "Perdants parmi les employeurs à ruptures répétées, les secteurs perdant des allègements et les cotisants qui financent déjà des emplois stables.",
+        "Risque de sélection à l’embauche au détriment des candidats exposés au chômage et de déplacement des contrats courts vers la sous-traitance.",
+        "Les membres des groupements portent le coût des périodes sans mission, estimé au central à 25 000 salariés × 20 jours × 150 €, soit 0,075 Md€ privés par an."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 3.1,
+        "depenses_central": 6.2,
+        "depenses_max": 9.3,
+        "recettes_min": -0.6,
+        "recettes_central": 2.8,
+        "recettes_max": 5.1,
+        "solde_net_central": -3.4,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Fonctionnement de 800 000 places × 3 500 € et 8 000 postes × 50 000 €, soit 3,20 Md€. Investissement de 200 lots × 1 M€. Transferts de 800 000 personnes × 5 mois × 700 €, soit 2,80 Md€. Recettes nettes de 2 % × 250 Md€ − 2 % × 300 Md€ + 0,4 % × 125 Md€ − 0,4 % × 125 Md€ + 0,5 % × 760 Md€. Les scénarios associent 9,30 de dépenses à −0,60 de recettes et 3,10 à 5,10, soit des soldes de −9,90 à +2,00. Besoin central cumulé de 10,30 Md€ sur 2027–2032. Les intermissions privées restent hors solde."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Une qualification mieux adaptée peut relever la productivité à moyen terme. Les périodes de formation réduisent temporairement la disponibilité et les débouchés locaux conditionnent le gain."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Le coût des promotions baisse près du minimum et peut augmenter plus haut dans la grille. La répercussion sur les prix dépend des secteurs et des marges."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Une reconversion réussie peut accroître les jours payés à deux ans. Une recherche prolongée et la sélection des candidats peuvent réduire l’emploi de certains publics."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "Les métiers préparés, les trajets vers les centres de formation et la localisation des emplois retrouvés déterminent l’évolution des émissions."
+        },
+        "inegalites": {
+          "tendance": "negatif",
+          "explication": "La garantie de revenu et l’accès à une qualification peuvent réduire les pertes subies après rupture si les travailleurs les plus exposés accèdent effectivement aux formations."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "legislatif",
+        "blocages_identifies": [
+          "Articuler la loi et la convention d’assurance chômage pour modifier le périmètre et les bornes du bonus-malus. Justifier les comparaisons entre employeurs et organiser le recours. Unédic, 2026. https://www.unedic.org/actualites/bonus-malus-assurance-chomage-ce-qui-change-au-1er-mars-2026",
+          "Préciser la responsabilité des membres pour le paiement des salaires entre missions. Code du travail, article L1253-8, version 2026. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024422227/2026-10-16",
+          "Définir la finalité et la base légale des rapprochements de revenus, limiter les données et garantir une intervention humaine effective lors des recours contre les décisions automatisées. RGPD, 2016, articles 5, 6 et 22. https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3"
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Simuler le nouveau barème sur les paies individuelles et consolider les écarts de cotisations avec le bonus-malus de référence.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Assurer la capacité de formation continue et identifier les places supplémentaires après prise en compte de l’apprentissage.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Rapprocher les revenus effectivement versés par personne et par mois avec journal des corrections et accès au recours humain.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Coordonner les achats régionaux, les financements déjà engagés et les disponibilités de conseil dans chaque bassin.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "La reconnaissance des qualifications et la baisse du coût de certaines promotions peuvent faciliter les reconversions industrielles locales."
+        },
+        {
+          "theme_affecte": "07-education-recherche",
+          "nature": "tension",
+          "description": "La commande de 800 000 places supplémentaires au central peut concurrencer l’apprentissage pour les formateurs et les équipements disponibles."
+        },
+        {
+          "theme_affecte": "18-europe-politique-etrangere",
+          "nature": "tension",
+          "description": "Les réembauches frontalières nécessitent des justificatifs communs et une coordination des périodes déjà indemnisées."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "Le bonus-malus rapporte zéro en net dans le scénario central. Une baisse de 20 % du rendement des cotisations restaurées porte le déficit annuel à 4,40 Md€ après contribution mutualisée.",
+        "Rapprocher les montants réellement servis chaque mois et les factures de formation déjà financées. Prévoir une avance en cas de paiement tardif, une régularisation notifiée et une contestation accessible.",
+        "Avec 8 000 postes pour 800 000 admissions, chaque poste couvrirait 100 entrées annuelles si tous assuraient le conseil. Mesurer les heures disponibles après instruction, contrôle et recours.",
+        "Suivre à six, douze et vingt-quatre mois les jours rémunérés, le revenu cumulé et les réinscriptions, y compris chez les candidats écartés et les salariés des sous-traitants."
       ]
     }
   ]

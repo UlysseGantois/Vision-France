@@ -1,527 +1,435 @@
-# 14-numerique-ia — Audit contradictoire des quatre variantes
+## Résumé structuré (handoff)
 
-**Note 04 — 21 décembre 2026 — Horizon de décision 2027–2032**
+- **`objections_bloquantes`**
+  - **A** — Une préférence nationale explicite dans les marchés publics serait juridiquement fragile. Les capacités de production et de secours ne sont pas dimensionnées sur des charges identifiées. Les 0,400 Md€ de participations centrales restent à qualifier au regard du SEC 2010.
+  - **B** — Le crédit remboursable sélectif exige un régime d’aide juridiquement applicable en 2032. Le règlement général de minimis actuellement vérifié expire fin 2030, sous réserve de sa période transitoire. Le nombre de projets finançables dépasse potentiellement les capacités des centres.
+  - **C** — Les 0,156 Md€ de recettes historiques restent sans assiette documentée dans les notes disponibles. La garantie d’aboutissement exige des pouvoirs de correction chez chaque organisme payeur et une capacité d’accueil adaptée aux dossiers complexes.
+  - **D** — La France ne peut exercer unilatéralement les pouvoirs de surveillance systémique réservés à la Commission européenne. L’assiette publicitaire nette de 6 Md€ reste hypothétique. Une obligation générale de retrait des contenus contestés exposerait la réforme à la censure constitutionnelle.
+- **`risques_chiffrage`**
+  - A — Réservations électriques, renouvellements, licences, double exploitation, péréquation, rendement du capital public et demande industrielle indépendante. Besoin central direct de trésorerie pouvant atteindre 1,560 Md€/an avant intérêts.
+  - B — Projets déjà décidés, cumul d’aides, coûts d’intégration supérieurs au plafond, avance de trésorerie des PME et formation insuffisante. Aucun dividende fiscal automatique de l’IA.
+  - C — Stock de bénéficiaires supplémentaires, rappels, accueil permanent et réexamens. Préserver 0,336 Md€ de dépenses, 0,156 Md€ de recettes et −0,180 Md€ de solde historique. Tester −0,336 Md€ sans recette.
+  - D — Déduplication des recettes publicitaires, répercussion sur les annonceurs, contentieux et recrutement. Solde central sans contribution nouvelle de −0,085 Md€/an.
+- **`angles_morts_intersectoriels`**
+  - `01-energie-climat`, `02-industrie-souverainete`, `03-defense-armee`, `07-education-recherche` — Raccordements concurrents, composants, capital tardif, ingénieurs et calcul scientifique.
+  - `06-travail-retraites`, `08-sante-autonomie`, `09-justice-prisons`, `10-securite-maintien-ordre`, `11-drogues-addictions` — Intensification du travail, continuité clinique, recours, surveillance et exposition des mineurs.
+  - `12-fiscalite-finances-publiques`, `15-culture-tourisme-amenagement`, `16-institutions-decentralisation`, `17-immigration-integration`, `18-europe-politique-etrangere` — Fiscalité cumulative, pluralisme, financement local, démarches sensibles et compétences européennes.
+  - Les identifiants 04, 05 et 13 restent à rapprocher de `taxonomy.json` avant consolidation. Les pièces accessibles ne permettent pas de certifier leurs libellés complets.
 
-> **Avis général — Révision substantielle nécessaire avant rédaction définitive.** Les quatre philosophies sont suffisamment distinctes pour être conservées. Les additions de la note 03 sont exactes, mais trois assiettes fiscales restent insuffisamment établies, dont une manifestement incompatible avec les données fiscales disponibles. Les quatre trajectoires d’investissement confondent potentiellement constitution du parc et renouvellement annuel. La variante B présente en outre une fragilité européenne après 2030. Les garanties juridiques de C et le véhicule institutionnel de D doivent être précisés avant toute généralisation.
->
-> **Périmètre de vérification.** Audit des notes 01, 02 et 03 et de la charte reproduites dans la mission, complété par des vérifications documentaires ciblées. La lecture directe du dépôt, notamment de `themes/taxonomy.json`, a été bloquée par l’environnement. Les identifiants intersectoriels sont donc exclusivement ceux déjà présents dans les documents transmis. Les publications dont le contenu n’a pu être confirmé sont signalées en fin de note.
->
-> **Convention.** Tous les chiffrages prospectifs sont des `[Estimation ordre de grandeur]`, en Md€ constants 2026 par an, sauf mention explicite de cumul ou d’unité différente. Les données fiscales historiques restent exprimées dans les euros courants de leur exercice. Leur conversion en euros 2026 et leur projection jusqu’en 2032 nécessitent un scénario macroéconomique commun.
+# Audit contradictoire — 14-numerique-ia
 
----
+*Phase −1 · Horizon 2027–2037 · Vérifications arrêtées au 24 décembre 2026*
 
-## 1. Verdict comparatif
+## 1. Verdict sur le recadrage
 
-| Variante | Solidité de la logique économique | Défaut principal | Coût net central initial | Coût net central du scénario de rechange en 2032 | Avis |
-|---|---|---|---:|---:|---|
-| A — Calcul stratégique public | Forte pour la continuité critique, incertaine pour l’offre commerciale | Dimensionnement matériel absent et rendement fiscal insuffisamment démontré | 0,580 | 0,478 | Recentrer sur les charges critiques et les capacités contractuellement disponibles |
-| B — Diffusion de l’IA par les métiers | Plausible pour les coûts fixes organisationnels | Sélection fiscale défavorable aux entreprises fragiles, aides d’État et effets d’aubaine | 0,380 | 0,307 | Remplacer le double guichet par une aide unique expérimentale |
-| C — État acheteur de services accessibles | Forte si la simplification précède l’informatisation | Rendement d’IR sous-estimé, protection procédurale incomplète | 0,270 | 0,180 | Conserver le principe, recalibrer l’impôt et garantir un dépôt de substitution |
-| D — Régies territoriales de continuité | Forte pour les petites organisations exposées aux coûts fixes | Forme institutionnelle indéterminée, renouvellement surdimensionné et fiscalité peu productive | 0,525 | 0,315 | Organiser une coopération publique volontaire avec financement budgétaire |
+La refonte rétablit quatre choix politiques substantiels. A engage la collectivité dans la production de technologies européennes. B accepte davantage de dépendances extérieures pour diffuser les gains dans les entreprises et les partager avec les salariés. C fait de l’administration la garante de l’accès effectif aux droits. D organise la contestation du pouvoir des intermédiaires numériques.
 
-Les scénarios de rechange modifient certaines caractéristiques de la politique initiale. En particulier, A renonce à inscrire des recettes commerciales et fiscales incertaines, B remplace la réduction d’impôt, C réduit le taux additionnel proposé et D abandonne la majoration de CFE. Ils constituent des alternatives auditables, sans prétendre reproduire exactement les capacités de la note 03.
+La disparition de `continuite-numerique-territoriale` comme variante autonome est justifiée. Ses mécanismes de secours, de mutualisation et de péréquation doivent rester identifiables dans A. Leur coût demeure pertinent pour toute combinaison ultérieure avec C.
 
-**Point décisif pour la consolidation macroéconomique.** Les quatre variantes sont exclusives. La réduction des déficits annoncés dans certains scénarios de rechange ne constitue aucune économie acquise sur les budgets existants. Elle résulte principalement d’un redimensionnement des investissements supplémentaires envisagés.
+La principale faiblesse des variantes v1 tient au décalage entre la précision apparente des budgets et la connaissance des capacités réelles de production, de recrutement et de contrôle. Les multiplications sont généralement exactes. Plusieurs volumes ont toutefois été choisis avant d’avoir établi le besoin, le prix ou la population éligible.
 
----
+**Limite documentaire.** L’audit s’appuie sur la charte et les trois notes intégralement communiquées. La politique de la session a bloqué la lecture locale de `taxonomy.json` et des pièces budgétaires historiques. Les quatre références financières sont maintenues dans le registre ci-dessous. Trois centraux historiques ne peuvent être authentifiés. Les simulations v1 restent distinctes de ces références.
 
-## 2. Contrôles transversaux préalables
+### 1.1. Les quatre questions que le diagnostic doit poser d’emblée
 
-### 2.1. Les assiettes observées imposent de reprendre les trois contributions nouvelles
-
-Les dernières publications fiscales permettent de dépasser les hypothèses entièrement conventionnelles de la note 03.
-
-| Indicateur vérifié | Observation historique | Conséquence pour l’audit |
-|---|---:|---|
-| IS brut établi au titre de 2025 | 70,5 Md€ | Point de départ pour A, avant crédits et franchise |
-| Recettes nettes d’IS encaissées en 2025 | 62 Md€ | Référence de trésorerie et de rendement agrégé, distincte de l’impôt liquidé par groupe |
-| IR net établi sur les revenus 2025 | 92,6 Md€ | Assiette agrégée de contrôle pour C |
-| Foyers déclarants en 2025 | 42,1 millions | Permet de reconstituer approximativement les effectifs par décile |
-| IR net moyen du dernier dixième de RFR par part | 16 146 € | Invalide le rendement maximal proposé pour C si la définition fiscale retenue est celle de la DGFiP |
-| Produit de CFE en 2025 | 8,381 Md€ | Encadre le maximum mécanique de la contribution D avant franchise |
-
-Sources primaires : [DGFiP, bénéfices des entreprises 2025, septembre 2026](https://www.impots.gouv.fr/dgfip-statistiques-limpot-sur-le-benefice-2025-des-entreprises-une-progression-de-4-malgre-de), [DGFiP, recettes fiscales 2025, mars 2026](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num43_03/dgfip_stat43_budget_2025.pdf#page=2), [DGFiP, impôt sur les revenus 2025, novembre 2026, tableaux 2 et 4](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf#page=6), [Direction du budget, fiscalité directe locale 2025, publication 2026, p. 18](https://www.budget.gouv.fr/documentation/file-download/33508#page=18).
-
-Une surtaxe à taux et franchise identiques conserve la même assiette lorsque le nombre de centres financés change. La note 03 fait varier simultanément la taille des programmes et le nombre de contribuables, sans mécanisme économique liant les deux. Cette corrélation artificielle atténue le risque budgétaire.
-
-La rédaction définitive doit distinguer trois dimensions indépendantes :
-
-- le périmètre de la politique publique retenue ;
-- la distribution effective des cotisations fiscales avant réforme ;
-- les réactions comportementales et la conjoncture.
-
-Aucune variante ne modifie directement une cotisation sociale. Les variations futures de masse salariale, de bénéfices, de TVA ou de cotisations liées à l’IA restent hors scénario central. Leur intégration supposerait une identification causale et une consolidation avec `06-travail-retraites` et `12-fiscalite-finances-publiques`.
-
-### 2.2. Constitution et égalité devant les charges publiques
-
-Les trois contributions additionnelles relèvent du domaine de la loi. Le législateur doit déterminer les redevables, l’assiette, le taux, les modalités de liquidation et de recouvrement, ainsi que l’articulation avec les réductions et contributions existantes.
-
-L’article 13 de la Déclaration de 1789 et l’article 34 de la Constitution imposent notamment des différences de traitement fondées sur des critères objectifs et rationnels au regard de l’objectif poursuivi. Le contrôle porte également sur les facultés contributives et le risque de rupture caractérisée d’égalité. [Conseil constitutionnel, commentaire de la décision 2017-679 QPC](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2017-679-qpc).
-
-Les franchises proposées limitent les discontinuités de prélèvement. Elles ne suffisent cependant pas à démontrer leur constitutionnalité. Il faut justifier séparément le traitement des groupes intégrés et non intégrés, des entreprises multiétablissements, des foyers bénéficiant de crédits d’impôt et des contribuables soumis à d’autres contributions exceptionnelles.
-
-**Recommandation commune.** Présenter les contributions comme des choix généraux de répartition de la charge fiscale. Une justification par le bénéfice individuel tiré du programme numérique serait fragile, particulièrement pour les entreprises industrielles assujetties à la CFE qui n’utiliseraient aucune infrastructure mutualisée.
-
-### 2.3. Aides d’État et commande publique
-
-Trois mécanismes peuvent procurer un avantage économique sélectif au sens de l’article 107, paragraphe 1, TFUE :
-
-- les créneaux de calcul public fournis à des entreprises à des conditions privilégiées ;
-- les aides fiscales, bons et prestations subventionnées de B ;
-- les remises à niveau financées pour des associations exerçant une activité économique dans D.
-
-Une absence de versement monétaire ne neutralise pas nécessairement l’avantage. Il faut identifier le bénéficiaire économique final, y compris les exploitants d’infrastructures et les prestataires indirectement favorisés.
-
-Le règlement général de minimis autorise, sous conditions, jusqu’à **300 000 € par entreprise unique sur trois ans**, avec enregistrement central obligatoire à compter du 1er janvier 2026. Sa période actuelle d’application s’achève le 31 décembre 2030. Des règles spécifiques concernent notamment la production agricole primaire et certains secteurs de la pêche. [Commission européenne, règlement 2023/2831, articles 1 à 7](https://eur-lex.europa.eu/eli/reg/2023/2831/oj?locale=fr).
-
-**Conséquence bloquante.** Un régime reposant exclusivement sur ce règlement ne dispose pas aujourd’hui d’un fondement permanent acquis pour 2032. Prévoir une clause d’extinction, un contrôle des textes successeurs et, si nécessaire, une notification préalable conformément à l’article 108, paragraphe 3, TFUE.
-
-Les achats doivent rester ouverts à des garanties techniques équivalentes. Les spécifications portant sur la juridiction, la sécurité, l’interopérabilité ou la continuité doivent être reliées aux risques de la prestation et proportionnées. Une préférence générale pour la nationalité française du fournisseur exposerait le dispositif au droit du marché intérieur. [Union européenne, directive 2014/24/UE, notamment articles 12, 18 et 42](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02014L0024-20240101), [EUR-Lex, libre prestation des services, article 56 TFUE](https://eur-lex.europa.eu/FR/legal-content/glossary/free-movement-of-services.html).
-
-### 2.4. SEC 2010, financement et investissements
-
-La convention de solde de la note 03 est globalement correcte. Son application exige quatre corrections.
-
-1. **Le besoin de financement des administrations publiques au sens du SEC 2010 correspond au solde B.9 négatif.** Il faut distinguer ce concept du besoin de trésorerie, des émissions brutes de dette et du financement contractuel d’un opérateur public.
-2. **L’investissement est enregistré lors de l’acquisition économique ou de la production de l’actif.** Un coût annuel moyen de renouvellement sert à apprécier la soutenabilité industrielle. Il ne remplace pas le calendrier effectif des livraisons.
-3. **La réduction d’impôt non remboursable de B diminue les recettes fiscales.** Un bon payé à une entreprise constitue une dépense. Leur coexistence pour le même coût éligible doit être exclue.
-4. **La consolidation dépend du classement institutionnel.** Un opérateur contrôlé par l’État peut relever d’un secteur marchand extérieur aux administrations publiques. Il faut alors analyser les subventions, apports et achats publics selon leur nature économique.
-
-Référence : [Union européenne, règlement 549/2013 relatif au SEC 2010, notamment chapitres 3, 4 et 20](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32013R0549).
-
-Aucune des variantes ne démontre actuellement un multiplicateur budgétaire permettant de justifier un déficit autofinancé. Les bénéfices attendus peuvent légitimer une dépense publique, mais les moyens correspondants devront être arbitrés dans `12-fiscalite-finances-publiques`.
-
----
-
-## 3. Variante A — Calcul stratégique public
-
-### 3.1. Effets pervers et stratégie des acteurs
-
-Le défaut majeur est de réunir dans une infrastructure commune trois besoins économiques différents : continuité administrative, recherche scientifique et calcul commercial.
-
-Une administration critique réclame une disponibilité immédiate, y compris lors d’une crise touchant plusieurs clients. Un laboratoire recherche de longues périodes de calcul ininterrompu. Une entreprise acquitte un tarif commercial en échange d’un engagement de service. La rentabilité du troisième usage peut entrer directement en conflit avec le premier.
-
-Les bénéficiaires de créneaux gratuits peuvent réserver davantage de ressources que nécessaire. Les responsables politiques locaux peuvent défendre une extension pour préserver l’emploi, même lorsque la technologie installée devient obsolète. Un fournisseur peut accepter une première commande concurrentielle puis verrouiller les générations suivantes par son environnement logiciel.
-
-**Objection de principe.** Une capacité de secours destinée à interrompre une dépendance internationale peut elle-même dépendre des licences, composants, mises à jour et compétences du fournisseur dont elle doit permettre de se passer. La propriété du matériel ne répond que partiellement à cette objection.
-
-### 3.2. Audit du chiffrage et pivot de remplacement
-
-La note initiale prévoit six sites, six tranches annuelles de 150 M€ et 240 M€ de fonctionnement. Elle ne fournit ni quantité d’accélérateurs, ni génération matérielle, ni puissance disponible, ni durée de vie.
-
-À périmètre constant, six tranches annuelles pendant cinq ans représentent **4,5 Md€ d’acquisitions**, dont 1,2 Md€ de travaux et raccordements. Il faut expliquer pourquoi les six mêmes sites recevraient chaque année 40 M€ de nouveaux travaux.
-
-**Test énergétique.** `[Estimation ordre de grandeur]` Une enveloppe de 15 M€ par site, consacrée intégralement à l’électricité à 100 €/MWh, permettrait d’acheter 150 GWh, soit une puissance moyenne de 17,1 MW. Pour six sites, le plafond théorique atteint 0,9 TWh par an avant les autres coûts de refroidissement. À 150 €/MWh, il tombe à 0,6 TWh.
-
-Ce volume représente un ordre de grandeur significatif au regard des quelque 5 TWh attribués aux centres de données français dans la publication de [RTE, centres de données en France, 2026](https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france). Il faut publier la puissance informatique, la puissance totale appelée, les périodes d’effacement admissibles et les consommations d’eau mensuelles par site.
-
-**Recette d’IS.** La formule correcte est :
-
-`2 % × somme des max(IS net liquidé par groupe − 1 M€, 0)`.
-
-Un rendement de 0,500 Md€ requiert 25 Md€ de cotisations excédentaires. Le montant reste arithmétiquement envisageable au regard des 70,5 Md€ d’IS brut de 2025. Les comptes agrégés ne démontrent cependant ni les 1 250 groupes concernés, ni leur excédent moyen de 20 M€. En outre, l’intégration fiscale est facultative. Une franchise définie exclusivement par ce régime peut récompenser certaines restructurations.
-
-**Pivot recommandé.** Retenir initialement une mission publique de continuité sans recette commerciale garantie. Financer les acquisitions par crédits budgétaires, avec possibilité de diminuer le besoin net après constatation des ventes.
-
-| Budget A révisé en 2032 `[Estimation ordre de grandeur]` | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement, 4 / 6 / 8 sites × 43 M€, dont 3 M€ supplémentaires de qualification et d’exercices | 0,172 | 0,258 | 0,344 |
-| Investissement, remplacement des équipements de deux premiers sites × 110 M€ | 0,220 | 0,220 | 0,220 |
-| Transferts et recettes retenus | 0 | 0 | 0 |
-| **Solde SEC 2010** | **−0,392** | **−0,478** | **−0,564** |
-
-Hypothèse industrielle centrale de renouvellement en régime stabilisé : six sites × (110 M€ d’équipements tous les quatre ans + 40 M€ d’infrastructures tous les dix ans) = 0,189 Md€ annuels moyens. Avec 0,258 Md€ de fonctionnement, le coût structurel moyen atteint 0,447 Md€, distinct du décaissement effectif de 2032.
-
-La recette commerciale initiale de 0,060 Md€ suppose trois millions d’heures vendues à 20 €. À 10 € et 50 % du volume, elle tombe à 0,015 Md€. Seuls les contrats fermes exécutables malgré la priorité de secours doivent entrer dans les prévisions.
-
-### 3.3. Biais de transposition
-
-Entre 2015 et 2025, la part des centres de données dans l’électricité irlandaise mesurée est passée de 5 % à 23 %. Le volume de 2025 atteint 7,663 TWh. [Central Statistics Office Ireland, publication 2026](https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/).
-
-L’expérience irlandaise établit la vitesse possible de concentration de la demande électrique. Elle ne permet pas de déduire une limite nationale française. La géographie de la production, les interconnexions et la capacité des postes électriques modifient le coût marginal.
-
-L’ambition britannique de calcul public constitue quant à elle une programmation industrielle. Son rendement commercial observé à cinq ans reste indisponible. Importer ses objectifs de capacité sans inventaire des besoins français reviendrait à dimensionner l’offre à partir d’une ambition politique étrangère.
-
-### 3.4. Obstacles juridiques
-
-Le prix commercial publié ne garantit pas l’absence d’aide d’État. L’État doit documenter les références de marché, les conditions d’usage, les coûts imputés et les avantages accordés aux utilisateurs. Les activités économiques et non économiques de l’opérateur doivent disposer d’une comptabilité séparée.
-
-La qualification d’une prestation sensible doit être justifiée par sa criticité. Une obligation générale de localisation en France, y compris pour des activités ordinaires, serait particulièrement exposée au contrôle de proportionnalité.
-
-Enfin, un accord européen de secours doit régler les responsabilités contractuelles, les droits d’accès et le régime applicable aux données personnelles. Le partenariat institutionnel ne crée aucune dérogation générale au RGPD.
-
-### 3.5. Exécution et acceptabilité
-
-`[Estimation ordre de grandeur]` Une enveloppe de 10 M€ par site pour les équipes, à 120 000 € de coût employeur complet, finance environ 83 équivalents temps plein avant dépenses complémentaires. Six sites mobiliseraient environ 500 postes si toute cette enveloppe était salariale.
-
-Les compétences d’exploitation, de maintenance, de sécurité et de gestion scientifique ne sont pas interchangeables. La pénurie la plus dangereuse concerne les personnels capables d’assurer simultanément la disponibilité et la reprise autonome.
-
-Les oppositions les plus prévisibles viendront des industriels concurrents pour le raccordement électrique, des collectivités touchées par les conflits d’usage de l’eau et des administrations contraintes de réécrire leurs applications.
-
-### 3.6. Angles morts intersectoriels
-
-**Dépendances entrantes** — `01-energie-climat`, `02-industrie-souverainete`, `07-education-recherche`, `18-europe-politique-etrangere`.
-
-**Effets sortants** — `03-defense-armee` pour la concurrence sur les compétences duales, `12-fiscalite-finances-publiques` pour les engagements pluriannuels, `13-agriculture-alimentation` pour les arbitrages hydriques locaux.
-
-Les gagnants sont les services critiques, la recherche et les utilisateurs effectivement sélectionnés. Les perdants potentiels sont les secteurs évincés du réseau, les administrations devant abandonner certaines fonctions propriétaires et les contribuables supportant l’obsolescence.
-
----
-
-## 4. Variante B — Diffusion de l’IA par les métiers
-
-### 4.1. Effets pervers et comportements stratégiques
-
-La réduction d’impôt finance prioritairement les entreprises bénéficiaires capables d’avancer les dépenses. Le bon destiné aux entreprises sans impôt imputable corrige partiellement ce biais, mais ouvre une nouvelle frontière administrative.
-
-Une PME avec un faible impôt positif pourrait obtenir une réduction très inférieure au bon accessible à une entreprise déficitaire. Le résultat dépendrait alors de la situation fiscale annuelle davantage que de l’additionnalité du projet.
-
-Les intégrateurs disposent de plusieurs moyens de capter la subvention : rebaptiser une migration informatique ordinaire, inclure des licences dans une prestation de conseil, gonfler les factures jusqu’au plafond ou fractionner les projets entre filiales. Les collèges sectoriels peuvent également favoriser les fournisseurs installés.
-
-La rémunération au maintien en production crée une autre distorsion. Une entreprise peut conserver un usage médiocre pendant douze mois pour satisfaire l’indicateur, alors qu’un abandon précoce aurait limité les pertes.
-
-### 4.2. Audit du chiffrage et pivot de remplacement
-
-L’Insee confirme en 2025 les taux de 15 %, 31 % et 58 % selon les trois classes de taille. Le champ statistique ne couvre pas l’ensemble des microentreprises. Il renseigne l’utilisation d’au moins une technologie d’IA, sans isoler les projets supplémentaires susceptibles de devenir rentables grâce à l’aide. [Insee Première n° 2120, juillet 2026](https://www.insee.fr/fr/statistiques/9025878).
-
-Le scénario initial central suppose 50 000 réductions de 3 000 € intégralement imputables et 20 000 bons de 2 500 €. La réduction réalisée doit être calculée individuellement :
-
-`min(20 % × dépense éligible plafonnée à 20 000 €, impôt disponible après imputation prioritaire)`.
-
-À 70 % d’imputation effective, la moindre recette tomberait de 0,150 à 0,105 Md€. Cette différence réduit le soutien aux entreprises, elle ne constitue pas un gain d’efficacité.
-
-Autre difficulté, 60 centres accompagnant 70 000 projets annuels doivent traiter chacun environ 1 167 dossiers. Avec vingt heures d’accompagnement par dossier et 1 400 heures productives par conseiller, il faudrait environ 1 000 conseillers, avant gestion, animation sectorielle et contrôle.
-
-**Pivot recommandé.** Un bon unique plafonné à 2 500 €, couvrant 50 % des premières dépenses éligibles jusqu’à 5 000 €, accessible indépendamment du bénéfice fiscal. Versement sur justification d’un essai métier, y compris lorsqu’il conduit à un abandon documenté.
-
-| Budget B révisé en 2032 `[Estimation ordre de grandeur]` | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement, 40 / 60 / 80 centres × 2 M€ | 0,080 | 0,120 | 0,160 |
-| Investissement, 8 / 12 / 16 centres équipés annuellement × 1 M€ | 0,008 | 0,012 | 0,016 |
-| Transferts, 40 000 / 70 000 / 100 000 projets × 2 500 € | 0,100 | 0,175 | 0,250 |
-| Moindres recettes fiscales | 0 | 0 | 0 |
-| **Solde SEC 2010** | **−0,188** | **−0,307** | **−0,426** |
-
-Le maintien de 2 M€ de fonctionnement par centre nécessite un contrôle du coût complet. Un dépassement de 500 000 € par centre ajoute 0,030 Md€ au scénario central.
-
-Si 60 % des 70 000 projets auraient eu lieu spontanément, seuls 28 000 projets seraient additionnels. Le coût public complet atteindrait approximativement 10 960 € par projet supplémentaire, avant mesure de son rendement. Ce test doit figurer dans l’évaluation.
-
-### 4.3. Biais de transposition
-
-Le rapport KfW publié en 2025 établit que 35 % des PME allemandes ont achevé un projet numérique sur 2021–2023. Les entreprises d’au moins 50 salariés ont capté 41 % des dépenses de numérisation en 2023. [KfW Research, SME Digitalisation Report 2024](https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Digitalisierungsbericht-Mittelstand/KfW-Digitalisierungsbericht-EN/KfW-SME-Digitalisation-Report-2024.pdf).
-
-Cette concentration peut refléter la taille des projets et la structure industrielle allemande. Elle ne mesure pas l’effet propre des centres d’accompagnement. En France, les services, le commerce, les métiers artisanaux et les petites entreprises agricoles nécessitent des démonstrateurs différents.
-
-La productivité observée sur une tâche ne se transpose pas directement au résultat d’exploitation. Les gains peuvent être absorbés par la vérification, la formation, les reprises d’erreurs ou les nouvelles obligations de documentation.
-
-### 4.4. Obstacles juridiques et européens
-
-Le bon unique reste une aide économique. Il doit être imputé au niveau de l’entreprise unique, avec contrôle du cumul des soutiens, y compris des prestations gratuites valorisables. Pour la production agricole primaire, prévoir une instruction spécifique avant ouverture.
-
-Le Data Act interdit à compter du **12 janvier 2027** les frais de changement de fournisseur relevant de son dispositif. Le programme ne doit donc pas subventionner la suppression de frais déjà interdits. Les dépenses supplémentaires peuvent concerner la réécriture applicative, la validation de la migration, la qualité des données et la formation. [Union européenne, règlement 2023/2854, article 29](https://eur-lex.europa.eu/eli/reg/2023/2854/oj?locale=fr).
-
-Le calendrier de l’AI Act a évolué. La Commission indique que l’AI Omnibus est entré en vigueur le 27 juillet 2026. Les obligations relatives à certains systèmes à haut risque de l’annexe III s’appliquent à compter du 2 décembre 2027, celles des systèmes intégrés aux produits concernés à compter du 2 août 2028. [Commission européenne, AI Omnibus, 2026](https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force).
-
-Des applications touchant au recrutement ou à la gestion des travailleurs nécessitent donc un examen distinct. Le financement d’un essai ne dispense ni le fournisseur ni l’entreprise utilisatrice des obligations applicables.
-
-### 4.5. Exécution et acceptabilité
-
-La résistance sociale apparaîtra lorsque les gains de temps se traduiront par une augmentation des cadences, une réduction des recrutements juniors ou une surveillance individualisée. Les salariés ont intérêt à signaler les erreurs uniquement si cette remontée ne menace pas leur évaluation professionnelle.
-
-Les conseillers doivent disposer d’une indépendance commerciale vérifiable. Les centres financés par les mêmes intégrateurs qu’ils évaluent présentent un conflit d’intérêts structurel.
-
-### 4.6. Angles morts intersectoriels
-
-**Dépendances entrantes** — `02-industrie-souverainete`, `07-education-recherche`, `12-fiscalite-finances-publiques`, `18-europe-politique-etrangere`.
-
-**Effets sortants** — `06-travail-retraites` pour les parcours juniors et le partage des gains, `13-agriculture-alimentation` pour les régimes d’aide sectoriels, `01-energie-climat` pour le rebond de consommation informatique.
-
-Les principaux gagnants restent les PME capables d’intégrer les outils. Les entreprises dépourvues de personnel disponible, les salariés dont les tâches disparaissent et les petits prestataires confrontés à des exigences disproportionnées risquent de supporter l’essentiel du coût de transition.
-
----
-
-## 5. Variante C — État acheteur de services accessibles
-
-### 5.1. Effets pervers et comportements stratégiques
-
-Le paiement en fonction des résultats incite les prestataires à maîtriser le dénominateur des indicateurs. Ils peuvent détourner les dossiers difficiles avant enregistrement, multiplier les demandes de pièces, transférer les cas complexes vers un autre service ou clôturer prématurément une démarche.
-
-Une diminution du délai moyen peut ainsi coexister avec une dégradation pour les personnes handicapées, étrangères, âgées ou confrontées à une situation familiale atypique.
-
-La centralisation des composants d’identité et de mandat crée également une dépendance commune. Une erreur de rattachement ou une indisponibilité peut toucher simultanément plusieurs administrations. Le danger est particulièrement élevé lorsque l’usager dépend de la même identité numérique pour contester le dysfonctionnement.
-
-### 5.2. Audit fiscal — Le rendement initial est incompatible avec les données disponibles
-
-La note 03 retient trois millions de foyers possédant en moyenne 5 000 € d’IR au-dessus de la franchise, soit 0,150 Md€ de recette à 1 %.
-
-La DGFiP dénombre 42,1 millions de foyers déclarants. Le dernier dixième selon le revenu fiscal de référence par part acquitte en moyenne 16 146 € d’IR net. La publication inclut l’impôt au barème, hors barème et les contributions sur les hauts revenus, après réductions et crédits. [DGFiP, novembre 2026, tableau 4](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf#page=6).
-
-Pour chaque foyer, `max(IR − 5 000, 0) ≥ IR − 5 000`.
-
-Ainsi, sur le seul dernier dixième :
-
-`4,21 millions × (16 146 € − 5 000 €) × 1 % ≈ 0,469 Md€`.
-
-Cette borne inférieure statique dépasse plus de deux fois le maximum initial de 0,200 Md€. Elle reste valable même si certains foyers de ce décile acquittent moins de 5 000 €, à périmètre fiscal identique et sous réserve des arrondis.
-
-**Correction impérative.** Soit le programme assume un rendement sensiblement supérieur à celui annoncé, soit il réduit le taux. Pour conserver un produit voisin de 0,150 Md€, un taux de **0,30 %** sur la fraction excédentaire constitue un pivot défendable, sous réserve de microsimulation.
-
-`[Estimation ordre de grandeur]` Assiette excédentaire de 47 / 52 / 60 Md€ × 0,30 % = 0,141 / 0,156 / 0,180 Md€. La borne basse reflète approximativement le contrôle précédent. Les autres hypothèses intègrent des foyers imposés au-delà de la franchise dans les autres déciles. Elles restent à vérifier.
-
-### 5.3. Audit des dépenses et comparaison étrangère
-
-Le coût de 30 € par dossier assisté paraît particulièrement sensible à la complexité. Un entretien de 45 minutes à 45 € de coût horaire complet représente déjà 33,75 €, avant locaux, interprétariat et opérations ultérieures.
-
-`[Estimation ordre de grandeur]` Retenir 40 € par dossier comme hypothèse centrale de remplacement, avec test de sensibilité à 60 €. Cinq millions de dossiers à 45 minutes représentent 3,75 millions d’heures, soit environ 2 680 ETP à 1 400 heures productives.
-
-Le Danemark conserve 225 120 personnes exemptées de Digital Post au second semestre 2026, soit 4,4 % de la population concernée. [Digitaliseringsstyrelsen, statistiques Digital Post, 2026](https://digst.dk/it-loesninger/digital-post/om-loesningen/tal-og-statistik/).
-
-La France compte 15,7 % de personnes de quinze ans ou plus en situation d’illectronisme en 2023, dans le champ statistique de l’Insee. Ces deux indicateurs ne sont pas comparables directement. [Insee, compétences numériques, 2025](https://www.insee.fr/fr/statistiques/8616801).
-
-L’échec allemand constitue un avertissement plus directement exploitable. Fin 2022, seulement 4 % des prestations numérisables respectaient les exigences de l’OZG, tandis que 15 % supplémentaires disposaient d’une disponibilité en ligne moins complète. [Bundesrechnungshof, audit de 2023](https://bundesrechnungshof.de/berichte/umsetzung-des-onlinezugangsgesetzes-steuerung-und-koordinierung).
-
-### 5.4. Budget de remplacement
-
-| Budget C révisé en 2032 `[Estimation ordre de grandeur]` | Min | Central | Max |
-|---|---:|---:|---:|
-| Accueil, 3 / 5 / 7 millions de dossiers × 40 € | 0,120 | 0,200 | 0,280 |
-| Exploitation et recours, 20 / 30 / 40 chaînes × 3 M€ | 0,060 | 0,090 | 0,120 |
-| Évaluation indépendante et contrôle transversal, enveloppe dédiée | 0,010 | 0,010 | 0,010 |
-| Investissement, 4 / 6 / 8 chaînes nouvelles × 6 M€ | 0,024 | 0,036 | 0,048 |
-| **Dépenses** | **0,214** | **0,336** | **0,458** |
-| Recette additionnelle à 0,30 %, assiette centrale constante de 52 Md€ | 0,156 | 0,156 | 0,156 |
-| **Solde SEC 2010** | **−0,058** | **−0,180** | **−0,302** |
-
-Le rendement fiscal est ici maintenu constant pour isoler l’effet du périmètre administratif. En croisant les hypothèses extrêmes de dépenses et de recettes, le coût net varie de 0,034 à 0,317 Md€.
-
-La programmation initiale de trente lots annuels à 6 M€ aurait produit 150 lots en cinq ans si elle avait été immédiatement appliquée à plein régime. La correction suppose trente chaînes modernisées en cinq cohortes. Si chaque chaîne nécessite effectivement un nouveau lot annuel, le coût initial doit être rétabli et justifié par un inventaire de livrables distincts.
-
-### 5.5. Obstacles juridiques et libertés publiques
-
-Le Conseil d’État a jugé, concernant certaines demandes de titres de séjour, que l’obligation de recourir à un téléservice devait s’accompagner d’un accompagnement et d’une solution de substitution lorsque celui-ci ne permet pas d’effectuer la démarche. [Conseil d’État, 3 juin 2022, décision 452798](https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2022-06-03/452798).
-
-Un agent aidant l’usager devant le même formulaire bloqué ne suffit donc pas dans ce cas. Le programme doit prévoir un dépôt alternatif juridiquement opposable, une preuve de date et une instruction capable de progresser indépendamment du système défaillant.
-
-L’article 22 du RGPD encadre les décisions exclusivement automatisées produisant des effets juridiques ou comparables. L’intervention d’un agent doit être effective. La jurisprudence constitutionnelle impose également la maîtrise du traitement algorithmique et la capacité d’en expliquer le fonctionnement individuel. [CNIL, article 22 du RGPD](https://cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3), [Conseil constitutionnel, décision 2018-765 DC et commentaire](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2018-765-dc).
-
-La protection des mineurs et la désinformation constituent un second sujet juridique. L’article 28 du DSA exige des mesures proportionnées de protection. Il ne justifie pas une obligation française générale de lever l’anonymat. Une preuve d’âge doit minimiser les données collectées et permettre un recours en cas de refus erroné.
-
-Le blocage excessif de contenus engage aussi la liberté d’expression. Dans l’affaire *Cengiz et autres c. Turquie*, la CEDH a condamné le blocage de l’accès à YouTube dans les circonstances examinées. La portée du précédent concerne notamment les restrictions générales disproportionnées. [CEDH, 1er décembre 2015](https://hudoc.echr.coe.int/?i=001-159188), [Union européenne, DSA, 2022](https://eur-lex.europa.eu/eli/reg/2022/2065/oj?locale=fr).
-
-### 5.6. Exécution, acceptabilité et angles morts
-
-Les administrations détentrices des données sources peuvent refuser de consacrer leurs budgets à la correction d’erreurs dont l’effet apparaît ailleurs. Le responsable national de démarche doit disposer d’une procédure d’arbitrage interministériel et d’un budget de correction.
-
-**Dépendances entrantes** — `16-institutions-decentralisation`, `09-justice-prisons`, `12-fiscalite-finances-publiques`.
-
-**Effets sortants** — `17-immigration-integration`, `08-sante-autonomie`, `10-securite-maintien-ordre`, `11-drogues-addictions` pour la frontière entre prévention numérique et prise en charge clinique.
-
-Les usagers complexes et les aidants sont les gagnants prioritaires. Les foyers contributeurs, les prestataires dépendant des interfaces fermées et les administrations perdant leur autonomie informatique constituent les principales oppositions. La correction d’erreurs à grande échelle doit primer sur les objectifs de réduction du temps moyen.
-
----
-
-## 6. Variante D — Régies territoriales de continuité numérique
-
-### 6.1. Effets pervers et comportements stratégiques
-
-Une mutualisation peut créer un risque systémique local lorsque plusieurs établissements reposent sur le même prestataire, la même alimentation ou la même équipe de permanence. Deux contrats de télécommunications distincts peuvent partager une infrastructure physique.
-
-Le financement selon les exercices réussis favorise les exercices prévisibles et les services faciles à restaurer. Les établissements peuvent exclure des applications anciennes ou des partenaires difficiles du périmètre déclaré.
-
-Le volontariat introduit enfin une sélection territoriale. Les collectivités déjà compétentes et correctement financées sont les mieux placées pour constituer un dossier. Les bassins les plus vulnérables risquent d’être les derniers servis.
-
-### 6.2. Audit de la contribution et du renouvellement
-
-Le produit de CFE de 2025 atteint environ 8,381 Md€. Une majoration de 1 % appliquée à la totalité de ce produit rapporterait mécaniquement 83,81 M€ avant franchise et corrections de périmètre. Le rendement initial de 30 M€ suppose donc une fraction excédentaire de 3 Md€, soit environ 36 % du produit affiché.
-
-La distribution des cotisations doit être reconstituée par redevable, en distinguant établissements, entreprises, cotisation minimum, exonérations et taxes annexes. Une publication antérieure de la DGFiP montre déjà l’écart entre le nombre de redevables et celui des entreprises supportant une cotisation positive. [DGFiP, impôts locaux des professionnels en 2023, mai 2024](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2024/num25_05/dgfip_stat_25_2024.pdf#page=3).
-
-Même si les 30 M€ étaient atteints, la contribution couvrirait environ 5,4 % des dépenses initiales. Elle augmenterait le coût des implantations physiques et compliquerait la fiscalité économique locale pour un rendement marginal.
-
-**Pivot recommandé.** Abandonner la contribution et financer les dépenses par une dotation budgétaire de péréquation complétée par les adhérents. Inscrire séparément les dépenses de chaque niveau d’administration avant consolidation.
-
-| Budget D révisé en 2032 `[Estimation ordre de grandeur]` | Min | Central | Max |
-|---|---:|---:|---:|
-| Fonctionnement, 50 / 75 / 100 bassins × 3 M€ | 0,150 | 0,225 | 0,300 |
-| Investissements, 10 / 15 / 20 bassins équipés × 4 M€ | 0,040 | 0,060 | 0,080 |
-| Transferts, 2 000 / 3 000 / 4 000 associations × 10 000 € | 0,020 | 0,030 | 0,040 |
-| Recettes fiscales nouvelles | 0 | 0 | 0 |
-| **Solde SEC 2010** | **−0,210** | **−0,315** | **−0,420** |
-
-La répartition centrale de deux tiers pour l’État et un tiers pour les adhérents représente respectivement 0,210 et 0,105 Md€. Les dotations entre administrations disparaissent du compte consolidé.
-
-Le scénario suppose que 4 M€ constituent le coût d’équipement initial d’un bassin et que la durée moyenne des actifs renouvelables approche cinq ans. Une partie des sites physiques peut durer davantage. Il faut isoler les équipements effectivement soumis à renouvellement rapide.
-
-### 6.3. Biais de transposition et échec documenté
-
-Le National Audit Office britannique a identifié 6 912 rendez-vous annulés pendant WannaCry, avec une estimation totale dépassant vraisemblablement 19 000. [National Audit Office, enquête de 2017](https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS.pdf).
-
-L’enseignement essentiel concerne la capacité réelle de maintenance et de contrôle dans les établissements. Le financement d’une infrastructure de secours ne corrige pas automatiquement l’obsolescence du système principal.
-
-L’évaluation britannique de Cyber Essentials rapporte environ 80 % de demandes d’indemnisation en moins parmi les organisations certifiées, à contrat comparable et sur données de 2022. Cette comparaison ne neutralise pas complètement la sélection préalable des organisations. Aucun gain équivalent ne doit être appliqué aux hôpitaux ou communes français. [DSIT, Cyber Essentials Impact Evaluation, 2024](https://www.gov.uk/government/publications/cyber-essentials-scheme-impact-evaluation/cyber-essentials-impact-evaluation).
-
-### 6.4. Obstacles juridiques et institutionnels
-
-Le mot « régie » employé dans la note 03 ne définit pas suffisamment le statut du dispositif. Une mutualisation entre communes, établissements de santé et autres organismes de droit public nécessite une structure disposant des compétences, d’une gouvernance et d’une responsabilité adaptées.
-
-L’article 12 de la directive sur les marchés publics permet certaines relations internes au secteur public sous conditions. La quasi-régie conjointe suppose notamment un contrôle analogue conjoint et plus de 80 % des activités réalisées dans le cadre des missions confiées par les pouvoirs adjudicateurs concernés. La coopération horizontale répond à des conditions différentes. Le volontariat et la propriété publique ne créent aucune dispense générale de mise en concurrence.
-
-La loi doit également respecter la libre administration et les conditions constitutionnelles d’organisation des ressources locales. L’article 72-2 prévoit des dispositifs de péréquation et encadre le financement des extensions de compétences. [Constitution française, article 72-2, version consultée en 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006527594/2026-10-24).
-
-L’hébergement externalisé de données de santé requiert un examen de la certification HDS applicable aux prestations concernées. L’Agence du numérique en santé précise notamment les exigences relatives au stockage dans l’Espace économique européen et à la transparence sur les risques d’accès extraterritorial. [Agence du numérique en santé, certification HDS, 2026](https://esante.gouv.fr/produits-services/cybersecurite/hds).
-
-Une convention transfrontière de secours ne doit donc pas autoriser indistinctement la restauration de toutes les données hospitalières chez n’importe quel partenaire.
-
-### 6.5. Exécution et acceptabilité
-
-`[Estimation ordre de grandeur]` Une enveloppe annuelle de 2 M€ par bassin permet de financer vingt ETP à 100 000 € de coût complet, soit 1 500 ETP pour 75 bassins, avant coûts supplémentaires d’astreinte et de remplacement.
-
-Une permanence continue représente 8 760 heures annuelles. À 1 500 heures disponibles par agent, un seul poste permanent exige théoriquement 5,84 ETP, avant absences et contraintes de spécialisation. Une équipe de vingt personnes ne peut donc pas assurer simultanément toutes les fonctions spécialisées sur place à toute heure.
-
-La solution crédible associe proximité pour les interventions courantes et permanence spécialisée mutualisée entre plusieurs bassins. Elle réduit le recrutement nécessaire, au prix d’une autonomie territoriale partielle.
-
-Les établissements disposant déjà de leurs propres équipes résisteront à une mutualisation qui leur imposerait de reprendre les charges d’organisations moins équipées sans compensation.
-
-### 6.6. Angles morts intersectoriels
-
-**Dépendances entrantes** — `16-institutions-decentralisation`, `08-sante-autonomie`, `15-culture-tourisme-amenagement`, `12-fiscalite-finances-publiques`.
-
-**Effets sortants** — `07-education-recherche` pour les techniciens, `03-defense-armee` pour la concurrence sur les compétences, `10-securite-maintien-ordre` pour la coordination après incident, `01-energie-climat` pour la résilience électrique.
-
-Les petites collectivités et les services de soins isolés sont les bénéficiaires attendus. Les établissements déjà équipés, les contribuables locaux des bassins les moins mutualisés et les prestataires perdant des contrats séparés peuvent supporter des coûts nets.
-
----
-
-## 7. Phasage, cumul et contrôle des doubles comptes
-
-### 7.1. Trajectoire centrale illustrative
-
-Les quatre politiques nécessitent une phase préparatoire. `[Estimation ordre de grandeur]` Une enveloppe distincte de 0,005 Md€ en 2027 par variante financerait inventaires, expertise juridique et évaluation initiale. Elle est exclue du cumul quinquennal ci-dessous, qui couvre 2028–2032.
-
-| Coût net SEC 2010, Md€ 2026 | 2028 | 2029 | 2030 | 2031 | 2032 | Cumul 2028–2032 |
-|---|---:|---:|---:|---:|---:|---:|
-| A | 0,386 | 0,086 | 0,472 | 0,558 | 0,478 | **1,980** |
-| B | 0,071 | 0,130 | 0,189 | 0,248 | 0,307 | **0,945** |
-| C | 0,073 | 0,100 | 0,126 | 0,153 | 0,180 | **0,632** |
-| D | 0 | 0,111 | 0,162 | 0,324 | 0,315 | **0,912** |
-
-**Hypothèses explicites de construction :**
-
-- **A** — Deux sites livrés en 2028, deux en 2030 et deux en 2031, à 150 M€ chacun. Fonctionnement calculé sur 2 / 2 / 4 / 6 / 6 sites. Remplacement de 220 M€ d’équipements en 2032. La reprise opérationnelle complète de la première paire reste conditionnée aux essais de 2029.
-- **B** — Douze centres supplémentaires équipés chaque année. Fonctionnement et bons montent par fractions de 20 % du régime final. L’investissement annuel de 12 M€ est constant. L’ouverture après 2030 dépend d’une base européenne valide.
-- **C** — Six chaînes modernisées par an, investissement annuel de 36 M€, contrôle indépendant de 10 M€ et montée progressive des 290 M€ de fonctionnement final. La contribution additionnelle suit une progression proposée de 0,06 / 0,12 / 0,18 / 0,24 / 0,30 %, à assiette réelle constante de 52 Md€. Le cumul de recettes atteint 0,468 Md€.
-- **D** — Quinze, quinze, trente puis quinze bassins équipés entre 2029 et 2032. Fonctionnement et aides proportionnels aux bassins opérationnels. Les actifs des premières cohortes sont à renouveler après 2032.
-
-Les montants des années de livraison supposent une disponibilité sur l’exercice entier, convention prudente à remplacer par des dates de mise en service effectives.
-
-### 7.2. Risques de double compte à bloquer
-
-| Risque | Correction obligatoire |
-|---|---|
-| Calcul public A et financement de la recherche dans `07-education-recherche` | Affecter chaque équipement à un portefeuille unique et tracer les heures réciproques |
-| Raccordements A et investissements électriques dans `01-energie-climat` | Distinguer raccordement dédié, renforcement général et part financée par le gestionnaire |
-| Bons B et dispositifs de formation dans `06-travail-retraites` | Contrôle par facture, bénéficiaire économique et coût éligible |
-| Aides B et aides industrielles dans `02-industrie-souverainete` | Registre commun des projets et calcul du cumul |
-| Guichets C et financements territoriaux de `16-institutions-decentralisation` | Identifier les seuls dossiers supplémentaires et les agents effectivement mobilisés |
-| Continuité D et renouvellement hospitalier dans `08-sante-autonomie` | Déduire les matériels, contrats et recrutements déjà programmés |
-| Contributions A, C et D dans `12-fiscalite-finances-publiques` | Enregistrer chaque recette une seule fois après interaction avec les autres réformes fiscales |
-
-L’absence d’inventaire budgétaire partagé empêche encore de certifier l’additionnalité de ces dépenses. La prochaine rédaction doit conserver cette réserve, y compris lorsque le calcul unitaire paraît robuste.
-
-### 7.3. Tests de résistance prioritaires
-
-| Choc isolé `[Estimation ordre de grandeur]` | Effet annuel central |
-|---|---:|
-| A — Hausse de 50 % du poste énergie et refroidissement de six sites | +0,045 Md€ |
-| A — Remplacement des équipements tous les trois ans au lieu de quatre | +0,055 Md€ en moyenne structurelle |
-| B — Coût de fonctionnement supérieur de 25 % | +0,030 Md€ |
-| B — Passage du bon moyen de 2 500 à 3 500 € pour 70 000 projets | +0,070 Md€ |
-| C — Dossier assisté à 60 € au lieu de 40 € | +0,100 Md€ |
-| C — Un million de dossiers assistés supplémentaires à 40 € | +0,040 Md€ |
-| D — Coût des équipes supérieur de 30 % | +0,045 Md€ |
-| D — Durée de renouvellement de quatre ans au lieu de cinq | +0,015 Md€ en moyenne structurelle |
-
-Ces chocs ne doivent pas être tous additionnés automatiquement. Certains portent sur des hypothèses alternatives du même poste. Une simulation macroéconomique devra cependant intégrer les chocs corrélés de salaire, d’énergie et de coût du capital.
-
----
-
-## 8. Différenciation politique et angles morts du dossier
-
-### 8.1. Les variantes sont-elles réellement distinctes ?
-
-**A et D sont les plus proches.** Toutes deux financent des capacités publiques de continuité et acceptent une sous-utilisation normale en échange d’une disponibilité en crise.
-
-La frontière à maintenir est institutionnelle et fonctionnelle :
-
-- A possède le calcul stratégique national et organise une capacité autonome pour les seules charges dont l’interruption présente un enjeu national.
-- D finance les moyens de continuité de proximité, les équipes locales et les services dégradés, sans créer de nouvelle infrastructure nationale de calcul.
-
-Une régie D qui construirait son propre puissant centre de calcul reproduirait la politique A à une échelle moins favorable. Une variante A qui financerait les permanences municipales et hospitalières reproduirait D.
-
-**B et C sont distinctes** si B laisse effectivement les PME sélectionner leurs utilisations et si C conserve une responsabilité publique sur les décisions et les recours. Elles deviennent trop proches lorsque les deux se réduisent à financer des prestataires numériques par marchés standardisés.
-
-### 8.2. Trois lacunes communes
-
-**Plateformes et mineurs.** Le sujet est concentré dans le cinquième mécanisme de C. Les trois autres variantes ne rendent pas explicite leur doctrine relative à la protection des mineurs, à la désinformation et à la concurrence des plateformes. La rédaction finale doit distinguer un socle européen applicable dans toutes les variantes et les priorités nationales additionnelles. Une action diplomatique annoncée ne constitue pas une compétence nationale immédiatement disponible.
-
-**Télécommunications.** La fibre et la 5G apparaissent principalement comme des moyens de secours dans D. Les questions de qualité de service, pérennité des réseaux d’initiative publique et maintenance après fermeture du cuivre demeurent insuffisamment arbitrées. Éviter d’ajouter une enveloppe universelle sans identifier les obligations contractuelles existantes et les coûts résiduels.
-
-**Financement tardif de l’IA.** A traite le calcul et B traite l’adoption, mais aucune variante n’établit que le capital tardif constitue effectivement le verrou décisif. Une intervention supplémentaire en fonds propres relèverait d’une analyse séparée du partage des risques avec `02-industrie-souverainete`. Son montant ne devrait être confondu ni avec une subvention ni avec une dépense de calcul.
-
----
-
-## 9. Garde-fous exigés avant généralisation
-
-| Variante | Garde-fou 1 | Garde-fou 2 | Garde-fou 3 |
+| Question | Fait établi | Incertitude décisive | Arbitrage politique |
 |---|---|---|---|
-| **A** | Suspendre toute tranche supplémentaire sans démonstration d’une reprise autonome sur deux sites | Publier le coût par heure utile, les capacités réservées et les consommations par site | Séparer comptablement les usages économiques et non économiques, avec contrôle indépendant des tarifs |
-| **B** | Registre unique des bénéficiaires, contrôle du cumul et interdiction du financement des licences ordinaires | Comparaison par déploiement échelonné entre entreprises éligibles, incluant abandons et non-utilisateurs | Clause d’extinction du régime d’aide avant expiration de son fondement européen, assortie d’une réinstruction |
-| **C** | Dépôt alternatif opposable, mandat révocable et preuve immédiate de date | Réexamen humain effectif et suspension des usages automatisés lorsque les erreurs graves dépassent les seuils publiés | Échantillonnage indépendant des dossiers abandonnés et suivi des délais par complexité |
-| **D** | Vérification de l’indépendance physique des moyens de secours avant paiement | Exercice annuel observé incluant les personnels métiers et les conséquences sur les services essentiels | Péréquation préalable au premier exercice et permanence spécialisée partagée entre bassins |
+| Qui maîtrise les infrastructures ? | Les deux principaux fournisseurs concentraient environ 63 % des revenus IaaS/PaaS français en 2021. | Capacité actuelle de migration complète et autonomie matérielle après rupture. | Accepter un surcoût industriel ou conserver une dépendance assortie de possibilités de sortie. |
+| Qui décide de ce que chacun voit ? | Environ 30 % des décisions de modération contestées en interne ont été révisées dans le bilan européen à deux ans. | Taux d’erreur général, effets des recommandations sur les opinions et exposition réelle des mineurs. | Réduire le pouvoir des plateformes tout en limitant celui des autorités publiques. |
+| Qui bénéficie de l’IA ? | En 2025, 15 % des entreprises de 10 à 49 salariés utilisent une technologie d’IA, contre 58 % des grandes entreprises du champ. | Productivité nette, intensification, transmission des compétences et partage des gains. | Financer prioritairement les producteurs de technologies ou leurs utilisateurs. |
+| Qui obtient effectivement ses droits ? | La DREES estime entre 33 % et 37 % le non-recours au RSA fin 2021 dans son champ d’étude. | Contribution propre des démarches numériques à ce phénomène. | Financer durablement plusieurs canaux et accepter une augmentation des prestations versées. |
 
-Les seuils d’arrêt et la taille des échantillons doivent être définis avant l’ouverture des programmes. Un contrôle reposant uniquement sur les résultats publiés par les opérateurs créerait une incitation permanente à sélectionner les cas les plus favorables.
+Sources vérifiées — [Autorité de la concurrence, avis cloud, 2023](https://www.autoritedelaconcurrence.fr/sites/default/files/2023-06/Re%CC%81sume%CC%81_Avis_Cloud_0.pdf) · [Commission européenne, bilan du DSA, février 2026](https://digital-strategy.ec.europa.eu/en/news/two-years-digital-services-act-allows-50-million-content-moderation-decisions-platforms-be-reversed) · [Insee, enquête TIC 2025, juillet 2026](https://www.insee.fr/fr/statistiques/9025878) · [DREES, Études et Résultats nº 1370, mai 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf#page=2).
 
----
+### 1.2. Conserver les douze séries, compléter les résultats
 
-## 10. Vérifications complémentaires indispensables
+Le tableau de bord initial est pertinent. Il faut conserver ses millésimes, ses dénominateurs et ses limites, particulièrement lorsque des séries administratives pourraient être interprétées comme des évaluations d’impact.
 
-### 10.1. Éléments bloquants pour la rédaction budgétaire définitive
+| Socle conservé | Contrôle contradictoire indispensable |
+|---|---|
+| Fibre raccordable à 95,7 % au T3 2026, investissements télécoms de 10,3 Md€ en 2025, 33 millions de cartes actives sur les réseaux 5G | Première intervention réussie, débit en situation chargée, fréquence des interruptions, délai médian et au 90e centile du rétablissement par département. |
+| Concentration historique IaaS/PaaS, consommation des centres de données de 5 TWh en 2025, prélèvements directs de 575 000 m³ en 2024 dans le champ Arcep | Migration complète, perte de données, continuité sans support, puissance appelée simultanément et eau nette consommée par bassin. |
+| Adoption de l’IA de 18 % en 2025, écarts par taille, plus de 4 000 chercheurs | Heures de calcul effectivement consommées, accès des PME, projets maintenus après financement, erreurs graves et autonomie professionnelle. |
+| Illectronisme de 15,7 % en 2023, connexions FranceConnect, 128 compromissions par rançongiciel connues de l’ANSSI en 2025 | Droits versés, abandons, délais de correction, restauration métier et résorption des retards après incident. |
 
-1. **A — IS.** Obtenir une distribution DGFiP des cotisations nettes liquidées par groupe et entreprise indépendante, avant et après crédits, avec simulation des franchises. À défaut, conserver une recette centrale nulle dans le budget de remplacement.
-2. **A — Coût du calcul.** Obtenir des devis ou marchés comparables détaillant équipements, puissance, licences, travaux, maintenance et renouvellement. Le montant de 110 M€ par tranche reste un pivot conventionnel.
-3. **B — Aides d’État.** Vérifier les régimes mobilisables pour les activités économiques couvertes, le cumul des aides indirectes et le fondement juridique applicable en 2031–2032.
-4. **C — IR.** Microsimuler la contribution sur les déclarations individuelles, en définissant précisément le traitement des contributions sur les hauts revenus, des restitutions et des crédits étrangers.
-5. **D — Statut des opérateurs.** Choisir et documenter le véhicule juridique compatible avec les compétences des établissements et collectivités, le droit de la commande publique et le classement SEC.
-6. **D — Cybersécurité.** Vérifier le texte national de transposition de NIS2 effectivement applicable à la date de rédaction, son champ sectoriel et les obligations déjà financées. La présente note ne certifie pas son état législatif français au 21 décembre 2026.
+Les résultats de l’[Arcep sur la qualité de la fibre, juillet 2026](https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/reseaux-en-fibre-optique-210726.html) montrent déjà l’intérêt de cette évolution. Le taux mensuel moyen de pannes signalées se stabilise autour de 0,12 %. En février 2026, 88 % des malfaçons sont reprises sous trente jours. Les deux indicateurs décrivent des événements différents. Aucun ne mesure directement le temps pendant lequel une personne est privée d’un service essentiel.
 
-### 10.2. Sources ou affirmations à consolider
+Références — [Arcep, couverture fixe, décembre 2026](https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-101226.html) · [Arcep, marché 2025 définitif](https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/observatoire-des-marches-des-communications-electroniques-en-france/marche-communications-electroniques-france-2025-resultats-definitifs.html) · [Arcep, enquête environnementale 2026, p. 33](https://www.arcep.fr/fileadmin/user_upload/observatoire/enquete-pns/edition-2026/enquete-annuelle-pour-un-numerique-soutenable_edition2026_mai2026.pdf#page=33) · [Cour des comptes, rapport d’activité 2025, p. 36](https://program-evaluation.ccomptes.fr/sites/default/files/2026-06/202606_RA2025_WEB.pdf#page=36) · [Insee, compétences numériques, 2025](https://www.insee.fr/fr/statistiques/8616801) · [ANSSI, panorama 2025, mars 2026](https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-002.pdf#page=9).
 
-- Les projections précises de RTE à 2030 et 2040 reproduites dans la note 01 méritent une confrontation au bilan prévisionnel correspondant. La valeur de consommation actuelle est mieux étayée que les fourchettes futures citées.
-- Les publications 2026 de la Cour des comptes concernant les outils bureautiques et les entrepôts hospitaliers doivent être contrôlées directement avant reprise de leurs montants ou de leur pagination.
-- Les statistiques Arcep du troisième trimestre 2026, les effectifs de FranceConnect et les enveloppes de la décennie numérique n’ont pas tous fait l’objet d’une nouvelle vérification indépendante dans cet audit ciblé.
-- Les notes 01 et 02 citent deux versions de l’étude de Brynjolfsson, Li et Raymond, avec des effectifs et gains moyens différents. Retenir la publication académique finale après vérification bibliographique et expliciter l’écart avec la version de travail.
-- Le document danois de Humlum et Vestergaard, le rapport britannique de vérification de l’âge et le cas coréen d’interruption de services nécessitent une validation complémentaire de leur version et de leurs résultats exacts.
-- Les compétences respectives des autorités nationales et de la Commission au titre du DSA et du DMA, les exemptions précises du Data Act et les dispositions consolidées de l’AI Act doivent être vérifiées article par article avant toute rédaction normative. Certaines consultations directes d’EUR-Lex ont été limitées par son dispositif de vérification automatisée.
+Les 500 millions de connexions FranceConnect en 2025 sont conservés au titre de la note 01, sous réserve de réouverture du rapport DINUM. Leur répétition par un même usager interdit de les assimiler à des démarches achevées.
 
----
+## 2. Contrôle transversal des comptes
 
-## 11. Bilan épistémologique et décision proposée
+### 2.1. Registre des références historiques
 
-### Faits établis
+Tous les chiffrages prospectifs sont des `[Estimation ordre de grandeur]` en Md€ constants 2026 par an. Le solde est égal aux recettes additionnelles diminuées des dépenses additionnelles.
 
-- La diffusion de l’IA reste fortement différenciée selon la taille des entreprises françaises.
-- La distribution de l’IR publiée pour les revenus 2025 invalide le rendement initial de C à définition fiscale constante.
-- Le règlement de minimis actuellement applicable comporte une échéance antérieure à 2032.
-- Les frais de changement de fournisseur relevant du Data Act disparaissent à compter du 12 janvier 2027.
-- L’AI Omnibus de 2026 modifie le calendrier d’application de plusieurs obligations relatives aux systèmes à haut risque.
-- Les expériences allemande et britannique documentent respectivement les limites de la numérisation administrative pilotée par échéance et les conséquences d’une maintenance hospitalière insuffisante.
+| Référence historique | Dépenses | Recettes | Solde central | Hypothèses à préserver |
+|---|---:|---:|---:|---|
+| A — Continuité des charges critiques | n.d. | n.d. | n.d. | Charges simultanées, disponibilité, délai de reprise, secours indépendant existant. |
+| B — Diffusion productive | n.d. | n.d. | n.d. | Coûts fixes supplémentaires, taux d’aide, avance privée et effet d’aubaine. |
+| C — Accès effectif aux droits | **0,336** | **0,156** | **−0,180** | Accueil permanent, dossiers atypiques, correction des erreurs et financement à documenter. |
+| `continuite-numerique-territoriale` | n.d. | n.d. | n.d. | Adhérents, cotisations, péréquation, équipes et réserves territoriales. |
 
-### Incertitudes irréductibles à ce stade
+La mention « n.d. » exclut toute assimilation à zéro. La consolidation historique demeure suspendue pour les lignes concernées. L’ancienne référence territoriale ne doit jamais être imputée au nouveau D.
 
-Le rendement exact des contributions A et D, le surcoût d’une autonomie opérationnelle réelle, l’additionnalité des aides aux PME, la capacité de recrutement des équipes territoriales et l’effet macroéconomique de l’IA ne sont pas démontrés. Les budgets de remplacement réduisent certaines incohérences comptables, mais conservent des hypothèses de prix et de volumes à confronter aux marchés et aux inventaires.
+### 2.2. Vérification des quatre simulations v1
 
-### Arbitrages normatifs
+| Vision | Fonctionnement central | Investissement initial | Renouvellement | Transferts | Dépenses | Recettes | Solde min / central / max |
+|---|---:|---:|---:|---:|---:|---:|---|
+| A | 0,400 | 0,680 | 0,300 | 0,300 | 1,680 | 0,520 | −1,730 / −1,160 / −0,590 |
+| B | 0,140 | 0,010 | 0,010 | 0,240 | 0,400 | 0 | −0,580 / −0,400 / −0,220 |
+| C | 0,210 | 0,040 | 0,016 | 0,070 | 0,336 | 0,156 | −0,470 / −0,180 / −0,064 |
+| D | 0,053 | 0,006 | 0,006 | 0,020 | 0,085 | 0,030 | −0,085 / −0,055 / −0,025 |
 
-A accepte le coût d’une capacité publique rarement mobilisée pour réduire une dépendance stratégique. B accepte une dépendance technologique internationale persistante pour privilégier la diffusion productive. C accepte le financement durable de canaux humains et de procédures de contestation. D accepte une autonomie territoriale inégale et une duplication partielle des moyens pour protéger la continuité locale.
+**Verdict arithmétique.** Les additions centrales et les soldes des trois scénarios de chaque vision sont exacts. La présentation min / central / max est correctement ordonnée. Les bornes associent cependant dépenses et recettes selon des hypothèses corrélées qui rendent certaines situations défavorables invisibles.
 
-**Décision proposée pour D1.** Conserver les quatre philosophies, reprendre les budgets à partir de cohortes d’actifs effectivement livrées, corriger impérativement l’assiette de C, sécuriser la base européenne de B et traiter A et D comme des politiques distinctes de continuité nationale et territoriale. Aucun gain de croissance, de masse salariale ou de sinistralité ne doit financer le scénario central avant constatation indépendante.
+| Test indépendant des recettes | Dépenses hautes | Recettes basses ou défaillantes | Solde recalculé |
+|---|---:|---:|---:|
+| A — Déploiement haut, rendement fiscal bas et adhésions basses | 2,360 | 0,410 | −1,950 |
+| B — Déploiement haut | 0,580 | 0 | −0,580 |
+| C — Déploiement haut sans recette | 0,470 | 0 | −0,470 |
+| D — Déploiement haut sans recette | 0,125 | 0 | −0,125 |
+
+`[Estimation ordre de grandeur]` Chaque ligne applique la différence entre les deux colonnes précédentes. Ces résultats complètent les intervalles v1. Ils ne constituent pas des probabilités statistiques.
+
+### 2.3. SEC 2010, dépenses effectives et trésorerie
+
+Le [règlement SEC 2010 nº 549/2013](https://eur-lex.europa.eu/eli/reg/2013/549/oj?locale=fr) et le [chapitre 20 d’Eurostat sur les administrations publiques](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/) imposent cinq distinctions.
+
+1. **Acquisition d’actifs.** Enregistrer l’investissement selon le transfert de propriété économique et les droits constatés. Un abonnement d’accès au calcul peut constituer une consommation intermédiaire. Un équipement acquis pour exploitation publique relève potentiellement de la formation brute de capital fixe.
+2. **Renouvellement.** Comptabiliser les achats effectivement intervenus. Une provision analytique annuelle pour renouvellement permet d’estimer le coût durable. L’ajouter aux achats déjà enregistrés compterait deux fois le même équipement.
+3. **Crédits remboursables.** Les paragraphes 20.167–168 conduisent à enregistrer intégralement les crédits d’impôt payables en dépenses. La convention retenue pour B est cohérente, sous réserve du texte finalement adopté.
+4. **Capital public.** Les paragraphes 20.197 et suivants exigent une perspective crédible de rendement économique. Une injection destinée à couvrir durablement les pertes peut constituer un transfert en capital. La présence d’investisseurs privés ne suffit pas lorsqu’ils bénéficient de garanties ou de rangs de remboursement privilégiés.
+5. **Recettes.** Les paragraphes 20.169–174 imposent de rapprocher les droits constatés des montants raisonnablement recouvrables. Une contribution annoncée sans définition opposable de l’assiette reste une hypothèse conditionnelle.
+
+Pour A, `[Estimation ordre de grandeur]` le besoin direct de trésorerie central atteint **1,160 + 0,400 = 1,560 Md€/an**, sous hypothèse de synchronisation des décaissements et recettes. Si la moitié des participations constitue en réalité un soutien sans rendement économique suffisant, le solde passe à **−1,360 Md€**. Un reclassement intégral le porterait à **−1,560 Md€**, sans deuxième décaissement.
+
+## 3. A — Souveraineté industrielle européenne et résilience territoriale
+
+### 3.1. Résultats recherchés et sacrifice assumé
+
+L’objectif industriel est de disposer de capacités exploitables, modifiables et commercialisables en Europe. L’objectif social est de maintenir les services essentiels et d’ouvrir le calcul aux petites entreprises et laboratoires. L’objectif démocratique est de pouvoir changer de fournisseur sans perdre la maîtrise des données et des fonctions collectives. L’objectif environnemental est de rendre explicite le coût territorial de cette autonomie.
+
+Les gagnants potentiels sont les producteurs européens, les chercheurs et les établissements insuffisamment équipés. Les perdants comprennent les contribuables, les acheteurs acceptant temporairement une qualité moindre et les industriels évincés d’un raccordement. Le risque politique central est le financement durable d’un champion incapable de survivre sans commandes protégées.
+
+### 3.2. Effets pervers et indépendance fictive
+
+Une offre européenne peut assembler des accélérateurs importés, utiliser des bibliothèques étrangères, dépendre d’un service de licence extérieur et confier son exploitation à un prestataire unique. L’étiquette géographique masque alors les dépendances déterminantes.
+
+La commande publique peut également faciliter une rente. Un consortium maîtrisant les spécifications techniques, les tests de conformité et le calendrier des achats peut rendre son remplacement prohibitif. L’ouverture du code apporte peu lorsque personne ne sait reconstruire, maintenir et exploiter le logiciel.
+
+**Épreuve éliminatoire proposée.** Faire migrer un échantillon de charges représentatives avec leurs métadonnées, configurations, journaux et droits d’usage. Vérifier le redémarrage chez un second opérateur, puis le fonctionnement prolongé sans assistance du prestataire initial. Mesurer les fonctionnalités perdues, les délais de remplacement du matériel et le temps de résorption des opérations en attente.
+
+La [Commission européenne, explication du Data Act, 2026](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained) confirme la suppression des frais de changement concernés au 12 janvier 2027. Les coûts internes de réécriture, de validation, de formation et de double exploitation demeurent. La [désignation des services cloud d’Amazon et Microsoft au titre du DMA, décembre 2026](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act) ouvre une possibilité supplémentaire de contrôle. Son effet industriel reste à mesurer.
+
+### 3.3. Dimensionnement physique et audit du chiffrage
+
+Le budget central prévoit dix blocs exploités, six lots productifs acquis et quatre lots remplacés en 2032. Aucune correspondance technique n’établit encore qu’un lot équivaut à un bloc. Le calendrier peut donc être arithmétiquement équilibré tout en décrivant un parc inexistant.
+
+Le dimensionnement doit partir de deux inventaires distincts.
+
+- **Production** — Heures-nœuds demandées par architecture, divisées par les heures utiles disponibles, avec contraintes de mémoire, parallélisation, simultanéité et attente maximale.
+- **Secours** — Charges critiques simultanées en situation dégradée, pondérées par les ressources nécessaires au respect du délai de reprise et de la perte admissible de données, puis diminuées des capacités indépendantes déjà testées.
+
+Une capacité utilisée commercialement ne peut être promise simultanément à plusieurs services prioritaires sans règle contractuelle d’interruption et indemnisation. La disponibilité annuelle moyenne masque les pannes corrélées d’identité, de réseau, d’électricité ou de prestataire.
+
+**Test électrique.** `[Estimation ordre de grandeur]` Supposons dix blocs de 10 MW informatiques, chargés à 70 %, avec un coefficient d’efficacité énergétique de 1,25. La consommation annuelle serait de `10 × 10 × 0,70 × 1,25 × 8 760 = 766 500 MWh`, soit **0,767 TWh**. À 80–140 €/MWh, la dépense électrique atteindrait **0,061 à 0,107 Md€**. Il resterait entre 0,093 et 0,139 Md€ sur les 0,200 Md€ d’exploitation des blocs pour réseau, maintenance, eau et autres prestations.
+
+Ces puissances et prix sont des hypothèses de sensibilité. Leur remplacement par des devis constitue une condition d’engagement. Avec des blocs deux fois plus puissants, la seule électricité pourrait absorber l’intégralité du poste.
+
+[RTE, actualisation de décembre 2026](https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france) situe la consommation nationale des centres entre 11 et 21 TWh en 2030, après 5 TWh en 2025. Ajouter mécaniquement le programme à ces scénarios risquerait un double compte si certains projets y figurent déjà.
+
+### 3.4. Fiscalité et participation territoriale
+
+La [DGFiP, Statistiques nº 51, septembre 2026, corrigé en décembre, p. 3](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num51_09/dgfip_stat_51_is-2025.pdf#page=3) estime l’IS brut 2025 à 70,5 Md€ et l’IS net provisoire à payer à 64,8 Md€. Les [recettes nettes encaissées en 2025](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num43_03/dgfip_stat43_budget_2025.pdf#page=2) atteignent 62 Md€.
+
+La base v1 de 50 Md€ représente environ 77 % du premier agrégat net. Elle est plausible comme assiette prudente après corrections, mais sa construction doit être expliquée. L’IS dû, les acomptes, les restitutions et les contributions exceptionnelles suivent des calendriers différents.
+
+`[Estimation ordre de grandeur]` Pour mobiliser 0,500 Md€ sur une assiette nette de 64,8 Md€, le taux statique serait de **0,772 % du montant d’IS**. Avec une décote globale de 15 %, il faudrait environ **0,908 %**. Ces calculs utilisent l’assiette observée de 2025 comme référence de sensibilité, avant conversion et projection en euros constants 2026.
+
+**Pivot de financement.** Si l’ambition industrielle exige un financement supplémentaire de 1 Md€, une contribution de 2 % sur les 50 Md€ simulés procurerait ce montant en statique. Prévoir une clause de révision en cas de baisse des bénéfices, une estimation des effets de localisation et une coordination avec `12-fiscalite-finances-publiques`. Taxer l’investissement rentable pour financer des concurrents potentiellement déficitaires constitue un arbitrage industriel explicite.
+
+Le volet territorial central coûte 0,160 Md€, avec 0,020 Md€ d’adhésions privées. Le besoin public consolidé est bien de 0,140 Md€. Les cotisations publiques répartissent la charge entre administrations. Elles ne réduisent pas le déficit consolidé.
+
+La péréquation doit intégrer potentiel fiscal, criticité, population desservie et capacité de contribution. Une cotisation proportionnelle au risque, sans compensation, pénaliserait les établissements hospitaliers les plus vulnérables et les petites communes précisément visées.
+
+### 3.5. Droit européen, transposition et exécutabilité
+
+Les [articles 56, 107 et 108 du TFUE, version consolidée](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2020-02-01/fra/pdf#page=45) et les [articles 18 et 42 de la directive 2014/24/UE](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02014L0024-20240101) imposent une analyse distincte des marchés, des aides à la R&D, des accès subventionnés au calcul et des prises de participation.
+
+La [CJUE, DYKA Plastics, C-424/23, 16 janvier 2025](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ%3AC_202501396#page=1) rappelle les limites des spécifications imposant un type de production déterminé. La France doit documenter la nécessité des exigences de sécurité, de continuité et d’administration autonome, accepter les équivalences pertinentes et réserver les restrictions exceptionnelles aux besoins juridiquement justifiables.
+
+L’accès à prix réduit au calcul est susceptible de procurer un avantage sélectif. Une qualification par régime d’aide, exemption ou notification doit précéder les engagements concernés.
+
+**Biais de transposition.** [EuroHPC, rapport 2025 publié en 2026, p. 58](https://www.eurohpc-ju.europa.eu/document/download/ebe52d8c-2025-40eb-bf38-d25263adef56_en?filename=LL0126001ENN_EuroHPC_Activity+report.pdf#page=58) recense 225 propositions industrielles retenues sur 319. Les jeunes entreprises et PME ont obtenu respectivement 47 % et 41 % du temps attribué. Ces résultats ne démontrent ni le taux d’utilisation final ni la viabilité commerciale.
+
+En Irlande, la part des centres dans l’électricité mesurée est passée de 5 % en 2015 à 23 % en 2025. La [statistique nationale irlandaise, 2026](https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/) et la [décision de raccordement de décembre 2025](https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/) documentent la pression sur le réseau. La structure électrique française diffère. L’enseignement transférable concerne la puissance disponible localement, les activités évincées et le financement du secours.
+
+**Interdépendances.** Entrées fortes de `01-energie-climat`, `02-industrie-souverainete`, `07-education-recherche`, `16-institutions-decentralisation` et `18-europe-politique-etrangere`. Effets sortants vers `08-sante-autonomie` pour la continuité clinique et `03-defense-armee` pour la concurrence entre employeurs de spécialistes, sans intégrer les dépenses militaires au présent thème.
+
+## 4. B — Diffusion productive de l’IA et pouvoir d’agir au travail
+
+### 4.1. Résultats recherchés et conflit distributif
+
+La réussite industrielle suppose davantage de projets supplémentaires encore utilisés après deux ans. La réussite sociale implique une progression des qualifications et une autonomie professionnelle préservée. La réussite démocratique se mesure au pouvoir de contester une évaluation automatisée et de négocier les cadences. Le résultat environnemental dépend de l’énergie totale consommée après diffusion.
+
+Les intégrateurs et les entreprises déjà organisées sont les premiers gagnants probables. Les petites structures sans trésorerie, les débutants privés de tâches formatrices et les salariés soumis à une surveillance permanente risquent de supporter les coûts. Un conflit sur le partage du temps économisé est prévisible.
+
+### 4.2. Effets d’aubaine et chiffrage
+
+La dépense centrale d’intégration est correctement calculée à `20 000 × 20 000 € × 50 % = 0,200 Md€`. Les 40 000 périodes de formation ajoutent 0,040 Md€. Les PME supportent au moins 0,200 Md€ sur la tranche aidée.
+
+Le plafond crée une incitation à facturer exactement 20 000 €, à fractionner les projets et à requalifier des prestations ordinaires de maintenance en intégration innovante. Un fournisseur peut absorber une grande partie de la subvention en augmentant ses tarifs.
+
+`[Estimation ordre de grandeur]` Avec 40 % d’aubaine, **0,080 Md€** d’aide à l’intégration financeraient 8 000 projets identiques au scénario sans aide. Les 12 000 projets supplémentaires représenteraient alors un coût public de **33 333 € par projet supplémentaire**, calculé sur l’ensemble des 0,400 Md€ du programme. Avec 60 % d’aubaine, ce coût atteindrait **50 000 €**.
+
+Ce ratio inclut les équipements et les centres mutualisés. Il doit être rapproché de leur durée d’utilisation et des projets qu’ils continueront de servir.
+
+Si le coût complet moyen d’intégration atteint 35 000 €, le reste à charge privé grimpe à `20 000 × (35 000 − 10 000) = 0,500 Md€`, avant abonnements ultérieurs. Le dispositif risque de sélectionner les entreprises présentant déjà les meilleures capacités financières.
+
+**Pivot de calibrage.** `[Estimation ordre de grandeur]` Une prise en charge de 70 % des premiers 20 000 € pour 10 000 petites entreprises et de 40 % pour 10 000 entreprises mieux équipées coûterait `0,140 + 0,080 = 0,220 Md€`. Avec les autres postes inchangés, la dépense atteindrait 0,420 Md€. Justifier les seuils par les contraintes de financement observées et lisser les effets de frontière.
+
+### 4.3. Capacité d’exécution et droit du travail
+
+Soixante centres doivent accompagner en moyenne 333 projets par an chacun. `[Estimation ordre de grandeur]` À huit journées d’ingénierie par projet, les 20 000 projets nécessitent 160 000 journées, soit environ **941 équivalents temps plein** à 170 journées productives annuelles.
+
+À 100 000 € de coût complet par spécialiste, 0,094 Md€ seraient mobilisés sur les 0,120 Md€ des centres. Il resterait 0,026 Md€ pour les autres personnels, équipements courants, déplacements et locaux. À quinze journées par projet, le seul coût d’ingénierie atteindrait 0,176 Md€.
+
+Le scénario central exige donc une forte standardisation ou un cofinancement supplémentaire. Un accompagnement superficiel réduirait l’utilité même de la politique.
+
+Le protocole social doit désigner qui peut interrompre l’outil, comment sont révisés les objectifs et qui supporte le temps de vérification. La possibilité de refuser une suggestion devient fictive lorsque la rémunération dépend d’une cadence impossible à tenir sans validation automatique.
+
+Le [RGPD, article 22, texte publié par la CNIL](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3) encadre les décisions exclusivement automatisées produisant des effets juridiques ou comparables. Un assistant sans pouvoir décisionnel et un système de classement des salariés appellent des analyses distinctes.
+
+La [Commission européenne, calendrier du règlement IA actualisé en 2026](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) annonce le 2 décembre 2027 pour les usages à haut risque de certains domaines, dont l’emploi, à la suite de l’accord politique de simplification. Vérifier la version juridiquement applicable avant la contractualisation. Le budget 2032 doit intégrer la documentation, les responsabilités et la surveillance des usages concernés.
+
+### 4.4. Aides d’État et financement de rechange
+
+Le [règlement UE 2023/2831, articles 3, 5, 6, 7 et 8](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32023R2831) fixe un plafond général de 300 000 € sur trois ans par entreprise unique, sous conditions. Les sociétés liées et les autres aides doivent être rapprochées avant attribution.
+
+**Objection bloquante.** Le texte vérifié s’applique jusqu’au 31 décembre 2030, avec six mois supplémentaires pour les régimes répondant aux conditions transitoires. L’exploitation en 2032 exige un fondement applicable à cette date. Une exemption pertinente ou une notification doit être préparée suffisamment tôt.
+
+Le maintien d’un crédit remboursable est possible si son architecture juridique résiste à cette qualification. En cas d’échec, une subvention d’intégration soumise à un régime autorisé peut préserver les mêmes volumes et le même effort budgétaire.
+
+`[Estimation ordre de grandeur]` Pour couvrir 0,400 Md€ sur une assiette d’IS nette simulée de 50 Md€, une contribution de **0,8 % de l’impôt dû** suffirait en statique. L’alternative consiste à financer la politique sur ressources générales en assumant son déficit direct. Éviter la superposition avec la contribution de A dans une éventuelle consolidation.
+
+### 4.5. Transposition et effets macroéconomiques
+
+Le [rapport KfW sur la numérisation des PME, édition 2025 publiée en 2026](https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Digitalisierungsbericht-Mittelstand/KfW-Digitalisierungsbericht-EN/KfW-SME-Digitalisation-Report-2025.pdf#page=21) relève une baisse des investissements numériques de 31,9 Md€ en 2023 à 23,8 Md€ en 2024. Les écarts de taille persistent. Le réseau allemand de diffusion ne peut être crédité de l’ensemble des résultats nationaux.
+
+L’étude publiée de [Brynjolfsson, Li et Raymond, *Quarterly Journal of Economics*, 2025](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf) mesure une hausse moyenne de 15 % des problèmes résolus par heure auprès de 5 172 agents. Conserver la distinction entre la publication et la version de travail antérieure citée dans le diagnostic.
+
+Aucun coefficient national de productivité ne peut être déduit de cette expérience. Les coûts de vérification, les réorganisations, les importations de services et la réponse de la demande doivent être intégrés. Le gain peut être absorbé en qualité, en salaires, en marges, en baisse des prix ou en réduction des effectifs.
+
+**Interdépendances.** `06-travail-retraites` doit encadrer la négociation des gains et les transitions professionnelles. `07-education-recherche` doit préserver les apprentissages fondamentaux. `02-industrie-souverainete` suit l’importation de logiciels et la dépendance aux fournisseurs. `12-fiscalite-finances-publiques` consolide les crédits payables et contrôle les cumuls.
+
+## 5. C — Accès effectif aux droits et responsabilité du service public
+
+### 5.1. Résultats recherchés et effets pervers
+
+L’indicateur social prioritaire est la proportion d’éligibles effectivement servis. L’objectif industriel est la maintenance de composants communs par plusieurs équipes. L’objectif démocratique est la réparation d’une décision erronée. L’évaluation environnementale doit inclure les déplacements et les systèmes maintenus en parallèle.
+
+Les personnes isolées, les usagers confrontés à une erreur et leurs aidants peuvent gagner du temps et retrouver leurs droits. Les organismes payeurs, collectivités et administrations supportent de nouvelles obligations. Les responsables locaux peuvent refuser un dispositif qui leur transfère les dossiers impossibles à résoudre sans pouvoir décisionnel.
+
+Une administration évaluée sur son taux d’aboutissement peut décourager l’enregistrement des dossiers complexes, clôturer prématurément les demandes ou multiplier les demandes de pièces. Une baisse du délai moyen peut ainsi coexister avec l’aggravation des situations extrêmes.
+
+Suivre séparément demandes initiées, dossiers recevables, décisions, notifications, paiements et corrections. Mesurer par enquête les personnes qui ne commencent jamais de démarche.
+
+### 5.2. Capacité d’accueil, non-recours et coût véritable
+
+Les 3 000 équivalents temps plein à 60 000 € et les 300 implantations à 100 000 € produisent bien 0,210 Md€ de fonctionnement.
+
+`[Estimation ordre de grandeur]` Avec 1 200 heures annuelles effectivement disponibles par agent, les équipes disposent de 3,6 millions d’heures. À trois heures par dossier complet, elles peuvent en traiter 1,2 million. À huit heures, cette capacité tombe à 450 000. Il faut ajouter les appels répétés, déplacements, besoins d’interprétariat et travaux de correction chez les organismes partenaires.
+
+La [DREES, mai 2026](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/ER1370_Non-recours_RSA.pdf#page=1) estime à environ 560 000 le nombre de foyers éligibles au RSA sans versement au quatrième trimestre 2021 dans son champ. La date d’observation interdit d’en faire une assiette administrative directement disponible en 2032.
+
+L’[expérimentation des rendez-vous des droits, DREES, 2020, p. 39](https://drees.solidarites-sante.gouv.fr/sites/default/files/2020-10/dd57.pdf#page=39) identifie un effet de l’invitation de 1,8 point sur l’ouverture d’un droit en six mois. `[Estimation ordre de grandeur]` Obtenir 35 000 ouvertures supplémentaires avec ce seul effet nécessiterait environ **1,94 million d’invitations**, soit `35 000 / 0,018`. L’admissibilité, la participation et la perception effective doivent ensuite être vérifiées.
+
+Le transfert central de 0,070 Md€ suppose 35 000 bénéficiaires supplémentaires recevant chacun 2 000 € sur l’année. Si les bénéficiaires restent plusieurs années, le renouvellement des cohortes crée un stock.
+
+`[Estimation ordre de grandeur]` Avec 35 000 nouveaux entrants annuels, une persistance de 70 % d’une année sur l’autre et cinq cohortes, le stock atteint `35 000 × (1 + 0,7 + 0,49 + 0,343 + 0,2401) = 97 059` bénéficiaires environ. À 2 000 € chacun, les prestations atteindraient **0,194 Md€**, soit 0,124 Md€ de plus que le central.
+
+La distinction entre flux annuel et stock servi est donc rédhibitoire pour la validation du chiffrage. Ce surcoût éventuel traduirait aussi une réussite sociale de la politique.
+
+### 5.3. Financement et égalité devant les charges publiques
+
+Préserver strictement le central historique.
+
+| Poste | Md€ constants 2026/an |
+|---|---:|
+| Fonctionnement | 0,210 |
+| Investissement | 0,056 |
+| Prestations supplémentaires | 0,070 |
+| **Dépenses** | **0,336** |
+| **Recettes historiques conditionnelles** | **0,156** |
+| **Solde historique** | **−0,180** |
+| Solde sans recette additionnelle | −0,336 |
+| Solde avec prestations portées à 0,194 et recette historique | −0,304 |
+
+`[Estimation ordre de grandeur]` La dernière ligne applique `0,156 − (0,210 + 0,056 + 0,194)`.
+
+Une fiche de rendement ne constitue pas un instrument fiscal. Il faut une assiette, un redevable, une règle territoriale, une procédure de recouvrement et une justification des exemptions.
+
+**Premier pivot.** Sur une assiette simulée de 50 Md€ d’IS net, une contribution de **0,312 % du montant dû** produit 0,156 Md€. Ce financement mutualise l’effort sans renchérir le dépôt d’une demande.
+
+**Second pivot.** L’[Urssaf et la MSA, bilan 2025 publié en 2026](https://www.msa.fr/lfp/documents/98830/41910604/Bilan%2BMSA%2Bet%2BURSSAF_Emploi%2B2025#page=2) mesurent 769 Md€ de masse salariale privée soumise à cotisations, régime agricole compris. `[Estimation ordre de grandeur]` Une contribution additionnelle de 0,0203 point sur cette base produirait statiquement environ 0,156 Md€. Une base réduite à 650 Md€ après exclusions nécessiterait 0,024 point.
+
+Cette seconde option renchérit le travail et demande une justification du lien entre redevables et objectif poursuivi. Le recours aux ressources générales demeure préférable si les coûts de création d’un prélèvement spécifique et ses effets redistributifs excèdent ses avantages.
+
+Le [Conseil constitutionnel, commentaire de la décision 2020-813 DC](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2020-813-dc-0) rappelle l’exigence de critères objectifs et rationnels au regard du but poursuivi et l’interdiction d’une rupture caractérisée de l’égalité devant les charges publiques. Une taxe visant indistinctement les démarches numériques ou leurs usagers serait particulièrement contestable au regard de l’objectif d’inclusion.
+
+### 5.4. Droit administratif, données et transposition
+
+Le [Conseil d’État, décision nº 452798 du 3 juin 2022](https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2022-06-03/452798) exige, dans le champ examiné des titres de séjour, un accompagnement et une solution de substitution lorsque le téléservice demeure inutilisable malgré cet accompagnement. Ce précédent soutient C. Généraliser un libre choix permanent des canaux à toutes les procédures constitue une décision politique supplémentaire à financer.
+
+Les [principes du RGPD, articles 5 et 6](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2) et les [droits de rectification et obligations de notification, articles 16 et 19](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3) imposent de définir la finalité des échanges, les destinataires et la responsabilité de la correction. Une identité commune omniprésente accroît les conséquences d’une erreur ou d’une indisponibilité.
+
+**Échec documenté.** La [Cour fédérale des comptes allemande, bilan de l’Onlinezugangsgesetz, 2023](https://bundesrechnungshof.de/berichte/umsetzung-des-onlinezugangsgesetzes-steuerung-und-koordinierung) constate qu’à l’échéance de 2022 seuls 4 % des services numérisables respectaient les exigences légales et 15 % supplémentaires étaient accessibles en ligne. Une disponibilité limitée à une seule commune pouvait suffire au recensement. La France doit vérifier indépendamment la couverture géographique et l’aboutissement de dossiers réels.
+
+**Interdépendances.** `16-institutions-decentralisation` doit répartir la charge d’accueil. `08-sante-autonomie` doit suivre les publics nécessitant une assistance. `17-immigration-integration` expose les conséquences juridiques immédiates d’une panne. `09-justice-prisons` reçoit les recours. Les prestations nouvelles doivent être consolidées une seule fois chez les organismes payeurs concernés.
+
+## 6. D — Régulation démocratique et limitation du pouvoir des plateformes
+
+### 6.1. Résultats recherchés et risque de capture
+
+La finalité démocratique est de rendre contestables le classement, la modération et les entraves à la sortie. Les résultats sociaux concernent la protection effective des mineurs et les erreurs d’exclusion. Les résultats industriels portent sur l’accès des nouveaux services aux utilisateurs. Les résultats environnementaux dépendent des volumes de données conservés pour la recherche et les recours.
+
+Les créateurs injustement sanctionnés, les chercheurs et les entrants peuvent gagner en autonomie. Les grandes plateformes risquent de perdre une partie de leur pouvoir de distribution. Les petits services, les utilisateurs anonymes et les adultes refusés à tort peuvent supporter les effets indésirables du dispositif.
+
+Une autorité dépendante des données sélectionnées par les plateformes peut certifier une conformité de façade. Une autorité dépendante des priorités gouvernementales peut transformer la lutte contre la désinformation en surveillance des oppositions. Ces deux formes de capture doivent être traitées comme des risques de premier rang.
+
+### 6.2. Répartition des compétences et libertés fondamentales
+
+Le [DSA, règlement 2022/2065](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A32022R2065) fournit une architecture précise.
+
+| Instrument | Limite juridique déterminante |
+|---|---|
+| Motivation, réclamations internes et règlement extrajudiciaire, articles 17, 20 et 21 | Respecter le champ de chaque obligation et les exemptions. Le règlement extrajudiciaire ne garantit pas une décision contraignante. |
+| Transparence des recommandations, article 27 | Expliquer les principaux paramètres et les possibilités de modification. Une divulgation intégrale des algorithmes n’en découle pas. |
+| Protection des mineurs, article 28 | Mesures appropriées et proportionnées. Le texte n’impose aucune collecte supplémentaire généralisée pour déterminer l’âge. |
+| Risques systémiques et option sans profilage, articles 34, 35 et 38 | Obligations supplémentaires des très grandes plateformes et très grands moteurs concernés. |
+| Accès aux données, article 40 | Procédures encadrées, finalités de recherche et garanties de confidentialité. |
+| Surveillance, article 56 | Compétence exclusive de la Commission pour le chapitre III, section 5. Respecter les compétences de l’État d’établissement pour les autres obligations. |
+
+L’[Arcom, répartition des compétences DSA](https://www.arcom.fr/espace-professionnel/reglement-sur-les-services-numeriques-ou-dsa-obligations-et-services-concernes) précise les responsabilités de la CNIL et de la DGCCRF. La France peut financer des investigations, accompagner les plaignants, organiser les transmissions et défendre une évolution européenne. Elle ne peut se substituer à la Commission pour imposer les obligations systémiques relevant de sa compétence exclusive.
+
+Le [DMA, règlement 2022/1925, articles 6 et 7](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32022R1925#page=37) distingue portabilité et interopérabilité de certaines communications interpersonnelles. Promettre la reconstruction intégrale du réseau social d’un utilisateur chez tout concurrent excède ce fondement.
+
+**Risque constitutionnel.** Le [Conseil constitutionnel, décision 2020-801 DC, commentaire officiel](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2020-801-dc) a sanctionné un dispositif dont les délais, sanctions et difficultés d’appréciation incitaient au retrait excessif. La [CEDH, Cengiz et autres contre Turquie, 2015](https://hudoc.echr.coe.int/?i=002-10983) a constaté une violation de l’article 10 à propos du blocage global de YouTube.
+
+Un contenu licite peut également contrevenir aux conditions contractuelles d’un service. La réparation doit distinguer erreur de droit, application incohérente du contrat et choix éditorial licite. Le programme ne peut garantir la remise en ligne de toute expression légale sur n’importe quelle plateforme privée.
+
+### 6.3. Indicateurs démocratiques opposables et limites
+
+| Résultat | Mesure proposée | Risque de mauvaise interprétation |
+|---|---|---|
+| Maîtrise des recommandations | Comptes tests capables de trouver, activer et conserver une option sans profilage, rapportés aux comptes éligibles. | Un classement sans profilage peut rester fortement sélectif. |
+| Protection des mineurs | Part exposée par âge et catégorie de contenu, répétitions pour 1 000 impressions, erreurs d’âge et déplacements d’usage. | Une visite peut s’arrêter à l’écran de contrôle. Les panels volontaires sous-représentent certains usages. |
+| Pluralisme | Concentration des impressions d’actualité par propriétaire et rédaction, portée des médias locaux, diversité à préférences comparables. | La diversité des domaines web surestime parfois celle des sources indépendantes. |
+| Contestabilité | Taux de recours, révisions parmi les dossiers clos, délai jusqu’au rétablissement effectif du compte et des revenus. | Une population qui conteste activement diffère des personnes découragées ou exclues. |
+| Recherche indépendante | Accès autorisés, données réellement livrées, délai, qualité et reproduction indépendante. | Une autorisation peut laisser les variables indispensables indisponibles. |
+| Libertés | Contenus licites supprimés à tort dans un échantillon indépendant, recours contre les autorités et décisions annulées. | L’absence de plainte peut résulter de l’autocensure. |
+
+La [Commission européenne, février 2026](https://digital-strategy.ec.europa.eu/en/news/two-years-digital-services-act-allows-50-million-content-moderation-decisions-platforms-be-reversed) relève près de 50 millions de décisions révisées parmi 165 millions contestées en interne. Une extrapolation de 30 % d’erreurs à l’ensemble de la modération serait injustifiée.
+
+L’[acte délégué européen sur l’accès aux données, 2025](https://digital-strategy.ec.europa.eu/en/library/delegated-act-data-access-under-digital-services-act-dsa) offre un fondement à la recherche indépendante. Conserver un contrôle des conflits d’intérêts, des possibilités de réidentification et des restrictions de publication.
+
+Au Royaume-Uni, [Ofcom, juillet 2026](https://www.ofcom.org.uk/online-safety/protecting-children/age-checks-helping-make-online-experiences-safer-for-uk-children-but-job-not-done-and-tech-industry-must-act-to-strengthen-protections) relève une progression de 25 % à 43 % des contrôles jugés très efficaces parmi les enfants interrogés ayant rencontré une demande de preuve d’âge, entre juillet 2025 et janvier 2026. Le recul reste insuffisant pour conclure à une réduction pluriannuelle des dommages. Les déplacements vers les services moins protecteurs et les erreurs de refus doivent être mesurés en France.
+
+### 6.4. Audit des moyens et de la taxe publicitaire
+
+Le fonctionnement central est correctement calculé à `250 × 100 000 € + 100 × 200 000 € + 8 × 1 M€ = 0,053 Md€`. Les équipements et l’assistance portent la dépense à 0,085 Md€.
+
+Les 250 postes doivent couvrir les juristes, économistes, ingénieurs, statisticiens, spécialistes des mineurs et responsables de la protection des données. Une dépendance excessive aux cabinets d’audit recréerait une asymétrie d’expertise. Les procédures judiciaires et la conservation des preuves peuvent également déborder l’enveloppe.
+
+Le [35e Observatoire de l’e-pub, SRI et Oliver Wyman, février 2026](https://www.sri-france.org/observatoire-epub/35eme-observatoire-de-le-pub/) estime le marché publicitaire numérique français à **12,4 Md€ en 2025**. Il s’agit d’une étude professionnelle représentant le secteur. La vente d’inventaires publicitaires et la rémunération nette des intermédiaires correspondent à des assiettes différentes.
+
+La base v1 de 6 Md€ implique de pouvoir taxer l’équivalent de 48 % du marché observé. Cette proportion reste à démontrer après neutralisation des flux internes, des achats d’espace et des reversements aux éditeurs.
+
+La taxe française existante sur certains services numériques cible notamment l’intermédiation et la publicité ciblée, avec des seuils de 750 M€ au niveau mondial et 25 M€ au niveau national. Son taux est de 3 %. Voir le [Code des impositions sur les biens et services, articles L453-64 à L453-66](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000044595989/LEGISCTA000048626231/2026-12-05/?anchor=LEGIARTI000048626235) et l’[article L453-70](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048626249/2024-01-01).
+
+L’article 43 du DSA prévoit également une redevance européenne de surveillance. Son produit ne finance pas automatiquement les moyens français. Le cumul de prélèvements appelle une analyse d’incidence et de proportionnalité, sans présumer une interdiction générale de taxer deux opérations économiquement proches.
+
+`[Estimation ordre de grandeur]` Si la base réellement dédupliquée tombe à 2 Md€, le taux de 0,5 % rapporte 0,010 Md€, portant le solde central à **−0,075 Md€**. Pour retrouver les 0,030 Md€ recherchés, il faudrait 1,5 % sur cette base.
+
+**Pivot préférable en cas d’assiette fragile.** Une contribution de 0,06 % sur 50 Md€ d’IS net simulé procurerait 0,030 Md€. Le financement intégral des 0,085 Md€ par cette voie demanderait 0,17 %. Les crédits doivent rester indépendants des sanctions prononcées et de l’identité des entreprises contrôlées.
+
+**Interdépendances.** `15-culture-tourisme-amenagement` suit les effets sur la visibilité et les recettes des médias. `10-securite-maintien-ordre` évalue les usages de l’identité. `09-justice-prisons` reçoit les contentieux. `11-drogues-addictions` conserve la compétence clinique. `07-education-recherche` garantit l’indépendance scientifique et `18-europe-politique-etrangere` porte les extensions législatives.
+
+## 7. Phasage, cumul et soutenabilité jusqu’en 2037
+
+### 7.1. Réconcilier le régime de croisière et le parc réellement acquis
+
+L’année 2032 se situe cinq ans après le lancement de 2027. La période inclusive 2027–2032 comporte six exercices budgétaires. La distinction doit être maintenue dans les cumuls.
+
+Pour A, l’existence de quatre lots renouvelés en 2032 suppose des achats antérieurs et une durée de vie cohérente. Le tableau suivant propose un test de cohérence comptable, sous hypothèse simplificatrice d’un lot par bloc et d’un renouvellement après cinq ans.
+
+| Année | Nouveaux lots productifs | Lots remplacés | Parc productif en début d’année | Acquisition productive, Md€ |
+|---|---:|---:|---:|---:|
+| 2027 | 4 | 0 | 0 | 0,400 |
+| 2028 | 1 | 0 | 4 | 0,100 |
+| 2029 | 1 | 0 | 5 | 0,100 |
+| 2030 | 2 | 0 | 6 | 0,200 |
+| 2031 | 2 | 0 | 8 | 0,200 |
+| 2032 | 6 | 4 | 10 | 0,900 |
+| **Cumul** | **16** | **4** | | **1,900** |
+
+`[Estimation ordre de grandeur]` Acquisition = lots nouveaux × 0,100 + lots remplacés × 0,075.
+
+Ce calendrier reproduit les postes productifs de 2032. Il suppose quatre acquisitions dès 2027, hypothèse exigeante au regard des délais de raccordement et de passation des marchés. Tout décalage reporte les remplacements.
+
+Avec seize blocs exploités en 2033 au lieu de dix, le fonctionnement annuel passerait de 0,400 à **0,520 Md€**, toutes choses égales par ailleurs. L’année 2032 ne constitue donc pas encore un régime stabilisé dans ce scénario. Entre 2033 et 2037, le remplacement des seize lots à 75 M€ représenterait **1,200 Md€** supplémentaires, hors secours territorial.
+
+### 7.2. Test commun de montée en charge
+
+Pour B, C et D, appliquer à titre de sensibilité une montée en charge de 10 %, 20 %, 40 %, 60 %, 80 % et 100 % du central de 2027 à 2032, soit 3,1 années équivalentes. Maintenir ensuite cinq années à pleine charge jusqu’en 2037.
+
+| Vision | Dépenses cumulées 2027–2032 | Recettes cumulées conditionnelles | Solde cumulé 2027–2032 | Solde cumulé 2027–2037 |
+|---|---:|---:|---:|---:|
+| B | 1,240 | 0 | −1,240 | −3,240 |
+| C | 1,042 | 0,484 | −0,558 | −1,458 |
+| D | 0,264 | 0,093 | −0,171 | −0,446 |
+
+`[Estimation ordre de grandeur]` Cumuls calculés avant arrondis par multiplication des flux centraux par 3,1 puis 8,1. Ces trajectoires supposent une montée en charge identique des recettes et des dépenses. Les prestations de C devront être recalculées par cohorte. Les investissements de premier équipement devront être remplacés par des échéanciers d’acquisition.
+
+Sans recette nouvelle, C coûterait **2,722 Md€** cumulés jusqu’en 2037 et D **0,689 Md€**, selon les mêmes conventions. Ces tests rendent visible le risque de financement sans affaiblir leurs objectifs respectifs.
+
+### 7.3. Dette, règles européennes et effets économiques
+
+Le [Conseil de l’Union européenne, recommandation du 21 janvier 2025](https://www.consilium.europa.eu/fr/press/press-releases/2025/01/21/stability-and-growth-pact-council-adopts-recommendations-to-countries-under-excessive-deficit-procedure/) a recommandé à la France de corriger son déficit excessif d’ici 2029, avec une croissance nominale des dépenses nettes limitée à 1,2 % en 2027 et 2028 puis 1,1 % en 2029. Actualiser la trajectoire applicable au moment de la programmation. Ces limites agrégées ne constituent pas un plafond sectoriel automatique.
+
+`[Estimation ordre de grandeur]` Chaque milliard supplémentaire d’encours financé à 3 %, 4 % ou 5 % représente respectivement 0,030, 0,040 ou 0,050 Md€ d’intérêts annuels en année pleine. Ces taux constituent des sensibilités, sans prétention à reproduire une cotation OAT observée. La consolidation devra utiliser les taux marginaux par maturité, les échéances et une convention cohérente de passage du nominal aux euros constants.
+
+Aucun multiplicateur macroéconomique n’est identifié avec assez de précision pour neutraliser les dépenses centrales. Les gains potentiels de capacité productive de A et B, la réduction des pertes administratives de C et les effets concurrentiels de D doivent rester des scénarios économiques séparés.
+
+## 8. Conditions finales de validation et garde-fous
+
+### 8.1. Différenciation des quatre visions
+
+A et B restent distinctes si A accepte de financer une technologie européenne temporairement moins compétitive, tandis que B conserve la liberté de choisir un fournisseur extérieur démontrant sa qualité et sa réversibilité.
+
+C et D partagent une exigence de contestabilité. C engage la responsabilité de la puissance publique envers l’administré. D limite le pouvoir des intermédiaires privés et celui des autorités chargées de les contrôler. Ces finalités justifient deux variantes autonomes.
+
+La résilience territoriale conserve sa place dans A. Une combinaison avec C exige une déduction des infrastructures, contrats et équipes de secours déjà financés. Aucune cinquième variante n’est nécessaire.
+
+### 8.2. Trois garde-fous par variante
+
+| Vision | Garde-fou industriel ou opérationnel | Garde-fou institutionnel et social | Garde-fou financier |
+|---|---|---|---|
+| **A** | Tester chaque année une migration complète et une reprise sans support extérieur, avec validation métier. | Séparer attribution du calcul, exploitation et évaluation. Publier refus, attente, clients indépendants et contraintes locales. | Conditionner chaque tranche à un inventaire des charges, un échéancier de renouvellement et une expertise indépendante du capital investi. |
+| **B** | Comparer les entreprises accompagnées à des entreprises de mérite comparable avec entrée différée. | Garantir le droit de suspendre l’usage, le temps de vérification et l’apprentissage sans assistant. | Contrôler les factures, les sociétés liées, les cumuls et le reste à charge. Réviser l’aide selon l’additionnalité observée. |
+| **C** | Suivre chaque parcours jusqu’au paiement et tester la procédure de secours lors d’une panne d’identité. | Garantir un agent habilité, un dépôt daté, une correction à la source et la révocation des mandats. | Budgéter les dossiers selon leur complexité et les prestations par cohorte. Maintenir une couverture sur ressources générales si la recette échoue. |
+| **D** | Auditer les recommandations, la preuve d’âge, les interfaces et un échantillon de décisions jamais contestées. | Séparer expertise, sanction et recours. Publier conflits d’intérêts, décisions annulées et suppressions excessives. | Garantir les crédits indépendamment des amendes, vérifier la déduplication fiscale et mesurer les coûts de conformité des entrants. |
+
+### 8.3. Vérifications encore nécessaires avant rédaction définitive
+
+- **Patrimoine financier.** Retrouver les centraux et bornes historiques de A, B et de la continuité territoriale, ainsi que l’assiette d’origine des 0,156 Md€ de C. Conserver les versions successives et leurs formules.
+- **Taxonomie.** Certifier les trois identifiants absents des notes accessibles et examiner leurs dépendances effectives. La matrice intersectorielle reste incomplète sur ce point.
+- **Capacités physiques.** Obtenir des devis par configuration, les contraintes de poste électrique, les bilans hydriques locaux et les obligations contractuelles de secours. La valeur de 100 M€ par lot demeure conventionnelle.
+- **Capacités humaines.** Documenter les jours d’intégration réellement nécessaires, le temps de traitement des dossiers atypiques, les rémunérations de recrutement et les effectifs déjà financés chez les autorités.
+- **Séries et comparaisons.** Réouvrir le rapport DINUM 2025, les travaux danois sur les rémunérations et les études expérimentales relatives au classement des contenus avant de reprendre leurs résultats détaillés. Préserver la distinction entre versions de travail et publications définitives.
+- **Droit futur.** Vérifier les régimes d’aide applicables après 2030, les dispositions consolidées du règlement IA, les éventuelles évolutions du DSA et du DMA, ainsi que le calendrier budgétaire européen effectivement applicable.
+- **Recettes et cumuls.** Obtenir les simulations fiscales sur déclarations individuelles anonymisées, les effets de comportement, les coûts de recouvrement et le rapprochement avec les mesures déjà portées par `12-fiscalite-finances-publiques`.
+
+**Verdict final.** Les quatre visions méritent d’être maintenues à leur échelle politique. A doit prouver son autonomie industrielle et son dimensionnement physique. B doit établir l’additionnalité des aides et le pouvoir réel des salariés. C doit financer la résolution des difficultés et les droits effectivement ouverts. D doit garantir la contestabilité des plateformes sans créer un pouvoir public de sélection des opinions. Les chiffrages v1 sont utilisables comme simulations conditionnelles. Leur certification macro-budgétaire exige encore les contrôles historiques, juridiques et opérationnels identifiés dans cet audit.

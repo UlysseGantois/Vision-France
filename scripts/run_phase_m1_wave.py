@@ -199,6 +199,36 @@ Retourne UNIQUEMENT le contenu Markdown complet révisé de `themes/{slug}/notes
     return _write_prompt(slug, "A1_etat_des_lieux", content)
 
 
+def _build_a2_complement_prompt(slug: str, brief_m1: str) -> Path:
+    theme_dir = REPO_ROOT / "themes" / slug
+    brief = (theme_dir / "brief.md").read_text(encoding="utf-8")
+    old_n2_lines = (theme_dir / "notes" / "02_benchmarks.md").read_text(encoding="utf-8").splitlines()
+    existing_headings = "\n".join([l for l in old_n2_lines if l.startswith(("# ", "## ", "### "))][:60])
+    charter = (REPO_ROOT / "AGENTS.md").read_text(encoding="utf-8")
+    content = f"""INSTRUCTION D'EXÉCUTION (PRIORITAIRE — COMPLÉMENT CIBLÉ `05_complement_v2.md`) :
+Environnement read-only avec recherche web (`--search`). Ne tente d'écrire aucun fichier.
+Retourne UNIQUEMENT le contenu Markdown d'un **complément ciblé** (`themes/{slug}/notes/05_complement_v2.md`, ~1 500 à 2 500 mots) qui complète `01_etat_des_lieux.md` et `02_benchmarks.md` existants SANS les réécrire.
+
+{brief_m1}
+
+## Consignes STRICTES
+1. Concentre tes recherches web **exclusivement** sur les visions écartées/édulcorées et les indicateurs non financiers manquants signalés dans le mandat Phase -1 ci-dessus.
+2. Apporte 2 à 3 études de cas étrangers comparables (résultats mesurés, effets secondaires, transposabilité France), 1 échec documenté si pertinent, et les chiffres/ordres de grandeur sourcés manquants (URLs primaires directes obligatoires, zéro `vertexaisearch`, zéro URL racine générique).
+3. Ne répète pas les sections déjà couvertes dans `02_benchmarks.md` (voir sommaire ci-dessous).
+
+---
+## Sommaire de `02_benchmarks.md` déjà acquis (ne pas dupliquer)
+{existing_headings}
+---
+## Brief `{slug}`
+{brief}
+---
+## Charte (rappel)
+{charter}
+"""
+    return _write_prompt(slug, "A2_complement", content)
+
+
 def _build_a2_prompt(slug: str, brief_m1: str) -> Path:
     theme_dir = REPO_ROOT / "themes" / slug
     brief = (theme_dir / "brief.md").read_text(encoding="utf-8")
@@ -302,19 +332,32 @@ def process_theme(theme_entry: dict[str, Any], python_exe: str) -> tuple[str, in
 
         # A2: benchmark-voisins (gpt-6.2-sol / medium / --search)
         if not _is_stage_done(slug, "A2"):
-            p_a2 = _build_a2_prompt(slug, brief_m1)
+            if verdict == "REFONTE_PARTIELLE":
+                p_a2 = _build_a2_complement_prompt(slug, brief_m1)
+                a2_out = notes_dir / "05_complement_v2.md"
+            else:
+                p_a2 = _build_a2_prompt(slug, brief_m1)
+                a2_out = notes_dir / "02_benchmarks.md"
             rc, msg = _run_codex(
                 slug, "A2", "exploration", "gpt-6.2-sol", "medium", True,
-                p_a2, notes_dir / "02_benchmarks.md", python_exe,
+                p_a2, a2_out, python_exe,
             )
             if rc != 0:
                 return (slug, rc, f"A2 failed: {msg}")
             _mark_stage_done(slug, "A2")
 
+        complement_path = notes_dir / "05_complement_v2.md"
+        complement_block = (
+            "\n\n---\n## Note 05 — Complément ciblé Phase -1\n"
+            + complement_path.read_text(encoding="utf-8")
+            if complement_path.is_file()
+            else ""
+        )
+
         # B: architecte-variantes (gpt-6.2-astra / high / --no-search)
         if not _is_stage_done(slug, "B"):
             base_b = pipeline_tools.build_b(slug).read_text(encoding="utf-8")
-            p_b = _write_prompt(slug, "B_variantes", brief_m1 + "\n\n---\n\n" + base_b)
+            p_b = _write_prompt(slug, "B_variantes", brief_m1 + "\n\n---\n\n" + base_b + complement_block)
             rc, msg = _run_codex(
                 slug, "B", "architecte_variantes", "gpt-6.2-astra", "high", False,
                 p_b, notes_dir / "03_variantes_v1.md", python_exe,
@@ -328,11 +371,16 @@ def process_theme(theme_entry: dict[str, Any], python_exe: str) -> tuple[str, in
             base_c = pipeline_tools.build_c(slug).read_text(encoding="utf-8")
             c_header = (
                 brief_m1
-                + "\n\n### RÈGLE ANTI-CENSURE POUR L'AVOCAT DU DIABLE\n"
+                + "\n\n### RÈGLE ANTI-CENSURE & EN-TÊTE STRUCTURÉ OBLIGATOIRE POUR L'AVOCAT DU DIABLE\n"
                 + "Soumets les 4 variantes à un crash-test impitoyable (effets pervers, droit UE/Constitution, chiffrages, exécutabilité), "
-                + "**MAIS** ne réduis jamais une vision de société à un micro-dispositif à solde nul : quand un financement est fragile, propose une assiette ou un arbitrage fiscal de rechange à l'échelle de la vision.\n\n---\n\n"
+                + "**MAIS** ne réduis jamais une vision de société à un micro-dispositif à solde nul : quand un financement est fragile, propose une assiette ou un arbitrage fiscal de rechange à l'échelle de la vision.\n\n"
+                + "**EN-TÊTE OBLIGATOIRE EN TOUT DÉBUT DE `04_critique.md` (30 lignes max) :**\n"
+                + "Commence impérativement le document par un bloc compact intitulé exactement `## Résumé structuré (handoff)` contenant ces trois puces :\n"
+                + "- **`objections_bloquantes`** : points juridiques, physiques ou arithmétiques rédhibitoires par variante.\n"
+                + "- **`risques_chiffrage`** : hypothèses optimistes, élasticités fragiles, coûts oubliés ou recettes dynamiques incertaines.\n"
+                + "- **`angles_morts_intersectoriels`** : effets de bord majeurs vers les 17 autres thèmes avec leurs IDs officiels (`taxonomy.json`).\n\n---\n\n"
             )
-            p_c = _write_prompt(slug, "C_critique", c_header + base_c)
+            p_c = _write_prompt(slug, "C_critique", c_header + base_c + complement_block)
             rc, msg = _run_codex(
                 slug, "C", "critique", "gpt-6.3-astra", "high", True,
                 p_c, notes_dir / "04_critique.md", python_exe,

@@ -1,912 +1,709 @@
 {
   "theme_id": "01-energie-climat",
   "titre": "Énergie et climat",
-  "date_generation": "2026-12-23",
+  "date_generation": "2026-12-21",
   "diagnostic_france": {
-    "constat_synthetique": "La France dispose d'une production électrique décarbonée à 95,2 % en 2025, mais les combustibles fossiles représentent encore 58,0 % de sa consommation finale énergétique. L'électrification des usages constitue donc un enjeu majeur de souveraineté, de compétitivité industrielle et de réduction des émissions. Les principaux obstacles sont le signal fiscal défavorable à l'électricité, les investissements simultanés dans les réseaux et le parc nucléaire, les pénuries de compétences techniques, l'insuffisance des flexibilités et les contraintes hydriques estivales. Le programme EPR2 ne devrait produire qu'à partir de 2038. Les incertitudes portent principalement sur les coûts complets des futurs systèmes électriques, l'évolution des assiettes fiscales fossiles, les prix ETS2 et les aléas industriels et climatiques. Le choix normatif central concerne la répartition des risques entre contribuables, consommateurs, investisseurs privés et collectivités territoriales.",
+    "constat_synthetique": "La France produit une électricité largement bas-carbone, mais les combustibles fossiles couvrent encore 58 % de son énergie finale à usage énergétique en 2025. Leur remplacement dépend des équipements des usagers, des raccordements et de la puissance disponible pendant les épisodes de froid, de faible vent ou de sécheresse. Les quatre variantes sont exclusives. Elles attribuent zéro TWh aux EPR2 en 2032 et en 2037. Aucune ne démontre la couverture de toutes les heures à service égal. Les soldes publics sont des comptes de conception partiels, avant rapprochement avec les engagements acquis fin 2026. Le format de sortie imposé utilise les identifiants de sa propre nomenclature et des champs différents du schéma fourni. Les quatre identifiants de variantes demandés sont conservés. Les références et leurs URL sont reprises du dossier sans vérification en ligne.",
     "chiffres_cles": [
       {
-        "indicateur": "Production électrique et part décarbonée",
-        "valeur": "547,5 TWh, dont 95,2 % décarbonés (521,1 TWh)",
+        "indicateur": "Production électrique métropolitaine et part bas-carbone",
+        "valeur": "547,5 TWh, dont 521,1 TWh bas-carbone, soit 95,2 %",
         "annee": "2025",
-        "source": "RTE, Bilan électrique 2025, publié en 2026",
+        "source": "RTE, Bilan électrique 2025, synthèse",
         "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese"
       },
       {
-        "indicateur": "Consommation électrique corrigée des effets climatiques",
-        "valeur": "451 TWh, soit +0,4 % par rapport à 2024 et −6 % par rapport à la moyenne pré-crise",
+        "indicateur": "Production électrique par filière",
+        "valeur": "373,0 TWh nucléaires, 62,4 TWh hydrauliques, 49,6 TWh éoliens et 32,9 TWh solaires",
         "annee": "2025",
-        "source": "RTE, Bilan électrique 2025, publié en 2026",
-        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese"
+        "source": "RTE, Bilan électrique 2025, production",
+        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production"
       },
       {
-        "indicateur": "Exportations nettes d'électricité",
-        "valeur": "92,3 TWh",
+        "indicateur": "Consommation électrique et pointe hivernale",
+        "valeur": "446,2 TWh bruts, 451 TWh corrigés du climat et 88 GW le 14 janvier à 9 heures",
         "annee": "2025",
-        "source": "RTE, Bilan électrique 2025, échanges transfrontaliers",
-        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/echanges"
+        "source": "RTE, Bilan électrique 2025, consommation",
+        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/consommation"
       },
       {
-        "indicateur": "Solde commercial électrique",
-        "valeur": "+5,5 Md€",
+        "indicateur": "Énergie finale à usage énergétique et part fossile",
+        "valeur": "1 495 TWh observés et 1 533 TWh corrigés du climat. Les fossiles représentent 58 % des usages, dont 55,6 points directs et 2,4 indirects.",
         "annee": "2025",
-        "source": "SDES, Bilan énergétique provisoire 2025",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9287/download?inline="
-      },
-      {
-        "indicateur": "Intensité carbone directe de la production électrique",
-        "valeur": "19,6 gCO₂éq/kWh. À 547,5 TWh le produit donne 10,731 Mt. L’agrégat de 10,9 Mt publié séparément par RTE n’est pas reconstitué par ces valeurs arrondies. Aucun de ces chiffres ne sert au bilan marginal.",
-        "annee": "2025",
-        "source": "RTE, Bilan électrique 2025, émissions",
-        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/emissions"
-      },
-      {
-        "indicateur": "Prix spot moyen et nombre d'heures à prix négatif",
-        "valeur": "61 €/MWh et 513 heures négatives, contre 352 heures en 2024",
-        "annee": "2025",
-        "source": "RTE, Bilan électrique 2025, prix",
-        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/prix"
-      },
-      {
-        "indicateur": "Part des combustibles fossiles dans la consommation finale énergétique",
-        "valeur": "58,0 %, dont 2,4 points indirects",
-        "annee": "2025, provisoire",
-        "source": "SDES, Chiffres clés de l'énergie, édition 2026",
+        "source": "SDES, Chiffres clés de l’énergie, édition 2026, consommation finale par secteur",
         "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/7-consommation-finale-denergie-par-secteur"
       },
       {
-        "indicateur": "Taux d'indépendance énergétique",
-        "valeur": "62,7 %",
+        "indicateur": "Facture énergétique extérieure nette",
+        "valeur": "45,8 Md€ après déduction de 5,5 Md€ d’excédent électrique",
         "annee": "2025",
-        "source": "SDES, Bilan énergétique provisoire de la France en 2025, publié en 2026",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9287/download?inline="
+        "source": "SDES, Facture énergétique extérieure 2025, page 3",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9287/download?inline=#page=3"
       },
       {
-        "indicateur": "Émissions territoriales de gaz à effet de serre hors UTCATF",
-        "valeur": "359 MtCO₂e, soit −2,1 % par rapport à 2024 (estimation arrondie)",
-        "annee": "2025, estimation",
-        "source": "Citepa, Rapport Secten 2026",
-        "url": "https://www.citepa.org/le-rapport-secten-edition-2026-est-en-ligne/"
+        "indicateur": "Solde physique des échanges électriques",
+        "valeur": "92,3 TWh d’exportations nettes, après 89,0 TWh en 2024",
+        "annee": "2025",
+        "source": "RTE, Bilan électrique 2025, synthèse",
+        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese"
       },
       {
-        "indicateur": "Empreinte carbone de la demande finale",
-        "valeur": "571 MtCO₂e, soit 8,3 tCO₂e par habitant et 52 % d'émissions importées",
+        "indicateur": "Prix de gros moyen et fréquence des prix négatifs",
+        "valeur": "61 €/MWh et 513 heures à prix négatif, contre 352 heures en 2024",
         "annee": "2025",
-        "source": "SDES, Empreinte carbone de la France de 1990 à 2025",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2025"
+        "source": "RTE, Bilan électrique 2025, synthèse",
+        "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese"
       },
       {
-        "indicateur": "Prix finaux de l'électricité",
-        "valeur": "254,6 €/MWh TTC pour les ménages et 148,8 €/MWh HTVA pour les entreprises",
+        "indicateur": "Prix moyen de détail de l’électricité",
+        "valeur": "254,6 €/MWh TTC pour les ménages et 148,8 €/MWh hors TVA pour les entreprises",
         "annee": "2025",
-        "source": "SDES, Prix de l'électricité en France et dans l'Union européenne en 2025",
+        "source": "SDES, Prix de l’électricité en France et dans l’Union européenne en 2025",
         "url": "https://www.statistiques.developpement-durable.gouv.fr/prix-de-lelectricite-en-france-et-dans-lunion-europeenne-en-2025"
       },
       {
-        "indicateur": "Coût complet du parc nucléaire historique",
-        "valeur": "60,3 € constants 2026/MWh pour la période 2026–2028",
-        "annee": "2025–2026",
-        "source": "CRE, Évaluation des coûts complets de production des centrales électronucléaires historiques",
-        "url": "https://www.cre.fr/actualites/toute-lactualite/la-commission-de-regulation-de-lenergie-publie-son-evaluation-des-couts-complets-de-production-de-lelectricite-au-moyen-des-centrales-electronucleaires-historiques-pour-la-periode-2026-2028.html"
-      },
-      {
-        "indicateur": "Revenus nucléaires prévisionnels et activation du VNU",
-        "valeur": "65,63 €/MWh de revenus prévisionnels et minoration tarifaire proposée nulle pour 2027",
-        "annee": "2026",
-        "source": "CRE, Délibération n° 2026-224 du 19 novembre 2026",
-        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261119_2026-224_Proposition_TU_2027.pdf#page=3"
-      },
-      {
-        "indicateur": "Devis du programme de six EPR2 et calendrier",
-        "valeur": "72,8 Md€ constants 2020 de devis conditionnel, première mise en service visée en 2038",
-        "annee": "Décembre 2026",
-        "source": "EDF, Décision finale d'investissement EPR2 du 10 décembre 2026",
-        "url": "https://www.edf.fr/sites/groupe/files/epresspack/15007/CP-EDF-FID-EPR2-10.12.2026.pdf"
-      },
-      {
-        "indicateur": "Prélèvements bruts d'eau douce",
-        "valeur": "29,4 milliards de m³ hors hydroélectricité en France. Sur 28,9 milliards en métropole, 45 % pour le refroidissement des centrales et 10 % pour l’agriculture.",
-        "annee": "2023, publication 2026",
-        "source": "SDES, Prélèvements d'eau douce par usage en France en 2023",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023"
-      },
-      {
-        "indicateur": "Consommation nette d'eau douce",
-        "valeur": "3,8 milliards de m³ en métropole hors canaux et hydroélectricité, dont 61 % pour l’agriculture et 11 % pour les centrales électriques",
-        "annee": "2023",
-        "source": "SDES, Prélèvements de ressources naturelles en France, état des connaissances 2025 publié en 2026",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9280/download?inline="
-      },
-      {
-        "indicateur": "Prélèvements agricoles estimés forfaitairement",
-        "valeur": "23 % des volumes agricoles prélevés",
-        "annee": "2023, publication 2026",
-        "source": "SDES, Prélèvements d'eau douce par usage en France en 2023",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023"
-      },
-      {
-        "indicateur": "Facture énergétique extérieure nette",
-        "valeur": "45,8 Md€",
-        "annee": "2025, provisoire",
-        "source": "SDES, Bilan énergétique provisoire 2025",
-        "url": "https://www.statistiques.developpement-durable.gouv.fr/media/9287/download?inline="
-      },
-      {
-        "indicateur": "Investissements climatiques annuels",
-        "valeur": "102 Md€, en recul de 5 % par rapport à 2023",
+        "indicateur": "Chaleur livrée aux abonnés des réseaux",
+        "valeur": "28,3 TWh après pertes et échanges entre réseaux",
         "annee": "2024",
-        "source": "I4CE, Panorama des financements climat, édition 2025, think tank spécialisé dans la transition climatique",
-        "url": "https://www.i4ce.org/wp-content/uploads/2025/07/Panorama-des-financements-climat-Edition-2025_.pdf"
+        "source": "SDES, Les réseaux de chaleur et de froid en 2024",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/les-reseaux-de-chaleur-et-froid-en-2024"
       },
       {
-        "indicateur": "Population de référence pour le dividende climatique",
-        "valeur": "69,082 millions d'habitants",
-        "annee": "Janvier 2026",
-        "source": "Insee, Statistiques de population",
-        "url": "https://www.insee.fr/fr/statistiques/5225246"
-      },
-      {
-        "indicateur": "Charges de service public de l'énergie",
-        "valeur": "12,3 Md€ de charges prévisionnelles après réévaluation",
-        "annee": "2026",
-        "source": "CRE, Réévaluation des charges de service public de l'énergie pour 2026",
-        "url": "https://www.cre.fr/actualites/nos-lettres-dinformation/la-cre-publie-sa-premiere-evaluation-des-charges-de-service-public-de-lenergie-pour-2027-et-sa-reevaluation-pour-2026.html"
-      },
-      {
-        "indicateur": "Dépenses fiscales défavorables de la catégorie transports du Budget vert",
-        "valeur": "3,1 Md€ sur 4,1 Md€ de dépenses défavorables de cette catégorie, périmètre partiel",
-        "annee": "PLF 2027, octobre 2026",
-        "source": "Ministère du Budget, Budget vert, octobre 2026",
-        "url": "https://www.budget.gouv.fr/documentation/file-download/34522"
-      },
-      {
-        "indicateur": "Projets soutenus par le Fonds Chaleur",
-        "valeur": "1 200 projets aidés, distincts des capacités effectivement mises en service",
-        "annee": "2025",
-        "source": "ADEME, Bilan du Fonds Chaleur 2025",
-        "url": "https://www.ademe.fr/presse/communique-national/bilan-du-fonds-chaleur-2025-1200-projets-aides-pour-sortir-des-energies-fossiles/"
+        "indicateur": "Débits moyens interannuels à Gien–Vieux Pont",
+        "valeur": "475 m³/s en janvier et 88,9 m³/s en août. Le débit de transit ne détermine pas à lui seul le volume attribuable aux usagers.",
+        "annee": "1984–2026",
+        "source": "HydroPortail, station de Gien–Vieux Pont, synthèse hydrologique",
+        "url": "https://hydro.eaufrance.fr/stationhydro/K418001010/synthese"
       }
     ],
     "idees_recues_debunkees": [
       {
-        "idee_recue": "Le marché européen impose systématiquement aux Français un prix de l'électricité indexé sur le gaz.",
-        "realite_empirique": "Le prix spot français moyen atteint 61 €/MWh en 2025 et les prix finaux restent sous la moyenne européenne. La fixation marginale des prix expose néanmoins les consommateurs aux pointes de tension et aux cycles du marché de gros.",
-        "source": "RTE, Bilan électrique 2025, https://analysesetdonnees.rte-france.com/bilan-electrique-2025/prix et SDES, prix 2025 publiés en 2026, https://www.statistiques.developpement-durable.gouv.fr/prix-de-lelectricite-en-france-et-dans-lunion-europeenne-en-2025"
+        "idee_recue": "Une électricité bas-carbone à plus de 95 % signifie que la transition énergétique française est presque achevée.",
+        "realite_empirique": "En 2025, les fossiles couvrent encore 58 % de l’énergie finale à usage énergétique. Le bénéfice climatique de l’électrification dépend du combustible réellement remplacé à service comparable.",
+        "source": "RTE, Bilan électrique 2025, synthèse. SDES, Chiffres clés de l’énergie 2026, consommation finale par secteur."
       },
       {
-        "idee_recue": "Le faible coût du nucléaire historique démontre que le nucléaire neuf est systématiquement moins coûteux que les renouvelables.",
-        "realite_empirique": "Le coût complet de 60,3 €/MWh concerne les réacteurs historiques. Les six EPR2 présentent un devis de 72,8 Md€ constants 2020 et une première mise en service visée en 2038. La comparaison avec les renouvelables doit intégrer les réseaux, les flexibilités, les coûts du capital et les aléas de construction.",
-        "source": "CRE, Évaluation des coûts historiques 2026–2028, https://www.cre.fr/actualites/toute-lactualite/la-commission-de-regulation-de-lenergie-publie-son-evaluation-des-couts-complets-de-production-de-lelectricite-au-moyen-des-centrales-electronucleaires-historiques-pour-la-periode-2026-2028.html ; EDF, communiqué du 10 décembre 2026, https://www.edf.fr/sites/groupe/files/epresspack/15007/CP-EDF-FID-EPR2-10.12.2026.pdf"
+        "idee_recue": "Le gaz détermine en permanence la facture électrique des consommateurs français.",
+        "realite_empirique": "En 2025, le marché de gros français a connu 513 heures à prix négatif. La facture de détail dépend aussi des contrats de couverture, des tarifs de réseau, de la fiscalité et de l’abonnement.",
+        "source": "RTE, Bilan électrique 2025, synthèse. SDES, Prix de l’électricité en France et dans l’Union européenne en 2025."
       },
       {
-        "idee_recue": "Les centrales nucléaires sont les principales responsables de la consommation d'eau douce en France.",
-        "realite_empirique": "Les centrales électriques représentent 45 % des prélèvements bruts métropolitains hors hydroélectricité et environ 11 % de la consommation nette, contre 61 % pour l'agriculture. Les contraintes locales de température des rejets, d'évaporation et de débit demeurent déterminantes en période d'étiage.",
-        "source": "SDES, Prélèvements d'eau douce en 2023, publication 2026, https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023 et SDES, ressources naturelles, 2026, https://www.statistiques.developpement-durable.gouv.fr/media/9280/download?inline="
+        "idee_recue": "Le coût du nucléaire historique permet de connaître le prix de l’électricité des futurs EPR2.",
+        "realite_empirique": "La CRE estime le coût complet du parc historique à 60,3 € constants 2026 par MWh pour 2026–2028. Le coût d’une nouvelle série dépend du devis, de la durée du chantier, du financement et de la disponibilité future des installations.",
+        "source": "CRE, Évaluation des coûts complets du parc historique, 2025. Cour des comptes, La filière EPR, 2025."
       },
       {
-        "idee_recue": "La France a pratiquement achevé sa décarbonation grâce à son parc électrique.",
-        "realite_empirique": "L'électricité est décarbonée à 95,2 %, tandis que les fossiles représentent encore 58,0 % de l'énergie finale et que 52 % de l'empreinte carbone nationale provient d'émissions importées.",
-        "source": "RTE, Bilan électrique 2025, https://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese ; SDES, Consommation finale, https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/7-consommation-finale-denergie-par-secteur et SDES, empreinte 2025, https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2025"
+        "idee_recue": "Une baisse de la consommation annuelle suffit à garantir la sécurité d’approvisionnement.",
+        "realite_empirique": "En 2025, la consommation corrigée du climat reste environ 6 % sous la moyenne 2014–2019, avec une pointe de 88 GW. La durée des réserves, les contraintes locales et la reprise des usages différés déterminent la couverture des pointes successives.",
+        "source": "RTE, Bilan électrique 2025, consommation. RTE, Bilan électrique 2023, flexibilités."
       },
       {
-        "idee_recue": "La suppression des niches fiscales défavorables à l'environnement suffirait à financer intégralement la transition.",
-        "realite_empirique": "Le Budget vert recense 3,1 Md€ de dépenses fiscales défavorables au titre des transports dans le PLF 2027. Leur rendement après suppression dépendrait des comportements. Les besoins supplémentaires d'investissement climatique estimés par I4CE atteignent 87 Md€ par an vers 2030, avec une composante publique estimée entre 18 et 52 Md€. La suppression des niches expose également certains secteurs à des pertes de compétitivité.",
-        "source": "Budget vert, octobre 2026, https://www.budget.gouv.fr/documentation/file-download/34522 ; I4CE, Panorama 2025, https://www.i4ce.org/wp-content/uploads/2025/07/Panorama-des-financements-climat-Edition-2025_.pdf"
-      },
-      {
-        "idee_recue": "Le bouclier tarifaire protégeant les consommateurs constitue une solution durable et sans effets secondaires.",
-        "realite_empirique": "Les dispositifs de crise ont amorti la hausse des prix, pour un coût cumulé estimé à près de 72 Md€ bruts et 36 Md€ nets prévisionnels sur 2021–2024. Leur ciblage initial limité a pesé sur les finances publiques et atténué les incitations à la sobriété.",
-        "source": "Cour des comptes, Mesures exceptionnelles de lutte contre la hausse des prix de l'énergie, mars 2024, https://www.ccomptes.fr/sites/default/files/2024-03/20240315_synthese-Mesures-exceptionnelles-lutte-contre-hausse-prix-energie.pdf"
-      },
-      {
-        "idee_recue": "La baisse récente de la consommation électrique dispense de renforcer les réseaux et les capacités de production.",
-        "realite_empirique": "La consommation électrique corrigée atteint 451 TWh en 2025, en recul de 6 % par rapport à la moyenne pré-crise. Cette évolution reflète aussi les effets des prix et du recul industriel. La substitution des usages fossiles peut accroître les besoins électriques malgré les gains d'efficacité énergétique.",
-        "source": "RTE, Bilan électrique 2025, https://analysesetdonnees.rte-france.com/bilan-electrique-2025/synthese ; SDES, Consommation finale, https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/7-consommation-finale-denergie-par-secteur"
+        "idee_recue": "Les volumes de chaleur annoncés lors de l’attribution des aides sont déjà livrés aux abonnés.",
+        "realite_empirique": "Les réseaux ont livré 28,3 TWh en 2024. Les projets soutenus en 2025 représentent 3,5 TWh par an de production attendue. Les dates de mise en service, les pertes et les compteurs des abonnés permettent de mesurer les livraisons supplémentaires.",
+        "source": "SDES, Les réseaux de chaleur et de froid en 2024. ADEME, Bilan du Fonds Chaleur 2025."
       }
     ]
   },
   "variantes": [
     {
-      "id": "nucleaire-pilotable",
-      "nom": "Parc pilotable sous conditions",
-      "axe_strategique": "Planification nationale des capacités pilotables et engagement conditionnel du bilan souverain",
-      "vision_directrice": "Préserver une capacité industrielle nationale de construction nucléaire en série et prolonger, sous contrôle indépendant de sûreté, la disponibilité du parc historique. L'État assume une partie du risque financier de long terme pour sécuriser les capacités pilotables bas-carbone. L'arbitrage accepte une exposition asymétrique des contribuables et une hausse immédiate de la fiscalité du gaz. La production des EPR2 intervient à partir de 2038 selon le calendrier annoncé, tandis que les premiers bénéfices proviennent de la disponibilité du parc existant, des compétences et de la priorité donnée à la maintenance.",
+      "id": "renouvellement-nucleaire-en-serie",
+      "nom": "Renouvellement nucléaire en série",
+      "axe_strategique": "Commande industrielle nationale et financement public de long terme",
+      "vision_directrice": "Engager une série de six EPR2 pour préserver les compétences de construction et préparer le remplacement du parc après 2037. D’ici là, la cible de 380 TWh nucléaires en 2037 dépend entièrement des réacteurs existants, Flamanville 3 compris, de leur maintenance et des décisions de sûreté. L’État accepte une exposition financière avant la première livraison.",
       "mecanismes_concrets": [
         {
-          "nom": "Financement garanti et bonifié des EPR2",
-          "description": "Mobiliser un prêt du Fonds d'épargne couvrant 60 % du devis des six EPR2, garanti par l'État et rémunéré à 0 % pendant la construction puis 3 % en exploitation. Conditionner chaque tranche à un audit indépendant du coût à terminaison et prévoir un CfD de 40 ans autour de 100 € constants 2024/MWh après la mise en service visée en 2038. L’entrée en vigueur du prêt exige la garantie autorisée en loi de finances et l’autorisation européenne. Contre-expertise et nouveau vote pour étendre la garantie si l’écart prévisible dépasse 10 % du devis de tranche.",
-          "instrument": "incitation_marche"
-        },
-        {
-          "nom": "Priorité aux arrêts programmés du parc historique",
-          "description": "Réserver par site les équipes de maintenance, les pièces et les essais avant de mobiliser les fournisseurs sur le neuf. L’audit trimestriel des postes critiques conditionne le prochain lot réversible, sans préjuger des décisions de sûreté. Les plateformes de contrats privés relèvent de la variante contrats-flexibilite.",
+          "nom": "Revue indépendante de chaque paire de réacteurs",
+          "description": "Publier le coût prévisionnel à terminaison, les écarts de calendrier, les qualifications acquises et les équipes réservées à la maintenance du parc en service. Préserver l’autonomie de décision de l’ASNR.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Qualification professionnelle et contrôle indépendant",
-          "description": "Financer 6 000/9 000/12 000 places annuelles de certification à 20 000 € par place et 400/600/800 ETP d'expertise et de surveillance à 100 000 € par ETP. Conditionner une partie du paiement des formations à la qualification et à l'embauche effective, en préservant l'indépendance de l'ASNR. Répartir au centre 3 600 places de soudage, 2 700 de contrôle et 2 700 de génie civil entre Penly, Gravelines et Bugey (3 000 par bassin). Suivre entrants, placements à six mois et transferts internes séparément par ancienneté.",
-          "instrument": "organisation_etat"
-        },
-        {
-          "nom": "Adaptation hydrique et thermique du parc historique",
-          "description": "Cofinancer 10/15/20 lots annuels de 10 M€ pour les tours hybrides, prises d'eau et aménagements limitant les indisponibilités estivales, sous réserve de préserver les usages prioritaires de l'eau potable.",
+          "nom": "Formation, essais et financement de la série",
+          "description": "Équiper les centres publics de formation et d’essais. Contractualiser la bonification du prêt et publier séparément les tirages, les intérêts, l’encours et les garanties.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Majoration de l'accise normale sur le gaz",
-          "description": "Augmenter de 4 €/MWh l'accise sur une assiette taxable de 101/152/203 TWh, hors volumes exonérés, tarifs réduits, usages ETS1 et matières premières, afin de financer les charges publiques du programme.",
+          "nom": "Conditions de poursuite des commandes",
+          "description": "Conditionner chaque engagement à la maturité des plans, à la qualification des fournisseurs et à des solutions autorisables pour l’eau, les combustibles usés et les déchets. Exiger des engagements industriels de consommation avant de réserver durablement des capacités.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Majoration différentielle de l’accise sur le gaz",
+          "description": "Soumettre au Parlement une hausse centrale de 2 €/MWh. Présenter la charge par profil de consommation et le besoin de financement général si le Parlement retient un taux nul.",
           "instrument": "fiscalite"
+        },
+        {
+          "nom": "Partage contractuel des risques de chantier",
+          "description": "Soumettre le soutien au contrôle européen des aides et négocier la répartition des surcoûts, des défauts de livraison et du risque de prix après démarrage.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Finlande",
-          "politique": "Olkiluoto 3, financement associant les consommateurs industriels",
-          "resultat_observe": "Production régulière depuis 2023, 10,38 TWh en 2025 avec 82,6 % de disponibilité. Le partage contractuel du débouché n’a pas supprimé les retards de construction.",
-          "condition_transposition_france": "Associer les acheteurs industriels aux débouchés futurs tout en conservant une surveillance indépendante des coûts et des capacités de réalisation.",
-          "source": "TVO, Olkiluoto produced about a quarter of Finnish electricity in 2025, publication de 2026",
-          "url": "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2026/olkiluotoproducedaboutaquarteroffinnishelectricityin2025.html"
-        },
-        {
-          "pays": "Finlande",
-          "politique": "Échec du calendrier et du coût initial d'Olkiluoto 3",
-          "resultat_observe": "Mise en service régulière en 2023 au lieu de 2009, avec un coût de construction estimé à 9,5 Md€ fin 2023 contre 2,3 Md€ en 2003, en euros historiques.",
-          "condition_transposition_france": "Exiger une maturation suffisante des études, des audits indépendants à chaque tranche et un contrôle de disponibilité des fournisseurs et des équipes qualifiées.",
-          "source": "Cour des comptes, La filière EPR, une dynamique nouvelle, des risques persistants, 2025",
+          "politique": "Construction de l’EPR d’Olkiluoto 3 avec participation d’acheteurs industriels et engagement initial sur le prix et la date.",
+          "resultat_observe": "La production régulière a commencé en 2023 pour une mise en service initialement prévue en 2009. Le coût hors financement estimé à 2,3 Md€ en 2003 atteint 9,5 Md€ fin 2023, en références monétaires différentes. Le fournisseur a absorbé des pertes importantes.",
+          "condition_transposition_france": "Vérifier la maturité des plans avant la duplication, la solidité des fournisseurs et les engagements des acheteurs. Distinguer les surcoûts de construction des frais financiers.",
+          "source": "Cour des comptes, présentation du rapport sur la filière EPR, 2025",
           "url": "https://www.ccomptes.fr/en/documents/73293"
         },
         {
           "pays": "Allemagne",
-          "politique": "Fermeture de capacités nucléaires opérationnelles après Fukushima",
-          "resultat_observe": "Une étude sur données horaires estime des coûts sociaux supplémentaires de 3 à 8 Md€ par an liés principalement au recours au charbon et aux importations ainsi qu'aux dommages sanitaires et climatiques associés.",
-          "condition_transposition_france": "Subordonner les fermetures de capacités historiques à la disponibilité effective de substituts décarbonés et au respect des exigences de sûreté.",
+          "politique": "Fermetures nucléaires accélérées après Fukushima.",
+          "resultat_observe": "L’analyse horaire des fermetures identifie un recours accru au charbon et aux importations. Les auteurs évaluent les dommages sociaux supplémentaires à 3 à 8 Md€ par an dans le contexte étudié, avec une forte sensibilité à la valorisation des effets sanitaires.",
+          "condition_transposition_france": "Comparer, pour chaque réacteur, les travaux nécessaires à sa prolongation et le moyen de remplacement disponible à chaque heure. Intégrer les émissions chez les voisins et les décisions de sûreté.",
           "source": "Jarvis, Deschenes et Jha, Journal of the European Economic Association, 2022",
-          "url": "https://www.olivierdeschenes.org/uploads/1/3/6/6/136668153/jdj_2022.pdf#page=29"
+          "url": "https://doi.org/10.1093/jeea/jvac007"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants parmi les fournisseurs de la filière, les salariés qualifiés et les équipes affectées à la maintenance du parc existant.",
-        "Perdants : consommateurs de gaz soumis à une accise supplémentaire dès 2028 et contribuables exposés aux garanties publiques.",
-        "Risque politique et budgétaire assumé : engager des ressources publiques avant la production des EPR2 et supporter un éventuel dérapage industriel.",
-        "Risque social : concurrence entre les chantiers neufs et la maintenance du parc historique pour les compétences rares, ainsi que pression sur le logement dans les bassins de chantier."
+        "Gagnants potentiels, les bassins nucléaires, les fournisseurs qualifiés et les industriels consommant en continu bénéficient d’une visibilité accrue sur les commandes et les contrats.",
+        "Perdants potentiels, les contribuables supportent le risque de chantier et les locataires chauffés au gaz contribuent au financement avant la livraison des réacteurs.",
+        "Risque politique et social, les sites d’accueil concentrent les emprises, les contraintes de refroidissement et la gestion de l’aval du cycle. Une dérive des coûts peut fragiliser durablement le soutien au programme."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.41,
-        "depenses_central": 0.69,
-        "depenses_max": 0.97,
-        "recettes_min": 0.404,
-        "recettes_central": 0.608,
-        "recettes_max": 0.812,
-        "solde_net_central": -0.082,
+        "depenses_min": 0.96,
+        "depenses_central": 1.2,
+        "depenses_max": 1.44,
+        "recettes_min": 0.32,
+        "recettes_central": 0.4,
+        "recettes_max": 0.48,
+        "solde_net_central": -0.8,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ 2026 par an, écarts directs SEC 2010 en 2032 après exclusion des financements acquis. Fonctionnement 0,16/0,24/0,32 pour 400/600/800 ETP à 100 k€ et 6 000/9 000/12 000 places à 20 k€. Investissement APU nul. Transferts 0,25/0,45/0,65 pour 10/15/20 lots à 10 M€ et 5/10/15 Md€ d’encours moyen à 3 points de bonification. Dépenses 0,41/0,69/0,97. Gaz normal net de substitutions 101/152/203 TWh × 4 €/MWh soit 0,404/0,608/0,812. Base centrale avant hausse de 154 TWh × 0,99 = 152,46 TWh. Le gaz des centrales électriques est déjà exclu. Solde apparié rangé −0,158/−0,082/−0,006, croisé −0,566/−0,082/+0,402. Reliquat à couvrir en loi de finances. Aucun financement par le VNU. Tirages CDC garantis hors solde 2/4/6 en 2032, soit 60 % des travaux éligibles. Au centre, 0,8/1,6/2,4/3,2/4 entre 2028 et 2032. Stock fin 2032 de 12, moyenne de 10. À 4 par an de 2033 à 2037 sans amortissement, stock final de 32, moyen de 30, bonification de 0,90 en 2037, solde −0,682 à autres postes fixes. CfD et partage des risques suivis séparément."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 100 expertises × 1 M€ = 0,10. Investissement de 50 lots × 10 M€ = 0,50. Transfert de bonification de 20 Md€ × 3 % = 0,60. Accise supplémentaire de 200 TWh × 2 €/MWh = 0,40. Bornes à 80 % et 120 % des volumes centraux. Le principal des nouveaux prêts de 4 Md€ et les garanties conditionnelles sont hors solde. Les investissements couverts tous financeurs confondus atteignent 17,10 Md€ au centre. Si la bonification est déjà intégralement financée, le solde additionnel des autres lignes serait de −0,20 Md€. Le rapprochement avec les engagements de décembre 2026 reste à établir."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "positif",
-          "explication": "Les commandes industrielles, la qualification technique et la disponibilité du parc existant soutiennent l'activité et les capacités productives. Le rendement du capital engagé dépend fortement de la maîtrise des délais et des coûts de construction."
+          "tendance": "incertain",
+          "explication": "Les commandes peuvent soutenir les capacités industrielles nationales. Les retards, les importations de composants et la concurrence pour les techniciens réduisent le gain potentiel."
         },
         "inflation": {
           "tendance": "positif",
-          "explication": "L’accise gaz renchérit les combustibles. La production de la nouvelle série ne peut amortir cet effet aux deux horizons retenus."
+          "explication": "La majoration du gaz exerce une pression haussière directe sur les factures concernées. L’effet ultérieur des contrats électriques dépend des coûts de livraison."
         },
         "emploi": {
           "tendance": "positif",
-          "explication": "La qualification professionnelle et les commandes aux sous-traitants soutiennent l'emploi technique et industriel, sous réserve de limiter les effets d'éviction sur les métiers de maintenance."
+          "explication": "La série soutient les métiers de construction, d’essais et de maintenance si les formations augmentent le nombre de professionnels qualifiés."
         },
         "emissions_ges": {
           "tendance": "negatif",
-          "explication": "[Estimation ordre de grandeur] Référence territoriale commune hors UTCATF de 359 × 0,98^(année − 2025), soit 311,66/281,71 MtCO₂e en 2032/2037, sans production EPR2. 0,185/0,370 MtCO₂e évitées par an. 5 puis 10 ensembles de travaux préservent chacun 500 MW pendant 400 h, soit 1 TWh en 2032 et 2 TWh en 2037. La moitié évince du gaz français à 0,37 t/MWh. Gain nul si la disponibilité ne contraint pas le parc ou si seuls les exports augmentent. Si toute l’érosion d’assiette induite par le prix du gaz est de la sobriété sans énergie de remplacement, une sensibilité distincte ajoute 0,277 Mt en 2032."
+          "explication": "La trajectoire vise 80 TWh de combustibles remplacés directement par électrification en 2037. Le résultat dépend de la disponibilité du parc existant et des moyens de secours."
         },
         "inegalites": {
-          "tendance": "positif",
-          "explication": "L’accise gaz pénalise les ménages captifs du chauffage fossile, alors que les emplois qualifiés se concentrent dans les bassins des chantiers."
+          "tendance": "incertain",
+          "explication": "Les emplois se concentrent dans les bassins industriels. Les ménages captifs du gaz paient la majoration selon leur consommation et leur capacité de conversion."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Décision finale de compatibilité de l'aide d'État EPR2 au titre de l'article 107 §3 c) TFUE, procédure IP/26/744. Suspendre les engagements irrévocables jusqu'à cette décision.",
-          "Les CEEAG 2022 excluent le nucléaire de leur champ. Le dispositif doit suivre la procédure européenne pertinente pour le soutien nucléaire.",
-          "Respect de l'article 19 quinquies du règlement (UE) 2024/1747 en matière de soutien direct aux prix du nucléaire neuf à partir du 17 juillet 2027.",
-          "Modification de l'accise gaz par loi de finances et respect de la directive 2003/96/CE.",
-          "Maintien de l'indépendance de l'ASNR conformément à l'article L. 592-1 du code de l'environnement.",
-          "Suivi des garanties, bonifications et éventuelles requalifications selon le SEC 2010. Le VNU demeure légalement affecté aux minorations tarifaires."
+          "Une autorisation européenne ou une dispense applicable doit couvrir le prêt bonifié, la garantie et le soutien au prix. La proportionnalité du montage doit être établie.",
+          "Le législateur doit autoriser la garantie financière et fixer les éléments essentiels de l’accise sur le gaz.",
+          "Chaque site reste soumis aux décisions de sûreté, aux autorisations environnementales, à l’information du public et à l’accès effectif au juge."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Disposer d'une chaîne de fournisseurs qualifiés, d'un plan de charge industriel réaliste et de procédures de contrôle qualité adaptées à la construction en série.",
+          "condition_requise": "Qualifier les fournisseurs critiques et sécuriser les fabrications nécessaires à la maintenance comme aux nouveaux chantiers.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "07-education-recherche",
-          "condition_requise": "Développer les capacités de formation pratique en soudage, contrôle non destructif, génie civil et maintenance nucléaire.",
+          "condition_requise": "Former les soudeurs, techniciens, ingénieurs et personnels d’essais supplémentaires.",
           "criticite": "forte"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Autoriser la majoration de l'accise gaz et organiser le suivi consolidé des garanties souveraines, bonifications et risques de pertes.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Obtenir l'autorisation européenne du schéma de financement nucléaire et de son dispositif de soutien contractuel.",
+          "condition_requise": "Autoriser la garantie et rapprocher les bonifications des concours financiers déjà engagés.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "13-agriculture-alimentation",
-          "condition_requise": "Coordonner les règles de partage de l'eau en période d'étiage avec les usages agricoles et les priorités environnementales.",
-          "criticite": "forte"
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Obtenir la décision européenne requise sur le financement de la série.",
+          "criticite": "bloquante"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "02-industrie-souverainete",
           "nature": "synergie",
-          "description": "Développement des capacités nucléaires et disponibilité du parc historique sous réserve du maintien des équipes de maintenance."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "Exposition aux garanties souveraines, à la bonification d'intérêt et à l'érosion progressive de l'assiette taxable du gaz."
-        },
-        {
-          "theme_affecte": "05-logement-urbanisme",
-          "nature": "tension",
-          "description": "Besoins supplémentaires de logements et de services dans les bassins de chantier, ainsi que hausse du coût du chauffage au gaz."
+          "description": "Les commandes de série et les engagements d’achat donnent aux fournisseurs et aux industriels une visibilité pluriannuelle."
         },
         {
           "theme_affecte": "13-agriculture-alimentation",
           "nature": "tension",
-          "description": "Concurrence estivale entre irrigation, refroidissement des centrales et maintien des débits écologiques."
+          "description": "Les besoins de refroidissement peuvent limiter les usages agricoles pendant les étiages sur les tronçons concernés."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Les implantations mobilisent des terrains et modifient les usages locaux autour des sites et des lignes."
         }
       ],
       "objections_critiques_integrees": [
-        "Le prêt direct d'État rémunéré à 4 % a été remplacé par le schéma EDF/Fonds d'épargne garanti et bonifié. Cette correction ramène le solde SEC central à −0,082 Md€ et sépare explicitement les tirages financiers des charges publiques.",
-        "Le scénario de perte de 25 % du tirage central représente une dépense éventuelle supplémentaire de 1 Md€ et un solde dégradé à −1,082 Md€. Les garanties font l'objet d'un suivi patrimonial annuel.",
-        "La disponibilité des équipes de maintenance du parc existant est sanctuarisée et les nouveaux tirages dépendent d'audits indépendants des coûts à terminaison.",
-        "À 100 TWh, le solde est de −0,29 Md€. Un ajout de 1,9 €/MWh laisserait −0,10. Il faut ajouter 2,9 €/MWh pour équilibrer statiquement, soit 6,9 au total. Le taux budgété reste 4 €/MWh. Le budget général doit couvrir le manque, sinon les tranches réversibles sont différées.",
-        "Aucune production EPR2 en 2032 ni en 2037. Le CfD commence à la mise en service, visée en 2038 pour la première unité.",
-        "Les engagements irrévocables sont conditionnés à l'autorisation européenne préalable et au respect du règlement 2024/1747.",
-        "À 2 ou 4 points de bonification le solde 2032 atteint +0,018/−0,182. Une perte nette de 25 % du stock de fin d’année le ramènerait à −3,082, test alternatif à la perte sur le seul tirage.",
-        "Le barème illustratif de 2026 appliqué à 360 TWh et 65,63/90/120 €/MWh donne 0/2,16/9 Md€ de taxe nucléaire brute. Rabaisser de 10 €/MWh le prix de 100 TWh réduit ces montants de 0/0,50/0,90, sans recette budgétaire libre. Les prix de 2032 et les seuils futurs restent inconnus.",
-        "Hors réforme, les livraisons brutes 202/257/292 TWh PCS diminuées des exclusions ETS1, autres exonérations et tarifs réduits de 100/103/87 TWh donnent 102/154/205. Au centre, la base normale avant mesure comprend 102 résidentiels, 42 tertiaires et 10 industriels. Après retrait des substitutions physiques, multiplier par (1 − 0,25 × taux additionnel / 100) puis arrondir au TWh. Les volumes fiscaux réels restent à rapprocher des déclarations et du climat."
+        "Le scénario attribue zéro TWh aux EPR2 en 2032 et en 2037. Le test hivernal sans importations laisse 10,80 GW à couvrir dès la première heure et 17,80 GW à la pointe répétée après 72 heures.",
+        "La revue par paire doit pouvoir suspendre la duplication d’un défaut et protéger les équipes de maintenance du parc existant. Les contrats doivent identifier le débiteur des surcoûts et sa capacité à les absorber.",
+        "La cible de 590 TWh de consommation électrique en 2037 laisse 107 TWh de hausse à expliquer après les substitutions directes. Les réservations durables exigent des débouchés identifiés."
       ]
     },
     {
-      "id": "fiscalite-dividende",
-      "nom": "Accises carbone et dividende climatique",
-      "axe_strategique": "Signal-prix national, redistribution universelle et choix technologique décentralisé",
-      "vision_directrice": "Modifier les décisions de remplacement des équipements fossiles par un signal-prix carbone prévisible, articulé avec le marché européen ETS2 et accompagné d'une restitution intégrale de la recette carbone nationale. Le choix des technologies relève principalement des ménages et des entreprises. Une diminution de l'accise électrique corrige partiellement le biais fiscal défavorable à l'électrification. La neutralité budgétaire est recherchée, en acceptant que certains ménages ruraux ou périurbains captifs et certains transporteurs supportent des pertes nettes malgré la redistribution.",
+      "id": "dividende-climatique",
+      "nom": "Dividende climatique",
+      "axe_strategique": "Tarification nationale des émissions et redistribution individuelle",
+      "vision_directrice": "Donner aux ménages et aux entreprises une trajectoire de prix du carbone qui leur permette de choisir quand remplacer leurs équipements. Redistribuer aux habitants le produit national après remboursements sectoriels, indépendamment de leur consommation future. Conserver les réacteurs aptes au service et conditionner les commandes après la série engagée aux besoins observés.",
       "mecanismes_concrets": [
         {
-          "nom": "Complément national d'accise carbone articulé à ETS2",
-          "description": "Hors accises historiques, appliquer min(plafond, max(0, cible − référence ETS2)). En 2028/2029/2030/2031/2032, cibles 55/60/65/70/70 €/t et plafonds 5/10/15/20/20. Référence légale transitoire de 50 €/t en 2028, car les premières enchères anticipées sont annoncées en janvier 2027. Dès 2029, moyenne pondérée des volumes adjugés sur douze mois clos le 30 septembre précédent en euros 2026. Si données incomplètes, geler référence et palier. Exclure les fractions non fossiles et contrôler les volumes ETS1 par comptage et attestation.",
+          "nom": "Barème carbone par produit et par usage",
+          "description": "Voter un supplément tenant compte des accises et des quotas applicables à chaque catégorie. Publier les facteurs d’émission, les remboursements et la baisse distincte de l’accise électrique.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Dividende climatique trimestriel uniforme",
-          "description": "Restituer 100 % du produit carbone national par versement égal à chaque résident, soit environ 29,24 €/habitant/an en central. Organiser le premier versement avant la hausse fiscale, grâce à une avance initiale de 0,12625 Md€ en 2028. Agréger les droits individuels par compte payeur, y compris les mineurs, et régulariser les acomptes sur les recettes définitives.",
+          "nom": "Acomptes et régularisation du dividende",
+          "description": "Verser les droits individuels par avance puis les ajuster au produit national encaissé après remboursements. Suivre les paiements échoués, les recours et les pertes après facture.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Réduction recalibrée de l'accise électrique",
-          "description": "Réduire le tarif normal de 0,792/1,0914/1,388 €/MWh sur 250 TWh. Recalcul annuel en €/MWh égal à 1 000 fois le rendement poids lourds net de gestion et d’intérêts en Md€, divisé par les TWh réellement imposables, avec plancher nul, respect des minima européens et correction prospective.",
-          "instrument": "fiscalite"
+          "nom": "Comptage et pilotage des bâtiments publics",
+          "description": "Équiper les sites publics et comparer les soutirages avant et après intervention à température et qualité de service comparables.",
+          "instrument": "investissement_public"
         },
         {
-          "nom": "Réduction du remboursement gazole poids lourds",
-          "description": "Réduire de 4,5 centimes par litre le remboursement d'accise sur 6/8/10 milliards de litres effectivement remboursables, hors taxis, autocars, agriculture et aviation. La réduction atteint 25/50/75/100 % de la cible entre 2028 et 2031. Elle ne s’applique pas au complément carbone.",
-          "instrument": "fiscalite"
+          "nom": "Effacement volontaire et offre prévisible",
+          "description": "Acheter des réductions temporaires de consommation par zone et durée. Tester la disponibilité, mesurer la reprise ultérieure et maintenir une offre prévisible accessible aux usagers captifs.",
+          "instrument": "reglementation"
         },
         {
-          "nom": "Accès universel au dividende et transparence distributive",
-          "description": "Créer un canal DGFiP/CAF accessible aux non-déclarants, personnes sans compte bancaire et familles en garde alternée. Publier les effets distributifs par décile, zone géographique et chauffage, avec une clause nationale de pause liée aux dysfonctionnements du versement. Geler nationalement le palier suivant au-delà de 1 % des dossiers éligibles impayés à échéance. Publier les pertes par mobilité contrainte.",
-          "instrument": "organisation_etat"
+          "nom": "Coordination avec les marchés européens du carbone",
+          "description": "Articuler le barème national avec les calendriers et périmètres ETS1 et ETS2. Comptabiliser séparément les recettes européennes et les compensations nationales.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Suède",
-          "politique": "Taxe carbone progressive sur les combustibles fossiles depuis 1991",
-          "resultat_observe": "L’effet conjoint de la TVA et de la taxe carbone est estimé à près de 11 % des émissions du transport relativement à un contrôle synthétique. Le résultat dépend du groupe de comparaison.",
-          "condition_transposition_france": "S'appuyer sur les mécanismes de collecte existants et sur une progression prévisible. Adapter la redistribution aux contraintes françaises de mobilité, de chauffage et d'acceptabilité fiscale.",
-          "source": "Andersson, Carbon Taxes and CO₂ Emissions: Sweden as a Case Study, American Economic Journal: Economic Policy, 2019",
-          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fpol.20170144"
+          "politique": "Introduction progressive d’une taxe carbone en 1991, articulée avec les accises et les quotas.",
+          "resultat_observe": "Le tarif de référence sur certains combustibles passe de l’équivalent de 23 €/t en 1991 à 138 €/t en 2026 selon les conversions gouvernementales. Les changements concomitants de fiscalité compliquent l’attribution des réductions d’émissions au seul tarif.",
+          "condition_transposition_france": "Réutiliser les circuits de collecte existants et établir les prélèvements effectivement supportés par catégorie. Tester la capacité de substitution et la confiance dans les versements.",
+          "source": "Gouvernement suédois, Sweden’s carbon tax, 2026",
+          "url": "https://www.government.se/government-policy/taxes-and-tariffs/swedens-carbon-tax"
         },
         {
           "pays": "Royaume-Uni",
-          "politique": "Carbon Price Support instauré en 2013",
-          "resultat_observe": "Émissions électriques estimées inférieures de 20 à 26 % en moyenne annuelle au scénario sans taxe en 2013–2017. Le recours au gaz laisse subsister une exposition fossile.",
-          "condition_transposition_france": "Transposer la prévisibilité du signal-prix et son articulation avec le marché carbone européen. Le potentiel français de réduction dans la production électrique est inférieur compte tenu de la faible part initiale du charbon.",
-          "source": "Carbon pricing and power sector decarbonization: Evidence from the UK, 2022",
+          "politique": "Complément national au prix du carbone dans le secteur électrique à partir de 2013.",
+          "resultat_observe": "Entre 2013 et 2017, l’évaluation estime des émissions électriques annuelles inférieures de 20 à 26 % au scénario témoin synthétique. Le gaz a assuré une partie de la substitution au charbon.",
+          "condition_transposition_france": "Cibler les procédés et équipements qui utilisent encore des fossiles. Mesurer le combustible de secours et les éventuels transferts de production à l’étranger.",
+          "source": "Évaluation du prix plancher britannique, Journal of Environmental Economics and Management, 2022",
           "url": "https://www.sciencedirect.com/science/article/pii/S0095069621001285"
-        },
-        {
-          "pays": "France",
-          "politique": "Évaluation de l'acceptabilité d'une taxe carbone intégralement redistribuée",
-          "resultat_observe": "Une enquête sur échantillon représentatif met en évidence une forte opposition persistante malgré le dividende uniforme, liée aux pertes anticipées et au manque de confiance dans l'efficacité environnementale. Les corrections informationnelles modifient peu les opinions.",
-          "condition_transposition_france": "Tester les versements avant la montée en charge fiscale et publier les pertes effectivement observées selon les profils de consommation. Le résultat relève d'une évaluation d'acceptabilité et ne garantit pas la réussite politique du dispositif.",
-          "source": "Douenne et Fabre, Yellow Vests, Pessimistic Beliefs, and Carbon Tax Aversion, American Economic Journal: Economic Policy, 2022",
-          "url": "https://swlb2.aeaweb.org/articles?id=10.1257%2Fpol.20200092"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : ménages sobres en combustibles fossiles, foyers modestes urbains et ménages déjà équipés de solutions électriques.",
-        "Perdants : ménages ruraux ou périurbains captifs du chauffage et des déplacements fossiles, notamment lorsque les alternatives sont indisponibles.",
-        "Une famille de quatre personnes percevrait environ 117 € de dividende annuel en central. Au-delà de 5,85 tonnes de CO₂ taxées au taux plein, le complément carbone excède ce dividende.",
-        "Les transporteurs routiers à faibles marges subissent une diminution de leur remboursement fiscal, avec risques de report sur les prix et d'achats de carburant transfrontaliers.",
-        "Risque politique assumé : opposition sociale persistante malgré la restitution intégrale et faible ampleur du dividende individuel."
+        "Gagnants potentiels, les ménages peu dépendants des fossiles reçoivent le même droit individuel que les gros consommateurs et bénéficient de la baisse de l’accise électrique.",
+        "Perdants potentiels, les locataires chauffés au gaz, les artisans ruraux et les petites entreprises sans capital de conversion peuvent subir une perte durable.",
+        "Risque politique et social, les acomptes insuffisants, le non-recours ou une hausse visible avant le premier versement peuvent entraîner un rejet de la tarification. Le dividende diminue avec son assiette."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 1.672,
-        "depenses_central": 2.10715,
-        "depenses_max": 2.503,
-        "recettes_min": 1.672,
-        "recettes_central": 2.10715,
-        "recettes_max": 2.503,
-        "solde_net_central": 0,
-        "type_depense": "mixte",
-        "horizon_effet": "court_terme_1_2ans",
-        "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ 2026 par an, écarts directs SEC 2010 en 2032. Complément de 20 €/t aux trois bornes conditionnelles pour 50/65/80 Mt routières et 30/36/40 Mt de bâtiments et petits procédés, soit 1,60/2,02/2,40 restitués intégralement en transferts. Gestion de 30/32/35 millions de dossiers × (0,60 € + 4 paiements à 0,10 €) + 0,5/1/1,5 million de réclamations à 20 € + 100 ETP à 100 k€ et deux marchés de 5 M€. Total 0,060/0,072/0,085. Intérêts de 3 % sur 0,40/0,505/0,60 de dette trimestrielle renouvelée, soit 0,012/0,01515/0,018. Fonctionnement élargi 0,072/0,08715/0,103, sans investissement en 2032. Pilote 2027 distinct de 0,010 d’investissement et 0,002 de fonctionnement. Les droits et recettes carbone se compensent. Poids lourds 6/8/10 milliards de litres × 0,045 €/L = 0,270/0,360/0,450. Baisse électrique sur 150 TWh résidentiels et 100 professionnels × 0,792/1,0914/1,388 €/MWh = −0,198/−0,27285/−0,347. Dépenses et recettes nettes 1,672/2,10715/2,503. Soldes nuls après recalibrage. Au tarif figé de 1,0914 avec 220 à 280 TWh, bornes croisées −0,138592/0/+0,137892. Aucun produit du VNU ni des enchères ETS2."
-      },
-      "impacts_macro": {
-        "croissance_pib": {
-          "tendance": "incertain",
-          "explication": "La substitution vers des équipements moins dépendants des importations fossiles peut soutenir l'activité à terme. Les coûts de transition, la baisse de pouvoir d'achat des ménages captifs et les tensions sur le transport peuvent compenser ces gains."
-        },
-        "inflation": {
-          "tendance": "positif",
-          "explication": "Le complément carbone augmente les prix des carburants et combustibles, avec des effets indirects sur le fret. La baisse de l'accise électrique compense partiellement la hausse des prix relatifs."
-        },
-        "emploi": {
-          "tendance": "incertain",
-          "explication": "La demande d'équipements électriques et de services d'efficacité énergétique peut progresser, tandis que les activités dépendantes des combustibles fossiles subissent une contraction potentielle."
-        },
-        "emissions_ges": {
-          "tendance": "negatif",
-          "explication": "[Estimation ordre de grandeur] Référence territoriale commune hors UTCATF de 359 × 0,98^(année − 2025), soit 311,66/281,71 MtCO₂e en 2032/2037, sans production EPR2. 0,915/1,720 MtCO₂e évitées par an au titre du complément seul. En 2032, 66 Mt × 0,30 × 5 €/MWh PCI / 150 donnent 0,660 Mt sur la route et 36 × 0,25 × 3,60 €/MWh PCS / 100 donnent 0,324 Mt en équivalent gaz. En 2037, sur 57 et 33 Mt, tester une élasticité de −0,60 pour les deux blocs, soit 1,140 et 0,7128 Mt. Déduire 0,6876 puis 1,32552 TWh électriques à 0,10 t/MWh. Restent 101,016 et 88,1472 Mt fiscales avant arrondi. Réponse des flottes et petits procédés incertaine. Ne pas cumuler avec les gains de mobilité et de rénovation."
-        },
-        "inegalites": {
-          "tendance": "incertain",
-          "explication": "La restitution uniforme favorise les faibles consommateurs de carbone, souvent modestes, mais les contraintes résidentielles et géographiques peuvent entraîner des pertes importantes pour certains ménages à revenus faibles ou intermédiaires."
-        }
-      },
-      "contraintes_juridiques": {
-        "niveau_normatif": "legislatif",
-        "blocages_identifies": [
-          "Inscrire les compléments d'accise, modifications des remboursements gazole et modalités du dividende dans la loi de finances.",
-          "Respecter les minima fiscaux de la directive 2003/96/CE, notamment pour la baisse de l'accise électrique.",
-          "Articuler la formule nationale avec le règlement (UE) 2026/667 reportant ETS2 à 2028.",
-          "Justifier les exclusions des volumes ETS1 au regard du principe d'égalité devant les charges publiques et de la décision constitutionnelle 2009-599 DC.",
-          "Traiter les droits des travailleurs frontaliers au titre de l'article 7 du règlement (UE) 492/2011.",
-          "Respecter le principe de proportionnalité patrimoniale et les exigences d'égalité territoriale dans les modalités de perception et de redistribution."
-        ]
-      },
-      "dependances_entrantes": [
-        {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Déployer les systèmes DGFiP/CAF, financer l’avance et publier chaque année le recalcul de l’accise électrique selon les recettes effectivement réalisées.",
-          "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "04-transports-mobilites",
-          "condition_requise": "Développer des alternatives crédibles à la voiture thermique individuelle et réduire la captivité des ménages périurbains et ruraux.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "05-logement-urbanisme",
-          "condition_requise": "Faciliter l'isolation, le changement de chauffage et l'accès aux pompes à chaleur, notamment pour les locataires dépendants du gaz.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Assurer la coordination du complément national avec ETS2, les minima d'accises européens et les règles applicables aux travailleurs frontaliers.",
-          "criticite": "forte"
-        }
-      ],
-      "effets_de_bord_sortants": [
-        {
-          "theme_affecte": "04-transports-mobilites",
-          "nature": "synergie",
-          "description": "Renforcement des incitations économiques au report modal et au renouvellement des véhicules vers des solutions moins carbonées."
-        },
-        {
-          "theme_affecte": "05-logement-urbanisme",
-          "nature": "synergie",
-          "description": "Amélioration de la rentabilité anticipée du remplacement des chaudières fossiles par des équipements électriques efficaces."
-        },
-        {
-          "theme_affecte": "02-industrie-souverainete",
-          "nature": "tension",
-          "description": "Hausse des coûts de fret routier et du gaz pour certaines entreprises, avec une compensation partielle par la baisse de l'accise électrique."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "Érosion progressive des assiettes fossiles et nécessité de recalibrer les recettes, les dividendes et la baisse d'accise électrique pour maintenir l'équilibre."
-        },
-        {
-          "theme_affecte": "13-agriculture-alimentation",
-          "nature": "tension",
-          "description": "La hausse du coût du fret peut se transmettre à la collecte des produits agricoles et à la distribution alimentaire."
-        }
-      ],
-      "objections_critiques_integrees": [
-        "Au taux de remboursement indicatif de 15,56 €/hl, le coût de 1 306 M€ estimé pour 2027 correspond à 8,39 milliards de litres. La base de 8 milliards en 2032 reste à vérifier. Au centre, la réduction électrique passe à 1,0914 €/MWh. À 6 milliards de litres et coûts centraux, elle tombe à 0,7314. Un retard de recalibrage expose le budget général.",
-        "En 2032, à assiette fixe de 101 Mt et R = 60 €/t, le complément tombe à 10 €/t, les recettes et droits à 1,010 Md€, l’avance à 0,2525 et les intérêts à 0,007575. À R ≥ 70, tous quatre sont nuls. Si seuls restent 0,020 de coûts fixes, à 8 milliards de litres et 250 TWh, la réduction électrique passe à 1,36 €/MWh. Les dépenses et recettes nettes se limitent alors à 0,020.",
-        "La dette de trésorerie est hors solde pour le principal uniquement. À base de programmation de 101 Mt et R = 50 de 2028 à 2032, les encours trimestriels sont 0,12625/0,2525/0,37875/0,505/0,505 et les intérêts 0,0037875/0,007575/0,0113625/0,01515/0,01515. Les encaissements remboursent chaque tirage à échéance. En 2032 quatre tirages de 0,505, soit 2,020 bruts sans nouvelle dette nette. En 2037, à 88 Mt, encours 0,440 et intérêts 0,01320.",
-        "Le premier versement précède la hausse fiscale. La montée en charge est accompagnée d'un suivi distributif et de procédures d'accès pour les non-déclarants.",
-        "Les exemptions ETS1 nécessitent une justification environnementale explicite et un comptage des usages mixtes. Les droits des travailleurs frontaliers font l'objet d'un traitement juridique spécifique.",
-        "La restitution uniforme laisse subsister des pertes pour certains ménages captifs. Les résultats de Douenne et Fabre justifient un test opérationnel des versements et une montée en charge progressive.",
-        "32 millions de dossiers regroupent environ 69,082 millions de parts, soit 128 millions de paiements annuels. Contrôler les incidents et les frais fixes sur le pilote. Reporter la hausse en cas de panne nationale et mesurer la pointe hivernale induite par la baisse électrique.",
-        "Trois bases alternatives avant complément en Mt, route et chauffage ou petits procédés 51 + 30, 66 + 36 ou 81 + 40. Après réponse de −1 % et −0,9 %, 80,22/101,016/119,83 Mt sont programmées à 80/101/120. La borne à 120 vient d’une référence haute de 121, distincte des 102 Mt de la comparaison commune. Le versement réel et la rémunération du financement se fondent sur les recettes constatées sans arrondi."
-      ]
-    },
-    {
-      "id": "contrats-flexibilite",
-      "nom": "Électricité sous contrat et flexibilité de bassin",
-      "axe_strategique": "Investissement privé sous contrats longs, coordination territoriale et flexibilité de la demande",
-      "vision_directrice": "Confier aux producteurs, acheteurs industriels et banques le risque commercial des nouveaux investissements électriques, en facilitant les contrats privés de dix à quinze ans et la coordination locale des raccordements. L'intervention publique finance l'ingénierie collective, les flexibilités additionnelles et les mécanismes de transparence. Cette stratégie privilégie les projets appuyés sur une demande solvable et accepte des écarts de développement entre territoires. Les bassins industriels dépourvus d'acheteurs solides et les procédés peu modulables bénéficient moins du dispositif.",
-      "mecanismes_concrets": [
-        {
-          "nom": "Plateformes de contrats privés de dix à quinze ans",
-          "description": "Organiser des consultations ouvertes par bassin associant rubans fermes, profils variables et services d'équilibrage. Prévoir des dépôts de garantie, des clauses de remplacement des fournisseurs et la publication d'indicateurs de prix agrégés protégeant la confidentialité commerciale. Exiger un raccordement daté et chiffrer le remplacement de nuit et pendant une semaine hivernale défavorable.",
-          "instrument": "incitation_marche"
-        },
-        {
-          "nom": "Transparence des raccordements et accès flexible au réseau",
-          "description": "Imposer aux gestionnaires la publication des capacités d'accueil par poste et la proposition de raccordements flexibles. Ordonner les files d'attente selon la maturité des projets, avec des critères transparents et non discriminatoires.",
-          "instrument": "reglementation"
-        },
-        {
-          "nom": "Soutien concurrentiel au stockage thermique et à la flexibilité",
-          "description": "Subvention conditionnelle plafonnée à 1 M€ pour chacun de 100/200/300 sites par an de 3 M€. L’apport privé résiduel est de 0,20/0,40/0,60 Md€. Contrôler le raccordement, la flexibilité additionnelle et le rebond sur au moins 24 h. Reprise de l’aide en cas de défaillance. Notification et décision européenne avant engagement.",
-          "instrument": "investissement_public"
-        },
-        {
-          "nom": "Ingénierie de bassin et expertise indépendante",
-          "description": "Financer 25/50/75 groupements à hauteur de 1 M€ chacun et 0,5 M€ d'expertise juridique, informatique et de contrôle indépendant par groupement. Mutualiser les coûts de transaction des PME et auditer les capacités additionnelles.",
-          "instrument": "organisation_etat"
-        },
-        {
-          "nom": "Majoration de l'accise gaz et extinction des guichets inefficaces",
-          "description": "Augmenter de 2 €/MWh l'accise sur 101/153/204 TWh de gaz soumis au tarif normal. Fermer automatiquement les guichets locaux qui n'ont débouché sur aucun contrat ferme au terme de trois ans.",
-          "instrument": "fiscalite"
-        }
-      ],
-      "benchmarks_references": [
-        {
-          "pays": "Allemagne",
-          "politique": "Développement massif des renouvelables dans le cadre de l'Energiewende",
-          "resultat_observe": "La gestion des congestions en 2023 est estimée à 3,2 Md€, soit 24 % de moins sur un an.",
-          "condition_transposition_france": "Coordonner les capacités supplémentaires avec les raccordements, la flexibilité et des débouchés industriels effectifs avant leur engagement.",
-          "source": "Bundesnetzagentur, Monitoring Report 2024",
-          "url": "https://www.bundesnetzagentur.de/SharedDocs/Downloads/EN/Areas/ElectricityGas/Monitoring/key_monitoringreport2024.pdf?__blob=publicationFile&v=4#page=17"
-        },
-        {
-          "pays": "Espagne",
-          "politique": "Développement rapide de la production solaire et renouvelable",
-          "resultat_observe": "Les renouvelables assurent 56,8 % de la production en 2024. Leur production progresse de 10,3 % sur un an et le photovoltaïque fournit 17 % de l’électricité.",
-          "condition_transposition_france": "Associer les nouvelles capacités renouvelables à des contrats longs, des profils de consommation compatibles et des capacités de raccordement suffisantes.",
-          "source": "Red Eléctrica, Bilan de la production renouvelable 2024, publié en 2025",
-          "url": "https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/03/la-produccion-renovable-crece-en-Espana-un-10-3-por-ciento-2024-alcanza-mayores-registros"
-        },
-        {
-          "pays": "Danemark",
-          "politique": "Échec de l'appel d'offres éolien offshore de 3 GW en décembre 2024",
-          "resultat_observe": "Aucune offre n'a été déposée. Le dialogue de marché ultérieur auprès de 17 acteurs met en évidence la hausse des coûts du capital et l'importance du risque de prix assumé par les développeurs.",
-          "condition_transposition_france": "Tester la bancabilité des projets et la présence d'acheteurs solvables avant d'annoncer des volumes de capacités supplémentaires.",
-          "source": "Danish Energy Agency, Dialogue de marché, février 2025",
-          "url": "https://ens.dk/media/6454/download#page=1"
-        },
-        {
-          "pays": "Royaume-Uni",
-          "politique": "Ouverture du marché de l'électricité et défaillances de fournisseurs en 2021–2022",
-          "resultat_observe": "Vingt-neuf fournisseurs représentant environ quatre millions de clients ont fait faillite en douze mois. Le coût pour les clients est estimé à 2,7 Md£ hors Bulb Energy.",
-          "condition_transposition_france": "Imposer des garanties privées, des obligations prudentielles de couverture et des mécanismes contractuels de remplacement et de continuité du fournisseur.",
-          "source": "National Audit Office, Department for Energy Security and Net Zero 2022–23 Overview, 2024",
-          "url": "https://www.nao.org.uk/wp-content/uploads/2024/02/department-for-energy-security-and-net-zero-2022-23-overview.pdf#page=15"
-        }
-      ],
-      "arbitrages_et_perdants": [
-        "Gagnants : industriels capables de moduler leur consommation, PME regroupées et producteurs disposant de débouchés contractuels solvables.",
-        "Perdants : bassins dépourvus d'acheteurs solvables, entreprises à procédés continus peu modulables et consommateurs de gaz hors dispositif.",
-        "Risque politique assumé : concentration des investissements dans les territoires économiquement les plus solides et absence de projet viable dans les bassins fragiles.",
-        "Les investisseurs et acheteurs supportent principalement les risques commerciaux, avec un risque de défaillance contractuelle et de retard des raccordements."
-      ],
-      "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.1375,
-        "depenses_central": 0.275,
-        "depenses_max": 0.4125,
-        "recettes_min": 0.202,
-        "recettes_central": 0.306,
-        "recettes_max": 0.408,
-        "solde_net_central": 0.031,
+        "depenses_min": 3.2,
+        "depenses_central": 4,
+        "depenses_max": 4.8,
+        "recettes_min": 2.08,
+        "recettes_central": 2.6,
+        "recettes_max": 3.12,
+        "solde_net_central": -1.4,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026/an, régime de croisière SEC 2010 en 2032, en écart au droit existant. Les dépenses centrales comprennent 200 sites × 1 M€ = 0,200 Md€ de transferts en capital ; 50 groupements × 1 M€ = 0,050 Md€ de fonctionnement ; 50 groupements × 0,5 M€ = 0,025 Md€ d'expertise juridique, informatique et de contrôle. Les bornes reposent sur 100/200/300 sites et 25/50/75 groupements. Les recettes proviennent de 101/153/204 TWh taxables × 2 €/MWh, soit 0,202/0,306/0,408 Md€. L'apport privé stockage de 0.20/0.40/0.60 Md€ par an est hors solde SEC, correspondant au coût total de 0,30/0,60/0,90 Md€ diminué des aides publiques de 0,10/0,20/0,30 Md€ déjà comptabilisées. Les renforcements de réseau sont financés par le TURPE et demeurent hors solde de l'État. Fonctionnement 0,0375/0,075/0,1125, investissement APU nul et transferts 0,10/0,20/0,30, soit 0,1375/0,275/0,4125. Assiette centrale 154 TWh × 0,995 = 153,23 avant arrondi. Le gaz des centrales électriques est hors base. Soldes appariés rangés −0,0045/+0,031/+0,0645 et croisés −0,2105/+0,031/+0,2705. Pas de VNU. Les 80/130/170/200/200 sites aidés en 2028–2032 entrent en service l’année suivante. Notification préalable et suspension avant décision européenne, sans exemption présumée."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Produit brut de 100 Mt × 40 €/t = 4,00. Remboursements de 10 Mt × 40 €/t = 0,40. Baisse d’accise de 200 TWh × 5 €/MWh = 1,00. Recettes nettes de 2,60. Le transfert aux habitants de 3,60 suit le produit carbone après remboursements, soit environ 52,94 € pour chacun des 68 millions de droits supposés. Fonctionnement de 8 millions d’opérations × 10 € et 3 000 MW × 40 000 €/MW/an = 0,20. Investissement de 2 000 sites × 0,1 M€ = 0,20. Bornes corrélées à 80 % et 120 % des volumes. L’assiette, les pertes d’accises antérieures et les effets de TVA restent à établir. Les investissements couverts tous financeurs confondus atteignent 19,33 Md€ au centre."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "positif",
-          "explication": "Les contrats longs réduisent l'incertitude commerciale, tandis que la flexibilité peut améliorer l'utilisation des réseaux et faciliter les investissements industriels. Les gains sont conditionnés à la présence de projets effectivement bancables."
+          "tendance": "incertain",
+          "explication": "Les conversions peuvent réduire les achats de combustibles importés. Les entreprises exposées peuvent aussi réduire leur activité ou transférer des commandes à l’étranger."
         },
         "inflation": {
           "tendance": "incertain",
-          "explication": "La réduction des coûts de congestion et de la volatilité électrique peut modérer les coûts industriels. La hausse de l'accise gaz et les coûts contractuels de couverture exercent un effet opposé."
+          "explication": "Le supplément renchérit les combustibles concernés et la baisse d’accise réduit le prix électrique. Leur effet cumulé dépend des volumes et de la transmission aux prix finaux."
         },
         "emploi": {
-          "tendance": "positif",
-          "explication": "Les projets de stockage thermique, d'ingénierie et de production contractuellement sécurisés peuvent créer des emplois industriels locaux, principalement dans les bassins disposant d'acheteurs solvables."
+          "tendance": "incertain",
+          "explication": "Les conversions créent des débouchés pour les installateurs. Les entreprises fortement exposées peuvent réduire l’emploi si elles manquent de financement."
         },
         "emissions_ges": {
           "tendance": "negatif",
-          "explication": "[Estimation ordre de grandeur] Référence territoriale commune hors UTCATF de 359 × 0,98^(année − 2025), soit 311,66/281,71 MtCO₂e en 2032/2037, sans production EPR2. 0,226/0,304 MtCO₂e évitées par an. 580 puis 780 sites × 3 MW × 500 h donnent 0,870/1,170 TWh à 0,37 t/MWh de gaz évité. Déduire une recharge de 110 % à 0,10 t/MWh. Si le gaz assure également la recharge, les émissions augmentent de 0,032/0,043 Mt. Aucun gain du seul contrat privé. Si toute l’érosion d’assiette induite par le prix du gaz est de la sobriété sans énergie de remplacement, une sensibilité distincte ajoute 0,139 Mt en 2032."
+          "explication": "Les évaluations de la tarification indiquent généralement une baisse des émissions. La cible de 120 TWh de combustibles remplacés par électrification en 2037 dépend des alternatives accessibles."
         },
         "inegalites": {
-          "tendance": "positif",
-          "explication": "Le dispositif peut accentuer les écarts territoriaux entre bassins solvables et fragiles. Les ménages et entreprises consommateurs de gaz supportent également une hausse fiscale indépendamment de leur participation aux contrats."
+          "tendance": "incertain",
+          "explication": "Le versement uniforme favorise les faibles consommateurs fossiles. À revenu égal, le logement, les trajets et la capacité d’investir peuvent inverser le gain du ménage."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Conformité des plateformes contractuelles à l'article 19 bis du règlement (UE) 2024/1747.",
-          "Respect des articles 6 et 6 bis de la directive (UE) 2019/944 consolidée concernant l'accès non discriminatoire aux réseaux et les raccordements flexibles.",
-          "Respect du droit de la concurrence par la publication d'informations agrégées protégeant les données commerciales sensibles.",
-          "Vérification préalable de l'éligibilité des aides au RGEC, règlement (UE) 2026/2814, notamment des coûts admissibles, intensités maximales, cumuls et effets incitatifs.",
-          "Notification préalable sous les CEEAG et l'article 107 §3 c) TFUE en l'absence d'exemption démontrée, avec suspension des engagements et paiements jusqu'à autorisation.",
-          "Modification de l'accise gaz par loi de finances."
+          "La loi doit définir les assiettes, les taux, les droits des résidents et les critères de remboursement en respectant l’égalité devant les charges publiques.",
+          "Le barème doit respecter les minima européens et distinguer les usages couverts par ETS1 ou ETS2. La composante historique des accises doit être établie par produit.",
+          "Les remboursements sélectifs aux entreprises exigent un contrôle des aides. Des exemptions excessives risquent de compromettre l’objectif environnemental de la taxe."
         ]
       },
       "dependances_entrantes": [
         {
-          "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Disposer d'acheteurs industriels solvables capables de contractualiser sur dix à quinze ans et de projets techniquement adaptés à la flexibilité.",
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Établir les assiettes nettes, simuler les droits individuels et organiser la régularisation des versements.",
           "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "16-institutions-decentralisation",
-          "condition_requise": "Établir une capacité de maîtrise d'ouvrage locale et de coordination intercommunale pour les plateformes de contrats et l'ingénierie mutualisée.",
-          "criticite": "forte"
         },
         {
           "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Assurer la conformité des aides au stockage et des contrats privés aux règles européennes du marché électrique et des aides d'État.",
+          "condition_requise": "Articuler le supplément national avec les quotas et le calendrier européen applicable.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Autoriser la fiscalité additionnelle sur l'assiette normale du gaz et financer durablement les dispositifs d'expertise et de contrôle.",
+          "theme_cible": "05-logement-urbanisme",
+          "condition_requise": "Donner aux locataires et propriétaires des solutions de chauffage accessibles et finançables.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "04-transports-mobilites",
+          "condition_requise": "Rendre disponibles des alternatives aux carburants pour les déplacements contraints.",
           "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "02-industrie-souverainete",
-          "nature": "synergie",
-          "description": "Réduction de l'incertitude sur les coûts électriques et facilitation des investissements industriels compatibles avec la modulation de consommation."
-        },
-        {
-          "theme_affecte": "04-transports-mobilites",
           "nature": "tension",
-          "description": "Concurrence potentielle entre les projets industriels et les infrastructures de recharge pour les capacités locales de raccordement électrique."
+          "description": "Les procédés fossiles exposés à la concurrence étrangère peuvent perdre des commandes avant leur conversion."
         },
         {
-          "theme_affecte": "14-numerique-ia",
+          "theme_affecte": "08-sante-autonomie",
           "nature": "tension",
-          "description": "Concurrence accrue pour les capacités des postes électriques entre nouveaux sites industriels et centres de calcul à consommation élevée."
+          "description": "Les ménages captifs peuvent réduire le chauffage au détriment de leur santé. Le suivi doit mesurer la température et le service maintenu."
         },
         {
-          "theme_affecte": "18-europe-politique-etrangere",
-          "nature": "synergie",
-          "description": "Préservation du marché électrique européen et développement de contrats de long terme compatibles avec les échanges transfrontaliers."
+          "theme_affecte": "12-fiscalite-finances-publiques",
+          "nature": "tension",
+          "description": "La sortie des combustibles réduit les anciennes assiettes d’accise et le produit national à distribuer."
         }
       ],
       "objections_critiques_integrees": [
-        "Le chiffrage intègre 0,025 Md€ d'expertise juridique, informatique et de contrôle indépendant en central. L'assiette gaz est ramenée à 153 TWh, ce qui réduit l'excédent central à 0,031 Md€.",
-        "La publication intégrale des contrats privés est remplacée par des indicateurs anonymisés et agrégés afin de préserver la confidentialité commerciale et la concurrence.",
-        "Les aides sont réservées aux capacités additionnelles et aux flexibilités incrémentales mesurables. Les références d'effacement sont auditées et corrigées des baisses d'activité et des reports de consommation.",
-        "La décision européenne après notification préalable conditionne le scénario. L’enchère ne démontre ni l’éligibilité au RGEC ni le respect des plafonds, des cumuls ou de l’effet incitatif.",
-        "Les contrats comportent des garanties privées et des mécanismes de remplacement du fournisseur inspirés des enseignements des faillites britanniques de 2021–2022.",
-        "Les guichets territoriaux dépourvus de contrat ferme après trois ans sont fermés, limitant les dépenses d'ingénierie sans réalisation identifiable.",
-        "À 100 TWh, le solde vaut −0,075. Différer les nouveaux engagements en dessous de 137,5 TWh sans financement complémentaire. Les coûts de remplacement, d’équilibrage et de raccordement sont vérifiés avant sélection. Une forte exigence de sûreté privée peut exclure les PME fragiles.",
-        "Hors réforme, les livraisons brutes 202/257/292 TWh PCS diminuées des exclusions ETS1, autres exonérations et tarifs réduits de 100/103/87 TWh donnent 102/154/205. Au centre, la base normale avant mesure comprend 102 résidentiels, 42 tertiaires et 10 industriels. Après retrait des substitutions physiques, multiplier par (1 − 0,25 × taux additionnel / 100) puis arrondir au TWh. Les volumes fiscaux réels restent à rapprocher des déclarations et du climat."
+        "Avec deux droits et 4 MWh bénéficiant de la baisse d’accise, le ménage simulé gagne 85,88 € à une tonne taxée et perd 74,12 € à cinq tonnes, avant TVA et effets indirects. Le suivi doit distinguer statut locatif et localisation.",
+        "La régularisation lie le dividende au produit encaissé. Avec 100 Mt et un prix ETS2 illustratif de 50 €/t, le supplément simulé tombe à 10,4 €/t et le dividende à 13,76 € par droit.",
+        "Si les remboursements proportionnels neutralisent l’incitation, une compensation forfaitaire transitoire de 0,40 Md€ conserve le solde central sous les hypothèses du dossier. Les aides à la conversion doivent être comptées une seule fois entre secteurs.",
+        "Le test hivernal sans importations laisse 8,40 GW à couvrir à la première pointe propre et 17,40 GW à la pointe répétée après 72 heures. L’effacement doit être vérifié avec son rebond."
       ]
     },
     {
-      "id": "chaleur-eau-bassin",
-      "nom": "Chaleur collective et partage de l'eau par bassin",
-      "axe_strategique": "Planification territoriale des infrastructures collectives et tarification saisonnière des ressources rares",
-      "vision_directrice": "Confier aux collectivités et aux institutions de bassin la mutualisation des infrastructures de chaleur et la gestion des conflits d'usage de l'eau. Les réseaux de chaleur fatale et géothermique répondent aux difficultés de coordination entre producteurs et abonnés dans les zones denses. La consommation nette d'eau devient progressivement l'assiette d'une tarification saisonnière dans les bassins tendus. Le modèle accepte un risque local d'infrastructure sous-utilisée et des conflits redistributifs avec les irrigants et les consommateurs de gaz non raccordés aux réseaux collectifs.",
+      "id": "contrats-flexibilite",
+      "nom": "Majorité renouvelable et contrats de flexibilité",
+      "axe_strategique": "Non-renouvellement nucléaire progressif et planification territoriale des réseaux et réserves",
+      "vision_directrice": "Renégocier les six EPR2 conditionnellement engagés et organiser le non-renouvellement progressif du parc nucléaire. Viser en 2037 une production renouvelable théorique de 362 TWh sur 628 TWh, soit 57,6 %. Donner aux territoires un pouvoir sur les implantations et conditionner chaque retrait programmé à la disponibilité vérifiée de son remplacement.",
       "mecanismes_concrets": [
         {
-          "nom": "Planification thermique communale et souscriptions fermes",
-          "description": "Établir des schémas directeurs de chaleur dans les communes et intercommunalités volontaires. Exiger avant travaux 70 % de souscriptions fermes ainsi qu'une source de secours lorsque le réseau dépend de la chaleur fatale d'un site industriel unique. Croiser les zones Cerema avec les consommations mesurées de trois hivers. Un potentiel cartographique ne démontre ni solvabilité ni souscription.",
+          "nom": "Règle de retrait et renégociation des EPR2",
+          "description": "Inventorier les engagements et négocier les sorties. Avant chaque fermeture programmée, publier le bilan horaire du remplacement raccordé, les émissions du secours et les conséquences industrielles. Appliquer immédiatement les arrêts imposés par la sûreté.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Calendrier territorial des parcs et des lignes",
+          "description": "Coordonner les dates des parcs, postes et lignes avec les gestionnaires et les collectivités. Négocier par branche les usages décalables, les durées maximales et la protection des services essentiels.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Subventions d'équipement aux réseaux de chaleur",
-          "description": "Aider 30/50/70 nouveaux lots en 2032 à 10 M€ par lot de 30 M€, les 20 M€ restants étant financés par l’exploitant. À 24 mois, 42/70/98 lots seraient en service en 2032, soit 1,785/2,975/4,165 TWh vendus après pertes. Le tarif d’équilibre hors TVA ressort à 74,54 €/MWh à pleine vente ou 93,87 à 70 %. Exiger l’autorisation européenne et vérifier le périmètre marchand unité par unité.",
+          "nom": "Réseaux, stockage et réserves de longue durée",
+          "description": "Cofinancer les ouvrages critiques et les stockages thermiques. Acheter séparément les services courts et longs, avec contrôle de l’énergie restante, du rebond, de la disponibilité simultanée et des pénalités.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Investissements hydriques et métrologie contradictoire",
-          "description": "Financer 40/60/80 lots annuels de 1 M€ pour les compteurs télérelevés, stations de restitution et équipements de résilience, ainsi que 20/30/40 équipes à 1 M€ pour les études, la modélisation et le contrôle de l'eau.",
+          "nom": "Financement des ouvrages sans double rémunération",
+          "description": "Soumettre au vote une majoration centrale de 1 €/MWh sur le gaz. Déduire les subventions publiques des coûts des mêmes ouvrages récupérables par les tarifs de réseau.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Contrats longs et ouverture des adjudications",
+          "description": "Organiser l’accès transfrontalier admissible aux adjudications et préciser la charge des prix négatifs, du profil déficitaire, des retards de raccordement et du défaut d’une contrepartie.",
+          "instrument": "diplomatie_ue"
+        }
+      ],
+      "benchmarks_references": [
+        {
+          "pays": "Allemagne",
+          "politique": "Développement des renouvelables et retrait progressif du nucléaire.",
+          "resultat_observe": "Sur le périmètre SMARD, la part renouvelable passe de 56 % en 2023 à 59 % en 2024, soit 254,9 TWh. Les congestions entre zones productrices et consommatrices imposent des interventions de réseau.",
+          "condition_transposition_france": "Programmer ensemble les raccordements, les lignes et les débouchés. Simuler chaque retrait à demande identique avec les moyens français et européens disponibles à cette date.",
+          "source": "Bundesnetzagentur, données de production électrique 2024",
+          "url": "https://www.bundesnetzagentur.de/1043444"
+        },
+        {
+          "pays": "Danemark",
+          "politique": "Appel d’offres maritime de 3 GW et consultation des entreprises après son échec.",
+          "resultat_observe": "Aucune offre en décembre 2024. La consultation de 17 entreprises en 2025 fait ressortir les coûts d’investissement, les perspectives de recettes et la prime de risque exigée.",
+          "condition_transposition_france": "Tester les conditions de financement avant l’adjudication et revoir les clauses d’indexation, de raccordement et de partage du risque si les candidats se retirent.",
+          "source": "Agence danoise de l’énergie, consultation du marché sur les 3 GW éoliens en mer, 2025",
+          "url": "https://ens.dk/en/press/danish-energy-agency-publishes-results-market-dialogue-3-gw-offshore-wind"
+        },
+        {
+          "pays": "Allemagne",
+          "politique": "Fermeture accélérée de réacteurs après Fukushima.",
+          "resultat_observe": "L’étude horaire identifie une substitution partielle par le charbon et les importations. Les dommages sociaux supplémentaires estimés atteignent 3 à 8 Md€ par an dans le contexte allemand étudié.",
+          "condition_transposition_france": "Vérifier les émissions marginales des moyens de remplacement sur plusieurs années météorologiques avant chaque arrêt programmé et identifier les solutions de secours longue durée.",
+          "source": "Jarvis, Deschenes et Jha, Journal of the European Economic Association, 2022",
+          "url": "https://doi.org/10.1093/jeea/jvac007"
+        }
+      ],
+      "arbitrages_et_perdants": [
+        "Gagnants potentiels, les producteurs territoriaux, les exploitants de stockage et les industriels capables de déplacer leur consommation accèdent à de nouveaux revenus.",
+        "Perdants potentiels, les bassins nucléaires perdent des commandes et les usines à feu continu supportent le coût de la fourniture complémentaire aux contrats intermittents.",
+        "Risque politique et social, les emprises terrestres et maritimes opposent producteurs, riverains, pêcheurs et agriculteurs. Les horaires de travail peuvent devenir une variable d’ajustement du système électrique."
+      ],
+      "impact_budgetaire_annuel_mdeur": {
+        "depenses_min": 2.488,
+        "depenses_central": 3.11,
+        "depenses_max": 3.732,
+        "recettes_min": 0.16,
+        "recettes_central": 0.2,
+        "recettes_max": 0.24,
+        "solde_net_central": -2.91,
+        "type_depense": "mixte",
+        "horizon_effet": "moyen_terme_3_5ans",
+        "niveau_confiance": "faible_ordre_grandeur",
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 150 programmes × 1 M€ = 0,15 et de 6 000 MW × 60 000 € + 2 000 MW × 100 000 € = 0,56. Investissement direct de 40 stockages × 10 M€ = 0,40. Transfert en capital de 50 % × 4 Md€ de réseaux = 2,00. Accise de 200 TWh × 1 €/MWh = 0,20. Bornes à 80 % et 120 % des volumes. Les indemnités de sortie des EPR2 et les travaux poursuivis en renégociation restent indéterminés. Les investissements couverts atteignent 17,63 Md€ au centre, subventions comprises. L’achat public supplémentaire de 10 GW longs × 100 000 €/MW/an porterait le solde partiel à −3,91 Md€."
+      },
+      "impacts_macro": {
+        "croissance_pib": {
+          "tendance": "incertain",
+          "explication": "Les chantiers de réseau et de production stimulent les commandes. Les coûts de sortie, les congestions et les interruptions industrielles peuvent réduire les gains."
+        },
+        "inflation": {
+          "tendance": "incertain",
+          "explication": "Une production abondante peut abaisser le prix de gros à certaines heures. Les coûts de réseau, de réserve et de couverture du profil pèsent sur la facture finale."
+        },
+        "emploi": {
+          "tendance": "incertain",
+          "explication": "Les recrutements dans les réseaux, le stockage et les renouvelables coexistent avec des pertes de commandes nucléaires dans des bassins aux compétences spécifiques."
+        },
+        "emissions_ges": {
+          "tendance": "incertain",
+          "explication": "La cible de 150 TWh de combustibles remplacés en 2037 favorise la baisse des émissions. Le bilan dépend des moyens appelés pendant les périodes peu ventées et après chaque retrait."
+        },
+        "inegalites": {
+          "tendance": "incertain",
+          "explication": "Les usagers modulables peuvent vendre de la flexibilité. Les petites entreprises à consommation continue et les salariés soumis aux changements d’horaires disposent de moins de choix."
+        }
+      },
+      "contraintes_juridiques": {
+        "niveau_normatif": "droit_ue_ou_traites",
+        "blocages_identifies": [
+          "Les engagements EPR2 doivent être inventoriés par contrat, débiteur et fait générateur avant de déterminer les indemnités et leur traitement public.",
+          "Les soutiens à la flexibilité doivent respecter le règlement européen 2024/1747, les conditions de concurrence, les règles de cumul et le contrôle des aides sélectives.",
+          "La majoration de l’accise exige un vote législatif. Les procédures d’implantation doivent garantir la participation locale et les recours."
+        ]
+      },
+      "dependances_entrantes": [
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Sécuriser les transformateurs, les batteries, les câbles et les moyens de réserve de longue durée.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "07-education-recherche",
+          "condition_requise": "Former les équipes de réseau et organiser la reconversion des salariés du nucléaire.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Donner aux collectivités les moyens de négocier les emprises et le calendrier des raccordements.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Établir les conditions d’échange en période de crise commune et l’accès admissible aux adjudications.",
+          "criticite": "forte"
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "06-travail-retraites",
+          "nature": "tension",
+          "description": "Les effacements industriels modifient les horaires tandis que le recul des commandes nucléaires impose des transitions professionnelles."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Les lignes et les parcs terrestres accroissent la concurrence foncière et les installations maritimes affectent les zones de pêche."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Les tracés et les parcs modifient les paysages, les habitats et les usages du littoral."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "La recharge différée peut absorber une production abondante si les véhicules restent disponibles pour leurs trajets."
+        }
+      ],
+      "objections_critiques_integrees": [
+        "La pointe propre laisse 5,60 GW à couvrir, contre 15,60 GW à demande commune de 95 GW. La baisse durable de demande doit être démontrée indépendamment des effacements de première heure.",
+        "Après 72 heures peu ventées, le besoin résiduel à la pointe répétée atteint 21,60 GW. Même avec 2 GW longs additionnels et 10 GW supplémentaires entièrement disponibles, il resterait 9,60 GW à couvrir.",
+        "Un registre par installation doit vérifier la puissance, la durée, la recharge et les obligations simultanées. Une batterie de 10 GW pendant quatre heures fournit 40 GWh, contre 720 GWh pour maintenir cette puissance pendant 72 heures avant pertes.",
+        "La sortie de la série impose de distinguer indemnités contractuelles, actifs récupérables, dépréciations et recapitalisation. Le coût public dépend du débiteur et de l’exercice de constatation."
+      ]
+    },
+    {
+      "id": "chaleur-collective-et-eau",
+      "nom": "Chaleur collective et partage de l’eau",
+      "axe_strategique": "Infrastructures thermiques locales et arbitrage saisonnier de l’eau par bassin",
+      "vision_directrice": "Confier aux intercommunalités la livraison de chaleur collective et aux instances de bassin le partage saisonnier de l’eau. Concentrer les travaux sur les quartiers disposant d’abonnés engagés et de sources durables. Conserver le nucléaire existant sous conditions de sûreté et de ressource, puis examiner les nouveaux projets site par site après la série engagée.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Plans intercommunaux de chaleur et bilans de bassin",
+          "description": "Publier les engagements d’abonnement, les restrictions envisagées, les obligations envers les usagers d’aval et les responsables de la continuité du chauffage et de l’eau.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Conditions de raccordement et priorités d’étiage",
+          "description": "Conditionner les extensions à la densité thermique et au plafond d’appoint fossile. Protéger l’eau potable et les débits écologiques en suivant les prélèvements, les restitutions, les températures et l’évaporation.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Aides liées aux livraisons et ouvrages hydriques",
+          "description": "Verser une fraction des aides à la chaleur après mesure des livraisons. Financer les ouvrages hydriques publics après examen de leurs effets en aval et de leurs coûts d’entretien.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Redevance saisonnière sur la consommation nette d'eau",
-          "description": "Modifier l'article L. 213-10-9 du code de l'environnement pour instaurer une redevance indicative de 0,10 €/m³ net consommé en zone tendue. Déduire les restitutions dans le même sous-bassin conformes aux exigences thermiques et qualitatives. Exiger deux étés de comptage contradictoire à blanc avant perception. Il s’agit d’un supplément. Reporter la perception pour les restitutions diffuses insuffisamment mesurées et ouvrir une contre-expertise.",
+          "nom": "Tarification saisonnière de la consommation nette d’eau",
+          "description": "Définir par la loi les restitutions admissibles, les usages essentiels protégés et les règles locales de calcul. Appliquer le supplément dans les bassins où les volumes peuvent être contrôlés.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Majoration recalibrée de l'accise gaz",
-          "description": "Majorer de 3,5 €/MWh l'accise sur 100/150/200 TWh de gaz au tarif normal afin de financer principalement les subventions thermiques, avec une dépendance limitée aux recettes hydriques incertaines.",
-          "instrument": "fiscalite"
+          "nom": "Coordination des bassins transfrontaliers",
+          "description": "Partager les données de débit et de température avec les pays voisins et coordonner les restrictions susceptibles de réduire simultanément la production électrique.",
+          "instrument": "diplomatie_ue"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Danemark",
-          "politique": "Planification municipale de la chaleur depuis 1979 et développement des réseaux collectifs",
-          "resultat_observe": "En 2024, 69 % des ménages sont raccordés à un réseau de chaleur. L'articulation historique entre planification municipale et densité de demande a permis une forte diffusion des infrastructures. La dépendance à la biomasse constitue une limite environnementale.",
-          "condition_transposition_france": "Cibler les zones denses disposant de sources de chaleur fatale ou géothermique, de souscriptions fermes et d'un schéma de secours en cas de disparition du client ou fournisseur principal.",
-          "source": "Danish Energy Agency, Données relatives aux réseaux de chaleur, 2025",
+          "politique": "Planification municipale de la chaleur depuis 1979 et développement des réseaux collectifs et de la cogénération.",
+          "resultat_observe": "Les réseaux ont produit 38 TWh de chaleur en 2023, dont 62 % par cogénération. Environ 69 % des ménages étaient raccordés en 2024. Le recours à la biomasse importée déplace une partie des pressions vers les forêts.",
+          "condition_transposition_france": "Prioriser les quartiers denses, vérifier la pérennité des rejets industriels et prévoir une source de remplacement ainsi qu’une protection tarifaire des abonnés. Suivre l’origine de la biomasse.",
+          "source": "Agence danoise de l’énergie, réseaux de chaleur, 2025",
           "url": "https://ens.dk/media/7309/download"
         },
         {
           "pays": "Danemark",
-          "politique": "Utilisation de biomasse pour la production énergétique et la chaleur",
-          "resultat_observe": "Le modèle danois comporte une forte dépendance à la biomasse, souvent importée, dont l'analyse met en évidence des enjeux de bilan carbone sur le cycle de vie.",
-          "condition_transposition_france": "Privilégier les sources locales de chaleur fatale et géothermique et évaluer les ressources biomasse mobilisables selon leur disponibilité et leur bilan environnemental complet.",
-          "source": "Danish Energy Agency, Biomass analysis, 2020",
-          "url": "https://ens.dk/en/press/biomass-analysis-has-been-translated-english"
+          "politique": "Substitution de biomasse aux combustibles fossiles dans la production de chaleur et d’électricité.",
+          "resultat_observe": "L’analyse des conversions documente la dépendance à la biomasse importée et la sensibilité du bilan climatique à l’origine du bois et à l’évolution des stocks forestiers. La seule mesure des émissions à la chaudière laisse ces effets hors du calcul.",
+          "condition_transposition_france": "Évaluer chaque approvisionnement sur son cycle de vie, vérifier les usages concurrents du bois et intégrer l’évolution des puits forestiers avant de contractualiser les volumes.",
+          "source": "Agence danoise de l’énergie, analyse de la biomasse, 2020, page 50",
+          "url": "https://ens.dk/sites/default/files/media/documents/2024-11/biomasseanalyse_final_ren_eng.pdf#page=50"
         },
         {
-          "pays": "Union européenne",
-          "politique": "Retour d'expérience de la sécheresse européenne de 2022",
-          "resultat_observe": "La concomitance de sécheresses et de fortes températures a réduit les ressources hydroélectriques et contraint le refroidissement des centrales thermiques, révélant des vulnérabilités communes aux usages de l'eau et de l'énergie.",
-          "condition_transposition_france": "Développer la mesure des débits, de la consommation nette et de la qualité thermique des restitutions à l'échelle des sous-bassins. Intégrer les usages agricoles, énergétiques, écologiques et d'eau potable.",
-          "source": "Joint Research Centre, Drought in Europe, juillet 2022",
-          "url": "https://op.europa.eu/en/publication-detail/-/publication/f939e05d-0e22-11ed-b11c-01aa75ed71a1/language-en"
+          "pays": "Espagne",
+          "politique": "Compensation temporaire du gaz utilisé dans la production électrique au titre du mécanisme ibérique.",
+          "resultat_observe": "L’évaluation constate une stimulation de certaines exportations et de la consommation de gaz. Les économies des usagers varient avec la compensation financée et le scénario de prix retenu en l’absence du mécanisme.",
+          "condition_transposition_france": "Pour les appoints au gaz des réseaux de chaleur, mesurer la consommation induite par toute compensation et répartir son coût entre exploitants et abonnés. Tenir compte des échanges électriques transfrontaliers.",
+          "source": "Évaluation de l’exception ibérique, IIT Comillas, 2023",
+          "url": "https://www.iit.comillas.edu/publicacion/revista/en/2296/an-assessment-of-the-iberian-exception-to-control-electricity-prices"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : communes denses, hôpitaux, logements collectifs raccordés et usagers de l'eau en aval bénéficiant d'une meilleure gestion des étiages.",
-        "Perdants : consommateurs de gaz résidant hors des zones raccordables, irrigants fortement consommateurs d'eau et exploitants thermiques situés en bassin tendu.",
-        "Risque politique assumé : conflits territoriaux concernant les mesures de consommation nette, les tarifs saisonniers et les priorités entre usages de l'eau.",
-        "Risque économique : sous-utilisation durable d'un réseau de chaleur après le départ d'un client ou fournisseur industriel important, avec conséquences tarifaires pour les abonnés restants."
+        "Gagnants potentiels, les abonnés raccordables et les industriels qui valorisent leurs rejets disposent d’un débouché collectif. Les usagers d’aval gagnent en visibilité sur les restitutions.",
+        "Perdants potentiels, les communes peu denses accèdent plus difficilement aux réseaux. Les irrigants et les industriels consommateurs nets peuvent supporter des restrictions et des charges saisonnières élevées.",
+        "Risque politique et social, les abonnés captifs peuvent hériter des coûts fixes après la fermeture d’une usine. Les conflits entre amont et aval s’aggravent si les restitutions sont mal mesurées."
       ],
       "impact_budgetaire_annuel_mdeur": {
-        "depenses_min": 0.36,
-        "depenses_central": 0.59,
-        "depenses_max": 0.82,
-        "recettes_min": 0.41,
-        "recettes_central": 0.615,
-        "recettes_max": 0.82,
-        "solde_net_central": 0.025,
+        "depenses_min": 1.76,
+        "depenses_central": 2.2,
+        "depenses_max": 2.64,
+        "recettes_min": 0.48,
+        "recettes_central": 0.6,
+        "recettes_max": 0.72,
+        "solde_net_central": -1.6,
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ 2026 par an, écarts directs des APU en 2032. Fonctionnement 20/30/40 équipes à 1 M€, investissement 40/60/80 lots hydriques à 1 M€, transferts 30/50/70 lots thermiques à 10 M€. Dépenses 0,360/0,590/0,820. Gaz normal 100/150/200 TWh (retrait de 35,80 GWh PCS par lot après appoint, puis réaction au prix, soit au centre (154 − 2,506) × 0,99125 = 150,17 TWh avant arrondi) × 3,5 €/MWh. Supplément d’eau 0,10 €/m³ × somme des volumes nets estivaux d’irrigation 0,45/0,70/0,95 et des industriels et centrales 0,15/0,20/0,25 milliard de m³. Recettes 0,410/0,615/0,820. Soldes appariés rangés 0/+0,025/+0,050 et croisés −0,410/+0,025/+0,460. Aucun VNU. Les 10/20/40/45/50 lots lancés au 1er janvier 2028 à 2032 sont aidés à hauteur de 0,10/0,20/0,40/0,45/0,50 après acquisitions certifiées l’année du lancement. Réception au 1er janvier n+2. De 2028 à 2034, 0/0/10/30/70/115/165 lots en service et 0/0/0,425/1,275/2,975/4,8875/7,0125 TWh livrés. Les autres bornes appliquent 0,6 et 1,4 aux cohortes. Sans nouvelle autorisation, 165 lots demeurent en 2037. Avec un an de retard après paiement, 30 lots et 1,275 TWh en 2032. Si le jalon de paiement lui-même glisse, seuls 0,450 sont versés en 2032. Services marchands hors APU sous réserve du test statistique."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 100 conventions × 1 M€ = 0,10. Investissement direct de 90 ouvrages hydriques × 10 M€ = 0,90. Transfert en capital de 40 % × 3 Md€ de travaux de chaleur = 1,20. Recette publique de 1,5 milliard de m³ nets taxables × 0,40 €/m³ = 0,60. Bornes à 80 % et 120 % des volumes centraux. Les investissements couverts tous financeurs confondus atteignent 21,49 Md€ au centre. Sans assiette hydrique exploitable, le solde central atteint −2,20 Md€. Le recouvrement avec le Fonds Chaleur doit être déduit projet par projet."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "positif",
-          "explication": "Les investissements dans la chaleur locale et la résilience hydrique peuvent soutenir l'activité et réduire la dépendance aux importations de gaz. Les gains dépendent du taux d'utilisation effectif des infrastructures."
+          "tendance": "incertain",
+          "explication": "Les travaux locaux et la récupération de chaleur peuvent réduire les achats de combustibles. La rentabilité dépend des raccordements, des coûts de voirie et de la continuité des sources."
         },
         "inflation": {
           "tendance": "incertain",
-          "explication": "Les réseaux correctement dimensionnés peuvent réduire les coûts de chaleur des abonnés, tandis que les hausses d'accise gaz et de redevances hydriques augmentent les coûts des usagers non raccordés et de certains producteurs agricoles."
+          "explication": "Les abonnés peuvent être moins exposés aux prix fossiles. Les coûts fixes des réseaux, les appoints et la tarification saisonnière de l’eau peuvent renchérir certains services."
         },
         "emploi": {
           "tendance": "positif",
-          "explication": "Les investissements thermiques et hydriques soutiennent les emplois locaux d'ingénierie, de travaux publics, d'installation et de maintenance."
+          "explication": "Les canalisations, les ouvrages hydriques et leur exploitation créent des besoins locaux de travaux et de maintenance, sous réserve de compétences disponibles."
         },
         "emissions_ges": {
           "tendance": "negatif",
-          "explication": "[Estimation ordre de grandeur] Référence territoriale commune hors UTCATF de 359 × 0,98^(année − 2025), soit 311,66/281,71 MtCO₂e en 2032/2037, sans production EPR2. 0,444/1,047 MtCO₂e évitées par an pour 70 puis 165 lots. Par lot, 80 % des 42,5 GWh livrés remplacent du gaz. Déduire 5 GWh d’appoint gaz, les rendements des chaudières étant de 90 %, facteur de 0,20 t/MWh. Déduire aussi 1 GWh électrique à 0,10 t/MWh. Gain de 6,344 kt par lot ou 0,190 Mt en 2032 avec un an de retard. Si toute l’érosion d’assiette induite par le prix du gaz est de la sobriété sans énergie de remplacement, une sensibilité distincte ajoute 0,239 Mt en 2032."
+          "explication": "La récupération de chaleur et la substitution aux chaudières fossiles peuvent réduire les émissions. Le gain dépend des appoints, de la source thermique et de la biomasse utilisée."
         },
         "inegalites": {
-          "tendance": "positif",
-          "explication": "Les bénéfices sont concentrés dans les zones denses raccordables, alors que la fiscalité du gaz et les redevances saisonnières affectent certains territoires ruraux et usagers captifs. La tarification contribue toutefois à protéger les usages collectifs de l'eau."
+          "tendance": "incertain",
+          "explication": "Les bénéfices se concentrent dans les zones raccordables. La protection des abonnés captifs et la solidarité financière entre bassins déterminent les écarts territoriaux."
         }
       },
       "contraintes_juridiques": {
-        "niveau_normatif": "legislatif",
+        "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Respect de la compétence des communes et intercommunalités en matière de chaleur définie par l'article L. 2224-38 du CGCT.",
-          "Équilibre budgétaire des SPIC au titre des articles L. 2224-1 et L. 2224-2 du CGCT, avec interdiction de principe des subventions municipales d'équilibre et exceptions légalement motivées.",
-          "Qualification marchande effective des exploitants selon le SEC 2010, à confirmer au regard de leurs recettes et coûts. Séparation comptable des subventions APU et des opérations marchandes.",
-          "Modification législative de l'article L. 213-10-9 du code de l'environnement conformément à la compétence fiscale prévue par l'article 34 de la Constitution.",
-          "Respect des priorités de gestion de la ressource définies aux articles L. 211-1 et R. 211-66 du code de l'environnement.",
-          "Notifier les aides aux réseaux économiques, contrôler effet incitatif, coûts, cumul et intensité, et attendre l’autorisation européenne. Le scénario ne présume aucune exemption au titre du RGEC 2026/2814.",
-          "Modification de l'accise gaz par loi de finances."
+          "La création d’une assiette saisonnière nette exige une loi précisant les volumes, les restitutions admissibles, le barème et la protection des usages essentiels.",
+          "La protection des masses d’eau impose d’évaluer les détériorations potentielles et les conditions de dérogation selon la jurisprudence Weser, C-461/13.",
+          "Les subventions aux opérateurs marchands et aux concessionnaires exigent un contrôle européen des aides ou une exemption documentée. Les contrats doivent répartir les risques de disparition d’une source."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "16-institutions-decentralisation",
-          "condition_requise": "Garantir une maîtrise d'ouvrage communale et intercommunale compétente, une gouvernance des SPIC et une coordination opérationnelle entre collectivités, agences de l'eau et préfets.",
-          "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "13-agriculture-alimentation",
-          "condition_requise": "Organiser le comptage contradictoire des volumes d'irrigation, des restitutions et des consommations nettes, avec deux campagnes estivales à blanc avant perception.",
+          "condition_requise": "Doter les intercommunalités et les bassins des compétences nécessaires au comptage, aux concessions et aux recours.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "05-logement-urbanisme",
-          "condition_requise": "Identifier les zones suffisamment denses et faciliter les raccordements intérieurs des bâtiments collectifs aux réseaux de chaleur.",
+          "condition_requise": "Établir la densité thermique après rénovation et obtenir des engagements de raccordement vérifiables.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "13-agriculture-alimentation",
+          "condition_requise": "Partager les bilans saisonniers d’irrigation et documenter les ressources durables en biomasse.",
           "criticite": "forte"
         },
         {
           "theme_cible": "02-industrie-souverainete",
-          "condition_requise": "Sécuriser les sources industrielles de chaleur fatale et prévoir des débouchés et sources de secours contractuellement robustes.",
+          "condition_requise": "Sécuriser les contrats de chaleur récupérée et prévoir le remplacement des sources industrielles fragiles.",
           "criticite": "forte"
-        },
-        {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Autoriser les modifications fiscales et assurer la séparation comptable entre aides publiques en capital et exploitation des SPIC marchands.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Démontrer la conformité européenne des aides aux réseaux de chaleur ou obtenir une décision préalable de compatibilité.",
-          "criticite": "bloquante"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "05-logement-urbanisme",
+          "theme_affecte": "08-sante-autonomie",
           "nature": "synergie",
-          "description": "Accès des logements collectifs situés en zone dense à des réseaux de chaleur utilisant des ressources locales à faible intensité carbone."
+          "description": "La priorité accordée à l’eau potable et à la continuité du chauffage protège les établissements et les personnes vulnérables."
         },
         {
           "theme_affecte": "13-agriculture-alimentation",
           "nature": "tension",
-          "description": "Hausse du coût de la consommation hydrique nette en période estivale, avec conséquences sur les choix de cultures et la rentabilité des irrigants."
+          "description": "Les restrictions d’étiage et le supplément sur l’eau consommée modifient les conditions économiques de l’irrigation."
         },
         {
-          "theme_affecte": "02-industrie-souverainete",
-          "nature": "synergie",
-          "description": "Valorisation commerciale de la chaleur fatale industrielle et meilleure coordination des infrastructures énergétiques territoriales."
-        },
-        {
-          "theme_affecte": "02-industrie-souverainete",
+          "theme_affecte": "15-culture-tourisme-amenagement",
           "nature": "tension",
-          "description": "Renchérissement du gaz et des consommations nettes d'eau pour certaines entreprises industrielles installées dans les bassins tendus."
+          "description": "Les travaux de voirie et les ouvrages hydriques affectent les paysages, les accès et les usages de loisirs."
         },
         {
           "theme_affecte": "12-fiscalite-finances-publiques",
           "nature": "tension",
-          "description": "Sensibilité de l'équilibre budgétaire à l'érosion des recettes de gaz, à la qualité de la métrologie hydrique et aux éventuelles requalifications comptables des exploitants."
-        },
-        {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "synergie",
-          "description": "Possibilité de sécuriser la fourniture de chaleur des hôpitaux raccordés et de renforcer la résilience des usages prioritaires de l'eau en période de sécheresse."
+          "description": "En année sèche, les restrictions peuvent réduire la recette alors que les besoins d’adaptation augmentent. La solidarité entre bassins exige un financement explicite."
         }
       ],
       "objections_critiques_integrees": [
-        "Les recettes de vente de chaleur et les charges d'exploitation des SPIC marchands sont séparées des comptes des APU. Les subventions publiques d'équipement demeurent intégralement imputées au solde SEC 2010.",
-        "Le tarif de 40 €/MWh omettait les pertes et la dette. Un lot injecte 10 MW × 5 000 h, soit 50 GWh, et vend 42,5 GWh après 15 % de pertes. Approvisionnement et pompage à 25 €/MWh injecté, renouvellement et secours fixes à 15 €/MWh dimensionné, dette de 20 M€ sur 25 ans à 4 % réel. Coût 1,25 + 0,6375 + 1,28024 = 3,16774 M€ par an, soit 74,54 €/MWh livré hors TVA.",
-        "À 70 % de ventes, garantir 1,918 M€ fixes par lot ou tarifer à 93,87 €/MWh. À tarif moyen inchangé et sans recouvrement des parts fixes perdues, 70 lots perdent 0,06652 de ventes moins 0,02625 d’économie variable, soit 0,04027 Md€ au risque marchand. Sans économie, la perte atteint 0,06652. Le solde public avec eau divisée par deux reste −0,020, ou −0,06027 si un concours exceptionnel de 0,04027 est légalement fondé. Pas de subvention communale ordinaire d’équilibre.",
-        "Avec l’eau centrale, 7,14 TWh supplémentaires perdus sur 150 effacent 25 M€. Avec eau divisée par deux, solde −0,020 avant correction. Après affectation des 25 M€ de marge gazière au volet hydrique, reporter 20 lots non engagés de résilience à 1 M€, préserver contrôle et comptage. Si l’agence ne reçoit pas les 25 M€, elle doit reporter 45 lots. Le risque reste entier si les chantiers sont déjà engagés.",
-        "La perception de la redevance hydrique dépend de deux campagnes de comptage contradictoire à blanc, d'une modification législative explicite et de la prise en compte de la qualité thermique des restitutions.",
-        "Les travaux thermiques sont conditionnés à 70 % de souscriptions fermes, à un test de disparition du client principal et à l'existence d'une solution de secours.",
-        "Après notification des aides, aucun lancement sans décision européenne. Si le test marchand échoue, éliminer l’aide interne et consolider travaux, ventes, exploitation et intérêts. À 100 TWh de gaz ou sans recette d’eau, les soldes sont respectivement −0,150 ou −0,065. Sans financement voté, différer les nouveaux lots.",
-        "Pour 70 réceptions, il faudrait 280 candidatures si la moitié passe le test de densité et la moitié des survivantes les autres contrôles. À 12,5 % de réussite globale, 35 ouvrages seulement, soit 1,4875 TWh. Le nombre de projets français réunissant toutes les conditions reste inconnu.",
-        "Hors réforme, les livraisons brutes 202/257/292 TWh PCS diminuées des exclusions ETS1, autres exonérations et tarifs réduits de 100/103/87 TWh donnent 102/154/205. Au centre, la base normale avant mesure comprend 102 résidentiels, 42 tertiaires et 10 industriels. Après retrait des substitutions physiques, multiplier par (1 − 0,25 × taux additionnel / 100) puis arrondir au TWh. Les volumes fiscaux réels restent à rapprocher des déclarations et du climat.",
-        "Pilote fictif de juillet à octobre sur l’Auxance, distinct des plafonds du SAGE Clain. Écarter l’irrigation aux retours diffus non mesurables. Sur deux étés à blanc, entrées industrielles 0,30/0,24 et retours conformes 0,21/0,18 million de m³, soit 90 000/60 000 m³ vérifiables, sans recette de test. Les 700 millions agricoles et 200 autres millions de m³ du scénario national restent à certifier indépendamment."
+        "La cible de 53,3 TWh livrés en 2037 reste inférieure de 14,7 TWh à la borne basse de la programmation de 2035. Les aides doivent être rapprochées des abonnements signés et des livraisons mesurées par cohorte.",
+        "Les contrats doivent préciser la source de remplacement, le plafond d’appoint fossile et la révision du tarif si une usine ferme. Déduire les substitutions déjà comptées dans l’électrification.",
+        "La recette hydrique dépend des restitutions admissibles et du comptage saisonnier. Un financement national des ouvrages doit pouvoir assurer leur continuité lorsque les restrictions réduisent l’assiette.",
+        "La marge estivale simulée de 3,20 GW ne couvre pas le risque de toutes les sécheresses. Le test hivernal laisse 10,65 GW à couvrir à la première pointe et 18,65 GW après épuisement des flexibilités courtes."
       ]
     }
   ]

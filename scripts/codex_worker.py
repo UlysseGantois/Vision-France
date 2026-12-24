@@ -218,9 +218,20 @@ def _load_state(state_file: Path) -> dict[str, Any]:
 
 def _save_state(state_file: Path, state: dict[str, Any]) -> None:
     state_file.parent.mkdir(parents=True, exist_ok=True)
-    tmp = state_file.with_suffix(".json.tmp")
+    tmp = state_file.with_name(f"{state_file.stem}.{os.getpid()}.json.tmp")
     tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    os.replace(tmp, state_file)
+    for attempt in range(8):
+        try:
+            os.replace(tmp, state_file)
+            return
+        except PermissionError:
+            if attempt == 7:
+                try:
+                    tmp.unlink(missing_ok=True)
+                except OSError:
+                    pass
+                raise
+            time.sleep(0.05 * (attempt + 1))
 
 
 def _task_key(output_path: Path) -> str:
