@@ -1659,6 +1659,211 @@ Les références ci-dessous sont celles du modèle macroéconomique fourni. Les 
 | S18 | Banque de France, 2026 | [Balance des paiements de la France, octobre 2026](https://www.banque-france.fr/fr/statistiques/balance-des-paiements/balance-des-paiements-de-la-france-2026-10) |
 | S19 | Direction générale du Trésor, 2025 | [Analyse de la composition des recettes de TVA](https://www.tresor.economie.gouv.fr/Articles/2025/09/25/analyse-de-la-composition-des-recettes-de-tva) |
 
+## Simulation annuelle des quatre programmes
+
+[Estimation ordre de grandeur] Le compte civil applique les profils des sections 1.5 à 4.5 des scénarios. Les barèmes nationaux supplémentaires restent nuls. Les actifs additionnels financés par dette et les intérêts retirés de la dépense primaire sont distincts du test H à périmètre constant.
+
+Même base que la ventilation, soit 1 787 Md€ en 2027 pour le test, contre 1 786 dans le cadrage documentaire. Le taux marginal est de 4,656 %. Les paramètres de refinancement et de contrôle européen sont des sensibilités reprises du modèle antérieur. Les bornes des recettes sont celles des manifestes après corrections SEC. Les économies structurelles varient selon les bornes de dépenses, les autres dépenses restent au centre.
+
+La ventilation F/I/T publiée prévaut sur les décompositions indicatives des notices. Elle ne constitue pas un classement SEC définitif. Les recettes sectorielles nettes sont assimilées à un prélèvement sur le revenu disponible. Aucun supplément de TVA ou de CSG ne les double.
+
+| Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 52,02 | 0,00 | 25,51 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
+| P2 | −14,05 | 0,00 | −3,09 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
+| P3 | 17,52 | 0,00 | 11,05 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
+| P4 | 4,95 | 0,00 | 5,56 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
+
+Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
+
+### Conditions suspensives par échéance
+
+| Programme | critique_an1 | structurelle_an2_3 | accompagnement | Total |
+|---|---:|---:|---:|---:|
+| P1 | 7 | 12 | 8 | 27 |
+| P2 | 7 | 13 | 8 | 28 |
+| P3 | 7 | 14 | 8 | 29 |
+| P4 | 7 | 10 | 8 | 25 |
+| Total | 28 | 49 | 32 | 109 |
+
+### Dépenses nettes et plafonds européens
+
+Montants en Md€ courants et taux en %. Le calcul prudent écarte les nouvelles recettes sectorielles positives. La colonne « Tous produits » les inclut. Après 2029, les repères sont indicatifs et le cumul n’est plus calculé.
+
+| Programme · année | Dépenses primaires | Δ recettes discrétionnaires | Croissance nette | Tous produits | Plafond | Écart annuel | Cumul |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| P1 · 2028 | 1790,28 | −0,01 | 5,38 | 4,87 | 1,2 | 71,00 | 62,00 |
+| P1 · 2029 | 1856,93 | −0,01 | 3,72 | 3,32 | 1,1 | 46,97 | 108,97 |
+| P1 · 2030 | 1925,70 | −0,01 | 3,70 | 3,31 | indicatif 1,1 | — | — |
+| P1 · 2031 | 1996,68 | −0,01 | 3,69 | 3,30 | indicatif 1,1 | — | — |
+| P1 · 2032 | 2069,92 | −0,01 | 3,67 | 3,29 | — | — | — |
+| P2 · 2028 | 1748,37 | −1,77 | 3,02 | 2,89 | 1,2 | 30,85 | 21,85 |
+| P2 · 2029 | 1799,31 | −1,81 | 3,02 | 2,89 | 1,1 | 33,52 | 55,37 |
+| P2 · 2030 | 1851,77 | −1,84 | 3,02 | 2,89 | indicatif 1,1 | — | — |
+| P2 · 2031 | 1905,80 | −1,62 | 3,01 | 2,88 | indicatif 1,1 | — | — |
+| P2 · 2032 | 1961,44 | 1,65 | 2,83 | 2,71 | — | — | — |
+| P3 · 2028 | 1759,05 | −0,21 | 3,55 | 3,23 | 1,2 | 39,97 | 30,97 |
+| P3 · 2029 | 1821,11 | −0,21 | 3,54 | 3,23 | 1,1 | 42,92 | 73,89 |
+| P3 · 2030 | 1885,12 | −0,22 | 3,53 | 3,22 | indicatif 1,1 | — | — |
+| P3 · 2031 | 1951,16 | −0,22 | 3,51 | 3,21 | indicatif 1,1 | — | — |
+| P3 · 2032 | 2019,28 | −0,23 | 3,50 | 3,20 | — | — | — |
+| P4 · 2028 | 1758,30 | 0,00 | 3,50 | 3,08 | 1,2 | 39,01 | 30,01 |
+| P4 · 2029 | 1819,49 | 0,00 | 3,48 | 3,07 | 1,1 | 41,85 | 71,86 |
+| P4 · 2030 | 1882,61 | 0,00 | 3,47 | 3,07 | indicatif 1,1 | — | — |
+| P4 · 2031 | 1947,71 | 0,00 | 3,46 | 3,06 | indicatif 1,1 | — | — |
+| P4 · 2032 | 2014,86 | 0,00 | 3,45 | 3,06 | — | — | — |
+
+### Dette en 2032 selon les rendements et les multiplicateurs, en % du PIB
+
+| Programme | Témoin | Sans couverture | Central | Rendements hauts | Bas et +100 pb | Aucun produit sectoriel | Réponse 75 % | Réponse 125 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 134,09 | 135,02 | 135,02 | 134,95 | 137,53 | 138,80 | 136,49 | 133,56 |
+| P2 | 134,09 | 133,81 | 133,81 | 133,26 | 136,72 | 137,51 | 133,69 | 133,93 |
+| P3 | 134,09 | 133,59 | 133,59 | 133,24 | 136,50 | 136,80 | 134,15 | 133,04 |
+| P4 | 134,09 | 133,66 | 133,66 | 133,06 | 136,48 | 137,29 | 133,95 | 133,37 |
+
+### Sensibilité à l’indexation de la TVA supplémentaire
+
+Les deux calculs coïncident en l’absence de hausse nationale supplémentaire.
+
+| Choix | PIB avec choc initial | PIB après indexation | Retour initial | Retour après indexation | Dette centrale | Dette après indexation |
+|---|---:|---:|---:|---:|---:|---:|
+| P1 | 57,461 | 57,461 | 25,513 | 25,513 | 135,017 | 135,017 |
+| P2 | −6,967 | −6,967 | −3,094 | −3,094 | 133,810 | 133,810 |
+| P3 | 24,882 | 24,882 | 11,047 | 11,047 | 133,591 | 133,591 |
+| P4 | 12,525 | 12,525 | 5,561 | 5,561 | 133,660 | 133,660 |
+
+### Défaut de collecte, taux majoré de 100 pb et surcoût de 10 %
+
+Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pertes fiscales demeurent, les produits et les économies disparaissent. Montants en Md€ 2026, sauf les intérêts en euros courants et les ratios en %.
+
+| Programme | Surcoût 2028 à 2032 | Marge directe minimale | Déficit 2032, % PIB | Dette 2032, % PIB | Coût d’intérêts additionnel en 2032 |
+|---|---:|---:|---:|---:|---:|
+| P1 | 2,388 / 3,185 / 3,982 / 4,779 / 5,577 | −93,028 | 9,53 | 139,45 | 1,176 |
+| P2 | 0,376 / 0,752 / 1,128 / 1,504 / 1,880 | −34,919 | 8,40 | 137,70 | 0,320 |
+| P3 | 0,615 / 1,231 / 1,846 / 2,462 / 3,077 | −42,945 | 8,49 | 137,11 | 0,524 |
+| P4 | 0,469 / 0,937 / 1,406 / 1,875 / 2,343 | −40,896 | 8,51 | 137,52 | 0,399 |
+
+### P1 · Investir et protéger ensemble en Europe
+
+Écarts à H en Md€ 2026. Écarts à 3 % et à la stabilisation en Md€ courants. Comptes en Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les chocs de taux s’appliquent aux nouveaux emprunts et aux refinancements.
+
+| Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 30,14 | −30,14 | −21,02 | −9,12 | −6,62 | −16,52 | 90,04 | 32,43 |
+| 2029 | 35,61 | −35,61 | −18,29 | −17,32 | 0,41 | −16,62 | 107,81 | 70,48 |
+| 2030 | 41,08 | −41,08 | −15,52 | −25,56 | 8,88 | −20,47 | 128,23 | 98,58 |
+| 2031 | 46,55 | −46,55 | −11,73 | −34,82 | 18,25 | −25,29 | 149,97 | 118,96 |
+| 2032 | 52,02 | −52,02 | −8,47 | −43,55 | 27,39 | −30,78 | 173,65 | 139,59 |
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3127,44 | 3256,98 | 1703,03 | 1890,79 | −81,28 | 106,47 | −187,75 | −5,76 | 4005,94 | 123,00 |
+| 2029 | 3172,19 | 3369,66 | 1767,92 | 1976,82 | −82,87 | 126,04 | −208,90 | −6,20 | 4215,02 | 125,09 |
+| 2030 | 3209,02 | 3476,96 | 1830,92 | 2063,46 | −88,45 | 144,09 | −232,54 | −6,69 | 4447,82 | 127,92 |
+| 2031 | 3244,38 | 3585,56 | 1895,05 | 2152,58 | −95,12 | 162,42 | −257,54 | −7,18 | 4705,71 | 131,24 |
+| 2032 | 3279,05 | 3696,36 | 1960,69 | 2245,23 | −102,51 | 182,03 | −284,54 | −7,70 | 4990,70 | 135,02 |
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,47 | 108,40 | 110,33 | 5,76 | 5,82 | 5,88 | 123,00 | 123,05 | 123,11 |
+| 2029 | 126,04 | 131,56 | 137,13 | 6,20 | 6,36 | 6,53 | 125,09 | 125,31 | 125,53 |
+| 2030 | 144,09 | 152,90 | 161,84 | 6,69 | 6,94 | 7,20 | 127,92 | 128,39 | 128,86 |
+| 2031 | 162,42 | 174,62 | 187,05 | 7,18 | 7,52 | 7,87 | 131,24 | 132,03 | 132,84 |
+| 2032 | 182,03 | 197,93 | 214,24 | 7,70 | 8,13 | 8,57 | 135,02 | 136,22 | 137,44 |
+
+### P2 · Liberté de produire, autorité de l’État
+
+Écarts à H en Md€ 2026. Écarts à 3 % et à la stabilisation en Md€ courants. Comptes en Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les chocs de taux s’appliquent aux nouveaux emprunts et aux refinancements.
+
+| Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | −2,13 | 2,13 | 10,56 | −8,43 | 8,05 | 2,26 | 71,46 | 53,44 |
+| 2029 | −4,26 | 4,26 | 20,52 | −16,26 | 22,35 | 3,99 | 87,39 | 69,75 |
+| 2030 | −6,39 | 6,39 | 31,16 | −24,77 | 35,04 | 5,59 | 101,73 | 82,80 |
+| 2031 | −8,76 | 8,76 | 42,17 | −33,42 | 47,10 | 7,40 | 115,79 | 94,86 |
+| 2032 | −14,05 | 14,05 | 56,11 | −42,06 | 59,77 | 11,64 | 128,01 | 106,41 |
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3096,10 | 3224,34 | 1680,24 | 1848,44 | −62,16 | 106,03 | −168,19 | −5,22 | 3987,13 | 123,66 |
+| 2029 | 3125,95 | 3320,54 | 1730,85 | 1917,85 | −62,32 | 124,69 | −187,00 | −5,63 | 4175,84 | 125,76 |
+| 2030 | 3155,74 | 3419,22 | 1782,80 | 1987,10 | −62,65 | 141,66 | −204,31 | −5,98 | 4382,74 | 128,18 |
+| 2031 | 3185,70 | 3520,71 | 1836,50 | 2057,91 | −62,78 | 158,62 | −221,41 | −6,29 | 4607,69 | 130,87 |
+| 2032 | 3214,62 | 3623,73 | 1894,45 | 2131,17 | −60,28 | 176,45 | −236,72 | −6,53 | 4848,92 | 133,81 |
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,03 | 107,91 | 109,80 | 5,22 | 5,27 | 5,33 | 123,66 | 123,72 | 123,77 |
+| 2029 | 124,69 | 130,06 | 135,47 | 5,63 | 5,79 | 5,96 | 125,76 | 125,98 | 126,20 |
+| 2030 | 141,66 | 150,19 | 158,85 | 5,98 | 6,22 | 6,48 | 128,18 | 128,64 | 129,11 |
+| 2031 | 158,62 | 170,38 | 182,36 | 6,29 | 6,62 | 6,96 | 130,87 | 131,66 | 132,45 |
+| 2032 | 176,45 | 191,69 | 207,31 | 6,53 | 6,95 | 7,38 | 133,81 | 134,99 | 136,19 |
+
+### P3 · Changer de métier sans quitter son territoire
+
+Écarts à H en Md€ 2026. Écarts à 3 % et à la stabilisation en Md€ courants. Comptes en Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les chocs de taux s’appliquent aux nouveaux emprunts et aux refinancements.
+
+| Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 3,50 | −3,50 | 5,60 | −9,11 | 5,78 | −0,73 | 74,39 | 48,01 |
+| 2029 | 7,01 | −7,01 | 11,14 | −18,14 | 17,80 | −1,67 | 92,99 | 64,89 |
+| 2030 | 10,51 | −10,51 | 16,33 | −26,84 | 27,40 | −3,07 | 110,48 | 80,79 |
+| 2031 | 14,01 | −14,01 | 21,84 | −35,85 | 36,72 | −4,88 | 128,51 | 96,48 |
+| 2032 | 17,52 | −17,52 | 28,32 | −45,84 | 47,29 | −7,10 | 148,06 | 113,17 |
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3102,17 | 3230,66 | 1687,87 | 1859,18 | −65,22 | 106,09 | −171,31 | −5,30 | 3989,42 | 123,49 |
+| 2029 | 3139,02 | 3334,42 | 1746,84 | 1939,86 | −68,13 | 124,89 | −193,02 | −5,79 | 4182,44 | 125,43 |
+| 2030 | 3175,27 | 3440,38 | 1807,23 | 2020,92 | −71,57 | 142,13 | −213,70 | −6,21 | 4396,13 | 127,78 |
+| 2031 | 3211,08 | 3548,77 | 1869,15 | 2104,12 | −75,49 | 159,48 | −234,97 | −6,62 | 4631,11 | 130,50 |
+| 2032 | 3246,47 | 3659,63 | 1932,63 | 2190,48 | −79,93 | 177,92 | −257,85 | −7,05 | 4888,96 | 133,59 |
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,09 | 107,97 | 109,86 | 5,30 | 5,36 | 5,42 | 123,49 | 123,54 | 123,60 |
+| 2029 | 124,89 | 130,29 | 135,73 | 5,79 | 5,95 | 6,11 | 125,43 | 125,65 | 125,87 |
+| 2030 | 142,13 | 150,71 | 159,42 | 6,21 | 6,46 | 6,71 | 127,78 | 128,24 | 128,71 |
+| 2031 | 159,48 | 171,33 | 183,41 | 6,62 | 6,96 | 7,30 | 130,50 | 131,28 | 132,07 |
+| 2032 | 177,92 | 193,34 | 209,14 | 7,05 | 7,47 | 7,90 | 133,59 | 134,77 | 135,97 |
+
+### P4 · Partager le temps et préserver les lieux de vie
+
+Écarts à H en Md€ 2026. Écarts à 3 % et à la stabilisation en Md€ courants. Comptes en Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les chocs de taux s’appliquent aux nouveaux emprunts et aux refinancements.
+
+| Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 1,05 | −1,05 | 7,77 | −8,82 | 6,56 | 0,77 | 72,90 | 49,77 |
+| 2029 | 2,02 | −2,02 | 14,89 | −16,91 | 19,04 | 1,18 | 90,12 | 66,60 |
+| 2030 | 3,00 | −3,00 | 22,33 | −25,33 | 29,72 | 1,22 | 106,09 | 81,43 |
+| 2031 | 3,97 | −3,97 | 30,42 | −34,39 | 40,40 | 1,00 | 122,35 | 95,72 |
+| 2032 | 4,95 | −4,95 | 38,21 | −43,16 | 50,99 | 0,53 | 139,88 | 110,81 |
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3099,96 | 3228,36 | 1688,65 | 1858,40 | −63,69 | 106,06 | −169,75 | −5,26 | 3988,38 | 123,54 |
+| 2029 | 3134,01 | 3329,10 | 1748,15 | 1938,15 | −65,20 | 124,80 | −189,99 | −5,71 | 4179,44 | 125,54 |
+| 2030 | 3167,57 | 3432,05 | 1809,15 | 2018,20 | −67,13 | 141,92 | −209,05 | −6,09 | 4390,11 | 127,92 |
+| 2031 | 3200,94 | 3537,56 | 1871,82 | 2100,30 | −69,38 | 159,10 | −228,48 | −6,46 | 4620,79 | 130,62 |
+| 2032 | 3234,11 | 3645,70 | 1936,21 | 2185,46 | −71,94 | 177,31 | −249,25 | −6,84 | 4872,86 | 133,66 |
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,06 | 107,94 | 109,83 | 5,26 | 5,32 | 5,37 | 123,54 | 123,60 | 123,66 |
+| 2029 | 124,80 | 130,18 | 135,61 | 5,71 | 5,87 | 6,03 | 125,54 | 125,76 | 125,98 |
+| 2030 | 141,92 | 150,48 | 159,16 | 6,09 | 6,34 | 6,59 | 127,92 | 128,38 | 128,84 |
+| 2031 | 159,10 | 170,91 | 182,95 | 6,46 | 6,79 | 7,13 | 130,62 | 131,40 | 132,19 |
+| 2032 | 177,31 | 192,65 | 208,38 | 6,84 | 7,26 | 7,69 | 133,66 | 134,84 | 136,04 |
+
 ## Annexe de rapprochement des quatre programmes
 
 **Référence des sélections et anciens objectifs H.** Les tableaux de dette ci-dessous reproduisent le test initial à croissance commune. Les taux de refinancement et le solde primaire de cette expérience ne pilotent pas la trajectoire civile révisée.

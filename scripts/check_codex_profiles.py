@@ -1,4 +1,4 @@
-"""Phase 0. Contrôler les agents natifs, puis exiger quatre réponses CLI réelles."""
+"""Phase 0. Contrôler les agents natifs, puis exiger une réponse CLI réelle par profil."""
 
 import argparse
 import json
@@ -14,13 +14,13 @@ import tomllib
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / ".codex"
 STAGING = ROOT / "config" / "codex"
-ROLES = ("jury-editorial", "architecte-ux", "dev-frontend", "qa-visuelle")
+ROLES = ("jury-editorial", "architecte-ux", "dev-frontend", "qa-visuelle", "journal-phase")
 FILES = [Path("config.toml"), *(Path("agents", f"{name}.toml") for name in ROLES)]
 MESSAGE = "chore(codex): configure project agent profiles and reasoning effort"
 
 
 def install_project():
-    """Installer seulement les cinq fichiers du projet, sans écraser un réglage existant."""
+    """Installer seulement les fichiers du projet, sans écraser un réglage existant."""
     for path in FILES:
         target = PROJECT / path
         if target.exists() and target.read_bytes() != (STAGING / path).read_bytes():
@@ -58,6 +58,12 @@ def validate(cli, source, home):
             raise ValueError(f"Rôle incomplet — {name}")
         if model not in models or effort not in {r["effort"] for r in models[model]["supported_reasoning_levels"]}:
             raise ValueError(f"Couple absent du catalogue — {model} / {effort}")
+        if name == "journal-phase":
+            routing = json.loads((ROOT / "config/codex_routing.json").read_text(encoding="utf-8"))
+            role = routing["agent_to_role"][name]
+            entry = routing["roles"][role]
+            if role != "micro_triage" or (entry["model"], entry["effort"]) != (model, effort):
+                raise ValueError("Routage journal-phase incompatible avec le profil natif")
         if name == "qa-visuelle" and "image" not in models[model]["input_modalities"]:
             raise ValueError(f"Entrée image absente pour {model}")
         # Le CLI 0.179 lit les profils sous CODEX_HOME, distincts des agents du dépôt.
@@ -105,8 +111,12 @@ def smoke(cli, profiles, directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--install-project", action="store_true", help="Copier les rôles préparés dans .codex/")
-    parser.add_argument("--commit", action="store_true", help="Commit ciblé après les quatre succès")
+    parser.add_argument("--commit", action="store_true", help="Commit ciblé après succès de tous les profils")
+    parser.add_argument("--config-only", action="store_true",
+                        help="Contrôler le catalogue et le routage localement sans appel aux modèles.")
     args = parser.parse_args()
+    if args.config_only and (args.commit or args.install_project):
+        parser.error("--config-only ne peut ni installer ni valider un commit")
     cli = shutil.which("codex")
     if not cli:
         raise FileNotFoundError("Codex CLI absent du PATH.")
@@ -117,6 +127,8 @@ def main():
         raise ValueError("Installer les rôles avec --install-project avant le commit.")
     with TemporaryDirectory(prefix="vision-codex-") as directory:
         profiles = validate(cli, source, Path(directory))
+        if args.config_only:
+            return 0
         code = smoke(cli, profiles, Path(directory))
     if code:
         print("Phase 0 bloquée. Aucun commit ni chantier lancé.", file=sys.stderr)

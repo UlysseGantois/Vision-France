@@ -136,32 +136,34 @@ def test_national_budget_and_fiscal_erosion(runs):
             near(row["marge_directe"], national["rendement"] - sector["besoin"])
             near(sector["besoin"], sector["depenses"] - sector["recettes"])
             near(row["effet_activite"] * D(".444"), row["retour_po"])
-            for tax in (csg, vat, pensions):
-                assert 0 < tax["min"][j] <= tax["net"][j] <= tax["max"][j] <= tax["statique"][j]
-            for tax in items:
+            assert national["rendement"] == 0  # aucun barème national supplémentaire voté
+            for tax in (csg, vat, pensions, *items):
                 assert tax["min"][j] <= tax["net"][j] <= tax["max"][j]
-                if tax["net"][j] > 0:
-                    assert tax["net"][j] < tax["statique"][j]
+                near(tax["net"][j], tax["statique"][j])
         assert all(q["financement"] == 0 for q in result["sans_couverture"])
-        assert all(q["marge_directe"] > 0 for q in result["sans_produits_sectoriels"][1:])
+        assert all(q["marge_directe"] < 0 for q in result["sans_produits_sectoriels"][1:])
         assert all(q["besoin_sectoriel"] > 0 for q in result["sans_produits_sectoriels"][1:])
 
 
-def test_carbon_advance_is_a_stock_and_rights_expire(runs):
-    p2 = runs["P2"]
-    linked = [x for x in p2["ressources"] if x.get("dividende")]
-    assert len(linked) == 2
-    previous = 0
-    for j, s in enumerate(p2["comptes_sectoriels"]):
-        near(s["dividende"], sum(t["net"][j] for t in linked))
-        near(s["encours_avance"], s["dividende"] / 4)
-        near(s["variation_avance"], s["encours_avance"] - previous)
-        near(s["hors_solde"], s["variation_avance"])
-        previous = s["encours_avance"]
-    near(sum(s["hors_solde"] for s in p2["comptes_sectoriels"]), previous)
-    assert all(x["variation_creances"] == 0 for x in runs["P4"]["comptes_sectoriels"])
-    assert all(x["actifs"] == D("2.5") for x in runs["P1"]["comptes_sectoriels"])
-    assert all(x["hors_solde"] == 0 for x in runs["P3"]["comptes_sectoriels"])
+def test_dividend_is_already_in_spending_and_tracks_collection(module, inputs, runs):
+    audit, model, _, bridge = inputs
+    params = model["simulation"]
+    pid, = [k for k, v in params["baremes"].items() if v["code"] == "P3"]
+    ledger = module.sector_ledger(params, "P3")
+    product, = [x for x in ledger if x.get("dividende")]
+    assert product["cle"] == "P3-01"
+    assert product["net"][-1] == D("3.6")
+    assert not any(x.get("dividende") for x in runs["P2"]["ressources"])
+    budget = audit["variantes"]["dividende-climatique"]["budget"]
+    for state, key in zip(("min", "net", "max"), ("min", "central", "max"), strict=True):
+        carbon = [x for x in ledger if x["cle"] == product["cle"]]
+        rows = module.sector_budget(params, "P3", carbon, bridge["programmes"][pid], state)
+        assert rows[-1]["recettes"] == budget["recettes"][key]
+        for j, row in enumerate(rows):
+            assert row["dividende"] == product[state][j]
+            near(row["transferts"] - runs["P3"]["comptes_sectoriels"][j]["transferts"],
+                 product[state][j] - product["net"][j])
+            assert not row["encours_avance"]
 
 
 def test_fiscal_response_is_convolution_of_changes(module, inputs):
@@ -204,10 +206,11 @@ def test_priority_and_bridge_perimeter(inputs):
             assert gate["avant_execution"] and gate["si_echec"]
             if gate["criticite"] == "critique_an1":
                 assert gate["motif_priorite"] and gate["intitule"]
-    assert sum(counts.values()) == len(q["priorites"]) == 105
+    ids = [g["id"] for p in scenarios["programmes"] for g in p["conditions_suspensives"]]
+    assert len(ids) == len(set(ids)) == sum(counts.values())
+    assert set(ids) == set(q["priorites"])
     assert set(counts) == {"critique_an1", "structurelle_an2_3", "accompagnement"}
-    for key in ("P2-11", "P3-11", "P2-02"):
-        assert not q["depenses_civiles"][key]["transferts"][-1]
+    assert {row["variante"] for row in q["depenses_civiles"].values()} == audit["variantes"].keys()
 
 
 @pytest.mark.parametrize("change, message", [
@@ -232,89 +235,61 @@ def test_corrupt_inputs_rejected(module, inputs, change, message):
         module.verify(audit, model, programs, bridge)
 
 
-def test_p2_electricity_relief_uses_cash_after_losses_and_carrying_cost(runs):
-    p2 = runs["P2"]
-    electricity = next(x for x in p2["ressources"] if x.get("role") == "electrique")
-    for state, rows in p2["controles_p2"].items():
-        for j, r in enumerate(rows):
-            portage = D(".058") * r["encours"]
-            cost = portage + r["gestion_pilote"] + r["erosion"]
-            near(r["portage_reserve"], portage)
-            near(r["baisse_electrique"], max(0, min(-electricity["statique"][j], r["fret"] - cost)))
-            near(r["baisse_electrique"], -electricity["par_etat"][state][j])
-            near(r["manque"], max(0, cost - r["fret"]))
-            near(r["manque_fret_reduit"], max(0, cost - r["fret"] * 6 / 8))
-            near(r["credit_primaire"], cost - portage - r["fret"] + r["baisse_electrique"])
-    first, second, *later = p2["controles_p2"]["net"]
-    assert first["fret"] == D(".08829") and first["gestion_pilote"] == D(".084")
-    assert not first["baisse_electrique"] and not second["baisse_electrique"]
-    assert later[-1]["baisse_electrique"] > 0
-    near(first["manque_fret_reduit"], D(".080461"), ".0000006")
+def test_every_spending_category_matches_bridge(module, inputs, runs):
+    audit, model, programs, bridge = inputs
+    totals = module.bridge.compute(audit, model, programs, bridge)
+    for pid, policy in model["simulation"]["baremes"].items():
+        end = runs[policy["code"]]["comptes_sectoriels"][-1]
+        for k in module.KINDS:
+            interest = policy["interets_inclus_2032"] if k == "fonctionnement" else 0
+            near(end[k], totals[pid]["nature"][k] - interest)
+        near(end["recettes"], totals[pid]["programme"]["budget"]["recettes"]["central"])
+        near(end["besoin"], totals[pid]["besoin"] - policy["interets_inclus_2032"])
 
 
-def test_p2_accommodation_and_cfe_have_linked_yields(runs):
-    p2 = runs["P2"]
-    cfe = next(x for x in p2["ressources"] if x.get("role") == "cfe")
-    for state, rows in p2["controles_p2"].items():
-        for j, r in enumerate(rows):
-            cost = D(".650") if j else D(".700")
-            surplus = r["tva_hebergement"] - cost
-            assert r["cout_hebergement"] == cost
-            near(r["cfe"], max(0, min(D(".400"), surplus)) if j else 0)
-            near(r["solde_hebergement"], surplus - r["cfe"])
-            near(cfe["par_etat"][state][j], -r["cfe"])
-    assert all(v == 0 for v in cfe["par_etat"]["min"])
-    near(cfe["net"][-1], -D(".12273725"))
-    for j, q in enumerate(p2["comptes_sectoriels"]):
-        near(q["recettes"], sum(r["net"][j] for r in p2["ressources"][3:]
-                                if r["nature"] != "economie"), ".0000001")
+def test_p2_consolidation_and_industry_peak(runs):
+    rows = runs["P2"]["ressources"]
+    savings = [x for x in rows if x["cle"] == "P2-12"]
+    assert {x["poste"] for x in savings} == {"fonctionnement", "transferts"}
+    assert all(x["nature"] == "economie" for x in savings)
+    assert [sum(x[k][-1] for x in savings) for k in ("min", "net", "max")] == [20, 35, 50]
+    industry = [x for x in rows if x["cle"] == "P2-02"]
+    for j, need in enumerate(["1.465", "2.93", "4.395", "5.63", "3.93"]):
+        near(D(".1") * (j + 1) / 5 - sum(x["net"][j] for x in industry), D(need))
+    assert runs["P2"]["comptes_sectoriels"][-1]["besoin"] < 0
+    assert runs["P2"]["sans_produits_sectoriels"][-1]["besoin_sectoriel"] > 0
 
 
-def test_p2_training_budget_caps_admissions_before_commitment(module, inputs, runs):
-    p2 = runs["P2"]
-    q = inputs[1]["simulation"]["regles_p2"]
-    row = p2["controles_p2"]["net"][-1]
-    near(row["parcours"] + row["perte_is"], D(".3888"))
-    limits = row["admissions"]
-    assert limits["base"] == {"cout": 4220, "places": 80000}
-    assert limits["relais_haut"] == {"cout": 4600, "places": 73391}
-    assert limits["long"] == {"cout": 6720, "places": 50238}
-    assert module.limits_training(q, D(".3376"), D(".3376"))["base"]["places"] == 0
-    assert module.limits_training(q, D(".4"), D(".05"))["relais_haut"]["places"] == 65217
+def test_published_primary_profiles(runs):
+    for j in range(5):
+        share = D(j + 1) / 5
+        pension = D("1.75986") + D(".18266") * j
+        near(runs["P1"]["comptes_sectoriels"][j]["besoin"],
+             D("26.25") + share * (D("55.3293") - D("29.54") - D(".018") + D("2.4905")) - pension)
+        near(runs["P4"]["comptes_sectoriels"][j]["besoin"],
+             share * (D("4.9487") - D("9.25")) + D("1.91") + D("1.835") * j)
 
 
-def test_vat_shock_precedes_income_indexation_and_dmto_requires_taxable_gains(runs):
-    for result in runs.values():
+def test_extra_vat_is_only_a_sensitivity(module, inputs, runs):
+    audit, model, programs, bridge = inputs
+    model = deepcopy(model)
+    for policy in model["simulation"]["baremes"].values():
+        policy["tva_points"] = [1] * 5
+    for result in module.simulate(audit, model, programs, bridge).values():
         first = result["chemins"]["central"][1]
         near(first["contributions_activite"]["tva"], -D(".32") * result["compte_national"][0]["tva"])
         end = result["chemins"]["central"][-1]
-        alternative = result["sensibilite_tva_2032"]
-        assert end["effet_activite"] < alternative["effet_activite"]
-        assert end["retour_po"] < alternative["retour_po"]
-    dmto = next(x for x in runs["P4"]["ressources"] if x["nom"].startswith("C013"))
-    assert not any(dmto["net"])
-    assert dmto["min"] == [0] + [-D(".18")] * 3 + [0]
+        assert end["effet_activite"] < result["sensibilite_tva_2032"]["effet_activite"]
+        assert runs[result["code"]]["chemins"]["central"][-1]["financement"] == 0
 
 
-def test_nominal_advance_and_office_deposit(runs):
-    # Le dernier palier est stable en volume, mais il faut financer l'indexation.
-    p2 = runs["P2"]
-    for path in p2["chemins"].values():
-        accumulated = D(0)
-        for year, sector in zip(path[1:], p2["comptes_sectoriels"], strict=True):
-            expected = year["indice_prix"] * sector["dividende"] / 4
-            near(year["encours_avance_courant"], expected)
-            near(year["flux_avance_courant"], expected - accumulated)
-            near(year["ajustement_stock_flux"], year["flux_avance_courant"])
-            accumulated += year["ajustement_stock_flux"]
-            near(accumulated, expected)
-        assert not p2["comptes_sectoriels"][-1]["variation_avance"]
-        near(path[-1]["flux_avance_courant"], D(".011130"), ".0000006")
-    assert not any(q["depot"] for q in runs["P1"]["comptes_sectoriels"])
-    for row in runs["P1"]["chemins"]["central"][1:]:
-        near(row["ajustement_stock_flux"], D("2.50") * row["indice_prix"])
-    for row in runs["P4"]["chemins"]["central"][1:]:
-        assert not row["flux_creances_courant"]
+def test_nominal_assets_without_unfunded_advance_or_deposit(runs):
+    for code, target in zip(("P1", "P2", "P3", "P4"), (D(".4"), 4, 0, D("2.5")), strict=True):
+        for j, row in enumerate(runs[code]["chemins"]["central"][1:], 1):
+            sector = runs[code]["comptes_sectoriels"][j-1]
+            assert sector["actifs"] == D(target) * j / 5
+            assert not sector["depot"] and not row["flux_avance_courant"] and not row["flux_creances_courant"]
+            near(row["ajustement_stock_flux"], sector["actifs"] * row["indice_prix"])
 
 
 def test_cost_overrun_is_combined_with_non_collection_and_rate_shock(inputs, runs):
@@ -329,4 +304,4 @@ def test_cost_overrun_is_combined_with_non_collection_and_rate_shock(inputs, run
             near(b["marge_directe"] - a["marge_directe"], D(".10") * cost)
             assert a["recettes"] == b["recettes"] and a["pib_reel"] == b["pib_reel"]
             assert a["dette"] > b["dette"] and a["interets"] > b["interets"]
-            assert a["taux_marginal_pct"] == D("5.8")
+            assert a["taux_marginal_pct"] == q["oat"]["taux_marginal"] * 100 + 1

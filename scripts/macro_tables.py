@@ -39,8 +39,8 @@ def headline(programs):
                          fr(paths["central"][2]["deficit_pib_pct"], 2), fr(end["deficit_pib_pct"], 2),
                          *(fr(paths[k][-1]["dette_pib_pct"], 2) for k in SHOCKS)))
     body += ["", "Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les "
-             "pertes et les dépenses primaires, après revue des bases. Le financement direct réunit les trois "
-             "instruments nationaux nets. Les cinq dernières colonnes donnent des pourcentages du PIB. "
+             "pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois "
+             "instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. "
              "Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau."]
     return "\n".join(body)
 
@@ -71,47 +71,6 @@ def critical_table(program):
         if row["criticite"] == LEVELS[0]:
             body.append(line(row["id"], row["intitule"], row["motif_priorite"], row["si_echec"]))
     return "\n".join(body)
-
-
-def p2_tables(sim):
-    """Les règles d’admission et de remboursement utilisent les mêmes flux que le compte."""
-    controls = sim["controles_p2"]
-    central = controls["net"]
-    lines = ["#### D003 · Recettes disponibles pour la baisse électrique", "",
-             SCALE + " Md€ 2026. La dernière colonne teste six milliards de litres, les autres huit. "
-             "Un besoin primaire négatif est une ressource réservée au portage.", "",
-             *header("Année", "Fret net", "Gestion et pilote", "Pertes antérieures", "Encours", "Portage réservé",
-                     "Baisse liquidable", "Besoin primaire", "Manque avec portage", "Manque à 6 Md L")]
-    for r in central:
-        lines.append(line(r["annee"], *numbers(r, "fret", "gestion_pilote", "erosion", "encours",
-            "portage_reserve", "baisse_electrique", "credit_primaire", "manque", "manque_fret_reduit", digits=6)))
-    lines += ["", "Le stock de clôture est le quart des droits. La variation de volume est en Md€ 2026. "
-              "La dernière colonne donne le montant additionnel à emprunter aux prix de l’année. "
-              "L’avance n’est ni une prestation supplémentaire ni une charge d’intérêts.", "",
-              *header("Année", "Encours, Md€ 2026", "Variation de volume", "Indice des prix",
-                      "Encours, Md€ courants", "Flux, Md€ courants")]
-    for item, path in zip(sim["comptes_sectoriels"], sim["chemins"]["central"][1:], strict=True):
-        lines.append(line(path["annee"], *numbers(item, "encours_avance", "variation_avance", digits=6),
-                          *numbers(path, "indice_prix", "encours_avance_courant", "flux_avance_courant", digits=6)))
-    lines += ["", "#### D034 · Moyens nationaux et capacité de reconversion", "",
-              SCALE + " Md€ 2026. Les trois derniers plafonds sont en entrées, sans arriéré. "
-              "Le contrôle déduit les engagements antérieurs avant de calculer les places.", "",
-              *header("Année", "Amorçage", "Crédits de parcours", "Perte d’IS réservée", "Besoin du budget général",
-                      "4 220 €", "4 600 €", "6 720 €")]
-    for r in central:
-        fields = ("amorcage", "parcours", "perte_is")
-        lines.append(line(r["annee"], *numbers(r, *fields, digits=5), fr(sum(r[k] for k in fields), 5),
-                          *(f"{r['admissions'][k]['places']:,}".replace(",", " ") for k in ("base", "relais_haut", "long"))))
-    lines += ["", "#### D066 · Droit à dégrèvement de CFE", "",
-              SCALE + " Md€ 2026. Pour chaque base de TVA, le dégrèvement liquidable est indiqué en positif. "
-              "Le solde retranche cet allègement et les dépenses de compensation et de mise en œuvre.", "",
-              *header("Année", "Dépenses", "TVA basse", "CFE", "Solde", "TVA centrale", "CFE", "Solde",
-                      "TVA haute", "CFE", "Solde")]
-    for j, r in enumerate(central):
-        cells = [amount for key in ("min", "net", "max")
-                 for amount in numbers(controls[key][j], "tva_hebergement", "cfe", "solde_hebergement", digits=6)]
-        lines.append(line(r["annee"], fr(r["cout_hebergement"], 3), *cells))
-    return "\n".join(lines)
 
 
 def vat_test(programs):
@@ -167,8 +126,8 @@ def civil_bridge(sim):
 
 
 def eu_table(programs):
-    lines = header("Programme · année", "Base avant mesures", "Δ recettes discrétionnaires",
-                   "Croissance nette", "Tous produits¹", "Plafond", "Écart annuel", "Cumul")
+    lines = header("Programme · année", "Dépenses primaires", "Δ recettes discrétionnaires",
+                   "Croissance nette", "Tous produits", "Plafond", "Écart annuel", "Cumul")
     for p in programs:
         sim = p["simulation"]
         for x in sim["chemins"]["central"][1:]:
@@ -185,7 +144,7 @@ def eu_table(programs):
 
 def risk_table(programs):
     rows = header("Programme", "Témoin", "Sans couverture", "Central", "Rendements hauts",
-                  "Bas et +100 pb", "Aucun produit sectoriel¹", "Réponse 75 %", "Réponse 125 %")
+                  "Bas et +100 pb", "Aucun produit sectoriel", "Réponse 75 %", "Réponse 125 %")
     for p in programs:
         x = p["simulation"]
         paths = [x["temoin"], x["sans_couverture"], x["chemins"]["central"],
@@ -221,9 +180,9 @@ def register(audit, model, programs):
              "les résultats. La [note budgétaire](coherence-budgetaire.md) documente le calcul et les abandons "
              "de financement. Une ligne comptable peut avoir plusieurs sources et un même impôt plusieurs effets. "
              "Les montants des mesures sont en milliards d’euros constants 2026.", "",
-             "## Contrôle d’entrée au commit 4caaa7a", "",
+             "## Contrôle des sélections publiées", "",
              "Les 18 manifestes ont été rapprochés des 72 options sélectionnées. Pour chaque ligne, le solde "
-             "central retraité est vérifié contre le budget du manifeste. Les sept corrections enlèvent le même "
+             "central retraité est vérifié contre le budget du manifeste. Les reclassements actifs imputent le même "
              "montant de chaque côté au centre et conservent les bornes croisées. On distingue cette opération "
              "comptable de la réestimation des flux civils après examen des assiettes.", "",
              SCALE + " Le solde est signé. Le besoin de financement est positif en cas de déficit.", "",
@@ -282,16 +241,15 @@ def register(audit, model, programs):
                 f"{x['code']} · passage au besoin primaire 2032 inexact")
         require(totals[0] == -p["budget"]["solde_net"]["central"], "Écart au solde sectoriel")
         lines.append(line("**" + x["code"] + "**", *(fr(v, 6) for v in totals)))
-    lines += ["", "Les deux charges de portage retirées correspondent aux intérêts déjà isolés dans la "
-              "[ventilation](ventilation-programmes.json). Les écarts d’installation en sécurité et la fin "
-              "des aides transitoires sont explicités sous chaque profil civil.", ""]
+    lines += ["", "Les intérêts de la règle d’or et des offices de P1 sont retirés du fonctionnement "
+              "pour éviter un double compte avec le service national de la dette. Le test H reste inchangé.", ""]
     names = {r["cle"] + "|" + r["nom"]: r for r in params["assiettes"]}
     for p in programs:
         x = p["simulation"]
         code = x["code"]
         policy = params["baremes"][p["id"]]
         lines += [f"## {code} · {p['nom']}", "", x["arbitrage"], "",
-                  "### Barèmes à voter", "", *header("Points", *YEARS),
+                  "### Barèmes supplémentaires simulés", "", *header("Points", *YEARS),
                   line("CSG d’activité supplémentaire", *map(fr, policy["activite_points"])),
                   line("Hausse cumulée du taux normal de TVA", *map(fr, policy["tva_points"])),
                   line("Minoration annuelle de la revalorisation des pensions",
@@ -299,7 +257,7 @@ def register(audit, model, programs):
                   "### Passage aux flux civils", "",
                   "F, I et T désignent les montants primaires en 2032 avant économies, sans les intérêts comptés "
                   "au niveau national. Les cinq colonnes datées donnent leur somme pour chaque exercice. "
-                  "Le dividende P2 est ensuite ajouté pour le montant collecté. La colonne précédente des dépenses "
+                  "Le dividende de P3 est déjà inclus au centre. La colonne précédente des dépenses "
                   "brutes à cinq ans reste la référence pour comparer les dossiers.", "",
                   *header("Choix", "F 2032", "I 2032", "T 2032", *YEARS, "Hypothèse civile")]
         for key, row in params["depenses_civiles"].items():
@@ -313,9 +271,7 @@ def register(audit, model, programs):
                   "Pour la TVA, le statique est déjà net des achats publics. Pour chaque sélection, la référence "
                   "est le concours au compte des recettes après reclassements, ou l’économie déjà incluse dans "
                   "la dépense. Les rendements nuls sont maintenus pour rendre les retraits visibles. "
-                  "Pour les deux dégrèvements conditionnels de P2, les bornes individuelles sont ordonnées "
-                  "par effet sur les recettes. Le compte agrégé recalcule chaque perte avec la recette "
-                  "correspondante de son état, sans sommer des extrêmes indépendants.", "",
+                  "Les bornes des lignes sont des sensibilités, sans probabilité associée.", "",
                   *header("Ligne", "Nature", "Référence", "Statique 2032", "Net bas 2032", "Net central 2032",
                           "Net haut 2032", "Net central par exercice")]
         for idx, row in enumerate(x["ressources"], 1):
@@ -324,22 +280,17 @@ def register(audit, model, programs):
                               *(fr(row[k][-1], 6) for k in ("statique", "min", "net", "max")),
                               series(row["net"], 5)))
         lines += ["", "### Hypothèses et preuve requise avant vote", "",
-                  "Pour les lignes sectorielles, assiette × coefficient donne le statique à pleine charge "
-                  "en Md€ 2026. Appliquer le profil de chaque année puis la part conservée. Les coefficients "
-                  "intègrent les conversions d’unités. Les hypothèses de calcul sont des tests, y compris "
-                  "lorsqu’une étude publique en fournit le point de départ.", ""]
+                  "Les montants sectoriels reprennent les budgets des variantes et les corrections SEC. "
+                  "Le profil multiplie les trois bornes de chaque ligne. Les notices sectorielles documentent "
+                  "les assiettes et S09 le cadre de classement comptable.", ""]
         for idx, row in enumerate(x["ressources"], 1):
             lines += [f"#### {code}.{idx:02d} · {row['cle']} · {row['nom']}", "",
                       row["calcul"], ""]
             if v := names.get(row["cle"] + "|" + row["nom"]):
-                lines += [f"{fr(v['assiette'])} {v['unite']} × {fr(v['coefficient'])}. "
-                          f"Profil annuel de {series(v['profil'], 4)}. "
-                          + (f"Part conservée basse, centrale et haute de {series(v['retention'], 6)}."
-                             if "retention" in v else "Liquidation conditionnelle selon les plafonds de P2."), ""]
+                lines += [f"Bornes en {v['unite']} de {series(v['bornes'], 6)}. "
+                          f"Profil annuel de {series(v['profil'], 6)}.", ""]
             lines += [row["justification"], "", "**Décision.** " + row["condition"], "",
                       "Sources " + ", ".join(row["sources"]) + ".", ""]
-        if x["controles_p2"]:
-            lines += ["### Contrôles de liquidation de P2", "", p2_tables(x), ""]
         lines += ["### Conditions par échéance", ""]
         for level in LEVELS:
             gates = [g for g in p["conditions_suspensives"] if g["criticite"] == level]
@@ -370,8 +321,6 @@ def verify(directory, audit, model, scenarios, coherence, book):
             "Sensibilité TVA ou coûts périmée")
     for p in programs:
         x = p["simulation"]
-        if x["code"] == "P2":
-            require(p2_tables(x) in book and p2_tables(x) in coherence, "Contrôles de P2 périmés")
         require(program_tables(p) in book and critical_table(p) in book, f"{p['id']} · tableaux périmés")
         require(civil_bridge(x) in coherence and paths_table(x) in coherence and stress_table(x) in coherence,
                 f"{p['id']} · rapprochement macro périmé")

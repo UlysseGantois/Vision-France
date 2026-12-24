@@ -184,11 +184,11 @@ Les acquisitions financières additionnelles valent \(A_t=0{,}40p\). Les formule
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Préparer l’accord de coalition, inventorier les engagements irrévocables et établir le mandat de négociation européenne. | 122 % |
-| An 1 · 2028 | Soumettre l’accord de coalition, les procédures de continuité financière et la programmation des actifs. Autoriser la première tranche sous réserve de D075 et D076. Auditer les garanties industrielles et les assiettes sociales. | 124,4 % |
-| An 2 · 2029 | Contrôler les dépenses nettes et présenter la correction du déficit hérité. Ratifier les accords disponibles, tester le soutien militaire concurrent et ouvrir les premiers lots de réseaux, de calcul et de logements certifiés. Autoriser les premières cohortes de retraite financées. | 126,94 % |
-| An 3 · 2030 | Migrer les premières cohortes de santé après simulation fiscale et exercice de panne. Ouvrir les dessertes de repas et les hébergements judiciaires vérifiés. Contractualiser l’accueil humanitaire et les engagements scientifiques et artistiques couverts. | 129,63 % |
-| An 4 · 2031 | Étendre les remboursements publics et les conversions automobiles après évaluation. Tester les réserves électriques avant les retraits de capacité. Réexaminer les importations et les garanties. Maintenir la préparation sanitaire du cannabis tant que D070 demeure ouverte. | 132,45 % |
-| An 5 · 2032 | Réceptionner les actifs et publier leurs coûts complets. Conditionner la dernière tranche à l’entretien et au financement de sortie. Réévaluer les pensions, les contributions et les obligations européennes jusqu’en 2037. Soumettre toute distribution publique de cannabis à un vote distinct. | 135,43 % |
+| An 1 · 2028 | Soumettre l’accord de coalition, les procédures de continuité financière et la programmation des actifs. Autoriser la première tranche sous réserve de D075 et D076. Auditer les garanties industrielles et les assiettes sociales. | 123,00 % |
+| An 2 · 2029 | Contrôler les dépenses nettes et présenter la correction du déficit hérité. Ratifier les accords disponibles, tester le soutien militaire concurrent et ouvrir les premiers lots de réseaux, de calcul et de logements certifiés. Autoriser les premières cohortes de retraite financées. | 125,09 % |
+| An 3 · 2030 | Migrer les premières cohortes de santé après simulation fiscale et exercice de panne. Ouvrir les dessertes de repas et les hébergements judiciaires vérifiés. Contractualiser l’accueil humanitaire et les engagements scientifiques et artistiques couverts. | 127,92 % |
+| An 4 · 2031 | Étendre les remboursements publics et les conversions automobiles après évaluation. Tester les réserves électriques avant les retraits de capacité. Réexaminer les importations et les garanties. Maintenir la préparation sanitaire du cannabis tant que D070 demeure ouverte. | 131,24 % |
+| An 5 · 2032 | Réceptionner les actifs et publier leurs coûts complets. Conditionner la dernière tranche à l’entretien et au financement de sortie. Réévaluer les pensions, les contributions et les obligations européennes jusqu’en 2037. Soumettre toute distribution publique de cannabis à un vote distinct. | 135,02 % |
 
 **[Estimation ordre de grandeur]** Au taux de 4,656 %, la récurrence corrigée donne une dette additionnelle de 159,5743 Md€ fin 2031 et de 216,1508 Md€ fin 2032. Les intérêts additionnels de 2032 valent 159,5743 × 4,656 % / 1,02 ≈ 7,2841 Md€. La variation de B.9 avant rétroactions atteint −52,0213 − 7,2841 ≈ −59,3054 Md€.
 
@@ -424,11 +424,11 @@ Les prêts nucléaires additionnels suivent \(A_t=4p\) tant que leur recouvremen
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Inventorier les conventions, prestations, postes et marchés susceptibles de révision. Identifier les engagements industriels, nucléaires et militaires déjà couverts. | 122 % |
-| An 1 · 2028 | Voter les plafonds triennaux et les premières extinctions identifiées. Auditer la fiscalité productive et le CIR. Sécuriser les prêts nucléaires et les capacités de maintenance. Tester la reprise administrative et les procédures de recours. | 123,38 % |
-| An 2 · 2029 | Publier les économies exécutées et le contrôle européen des dépenses nettes. Engager les allègements autorisés. Tester les affectations scolaires et la procédure d’exposition professionnelle. Ouvrir les droits à construire sur les sites desservis. | 124,68 % |
-| An 3 · 2030 | Engager les commandes nucléaires et militaires ayant franchi leurs contrôles. Mettre en service les bus express puis les tarifs routiers validés. Déployer la fiscalité agricole après déclaration à blanc. Tester les conversions hospitalières et les fonds professionnels. | 125,89 % |
-| An 4 · 2031 | Couvrir le pic industriel de 5,63 Md€ et les créances acquises. Si les économies tardent, suspendre les nouvelles entrées au crédit de robotisation avant son extinction fin 2031. Déployer les équipes patrimoniales et les capacités pénales selon les journées d’audience disponibles. Réviser les contingents professionnels et les contrats de destination. | 127,01 % |
-| An 5 · 2032 | Vérifier les économies récurrentes, l’investissement, les exportations et les frais des fonds professionnels. Affecter les excédents réalisés à la réduction des émissions. En cas de stress, voter le financement du besoin résiduel sans économie supplémentaire sur le crédit éteint. Publier les garanties et paiements futurs des commandes jusqu’en 2037. | 127,96 % |
+| An 1 · 2028 | Voter les plafonds triennaux et les premières extinctions identifiées. Auditer la fiscalité productive et le CIR. Sécuriser les prêts nucléaires et les capacités de maintenance. Tester la reprise administrative et les procédures de recours. | 123,66 % |
+| An 2 · 2029 | Publier les économies exécutées et le contrôle européen des dépenses nettes. Engager les allègements autorisés. Tester les affectations scolaires et la procédure d’exposition professionnelle. Ouvrir les droits à construire sur les sites desservis. | 125,76 % |
+| An 3 · 2030 | Engager les commandes nucléaires et militaires ayant franchi leurs contrôles. Mettre en service les bus express puis les tarifs routiers validés. Déployer la fiscalité agricole après déclaration à blanc. Tester les conversions hospitalières et les fonds professionnels. | 128,18 % |
+| An 4 · 2031 | Couvrir le pic industriel de 5,63 Md€ et les créances acquises. Si les économies tardent, suspendre les nouvelles entrées au crédit de robotisation avant son extinction fin 2031. Déployer les équipes patrimoniales et les capacités pénales selon les journées d’audience disponibles. Réviser les contingents professionnels et les contrats de destination. | 130,87 % |
+| An 5 · 2032 | Vérifier les économies récurrentes, l’investissement, les exportations et les frais des fonds professionnels. Affecter les excédents réalisés à la réduction des émissions. En cas de stress, voter le financement du besoin résiduel sans économie supplémentaire sur le crédit éteint. Publier les garanties et paiements futurs des commandes jusqu’en 2037. | 133,81 % |
 
 L’amélioration relative par rapport à la trajectoire inertielle suppose la réalisation effective des économies et leur affectation au désendettement. Le ratio de dette demeure supérieur à celui du début du mandat.
 
@@ -650,11 +650,11 @@ Cette convention restitue le risque d’endettement en l’absence de réduction
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Cartographier les bassins, les pénuries de services, les qualifications disponibles et les opérations fiscales existantes. | 122 % |
-| An 1 · 2028 | Voter les garanties nationales de droits et de péréquation. Constituer les bassins volontaires. Tester conjointement les paies, les compensations de TVA et les acomptes carbone. Sélectionner les pôles selon les logements, dessertes et formateurs disponibles. | 123,54 % |
-| An 2 · 2029 | Publier le contrôle européen et arbitrer le redressement hérité. Autoriser les modifications fiscales après D073 et D074. Ouvrir les guichets habilités à corriger les dossiers et les premiers contrats de mobilité. Engager les ateliers disposant d’enseignants. | 125,14 % |
-| An 3 · 2030 | Déployer la garantie mensuelle de transition après les essais multi-employeurs. Déléguer les enveloppes sanitaires sécurisées. Ouvrir les soins et logements accompagnés. Mettre en œuvre la prévention locale, les relais après détention et les contrôles du travail dissimulé. | 126,82 % |
-| An 4 · 2031 | Ouvrir les pôles dans la limite des logements et capacités de formation livrés. Vérifier les retours culturels, les parcours agricoles et la reconnaissance des qualifications européennes. Observer deux trimestres de délais effectifs d’addictologie dans chaque bassin. | 128,58 % |
-| An 5 · 2032 | Décider de la dépénalisation nationale uniquement après satisfaction de D066 à D069. Publier les résultats de revenu disponible et de reconversion. Réviser les allègements selon le produit constaté et contractualiser l’entretien et les péréquations jusqu’en 2037. | 130,4 % |
+| An 1 · 2028 | Voter les garanties nationales de droits et de péréquation. Constituer les bassins volontaires. Tester conjointement les paies, les compensations de TVA et les acomptes carbone. Sélectionner les pôles selon les logements, dessertes et formateurs disponibles. | 123,49 % |
+| An 2 · 2029 | Publier le contrôle européen et arbitrer le redressement hérité. Autoriser les modifications fiscales après D073 et D074. Ouvrir les guichets habilités à corriger les dossiers et les premiers contrats de mobilité. Engager les ateliers disposant d’enseignants. | 125,43 % |
+| An 3 · 2030 | Déployer la garantie mensuelle de transition après les essais multi-employeurs. Déléguer les enveloppes sanitaires sécurisées. Ouvrir les soins et logements accompagnés. Mettre en œuvre la prévention locale, les relais après détention et les contrôles du travail dissimulé. | 127,78 % |
+| An 4 · 2031 | Ouvrir les pôles dans la limite des logements et capacités de formation livrés. Vérifier les retours culturels, les parcours agricoles et la reconnaissance des qualifications européennes. Observer deux trimestres de délais effectifs d’addictologie dans chaque bassin. | 130,50 % |
+| An 5 · 2032 | Décider de la dépénalisation nationale uniquement après satisfaction de D066 à D069. Publier les résultats de revenu disponible et de reconversion. Réviser les allègements selon le produit constaté et contractualiser l’entretien et les péréquations jusqu’en 2037. | 133,59 % |
 
 ### 3.6. Stress financier et territorial
 
@@ -872,11 +872,11 @@ Les participations industrielles supplémentaires suivent \(A_t=2{,}50p\).
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Préparer les inventaires de patrimoine, de logements et de ressources en eau. Cartographier les métiers nécessitant des relèves et les services à protéger. | 122 % |
-| An 1 · 2028 | Voter les garanties nationales, le cadre des pactes locaux et le registre prospectif des transmissions. Tester les paies et tableaux de relève avant le premier palier horaire. Instruire les acquisitions industrielles et leurs autorisations européennes. | 123,47 % |
-| An 2 · 2029 | Vérifier la trajectoire européenne et publier les premières liquidations patrimoniales contrôlées. Soumettre les pactes financés au vote local. Contractualiser la chaleur, les volumes agricoles et les compensations départementales. Lancer les travaux ferroviaires et adaptations de logements vérifiés. | 124,95 % |
-| An 3 · 2030 | Étendre les 32 heures dans les unités disposant de remplaçants éprouvés. Ouvrir les tournées d’aide et groupes de tutorat financés. Déployer les promotions territoriales après contrôle parlementaire et certification des hébergements. | 126,44 % |
-| An 4 · 2031 | Réviser les volumes d’eau et les reconversions selon les prélèvements mesurés. Vérifier les retours au logement permanent et les reports touristiques. Étendre la reconnaissance professionnelle. Autoriser uniquement les étapes associatives juridiquement sécurisées. | 127,93 % |
-| An 5 · 2032 | Examiner le dernier palier horaire par métier et territoire. Publier les heures libérées, les interventions manquées, les délais de justice et les ressources hydriques préservées. Réviser les pactes et programmer les capacités industrielles et civiles jusqu’en 2037. | 129,44 % |
+| An 1 · 2028 | Voter les garanties nationales, le cadre des pactes locaux et le registre prospectif des transmissions. Tester les paies et tableaux de relève avant le premier palier horaire. Instruire les acquisitions industrielles et leurs autorisations européennes. | 123,54 % |
+| An 2 · 2029 | Vérifier la trajectoire européenne et publier les premières liquidations patrimoniales contrôlées. Soumettre les pactes financés au vote local. Contractualiser la chaleur, les volumes agricoles et les compensations départementales. Lancer les travaux ferroviaires et adaptations de logements vérifiés. | 125,54 % |
+| An 3 · 2030 | Étendre les 32 heures dans les unités disposant de remplaçants éprouvés. Ouvrir les tournées d’aide et groupes de tutorat financés. Déployer les promotions territoriales après contrôle parlementaire et certification des hébergements. | 127,92 % |
+| An 4 · 2031 | Réviser les volumes d’eau et les reconversions selon les prélèvements mesurés. Vérifier les retours au logement permanent et les reports touristiques. Étendre la reconnaissance professionnelle. Autoriser uniquement les étapes associatives juridiquement sécurisées. | 130,62 % |
+| An 5 · 2032 | Examiner le dernier palier horaire par métier et territoire. Publier les heures libérées, les interventions manquées, les délais de justice et les ressources hydriques préservées. Réviser les pactes et programmer les capacités industrielles et civiles jusqu’en 2037. | 133,66 % |
 
 ### 4.6. Stress financier et disponibilité des personnels
 
@@ -1373,12 +1373,12 @@ Il atteint environ 3,1062 au taux de 4,656 % et 3,1473 au taux de 5,656 %. Les p
 
 | Année | Investir et protéger ensemble en Europe | Liberté de produire, autorité de l’État | Changer de métier sans quitter son territoire | Partager le temps et préserver les lieux de vie |
 |---|---:|---:|---:|---:|
-| 2027 | 122 % | 122 % | 122 % | 122 % |
-| 2028 | 124,4 % | 123,38 % | 123,54 % | 123,47 % |
-| 2029 | 126,94 % | 124,68 % | 125,14 % | 124,95 % |
-| 2030 | 129,63 % | 125,89 % | 126,82 % | 126,44 % |
-| 2031 | 132,45 % | 127,01 % | 128,58 % | 127,93 % |
-| 2032 | 135,43 % | 127,96 % | 130,4 % | 129,44 % |
+| 2027 | 122,00 % | 122,00 % | 122,00 % | 122,00 % |
+| 2028 | 123,00 % | 123,66 % | 123,49 % | 123,54 % |
+| 2029 | 125,09 % | 125,76 % | 125,43 % | 125,54 % |
+| 2030 | 127,92 % | 128,18 % | 127,78 % | 127,92 % |
+| 2031 | 131,24 % | 130,87 % | 130,50 % | 130,62 % |
+| 2032 | 135,02 % | 133,81 % | 133,59 % | 133,66 % |
 
 **Incertitude commune.** Ces simulations illustrent l’effet des programmes sur une référence identique avant correction supplémentaire de la trajectoire héritée. Elles ne constituent ni une prévision officielle ni une certification de soutenabilité.
 
@@ -1451,6 +1451,209 @@ Les finances publiques rendent visibles une partie des sacrifices qu’implique 
 Le premier programme protège d’abord les engagements sociaux et les capacités mutualisées. Le deuxième privilégie les fonctions essentielles de l’État et les conditions de l’investissement productif. Le troisième garantit les parcours individuels et l’accès territorial aux services. Le quatrième préserve la continuité de la vie quotidienne, le temps disponible et les ressources physiques.
 
 Chacune de ces priorités oblige à différer d’autres engagements. La responsabilité gouvernementale consiste à rendre ces renoncements explicites, à en identifier les bénéficiaires et les perdants, puis à vérifier publiquement que les résultats obtenus justifient l’effort demandé.
+
+## Simulation annuelle des quatre programmes
+
+[Estimation ordre de grandeur] Le compte civil applique les profils des sections 1.5 à 4.5 des scénarios. Les barèmes nationaux supplémentaires restent nuls. Les actifs additionnels financés par dette et les intérêts retirés de la dépense primaire sont distincts du test H à périmètre constant.
+
+Même base que la ventilation, soit 1 787 Md€ en 2027 pour le test, contre 1 786 dans le cadrage documentaire. Le taux marginal est de 4,656 %. Les paramètres de refinancement et de contrôle européen sont des sensibilités reprises du modèle antérieur. Les bornes des recettes sont celles des manifestes après corrections SEC. Les économies structurelles varient selon les bornes de dépenses, les autres dépenses restent au centre.
+
+La ventilation F/I/T publiée prévaut sur les décompositions indicatives des notices. Elle ne constitue pas un classement SEC définitif. Les recettes sectorielles nettes sont assimilées à un prélèvement sur le revenu disponible. Aucun supplément de TVA ou de CSG ne les double.
+
+| Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 52,02 | 0,00 | 25,51 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
+| P2 | −14,05 | 0,00 | −3,09 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
+| P3 | 17,52 | 0,00 | 11,05 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
+| P4 | 4,95 | 0,00 | 5,56 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
+
+Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
+
+### Conditions suspensives par échéance
+
+| Programme | critique_an1 | structurelle_an2_3 | accompagnement | Total |
+|---|---:|---:|---:|---:|
+| P1 | 7 | 12 | 8 | 27 |
+| P2 | 7 | 13 | 8 | 28 |
+| P3 | 7 | 14 | 8 | 29 |
+| P4 | 7 | 10 | 8 | 25 |
+| Total | 28 | 49 | 32 | 109 |
+
+### P1 · Investir et protéger ensemble en Europe
+
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 9,100 | 14,782 | 14,596 | 8,336 | 30,143 | 0,000 | 0,000 | 0,000 | 14,012 | −16,517 |
+| 2029 | 12,628 | 19,225 | 18,853 | 15,094 | 35,612 | 0,000 | 0,000 | 0,000 | 20,138 | −16,623 |
+| 2030 | 16,156 | 23,668 | 23,111 | 21,853 | 41,082 | 0,000 | 0,000 | 0,000 | 22,607 | −20,465 |
+| 2031 | 19,684 | 28,111 | 27,368 | 28,611 | 46,552 | 0,000 | 0,000 | 0,000 | 24,281 | −25,291 |
+| 2032 | 23,212 | 32,554 | 31,625 | 35,370 | 52,021 | 0,000 | 0,000 | 0,000 | 25,513 | −30,781 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3127,44 | 3256,98 | 1703,03 | 1890,79 | −81,28 | 106,47 | −187,75 | −5,76 | 4005,94 | 123,00 |
+| 2029 | 3172,19 | 3369,66 | 1767,92 | 1976,82 | −82,87 | 126,04 | −208,90 | −6,20 | 4215,02 | 125,09 |
+| 2030 | 3209,02 | 3476,96 | 1830,92 | 2063,46 | −88,45 | 144,09 | −232,54 | −6,69 | 4447,82 | 127,92 |
+| 2031 | 3244,38 | 3585,56 | 1895,05 | 2152,58 | −95,12 | 162,42 | −257,54 | −7,18 | 4705,71 | 131,24 |
+| 2032 | 3279,05 | 3696,36 | 1960,69 | 2245,23 | −102,51 | 182,03 | −284,54 | −7,70 | 4990,70 | 135,02 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,47 | 108,40 | 110,33 | 5,76 | 5,82 | 5,88 | 123,00 | 123,05 | 123,11 |
+| 2029 | 126,04 | 131,56 | 137,13 | 6,20 | 6,36 | 6,53 | 125,09 | 125,31 | 125,53 |
+| 2030 | 144,09 | 152,90 | 161,84 | 6,69 | 6,94 | 7,20 | 127,92 | 128,39 | 128,86 |
+| 2031 | 162,42 | 174,62 | 187,05 | 7,18 | 7,52 | 7,87 | 131,24 | 132,03 | 132,84 |
+| 2032 | 182,03 | 197,93 | 214,24 | 7,70 | 8,13 | 8,57 | 135,02 | 136,22 | 137,44 |
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D006 | Approvisionnements électriques | Les délais de fabrication engagent les premières capacités de réserve. | Décaler les raccordements ou les retraits de capacité qui dépendent des équipements et de la réserve manquants. |
+| D013 | Coopération industrielle | Les contrats multinationaux dépendent des autorisations préalables. | Retirer la clause ou différer le lot concerné et réviser la couverture des capacités critiques. |
+| D030 | Emprunts des offices | Le périmètre de dette conditionne le coût du foncier dès le premier achat. | Reporter les acquisitions non couvertes et intégrer toute dette consolidée avant de fixer un nouveau plafond. |
+| D038 | Départs à 62 ans | Les premières liquidations réduisent durablement la base cotisante. | Différer l'entrée des cohortes sans financement et préserver les droits déjà liquidés. |
+| D050 | Bascule de couverture santé | Sans simulation commune des assiettes, les contributions peuvent se cumuler. | Différer la migration de la cohorte et conserver les financements et remboursements correspondants. |
+| D075 | Première tranche de travaux | La commande mobilise immédiatement les capacités locales de maîtrise d’ouvrage. | Sortir de la tranche d'emprunt les projets sans maîtrise d'ouvrage opérationnelle et réviser le calendrier des tirages. |
+| D108 | Transferts de compétences | Le mandat européen conditionne les engagements financiers communs. | Suspendre le transfert ou l'obligation sans approbation et limiter la coopération au mandat déjà en vigueur. |
+
+### P2 · Liberté de produire, autorité de l’État
+
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | −0,928 | 1,887 | −2,726 | 0,364 | −2,132 | 0,000 | 0,000 | 0,000 | 0,099 | 2,265 |
+| 2029 | −1,855 | 3,773 | −5,452 | 0,729 | −4,263 | 0,000 | 0,000 | 0,000 | −0,392 | 3,993 |
+| 2030 | −2,783 | 5,660 | −8,179 | 1,093 | −6,395 | 0,000 | 0,000 | 0,000 | −1,050 | 5,594 |
+| 2031 | −3,710 | 7,546 | −10,905 | 1,688 | −8,756 | 0,000 | 0,000 | 0,000 | −1,772 | 7,399 |
+| 2032 | −4,638 | 9,433 | −13,631 | 5,217 | −14,053 | 0,000 | 0,000 | 0,000 | −3,094 | 11,640 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3096,10 | 3224,34 | 1680,24 | 1848,44 | −62,16 | 106,03 | −168,19 | −5,22 | 3987,13 | 123,66 |
+| 2029 | 3125,95 | 3320,54 | 1730,85 | 1917,85 | −62,32 | 124,69 | −187,00 | −5,63 | 4175,84 | 125,76 |
+| 2030 | 3155,74 | 3419,22 | 1782,80 | 1987,10 | −62,65 | 141,66 | −204,31 | −5,98 | 4382,74 | 128,18 |
+| 2031 | 3185,70 | 3520,71 | 1836,50 | 2057,91 | −62,78 | 158,62 | −221,41 | −6,29 | 4607,69 | 130,87 |
+| 2032 | 3214,62 | 3623,73 | 1894,45 | 2131,17 | −60,28 | 176,45 | −236,72 | −6,53 | 4848,92 | 133,81 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,03 | 107,91 | 109,80 | 5,22 | 5,27 | 5,33 | 123,66 | 123,72 | 123,77 |
+| 2029 | 124,69 | 130,06 | 135,47 | 5,63 | 5,79 | 5,96 | 125,76 | 125,98 | 126,20 |
+| 2030 | 141,66 | 150,19 | 158,85 | 5,98 | 6,22 | 6,48 | 128,18 | 128,64 | 129,11 |
+| 2031 | 158,62 | 170,38 | 182,36 | 6,29 | 6,62 | 6,96 | 130,87 | 131,66 | 132,45 |
+| 2032 | 176,45 | 191,69 | 207,31 | 6,53 | 6,95 | 7,38 | 133,81 | 134,99 | 136,19 |
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D001 | Fournisseurs nucléaires | Les premières réservations peuvent concurrencer la maintenance du parc. | Différer les lots de construction concernés et préserver les créneaux de maintenance. |
+| D008 | Crédit industriel | Le pic de décaissement doit être couvert avant de créer le droit. | Réduire les cohortes futures ou reporter l'ouverture du crédit. Préserver la couverture des créances déjà acquises. |
+| D009 | Aides à l’investissement | La qualification juridique précède toute ouverture du guichet. | Suspendre l'avantage non sécurisé et recalculer l'investissement éligible sur les seuls lots autorisés. |
+| D017 | Chaînes de défense | Les délais de livraison se fixent dès la commande des équipements. | Réduire la capacité déclarée disponible et différer les engagements dépendant des livraisons non garanties. |
+| D028 | Foncier des gares | Les droits de construction engagent des capacités de desserte difficiles à étendre. | Réduire le périmètre ou différer l'ouverture des droits autour de la gare concernée. |
+| D048 | Transports sanitaires de nuit | Toute réorganisation hospitalière dépend de la sécurité des transferts. | Suspendre la conversion du site et maintenir la permanence locale nécessaire. |
+| D110 | Autonomie industrielle | Le remplacement des fournisseurs mobilise les mêmes filières que la défense. | Retirer la fonction de la capacité de substitution annoncée et suspendre les engagements diplomatiques qui supposent cette disponibilité. |
+
+### P3 · Changer de métier sans quitter son territoire
+
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 2,727 | 3,428 | 2,339 | 4,990 | 3,503 | 0,000 | 0,000 | 0,000 | 2,792 | −0,729 |
+| 2029 | 5,455 | 6,855 | 4,677 | 9,980 | 7,007 | 0,000 | 0,000 | 0,000 | 5,410 | −1,669 |
+| 2030 | 8,182 | 10,283 | 7,016 | 14,970 | 10,510 | 0,000 | 0,000 | 0,000 | 7,619 | −3,072 |
+| 2031 | 10,909 | 13,710 | 9,354 | 19,960 | 14,014 | 0,000 | 0,000 | 0,000 | 9,498 | −4,876 |
+| 2032 | 13,637 | 17,138 | 11,693 | 24,950 | 17,517 | 0,000 | 0,000 | 0,000 | 11,047 | −7,100 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3102,17 | 3230,66 | 1687,87 | 1859,18 | −65,22 | 106,09 | −171,31 | −5,30 | 3989,42 | 123,49 |
+| 2029 | 3139,02 | 3334,42 | 1746,84 | 1939,86 | −68,13 | 124,89 | −193,02 | −5,79 | 4182,44 | 125,43 |
+| 2030 | 3175,27 | 3440,38 | 1807,23 | 2020,92 | −71,57 | 142,13 | −213,70 | −6,21 | 4396,13 | 127,78 |
+| 2031 | 3211,08 | 3548,77 | 1869,15 | 2104,12 | −75,49 | 159,48 | −234,97 | −6,62 | 4631,11 | 130,50 |
+| 2032 | 3246,47 | 3659,63 | 1932,63 | 2190,48 | −79,93 | 177,92 | −257,85 | −7,05 | 4888,96 | 133,59 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,09 | 107,97 | 109,86 | 5,30 | 5,36 | 5,42 | 123,49 | 123,54 | 123,60 |
+| 2029 | 124,89 | 130,29 | 135,73 | 5,79 | 5,95 | 6,11 | 125,43 | 125,65 | 125,87 |
+| 2030 | 142,13 | 150,71 | 159,42 | 6,21 | 6,46 | 6,71 | 127,78 | 128,24 | 128,71 |
+| 2031 | 159,48 | 171,33 | 183,41 | 6,62 | 6,96 | 7,30 | 130,50 | 131,28 | 132,07 |
+| 2032 | 177,92 | 193,34 | 209,14 | 7,05 | 7,47 | 7,90 | 133,59 | 134,77 | 135,97 |
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D004 | Liquidation du dividende | La collecte et les droits des ménages doivent pouvoir démarrer ensemble. | Différer ensemble la hausse nationale et les acomptes correspondants, puis recalculer le dividende distribuable. |
+| D005 | Articulation des prix carbone | La superposition de deux tarifications modifierait immédiatement le produit. | Reporter le supplément pour les usages non instruits et en retrancher le produit de l'enveloppe à distribuer. |
+| D025 | Autorité de mobilité | Chaque contrat engage les contributions des collectivités du bassin. | Limiter la garantie aux bassins contractualisés et retirer les courses dépourvues de responsable. |
+| D041 | Barème des paies | Une erreur de cotisation se répercute sur tous les revenus garantis. | Conserver le barème antérieur et retirer le rendement différentiel non établi du financement de la garantie. |
+| D052 | Réallocation des soins | La délégation territoriale engage les droits de recours des usagers. | Maintenir l'allocation par l'autorité sanitaire existante et différer les décisions locales non habilitées. |
+| D073 | Péréquation fiscale | La baisse des prélèvements locaux menace les premières garanties de financement. | Différer les suppressions locales et la fraction de bascule associée jusqu'à compensation opérationnelle. |
+| D074 | Bascule de TVA | Les compensations reposent sur la légalité et le rendement du nouveau taux. | Retirer ou différer les catégories non sécurisées et recalculer les allègements et compensations finançables. |
+
+### P4 · Partager le temps et préserver les lieux de vie
+
+**Bouclage annuel des mesures.** Md€ 2026. La dernière colonne mesure l’amélioration du solde national face au témoin sans aucune politique nouvelle, après activité et intérêts.
+
+| Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 2,239 | 2,447 | 3,084 | 6,721 | 1,050 | 0,000 | 0,000 | 0,000 | 1,813 | 0,770 |
+| 2029 | 4,478 | 4,895 | 6,093 | 13,442 | 2,024 | 0,000 | 0,000 | 0,000 | 3,186 | 1,178 |
+| 2030 | 6,717 | 7,342 | 9,102 | 20,162 | 2,999 | 0,000 | 0,000 | 0,000 | 4,203 | 1,218 |
+| 2031 | 8,957 | 9,790 | 12,111 | 26,883 | 3,974 | 0,000 | 0,000 | 0,000 | 4,994 | 1,004 |
+| 2032 | 11,196 | 12,237 | 15,120 | 33,604 | 4,949 | 0,000 | 0,000 | 0,000 | 5,561 | 0,528 |
+
+**Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
+
+| Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
+| 2028 | 3099,96 | 3228,36 | 1688,65 | 1858,40 | −63,69 | 106,06 | −169,75 | −5,26 | 3988,38 | 123,54 |
+| 2029 | 3134,01 | 3329,10 | 1748,15 | 1938,15 | −65,20 | 124,80 | −189,99 | −5,71 | 4179,44 | 125,54 |
+| 2030 | 3167,57 | 3432,05 | 1809,15 | 2018,20 | −67,13 | 141,92 | −209,05 | −6,09 | 4390,11 | 127,92 |
+| 2031 | 3200,94 | 3537,56 | 1871,82 | 2100,30 | −69,38 | 159,10 | −228,48 | −6,46 | 4620,79 | 130,62 |
+| 2032 | 3234,11 | 3645,70 | 1936,21 | 2185,46 | −71,94 | 177,31 | −249,25 | −6,84 | 4872,86 | 133,66 |
+
+**Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
+
+| Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
+| 2028 | 106,06 | 107,94 | 109,83 | 5,26 | 5,32 | 5,37 | 123,54 | 123,60 | 123,66 |
+| 2029 | 124,80 | 130,18 | 135,61 | 5,71 | 5,87 | 6,03 | 125,54 | 125,76 | 125,98 |
+| 2030 | 141,92 | 150,48 | 159,16 | 6,09 | 6,34 | 6,59 | 127,92 | 128,38 | 128,84 |
+| 2031 | 159,10 | 170,91 | 182,95 | 6,46 | 6,79 | 7,13 | 130,62 | 131,40 | 132,19 |
+| 2032 | 177,31 | 192,65 | 208,38 | 6,84 | 7,26 | 7,69 | 133,66 | 134,84 | 136,04 |
+
+| Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
+|---|---|---|---|
+| D007 | Compétences des bassins | Le comptage détermine les recettes des premières concessions. | Différer les concessions et suppléments locaux concernés. Maintenir les services sous leurs responsabilités existantes. |
+| D015 | Participations industrielles | Les engagements en capital nécessitent de la trésorerie dès la souscription. | Différer la prise de participation non financée ou reclasser l'apport et faire voter la couverture correspondante. |
+| D036 | Relèves pour les 32 heures | Les premiers changements de garde exposent les services essentiels. | Reporter le palier dans les unités dépourvues de relève et réviser le coût des remplacements nécessaires. |
+| D037 | Financement des relèves | Les embauches rendent la dépense récurrente dès la première réduction horaire. | Reporter le palier non financé et exclure les recettes ou économies non démontrées du plan de relève. |
+| D054 | Aide à domicile | Les plages d’intervention engagent la continuité des soins au premier palier. | Limiter les nouvelles prises en charge aux tournées garanties et financer une solution de répit pour les interventions manquées. |
+| D077 | Assiettes patrimoniales | Le registre conditionne le rendement et le contrôle du cumul des prélèvements. | Différer les prélèvements dépendant du registre et exclure leur rendement jusqu'à fiabilisation des dossiers. |
+| D100 | Pactes locaux | Les transferts de responsabilité dépendent des garanties de ressources. | Reporter la saisine et maintenir le financement des droits obligatoires en retirant les options sans couverture. |
 
 ## Annexe de consolidation vérifiée
 
@@ -1600,7 +1803,7 @@ D007, D015, D016, D020, D021, D022, D034, D035, D036, D037, D043, D054, D055, D0
 
 Chaque programme reste soumis aux conditions citées sous son tableau. Les recettes associées restent conditionnelles jusqu’à vérification.
 
-#### D001 · renouvellement-nucleaire-en-serie
+#### D001 · renouvellement-nucleaire-en-serie · critique_an1
 
 Qualifier les fournisseurs critiques et sécuriser les fabrications nécessaires à la maintenance comme aux nouveaux chantiers.
 
@@ -1608,7 +1811,7 @@ Avant chaque commande de paire, l'exploitant et les industriels produisent les q
 
 **En cas d’échec** — Différer les lots de construction concernés et préserver les créneaux de maintenance.
 
-#### D002 · renouvellement-nucleaire-en-serie
+#### D002 · renouvellement-nucleaire-en-serie · structurelle_an2_3
 
 Autoriser la garantie et rapprocher les bonifications des concours financiers déjà engagés.
 
@@ -1616,7 +1819,7 @@ Avant signature, le Trésor rapproche les concours par contrat et présente au P
 
 **En cas d’échec** — Suspendre la garantie et la commande qui en dépend. Retirer du plan de financement la bonification sans autorisation.
 
-#### D003 · renouvellement-nucleaire-en-serie
+#### D003 · renouvellement-nucleaire-en-serie · structurelle_an2_3
 
 Obtenir la décision européenne requise sur le financement de la série.
 
@@ -1624,7 +1827,7 @@ Le gouvernement soumet le montage complet à l'autorité européenne compétente
 
 **En cas d’échec** — Suspendre les commandes tributaires du montage et soumettre tout financement remanié à une nouvelle décision.
 
-#### D004 · dividende-climatique
+#### D004 · dividende-climatique · critique_an1
 
 Établir les assiettes nettes, simuler les droits individuels et organiser la régularisation des versements.
 
@@ -1632,7 +1835,7 @@ Avant le premier acompte, les administrations fiscale et sociale présentent une
 
 **En cas d’échec** — Différer ensemble la hausse nationale et les acomptes correspondants, puis recalculer le dividende distribuable.
 
-#### D005 · dividende-climatique
+#### D005 · dividende-climatique · critique_an1
 
 Articuler le supplément national avec les quotas et le calendrier européen applicable.
 
@@ -1640,7 +1843,7 @@ Avant publication du barème, les ministères de l'énergie et des finances docu
 
 **En cas d’échec** — Reporter le supplément pour les usages non instruits et en retrancher le produit de l'enveloppe à distribuer.
 
-#### D006 · contrats-flexibilite
+#### D006 · contrats-flexibilite · critique_an1
 
 Sécuriser les transformateurs, les batteries, les câbles et les moyens de réserve de longue durée.
 
@@ -1648,7 +1851,7 @@ Avant attribution des tranches, gestionnaires de réseau et acheteurs réunissen
 
 **En cas d’échec** — Décaler les raccordements ou les retraits de capacité qui dépendent des équipements et de la réserve manquants.
 
-#### D007 · chaleur-collective-et-eau
+#### D007 · chaleur-collective-et-eau · critique_an1
 
 Doter les intercommunalités et les bassins des compétences nécessaires au comptage, aux concessions et aux recours.
 
@@ -1656,7 +1859,7 @@ Avant concession ou tarification, l'État et les collectivités arrêtent les co
 
 **En cas d’échec** — Différer les concessions et suppléments locaux concernés. Maintenir les services sous leurs responsabilités existantes.
 
-#### D008 · comp-horizontale
+#### D008 · comp-horizontale · critique_an1
 
 Réserver 3,93 Md€ en 2032 et couvrir le pic de 5,63 Md€ en 2031 à pleine utilisation du crédit. Vérifier les assiettes de CIR par groupe.
 
@@ -1664,7 +1867,7 @@ Avant ouverture des droits, Bercy vérifie le CIR par groupe et fait couvrir les
 
 **En cas d’échec** — Réduire les cohortes futures ou reporter l'ouverture du crédit. Préserver la couverture des créances déjà acquises.
 
-#### D009 · comp-horizontale
+#### D009 · comp-horizontale · critique_an1
 
 Confirmer le régime d’exemption des investissements et notifier les avantages sélectifs qui le nécessitent.
 
@@ -1672,7 +1875,7 @@ Avant attribution, les ministères de l'industrie et des finances établissent u
 
 **En cas d’échec** — Suspendre l'avantage non sécurisé et recalculer l'investissement éligible sur les seuls lots autorisés.
 
-#### D010 · clusters-facteurs
+#### D010 · clusters-facteurs · structurelle_an2_3
 
 Synchroniser les logements accessibles aux salariés, le foncier productif et la remise en état des friches avant l’ouverture des sites.
 
@@ -1680,7 +1883,7 @@ Avant ouverture du pôle, l'intercommunalité et l'aménageur signent un échéa
 
 **En cas d’échec** — Décaler ou réduire la tranche industrielle au nombre de postes accessibles depuis les logements effectivement livrés.
 
-#### D011 · clusters-facteurs
+#### D011 · clusters-facteurs · structurelle_an2_3
 
 Réunir 2 500 enseignants techniques en équivalent temps plein pour 35 000 places et organiser les licences de recherche appliquée.
 
@@ -1688,7 +1891,7 @@ Avant inscription, rectorats, branches et établissements vérifient les affecta
 
 **En cas d’échec** — Limiter les inscriptions aux heures encadrées disponibles et reporter les projets privés de licence.
 
-#### D012 · clusters-facteurs
+#### D012 · clusters-facteurs · structurelle_an2_3
 
 Couvrir le besoin central de 5,728 Md€ en 2032 et consolider les concours entre l’État et les collectivités.
 
@@ -1696,7 +1899,7 @@ Avant contractualisation, État et collectivités votent leurs parts du besoin c
 
 **En cas d’échec** — Reporter les pôles ou lots non couverts et retirer les concours internes du total consolidé.
 
-#### D013 · souverainete-ue
+#### D013 · souverainete-ue · critique_an1
 
 Obtenir les autorisations requises, négocier la coopération industrielle et vérifier les engagements internationaux de commande publique.
 
@@ -1704,7 +1907,7 @@ Avant appel engageant, les acheteurs et le gouvernement produisent les accords d
 
 **En cas d’échec** — Retirer la clause ou différer le lot concerné et réviser la couverture des capacités critiques.
 
-#### D014 · souverainete-ue
+#### D014 · souverainete-ue · structurelle_an2_3
 
 Couvrir 3,495 Md€ de solde attendu, autoriser les plafonds de garantie et préparer la trésorerie en cas de défauts simultanés.
 
@@ -1712,7 +1915,7 @@ Avant octroi, le Trésor présente une couverture du solde, un scénario de déf
 
 **En cas d’échec** — Réduire le volume de nouveaux prêts garantis ou suspendre leur octroi jusqu'à couverture des appels possibles.
 
-#### D015 · planification-nationale
+#### D015 · planification-nationale · critique_an1
 
 Financer 6,00 Md€ de trésorerie centrale, dont 2,50 Md€ d’actifs hors solde, et examiner les intérêts et la qualification de chaque apport.
 
@@ -1720,7 +1923,7 @@ Avant acquisition, le Trésor documente les 6,00 Md€ de trésorerie centrale, 
 
 **En cas d’échec** — Différer la prise de participation non financée ou reclasser l'apport et faire voter la couverture correspondante.
 
-#### D016 · planification-nationale
+#### D016 · planification-nationale · structurelle_an2_3
 
 Valider les aides, les conditions de localisation et les exigences de disponibilité avant toute prise de contrôle engageante.
 
@@ -1728,7 +1931,7 @@ Avant offre ferme d'acquisition, l'État documente la fonction essentielle, inst
 
 **En cas d’échec** — Suspendre l'acquisition concernée et réexaminer un contrat de disponibilité compatible avant de l'inscrire au portefeuille.
 
-#### D017 · autonomie-haute-intensite
+#### D017 · autonomie-haute-intensite · critique_an1
 
 Garantir des fournisseurs qualifiés, des capacités de réparation et des délais de livraison compatibles avec la relève.
 
@@ -1736,7 +1939,7 @@ Avant validation du contrat de disponibilité, les acheteurs publics vérifient 
 
 **En cas d’échec** — Réduire la capacité déclarée disponible et différer les engagements dépendant des livraisons non garanties.
 
-#### D018 · specialisation-europeenne
+#### D018 · specialisation-europeenne · structurelle_an2_3
 
 Obtenir des accords en vigueur sur les priorités de mise à disposition, les retraits et le second recours.
 
@@ -1744,7 +1947,7 @@ Avant retrait d'un contrat national, le gouvernement vérifie l'entrée en vigue
 
 **En cas d’échec** — Conserver le contrat national nécessaire et retirer l'économie de spécialisation anticipée.
 
-#### D019 · projection-reserve-volontaire
+#### D019 · projection-reserve-volontaire · structurelle_an2_3
 
 Concilier les jours de réserve avec les droits d’absence, les calendriers professionnels et les remplacements réellement possibles.
 
@@ -1752,7 +1955,7 @@ Avant convocation, employeurs, réservistes et autorité gestionnaire valident d
 
 **En cas d’échec** — Décaler la période ou réduire les journées de réserve annoncées pour les spécialités sans relève.
 
-#### D020 · mobilisation-territoriale-obligatoire
+#### D020 · mobilisation-territoriale-obligatoire · structurelle_an2_3
 
 Organiser le vote de l’appel, le contrôle parlementaire, les recours et la coordination avec les collectivités d’accueil.
 
@@ -1760,7 +1963,7 @@ Avant la première promotion, le Parlement vote les modalités de l'appel et du 
 
 **En cas d’échec** — Suspendre l'incorporation concernée et ne comptabiliser aucune disponibilité issue de cette promotion.
 
-#### D021 · mobilisation-territoriale-obligatoire
+#### D021 · mobilisation-territoriale-obligatoire · structurelle_an2_3
 
 Disposer des hébergements et des installations sanitaires nécessaires aux pointes d’occupation de chaque promotion.
 
@@ -1768,7 +1971,7 @@ Avant chaque convocation, le responsable du centre et la collectivité certifien
 
 **En cas d’échec** — Échelonner la promotion ou réduire l'effectif convoqué au nombre de places certifiées.
 
-#### D022 · rail-fiable
+#### D022 · rail-fiable · structurelle_an2_3
 
 Programmer les crédits pluriannuels et éliminer les transferts internes à SNCF Réseau ainsi que les péages déjà couverts par les compensations publiques.
 
@@ -1776,7 +1979,7 @@ Avant engagement des travaux, État, régions et SNCF Réseau rapprochent péage
 
 **En cas d’échec** — Retirer les flux internes et reporter les tranches dont les paiements finaux restent sans couverture.
 
-#### D023 · route-tarifee
+#### D023 · route-tarifee · structurelle_an2_3
 
 Attribuer les compétences de tarification, de gestion des voies de contournement et de suspension locale aux autorités responsables.
 
@@ -1784,7 +1987,7 @@ Avant facturation, l'État et les gestionnaires de voirie arrêtent le périmèt
 
 **En cas d’échec** — Maintenir la facturation à blanc sur les axes sans autorité désignée et exclure leurs recettes.
 
-#### D024 · route-tarifee
+#### D024 · route-tarifee · accompagnement
 
 Obtenir les comptages administratifs nécessaires à la microsimulation et sécuriser l’affectation des recettes urbaines avant le vote.
 
@@ -1792,7 +1995,7 @@ Avant le vote, autorités de mobilité et finances rapprochent comptages, détou
 
 **En cas d’échec** — Reporter la perception et retirer la recette du financement des dessertes jusqu'à validation des volumes et de l'affectation.
 
-#### D025 · acces-garanti
+#### D025 · acces-garanti · critique_an1
 
 Désigner le responsable contractuel de chaque bassin et répartir les obligations entre régions et autorités organisatrices de la mobilité.
 
@@ -1800,7 +2003,7 @@ Avant publication des horaires garantis, région et autorités organisatrices si
 
 **En cas d’échec** — Limiter la garantie aux bassins contractualisés et retirer les courses dépourvues de responsable.
 
-#### D027 · kilometres-electrifies
+#### D027 · kilometres-electrifies · accompagnement
 
 Sécuriser la compatibilité des aides aux ménages et la base européenne applicable aux utilitaires après 2030.
 
@@ -1808,7 +2011,7 @@ Avant attribution par cohorte, les ministères des transports et des finances do
 
 **En cas d’échec** — Suspendre les cohortes ou les versements postérieurs à l'échéance non couverte et corriger les volumes de conversion.
 
-#### D028 · choc-offre-georgiste
+#### D028 · choc-offre-georgiste · critique_an1
 
 Certifier la desserte, les capacités des réseaux et le périmètre des quartiers de gare avant chaque ouverture de droits.
 
@@ -1816,7 +2019,7 @@ Avant ouverture des droits, l'autorité de mobilité, les gestionnaires de rése
 
 **En cas d’échec** — Réduire le périmètre ou différer l'ouverture des droits autour de la gare concernée.
 
-#### D029 · choc-offre-georgiste
+#### D029 · choc-offre-georgiste · structurelle_an2_3
 
 Valider les assiettes foncières, la péréquation départementale et la couverture du besoin annuel de financement.
 
@@ -1824,7 +2027,7 @@ Avant vote du barème, finances et départements vérifient les valeurs par parc
 
 **En cas d’échec** — Différer le nouveau barème et suspendre les dépenses nouvelles dépendant du produit non validé.
 
-#### D030 · service-public-foncier
+#### D030 · service-public-foncier · critique_an1
 
 Valider le périmètre comptable des offices et des bailleurs, autoriser les emprunts et couvrir le besoin annuel de financement.
 
@@ -1832,7 +2035,7 @@ Avant emprunt ou acquisition, les offices et leurs tutelles soumettent périmèt
 
 **En cas d’échec** — Reporter les acquisitions non couvertes et intégrer toute dette consolidée avant de fixer un nouveau plafond.
 
-#### D031 · service-public-foncier
+#### D031 · service-public-foncier · structurelle_an2_3
 
 Sécuriser le mandat de service public et notifier les aides qui dépassent les conditions d’exemption.
 
@@ -1840,7 +2043,7 @@ Avant versement, la collectivité mandante formalise obligations et compensation
 
 **En cas d’échec** — Suspendre les aides concernées et différer les opérations dont le montage dépend de ces aides.
 
-#### D032 · subsidiarite-incitative
+#### D032 · subsidiarite-incitative · structurelle_an2_3
 
 Organiser les conventions volontaires et le contrôle intercommunal des livraisons nettes et des dépenses d’équipement.
 
@@ -1848,7 +2051,7 @@ Avant promesse de dotation, communes, intercommunalité et État signent les con
 
 **En cas d’échec** — Suspendre le remboursement des opérations non vérifiées et recalculer la dotation sur les livraisons nettes reconnues.
 
-#### D033 · subsidiarite-incitative
+#### D033 · subsidiarite-incitative · structurelle_an2_3
 
 Microsimuler Jeanbrun, vérifier les assiettes de TVA et voter les crédits annuels ainsi que la couverture du solde.
 
@@ -1856,7 +2059,7 @@ Avant prolongation, Bercy simule les cohortes Jeanbrun et les assiettes de trava
 
 **En cas d’échec** — Reporter la prolongation aux nouvelles cohortes et provisionner les droits déjà ouverts.
 
-#### D034 · sobriete-reallocation
+#### D034 · sobriete-reallocation · accompagnement
 
 Vérifier les assiettes par acte, financer la compensation départementale et couvrir le besoin annuel résiduel.
 
@@ -1864,7 +2067,7 @@ Avant modification des droits, finances et départements rapprochent actes, exon
 
 **En cas d’échec** — Différer les allègements non compensés et retirer du budget les recettes de transactions non établies.
 
-#### D035 · sobriete-reallocation
+#### D035 · sobriete-reallocation · structurelle_an2_3
 
 Organiser les inventaires locaux, les votes communaux et la répartition des enveloppes de foncier constructible.
 
@@ -1872,7 +2075,7 @@ Avant répartition, communes et intercommunalité publient l'inventaire des surf
 
 **En cas d’échec** — Différer la nouvelle répartition et retirer les conversions non documentées du programme de livraison.
 
-#### D036 · semaine-trente-deux-heures
+#### D036 · semaine-trente-deux-heures · critique_an1
 
 Identifier les relèves qualifiées par établissement, spécialité et plage de garde avant chaque palier.
 
@@ -1880,7 +2083,7 @@ Avant chaque palier, les directions et autorités sanitaires valident les tablea
 
 **En cas d’échec** — Reporter le palier dans les unités dépourvues de relève et réviser le coût des remplacements nécessaires.
 
-#### D037 · semaine-trente-deux-heures
+#### D037 · semaine-trente-deux-heures · critique_an1
 
 Microsimuler les distributions et la paie assujetties puis financer le besoin récurrent et les intérêts.
 
@@ -1888,7 +2091,7 @@ Avant chaque palier, finances et organismes sociaux simulent paies et distributi
 
 **En cas d’échec** — Reporter le palier non financé et exclure les recettes ou économies non démontrées du plan de relève.
 
-#### D038 · retraite-soixante-deux-ans
+#### D038 · retraite-soixante-deux-ans · critique_an1
 
 Microsimuler la paie restante et les fractions excédentaires de pensions et de capital après correctif familial.
 
@@ -1896,7 +2099,7 @@ Avant ouverture de nouveaux droits, caisses et Bercy simulent les départs, la m
 
 **En cas d’échec** — Différer l'entrée des cohortes sans financement et préserver les droits déjà liquidés.
 
-#### D039 · vie-active-prolongee
+#### D039 · vie-active-prolongee · structurelle_an2_3
 
 Rendre opérationnelles la reconnaissance des expositions, la médecine du travail et les voies de reclassement ou de dérogation.
 
@@ -1904,7 +2107,7 @@ Avant le report d'âge d'une cohorte, services de santé au travail et caisses v
 
 **En cas d’échec** — Suspendre le relèvement applicable aux situations sans instruction et financer les droits transitoires correspondants.
 
-#### D040 · vie-active-prolongee
+#### D040 · vie-active-prolongee · structurelle_an2_3
 
 Financer le démarrage avant 2033, simuler le crédit sur les paies et confirmer le classement comptable des fonds.
 
@@ -1912,7 +2115,7 @@ Avant première cotisation, le Trésor, les caisses et les autorités comptables
 
 **En cas d’échec** — Différer la création des nouveaux fonds ou réduire la tranche initiale et recalculer le solde après classement.
 
-#### D041 · continuite-emploi-salaire
+#### D041 · continuite-emploi-salaire · critique_an1
 
 Simuler le nouveau barème sur les paies individuelles et consolider les écarts de cotisations avec le bonus-malus de référence.
 
@@ -1920,7 +2123,7 @@ Avant modification des prélèvements, les organismes de recouvrement simulent l
 
 **En cas d’échec** — Conserver le barème antérieur et retirer le rendement différentiel non établi du financement de la garantie.
 
-#### D042 · continuite-emploi-salaire
+#### D042 · continuite-emploi-salaire · structurelle_an2_3
 
 Rapprocher les revenus effectivement versés par personne et par mois avec journal des corrections et accès au recours humain.
 
@@ -1928,7 +2131,7 @@ Avant premier paiement, caisses et opérateur testent dossiers multi-employeurs,
 
 **En cas d’échec** — Suspendre la liquidation automatisée des dossiers discordants et les instruire individuellement sur justificatifs.
 
-#### D043 · socle-primaire-garanti
+#### D043 · socle-primaire-garanti · accompagnement
 
 Sécuriser le financement pluriannuel du tutorat, des primes triennales et de la maintenance instrumentale, en vérifiant le coût employeur complet.
 
@@ -1936,7 +2139,7 @@ Avant recrutement et achat, éducation et finances valident le coût employeur c
 
 **En cas d’échec** — Limiter les nouveaux groupes de tutorat et les acquisitions aux capacités financées sur toute la durée promise.
 
-#### D044 · filieres-scientifiques-nationales
+#### D044 · filieres-scientifiques-nationales · structurelle_an2_3
 
 Garantir les crédits annuels et suivre les autorisations d'engagement, les restes à payer postérieurs à 2032 et les coûts complets des plateformes.
 
@@ -1944,7 +2147,7 @@ Avant signature des consortiums, recherche et finances rapprochent autorisations
 
 **En cas d’échec** — Réduire la tranche d'équipement ou reporter le consortium dont l'exploitation et les paiements futurs restent découverts.
 
-#### D045 · garantie-territoriale-parcours
+#### D045 · garantie-territoriale-parcours · structurelle_an2_3
 
 Identifier les droits et financements existants après rupture d'apprentissage et délimiter précisément les prestations complémentaires de C4.
 
@@ -1952,7 +2155,7 @@ Avant admission au dispositif C4, région, service de l'emploi et établissement
 
 **En cas d’échec** — Suspendre le complément non documenté et orienter l'apprenti vers les prestations déjà ouvertes.
 
-#### D046 · garantie-territoriale-parcours
+#### D046 · garantie-territoriale-parcours · accompagnement
 
 Avant toute ouverture, sécuriser la couverture annuelle de l’État (0,4650 Md€) et des collectivités (0,2094 Md€) au central. Éliminer des comptes consolidés les compensations éventuelles de l’État et les concours entre organismes publics.
 
@@ -1960,7 +2163,7 @@ Avant ouverture, État et collectivités justifient respectivement 0,4650 et 0,2
 
 **En cas d’échec** — Reporter les ouvertures sans couverture locale ou nationale et recalculer la dépense finale des seuls bassins engagés.
 
-#### D047 · choix-regule-contrats-locaux
+#### D047 · choix-regule-contrats-locaux · structurelle_an2_3
 
 Disposer d'une plateforme d'affectation auditable, sécurisée et conforme au RGPD, prévoyant une intervention humaine effective et des possibilités de recours.
 
@@ -1968,7 +2171,7 @@ Avant campagne, l'autorité éducative fait auditer l'affectation, documente la 
 
 **En cas d’échec** — Différer la nouvelle procédure et organiser l'affectation par les circuits existants avec instruction humaine.
 
-#### D048 · reseau-hospitalier-etat
+#### D048 · reseau-hospitalier-etat · critique_an1
 
 Disposer d’équipes de transport de nuit capables de rejoindre le site receveur dans le délai testé.
 
@@ -1976,7 +2179,7 @@ Avant chaque conversion hospitalière, les autorités sanitaires et le transport
 
 **En cas d’échec** — Suspendre la conversion du site et maintenir la permanence locale nécessaire.
 
-#### D049 · reseau-hospitalier-etat
+#### D049 · reseau-hospitalier-etat · structurelle_an2_3
 
 Organiser les gardes, les repos, les remplacements et les reconversions par qualification.
 
@@ -1984,7 +2187,7 @@ Avant modification du service, chaque établissement valide avec les représenta
 
 **En cas d’échec** — Reporter la réorganisation concernée et maintenir l'équipe en place jusqu'à relève effective.
 
-#### D050 · grande-securite-sociale
+#### D050 · grande-securite-sociale · critique_an1
 
 Microsimuler les assiettes, les exonérations, la déductibilité et le remplacement de la taxe par cohorte contractuelle.
 
@@ -1992,7 +2195,7 @@ Avant transfert de chaque cohorte, finances et assurance maladie reconstituent p
 
 **En cas d’échec** — Différer la migration de la cohorte et conserver les financements et remboursements correspondants.
 
-#### D052 · responsabilite-territoriale
+#### D052 · responsabilite-territoriale · critique_an1
 
 Définir les compétences de réallocation, les règles de déport et une autorité de recours accessible.
 
@@ -2000,7 +2203,7 @@ Avant délégation, l'État et le bassin publient la liste des crédits réallou
 
 **En cas d’échec** — Maintenir l'allocation par l'autorité sanitaire existante et différer les décisions locales non habilitées.
 
-#### D053 · responsabilite-territoriale
+#### D053 · responsabilite-territoriale · structurelle_an2_3
 
 Garantir la péréquation nationale et vérifier le rendement consolidé de la contribution.
 
@@ -2008,7 +2211,7 @@ Avant notification des dotations, finances et assurance maladie simulent le prod
 
 **En cas d’échec** — Reporter le transfert des enveloppes insuffisamment garanties et maintenir la couverture des soins existants.
 
-#### D054 · autonomie-choisie
+#### D054 · autonomie-choisie · critique_an1
 
 Rendre les horaires, les rémunérations, les trajets payés et les remplacements compatibles avec la fidélisation des équipes.
 
@@ -2016,7 +2219,7 @@ Avant ouverture du droit, départements et employeurs valident les contrats, les
 
 **En cas d’échec** — Limiter les nouvelles prises en charge aux tournées garanties et financer une solution de répit pour les interventions manquées.
 
-#### D055 · autonomie-choisie
+#### D055 · autonomie-choisie · structurelle_an2_3
 
 Attribuer la responsabilité de la prestation manquée et garantir les ressources départementales et les recours.
 
@@ -2024,7 +2227,7 @@ Avant notification des droits, État et départements arrêtent ressources, resp
 
 **En cas d’échec** — Différer l'extension du droit dans le périmètre sans relève garantie et conserver les prestations déjà attribuées.
 
-#### D056 · execution-penale
+#### D056 · execution-penale · accompagnement
 
 Garantir une programmation pluriannuelle des investissements et des charges récurrentes, incluant la consolidation SEC 2010 et le financement après achèvement.
 
@@ -2032,7 +2235,7 @@ Avant marché, justice et finances instruisent le périmètre SEC 2010 et prése
 
 **En cas d’échec** — Reporter les extensions sans exploitation financée et exclure les places correspondantes de la capacité utilisable.
 
-#### D057 · courtes-peines-milieu-ouvert
+#### D057 · courtes-peines-milieu-ouvert · accompagnement
 
 Disposer d'une offre d'hébergement temporaire compatible avec les obligations judiciaires, les distances professionnelles et la protection des victimes.
 
@@ -2040,7 +2243,7 @@ Avant proposition au juge, le service de probation vérifie une réservation dat
 
 **En cas d’échec** — Retirer l'adresse indisponible du dossier et présenter au juge une autre modalité effectivement réalisable.
 
-#### D058 · continuite-educative-sortie
+#### D058 · continuite-educative-sortie · accompagnement
 
 Garantir une activité scolaire accessible durant les mesures éducatives, la disponibilité des enseignants et le retour effectif vers un établissement scolaire ou de formation.
 
@@ -2048,7 +2251,7 @@ Avant début de la mesure et avant sortie, rectorat et référent éducatif conf
 
 **En cas d’échec** — Activer une continuité pédagogique individuelle et retirer des résultats les réintégrations sans place ou sans présence constatée.
 
-#### D059 · prevention-par-bassin
+#### D059 · prevention-par-bassin · accompagnement
 
 Définir les conventions de coopération, les responsabilités locales, les modalités de mutualisation et les critères de péréquation.
 
@@ -2056,7 +2259,7 @@ Avant recrutement, préfet et collectivités signent la convention précisant co
 
 **En cas d’échec** — Reporter les recrutements conventionnels sans financeur et maintenir l'exercice des compétences propres.
 
-#### D060 · enquetes-patrimoniales-nationales
+#### D060 · enquetes-patrimoniales-nationales · accompagnement
 
 Garantir la capacité des autorités judiciaires à diriger les enquêtes, traiter les recours, prononcer les décisions patrimoniales et permettre leur exécution. Financer séparément les besoins additionnels effectivement identifiés.
 
@@ -2064,7 +2267,7 @@ Avant montée en charge, juridictions et ministère de la justice rapprochent le
 
 **En cas d’échec** — Phaser les nouvelles équipes d'enquête et retirer les issues patrimoniales projetées au-delà de la capacité judiciaire.
 
-#### D061 · enquetes-patrimoniales-nationales
+#### D061 · enquetes-patrimoniales-nationales · accompagnement
 
 Déployer des environnements documentaires sécurisés avec traçabilité des pièces, contrôle des habilitations et maîtrise des durées légales de conservation.
 
@@ -2072,7 +2275,7 @@ Avant dépôt de pièces, l'autorité judiciaire et l'opérateur valident habili
 
 **En cas d’échec** — Suspendre le nouvel espace et conserver les pièces dans le circuit judiciaire autorisé.
 
-#### D062 · recours-et-controle-independant
+#### D062 · recours-et-controle-independant · accompagnement
 
 Définir les protocoles de transmission, d'articulation des enquêtes administratives et judiciaires, de préservation des preuves et de traitement des faits graves.
 
@@ -2080,7 +2283,7 @@ Avant ouverture des permanences, autorité de contrôle, parquets et responsable
 
 **En cas d’échec** — Différer le nouveau circuit commun et transmettre les dossiers urgents par les voies compétentes existantes.
 
-#### D063 · recours-et-controle-independant
+#### D063 · recours-et-controle-independant · accompagnement
 
 Garantir la traçabilité des demandes, l'intégrité des pièces, le contrôle des accès et le respect des durées légales de conservation pour chaque catégorie de données.
 
@@ -2088,7 +2291,7 @@ Avant collecte, l'autorité indépendante valide avec le responsable de traiteme
 
 **En cas d’échec** — Suspendre la collecte dans le nouvel outil et recourir à un dépôt autorisé assurant l'intégrité et les délais.
 
-#### D064 · dissuasion-patrimoniale-ciblee
+#### D064 · dissuasion-patrimoniale-ciblee · accompagnement
 
 Confirmer les effectifs des juridictions et la capacité des services d’insertion et de probation à suivre les travaux d’intérêt général.
 
@@ -2096,7 +2299,7 @@ Avant extension de la réponse graduée, juridictions et services de probation a
 
 **En cas d’échec** — Limiter les nouvelles orientations aux places vérifiées et retirer les sanctions irréalisables du programme prévisionnel.
 
-#### D065 · dissuasion-patrimoniale-ciblee
+#### D065 · dissuasion-patrimoniale-ciblee · accompagnement
 
 Recruter et former les enquêteurs spécialisés et organiser les contrôles mobiles sur les itinéraires de repli.
 
@@ -2104,7 +2307,7 @@ Avant extension du programme, les services compétents attestent les enquêteurs
 
 **En cas d’échec** — Réduire le périmètre du programme aux équipes disponibles et retrancher les recrutements comptés deux fois.
 
-#### D066 · depenalisation-sanitaire-integrale
+#### D066 · depenalisation-sanitaire-integrale · structurelle_an2_3
 
 Certifier dans chaque bassin une attente moyenne inférieure à 21 jours pendant deux trimestres et vérifier les créneaux réellement ouverts.
 
@@ -2112,7 +2315,7 @@ Avant bascule nationale, les autorités sanitaires certifient dans chaque bassin
 
 **En cas d’échec** — Reporter la bascule nationale et maintenir les ouvertures de soins utiles dans les bassins déficitaires.
 
-#### D067 · depenalisation-sanitaire-integrale
+#### D067 · depenalisation-sanitaire-integrale · structurelle_an2_3
 
 Livrer les places accompagnées contractualisées avant la bascule nationale et identifier les places déjà financées.
 
@@ -2120,7 +2323,7 @@ Avant bascule nationale, opérateurs du logement et autorités sanitaires vérif
 
 **En cas d’échec** — Reporter la bascule nationale et financer seulement les places additionnelles livrables.
 
-#### D068 · depenalisation-sanitaire-integrale
+#### D068 · depenalisation-sanitaire-integrale · accompagnement
 
 Préparer la suppression nationale du délit d’usage et garantir le recours contre les décisions administratives.
 
@@ -2128,7 +2331,7 @@ Avant bascule nationale, le législateur règle suppression et transition des do
 
 **En cas d’échec** — Différer l'entrée en vigueur de la nouvelle procédure et retirer toute économie judiciaire anticipée.
 
-#### D069 · depenalisation-sanitaire-integrale
+#### D069 · depenalisation-sanitaire-integrale · accompagnement
 
 Voter les accises, couvrir les déficits initiaux et autoriser les compensations entre l’État et la Sécurité sociale.
 
@@ -2136,7 +2339,7 @@ Avant extension des commissions et des places, finances et Sécurité sociale pr
 
 **En cas d’échec** — Différer les engagements nouveaux non couverts et exclure les accises non votées du plan de financement.
 
-#### D070 · monopole-public-cannabis-regule
+#### D070 · monopole-public-cannabis-regule · structurelle_an2_3
 
 Résoudre les contraintes internationales et européennes avant tout engagement commercial du monopole.
 
@@ -2144,7 +2347,7 @@ Avant tout contrat commercial, le gouvernement présente les bases juridiques ef
 
 **En cas d’échec** — Suspendre production et distribution commerciales, retirer leurs recettes et limiter le programme aux soins et recherches autorisés.
 
-#### D071 · voie-associative-subsidiarite
+#### D071 · voie-associative-subsidiarite · accompagnement
 
 Établir la compatibilité de la culture individuelle puis de la production et de la remise associatives avec les engagements internationaux.
 
@@ -2152,7 +2355,7 @@ Avant chaque étape, le gouvernement établit la compatibilité internationale d
 
 **En cas d’échec** — Suspendre l'étape non sécurisée et retirer ses cotisations, accises et capacités du scénario.
 
-#### D072 · voie-associative-subsidiarite
+#### D072 · voie-associative-subsidiarite · accompagnement
 
 Sécuriser le fondement de l’expérimentation nationale et délimiter les compétences communales d’implantation.
 
@@ -2160,7 +2363,7 @@ Avant agrément associatif, le législateur arrête périmètre et durée. État
 
 **En cas d’échec** — Reporter les agréments ou implantations sans base applicable et maintenir les actions de prévention financées.
 
-#### D073 · bascule-production-consommation
+#### D073 · bascule-production-consommation · critique_an1
 
 Définir les garanties de produit fiscal, les taux résiduels modulables et les règles de péréquation, avec compensation opérationnelle avant la réforme.
 
@@ -2168,7 +2371,7 @@ Avant suppression des ressources locales, finances et collectivités vérifient 
 
 **En cas d’échec** — Différer les suppressions locales et la fraction de bascule associée jusqu'à compensation opérationnelle.
 
-#### D074 · bascule-production-consommation
+#### D074 · bascule-production-consommation · critique_an1
 
 Sécuriser les catégories de TVA, les éventuelles aides d'État et la trajectoire européenne avant la mise en œuvre des modifications fiscales.
 
@@ -2176,7 +2379,7 @@ Avant modification des taux, Bercy établit le dossier par catégorie, obtient l
 
 **En cas d’échec** — Retirer ou différer les catégories non sécurisées et recalculer les allègements et compensations finançables.
 
-#### D075 · investissement-public-regle-or
+#### D075 · investissement-public-regle-or · critique_an1
 
 Renforcer les capacités d'ingénierie, de passation et de réception des maîtres d'ouvrage locaux, avec responsabilités budgétaires et d'entretien identifiées.
 
@@ -2184,7 +2387,7 @@ Avant engagement, chaque maître d'ouvrage fournit une équipe identifiée, un c
 
 **En cas d’échec** — Sortir de la tranche d'emprunt les projets sans maîtrise d'ouvrage opérationnelle et réviser le calendrier des tirages.
 
-#### D076 · investissement-public-regle-or
+#### D076 · investissement-public-regle-or · structurelle_an2_3
 
 Obtenir un cadre de financement compatible avec la trajectoire européenne applicable avant engagement des tranches supplémentaires.
 
@@ -2192,7 +2395,7 @@ Avant toute tranche supplémentaire, le gouvernement présente intérêts, finan
 
 **En cas d’échec** — Suspendre la tranche supplémentaire et ramener les engagements au financement déjà autorisé.
 
-#### D077 · justice-fiscale-capital-transmissions
+#### D077 · justice-fiscale-capital-transmissions · critique_an1
 
 Mettre en place les appariements fiscaux, sociétaires et notariaux sécurisés, le registre prospectif des transmissions et les procédures de contrôle et de rectification.
 
@@ -2200,7 +2403,7 @@ Avant première liquidation, l'administration fiscale documente le fondement des
 
 **En cas d’échec** — Différer les prélèvements dépendant du registre et exclure leur rendement jusqu'à fiabilisation des dossiers.
 
-#### D078 · fiscalite-environnementale-agricole
+#### D078 · fiscalite-environnementale-agricole · structurelle_an2_3
 
 Microsimuler les deux assiettes après adaptation et financer le conseil si le rendement fiscal baisse.
 
@@ -2208,7 +2411,7 @@ Avant prélèvement, agriculture et finances exploitent la campagne à blanc, si
 
 **En cas d’échec** — Reporter le barème insuffisamment instruit et limiter les engagements nouveaux de conseil à la couverture budgétaire garantie.
 
-#### D079 · transmission-producteurs-autonomes
+#### D079 · transmission-producteurs-autonomes · structurelle_an2_3
 
 Obtenir l’accord européen sur la redistribution des paiements et sécuriser les aides aux ateliers.
 
@@ -2216,7 +2419,7 @@ Avant notification aux exploitants, le ministère de l'agriculture vérifie l'ac
 
 **En cas d’échec** — Maintenir la répartition applicable et suspendre les aides d'atelier non sécurisées.
 
-#### D081 · plafonds-ecologiques-par-bassin
+#### D081 · plafonds-ecologiques-par-bassin · structurelle_an2_3
 
 Attribuer clairement les responsabilités de mesure, d’autorisation, de contrôle et de recours par bassin.
 
@@ -2224,7 +2427,7 @@ Avant autorisation saisonnière, l'État et les organismes de bassin publient le
 
 **En cas d’échec** — Différer les nouvelles autorisations dans les périmètres sans autorité compétente et conserver les procédures applicables.
 
-#### D082 · service-public-territorial-des-repas
+#### D082 · service-public-territorial-des-repas · accompagnement
 
 Désigner le responsable de chaque secteur, régler la péréquation et prévoir une solution en cas de défaut de desserte.
 
@@ -2232,7 +2435,7 @@ Avant ouverture des repas, la collectivité et l'État désignent le responsable
 
 **En cas d’échec** — Limiter l'ouverture aux secteurs desservis et activer la prestation de remplacement pour les personnes déjà inscrites.
 
-#### D083 · service-public-territorial-des-repas
+#### D083 · service-public-territorial-des-repas · structurelle_an2_3
 
 Reconstituer l’assiette résiduelle des hauts revenus et garantir le financement des charges permanentes.
 
@@ -2240,7 +2443,7 @@ Avant engagement des services, Bercy reconstitue la base résiduelle par foyer e
 
 **En cas d’échec** — Réduire le nombre de nouveaux créneaux au fonctionnement financé et retirer le rendement fiscal non validé.
 
-#### D084 · souverainete-industrielle-numerique
+#### D084 · souverainete-industrielle-numerique · structurelle_an2_3
 
 Garantir la puissance disponible localement, les possibilités d’effacement et la compatibilité des prélèvements avec les ressources en eau.
 
@@ -2248,7 +2451,7 @@ Avant commande de calcul, le gestionnaire de réseau, l'opérateur et l'autorit�
 
 **En cas d’échec** — Réduire ou déplacer la tranche de calcul et supprimer les achats dont le site ne peut assurer l'exploitation.
 
-#### D085 · souverainete-industrielle-numerique
+#### D085 · souverainete-industrielle-numerique · structurelle_an2_3
 
 Obtenir les engagements européens de capacité et sécuriser les régimes d’aide avant décaissement.
 
@@ -2256,7 +2459,7 @@ Avant décaissement, le gouvernement et les partenaires signent les réservation
 
 **En cas d’échec** — Suspendre le décaissement et recalculer le volume d'achat sur les engagements fermes.
 
-#### D086 · diffusion-productive-ia
+#### D086 · diffusion-productive-ia · structurelle_an2_3
 
 Sécuriser un régime européen d’aide couvrant effectivement les versements de 2032.
 
@@ -2264,7 +2467,7 @@ Avant ouverture du crédit payable, finances et industrie établissent pour chaq
 
 **En cas d’échec** — Fermer les nouvelles entrées non couvertes et retirer les versements prévisionnels correspondants.
 
-#### D087 · acces-effectif-aux-droits
+#### D087 · acces-effectif-aux-droits · accompagnement
 
 Conclure les conventions entre collectivités et opérateurs avec un financement de l’accueil et un pouvoir de correction effectif.
 
@@ -2272,7 +2475,7 @@ Avant ouverture du guichet, collectivités et opérateurs signent le financement
 
 **En cas d’échec** — Différer les guichets dépourvus de pouvoir de reprise et réorienter les dossiers vers l'organisme décisionnaire.
 
-#### D088 · regulation-democratique-des-plateformes
+#### D088 · regulation-democratique-des-plateformes · accompagnement
 
 Assurer la coopération avec la Commission et les coordinateurs compétents pour les obligations transfrontalières et systémiques.
 
@@ -2280,7 +2483,7 @@ Avant traitement des premiers dossiers systémiques, le coordinateur national et
 
 **En cas d’échec** — Limiter l'instruction nationale à son champ de compétence et transmettre les autres dossiers par la procédure applicable.
 
-#### D090 · garantie-nationale-acces
+#### D090 · garantie-nationale-acces · accompagnement
 
 Microsimuler les fractions d’impôt excédant le seuil par foyer et faire voter le supplément et les crédits.
 
@@ -2288,7 +2491,7 @@ Avant programmation des ouvertures, Bercy microsimule les fractions excédentair
 
 **En cas d’échec** — Retirer la recette non votée et réduire les nouveaux créneaux aux crédits disponibles.
 
-#### D091 · creation-travail-diffusion
+#### D091 · creation-travail-diffusion · accompagnement
 
 Reconstituer les ventes françaises HT éligibles et isoler la fraction des offres groupées déjà couverte par le tendanciel fiscal.
 
@@ -2296,7 +2499,7 @@ Avant vote des crédits de création, finances et culture rapprochent déclarati
 
 **En cas d’échec** — Exclure les fractions non identifiables du rendement et réduire la vague de nouveaux contrats artistiques.
 
-#### D092 · creation-travail-diffusion
+#### D092 · creation-travail-diffusion · accompagnement
 
 Sécuriser le régime européen des aides et la contribution vidéo transfrontalière avant la première vague audiovisuelle.
 
@@ -2304,7 +2507,7 @@ Avant la première vague audiovisuelle, culture et finances instruisent le régi
 
 **En cas d’échec** — Reporter les contrats audiovisuels dépendants et retrancher la contribution non sécurisée de leur couverture.
 
-#### D093 · priorite-usages-residents
+#### D093 · priorite-usages-residents · accompagnement
 
 Documenter la pénurie et disposer de sources légales sur les baux, la vacance, les ventes et l’usage antérieur du parc.
 
@@ -2312,7 +2515,7 @@ Avant zonage, la commune documente pénurie et usage antérieur avec les organis
 
 **En cas d’échec** — Réduire ou suspendre le zonage insuffisamment documenté et retirer les retours au bail permanent correspondants des objectifs.
 
-#### D094 · priorite-usages-residents
+#### D094 · priorite-usages-residents · accompagnement
 
 Faire voter la contribution facultative et reconstituer les nuitées recouvrables par mois, régime et catégorie d’hébergement.
 
@@ -2320,7 +2523,7 @@ Avant engagement des travaux, l'État sécurise l'habilitation et les collectivi
 
 **En cas d’échec** — Retirer les recettes des communes sans vote ou sans base vérifiée et reporter les travaux qui en dépendent.
 
-#### D095 · destinations-emploi-annuel
+#### D095 · destinations-emploi-annuel · accompagnement
 
 Vérifier la disponibilité de l’eau et de l’énergie sur la durée d’exploitation et pendant les périodes de restriction.
 
@@ -2328,7 +2531,7 @@ Avant contrat de destination, gestionnaires d'eau, d'énergie et exploitants con
 
 **En cas d’échec** — Raccourcir la saison contractualisée ou écarter le site et recalculer les semaines d'emploi annoncées.
 
-#### D096 · destinations-emploi-annuel
+#### D096 · destinations-emploi-annuel · accompagnement
 
 Sécuriser la contribution, vérifier les bases locales et confirmer le classement du prêteur et le portage intégral du risque.
 
@@ -2336,7 +2539,7 @@ Avant contrat ou prêt, collectivité, prêteur et finances vérifient bases loc
 
 **En cas d’échec** — Suspendre les prêts sans risque attribué et dimensionner le contrat aux seules ressources locales garanties.
 
-#### D097 · garantie-nationale-de-service
+#### D097 · garantie-nationale-de-service · structurelle_an2_3
 
 Fournir les habilitations, l’interopérabilité et les procédures de reprise en cas d’interruption. Déduire les interfaces financées par le socle commun.
 
@@ -2344,7 +2547,7 @@ Avant ouverture, ministère et opérateurs testent un dossier de bout en bout av
 
 **En cas d’échec** — Différer l'extension des démarches sans reprise et retirer les interfaces déjà payées du budget additionnel.
 
-#### D098 · parlement-de-coalition
+#### D098 · parlement-de-coalition · structurelle_an2_3
 
 Fournir une trajectoire commune des recettes et dépenses, des hypothèses de choc et les modalités d’ouverture des crédits provisoires.
 
@@ -2352,7 +2555,7 @@ Avant investiture et avant application du régime provisoire, gouvernement et Pa
 
 **En cas d’échec** — Différer les engagements facultatifs dépourvus de crédit et publier les services et paiements couverts par la continuité financière.
 
-#### D099 · bassins-de-vie-responsables
+#### D099 · bassins-de-vie-responsables · structurelle_an2_3
 
 Définir les actes délégués, les compétences conservées par l’État et le traitement des demandes déposées avant la bascule.
 
@@ -2360,7 +2563,7 @@ Avant transfert, État, mairies et bassin approuvent la liste des actes et comp�
 
 **En cas d’échec** — Maintenir la signature et l'instruction chez l'autorité antérieure pour les actes ou dossiers non repris.
 
-#### D100 · pactes-territoriaux-soumis-au-vote
+#### D100 · pactes-territoriaux-soumis-au-vote · critique_an1
 
 Vérifier les bases mobilisables, les limites de taux, les compensations et le financement garanti des droits obligatoires avant la saisine.
 
@@ -2368,7 +2571,7 @@ Avant saisine des électeurs, finances et collectivité publient les bases nette
 
 **En cas d’échec** — Reporter la saisine et maintenir le financement des droits obligatoires en retirant les options sans couverture.
 
-#### D101 · pactes-territoriaux-soumis-au-vote
+#### D101 · pactes-territoriaux-soumis-au-vote · structurelle_an2_3
 
 Qualifier le statut européen de chaque territoire et obtenir l’exemption applicable ou l’autorisation requise avant l’octroi des aides.
 
@@ -2376,7 +2579,7 @@ Avant octroi, l'État et la collectivité documentent le statut du territoire, l
 
 **En cas d’échec** — Suspendre l'aide non sécurisée et réviser le périmètre financier du pacte.
 
-#### D102 · maitrise-nationale-des-admissions-et-des-sejours
+#### D102 · maitrise-nationale-des-admissions-et-des-sejours · structurelle_an2_3
 
 Dimensionner les recours et le contrôle juridictionnel des décisions de séjour et de rétention.
 
@@ -2384,7 +2587,7 @@ Avant hausse des décisions préfectorales, les juridictions compétentes et leu
 
 **En cas d’échec** — Phaser le déploiement administratif selon la capacité de recours et maintenir l'accès au contrôle des décisions individuelles.
 
-#### D103 · protection-europeenne-et-accueil-en-france
+#### D103 · protection-europeenne-et-accueil-en-france · structurelle_an2_3
 
 Convenir avec les partenaires des personnes éligibles, du calendrier des transferts et du niveau de référence déjà financé.
 
@@ -2392,7 +2595,7 @@ Avant annonce de chaque vague, le gouvernement et les partenaires signent les cr
 
 **En cas d’échec** — Reporter les transferts non convenus et exclure les places de référence du financement additionnel.
 
-#### D104 · protection-europeenne-et-accueil-en-france
+#### D104 · protection-europeenne-et-accueil-en-france · accompagnement
 
 Certifier les journées-lits disponibles et les logements de sortie adaptés avant chaque vague programmée.
 
@@ -2400,7 +2603,7 @@ Avant chaque vague, préfecture, collectivités et bailleurs rapprochent les occ
 
 **En cas d’échec** — Réduire ou décaler la vague à la capacité de la chaîne d'accueil, y compris les sorties réalisables.
 
-#### D105 · sortie-du-travail-irregulier
+#### D105 · sortie-du-travail-irregulier · accompagnement
 
 Mobiliser les inspections du travail et reconstituer les heures, les rémunérations et les allégements déjà enregistrés.
 
@@ -2408,7 +2611,7 @@ Avant montée en charge, inspection du travail et organismes de recouvrement aff
 
 **En cas d’échec** — Phaser les contrôles supplémentaires et exclure des recettes projetées les heures non reconstituées ou déjà déclarées.
 
-#### D106 · priorite-aux-competences-des-residents
+#### D106 · priorite-aux-competences-des-residents · accompagnement
 
 Mobiliser les formateurs de français, les évaluateurs indépendants et les autorités de reconnaissance des diplômes.
 
@@ -2416,7 +2619,7 @@ Avant inscription, le responsable territorial confirme les formateurs, l'indépe
 
 **En cas d’échec** — Limiter les entrées aux parcours complets disponibles et différer les promesses de reconnaissance sans instruction.
 
-#### D107 · europe-ouverte
+#### D107 · europe-ouverte · structurelle_an2_3
 
 Voter la majoration de cotisation IR après microsimulation et arbitrer le financement du besoin national résiduel central de 1,903 Md€ par an.
 
@@ -2424,7 +2627,7 @@ Avant engagement européen, Bercy microsimule la majoration sur les cotisations 
 
 **En cas d’échec** — Différer les nouveaux engagements non financés et retirer du plan la majoration non votée.
 
-#### D108 · europe-puissance
+#### D108 · europe-puissance · critique_an1
 
 Établir les procédures de contrôle parlementaire, de ratification et de légitimation des transferts de compétences et des nouvelles obligations financières européennes.
 
@@ -2432,7 +2635,7 @@ Avant transfert ou engagement financier, gouvernement et Parlement identifient l
 
 **En cas d’échec** — Suspendre le transfert ou l'obligation sans approbation et limiter la coopération au mandat déjà en vigueur.
 
-#### D109 · europe-puissance
+#### D109 · europe-puissance · structurelle_an2_3
 
 Arbitrer une couverture nationale du besoin résiduel, reconstruire l'assiette du prélèvement européen envisagé et intégrer les engagements de dette dans une trajectoire budgétaire soutenable.
 
@@ -2440,7 +2643,7 @@ Avant souscription, le Trésor reconstitue l'assiette européenne, documente les
 
 **En cas d’échec** — Réduire ou différer les souscriptions nouvelles et supprimer du scénario la ressource européenne non instituée.
 
-#### D110 · autonomie-strategique-multipolaire
+#### D110 · autonomie-strategique-multipolaire · critique_an1
 
 Identifier les fonctions industrielles critiques, qualifier des fournisseurs alternatifs et contractualiser une capacité réellement disponible en cas de rupture simultanée.
 
@@ -2448,7 +2651,7 @@ Avant de déclarer une fonction substituable, l'acheteur qualifie le fournisseur
 
 **En cas d’échec** — Retirer la fonction de la capacité de substitution annoncée et suspendre les engagements diplomatiques qui supposent cette disponibilité.
 
-#### D111 · autonomie-strategique-multipolaire
+#### D111 · autonomie-strategique-multipolaire · structurelle_an2_3
 
 Valider l'assiette de contribution additionnelle sur les bénéfices, simuler ses effets comportementaux et arbitrer le financement du besoin résiduel de 2,403 Md€ annuels au centre.
 
@@ -2456,7 +2659,7 @@ Avant contractualisation des réservations industrielles, Bercy simule base rés
 
 **En cas d’échec** — Réduire les nouvelles réservations et les partenariats sans couverture et retirer la recette non démontrée.
 
-#### D112 · europe-des-nations
+#### D112 · europe-des-nations · structurelle_an2_3
 
 Disposer de fournisseurs qualifiés, de pièces de remplacement, d'équipes de maintenance et de plateformes d'essais permettant de garantir la disponibilité effective des équipements français.
 
@@ -2464,7 +2667,7 @@ Avant déclaration de disponibilité, l'opérateur de protection civile et les a
 
 **En cas d’échec** — Réduire le socle annoncé aux équipements testés et chiffrer séparément les pièces, interventions ou conventions de remplacement.
 
-#### D113 · europe-des-nations
+#### D113 · europe-des-nations · structurelle_an2_3
 
 Voter la majoration de cotisation IR, instruire le crédit payable et assurer la couverture du besoin résiduel central de 1,401 Md€ annuels ainsi que des coûts de renouvellement futurs.
 

@@ -1,0 +1,33 @@
+{
+  "modele": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "verdict": "A_RENFORCER",
+  "constats": [
+    {
+      "titre": "Quatre choix de société distincts, sans compression apparente autour de zéro",
+      "preuve": "_resume.md, lignes 47 à 58, distingue la mutualisation européenne, l’initiative privée, la sécurité des parcours locaux et le partage du temps. Les quatre programmes sélectionnent 72 variantes distinctes. Leurs soldes sectoriels centraux vont de −55,33 à +14,05 Md€ 2026 par an. Les 109 conditions recensées correspondent aux couples de variantes classés sous conditions dans matrice-dependances.json.",
+      "limite": "La faisabilité des engagements reste incertaine. Pour P4, scenarios-globaux.md, ligne 877, place le déploiement des promotions en 2030. Le modèle engage déjà 0,588 puis 1,176 Md€ en 2028 et 2029 sur P4-03 sans isoler les préparatifs des frais de promotion."
+    },
+    {
+      "titre": "Agrégats réconciliés, composition des dépenses peu crédible",
+      "preuve": "Les quatre soldes et leurs bornes croisées se recalculent. Les trajectoires centrales et les deux chocs de taux concordent entre les JSON, y compris les ajustements de dette. Les objections B01 à B04 sont traitées dans scenarios-globaux.md, lignes 166, 450, 599 à 601 et 810 à 812. P1 retire notamment 3,308 Md€ d’intérêts du besoin primaire, évitant leur double imputation.",
+      "limite": "Dans ventilation-programmes.json, 38 variantes sur 72 suivent à l’arrondi près la même répartition de 30 % en fonctionnement, 35 % en investissement et 35 % en transferts. Pour la retraite à 62 ans, coherence-budgetaire.md, ligne 1884, décrit 8,3328 Md€ de transferts et en retient 3,0038. Pour les 32 heures, ligne 1995, le modèle retient 4,882 Md€ d’investissement pour 0,60 décrit. Les multiplicateurs dépendent de ces classements."
+    },
+    {
+      "titre": "Le coût du déséquilibre national est visible, son arbitrage reste ouvert",
+      "preuve": "Dans scenarios-globaux.json, simulation.chemins.central, les déficits simulés de 2029 atteignent 5,63 à 6,20 % du PIB. L’écart à la cible de 3 % retenue par le dossier représente 87,39 à 107,81 Md€ courants. Le témoin atteint déjà 134,09 % de dette en 2032, contre 133,59 à 135,02 % pour les programmes.",
+      "limite": "Les trois barèmes nationaux supplémentaires restent nuls. Les décisions proposées dans scenarios-globaux.md, sections 10 et 11, ne chiffrent ni un redressement compatible avec chaque vision ni les conséquences d’un report sur les droits promis. L’horizon 2033–2037 reste surtout qualitatif. Ces simulations internes ne valent pas vérification des références externes."
+    }
+  ],
+  "defauts_majeurs": [
+    "La répartition forfaitaire des dépenses contredit les mécanismes décrits et fragilise les effets simulés sur l’activité, les prélèvements et la dette.",
+    "Le modèle applique une montée en charge linéaire à 67 des 72 lignes de dépenses civiles sans rapprochement suffisant avec les autorisations, les capacités et les dates de déploiement.",
+    "Aucun programme ne chiffre un arbitrage complet face à l’écart de déficit de 2029 et aux charges durables après 2032, avec ses conséquences pour les bénéficiaires et les contributeurs."
+  ],
+  "pieces_sha256": {
+    "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
+    "modele-macro.json": "d3d98e35a049d40ad10aba64c0e3aca68e4e035f1863ccc7857147c11b0f0c76",
+    "scenarios-globaux.json": "3f0bb75d5f61688e3320ef8a431f724783ab4ab6ba798850c6f71d51916fd258",
+    "coherence-budgetaire.md": "0b85d293e944af137813c9511d30c36fdbc1db0e46b3c55873b4ec9869c45043"
+  }
+}

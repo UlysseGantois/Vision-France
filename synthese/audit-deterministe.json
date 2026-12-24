@@ -7,12 +7,12 @@
   },
   "synthese": {
     "source": "synthese",
-    "provisoire": false,
+    "provisoire": true,
     "pieces_sha256": {
       "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
-      "modele-macro.json": "db119cc06c169a6c2da462c6372c2af461346da608aba769a1c5f1a4e5c736a9",
-      "scenarios-globaux.json": "41bb5dd1011a08235682648dfecd0c1f934dd822bf3e24f9f14df9efa7778e21",
-      "coherence-budgetaire.md": "107d2820c73b720f59cf2e3742fe5d16f3f995e4f54031efa2e1ad9aac470659"
+      "modele-macro.json": "d3d98e35a049d40ad10aba64c0e3aca68e4e035f1863ccc7857147c11b0f0c76",
+      "scenarios-globaux.json": "3f0bb75d5f61688e3320ef8a431f724783ab4ab6ba798850c6f71d51916fd258",
+      "coherence-budgetaire.md": "0b85d293e944af137813c9511d30c36fdbc1db0e46b3c55873b4ec9869c45043"
     },
     "conflits_bloquants_matrice": 0,
     "dependances_bloquantes": 113,
@@ -9997,76 +9997,12 @@
     }
   },
   "references_synthese": {
-    "https://amenagement-durable.ecologie.gouv.fr/bail-reel-solidaire": [
-      "registre-financement.md"
-    ],
-    "https://anj.fr/sites/default/files/2026-04/Bilan%20%C3%A9conomique%202025.pdf": [
-      "registre-financement.md"
-    ],
-    "https://bofip.impots.gouv.fr/bofip/13996-PGP.html/identifiant%3DBOI-TPS-EMOE-20230705": [
-      "registre-financement.md"
-    ],
-    "https://bofip.impots.gouv.fr/export/pdf/356943": [
-      "registre-financement.md"
-    ],
-    "https://competition-policy.ec.europa.eu/state-aid/gber-review_en": [
-      "registre-financement.md"
-    ],
-    "https://dares.travail-emploi.gouv.fr/sites/default/files/d724dea796477dfd0273350e9c9c0d64/DR_Apprentissage_2024.pdf": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213000207400016%22+and+id%3D%222853807%22": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213000457500010%22+and+id+in+%28%222621364%22%2C%222617799%22%2C%222617789%22%2C%222617784%22%29": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213000501000033%22+and+id%3D%222024S03627%22": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213001342800011%22+and+id%3D%222959658%22": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2218003501600054%22+and+id%3D%222856587%22": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2282422814200017%22+and+id%3D%2226-1152835-4%22": [
-      "registre-financement.md"
-    ],
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/ir-declarations-2042-nat/records?where=nom%20in%20%28%272DC%27%2C%272TR%27%2C%272TS%27%2C%272FU%27%29%20AND%20annee%20%3E%3D%20%272024%27&limit=20": [
-      "registre-financement.md"
-    ],
-    "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Rapport_OC_2025.pdf": [
-      "registre-financement.md"
-    ],
-    "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf": [
-      "registre-financement.md"
-    ],
-    "https://ec.europa.eu/eurostat/documents/3859598/16029761/KS-GQ-23-002-EN-N.pdf": [
-      "registre-financement.md"
-    ],
-    "https://ec.europa.eu/eurostat/esa2010/chapter/view/20/": [
-      "registre-financement.md"
-    ],
-    "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_-_an_overview": [
-      "registre-financement.md"
-    ],
-    "https://ec.europa.eu/eurostat/web/government-finance-statistics/excessive-deficit-procedure": [
-      "registre-financement.md"
-    ],
     "https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://economy-finance.ec.europa.eu/document/download/d9859437-3474-40c0-a9a9-3c4924ee7601_en?filename=C_2026_9506_1_EN_France_v2.pdf": [
-      "registre-financement.md"
-    ],
-    "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/france/economic-forecast-france_en": [
-      "registre-financement.md"
-    ],
-    "https://entreprendre.service-public.gouv.fr/vosdroits/F22726": [
-      "registre-financement.md"
-    ],
-    "https://entreprendre.service-public.gouv.fr/vosdroits/F23575": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32013R0549": [
@@ -10074,12 +10010,11 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
-    ],
-    "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024R1263": [
+      "critique-finale.json",
       "registre-financement.md"
     ],
-    "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A52025DC0951": [
+    "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024R1263": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ%3AC_202500659": [
@@ -10095,38 +10030,25 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
+      "critique-finale.json",
+      "registre-financement.md"
     ],
     "https://evaluation.securite-sociale.fr/home/financement/1-4-1-valeur-du-point-de-csg-et.html": [
-      "registre-financement.md"
-    ],
-    "https://evaluation.securite-sociale.fr/home/financement/2-9-concilier-financement-de-la.html": [
-      "registre-financement.md"
-    ],
-    "https://evaluation.securite-sociale.fr/home/financement/213-reduire-le-reste-a-recouvrer.html": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://evaluation.securite-sociale.fr/home/retraite/1-2-depenses-de-retraite-par-reg.html": [
-      "registre-financement.md"
-    ],
-    "https://factuel.unedic.org/la-reglementation/fiches-thematiques/allocation-daide-au-retour-lemploi-formation-are-f": [
-      "registre-financement.md"
-    ],
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9796894/": [
-      "registre-financement.md"
-    ],
-    "https://presse.bpifrance.fr/bilan-dactivite-2025-activite-record-72-milliards-deuros-injectes-dans-leconomie-creation-de-valeur-13-milliard-deuros/?lang=fra": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.aft.gouv.fr/files/medias-aft/7_Publications/7.2_BM/438_Bulletin_mensuel_novembre_2026.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.aft.gouv.fr/fr/budget-etat": [
       "modele-macro.json",
       "coherence-budgetaire.md",
-      "scenarios-globaux.md"
-    ],
-    "https://www.aft.gouv.fr/fr/budget-etat?trk=article-ssr-frontend-pulse_little-text-block": [
+      "scenarios-globaux.md",
       "registre-financement.md"
     ],
     "https://www.aft.gouv.fr/fr/programme-indicatif-financement-letat": [
@@ -10136,22 +10058,8 @@
       "scenarios-globaux.md",
       "registre-financement.md"
     ],
-    "https://www.aft.gouv.fr/fr/tec-10-du-jour": [
-      "registre-financement.md"
-    ],
-    "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages": [
-      "registre-financement.md"
-    ],
-    "https://www.antai.gouv.fr/sites/default/files/2026-12/ANTAI-Rapport%20annuel%202025.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf": [
-      "registre-financement.md"
-    ],
     "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.assemblee-nationale.fr/dyn/opendata/DECLANR5L17B3609-N0.html": [
@@ -10159,20 +10067,20 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
+      "critique-finale.json",
+      "registre-financement.md"
     ],
     "https://www.bancaditalia.it/pubblicazioni/qef/2024-0860/": [
       "modele-macro.json",
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
+      "critique-finale.json",
+      "registre-financement.md"
     ],
     "https://www.banque-france.fr/fr/statistiques/balance-des-paiements/balance-des-paiements-de-la-france-2026-10": [
       "modele-macro.json",
-      "coherence-budgetaire.md"
-    ],
-    "https://www.banque-france.fr/fr/statistiques/epargne/plan-depargne-en-actions-2025": [
+      "coherence-budgetaire.md",
       "registre-financement.md"
     ],
     "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23": [
@@ -10180,103 +10088,31 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
-    ],
-    "https://www.banque-france.fr/index.php/fr/statistiques/balance-des-paiements/balance-des-paiements-de-la-france-2026-10": [
+      "critique-finale.json",
       "registre-financement.md"
     ],
     "https://www.banque-france.fr/index.php/system/files/2023-01/bdf227-9_taux-epargne_vf-2.pdf": [
       "modele-macro.json",
       "coherence-budgetaire.md",
-      "scenarios-globaux.md"
-    ],
-    "https://www.banque-france.fr/system/files/webstats/Balance_des_paiements_202610_20261207/FR_Stat_Info_Balance_des_paiements_de_la_France_202610.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.budget.gouv.fr/documentation/file-download/29411": [
-      "registre-financement.md"
-    ],
-    "https://www.budget.gouv.fr/documentation/file-download/31474": [
-      "registre-financement.md"
-    ],
-    "https://www.budget.gouv.fr/documentation/file-download/32512": [
-      "registre-financement.md"
-    ],
-    "https://www.budget.gouv.fr/documentation/file-download/34342": [
-      "registre-financement.md"
-    ],
-    "https://www.budget.gouv.fr/documentation/file-download/34447": [
-      "registre-financement.md"
-    ],
-    "https://www.budget.gouv.fr/documentation/file-download/34477": [
-      "registre-financement.md"
-    ],
-    "https://www.bundesbank.de/resource/blob/650724/5eb3fb4ed6837c1461e9fb041d97a02b/472B63F073F071307366337C94F8C870/zsbwp-data.pdf": [
+      "scenarios-globaux.md",
       "registre-financement.md"
     ],
     "https://www.bundesbank.de/resource/blob/650724/c27815a6d5baf9fd0ca196e53316b73b/472B63F073F071307366337C94F8C870/zsbwp-data.pdf": [
       "modele-macro.json",
       "coherence-budgetaire.md",
-      "scenarios-globaux.md"
-    ],
-    "https://www.ccomptes.fr/sites/default/files/2024-12/20241217-Premier-bilan-pass-Culture.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.ccomptes.fr/sites/default/files/2025-11/20251201-rapport-particulier-4-Corriger-les-principales-distorsions-de-l-imposition-du-patrimoine.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.ccomptes.fr/sites/default/files/2026-04/20260415-Bilan-des-amendes-forfaitaires-delictuelles.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.ccomptes.fr/sites/default/files/2026-06/20260603-Quel-avenir-pour-la-fiscalite-de-l-energie.pdf": [
+      "scenarios-globaux.md",
       "registre-financement.md"
     ],
     "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Retraites.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.ccomptes.fr/system/files/2023-02/20230209-TVA-rapport-particulier-2.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.cnc.fr/professionnels/etudes-et-rapports/bilans/bilan-2025-du-cnc_2589800": [
-      "registre-financement.md"
-    ],
-    "https://www.cnc.fr/professionnels/etudes-et-rapports/statistiques/barometre-trimestriel-de-la-video--annee-2026_2611492": [
-      "registre-financement.md"
-    ],
-    "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/Chiffres-cle%CC%81s%20des%20CL%202026.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/OFGL/rapport%202026/Pr%C3%A9-Rapport%20OFGL%202026%20def.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Taux%20de%20fiscalit%C3%A9%20directe%20locale%20vot%C3%A9s%20par%20les%20collectivit%C3%A9s/2025/Note%20analyse%20REI_2025.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.consilium.europa.eu/fr/press/press-releases/2025/01/21/stability-and-growth-pact-council-adopts-recommendations-to-countries-under-excessive-deficit-procedure/": [
-      "registre-financement.md"
-    ],
-    "https://www.douane.gouv.fr/actualites/etude-tafe-2025-177-du-tabac-echappe-la-fiscalite-nationale": [
-      "registre-financement.md"
-    ],
-    "https://www.douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques": [
-      "registre-financement.md"
-    ],
-    "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.ecologie.gouv.fr/politiques-publiques/marches-du-carbone-seqe-ue-2": [
-      "registre-financement.md"
-    ],
-    "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies%202026.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.economie.gouv.fr/files/files/directions_services/dae/media-document/Rapport_activite_2025_en_telechargement.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-elargit-le-perimetre-des-acteurs-eligibles-aux-contrats-d-allocation-de-production-nucleaire-capn": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.edf.fr/sites/groupe/files/epresspack/15007/CP-EDF-FID-EPR2-10.12.2026.pdf": [
@@ -10284,24 +10120,7 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
-    ],
-    "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-12/le-cr-dit-d-imp-t-recherche-en-2023---provisoire-38761.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.entreprises.gouv.fr/files/files/presse/2025/territoires-industrie-bilan-1-an-temps-2.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.franceagrimer.fr/sites/default/files/2026-01/NCO-VIN-CS-14012026_VF.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.francecompetences.fr/app/uploads/2026/02/RUF25_VF.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/S%26I/si_26.017_de_beneficiaires_reconnaissance_handicap_en_2025.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.gov.scot/publications/elasticities-relevant-tourism-scotland-evidence-review/pages/4/": [
+      "critique-finale.json",
       "registre-financement.md"
     ],
     "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf": [
@@ -10312,96 +10131,41 @@
       "critique-finale.json",
       "registre-financement.md"
     ],
-    "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/accise-sur-les-produits-petroliers-ex-ticpe-remboursements-des-taxis-et-transporteurs": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/dgfip-statistiques-la-taxe-dhabitation-sur-les-residences-secondaires-en-2025-baisse-de-97-avant": [
-      "registre-financement.md"
-    ],
     "https://www.impots.gouv.fr/particulier/questions/comment-calculer-mon-taux-dimposition-dapres-le-bareme-progressif-de-limpot": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/particulier/questions/je-vends-mon-bien-immobilier-vais-je-payer-de-la-plus-value-immobiliere": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num45_04/dgfip_stat_45_ifi_2025.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/1_statistiques/2_impots_professionnels/tic_tgap/ticfe.xlsx": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/1_statistiques/2_impots_professionnels/tic_tgap/ticgn.xlsx": [
-      "registre-financement.md"
-    ],
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/data_colloc/analyse_fdl/2025/dgfip_deliberations_2025_thrs_com.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.insee.fr/fr/metadonnees/source/fichier/fichemethodo8_B2020_credit_impots.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.insee.fr/fr/statistiques/1375188": [
-      "registre-financement.md"
-    ],
-    "https://www.insee.fr/fr/statistiques/2015380": [
-      "registre-financement.md"
-    ],
-    "https://www.insee.fr/fr/statistiques/2015395": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.insee.fr/fr/statistiques/2122577?sommaire=1377956": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.insee.fr/fr/statistiques/4166056": [
       "modele-macro.json",
       "coherence-budgetaire.md",
-      "scenarios-globaux.md"
-    ],
-    "https://www.insee.fr/fr/statistiques/4166056?sommaire=4167500": [
-      "registre-financement.md"
-    ],
-    "https://www.insee.fr/fr/statistiques/9087193": [
-      "registre-financement.md"
-    ],
-    "https://www.insee.fr/fr/statistiques/fichier/3567845/062018_ndc.pdf": [
+      "scenarios-globaux.md",
       "registre-financement.md"
     ],
     "https://www.insee.fr/fr/statistiques/fichier/5347200/ES-522-523_Andre-Biotteau_Annexes_en_ligne.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.justice.gouv.fr/actualites/espace-presse/saisies-confiscations-biens-criminels-gerald-darmanin-dresse-bilan-2025-lagrasc": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.lassuranceretraite.fr/portail-info/portail-info/home/retraite/paiements-retraite/prelevements-sociaux-retraite.html": [
-      "registre-financement.md"
-    ],
-    "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048853505": [
-      "registre-financement.md"
-    ],
-    "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200730": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054701202/2026-09-25": [
       "modele-macro.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
+      "critique-finale.json",
+      "registre-financement.md"
     ],
     "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006156362/2026-10-01/": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006194417/2026-06-27": [
-      "registre-financement.md"
-    ],
-    "https://www.legifrance.gouv.fr/eli/decret/2024/4/2/TREL2403702D/jo/texte": [
-      "registre-financement.md"
-    ],
-    "https://www.legifrance.gouv.fr/eli/decret/2025/3/29/ATDL2504489D/jo/texte": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.legifrance.gouv.fr/eli/loi/2026/2/19/CPPX2524517L/jo/article_47": [
@@ -10409,81 +10173,11 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
-    ],
-    "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050613957/": [
-      "registre-financement.md"
-    ],
-    "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053536221/2026-03-08": [
-      "registre-financement.md"
-    ],
-    "https://www.lescrous.fr/le-reseau/restauration-universitaire/": [
-      "registre-financement.md"
-    ],
-    "https://www.ofdt.fr/sites/ofdt/files/2026-11/note-bilan-alcool_2025_0.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.paris.fr/pages/comment-se-sont-deplaces-les-parisiens-en-2025-35425": [
+      "critique-finale.json",
       "registre-financement.md"
     ],
     "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2020/RAPPORT%20CCSS%20JUIN%202020.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2027/PLFSS-pour-2027_depot-AN.pdf": [
-      "registre-financement.md"
-    ],
-    "https://www.senat.fr/enseance/2026-2027/155/Amdt_I-2014.html": [
-      "registre-financement.md"
-    ],
-    "https://www.senat.fr/rap/l26-156-21/l26-156-21_mono.html": [
-      "registre-financement.md"
-    ],
-    "https://www.senat.fr/rap/l26-156-319/l26-156-3197.html": [
-      "registre-financement.md"
-    ],
-    "https://www.senat.fr/rap/l26-156-35-1/l26-156-35-112.html": [
-      "registre-financement.md"
-    ],
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898": [
-      "registre-financement.md"
-    ],
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F33341": [
-      "registre-financement.md"
-    ],
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F39735": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/10-panorama-francais-des-gaz-a": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/12-emissions-de-ges-des-transports": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/leau-en-france-ressource-et-utilisation-synthese-des-connaissances-en-2023": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?dossier=1028185&rubrique=": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/media/9952/download?inline=": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/prix-du-gaz-et-de-lelectricite-au-premier-semestre-2026": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/prix-du-gaz-naturel-en-france-et-dans-lunion-europeenne-en-2025": [
-      "registre-financement.md"
-    ],
-    "https://www.statistiques.developpement-durable.gouv.fr/ventes-de-produits-phytosanitaires-en-2024-un-rebond-du-fait-dun-recours-accru-aux-fongicides?list-actu=true": [
-      "registre-financement.md"
-    ],
-    "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-18juillet12h.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ],
     "https://www.tresor.economie.gouv.fr/Articles/2025/09/25/analyse-de-la-composition-des-recettes-de-tva": [
@@ -10491,7 +10185,8 @@
       "scenarios-globaux.json",
       "coherence-budgetaire.md",
       "scenarios-globaux.md",
-      "critique-finale.json"
+      "critique-finale.json",
+      "registre-financement.md"
     ],
     "https://www.tresor.economie.gouv.fr/Articles/6a2dad15-9ce3-4cdd-986d-857cb6dfb75c/files/1905c60b-391d-4389-a1b5-ee103895cb73": [
       "modele-macro.json",
@@ -10508,108 +10203,11 @@
       "registre-financement.md"
     ],
     "https://www.tresor.economie.gouv.fr/Articles/c462ac7f-76db-4c33-9bb3-dcc6886ed898/files/f4d0d1ac-fc61-4cf3-ab3f-094385b218bd": [
-      "registre-financement.md"
-    ],
-    "https://www.vie-publique.fr/files/rapport/pdf/292561.pdf": [
+      "modele-macro.json",
       "registre-financement.md"
     ]
   },
   "liens_synthese": {
-    "https://amenagement-durable.ecologie.gouv.fr/bail-reel-solidaire": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://anj.fr/sites/default/files/2026-04/Bilan%20%C3%A9conomique%202025.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://bofip.impots.gouv.fr/bofip/13996-PGP.html/identifiant%3DBOI-TPS-EMOE-20230705": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://bofip.impots.gouv.fr/export/pdf/356943": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://competition-policy.ec.europa.eu/state-aid/gber-review_en": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://dares.travail-emploi.gouv.fr/sites/default/files/d724dea796477dfd0273350e9c9c0d64/DR_Apprentissage_2024.pdf": {
-      "statut": "connexion",
-      "methode": "HEAD",
-      "cause": "ConnectionResetError"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213000207400016%22+and+id%3D%222853807%22": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213000457500010%22+and+id+in+%28%222621364%22%2C%222617799%22%2C%222617789%22%2C%222617784%22%29": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213000501000033%22+and+id%3D%222024S03627%22": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2213001342800011%22+and+id%3D%222959658%22": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2218003501600054%22+and+id%3D%222856587%22": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?select=id%2Cacheteur_id%2Cdatenotification%2Cobjet%2Cmontant%2Cdureemois%2Ctechniques&where=acheteur_id%3D%2282422814200017%22+and+id%3D%2226-1152835-4%22": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/ir-declarations-2042-nat/records?where=nom%20in%20%28%272DC%27%2C%272TR%27%2C%272TS%27%2C%272FU%27%29%20AND%20annee%20%3E%3D%20%272024%27&limit=20": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Rapport_OC_2025.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://ec.europa.eu/eurostat/documents/3859598/16029761/KS-GQ-23-002-EN-N.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://ec.europa.eu/eurostat/esa2010/chapter/view/20/": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_-_an_overview": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://ec.europa.eu/eurostat/web/government-finance-statistics/excessive-deficit-procedure": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://economy-finance.ec.europa.eu/document/download/4ede7294-2ec4-480b-86d6-66929aa55626_en?filename=SWD_2026_1050_1_EN_Fiscal-tables_v1.pdf": {
       "statut": "2xx",
       "http": 200,
@@ -10620,32 +10218,12 @@
       "http": 200,
       "methode": "HEAD"
     },
-    "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/france/economic-forecast-france_en": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://entreprendre.service-public.gouv.fr/vosdroits/F22726": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://entreprendre.service-public.gouv.fr/vosdroits/F23575": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32013R0549": {
       "statut": "2xx",
       "http": 202,
       "methode": "HEAD"
     },
     "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024R1263": {
-      "statut": "2xx",
-      "http": 202,
-      "methode": "HEAD"
-    },
-    "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A52025DC0951": {
       "statut": "2xx",
       "http": 202,
       "methode": "HEAD"
@@ -10665,35 +10243,10 @@
       "methode": "HEAD",
       "cause": "SSLError"
     },
-    "https://evaluation.securite-sociale.fr/home/financement/2-9-concilier-financement-de-la.html": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLError"
-    },
-    "https://evaluation.securite-sociale.fr/home/financement/213-reduire-le-reste-a-recouvrer.html": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLError"
-    },
     "https://evaluation.securite-sociale.fr/home/retraite/1-2-depenses-de-retraite-par-reg.html": {
       "statut": "tls",
       "methode": "HEAD",
       "cause": "SSLError"
-    },
-    "https://factuel.unedic.org/la-reglementation/fiches-thematiques/allocation-daide-au-retour-lemploi-formation-are-f": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9796894/": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://presse.bpifrance.fr/bilan-dactivite-2025-activite-record-72-milliards-deuros-injectes-dans-leconomie-creation-de-valeur-13-milliard-deuros/?lang=fra": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
     },
     "https://www.aft.gouv.fr/files/medias-aft/7_Publications/7.2_BM/438_Bulletin_mensuel_novembre_2026.pdf": {
       "statut": "acces_bloque",
@@ -10705,42 +10258,12 @@
       "http": 403,
       "methode": "GET"
     },
-    "https://www.aft.gouv.fr/fr/budget-etat?trk=article-ssr-frontend-pulse_little-text-block": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
     "https://www.aft.gouv.fr/fr/programme-indicatif-financement-letat": {
       "statut": "acces_bloque",
       "http": 403,
       "methode": "GET"
     },
-    "https://www.aft.gouv.fr/fr/tec-10-du-jour": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://www.antai.gouv.fr/sites/default/files/2026-12/ANTAI-Rapport%20annuel%202025.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf": {
       "statut": "2xx",
       "http": 200,
       "methode": "HEAD"
@@ -10760,17 +10283,7 @@
       "http": 200,
       "methode": "HEAD"
     },
-    "https://www.banque-france.fr/fr/statistiques/epargne/plan-depargne-en-actions-2025": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-12-23": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.banque-france.fr/index.php/fr/statistiques/balance-des-paiements/balance-des-paiements-de-la-france-2026-10": {
       "statut": "2xx",
       "http": 200,
       "methode": "HEAD"
@@ -10780,75 +10293,10 @@
       "http": 200,
       "methode": "HEAD"
     },
-    "https://www.banque-france.fr/system/files/webstats/Balance_des_paiements_202610_20261207/FR_Stat_Info_Balance_des_paiements_de_la_France_202610.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.budget.gouv.fr/documentation/file-download/29411": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.budget.gouv.fr/documentation/file-download/31474": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.budget.gouv.fr/documentation/file-download/32512": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.budget.gouv.fr/documentation/file-download/34342": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.budget.gouv.fr/documentation/file-download/34447": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.budget.gouv.fr/documentation/file-download/34477": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.bundesbank.de/resource/blob/650724/5eb3fb4ed6837c1461e9fb041d97a02b/472B63F073F071307366337C94F8C870/zsbwp-data.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
     "https://www.bundesbank.de/resource/blob/650724/c27815a6d5baf9fd0ca196e53316b73b/472B63F073F071307366337C94F8C870/zsbwp-data.pdf": {
       "statut": "tls",
       "methode": "HEAD",
       "cause": "SSLCertVerificationError"
-    },
-    "https://www.ccomptes.fr/sites/default/files/2024-12/20241217-Premier-bilan-pass-Culture.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.ccomptes.fr/sites/default/files/2025-11/20251201-rapport-particulier-4-Corriger-les-principales-distorsions-de-l-imposition-du-patrimoine.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.ccomptes.fr/sites/default/files/2026-04/20260415-Bilan-des-amendes-forfaitaires-delictuelles.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.ccomptes.fr/sites/default/files/2026-06/20260603-Quel-avenir-pour-la-fiscalite-de-l-energie.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
     },
     "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Retraites.pdf": {
       "statut": "2xx",
@@ -10860,102 +10308,12 @@
       "http": 200,
       "methode": "HEAD"
     },
-    "https://www.cnc.fr/professionnels/etudes-et-rapports/bilans/bilan-2025-du-cnc_2589800": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.cnc.fr/professionnels/etudes-et-rapports/statistiques/barometre-trimestriel-de-la-video--annee-2026_2611492": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/Chiffres-cle%CC%81s%20des%20CL%202026.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/OFGL/rapport%202026/Pr%C3%A9-Rapport%20OFGL%202026%20def.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Taux%20de%20fiscalit%C3%A9%20directe%20locale%20vot%C3%A9s%20par%20les%20collectivit%C3%A9s/2025/Note%20analyse%20REI_2025.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
     "https://www.consilium.europa.eu/fr/press/press-releases/2025/01/21/stability-and-growth-pact-council-adopts-recommendations-to-countries-under-excessive-deficit-procedure/": {
       "statut": "acces_bloque",
       "http": 403,
       "methode": "GET"
     },
-    "https://www.douane.gouv.fr/actualites/etude-tafe-2025-177-du-tabac-echappe-la-fiscalite-nationale": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/Les%20retrait%C3%A9s%20et%20les%20retraites%20-%20%C3%89dition%202026.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.ecologie.gouv.fr/politiques-publiques/marches-du-carbone-seqe-ue-2": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies%202026.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.economie.gouv.fr/files/files/directions_services/dae/media-document/Rapport_activite_2025_en_telechargement.pdf": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-elargit-le-perimetre-des-acteurs-eligibles-aux-contrats-d-allocation-de-production-nucleaire-capn": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://www.edf.fr/sites/groupe/files/epresspack/15007/CP-EDF-FID-EPR2-10.12.2026.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-12/le-cr-dit-d-imp-t-recherche-en-2023---provisoire-38761.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://www.entreprises.gouv.fr/files/files/presse/2025/territoires-industrie-bilan-1-an-temps-2.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
-    },
-    "https://www.franceagrimer.fr/sites/default/files/2026-01/NCO-VIN-CS-14012026_VF.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.francecompetences.fr/app/uploads/2026/02/RUF25_VF.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/S%26I/si_26.017_de_beneficiaires_reconnaissance_handicap_en_2025.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.gov.scot/publications/elasticities-relevant-tourism-scotland-evidence-review/pages/4/": {
       "statut": "2xx",
       "http": 200,
       "methode": "HEAD"
@@ -10965,72 +10323,7 @@
       "http": 200,
       "methode": "HEAD"
     },
-    "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.impots.gouv.fr/accise-sur-les-produits-petroliers-ex-ticpe-remboursements-des-taxis-et-transporteurs": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/dgfip-statistiques-la-taxe-dhabitation-sur-les-residences-secondaires-en-2025-baisse-de-97-avant": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://www.impots.gouv.fr/particulier/questions/comment-calculer-mon-taux-dimposition-dapres-le-bareme-progressif-de-limpot": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/particulier/questions/je-vends-mon-bien-immobilier-vais-je-payer-de-la-plus-value-immobiliere": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num45_04/dgfip_stat_45_ifi_2025.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/1_statistiques/2_impots_professionnels/tic_tgap/ticfe.xlsx": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/1_statistiques/2_impots_professionnels/tic_tgap/ticgn.xlsx": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/data_colloc/analyse_fdl/2025/dgfip_deliberations_2025_thrs_com.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.insee.fr/fr/metadonnees/source/fichier/fichemethodo8_B2020_credit_impots.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.insee.fr/fr/statistiques/1375188": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.insee.fr/fr/statistiques/2015380": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.insee.fr/fr/statistiques/2015395": {
       "statut": "2xx",
       "http": 200,
       "methode": "HEAD"
@@ -11045,44 +10338,14 @@
       "http": 200,
       "methode": "HEAD"
     },
-    "https://www.insee.fr/fr/statistiques/4166056?sommaire=4167500": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.insee.fr/fr/statistiques/9087193": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.insee.fr/fr/statistiques/fichier/3567845/062018_ndc.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://www.insee.fr/fr/statistiques/fichier/5347200/ES-522-523_Andre-Biotteau_Annexes_en_ligne.pdf": {
       "statut": "2xx",
       "http": 200,
       "methode": "HEAD"
     },
-    "https://www.justice.gouv.fr/actualites/espace-presse/saisies-confiscations-biens-criminels-gerald-darmanin-dresse-bilan-2025-lagrasc": {
-      "statut": "2xx",
-      "http": 206,
-      "methode": "GET"
-    },
     "https://www.lassuranceretraite.fr/portail-info/portail-info/home/retraite/paiements-retraite/prelevements-sociaux-retraite.html": {
       "statut": "2xx",
       "http": 200,
-      "methode": "GET"
-    },
-    "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048853505": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200730": {
-      "statut": "acces_bloque",
-      "http": 403,
       "methode": "GET"
     },
     "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054701202/2026-09-25": {
@@ -11100,145 +10363,15 @@
       "http": 403,
       "methode": "GET"
     },
-    "https://www.legifrance.gouv.fr/eli/decret/2024/4/2/TREL2403702D/jo/texte": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.legifrance.gouv.fr/eli/decret/2025/3/29/ATDL2504489D/jo/texte": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
     "https://www.legifrance.gouv.fr/eli/loi/2026/2/19/CPPX2524517L/jo/article_47": {
       "statut": "acces_bloque",
       "http": 403,
       "methode": "GET"
     },
-    "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050613957/": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053536221/2026-03-08": {
-      "statut": "acces_bloque",
-      "http": 403,
-      "methode": "GET"
-    },
-    "https://www.lescrous.fr/le-reseau/restauration-universitaire/": {
-      "statut": "introuvable",
-      "http": 404,
-      "methode": "GET"
-    },
-    "https://www.ofdt.fr/sites/ofdt/files/2026-11/note-bilan-alcool_2025_0.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.paris.fr/pages/comment-se-sont-deplaces-les-parisiens-en-2025-35425": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
     "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2020/RAPPORT%20CCSS%20JUIN%202020.pdf": {
       "statut": "tls",
       "methode": "HEAD",
       "cause": "SSLError"
-    },
-    "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS%20mai%202026_assembl%C3%A9_V2.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLError"
-    },
-    "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2027/PLFSS-pour-2027_depot-AN.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLError"
-    },
-    "https://www.senat.fr/enseance/2026-2027/155/Amdt_I-2014.html": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.senat.fr/rap/l26-156-21/l26-156-21_mono.html": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.senat.fr/rap/l26-156-319/l26-156-3197.html": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.senat.fr/rap/l26-156-35-1/l26-156-35-112.html": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F33341": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.service-public.gouv.fr/particuliers/vosdroits/F39735": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/10-panorama-francais-des-gaz-a": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/12-emissions-de-ges-des-transports": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/leau-en-france-ressource-et-utilisation-synthese-des-connaissances-en-2023": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023?dossier=1028185&rubrique=": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/media/9952/download?inline=": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/prix-du-gaz-et-de-lelectricite-au-premier-semestre-2026": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/prix-du-gaz-naturel-en-france-et-dans-lunion-europeenne-en-2025": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.statistiques.developpement-durable.gouv.fr/ventes-de-produits-phytosanitaires-en-2024-un-rebond-du-fait-dun-recours-accru-aux-fongicides?list-actu=true": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
-    },
-    "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-18juillet12h.pdf": {
-      "statut": "tls",
-      "methode": "HEAD",
-      "cause": "SSLCertVerificationError"
     },
     "https://www.tresor.economie.gouv.fr/Articles/2025/09/25/analyse-de-la-composition-des-recettes-de-tva": {
       "statut": "3xx",
@@ -11259,28 +10392,38 @@
       "statut": "3xx",
       "http": 301,
       "methode": "HEAD"
-    },
-    "https://www.vie-publique.fr/files/rapport/pdf/292561.pdf": {
-      "statut": "2xx",
-      "http": 200,
-      "methode": "HEAD"
     }
   },
   "http_synthese": {
-    "total": 150,
-    "controles": 131,
-    "accessibles": 112,
-    "taux": 0.7466666666666667,
+    "total": 37,
+    "controles": 33,
+    "accessibles": 25,
+    "taux": 0.6756756756756757,
     "statuts": {
-      "2xx": 108,
+      "2xx": 21,
       "3xx": 4,
-      "acces_bloque": 18,
-      "connexion": 1,
-      "introuvable": 1,
-      "tls": 18
+      "acces_bloque": 8,
+      "tls": 4
     }
   },
   "http_global": {
+    "total": 1519,
+    "controles": 1370,
+    "accessibles": 1100,
+    "taux": 0.7241606319947334,
+    "statuts": {
+      "2xx": 1051,
+      "3xx": 49,
+      "acces_bloque": 248,
+      "connexion": 22,
+      "dns": 1,
+      "erreur_http": 14,
+      "introuvable": 8,
+      "timeout": 7,
+      "tls": 119
+    }
+  },
+  "mesure_http_initiale": {
     "total": 1600,
     "controles": 1441,
     "accessibles": 1161,

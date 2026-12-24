@@ -1,0 +1,150 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "theme_id",
+    "modele",
+    "effort",
+    "axes",
+    "verdict",
+    "defauts_majeurs"
+  ],
+  "properties": {
+    "theme_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "modele": {
+      "type": "string"
+    },
+    "effort": {
+      "type": "string"
+    },
+    "axes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rigueur_empirique",
+        "differenciation_variantes",
+        "transposabilite_france",
+        "integration_avocat_du_diable",
+        "credibilite_chiffrage"
+      ],
+      "properties": {
+        "rigueur_empirique": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "note",
+            "justification"
+          ],
+          "properties": {
+            "note": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "justification": {
+              "type": "string",
+              "minLength": 20
+            }
+          }
+        },
+        "differenciation_variantes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "note",
+            "justification"
+          ],
+          "properties": {
+            "note": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "justification": {
+              "type": "string",
+              "minLength": 20
+            }
+          }
+        },
+        "transposabilite_france": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "note",
+            "justification"
+          ],
+          "properties": {
+            "note": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "justification": {
+              "type": "string",
+              "minLength": 20
+            }
+          }
+        },
+        "integration_avocat_du_diable": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "note",
+            "justification"
+          ],
+          "properties": {
+            "note": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "justification": {
+              "type": "string",
+              "minLength": 20
+            }
+          }
+        },
+        "credibilite_chiffrage": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "note",
+            "justification"
+          ],
+          "properties": {
+            "note": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "justification": {
+              "type": "string",
+              "minLength": 20
+            }
+          }
+        }
+      }
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "SOLID",
+        "A_RENFORCER",
+        "A_REFAIRE"
+      ]
+    },
+    "defauts_majeurs": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 15
+      }
+    }
+  }
+}

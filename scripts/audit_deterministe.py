@@ -34,7 +34,7 @@ THEME_FILES = ("manifest.json", "dossier.md", "notes/04_critique.md")
 SYNTHESIS_FILES = (MATRIX, MACRO, SCENARIOS, "coherence-budgetaire.md")
 SOURCE_FILES = (*SYNTHESIS_FILES, "rapport-interdependances.md", "scenarios-globaux.md",
                 "critique-finale.json", "ventilation-programmes.json", "registre-financement.md",
-                "_input_audit.json", "jury/global.json")
+                "_input_audit.json", "jury/synthese.json")
 FILES = ("01_etat_des_lieux.md", "02_benchmarks.md", "03_variantes_v1.md", "04_critique.md")
 USER_AGENT = "Mozilla/5.0 (compatible; VisionFrance/1.0; verification de references)"
 LOCAL = {"reseau_interdit", "non_controle"}
@@ -256,7 +256,7 @@ def summary(links, results):
             "taux": ok / n if checked and attempted == n else None, "statuts": dict(sorted(counts.items()))}
 
 
-def run(workers, timeout):
+def run(workers, timeout, *, reuse_http=False):
     validator = subprocess.run(
         ["uv", "run", "--no-sync", "python", "scripts/validate_manifests.py", "--strict-all"],
         cwd=ROOT, capture_output=True, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"},
@@ -270,11 +270,21 @@ def run(workers, timeout):
     themes = [inspect_theme(tid) for tid in audit["themes"]]
     all_links = {url for row in themes for url in row["urls"]}
     thematic = {resource(link) for link in all_links}
-    results = check_urls(thematic | set(citations), workers, timeout)
+    resources = thematic | set(citations)
+    if reuse_http:
+        previous = read_json(DETERMINISTIC)
+        cache = previous["liens"] | previous["liens_synthese"]
+        if not resources <= cache.keys():
+            raise ValueError("URL sans mesure antérieure, relancer le contrôle HTTP complet")
+        results = {url: cache[url] for url in sorted(resources)}
+        measured = previous["date_utc"]
+    else:
+        results = check_urls(resources, workers, timeout)
+        measured = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for row in themes:
         row["http"] = summary(row["urls"], results)
     payload = {
-        "date_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "date_utc": measured,
         "validation": {"strict_all": True, "sortie": validator.stdout.strip(),
                        "references_sans_url": audit["references_sans_url"]},
         "synthese": scenarios, "themes": themes,
@@ -285,6 +295,8 @@ def run(workers, timeout):
         "http_synthese": summary(citations, results),
         "http_global": summary(results, results),
     }
+    if reuse_http:
+        payload["mesure_http_initiale"] = previous.get("mesure_http_initiale", previous["http_global"])
     atomic_write(DETERMINISTIC, encode_json(payload))
     for group in ("http", "http_synthese", "http_global"):
         print(group, json.dumps(payload[group], ensure_ascii=False))
@@ -295,11 +307,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=16)
     parser.add_argument("--timeout", type=float, default=5.0)
+    parser.add_argument("--reuse-http", action="store_true",
+                        help="Réindexer un sous-ensemble des URL déjà mesurées en conservant la date initiale.")
     args = parser.parse_args()
     if not 1 <= args.workers <= 48 or not 0 < args.timeout <= 30:
         parser.error("Choisir 1 à 48 travailleurs et un délai de 0 à 30 secondes.")
     try:
-        report = run(args.workers, args.timeout)
+        report = run(args.workers, args.timeout, reuse_http=args.reuse_http)
         if report["http_global"]["taux"] is None:
             sys.exit("Mesure réseau incomplète. Résultats conservés sans taux fictif.")
     except (OSError, ValueError, KeyError) as exc:

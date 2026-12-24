@@ -106,3 +106,9 @@ Volumes cumulés observés dans `~/.codex/sessions` (66 journaux, 3 fils princip
 5. **Tenir les compteurs de statut à jour** : mettre à jour `logs/progress.md` (bloqué à 17/18) et archiver `synthese/_run_summary.json` (`status: failed`) dès le basculement vers la version consolidée.
 
 **[À COMPLÉTER]** Quels critères normatifs ou politiques ont guidé le choix des quatre familles de programmes (`capacites-essentielles`, `liberte-entree-transitions`, `bassins-emploi-services`, `sobriete-resilience-territoires`) parmi toutes les combinaisons compatibles ? Les archives ne documentent pas l’arbitrage entre alternatives écartées.
+
+## Phase -1 · Clôture technique du 24 décembre 2026
+- Le recalibrage `cf5a30a` couvre 4 programmes de 18 thèmes et 109 conditions. Les 94 tests et la compilation des données web passent.
+- L’audit `cab9e28` réindexe avec `--reuse-http` 1 519 URL actives du relevé de 1 600 URL de la vague 4, sans nouvelle mesure HTTP.
+- Le jury maintient la synthèse provisoire (`synthese/jury/synthese.json`, SHA-256 vérifiés, `A_RENFORCER`). Les ventilations, calendriers et financements restent à préciser.
+- Les 5 profils sont validés (`fd101d3`). La Phase 0 V2 reste à démarrer.

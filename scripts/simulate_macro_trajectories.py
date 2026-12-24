@@ -86,7 +86,7 @@ def cost_of_debt(start, fixed, short, maturity, cum_roll, opening, primary, sfa,
     return interest, roll, new_before_interest + interest / 2
 
 
-def check_inputs(audit, model, scenarios, portfolios):
+def check_inputs(audit, model, scenarios, portfolios, inputs):
     params = model["simulation"]
     keys = params["depenses_civiles"]
     policies = params["baremes"]
@@ -98,7 +98,7 @@ def check_inputs(audit, model, scenarios, portfolios):
     require(set(policies) == set(portfolios), "Barème manquant ou surnuméraire")
     require({p["code"] for p in policies.values()} == {"P1", "P2", "P3", "P4"}, "Codes incohérents")
     expected = {}
-    primary_cost = {}
+    costs = {}
     rules = {r["id"]: r for r in model["corrections"]}
     for p in scenarios["programmes"]:
         pid = p["id"]
@@ -112,12 +112,13 @@ def check_inputs(audit, model, scenarios, portfolios):
             require(key in keys and vid == keys[key]["variante"], f"{key} · variante civile erronée")
             budget = audit["variantes"][vid]["budget"]
             expected[key] = budget["recettes"]["central"]
-            primary_cost[key] = budget["depenses"]["central"]
+            costs[key] = {k: inputs["ventilation"][vid][k] for k in KINDS}
             for corr in portfolios[pid]["corrections"]:
                 if vid in rules[corr]["variantes_requises"]:
                     require(rules[corr]["variantes_requises"] == [vid], "Affecter le reclassement partagé")
                     expected[key] += rules[corr]["delta_recettes"]["central"]
-                    primary_cost[key] += rules[corr]["delta_depenses"]["central"]
+                    for k in KINDS:
+                        costs[key][k] += inputs["reclassements"][corr][k]
     require(len(keys) == 72 and keys.keys() == expected.keys(), "Périmètre des échéanciers civils")
     for key, row in keys.items():
         require(row["calcul"] and set(row["hors_demande"]) <= set(KINDS), f"{key} · ventilation")
@@ -135,34 +136,39 @@ def check_inputs(audit, model, scenarios, portfolios):
                 and line["sources"] and set(line["sources"]) <= sources
                 and all(line[k].strip() for k in ("justification", "calcul", "condition", "unite")),
                 f"{key} · assiette ou preuve manquante")
-        dependent = line.get("role") in ("cfe", "electrique")
-        shares = line.get("retention", [])
-        require(len(line["profil"]) == 5 and min(line["profil"]) >= 0
-                and ((dependent and not shares and kind == "perte")
-                     or (not dependent and len(shares) == 3 and 0 <= min(shares) and max(shares) <= 1)),
-                f"{key} · taux ou profil incohérent")
+        require(len(line["profil"]) == 5 and min(line["profil"]) >= 0 and line["profil"][-1] == 1,
+                f"{key} · profil incohérent")
+        low, center, high = line["bornes"]
         sign = -1 if kind == "perte" else 1
-        require(line["assiette"] >= 0 and line["coefficient"] * sign >= 0
-                and line["manifeste"] * sign >= 0, f"{key} · signe incorrect")
+        require(low <= center <= high and center == line["manifeste"] and
+                min(sign * low, sign * high) >= 0, f"{key} · écart de recettes ou bornes")
         if kind == "economie":
             require(line["poste"] in ("fonctionnement", "transferts"), f"{key} · poste de dépense")
-            primary_cost[key] += line["manifeste"]
+            costs[key][line["poste"]] += center
         else:
-            expected[key] -= line["manifeste"]
-            if line.get("dividende"):
-                primary_cost[key] -= line["manifeste"]
+            expected[key] -= center
     for key, delta in expected.items():
         require(delta == 0, f"{key} · écart de recettes au manifeste après reclassement {delta}")
-    # Reconstituer la dépense brute avant économies et avant restitution de l'accise.
-    for key, amount in primary_cost.items():
         row = keys[key]
-        total = sum(row[k][-1] for k in KINDS)
-        require(total == amount + row.get("ecart_calendrier_2032", 0),
-                f"{key} · écart de dépenses inexpliqué entre l'annuité et 2032")
+        for k in KINDS:
+            amount = costs[key][k] + (row.get("ecart_calendrier_2032", 0) if k == "fonctionnement" else 0)
+            require(row[k][-1] == amount, f"{key} · écart de dépenses sur {k} après ventilation")
     linked = [x for x in params["assiettes"] if x.get("dividende")]
-    require(len(linked) == 2 and all(x["cle"] == "P2-01" and x["nature"] == "recette" for x in linked)
-            and sum(x["manifeste"] for x in linked) == D("2.02"), "Droits carbone incohérents")
-    require(len(params["priorites"]) == 105, "Les 105 conditions doivent être classées")
+    carbon = {k for k, row in keys.items() if row["variante"] == "dividende-climatique"}
+    require({x["cle"] for x in linked} == carbon and len(linked) == len(carbon)
+            and all(x["nature"] == "recette" and x["manifeste"] > 0 for x in linked),
+            "Droits carbone incohérents")
+    for key in carbon:
+        flows = [x for x in params["assiettes"] if x["cle"] == key]
+        product, = [x for x in flows if x.get("dividende")]
+        relief, = [x for x in flows if x.get("accise_liee")]
+        budget = audit["variantes"][keys[key]["variante"]]["budget"]
+        for i, level in enumerate(("min", "central", "max")):
+            require(product["bornes"][i] + relief["bornes"][2-i] == budget["recettes"][level],
+                    "Assiette carbone et réduction d’accise incompatibles")
+    gates = [g["id"] for p in scenarios["programmes"] for g in p["conditions_suspensives"]]
+    require(len(gates) == len(set(gates)) and set(gates) == params["priorites"].keys(),
+            "Classement incomplet ou surnuméraire des conditions")
 
 
 def line_template(key, name, nature, calc, justif, gate, sources):
@@ -178,96 +184,15 @@ def sector_ledger(params, code):
             continue
         row = line_template(r["cle"], r["nom"], r["nature"], r["calcul"], r["justification"],
                             r["condition"], r["sources"])
-        for attr in ("manifeste", "dividende", "poste", "role"):
+        for attr in ("manifeste", "dividende", "poste", "accise_liee"):
             if attr in r:
                 row[attr] = r[attr]
         for load in r["profil"]:
-            amount = D(r["assiette"]) * r["coefficient"] * load
-            row["statique"].append(amount)
-            if "retention" not in r:
-                continue  # écrêtement sur l'encaissement effectif par p2_controls
-            net = [amount * c for c in r["retention"]]
-            require(sorted(net) == net, f"{r['cle']} · rendement bas/central/haut inversé")
-            for name, value in zip(("min", "net", "max"), net, strict=True):
-                row[name].append(value)
+            row["statique"].append(r["manifeste"] * load)
+            for name, value in zip(("min", "net", "max"), r["bornes"], strict=True):
+                row[name].append(value * load)
         result.append(row)
     return result
-
-
-def limits_training(rules, credit, ongoing=ZERO):
-    """Places finançables hors frais d'amorçage, après couverture prioritaire des droits ouverts."""
-    def unit(hours, allowance):
-        return (rules["cout_suivi"] + rules["part_formation"] * hours * rules["tarif_horaire"]
-                + rules["part_indemnisee"] * allowance)
-
-    room = max(ZERO, min(credit, rules["seuil_reconversion"]) - ongoing)
-    out = {}
-    for case, hours, allowance in (
-        ("base", rules["duree"], rules["complement"]),
-        ("relais_haut", rules["duree"], rules["complement_haut"]),
-        ("long", rules["duree_haute"], rules["complement_haut"]),
-    ):
-        cost = unit(hours, allowance)
-        out[case] = {"cout": cost, "places": int(room * 10**9 // cost)}
-    return out
-
-
-def p2_controls(params, ledger):
-    """D003, D034, D066. L'écrêtement intervient sur les assiettes de chaque état joint."""
-    rules = params["regles_p2"]
-    flows = params["depenses_civiles"]
-    keyed = {x["role"]: x for x in ledger if "role" in x}
-    require(len(keyed) == sum("role" in x for x in ledger) == 5,
-            "P2 · champs de liquidation incomplets ou répétés")
-    electric, cfe = keyed["electrique"], keyed["cfe"]
-    # Pour la lecture du tableau d'assiettes, les fourchettes individuelles sont
-    # ordonnées. Le compte agrégé conserve la dépendance au produit réellement perçu.
-    states = ("min", "net", "max")
-    for item in (electric, cfe):
-        item["par_etat"] = {state: [] for state in states}
-    rate = params["oat"]["taux_marginal"] + D(rules["reserve_taux_pb"]) / 10000
-    output = {state: [] for state in states}
-
-    def expense(key, j):
-        return sum(flows[key][k][j] for k in KINDS)
-
-    for j, year in enumerate(YEARS):
-        pilot = expense("P2-01", j)
-        overhead = rules["amorcage_reconversion"] if not j else ZERO
-        training = expense("P2-06", j) - overhead
-        limits = limits_training(rules, training)
-        require(limits["base"]["places"] == rules["parcours"][j], "P2 · volume au crédit D034")
-        lodging = expense("P2-12", j)
-        for state in states:
-            dividend = sum(x[state][j] for x in ledger if x.get("dividende"))
-            freight = keyed["fret"][state][j]
-            losses = -sum(x[state][j] for x in ledger if x["cle"] == "P2-01"
-                          and x["nature"] == "perte" and x is not electric)
-            # Plafond de décision au coût sur stock plein. Seul le portefeuille
-            # national constate des intérêts. Aucun débit primaire de la réserve.
-            allowance = rate * dividend / 4
-            costs = pilot + losses + allowance
-            limit = min(rules["plafond_electrique"], -electric["statique"][j])
-            discount = max(ZERO, min(limit, freight - costs))
-            test_freight = freight * rules["test_fret"] / rules["volume_fret"]
-            vat = keyed["hebergement"][state][j]
-            allowed = min(rules["plafond_cfe"], -cfe["statique"][j])
-            relief = max(ZERO, min(allowed, vat - lodging)) if year >= rules["ouverture_cfe"] else ZERO
-            electric["par_etat"][state].append(-discount)
-            cfe["par_etat"][state].append(-relief)
-            output[state].append(dict(
-                annee=year, fret=freight, erosion=losses, gestion_pilote=pilot, encours=dividend / 4,
-                portage_reserve=allowance, baisse_electrique=discount, credit_primaire=pilot + losses + discount - freight,
-                manque=max(ZERO, costs - freight), fret_reduit=test_freight, manque_fret_reduit=max(ZERO, costs - test_freight),
-                cout_hebergement=lodging, tva_hebergement=vat, cfe=relief, solde_hebergement=vat - lodging - relief,
-                amorcage=overhead, parcours=training, admissions=limits,
-                perte_is=-keyed["is_reconversion"][state][j]))
-    for item in (electric, cfe):
-        series = item["par_etat"]
-        item["net"] = series["net"]
-        for key, reducer in [("min", min), ("max", max)]:
-            item[key] = [reducer(values) for values in zip(*series.values(), strict=True)]
-    return output
 
 
 def national_ledger(params, policy):
@@ -281,7 +206,7 @@ def national_ledger(params, policy):
         "L’assiette déclarée réagit à la baisse du revenu marginal conservé. On déduit aussi la perte sur les prélèvements antérieurs. La réponse de l’IR n’est qu’un repère.",
         "PLFSS et coordination en loi de finances. Contrôle Urssaf des exonérations, du recouvrement et du cumul avec les contributions des employeurs.", c["sources"])
     vat = line_template(code + "-TVA", "TVA au taux normal", "recette",
-        "Point 2025 net des achats publics × déflateur 2026 × hausse du taux normal. Les nouvelles bases de l’hébergement et des travaux ne rapportent ici aucun point additionnel.",
+        "Point 2025 net des achats publics × déflateur 2026 × hausse du taux normal. La TVA sectorielle est déjà intégrée aux variantes.",
         "Le gain consolidé retranche l’indexation des revenus et prestations après retour de cotisations. La contraction générale de la consommation passe ensuite par le PIB.",
         "Loi de finances. Contrôler prix, mix de produits, dépenses publiques et droits indexés. Pas de hausse des taux réduits dans cette ligne.", v["sources"])
     pens = line_template(code + "-RET", "Revalorisation des pensions de base", "economie",
@@ -330,11 +255,7 @@ def national_ledger(params, policy):
 def sector_budget(params, code, ledger, policy, level):
     """Les échéanciers primaires portent le coût brut. Un seul retrait pour chaque économie."""
     assets = policy["actifs_financiers"]
-    # La série historique de dépôt des offices provenait de loyers nets.
-    # Les loyers sont écartés dans tous les cas civils, sans dépôt sur emprunt.
-    deposits = [ZERO] * 5
-    require(not any(any(x[level]) for x in ledger if x.get("role") == "loyer_office"),
-            "Réexaminer le dépôt des offices en présence de loyers")
+    deposits = policy["depot_tresorerie"]
     advance = ZERO
     repayments = []
     output = []
@@ -346,9 +267,13 @@ def sector_budget(params, code, ledger, policy, level):
                 for k in KINDS:
                     spends[k] += r[k][j]
                     excluded[k] += r["hors_demande"].get(k, [0] * 5)[j]
-        receipts = dividend = deferred = loss = savings = ZERO
+        receipts = dividend = reference = loss = savings = ZERO
+        deferred = D(policy["droits_differes_regime"]) * (j + 1) / 5
         for line in ledger:
-            value = line.get("par_etat", line)[level][j]
+            # Pour un même volume de carbone, une forte collecte entraîne
+            # aussi une forte perte d’accise. Les bornes individuelles sont signées.
+            state = {"min": "max", "max": "min"}.get(level, level) if line.get("accise_liee") else level
+            value = line[state][j]
             if line["nature"] == "economie":
                 spends[line["poste"]] -= value
                 savings += value
@@ -356,15 +281,16 @@ def sector_budget(params, code, ledger, policy, level):
             receipts += value
             if line.get("dividende"):
                 dividend += value
+                reference += line["statique"][j]
             if line["nature"] == "perte":
                 loss += value
-            if line["cle"] == "P4-12" and line["nature"] == "recette":
-                deferred += value / 4
-        spends["transferts"] += dividend
+        # Le montant central du dividende figure déjà dans la ventilation.
+        # Seul l'écart de collecte modifie le droit. Aucun acompte trimestriel présumé.
+        spends["transferts"] += dividend - reference
         change_claims = deferred - sum(repayments, ZERO)
         repayments.append(deferred / 5)
-        change_advance = dividend / 4 - advance
-        advance = dividend / 4
+        change_advance = policy["encours_avance"][j] - advance
+        advance = policy["encours_avance"][j]
         adjustment = assets[j] + change_advance + change_claims + deposits[j]
         output.append(dict(annee=2028 + j, **spends, hors_demande=excluded,
             depenses=sum(spends.values()), recettes=receipts, pertes=loss, economies=savings,
@@ -507,13 +433,16 @@ def scenario(params, program, bridge_inputs, legacy):
     policy = params["baremes"][pid]
     code = policy["code"]
     ledger = sector_ledger(params, code)
-    if code in ("P1", "P2"):
-        row = params["depenses_civiles"][{"P1": "P1-05", "P2": "P2-01"}[code]]
-        require(row["ecart_calendrier_2032"] == -bridge_inputs["interets_deja_comptes"][-1],
-                f"{code} · vérifier la neutralisation des intérêts sectoriels")
-    decisions = p2_controls(params, ledger) if code == "P2" else {}
+    # La cible H conserve son périmètre historique. Les flux civils additionnels
+    # sont ceux des calendriers de financement des quatre programmes.
+    civil = {**bridge_inputs, "actifs_financiers": [
+        a + b for a, b in zip(bridge_inputs["actifs_financiers"], policy["actifs_additionnels"], strict=True)]}
+    excluded = sum(row.get("ecart_calendrier_2032", 0) for key, row in params["depenses_civiles"].items()
+                   if key.startswith(code + "-"))
+    require(excluded == -policy["interets_inclus_2032"] - bridge_inputs["interets_deja_comptes"][-1],
+            f"{code} · vérifier la neutralisation des intérêts sectoriels")
     national, effects = national_ledger(params, policy)
-    sector = {level: sector_budget(params, code, ledger, bridge_inputs, level)
+    sector = {level: sector_budget(params, code, ledger, civil, level)
               for level in ("min", "net", "max")}
     accounts = {level: annual_budget(sector[level], effects[level]) for level in sector}
     paths = {name: trajectory(params, accounts["net"], bps) for name, bps in SHOCKS.items()}
@@ -526,15 +455,14 @@ def scenario(params, program, bridge_inputs, legacy):
     conservative = trajectory(params, accounts["min"], 100)
     upside = trajectory(params, accounts["max"])
     # En cas d'absence de base vérifiable, provisions et moindres recettes subsistent.
-    # Le dividende, son avance et les droits différés s'éteignent avec leur assiette.
+    # La restitution carbone s’éteint avec son assiette.
     floor = []
     for x in ledger:
         entry = dict(x)
-        entry.pop("par_etat", None)  # droits déjà liquidés, même si les encaissements échouent
         if entry["nature"] != "perte":
             entry["net"] = [ZERO] * 5
         floor.append(entry)
-    residual = sector_budget(params, code, floor, bridge_inputs, "net")
+    residual = sector_budget(params, code, floor, civil, "net")
     residual_budget = annual_budget(residual, effects["min"])
     no_sector_gains = trajectory(params, residual_budget, 100)
     # Surcoût subi après engagement. Aucune livraison et aucune demande réelle
@@ -568,7 +496,7 @@ def scenario(params, program, bridge_inputs, legacy):
             ecart_cible_recalcule=(target_balance - a["solde"]) / price,
             gain_solde_complet=(a["solde"] - b["solde"]) / price))
     return rounded(dict(code=code, arbitrage=policy["arbitrage"], chemins=paths,
-        controles_p2=decisions, sensibilite_tva_2032={
+        sensibilite_tva_2032={
             k: alt[k] for k in ("effet_activite", "retour_po", "dette_pib_pct")},
         ressources=national + ledger, comptes_sectoriels=sector["net"], compte_national=effects["net"],
         comparaison_cibles=targets, temoin=no_policies, sans_couverture=no_new_taxes,
@@ -584,7 +512,7 @@ def simulate(audit, model, scenarios, inputs):
     with localcontext() as ctx:
         ctx.prec = 34
         totals = bridge.compute(audit, model, scenarios, inputs, check_calendar=False)
-        check_inputs(audit, model, scenarios, totals)
+        check_inputs(audit, model, scenarios, totals, inputs)
         return {p["id"]: scenario(model["simulation"], p, inputs["programmes"][p["id"]], totals[p["id"]])
                 for p in scenarios["programmes"]}
 

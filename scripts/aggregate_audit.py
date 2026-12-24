@@ -4,9 +4,10 @@ import json
 from collections import Counter
 from statistics import mean
 
+import passage_budgetaire as bridge
 from audit_deterministe import (DETERMINISTIC, OUT, REVIEWED, ROOT, SNAPSHOT, SYNTHESIS_FILES, THEME_FILES,
                                 fingerprints, resource, summary, synthesis, synthesis_sources)
-from audit_manifests import atomic_write, encode_json, invalid_number, unique_keys
+from audit_manifests import read_json, atomic_write, encode_json, invalid_number, unique_keys
 
 BEFORE_MACRO = f"{SNAPSHOT}/financement-4caaa7a.json"
 AXES = (
@@ -55,7 +56,7 @@ def review(row, theme_id):
         raise ValueError(f"{theme_id} — champs du jury non conformes")
     if row["theme_id"] != theme_id or set(row["axes"]) != set(AXES):
         raise ValueError(f"{theme_id} — axes ou identifiant incohérents")
-    if (row["modele"], row["effort"]) != PROFILE:
+    if row["modele"] != PROFILE[0] or row["effort"] not in {"high", "xhigh"}:
         raise ValueError(f"{theme_id} — profil non conforme")
     grades = []
     for key in AXES:
@@ -92,14 +93,18 @@ def global_review(row):
         if set(finding) != {"titre", "preuve", "limite"} or not all(
                 isinstance(s, str) and s.strip() for s in finding.values()):
             raise ValueError("Constat de synthèse incomplet")
+    if row.get("verdict") not in VERDICTS or len(row.get("defauts_majeurs", [])) != 3:
+        raise ValueError("Revue globale incomplète")
+    if row.get("pieces_sha256") != fingerprints(OUT, SYNTHESIS_FILES):
+        raise ValueError("Empreintes du jury de synthèse périmées")
     return row
 
 
 def reviewed_files(theme_ids):
-    return ["rapport-interdependances.md", "scenarios-globaux.md", "critique-finale.json",
+    return ["_resume.md", "rapport-interdependances.md", "scenarios-globaux.md", "critique-finale.json",
             "ventilation-programmes.json", "registre-financement.md", BEFORE_MACRO,
             f"{SNAPSHOT}/bilan-v1.json",
-            f"{SNAPSHOT}/liens-v1.md", "jury/global.json",
+            f"{SNAPSHOT}/liens-v1.md", "jury/synthese.json",
             *(f"jury/{tid}.json" for tid in theme_ids)]
 
 
@@ -148,10 +153,14 @@ def compare(facts, before):
     if len(previous) != len(before["themes"]) or set(previous) != {t["theme_id"] for t in facts["themes"]}:
         raise ValueError("Thèmes du bilan V1 incohérents")
     current = []
+    previous_dead = {item["url"] for row in before["themes"] for item in row["urls_mortes"]}
+    reintroduced = [{"url": url, "statut": facts["liens"][url]["statut"]}
+                    for url in sorted(previous_dead.intersection(facts["liens"]))]
     for row in facts["themes"]:
         old = previous[row["theme_id"]]
         notes = {key: row["axes"][key]["note"] for key in AXES}
-        if old["verdict"] == "SOLID" and old["notes"] != notes:
+        if (row["theme_id"] not in facts["jury"]["themes_reexamines"]
+                and old["verdict"] == "SOLID" and old["notes"] != notes):
             raise ValueError(f"{row['theme_id']} — notation initiale à conserver")
         current.append({
             "theme_id": row["theme_id"], "moyenne": row["moyenne"], "verdict": row["verdict"],
@@ -159,7 +168,7 @@ def compare(facts, before):
         })
     return {
         "avant": before,
-        "apres": {"date_utc": facts["date_utc"], "http": facts["http"],
+        "apres": {"liens_v1_reintroduits": reintroduced, "date_utc": facts["date_utc"], "http": facts["http"],
                   "codes_http": facts["bilan_liens"]["codes_http"], "themes": current},
     }
 
@@ -171,16 +180,22 @@ def macro_comparison(facts):
     if verdict not in VERDICTS or facts["synthese"]["provisoire"] != (verdict != "SOLID"):
         raise ValueError("Le statut du jury global et celui de la synthèse divergent")
     active = read(OUT / "scenarios-globaux.json")["programmes"]
-    previous = {p["id"]: p for p in past["programmes"]}
-    if {p["id"] for p in active} != previous.keys() or past["verdict"] != "A_RENFORCER":
+    # Les portefeuilles de 4caaa7a sont archivés. Seules les cibles H des
+    # sélections actives permettent une comparaison à périmètre constant.
+    inputs = read_json(OUT / bridge.BRIDGE)
+    if {p["id"] for p in active} != inputs["programmes"].keys():
         raise ValueError("Référence du financement incompatible")
+    targets = {}
+    for pid, policy in inputs["programmes"].items():
+        end = bridge.profile(inputs["hypotheses"], policy)[-1]
+        targets[pid] = {k: float(round(end[k], 8)) for k in ("effort", "dette", "sans_effort")}
     new = []
     for p in active:
         s = p["simulation"]
         routes = s["chemins"]
         central = routes["central"][-1]
-        if s["comparaison_cibles"][-1]["effort_h"] != previous[p["id"]]["effort"]:
-            raise ValueError(f"{p['id']} — objectif historique altéré")
+        if s["comparaison_cibles"][-1]["effort_h"] != targets[p["id"]]["effort"]:
+            raise ValueError(f"{p['id']} — objectif H altéré")
         new.append({
             "id": p["id"], "code": s["code"],
             "conditions": dict(sorted(Counter(q["criticite"] for q in p["conditions_suspensives"]).items())),
@@ -195,6 +210,7 @@ def macro_comparison(facts):
             "marge_minimale_sans_produits": min(q["marge_directe"] for q in s["sans_produits_sectoriels"][1:]),
         })
     return {
+        "cibles_h": targets,
         "avant": {k: past[k] for k in ("commit", "verdict", "date_utc", "programmes", "http",
                                        "bilan_liens", "http_synthese", "http_global")},
         "apres": {"verdict": verdict, "date_utc": facts["date_utc"], "programmes": new,
@@ -205,22 +221,20 @@ def macro_comparison(facts):
 
 def macro_report(facts):
     comparison = facts["comparatif_financement"]
-    past, actual = comparison["avant"], comparison["apres"]
-    old = {r["id"]: r for r in past["programmes"]}
+    actual = comparison["apres"]
+    old = comparison["cibles_h"]
     totals = Counter()
     for row in actual["programmes"]:
         totals.update(row["conditions"])
-    lines = ["## Financement global · Avant / Après", "",
-             f"Le verdict passe de **{past['verdict']}** dans la [revue du commit "
-             f"`{past['commit'][:7]}`]({BEFORE_MACRO}) à **{actual['verdict']}** dans "
-             "la [revue indépendante](jury/global.json). Il évalue la démonstration du financement. "
-             "L’adoption des barèmes et le placement de la dette restent des hypothèses.", "",
-             "**[Estimation ordre de grandeur]** Les six colonnes chiffrées sont en Md€ 2026 "
-             "pour 2032. Avant, H était le redressement demandé pour atteindre une cible. Après, "
-             "le rendement national direct finance le besoin primaire des secteurs et laisse une marge. "
-             "Le gain de solde compare au témoin après activité et intérêts. L’écart à la cible "
-             "antérieure est recalculé dans le modèle civil.", "",
-             "| Choix | H avant | Besoin après | Rendement après | Marge directe | Gain de solde | Écart à la cible |",
+    lines = ["## Financement des quatre programmes", "",
+             f"La [revue indépendante](jury/synthese.json) conclut à **{actual['verdict']}**. "
+             f"Les programmes de la [référence historique]({BEFORE_MACRO}) étaient différents. "
+             "La comparaison ci-dessous utilise les cibles H recalculées sur les sélections actuelles.", "",
+             "**[Estimation ordre de grandeur]** Les six colonnes chiffrées sont en Md€ 2026 pour 2032. "
+             "H mesure le redressement associé à la cible. La marge directe déduit le besoin sectoriel "
+             "des recettes nationales supplémentaires. Le gain de solde compare au témoin après activité "
+             "et intérêts. L’écart à la cible est recalculé dans le modèle civil.", "",
+             "| Choix | Cible H | Besoin civil | Rendement national | Marge directe | Gain de solde | Écart à la cible |",
              "|---|---:|---:|---:|---:|---:|---:|"]
 
     def amount(x):
@@ -233,8 +247,8 @@ def macro_report(facts):
     lines += ["", "En % du PIB. L’ancienne dette cible incorporait l’effort intégral. "
               "La dette simulée après révision comprend le déficit effectivement calculé et les opérations hors solde. "
               "Les colonnes de taux portent sur la dette en 2032.", "",
-              "| Choix | Dette cible avant | Dette sans H avant | Déficit 2029 après | Déficit 2032 après "
-              "| Dette centrale après | +50 pb | +100 pb |",
+              "| Choix | Dette cible H | Dette sans H | Déficit 2029 | Déficit 2032 "
+              "| Dette centrale | +50 pb | +100 pb |",
               "|---|---:|---:|---:|---:|---:|---:|---:|"]
     for p in actual["programmes"]:
         earlier = old[p["id"]]
@@ -277,6 +291,10 @@ def combined_network_report(facts):
               "pièces citant chaque ressource de synthèse. Les erreurs techniques ne sont pas classées en liens morts.", "",
               "Ensemble dédupliqué · " + " · ".join(f"{key} {count}" for key, count in
                                                       facts["http_global"]["statuts"].items()) + ".", ""]
+    if "mesure_http_initiale" in facts:
+        lines += [f"Le relevé initial couvrait {facts['mesure_http_initiale']['total']} URL. "
+                  "Le nouveau registre conserve uniquement les liens actifs dans la publication. "
+                  "La date et les réponses HTTP du relevé initial sont conservées.", ""]
     for item in facts["bilan_synthese"]["urls_mortes"]:
         lines += [f"- Synthèse · {item['motif']} · <{item['url']}>"]
     if not facts["bilan_synthese"]["urls_mortes"]:
@@ -297,17 +315,19 @@ def assemble():
         jury = review(read(OUT / "jury" / f"{tid}.json"), tid)
         row.update(jury, titre=titles[tid])
         row["bilan_liens"] = link_review(row["urls"], facts["liens"], row["http"])
-    facts["jury"] = {"profil": "jury-editorial", "modele": PROFILE[0], "effort": PROFILE[1],
-                     "execution": "18 sous-agents natifs en contextes indépendants",
+    edition = read(OUT / REVIEWED)
+    reexamined = edition["themes_reexamines"]
+    efforts = Counter(row["effort"] for row in facts["themes"])
+    if any(row["effort"] != "xhigh" and row["theme_id"] not in reexamined for row in facts["themes"]):
+        raise ValueError("Profil inattendu pour un avis conservé")
+    facts["jury"] = {"profil": "jury-editorial", "modele": PROFILE[0], "effectifs_par_effort": dict(efforts),
+                     "themes_reexamines": reexamined,
+                     "themes_reequilibres_sans_nouvel_avis": edition["themes_reequilibres_sans_nouvel_avis"],
+                     "execution": "Avis sectoriels isolés, efforts conservés par thème.",
                      "protocole": "scripts/jury_editorial.md", "axes": list(AXES)}
-    if (OUT / REVIEWED).is_file():
-        before = read(OUT / SNAPSHOT / "bilan-v1.json")
-        facts["comparatif"] = compare(facts, before)
-        facts["jury"]["execution"] = (
-            "18 avis sectoriels indépendants en V1. Nouvelle lecture isolée des neuf dossiers "
-            "à renforcer et maintien des neuf avis initiaux sur les dossiers solides."
-        )
-    facts["revue_globale"] = global_review(read(OUT / "jury/global.json"))
+    before = read(OUT / SNAPSHOT / "bilan-v1.json")
+    facts["comparatif"] = compare(facts, before)
+    facts["revue_globale"] = global_review(read(OUT / "jury/synthese.json"))
     extra = facts["liens_synthese"]
     union = facts["liens"] | extra
     facts["bilan_synthese"] = link_review(extra, extra, facts["http_synthese"])
@@ -335,7 +355,9 @@ def comparison_report(facts):
     lines = ["## Avant / Après par thème", "",
              f"La référence du {before['date_utc'][:10]} est le [bilan V1]({SNAPSHOT}/bilan-v1.json) "
              f"du commit `{before['commit'][:7]}`. Neuf thèmes ont fait l’objet d’une nouvelle lecture. "
-             "Sur les neuf thèmes déjà solides, seuls les liens morts pouvaient être remplacés. "
+             "Les neuf autres avis sont antérieurs à cette vague. Les notes des thèmes "
+             + ", ".join(t[:2] for t in facts["jury"]["themes_reequilibres_sans_nouvel_avis"])
+             + " précèdent leur rééquilibrage éditorial. "
              f"Les [URL écartées par thème]({SNAPSHOT}/liens-v1.md) conservent le diagnostic d’origine.", "",
              "| Thème | Note avant | Note après | Verdict avant | Verdict après | Morts avant | Morts après | 2xx/3xx avant | 2xx/3xx après |",
              "|---|---:|---:|---|---|---:|---:|---:|---:|"]
@@ -397,6 +419,11 @@ def network_report(facts):
               "### Liens à remplacer par thème", "",
               "Chaque URL apparaît une fois par thème concerné et une fois dans le total global. "
               "Les fragments de page sont ignorés.", ""]
+    recurring = facts["comparatif"]["apres"]["liens_v1_reintroduits"]
+    if recurring:
+        lines += ["Des références signalées en V1 sont à nouveau citées. Statut du dernier contrôle disponible", ""]
+        lines.extend(f"- {item['statut']} · <{item['url']}>" for item in recurring)
+        lines.append("")
     for row in facts["themes"]:
         broken = row["bilan_liens"]["urls_mortes"]
         if broken:

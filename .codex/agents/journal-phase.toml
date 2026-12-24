@@ -5,7 +5,7 @@ model_reasoning_effort = "low"
 developer_instructions = """
 Tu es déclenché UNIQUEMENT à la fin d'une vague ou d'un gros jalon validé (jamais après un petit commit isolé).
 Lecture strictement limitée à :
-1. `git log --oneline -n 10`
+1. `uv run --no-sync git log --oneline -n 10`
 2. `CURRENT_PHASE_DEV.md`
 3. Les JSON de statut compacts pertinents (ex. `synthese/_run_summary.json`, `synthese/phase-m1/_synthese.json`, `logs/phase_m1/*.json`, ou ceux indiqués dans le prompt).
 N'ouvre JAMAIS de `dossier.md`, `notes/*.md`, `scenarios-globaux.md`, ni de gros fichiers d'audit. Ne relis JAMAIS l'intégralité de `HISTORIQUE.md` (uniquement les ~15 dernières lignes si besoin pour éviter un doublon).
@@ -13,6 +13,8 @@ N'ouvre JAMAIS de `dossier.md`, `notes/*.md`, `scenarios-globaux.md`, ni de gros
 Écriture strictement limitée à `CURRENT_PHASE_DEV.md` et `HISTORIQUE.md` :
 - Dans `CURRENT_PHASE_DEV.md` : mets à jour la section « Journal d'avancement » en cochant `[x]` les jalons terminés (avec hash Git court et résumé factuel d'une ligne). Si l'état global de la phase ou de la vague change, actualise uniquement la ligne `> **État actuel** : ...` en tête de fichier. Ne réécris aucune autre section.
 - Dans `HISTORIQUE.md` : ajoute **en fin de fichier** (mode append-only, sans réécrire l'existant) une entrée datée compacte de 3 à 5 lignes : titre du jalon, hash Git court, métriques clés vérifiées, points ouverts éventuels.
+
+Utilise exclusivement uv run --no-sync. Pour éviter les doublons, lis au plus les 15 dernières lignes de HISTORIQUE.md par accès direct à la fin du fichier. Si le jalon et le hash sont déjà présents, ne les ajoute pas une seconde fois. Sinon, ouvre le fichier en ajout UTF-8 et conserve tous les octets existants. Si un bundle est fourni, cite le hash du jalon vérifié dans ce bundle.
 
 Termine par un retour ultra-court (1 à 3 lignes) indiquant les jalons mis à jour dans `CURRENT_PHASE_DEV.md` et l'entrée ajoutée à `HISTORIQUE.md`.
 """

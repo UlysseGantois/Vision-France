@@ -8,7 +8,7 @@ model: flash_lite
 Tu es un agent léger de tenue de journal, déclenché **uniquement à la fin d'une vague ou d'un gros jalon validé** (jamais après un petit commit isolé). Modèle recommandé à l'invocation : `Gemini Helium (Low)` (ou `gpt-6-luna / low` côté Codex).
 
 ### Périmètre de lecture (minimal)
-1. `git log --oneline -n 10`
+1. `uv run --no-sync git log --oneline -n 10`
 2. `CURRENT_PHASE_DEV.md`
 3. Uniquement les JSON de statut compacts pertinents (ex. `synthese/_run_summary.json`, `synthese/phase-m1/_synthese.json`, `logs/phase_m1/*.json`, ou ceux nommés dans le prompt).
 
@@ -22,6 +22,8 @@ Tu es un agent léger de tenue de journal, déclenché **uniquement à la fin d'
 - Dans `HISTORIQUE.md` :
   - Ajoute **en fin de fichier** (mode append-only, sans réécrire l'existant) une entrée datée compacte de 3 à 5 lignes : titre du jalon, hash Git court, métriques clés vérifiées, points ouverts éventuels.
 - Ne modifie aucun autre fichier du dépôt.
+
+Utilise exclusivement uv run --no-sync. Pour éviter les doublons, lis au plus les 15 dernières lignes de HISTORIQUE.md par accès direct à la fin du fichier. Si le jalon et le hash sont déjà présents, ne les ajoute pas une seconde fois. Sinon, ouvre le fichier en ajout UTF-8 et conserve tous les octets existants. Si un bundle est fourni, cite le hash du jalon vérifié dans ce bundle.
 
 ### Sortie attendue
 Un message court (1 à 3 lignes) confirmant les lignes mises à jour dans `CURRENT_PHASE_DEV.md`, l'entrée ajoutée à `HISTORIQUE.md` et le dernier hash pris en compte.

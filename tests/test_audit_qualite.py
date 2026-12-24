@@ -431,7 +431,27 @@ def test_financing_verdict_comparison(modules):
     assert comparison["avant"]["http_global"] is None
     assert comparison["apres"]["verdict"] == published["revue_globale"]["verdict"]
     assert len(comparison["apres"]["programmes"]) == 4
-    assert sum(sum(p["conditions"].values()) for p in comparison["apres"]["programmes"]) == 105
+    counts = {p["id"]: p["conditions_suspensives"] for p in published["synthese"]["programmes"]}
+    assert comparison["cibles_h"].keys() == counts.keys()
+    assert {p["id"]: sum(p["conditions"].values()) for p in comparison["apres"]["programmes"]} == counts
+    assert published["revue_globale"]["pieces_sha256"] == published["synthese"]["pieces_sha256"]
+    stale = dict(published["revue_globale"], pieces_sha256={})
+    with pytest.raises(ValueError, match="Empreintes"):
+        aggregate.global_review(stale)
     published["synthese"]["provisoire"] = not published["synthese"]["provisoire"]
     with pytest.raises(ValueError, match="divergent"):
         aggregate.macro_comparison(published)
+
+
+def test_reindex_preserves_http_measurements_and_rejects_new_urls(audit, monkeypatch):
+    prior = audit.read_json(audit.DETERMINISTIC)
+    monkeypatch.setattr(audit, "atomic_write", Mock())
+    monkeypatch.setattr(audit, "check_urls", lambda *args: pytest.fail("Nouvelle mesure inattendue"))
+    indexed = audit.run(1, 1, reuse_http=True)
+    assert indexed["date_utc"] == prior["date_utc"]
+    assert audit.encode_json(indexed["http_global"]) == audit.encode_json(prior["http_global"])
+    assert indexed["liens_synthese"] == prior["liens_synthese"]
+    assert indexed["mesure_http_initiale"] == prior.get("mesure_http_initiale", prior["http_global"])
+    monkeypatch.setattr(audit, "synthesis_sources", lambda folder: {"https://example.test/new": []})
+    with pytest.raises(ValueError, match="URL sans mesure"):
+        audit.run(1, 1, reuse_http=True)

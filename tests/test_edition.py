@@ -39,7 +39,8 @@ def test_comparison_uses_stable_theme_ids(edition):
     assert any(line.startswith("| Autres incidents | 90 (7,0 %) |") for line in table)
     before["themes"].reverse()
     assert aggregate.compare(facts, before)["apres"] == current
-    old = next(t for t in before["themes"] if t["verdict"] == "SOLID")
+    old = next(t for t in before["themes"] if t["verdict"] == "SOLID"
+               and t["theme_id"] not in facts["jury"]["themes_reexamines"])
     old["notes"][aggregate.AXES[0]] = 0
     with pytest.raises(ValueError, match="notation initiale"):
         aggregate.compare(facts, before)
@@ -51,8 +52,20 @@ def test_limited_repairs_preserve_original_content(edition):
     before = aggregate.read(audit.OUT / audit.SNAPSHOT / "bilan-v1.json")
     reviewed = aggregate.read(audit.OUT / audit.REVIEWED)
     repairs = reviewed["rectifications_liens"]
+    revised = set(reviewed["themes_reexamines"])
+    adjusted = set(reviewed["themes_reequilibres_sans_nouvel_avis"])
+    assert len(revised) == 9 and len(adjusted) == 6 and revised.isdisjoint(adjusted)
     for row in before["themes"]:
         tid = row["theme_id"]
+        current = audit.fingerprints(audit.ROOT / "themes" / tid, audit.THEME_FILES)
+        assert current == reviewed["themes"][tid]
+        if tid in revised:
+            assert reviewed["annexes_et_avis"][f"jury/{tid}.json"] != row["jury_sha256"]
+            continue
+        if row["verdict"] == "SOLID":
+            assert reviewed["annexes_et_avis"][f"jury/{tid}.json"] == row["jury_sha256"]
+        if tid in adjusted:
+            continue
         initial = archive["themes"][tid]
         assert initial["notes/04_critique.md"] == reviewed["themes"][tid]["notes/04_critique.md"]
         if row["verdict"] != "SOLID":
@@ -74,11 +87,23 @@ def test_limited_repairs_preserve_original_content(edition):
         assert seen == (replacement["occurrences"] if replacement else 0)
 
 
-def test_dossiers_no_longer_cite_broken_v1_links(edition):
+def test_reintroduced_v1_links_are_reported(edition):
     aggregate, audit, _ = edition
     facts = aggregate.read(audit.OUT / "audit-qualite.json")
     dead = {url["url"] for old in facts["comparatif"]["avant"]["themes"] for url in old["urls_mortes"]}
-    assert not dead.intersection(facts["liens"])
+    recurring = facts["comparatif"]["apres"]["liens_v1_reintroduits"]
+    assert {item["url"] for item in recurring} == dead.intersection(facts["liens"])
+    # Trois réintroductions documentées en Phase -1. Toute autre régression reste bloquante.
+    known = {
+        "https://program-evaluation.ccomptes.fr/sites/default/files/2026-06/202606_RA2025_WEB.pdf",
+        "https://www.sem.admin.ch/dam/sem/de/data/publiservice/berichte/monitoring-asyl/"
+        "monitoring-asylsystem-2024.pdf.download.pdf/monitoring-asylsystem-2024-d.pdf",
+        "https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/55_2025_cc.pdf",
+    }
+    assert dead.intersection(facts["liens"]) <= known
+    report = aggregate.report(facts)
+    assert all(item["url"] in report and item["statut"] == facts["liens"][item["url"]]["statut"]
+               for item in recurring)
     assert not any("vertexaisearch" in link for link in facts["liens"])
 
 
@@ -105,7 +130,11 @@ def test_annual_balances_and_borrowing(edition, portfolios):
         assert result["tension"] >= 0
         assert result["tresorerie"] == result["besoin"] + result["trajectoire"][-1]["hors_solde"]
         assert [row["annee"] for row in result["trajectoire"]] == list(range(2028, 2033))
-    claims = results["sobriete-resilience-territoires"]["trajectoire"]
+    # La publication ne suppose plus de différé. Exercer le mécanisme sur un cas explicite.
+    inputs = portfolios[3]
+    assert all(not row["variation_creances"] for r in results.values() for row in r["trajectoire"])
+    policy = dict(next(iter(inputs["programmes"].values())), droits_differes_regime=Decimal("0.04375"))
+    claims = bridge.profile(inputs["hypotheses"], policy)
     assert [v["variation_creances"] for v in claims] == [
         Decimal(s) for s in ("0.00875", "0.01575", "0.021", "0.0245", "0.02625")
     ]
@@ -157,7 +186,7 @@ def test_crossed_balances_and_category_totals(edition, portfolios):
 def test_publication_status_and_jury_seals(edition, monkeypatch):
     aggregate, audit, _ = edition
     facts = aggregate.read(audit.DETERMINISTIC)
-    verdict = aggregate.global_review(aggregate.read(audit.OUT / "jury/global.json"))["verdict"]
+    verdict = aggregate.global_review(aggregate.read(audit.OUT / "jury/synthese.json"))["verdict"]
     assert facts["synthese"]["provisoire"] == (verdict != "SOLID")
     assert audit.synthesis() == audit.OUT
     aggregate.verify_inputs(facts)
@@ -166,8 +195,8 @@ def test_publication_status_and_jury_seals(edition, monkeypatch):
 
     def changed(folder, names):
         digests = original(folder, names)
-        if "jury/global.json" in digests:
-            digests["jury/global.json"] = "0" * 64
+        if "jury/synthese.json" in digests:
+            digests["jury/synthese.json"] = "0" * 64
         return digests
 
     monkeypatch.setattr(aggregate, "fingerprints", changed)
@@ -179,7 +208,11 @@ def test_recoverable_advances_and_debt_interests(edition, portfolios):
     _, _, bridge = edition
     _, _, _, doc = portfolios
     params = doc["hypotheses"]
-    policy = doc["programmes"]["liberte-entree-transitions"]
+    assert all(not any(p["encours_avance"]) for p in doc["programmes"].values())
+    policy = deepcopy(next(iter(doc["programmes"].values())))
+    policy["encours_avance"] = [Decimal(x) for x in ("0.10", "0.20", "0.35", "0.505", "0.505")]
+    policy["interets_deja_comptes"] = [x * Decimal("0.03") for x in policy["encours_avance"]]
+    policy["deficit_cible"] = [Decimal(4)] * 5
     path = bridge.profile(params, policy)
     assert sum(t["hors_solde"] for t in path) == policy["encours_avance"][-1]
     assert path[-1]["hors_solde"] == 0

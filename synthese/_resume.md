@@ -1,4 +1,4 @@
-# Synthèse des quatre programmes · 23 décembre 2026
+# Synthèse des quatre programmes · 24 décembre 2026
 
 ## Couche 1 · Quatre portraits de la France en 2037
 
@@ -57,60 +57,32 @@ En 2037, un salarié devrait pouvoir consacrer plus de temps à ses proches, une
 | Souveraineté | Mise en commun de capacités scientifiques, industrielles et militaires avec des partenaires européens. | Priorité à la capacité nationale d’intervention en matière de sécurité, de justice et d’énergie. | Autonomie d’organisation locale sous garantie nationale des droits. | Maintien d’industries critiques et mobilisation territoriale, avec moins d’engagements militaires lointains. |
 | Finances publiques | Les droits et investissements nouveaux exigent des recettes votées et une capacité d’emprunt. | Les allégements dépendent d’économies effectivement réalisées. Un excédent sectoriel coexiste avec un besoin national d’emprunt. | Le financement des transitions et des services engage les entreprises et les pouvoirs publics. La compensation des consommateurs compte pour la répartition de l’effort. | Les contributions sur les transmissions et les contraintes de personnel conditionnent le financement et le calendrier des engagements. |
 
-## Couche 2 · Comptes nationaux et conditions de vote, 2027–2032
+## Couche 2 · Financement et conditions de réalisation
 
-Les [scénarios](scenarios-globaux.md) et les [comptes](coherence-budgetaire.md) reposent sur 18 manifestes, 72 variantes et 105 conditions. Les quatre choix satisfont les règles de compatibilité de la [matrice](matrice-dependances.json). Aucun n’active de conflit bloquant. Les conditions suspensives limitent leur exécution. Les barèmes nationaux proposés couvrent les nouvelles dépenses au centre. Les quatre trajectoires exigent encore de l’emprunt et un dialogue avec la Commission. Le déficit dépasse 3 % du PIB en 2029 et la dette continue d’augmenter en 2032.
+Les [quatre programmes](scenarios-globaux.md) sélectionnent chacun 18 variantes. Le [registre](registre-financement.md) rapproche les 72 choix des manifestes et classe leurs conditions d’exécution. Le vote éventuel de contributions complémentaires reste une décision politique. Le calcul central exclut ces recettes.
 
-| Programme | Variation des dépenses sectorielles | Variation des recettes sectorielles | Solde sectoriel central | Dette/PIB en 2028 | Dette/PIB en 2032 | Conditions suspensives |
-|---|---:|---:|---:|---:|---:|---:|
-| P1 · Investir et protéger ensemble en Europe | 90,6989 | 35,3696 | −55,3293 | 124,4 % | 135,43 % | 27 |
-| P2 · Liberté de produire, autorité de l’État | −8,83585 | 5,217 | +14,05285 | 123,38 % | 127,96 % | 28 |
-| P3 · Changer de métier sans quitter son territoire | 42,4672 | 24,9498 | −17,5174 | 123,54 % | 130,4 % | 29 |
-| P4 · Partager le temps et préserver les lieux de vie | 38,5527 | 33,604 | −4,9487 | 123,47 % | 129,44 % | 25 |
+**[Estimation ordre de grandeur]** La [ventilation](ventilation-programmes.json) conserve le test initial de dette à croissance commune. Les [comptes annuels](coherence-budgetaire.md) remplacent cette cible par le solde simulé après activité, refinancement et achats d’actifs. Les trajectoires restent conditionnelles à la capacité de réaliser les économies et de placer les emprunts.
 
-Les trois colonnes sectorielles expriment des variations annuelles en milliards d’euros constants de 2026, en régime de croisière à cinq ans. Le solde sectoriel est la variation des recettes diminuée de celle des dépenses. La trajectoire de dette rapporte, pour chaque année civile, l’encours national de dette au PIB de l’année. Ainsi, dans P2, les choix sectoriels améliorent le solde de 14,05285 Md€ par an au centre, alors que le compte national conserve un besoin d’emprunt et que la dette passe de 123,38 % à 127,96 % du PIB entre 2028 et 2032. Les hypothèses annuelles et les tests de résistance figurent dans les [comptes complets](coherence-budgetaire.md).
+| Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 52,02 | 0,00 | 25,51 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
+| P2 | −14,05 | 0,00 | −3,09 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
+| P3 | 17,52 | 0,00 | 11,05 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
+| P4 | 4,95 | 0,00 | 5,56 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
 
-Le [registre de financement](registre-financement.md) rapproche les 72 choix de leur manifeste. Il distingue les dépenses de calendrier, les assiettes statiques et les rendements nets, et associe chaque condition à sa décision. Huit conditions par programme doivent être instruites au premier exercice, soit 32 au total. Les 54 conditions structurelles et les 19 contrôles d’accompagnement restent obligatoires pour les actes concernés.
+Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
 
-[Avant la révision](instantane-audit/financement-4caaa7a.json), l’effort national H était déduit de cibles de dette. Le compte civil le remplace par des barèmes explicites de CSG d’activité, de TVA et de revalorisation des pensions. Leurs taux et leur combinaison constituent des arbitrages de simulation. Le rendement des barèmes, la levée de dette et les droits des opérateurs requièrent un vote. Les chocs OAT portent uniquement sur les émissions nouvelles et les encours progressivement refinancés.
+| Programme | critique_an1 | structurelle_an2_3 | accompagnement | Total |
+|---|---:|---:|---:|---:|
+| P1 | 7 | 12 | 8 | 27 |
+| P2 | 7 | 13 | 8 | 28 |
+| P3 | 7 | 14 | 8 | 29 |
+| P4 | 7 | 10 | 8 | 25 |
+| Total | 28 | 49 | 32 | 109 |
 
-**Répartition de l’effort soumis au vote.** La CSG d’activité porte sur les revenus d’activité, la TVA touche les ménages à travers leurs achats et la règle de revalorisation détermine l’évolution du revenu des pensionnés. Le dosage retenu dans chaque simulation engage donc un choix distributif distinct de la philosophie du programme. Une autre combinaison soumise au vote appellerait un nouveau calcul du rendement et de la trajectoire.
+Le [rapport d’interdépendances](rapport-interdependances.md) expose les conditions et les replis. Le [modèle](modele-macro.json) identifie les cinq reclassements actifs et les deux risques de double compte entre variantes. Les tests de résistance combinent le défaut de collecte, une hausse de taux de 100 points de base et un surcoût de 10 % du fonctionnement et des investissements.
 
-### Ce qui reste à établir avant exécution
-
-Le vote doit trancher la répartition de l’effort, les économies de prestations ou de missions et les engagements à financer. Le rendement après réaction des ménages et des entreprises, la capacité de placement de la dette et le coût de son refinancement restent incertains. L’exécution dépend aussi d’actes précis, dont les conventions, les autorisations, les marchés, les recrutements et la vérification des droits ouverts. Le tableau conserve, pour chaque réserve initiale, la pièce ou la décision encore nécessaire.
-
-| Réserve initiale | Traitement dans la révision | Justificatif ou décision encore nécessaire |
-|---|---|---|
-| B01 | Retrait des enveloppes H, barèmes nets et émissions sur chaque exercice | Vote des barèmes et du besoin de dette, capacité de placement, calendrier européen |
-| B02 | Commandes, réceptions et renouvellements des sites de calcul séparés | Marchés, prix par site et puissance disponible |
-| B03 | Les trois ressources contestées sont exclues du financement prudent | Déclarations fiscales et rendement par population |
-| B04 | La baisse de C3S est bornée par les ressources nettes disponibles après les dépenses prioritaires | Compensation de la CNAV et contrôle par tranche |
-| B05 | Calendrier de compensation et du crédit de robotisation | Rapprochement par exercice des droits constatés et des paiements |
-| B06 | Les 6 000 entrées annuelles sont suivies par cohorte agricole | Contrats exécutables et paiements restant dus après 2032 |
-| B07 | Le compte civil retire le filet locatif et l’aide viticole à leur échéance | Vérification des derniers droits ouverts |
-| B08 | Assiettes avant et après réaction distinguées, recettes à risque isolées | Volumes par tarif et réaction des ventes aux nouvelles taxes |
-| B09 | Aucun prélèvement forfaitaire sur les marges locales, financement national sous convention | Délibérations et coût net du maintien des services |
-| B10 | Recettes des clubs exclues et perte d’amendes isolée | Recouvrement constaté et coûts évitables par ressort |
-| B11 | Culture et remise suspendues à l’autorisation des régimes concernés | Fondements nationaux, européens et internationaux |
-| B12 | Phase préparatoire isolée, sans recette de vente | Autorisation et budget séparés avant toute activité marchande |
-| B13 | Retrait de la taxe sur le capital après franchise, aucun gain attribué à cette base | Incidence cumulée des prélèvements de remplacement |
-| B14 | Lots, tarifs, retards et défaillance du client ou du fournisseur chiffrés | Souscriptions, devis de secours et mesures d’eau nette par bassin |
-
-La revue du premier bouclage a identifié trois contradictions de financement dans le programme 2. Les plafonds D003, D034 et D066 sont maintenant calculés sur l’encaissement après pertes et portage, les crédits de reconversion effectivement votés et le reliquat de TVA après compensation. Le § 2.5 des scénarios montre les calculs annuels et les solutions de repli. La réponse de TVA de Mésange est appliquée au choc hors achats publics, avant indexation. La convention après indexation figure en sensibilité au § 7.4 bis des comptes.
-
-La vérification suivante a conduit à retirer le dépôt des offices de P1 après exclusion des loyers. Pour P2, le flux d’avance retranche désormais les encours aux prix de deux années successives. Même sans variation de volume, il faut ainsi lever 11,13 M€ courants en 2032. Le § 14.6 combine les rendements nationaux bas, l’absence de gains sectoriels, le choc de taux de 100 points de base et un surcoût de 10 % du fonctionnement et des investissements. Le déficit national reste à financer dans tous les cas.
-
-Les calculs donnent des seuils et des scénarios conditionnels. La comptabilité consolidée n’autorise pas à considérer une assiette non vérifiée, une économie à voter ou un crédit déjà affecté comme une recette disponible.
-
-### Lire les changements
-
-Le premier traitement automatisé a produit 14 objections majeures et 22 avertissements. La correction différentielle proposait 69 changements et conservait 12 limites de preuve. Le processus s’est arrêté avant publication. Son état historique est conservé dans `_run_summary.json`. La présente révision reprend ces changements sur une copie de travail, intègre les nouveaux dossiers et recalcule les conditions et les budgets. Le contrôle automatique de clôture de la session initiale n’a pas été forcé.
-
-- Le [rapport d’audit](rapport-audit.md) met en regard les mesures HTTP et les notes avant et après correction. L’[archive des liens](instantane-audit/liens-v1.md) identifie les anciennes cibles par thème. La [contre-vérification de la mesure de 12 h 23 UTC](controle-http-complementaire.md) conserve le diagnostic historique des refus et des incidents du premier corpus corrigé.
-- Le [rapport d’interdépendances](rapport-interdependances.md) rapproche les anciennes et les nouvelles conditions par couple variante et thème cible. Les numéros dépendent de la position de chaque relation dans le registre.
-- Le [passage budgétaire](coherence-budgetaire.md) compare les 72 variantes à la V1 du commit `82928c8`. Les sept reclassements actifs sont inscrits au [modèle](modele-macro.json). La [ventilation](ventilation-programmes.json) donne la répartition des dépenses, les exclusions du calcul d’activité et les hypothèses de dette. Ces calculs restent la référence de comparaison à cinq ans. Le [simulateur](../scripts/simulate_macro_trajectories.py) produit séparément les comptes par année civile et par hypothèse de taux.
-- Les [conclusions de la critique initiale](critique-finale.json) sont conservées comme historique avec les réponses par identifiant. Le [jury global](jury/global.json) examine la version révisée. Les [empreintes actives](empreintes-audit.json) relient les pièces contrôlées à la notation et à la comparaison.
+La [critique finale](critique-finale.json) conserve les objections et leurs résolutions. Le [jury de synthèse](jury/synthese.json) apprécie la solidité de l’ensemble. Le [rapport d’audit](rapport-audit.md) distingue cet avis du contrôle technique des [empreintes](empreintes-audit.json).
 
 ### Reproduire les contrôles
 
