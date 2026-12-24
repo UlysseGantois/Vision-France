@@ -2,7 +2,7 @@
 
 > **Rôle de ce fichier** : brief opérationnel vivant et autosuffisant pour l’orchestrateur **`Gemini Neon (Medium)`** (`agy`).  
 > **Branche Git active** : `feat/v2-recadrage-ux-politique` *(renommée depuis `feat/v2-ux-programmes-politiques`)*.  
-> **État actuel** : audits **`-1.0` → `-1.3` TERMINÉS** (`5982c7f`) et **Vague 1 (`12`, `18`) VALIDÉE** (`dbc92a5`, contre-audit `Neon High` PASS). **Prochaine étape : Vagues 2 → 3 → 4.**  
+> **État actuel** : audits **`-1.0` → `-1.3` TERMINÉS** (`5982c7f`), **Vague 1 (`12`, `18`) VALIDÉE** (`dbc92a5`, contre-audit `Neon High` PASS) et **Vague 2 (`01`, `03`, `06`, `08`, `13`, `14`, `17`) VALIDÉE** (`c029f22`, poussée sur `origin`). **Prochaine étape : Vagues 3 → 4.**  
 > **Périmètre interdit** : aucune modification dans `web/`, `politique/`, `HISTORIQUE.md` ou `TECHNICAL.md` (ces deux derniers portent des modifications locales de l’utilisateur).
 
 ---
@@ -81,6 +81,6 @@
 
 - [x] **Audits `-1.0` → `-1.3`** — `5982c7f` (`18/18` thèmes + `_synthese.json` + `_contre_audit_neon.json` + plan consolidé).
 - [x] **Vague 1** (`12`, `18`) — `dbc92a5` (`12` : `17 217` mots, Axe A `2→5`, Axe B `2→4`, soldes `[−29,54 ; +35,0]` ; `18` : `17 742` mots, Axe A `2→4`, Axe B `1→4`, soldes `[−1,401 ; −4,102]` ; `validate_manifests.py` OK + contre-audit `Neon High` PASS).
-- [ ] **Vague 2** (`01`, `03`, `06`, `08`, `13`, `14`, `17`).
+- [x] **Vague 2** (`01`, `03`, `06`, `08`, `13`, `14`, `17`) — `c029f22` (`7/7` thèmes `REFONTE_PARTIELLE` validés par `validate_manifests.py`, `7/7` en-têtes `## Résumé structuré (handoff)` vérifiés, poussé sur `origin/feat/v2-recadrage-ux-politique`).
 - [ ] **Vague 3** (`02`, `04`, `05`, `11`, `15`, `16`).
 - [ ] **Vague 4** (Étape 2 différentielle + rééquilibrage synthèse + suite de vérifications + jury final).

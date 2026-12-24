@@ -8,11 +8,13 @@
 
 ## 1. Synthèse exécutive
 
-Avec **38,6 millions de logements** en France hors Mayotte, la coexistence de logements vides et de ménages qui ne trouvent pas à se loger tient à une **triple fracture**. La vacance se concentre dans des territoires moins dynamiques tandis que l’offre manque près des emplois. Un locataire privé consacre en moyenne 25,4 % de ses revenus au logement, un propriétaire ayant soldé son emprunt 7,4 %. Enfin, la commune supporte une partie des coûts immédiats de l’accueil tandis que les bénéfices se diffusent à l’échelle du bassin d’emploi. Les 274 611 mises en chantier estimées dans le premier bilan de 2025 et la baisse de la mobilité dans le parc social limitent les choix des nouveaux entrants [P01, P04, P05, P07, P18].
+Trouver un logement près de son travail, disposer de suffisamment de pièces pour sa famille et pouvoir garder un bail après un passage à la rue ou à l’hôtel sont trois enjeux distincts. **La pénurie est localisée.** Une partie des 38,6 millions de logements de France hors Mayotte reste vide loin des emplois recherchés, tandis que, près des gares, logements, jardins, écoles et réseaux se partagent le même sol. **Le parc peut être inadapté même lorsqu’il est occupé.** Une famille à l’étroit et une personne âgée qui souhaite un logement de plain-pied peuvent toutes deux attendre une mutation dans le même bassin. **L’exclusion résidentielle appelle un suivi dans la durée.** Pour une personne sans domicile, l’ouverture d’une place, l’entrée dans un logement et le maintien dans ce logement sont trois résultats différents. L’essai français « Un chez-soi d’abord » établit un gain de stabilité à 24 mois pour les adultes ayant des troubles psychiques sévères qu’il a suivis [P01, P18, E08].
+
+En 2025, le premier bilan estime à 274 611 les logements commencés. Dans le parc social, la mobilité atteint 7,1 %, contre 9,3 % en 2019. Ces flux renseignent sur l’offre qui se prépare ou se libère. Pour savoir à qui elle profite, il faut connaître les livraisons nettes dans les bassins tendus, les délais d’attribution par taille de logement et les conditions d’habitation après l’entrée. Un locataire privé consacre en moyenne 25,4 % de ses revenus au logement, un propriétaire ayant soldé son emprunt 7,4 %. La commune qui autorise un programme doit parfois ouvrir une classe ou renforcer un réseau avant les premières remises de clés, alors que les bénéfices de l’accueil se diffusent à l’échelle du bassin d’emploi [P04, P05, P07].
+
+Les quatre variantes arbitrent différemment entre liberté de construire, propriété du sol, pouvoir municipal et usage du parc existant. **A** ouvre des droits autour des gares et prépare une taxe sur la valeur du sol. **B** conserve le foncier dans des offices pour produire du neuf social et coopératif accessible sous conditions. **C** laisse l’initiative aux maires et stabilise contractuellement les aides, y compris dans un système où certaines communes peuvent refuser de construire. **D** privilégie le réemploi du bâti et facilite les déménagements, au prix d’un choix plus restreint en extension urbaine. Leurs soldes publics centraux en 2031 sont respectivement de **−0,140 Md€**, **−3,489 Md€** avec offices consolidés, **−0,691 Md€** et **−1,475 Md€**. Ces soldes avant financement complémentaire sont des **[Estimation ordre de grandeur]**. Ils ne s’additionnent pas. Les variantes divergent aussi par le mode de relogement et par la population couverte.
 
 **Droit de référence.** La loi 2026-1072 du 21 novembre 2026 prolonge l’expérimentation du plafonnement du niveau des loyers jusqu’au **24 novembre 2028**. Le délai de saisine de la commission de conciliation pour contester le complément passe à un an [J01–J02]. La loi de finances 2026 ouvre le dispositif de location nue « Jeanbrun » jusqu’au 31 décembre 2028 et institue en 2027 la taxe sur la vacance des locaux d’habitation (TVLH) [J03–J06]. La collecte pour réviser les valeurs locatives d’habitation est prévue en 2028 et l’intégration aux bases en 2031 [J07]. Le marché européen du carbone des bâtiments et transports (ETS2) est reporté à 2028 avec première restitution en 2029 [J08–J09]. Les règles de sobriété foncière demeurent la référence. La censure de dispositions de simplification pour défaut de lien avec le texte initial ne préjuge pas du fond d’une loi dédiée [J10–J11].
-
-Les réponses s’ordonnent selon deux axes structurants, la place du marché face à la maîtrise publique du sol et le choix entre centralisation métropolitaine et subsidiarité locale. **A** ouvre des droits autour des gares et prépare une taxe sur la valeur du sol (**−0,140 Md€** en 2031). **B** conserve le foncier dans des offices pour produire du neuf social et coopératif (**−3,489 Md€** avec offices consolidés). **C** laisse l’initiative aux maires et stabilise contractuellement les aides (**−0,691 Md€**). **D** privilégie le bâti existant et facilite les déménagements (**−1,475 Md€**). Ces soldes avant financement complémentaire sont des **[Estimation ordre de grandeur]**. Ils ne s’additionnent pas. Les variantes divergent aussi par le mode de relogement et par la population couverte.
 
 ---
 
@@ -20,29 +22,37 @@ Les réponses s’ordonnent selon deux axes structurants, la place du marché fa
 
 ### 2.1 Architecture, financement et tendances lourdes
 
-La dépense nationale de logement atteint **620,7 Md€ en 2025**. Les **45,9 Md€** d’aides regroupent 23,0 Md€ pour les occupants, dont 16,4 Md€ d’aides personnelles, et 22,9 Md€ pour les propriétaires, dont 13,5 Md€ d’avantages fiscaux et 2,1 Md€ pour MaPrimeRénov’ [P03]. Le SDES donne **+5,5 %** dans ce compte, soit une base 2024 implicite proche de 43,5 Md€ (45,9 / 1,055, arrondis). On ne raccorde pas ce taux à une publication antérieure sans reprendre ses révisions. Une dépense nationale inclut des dépenses privées. Les avantages de taux et les réductions fiscales du compte ne constituent pas tous des crédits annulables par le Parlement.
+À l’échelle d’un bassin d’emploi, trois questions orientent le diagnostic. Où manque-t-il des logements accessibles depuis les emplois et les services ? Parmi les ménages déjà logés, lesquels vivent à l’étroit, ont froid en hiver, souffrent de la chaleur en été ou cherchent un logement adapté à leur autonomie ? Parmi les personnes sans domicile, lesquelles accèdent à un bail et disposent, dans la durée, de l’accompagnement dont elles ont besoin ? La première question appelle une carte de la demande, des sols et des équipements. La deuxième exige de rapprocher les caractéristiques du bâti de celles des occupants. La troisième suppose de suivre le parcours des personnes au-delà de la sortie d’hébergement.
 
-Le maire et l’intercommunalité arbitrent la localisation, le calendrier des équipements et la desserte. Le préfet intervient dans la mise en œuvre de la solidarité et du renouvellement urbains (SRU), notamment dans les contrats de mixité [J32]. L’Agence nationale de l’habitat (Anah) s’adresse au parc privé. Le financement du bâti social mobilise les bailleurs et la Caisse des dépôts (CDC). Pour suivre une politique d’offre il faut donc relier la parcelle au permis, le permis au financement puis au logement effectivement occupé. Un agrément et une remise de clés correspondent à des étapes différentes de la même opération.
+Le maire et l’intercommunalité arbitrent la localisation, le calendrier des équipements et la desserte. Le préfet intervient dans la mise en œuvre de la solidarité et du renouvellement urbains (SRU), notamment dans les contrats de mixité [J32]. L’Agence nationale de l’habitat (Anah) s’adresse au parc privé. Le financement du bâti social mobilise les bailleurs et la Caisse des dépôts (CDC). Pour suivre une politique d’offre, il faut donc relier la parcelle au permis, le permis au financement puis au logement effectivement occupé. Un agrément et une remise de clés correspondent à des étapes différentes de la même opération. Le coût et le délai d’accueil dépendent aussi de la capacité disponible dans l’école, les transports et le réseau d’eau au moment où les ménages arrivent.
+
+La dépense nationale de logement atteint **620,7 Md€ en 2025**. Les **45,9 Md€** d’aides regroupent 23,0 Md€ pour les occupants, dont 16,4 Md€ d’aides personnelles, et 22,9 Md€ pour les propriétaires, dont 13,5 Md€ d’avantages fiscaux et 2,1 Md€ pour MaPrimeRénov’ [P03]. Le SDES donne **+5,5 %** dans ce compte, soit une base 2024 implicite proche de 43,5 Md€ (45,9 / 1,055, arrondis). On ne raccorde pas ce taux à une publication antérieure sans reprendre ses révisions. Une dépense nationale inclut des dépenses privées. Les avantages de taux et les réductions fiscales du compte ne constituent pas tous des crédits annulables par le Parlement.
 
 ### 2.2 Tableau de bord sourcé (2023–2026)
 
-| # | Indicateur | Valeur récente | Année | Source institutionnelle | Note de périmètre |
-|---|---|---|---|---|---|
-| 1 | Parc et occupation | 38,6 M, dont 82,7 % de résidences principales, 2,9 M de vacants et 3,8 M de résidences secondaires ou occasionnelles | 2026 | Insee [P01] | France hors Mayotte au 1er janvier. Les vacants incluent la rotation. |
-| 2 | Propriété occupante | 57,3 % des ménages propriétaires, dont 19,8 points d’accédants contre 21,4 en 2020 | 2026 | Insee [P01] | Part des accédants parmi tous les ménages. |
-| 3 | Taille moyenne des ménages | 2,14 personnes | 2023 | Insee [P02] | Recensement. Le desserrement accroît le besoin à population constante. |
-| 4 | Dépense nationale et aides | 620,7 Md€ et 45,9 Md€ | 2025 | SDES [P03] | Les aides comprennent les avantages fiscaux et de taux. |
-| 5 | Construction | 379 222 logements autorisés, 274 611 commencés, respectivement −8,8 % et −21,3 % par rapport aux cinq années précédentes | 2025 | SDES [P04] | Estimations en date réelle à fin décembre, révisables. Les deux flux concernent des cohortes différentes. |
-| 6 | Crédit immobilier | 3,08 % en décembre, près de 99,6 % de prêts à taux fixe dans la production annuelle | 2025 | Banque de France, ACPR [P08–P09] | Nouveaux crédits hors renégociations pour le taux moyen. |
-| 7 | Parc locatif social | 5,4 M de logements, loyer moyen de 6,76 €/m² par mois, mobilité de 7,1 % contre 9,3 % en 2019 | 2025 | SDES [P05] | Répertoire du parc locatif social (RPLS). |
-| 8 | Effort des ménages | 25,4 % pour les locataires privés et 7,4 % pour les propriétaires non accédants | 2024 | Insee [P07] | Moyennes nettes par statut, sans correction de revenu, d’âge ou de localisation. |
-| 9 | Passoires énergétiques F et G | 3,1 M de résidences principales, soit 10,0 % | 2026 | ONRE, SDES [P06] | 88 % du recul annuel estimé provient du coefficient électrique passé de 2,3 à 1,9. |
-| 10 | Aides de l’Anah | 379 428 logements rénovés, 4,39 Md€ d’aides | 2025 | Anah [P10] | Ensemble des interventions. Ne pas additionner ce total au compte du logement. |
-| 11 | Intermédiation locative | 93 000 places financées par l’État | mars 2026 | Ministère du logement [P26] | Places du programme, sans équivalence automatique avec des ménages ou des logements. |
-| 12 | Hébergement hôtelier | 22,10 € par personne et par nuit en moyenne, soit 8 066,50 € pour 365 nuits | 2024 | Inspections générales [P11] | Coût national moyen de prise en charge. La chambre peut accueillir plusieurs personnes. |
-| 13 | Mutation immobilière | 11,9 Md€ de droits départementaux, +20,4 % sur un an | 2025 | OFGL [P13] | Tous biens et usages. La part des seules résidences principales reste à appairer. |
-| 14 | Fiscalité patrimoniale | IFI de 2,3 Md€ et baisse de 9,7 % des montants de THRS mis à charge | 2025 | DGFiP [P14–P15] | Deux impôts et deux assiettes distincts, avant éventuels dégrèvements. |
-| 15 | TVA à 10 % sur travaux | Dépense fiscale prévue de 2,465 Md€ | 2026 | Direction du Budget [P16, P27] | Ligne 730213, impact restant à l’État après partage de la TVA. |
+| Indicateur | Valeur ou résultat documenté | Millésime et source | Lecture territoriale et mesure à compléter |
+|---|---|---|---|
+| Surpeuplement et adéquation du logement | 2,14 personnes par ménage en moyenne. Le desserrement accroît le besoin à population constante. | Recensement 2023, Insee [P02] | La moyenne ne mesure pas le surpeuplement. Suivre la part des ménages dont le nombre de pièces est insuffisant au regard de leur composition, par bassin et statut d’occupation. Le dossier ne fournit pas de taux vérifié. |
+| Demande sociale non satisfaite et mobilité | 5,4 M de logements sociaux, loyer moyen de 6,76 €/m² par mois, mobilité de 7,1 % contre 9,3 % en 2019. | Parc au 1er janvier 2025, SDES, RPLS [P05] | Le taux de mobilité renseigne sur les possibilités de réattribution. Compter séparément premières demandes et mutations encore en attente. Publier leur ancienneté, le délai des demandes abouties et la taille demandée puis attribuée. Aucun total de demandes en attente n’est établi ici. |
+| Personnes sans domicile et maintien en logement durable | 93 000 places d’intermédiation locative financées par l’État. Dans l’essai UCSD, stabilité résidentielle accrue à 24 mois parmi 703 adultes ayant des troubles psychiques sévères répartis entre les deux groupes. | Mars 2026, ministère du logement [P26]. Essai publié en 2020 [E08] | Distinguer personnes à la rue, personnes hébergées et ménages titulaires d’un bail. Les places financées ne dénombrent ni les personnes sans domicile ni les sorties durables. Suivre par cohorte la situation à 12 et 24 mois, y compris retours en hébergement et situations inconnues. Le dossier ne donne ni effectif national de personnes sans domicile ni taux national de maintien. |
+| Parc et occupation | 38,6 M de logements, dont 82,7 % de résidences principales, 2,9 M de vacants et 3,8 M de résidences secondaires ou occasionnelles. | 1er janvier 2026, Insee [P01] | France hors Mayotte. Les vacants incluent la rotation. Examiner leur habitabilité et leur distance aux emplois et aux services. |
+| Construction, livraison et sols | 379 222 logements autorisés, 274 611 commencés, respectivement −8,8 % et −21,3 % par rapport aux cinq années précédentes. | 2025, premier bilan SDES [P04] | Estimations en date réelle à fin décembre, révisables, portant sur des cohortes différentes. Dans chaque bassin tendu, rapprocher les logements achevés, y compris par conversion, des démolitions et autres sorties du parc. Rapporter les livraisons nettes aux hectares consommés et vérifier les capacités d’eau, d’école et de transport effectivement disponibles à la livraison. |
+| Capacité de transformation du bâti | 6,2 M de m² de bureaux disponibles en Île-de-France fin 2025. À Paris, les autorisations de transformation de bureaux correspondent à 450 à 500 logements par an sur 2013–2022. | Institut Paris Region [P23], Apur [P24] | Les périmètres et les unités diffèrent. Suivre les surfaces techniquement convertibles dans les bassins demandeurs, les accords de propriétaires, puis les logements habitables livrés. |
+| Performance énergétique, consommation et confort | 3,1 M de résidences principales classées F ou G, soit 10,0 %. Le passage du coefficient électrique de 2,3 à 1,9 explique 88 % du recul annuel estimé. Pour les maisons étudiées après isolation, baisses moyennes de 5,0 % d’électricité avec chauffage électrique et de 6,6 % de gaz avec chauffage au gaz. | Parc au 1er janvier 2026, ONRE et SDES [P06]. Étude Insee et SDES publiée en 2025 [E07] | Distinguer reclassements à travaux constants et gains après travaux. Comparer les kWh à météo et occupation comparables, le froid ressenti en hiver et les périodes de surchauffe en été. Les résultats sur les maisons ne donnent pas la consommation des copropriétés. |
+| Rénovation et copropriétés fragiles | 379 428 logements rénovés, 4,39 Md€ d’aides sur l’ensemble des interventions de l’Anah. | 2025, Anah [P10] | Ne pas additionner ce total au compte du logement. Pour les copropriétés dégradées, distinguer diagnostic, financement voté, travaux achevés et retour durable des occupants. |
+| Propriété et effort des ménages | 57,3 % des ménages propriétaires, dont 19,8 points d’accédants contre 21,4 en 2020. Effort moyen net de 25,4 % pour les locataires privés et de 7,4 % pour les propriétaires non accédants. | Propriété en 2026, Insee [P01]. Effort en 2024, Insee [P07] | Part des accédants parmi tous les ménages. Les moyennes par statut ne corrigent pas les différences de revenu, d’âge ou de localisation. |
+| Crédit immobilier | 3,08 % en décembre, près de 99,6 % de prêts à taux fixe dans la production annuelle. | 2025, Banque de France et ACPR [P08–P09] | Taux moyen des nouveaux crédits hors renégociations. Les taux des nouveaux prêts conditionnent la solvabilité des accédants et la commercialisation du neuf. Le taux fixe sécurise les échéances des emprunts en cours. |
+| Dépense nationale et aides | 620,7 Md€ de dépense nationale et 45,9 Md€ d’aides, avantages fiscaux et de taux compris. | 2025, SDES [P03] | Ventilation par bénéficiaire au § 2.1. |
+| Coût de l’hébergement et du relogement | Hôtel, 22,10 € par personne et par nuit en moyenne, soit 8 066,50 € pour 365 nuits. Au § 5.1, hypothèses annuelles de 10 000 € par place en intermédiation et de 15 000 € pour un adulte en UCSD classique, accompagnement inclus. | Hôtel en 2024, inspections générales [P11]. Composante médico-sociale UCSD, instruction de 2025 [P12]. Hypothèses de programme en euros 2026 au § 5.1. | La chambre peut accueillir plusieurs personnes. Comparer le service rendu, les publics et le maintien en logement à durée égale. Une entrée en logement ne ferme pas automatiquement une place d’hôtel. |
+
+> **Encadré financier — quatre repères fiscaux pour les variantes**
+>
+> | Indicateur | Valeur et millésime | Utilité pour les choix de programme |
+> |---|---|---|
+> | Droits de mutation départementaux | **11,9 Md€ en 2025**, +20,4 % sur un an, tous biens et usages [P13]. | A doit mesurer les transferts entre départements avant toute substitution par une taxe sur le sol. D doit isoler les acquisitions de résidences principales pour calculer l’allègement et sa compensation. |
+> | Impôt sur la fortune immobilière (IFI) | **2,3 Md€ en 2025** [P14]. | B utilise le produit de référence pour tester la surtaxe après plafonds et comportements. A et D doivent examiner la charge patrimoniale cumulée et les difficultés de liquidité. |
+> | TVA à 10 % sur travaux | **2,465 Md€** de dépense fiscale prévue en **2026**, ligne 730213, impact restant à l’État après partage de la TVA [P16, P27]. | C doit identifier les factures d’embellissement effectivement concernées, les exclusions et les pertes de recettes associées. La ligne ne chiffre pas Jeanbrun. |
+> | Taxe d’habitation sur les résidences secondaires (THRS) | **−9,7 % en 2025** pour les montants mis à charge, avant éventuels dégrèvements [P15]. | D doit établir le nombre de rôles dans les communes volontaires disposant encore d’une marge de majoration. La variation nationale ne donne pas le rendement local mobilisable. |
 
 ### 2.3 Les cinq verrous structurels
 
@@ -117,7 +127,7 @@ Le taux fixe sécurise les échéances des emprunts en cours. Le parc social fou
 
 **Relogement.** Le financement médico-social UCSD classique vaut 7 500 € par personne et par an dans l’instruction de 2025. Les tarifs de 14 000 et 16 000 € concernent respectivement les formules rurales et jeunes. Le programme 177 finance distinctement le logement [P12]. A et B retiennent pour un adulte en dispositif classique 7 500 € de soins et accompagnement et 625 €/mois de logement et gestion nets des aides personnelles inchangées, soit 15 000 €. C et D financent une intermédiation moins intensive à 600 €/mois plus 2 800 €/an de gestion, garantie et accompagnement. Ce service ne se substitue pas aux soins des personnes en crise. Montée en charge par contrats avec équipes recrutées et baux signés. Si le coût du logement augmente de 100 €/mois, surcoût annuel de 0,012 Md€ pour 10 000 places. Une place libérée à l’hôtel peut être réoccupée. **Zéro économie du programme 177** dans les quatre soldes tant qu’un marché n’a pas été réduit et les crédits correspondants annulés. À titre de test, 1 000 places individuelles fermées pendant 365 jours à 22,10 € dégageraient au plus 0,0081 Md€ avant coûts fixes [P11].
 
-### 5.2. Variante A — Choc d'offre libéral-géorgiste (`choc_offre_georgiste`)
+### 5.2. Variante A — Choc d'offre libéral-géorgiste (`choc-offre-georgiste`)
 
 **Pourquoi ce choix.** La variante donne la priorité aux entrants mobiles et à l’offre privée autour des emplois. Elle déplace progressivement la fiscalité des constructions et mutations vers la terre. Sa réussite suppose que l’augmentation des droits produise des logements supplémentaires avant que la hausse du prix des terrains n’en absorbe le bénéfice.
 
@@ -141,11 +151,11 @@ Le taux fixe sécurise les échéances des emprunts en cours. Le parc social fou
 | F | UCSD en diffus | 4 / 6 / 8 milliers de places × 15 000 € | 0,060 | 0,090 | 0,120 |
 | E | Indexation réduite des APL | 0,8 / 1,2 / 1,6 million de bénéficiaires × 250 € | 0,200 | 0,300 | 0,400 |
 | E | MaPrimeRénov’ recentrée | 30 / 50 / 70 milliers de primes futures × 10 000 € | 0,300 | 0,500 | 0,700 |
-| | **Fonctionnement** |  | 0,210 | 0,340 | 0,470 |
-| | **Investissement** |  | 0,150 | 0,300 | 0,450 |
-| | **Transferts et pertes fiscales** |  | 0,150 | 0,300 | 0,450 |
-| **Total dépenses au sens large** | |  | **0,510** | **0,940** | **1,370** |
-| **Recettes et économies** | |  | **0,500** | **0,800** | **1,100** |
+| | **Fonctionnement** | | 0,210 | 0,340 | 0,470 |
+| | **Investissement** | | 0,150 | 0,300 | 0,450 |
+| | **Transferts et pertes fiscales** | | 0,150 | 0,300 | 0,450 |
+| **Total dépenses au sens large** | | | **0,510** | **0,940** | **1,370** |
+| **Recettes et économies** | | | **0,500** | **0,800** | **1,100** |
 | **Solde net croisé** | | R + E − F − I − T | **-0,870** | **-0,140** | **0,590** |
 
 **Solde net central de -0,140 Md€/an.** Confiance faible, compte tenu des assiettes à reconstituer.
@@ -170,7 +180,7 @@ La surtaxe de phase 1 représente 1 000 € nets sur 200 000, 300 000 puis 400 0
 
 ---
 
-### 5.3. Variante B — Service public foncier et coopératif unifié (`service_public_foncier`)
+### 5.3. Variante B — Service public foncier et coopératif unifié (`service-public-foncier`)
 
 **Pourquoi ce choix.** La terre urbaine étant rare, cette variante retire durablement une partie du foncier neuf du marché. Des offices louent le sol à des bailleurs sociaux et des coopératives. La contrepartie est l’immobilisation de fonds publics et une sélection durable des ménages qui accèdent à ces logements.
 
@@ -199,11 +209,11 @@ La cible centrale requiert 100 groupements finançant chacun 300 logements et 12
 | R | IFI additionnel | 2,3 × 20 % × 65 / 80 / 95 % après plafonds et comportements | 0,299 | 0,368 | 0,437 |
 | R | Zonage net des taxes en vigueur | 4 / 8 / 12 milliers de cessions résiduelles × 100 000 € de gains × 10 % | 0,040 | 0,080 | 0,120 |
 | R | Redevances de sol | 2 / 3 / 4 de terrains déjà loués × 1,5 % | 0,030 | 0,045 | 0,060 |
-| | **Fonctionnement** |  | 0,192 | 0,258 | 0,324 |
-| | **Investissement** |  | 1,000 | 1,500 | 2,000 |
-| | **Transferts et pertes fiscales** |  | 1,646 | 2,224 | 2,802 |
-| **Total dépenses au sens large** | |  | **2,838** | **3,982** | **5,126** |
-| **Recettes et économies** | |  | **0,369** | **0,493** | **0,617** |
+| | **Fonctionnement** | | 0,192 | 0,258 | 0,324 |
+| | **Investissement** | | 1,000 | 1,500 | 2,000 |
+| | **Transferts et pertes fiscales** | | 1,646 | 2,224 | 2,802 |
+| **Total dépenses au sens large** | | | **2,838** | **3,982** | **5,126** |
+| **Recettes et économies** | | | **0,369** | **0,493** | **0,617** |
 | **Solde net croisé** | | R + E − F − I − T | **-4,757** | **-3,489** | **-2,221** |
 
 **Solde net central de -3,489 Md€/an.** Confiance faible, compte tenu des assiettes à reconstituer.
@@ -221,7 +231,7 @@ Les frais de contrôle restent publics dans les deux cas. Avec offices hors APU,
 
 ---
 
-### 5.4. Variante C — Subsidiarité incitative et stabilité réglementaire (`subsidiarite_incitative`)
+### 5.4. Variante C — Subsidiarité incitative et stabilité réglementaire (`subsidiarite-incitative`)
 
 **Pourquoi ce choix.** La paralysie peut venir du calendrier des dépenses locales et de l’instabilité des aides. La commune garde le choix de construire. Le programme rémunère l’accueil additionnel, sécurise les engagements déjà signés et laisse au bailleur une part du risque d’exploitation. L’inconvénient est clair pour les candidats au logement dans les villes riches qui refuseront l’offre.
 
@@ -244,11 +254,11 @@ Les frais de contrôle restent publics dans les deux cas. Avec offices hors APU,
 | F | Instruction, mesure et contrôle | 500 / 800 / 1 100 postes équipés × 100 000 € | 0,050 | 0,080 | 0,110 |
 | F | Intermédiation contractuelle | 4 / 6 / 8 milliers de places × 10 000 € | 0,040 | 0,060 | 0,080 |
 | R | TVA nette des pertes associées | 8 / 10 / 12 Md€ HT de travaux × 10 points, moins 3 % / 2 % / 1,5 % des mêmes assiettes (0,240 / 0,200 / 0,180 Md€) | 0,560 | 0,800 | 1,020 |
-| | **Fonctionnement** |  | 0,090 | 0,140 | 0,190 |
-| | **Investissement** |  | 0,400 | 0,825 | 1,350 |
-| | **Transferts et pertes fiscales** |  | 0,284 | 0,526 | 0,768 |
-| **Total dépenses au sens large** | |  | **0,774** | **1,491** | **2,308** |
-| **Recettes et économies** | |  | **0,560** | **0,800** | **1,020** |
+| | **Fonctionnement** | | 0,090 | 0,140 | 0,190 |
+| | **Investissement** | | 0,400 | 0,825 | 1,350 |
+| | **Transferts et pertes fiscales** | | 0,284 | 0,526 | 0,768 |
+| **Total dépenses au sens large** | | | **0,774** | **1,491** | **2,308** |
+| **Recettes et économies** | | | **0,560** | **0,800** | **1,020** |
 | **Solde net croisé** | | R + E − F − I − T | **-1,748** | **-0,691** | **0,246** |
 
 **Solde net central de -0,691 Md€/an.** Confiance faible, compte tenu des assiettes à reconstituer.
@@ -263,7 +273,7 @@ Pour la TVA, les 2,465 Md€ [P16, P27] représentent l’impact estimé sur le 
 
 ---
 
-### 5.5. Variante D — Sobriété foncière et réallocation du stock existant (`sobriete_reallocation`)
+### 5.5. Variante D — Sobriété foncière et réallocation du stock existant (`sobriete-reallocation`)
 
 **Pourquoi ce choix.** La priorité sous objectif de zéro artificialisation nette (ZAN) en 2050 est de réemployer le bâti situé là où existent des emplois et des services. Cette variante privilégie les copropriétés, la transformation d’immeubles tertiaires et la mobilité résidentielle. Elle assume moins de maisons neuves en extension et le risque que les prix montent au profit des propriétaires déjà installés.
 
@@ -291,11 +301,11 @@ L’étude ministérielle [P25] retient 2 550 € HT/m² habitable de travaux en
 | T | Réduction ciblée de DMTO | 4 / 6 / 8,4 de droits de résidence principale × 3 % | 0,120 | 0,180 | 0,252 |
 | R | Plus-values de résidences secondaires | 40 / 60 / 80 milliers de ventes × 20 / 25 / 30 k€ de gain nouvellement imposé × 19 % | 0,152 | 0,285 | 0,456 |
 | R | THRS communale supplémentaire | 200 / 400 / 600 milliers de rôles nets × 1 000 € de cotisation × 20 points | 0,040 | 0,080 | 0,120 |
-| | **Fonctionnement** |  | 0,130 | 0,220 | 0,310 |
-| | **Investissement** |  | 0,000 | 0,000 | 0,000 |
-| | **Transferts et pertes fiscales** |  | 0,835 | 1,620 | 2,442 |
-| **Total dépenses au sens large** | |  | **0,965** | **1,840** | **2,752** |
-| **Recettes et économies** | |  | **0,192** | **0,365** | **0,576** |
+| | **Fonctionnement** | | 0,130 | 0,220 | 0,310 |
+| | **Investissement** | | 0,000 | 0,000 | 0,000 |
+| | **Transferts et pertes fiscales** | | 0,835 | 1,620 | 2,442 |
+| **Total dépenses au sens large** | | | **0,965** | **1,840** | **2,752** |
+| **Recettes et économies** | | | **0,192** | **0,365** | **0,576** |
 | **Solde net croisé** | | R + E − F − I − T | **-2,560** | **-1,475** | **-0,389** |
 
 **Solde net central de -1,475 Md€/an.** Confiance faible, compte tenu des assiettes à reconstituer.
@@ -314,20 +324,28 @@ Les ventes de résidences secondaires supposent 80 / 100 / 125 milliers de cessi
 
 ### 6.1 Synthèse comparative des quatre variantes (Md€ constants 2026/an, horizon 5 ans)
 
+Les volumes de 2031 sont des hypothèses centrales de programme. Pour comparer les résultats, l’unité commune est le ménage effectivement logé dans le bassin où il cherche à vivre. Le bilan doit préciser la taille du logement, son coût pour l’occupant, l’accès aux emplois et aux services, ainsi que la situation des ménages restés en attente. Les financements, les places ouvertes et les livraisons primées renseignent chacun une étape différente.
+
 | Critère | **A. Choc d'offre libéral-géorgiste** | **B. Service public foncier** | **C. Subsidiarité incitative** | **D. Sobriété et réallocation** |
 |---|---|---|---|---|
-| Gouvernance | Droits nationaux, instruction communale | Offices métropolitains | Contrats communaux volontaires | Inventaire local et ZAN national |
-| Unité d’exécution centrale | 20 000 livraisons additionnelles | 30 000 financements neufs | 50 000 livraisons primées | 2 000 transformations financées |
+| Accès au logement et localisation | Plus d’offre privée près des gares. Suivre le loyer d’entrée et le reste à vivre après expiration du filet. | Plus de logements abordables sous plafonds. Suivre l’attente des primo-demandeurs et des familles par taille demandée, ainsi que la desserte des sites retenus. | Offre supplémentaire là où les maires signent. Comparer les livraisons nettes et la demande non satisfaite dans l’ensemble du bassin, communes non signataires comprises. | Logements réaffectés ou convertis près des services. Suivre les baux signés et les loyers des entrants dans les bassins industriels et littoraux. |
+| Sortie du sans-abrisme et stabilité | 6 000 places UCSD en parc privé diffus au centre. | 10 000 places UCSD en contingent public au centre. | 6 000 places d’intermédiation contractuelle au centre. | 12 000 places d’intermédiation en logements vacants réhabilités au centre, hors copropriétés et conversions déjà comptées. |
+| Liberté résidentielle et adéquation du parc | Choix accru si les logements sont livrés et accessibles. Un déménagement peut exposer le locataire à un saut de loyer. | Bail abordable pour les attributaires. Les délais de mutation peuvent empêcher une famille d’obtenir la taille nécessaire. | Le choix de construire reste communal. Un refus peut éloigner le ménage de son emploi ou de ses proches. | Échanges et déménagements volontaires vers des logements adaptés. Vérifier la proximité des aidants et l’effet du surloyer sur le revenu conservé après une hausse de salaire. |
+| Gouvernance et maîtrise du sol | Droits nationaux de bâtir, instruction communale et propriété privée. | Offices métropolitains propriétaires du sol, loué pour 60 à 99 ans. | Contrats communaux volontaires et maintien du pouvoir de refus. | Inventaire local dans l’enveloppe nationale du ZAN, avec priorité au bâti existant. |
+| Qualité de vie | Vérifier les places scolaires, la desserte et le confort d’été des quartiers densifiés. | Vérifier la proximité des écoles et des soins, le coût d’entretien et l’adéquation des logements attribués. | Mesurer le confort après isolation et la disponibilité des équipements à la remise des clés. | Suivre la sécurité des copropriétés, le confort d’hiver et d’été après travaux et le retour des occupants relogés temporairement. |
+| Empreinte écologique et densité | Déplacements potentiellement réduits autour des gares, risque de chaleur urbaine. Suivre les logements nets par hectare et la pleine terre conservée. | Densité possible sur les terrains maîtrisés. Mesurer le sol consommé et le carbone du neuf, y compris en périphérie. | Examiner les hectares de friches réemployés et les consommations réelles après rénovation en tenant compte du confort retrouvé. | Sols préservés par le réemploi, travaux parfois lourds. Rapprocher hectares consommés, surfaces réellement transformées et logements livrés. |
+| Unité d’exécution centrale | 20 000 livraisons additionnelles. | 30 000 financements neufs en 2031. La cohorte financée en 2029 donnerait 16 200 livraisons en 2031. | 50 000 livraisons primées. Avec 25 % d’aubaine résiduelle, 37 500 seraient induites. | 2 000 transformations financées. La cohorte 2031 serait livrée en 2033 sous l’hypothèse de deux ans de travaux. |
+| Capacité d’exécution et délai | Deux ans entre permis et livraison. Certifier les réseaux et vérifier la capacité d’instruction et de jugement. | Deux ans après financement, hors portage. Vérifier les terrains, les fonds propres des bailleurs et les capacités de chantier. | La commune avance les dépenses d’équipement avant remboursement. Vérifier les coûts marginaux sur facture et les déplacements d’opérations entre communes. | Diagnostic avant conversion et réhabilitation. Vérifier les accords des propriétaires, les votes de copropriété, les équipes locales et les relogements temporaires. |
+| Risque politique | Opposition des riverains et difficultés de liquidité des propriétaires, notamment retraités. | Attente des non-attributaires et contestation des impôts. | Refus des maires et travail dissimulé sur les travaux. | Tensions sur les prix dans les métropoles et sur le littoral. |
+| Indicateur de révision | Livraisons nettes et impayés. | Couverture des charges par le loyer et files d’attente. | Logements induits hors aubaine. | Actes vérifiés et sites effectivement convertibles. |
 | **Fonctionnement** | 0,210 / 0,340 / 0,470 | 0,192 / 0,258 / 0,324 | 0,090 / 0,140 / 0,190 | 0,130 / 0,220 / 0,310 |
 | **Investissement** | 0,150 / 0,300 / 0,450 | 1,000 / 1,500 / 2,000 | 0,400 / 0,825 / 1,350 | 0,000 / 0,000 / 0,000 |
 | **Transferts et pertes fiscales** | 0,150 / 0,300 / 0,450 | 1,646 / 2,224 / 2,802 | 0,284 / 0,526 / 0,768 | 0,835 / 1,620 / 2,442 |
 | **Dépenses au sens large** | 0,510 / 0,940 / 1,370 | 2,838 / 3,982 / 5,126 | 0,774 / 1,491 / 2,308 | 0,965 / 1,840 / 2,752 |
 | **Recettes et économies** | 0,500 / 0,800 / 1,100 | 0,369 / 0,493 / 0,617 | 0,560 / 0,800 / 1,020 | 0,192 / 0,365 / 0,576 |
 | **Solde net croisé** | -0,870 / -0,140 / 0,590 | -4,757 / -3,489 / -2,221 | -1,748 / -0,691 / 0,246 | -2,560 / -1,475 / -0,389 |
-| Délai à surveiller | Deux ans entre permis et livraison | Deux ans après financement, hors portage | Livraison puis contrôle du bassin | Diagnostic avant conversion et réhabilitation |
-| Effet carbone incertain | Moins de déplacements, chaleur urbaine possible | Densité et carbone du neuf | Rénovation et confort retrouvé | Sols préservés, travaux lourds |
-| Risque politique | Retraités et riverains | File des non-attributaires et impôts | Refus des maires et travail dissimulé | Tension métropolitaine et littoral |
-| Indicateur de révision | Livraisons nettes et impayés | Couverture du loyer et files d’attente | Logements induits hors aubaine | Actes vérifiés et sites convertibles |
+
+Pour le relogement, comparer à 12 et 24 mois les personnes toujours en logement durable, celles revenues en hébergement ou à la rue et celles dont la situation est inconnue. Présenter ces résultats séparément pour UCSD et l’intermédiation, selon la situation à l’entrée. Les publics et l’intensité de l’accompagnement diffèrent. Pour la suppression de la RLS en B, suivre aussi le reste à charge des ménages en place. Dans l’hypothèse centrale du § 5.3, les bailleurs récupèrent 0,900 Md€ de loyers et les APL rétablies en couvrent 0,784 Md€. L’écart de 0,116 Md€ se répartit entre les ménages selon leur droit à l’APL et la réduction dont ils bénéficiaient.
 
 **Passage aux comptes publics.** Les soldes sont invariants quand on reclasse une économie en moindre dépense ou une perte fiscale en moindre recette. Dans les fourchettes comptables, les minima de recettes soustraient les pertes maximales, et inversement. Les mêmes bornes croisées de solde sont ainsi conservées.
 

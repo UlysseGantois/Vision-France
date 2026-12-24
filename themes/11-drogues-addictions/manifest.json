@@ -1,158 +1,113 @@
 {
   "theme_id": "11-drogues-addictions",
   "titre": "Drogues et addictions",
-  "date_generation": "2026-12-23",
+  "date_generation": "2026-12-21",
   "diagnostic_france": {
-    "constat_synthetique": "En 2025, les services de sécurité ont enregistré 309 800 mises en cause pour usage de stupéfiants, avec des personnes pouvant apparaître plusieurs fois. La Cour des comptes relève les limites de l’amende forfaitaire et de son recouvrement. Son bilan ne permet pas de trancher l’effet causal de la pénalisation sur la consommation. En parallèle, l’IGAS relève deux mois d’attente en moyenne pour voir un soignant spécialisé. L’accise sur le vin tranquille reste à 4,19 €/hl en 2026, soit 3,14 centimes par bouteille de 75 cl. Le choix du programme porte sur l’usage des moyens policiers, la capacité de soin et le prix des produits légaux.",
+    "constat_synthetique": "En France, l’expérimentation du cannabis à 16 ans a reculé entre 2015 et 2024. L’effet propre des sanctions sur cette évolution reste incertain. Les personnes qui sollicitent un centre spécialisé attendent en moyenne deux mois avant un rendez-vous soignant. Les données disponibles renseignent mieux les contrôles que les violences liées au trafic, leur déplacement ou la continuité des soins. Les quatre variantes arbitrent entre dissuasion pénale, accès aux soins, contrôle public de l’offre et autonomie des adultes. Les références et les chiffrages proviennent du dossier fourni, mis à jour le 23 décembre 2026, après la date de génération demandée. Le format de sortie imposé utilise des noms de champs et une nomenclature thématique différents du schéma fourni. Les identifiants des variantes suivent la demande explicite.",
     "chiffres_cles": [
       {
-        "indicateur": "Coût social, tabac / alcool / drogues illicites",
-        "valeur": "156 / 102 / 7,7 Md€ de 2019, dont la majeure partie correspond aux pertes de bien-être",
-        "annee": "2019",
-        "source": "Kopp, OFDT (2023), Coût social des drogues, tableau p. 9",
-        "url": "https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf"
+        "indicateur": "Expérimentation du cannabis à 16 ans en France",
+        "valeur": "31 % en 2015 et 8,4 % en 2024",
+        "annee": "2015–2024",
+        "source": "OFDT (2025), enquête ESPAD 2024, usages à 16 ans",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2025-09/tendances_espad_resultats_europe_2024.pdf"
       },
       {
-        "indicateur": "Effet sur les finances publiques, même ordre",
-        "valeur": "−1,691 / −3,332 / −2,042 Md€, y compris pensions non versées",
-        "annee": "2019",
-        "source": "Kopp, OFDT (2023), Coût social des drogues, tableau p. 9",
-        "url": "https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf"
-      },
-      {
-        "indicateur": "Vies perdues retenues par le modèle, même ordre",
-        "valeur": "73 189 / 41 080 / 1 230, estimations reprises pour cet exercice",
-        "annee": "2019",
-        "source": "Kopp, OFDT (2023), Coût social des drogues, tableau p. 9",
-        "url": "https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf"
-      },
-      {
-        "indicateur": "Tabagisme quotidien déclaré des 18–75 ans en France hexagonale",
-        "valeur": "25 % en 2021 puis 18 % en 2024",
-        "annee": "2021–2024",
-        "source": "Santé publique France (2025), Baromètre 2024, tabagisme",
-        "url": "https://www.santepubliquefrance.fr/tabac/rapportsynthese/tabagisme-usage-envie-darreter-et-tentatives-darret-barometre-de-sante-publique-france-resultats-de"
-      },
-      {
-        "indicateur": "Alcool pur mis en vente par habitant de 15 ans ou plus",
-        "valeur": "10,35 puis 9,75 puis 9,39 L. En 2025, 4,81 L de vin et 2,46 L de bière en équivalent pur",
-        "annee": "2023–2025",
-        "source": "OFDT (2026), bilan alcool 2025, tableau p. 4",
-        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-11/note-bilan-alcool_2025_0.pdf"
-      },
-      {
-        "indicateur": "Accises sur les boissons",
-        "valeur": "Vin tranquille 4,19 €/hl, bière au taux normal 8,10 €/hl/degré. Taxe prémix spécifique de 3 ou 11 €/dL d’alcool pur selon catégorie",
-        "annee": "2026",
-        "source": "DGDDI (2026), droits des alcools et boissons alcooliques",
-        "url": "https://www.douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques"
-      },
-      {
-        "indicateur": "Tabac consommé hors fiscalité nationale",
-        "valeur": "17,7 % en estimation centrale, dont achats transfrontaliers. Cette part ne mesure pas la seule contrebande",
-        "annee": "2023",
-        "source": "Douane (2025), enquête TAFE sur le tabac hors fiscalité",
-        "url": "https://www.douane.gouv.fr/actualites/etude-tafe-2025-177-du-tabac-echappe-la-fiscalite-nationale"
-      },
-      {
-        "indicateur": "Résine et herbe de cannabis",
-        "valeur": "Résine à 8 €/g et 29,6 % de THC en moyenne dans les saisies. Herbe à 10 €/g et 14,3 %. Les lots achetés et saisis peuvent différer",
-        "annee": "2024",
-        "source": "OFDT (2026), L’offre de stupéfiants en France en 2024, p. 11–12",
-        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-02/note-offre-stupefiants-2024.pdf"
-      },
-      {
-        "indicateur": "Taille des marchés de cannabis et de cocaïne en France",
-        "valeur": "Cannabis, 397 tonnes et 2,7 Md€. Cocaïne, 47 tonnes et 3,1 Md€. Estimations centrales de marchés clandestins",
-        "annee": "2023",
-        "source": "OFDT (2025), taille des marchés illicites, 2010–2023",
-        "url": "https://www.ofdt.fr/publication/2025/taille-des-marches-des-drogues-illicites-en-france-2010-2023-2634"
-      },
-      {
-        "indicateur": "Mises en cause enregistrées pour usage de stupéfiants",
-        "valeur": "309 800, en hausse de 7 % sur un an. Ce flux dépend des pratiques de contrôle",
-        "annee": "2025",
-        "source": "SSMSI (2026), atlas national 2025, usage de stupéfiants",
-        "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-07/Atlas_NAT.pdf"
-      },
-      {
-        "indicateur": "Amendes forfaitaires délictuelles (AFD)",
-        "valeur": "499 900 tous délits en 2024. Sur la période étudiée, 34,6 % de paiements au stade forfaitaire pour usage de stupéfiants, contre 24,1 % globalement",
-        "annee": "2018–2024 selon délit",
-        "source": "Cour des comptes (2026), bilan des AFD, p. 23, 54 et 59",
-        "url": "https://www.ccomptes.fr/sites/default/files/2026-04/20260415-Bilan-des-amendes-forfaitaires-delictuelles.pdf"
-      },
-      {
-        "indicateur": "Produit brut des jeux (PBJ) en France",
-        "valeur": "13,7 puis 14,1 Md€ sur la même série. +2,92 % sur les arrondis, +3 % publié. Le PBJ ne mesure ni les mises ni les prélèvements",
-        "annee": "2024–2025",
-        "source": "ANJ (2026), bilan économique 2025, graphique p. 4",
-        "url": "https://anj.fr/sites/default/files/2026-04/Bilan%20%C3%A9conomique%202025.pdf"
-      },
-      {
-        "indicateur": "Accès au soin spécialisé",
-        "valeur": "Deux mois en moyenne entre premier contact et rendez-vous soignant en CSAPA. La moyenne peut masquer les attentes les plus longues",
+        "indicateur": "Délai moyen entre le premier contact et un rendez-vous soignant en centre de soins, d’accompagnement et de prévention en addictologie (CSAPA)",
+        "valeur": "Deux mois",
         "annee": "2026",
         "source": "IGAS (2026), amélioration des parcours en addictologie",
         "url": "https://igas.gouv.fr/addictions-ameliorer-les-parcours-de-prise-en-charge"
       },
       {
-        "indicateur": "Enquête des CSAPA",
-        "valeur": "253 centres répondants sur 497, plus de 190 000 patients décrits. La cocaïne motive 4,8 % des premières consultations contre 3,3 % en 2019",
-        "annee": "2024",
-        "source": "OFDT (2026), bilan 2024 des CSAPA",
-        "url": "https://www.ofdt.fr/communique-de-presse/bilan-2024-des-csapa-qui-consulte-en-centre-d-addictologie-et-pourquoi-2709"
+        "indicateur": "Bénéficiaires d’un remboursement de traitement par agonistes opioïdes en ville",
+        "valeur": "155 762 personnes",
+        "annee": "2023",
+        "source": "OFDT (2024), traitements par agonistes opioïdes, bilan 2024",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2025-01/note-bilan-tao-2024_0.pdf"
       },
       {
-        "indicateur": "Coût de la lutte contre le trafic",
-        "valeur": "1,8 Md€ estimés par la Cour, qui souligne les lacunes du suivi des moyens. Périmètre distinct du traitement de l’usage",
-        "annee": "Rapport 2024",
-        "source": "Cour des comptes (2024), OFAST et lutte contre les trafics, p. 66",
-        "url": "https://www.ccomptes.fr/sites/default/files/2024-11/20241127-S2024-1295-OFAST-et-lutte-contre-trafics-de-stupefiants.pdf"
-      },
-      {
-        "indicateur": "Avoirs confisqués, toutes infractions",
-        "valeur": "212 M€ confisqués, dont 145 M€ versés au budget général. L’agence signale aussi 47 M€ versés à la MILDECA",
+        "indicateur": "Mises en cause enregistrées pour usage de stupéfiants",
+        "valeur": "309 800, en hausse de 7 % sur un an. Une même personne peut être comptée plusieurs fois.",
         "annee": "2025",
-        "source": "Ministère de la Justice (2026), bilan AGRASC 2025",
-        "url": "https://www.justice.gouv.fr/actualites/espace-presse/saisies-confiscations-biens-criminels-gerald-darmanin-dresse-bilan-2025-lagrasc"
+        "source": "SSMSI (2026), Atlas national 2025, usage de stupéfiants",
+        "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-07/Atlas_NAT.pdf"
+      },
+      {
+        "indicateur": "Amendes forfaitaires délictuelles émises pour usage de stupéfiants",
+        "valeur": "162 945 en 2023 et 194 921 en 2024",
+        "annee": "2023–2024",
+        "source": "Direction du Budget (2026), PLF 2027, politique des drogues, données ANTAI, p. 73",
+        "url": "https://www.budget.gouv.fr/documentation/file-download/34495"
+      },
+      {
+        "indicateur": "Taille estimée des marchés clandestins de cannabis et de cocaïne",
+        "valeur": "Cannabis, 397 tonnes et 2,7 Md€. Cocaïne, 47 tonnes et 3,1 Md€. Estimations centrales.",
+        "annee": "2023",
+        "source": "OFDT (2025), Taille des marchés des drogues illicites en France, 2010–2023",
+        "url": "https://www.ofdt.fr/publication/2025/taille-des-marches-des-drogues-illicites-en-france-2010-2023-2634"
+      },
+      {
+        "indicateur": "Prix au gramme et teneur moyenne en THC dans les saisies de cannabis",
+        "valeur": "Résine à 8 €/g et 29,6 % de THC. Herbe à 10 €/g et 14,3 %. Les lots saisis peuvent différer des lots achetés.",
+        "annee": "2024",
+        "source": "OFDT (2026), L’offre de stupéfiants en France en 2024, p. 11–12",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-02/note-offre-stupefiants-2024.pdf"
+      },
+      {
+        "indicateur": "Alcool pur mis en vente par habitant de 15 ans ou plus",
+        "valeur": "10,35 L en 2023, 9,75 L en 2024 et 9,39 L en 2025, dont 4,81 L de vin et 2,46 L de bière en équivalent alcool pur en 2025",
+        "annee": "2023–2025",
+        "source": "OFDT (2026), bilan alcool 2025, tableau p. 4",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2026-11/note-bilan-alcool_2025_0.pdf"
+      },
+      {
+        "indicateur": "Part estimée du tabac consommé hors fiscalité nationale",
+        "valeur": "17,7 % en estimation centrale, achats transfrontaliers compris",
+        "annee": "2023",
+        "source": "Douane (2025), enquête TAFE sur le tabac hors fiscalité nationale",
+        "url": "https://www.douane.gouv.fr/actualites/etude-tafe-2025-177-du-tabac-echappe-la-fiscalite-nationale"
+      },
+      {
+        "indicateur": "Produit brut des jeux en France",
+        "valeur": "13,7 Md€ en 2024 et 14,1 Md€ en 2025",
+        "annee": "2024–2025",
+        "source": "ANJ (2026), bilan économique 2025, graphique p. 4",
+        "url": "https://anj.fr/sites/default/files/2026-04/Bilan%20%C3%A9conomique%202025.pdf"
+      },
+      {
+        "indicateur": "Vies perdues attribuées au tabac, à l’alcool et aux drogues illicites dans le modèle de coût social",
+        "valeur": "Respectivement 73 189, 41 080 et 1 230. La dernière estimation inclut d’autres décès que les seules surdoses.",
+        "annee": "2019",
+        "source": "Pierre Kopp, OFDT (2023), Le coût social des drogues, tableau p. 9",
+        "url": "https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf"
       }
     ],
     "idees_recues_debunkees": [
       {
-        "idee_recue": "Les taxes sur le tabac et l’alcool rapportent net à l’État.",
-        "realite_empirique": "En 2019, Kopp impute à l’alcool 7,849 Md€ de traitements et 4 Md€ de taxes. Même avec les pensions non versées, le coût public reste de 3,332 Md€ pour l’alcool et de 1,691 Md€ pour le tabac. Le rendement marginal d’une nouvelle taxe dépend des achats après hausse.",
-        "source": "Kopp, OFDT (2023), Coût social des drogues, tableau p. 9"
+        "idee_recue": "La répression explique à elle seule le recul du cannabis chez les adolescents.",
+        "realite_empirique": "Entre 2015 et 2024, l’expérimentation du cannabis à 16 ans est passée de 31 % à 8,4 %. Le tabagisme quotidien au même âge a aussi reculé, de 16 % à 3,1 %. Ces séries descriptives laissent ouverte la contribution propre des sanctions.",
+        "source": "OFDT (2025), ESPAD 2024. https://www.ofdt.fr/sites/ofdt/files/2025-09/tendances_espad_resultats_europe_2024.pdf"
       },
       {
-        "idee_recue": "Tout achat de tabac hors réseau est de la contrebande.",
-        "realite_empirique": "L’écart estimé de 17,7 % inclut des achats frontaliers. Un contrôle douanier ne peut donc récupérer mécaniquement toutes les recettes théoriques. Les ventes chez les buralistes et la prévalence doivent être suivies séparément.",
-        "source": "Douane (2025), enquête TAFE sur le tabac hors fiscalité"
+        "idee_recue": "Les taxes sur l’alcool et le tabac couvrent leurs coûts pour les administrations publiques.",
+        "realite_empirique": "Pour 2019, le modèle de Kopp estime une charge publique nette de 3,332 Md€ pour l’alcool et de 1,691 Md€ pour le tabac, après prise en compte des recettes fiscales et des pensions non versées du fait des décès précoces.",
+        "source": "Pierre Kopp, OFDT (2023), Le coût social des drogues, p. 9. https://www.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf"
       },
       {
-        "idee_recue": "La répression suffit à expliquer le recul du cannabis adolescent.",
-        "realite_empirique": "À 16 ans, l’expérimentation recule de 31 % à 8,4 % entre 2015 et 2024. Sur la même période, le tabagisme quotidien baisse lui aussi de 16 % à 3,1 %. Les deux évolutions descriptives ne permettent pas d’isoler l’effet de la loi sur les stupéfiants.",
-        "source": "OFDT (2025), ESPAD 2024, usages à 16 ans"
+        "idee_recue": "Tout achat de tabac hors du réseau français relève de la contrebande.",
+        "realite_empirique": "L’estimation de 17,7 % de consommation hors fiscalité française inclut des achats frontaliers licites. Le rendement des contrôles dépend de la part frauduleuse et des changements de comportement des acheteurs.",
+        "source": "Douane (2025), enquête TAFE. https://www.douane.gouv.fr/actualites/etude-tafe-2025-177-du-tabac-echappe-la-fiscalite-nationale"
       },
       {
-        "idee_recue": "Les drogues illicites coûtent collectivement plus cher que l’alcool.",
-        "realite_empirique": "Le modèle français de 2019 donne 102 Md€ pour l’alcool et 7,7 Md€ pour les drogues illicites. La fréquence d’exposition pèse dans cet écart. Ni le danger par usage ni l’ensemble des dégâts de l’emprise criminelle ne s’en déduisent.",
-        "source": "Kopp, OFDT (2023), Coût social des drogues, tableau p. 9"
+        "idee_recue": "La hausse des saisies prouve que les produits deviennent plus difficiles à obtenir.",
+        "realite_empirique": "Les saisies dépendent des contrôles et des routes empruntées. Le prix de la résine rapporté au gramme de THC est passé de 38 € en 2012 à 27 € en 2024. L’évaluation doit aussi suivre la teneur, l’accès déclaré et les violences.",
+        "source": "OFDT (2026), L’offre de stupéfiants en France en 2024, p. 11–12. https://www.ofdt.fr/sites/ofdt/files/2026-02/note-offre-stupefiants-2024.pdf"
       },
       {
-        "idee_recue": "Toute dépénalisation fait exploser l’usage chez les jeunes.",
-        "realite_empirique": "La méta-analyse américaine distingue légalisation médicale et récréative. Les résultats sur la seconde appellent une surveillance des jeunes adultes, mais ne permettent pas de prédire une réforme qui laisse l’offre interdite.",
-        "source": "Pawar et al. (2024), JAACAP, méta-analyse cannabis et jeunes aux États-Unis"
-      },
-      {
-        "idee_recue": "La consommation en détention mesure le nombre de condamnations pour usage.",
-        "realite_empirique": "Dans ESSPRI, 26 % des détenus interrogés déclarent un usage quotidien de cannabis en détention. L’enquête décrit une consommation, sans identifier le motif judiciaire de l’incarcération. Elle justifie un accès au soin en prison.",
-        "source": "OFDT (2024), ESSPRI, santé et substances en prison"
-      },
-      {
-        "idee_recue": "Multiplier les saisies suffit à mesurer la raréfaction de l’offre.",
-        "realite_empirique": "Un tonnage saisi reflète aussi les moyens déployés et les routes empruntées. Le prix de la résine rapporté au gramme de THC est passé de 38 à 27 € entre 2012 et 2024. Il faut suivre ensemble prix, teneurs, consommations et violences.",
-        "source": "OFDT (2026), L’offre de stupéfiants en France en 2024, p. 11–12"
+        "idee_recue": "Le nombre de personnes mises en cause permet de calculer directement les recettes des amendes.",
+        "realite_empirique": "Les mises en cause, les actes émis et les paiements correspondent à des étapes différentes. Pour l’usage, la Cour relève 34,6 % de paiements au stade forfaitaire sur la période étudiée. Le recouvrement futur dépend notamment du tarif et de la solvabilité.",
+        "source": "Cour des comptes (2026), Le bilan des amendes forfaitaires délictuelles, p. 23, 54 et 59. https://www.ccomptes.fr/sites/default/files/2026-04/20260415-Bilan-des-amendes-forfaitaires-delictuelles.pdf"
       }
     ]
   },
@@ -160,58 +115,57 @@
     {
       "id": "dissuasion-patrimoniale-ciblee",
       "nom": "Dissuasion patrimoniale ciblée",
-      "axe_strategique": "Prohibition maintenue et enquête patrimoniale",
-      "vision_directrice": "Cette doctrine assume le refus normatif de banaliser par la loi des substances addictives. Elle parie sur l’exécution des décisions et la perte des profits. Sa réussite se juge au nombre de dossiers patrimoniaux aboutis et à la baisse durable des violences dans les bassins ciblés. À défaut, l’augmentation des saisies et des procédures peut simplement signaler un surcroît d’activité administrative.",
+      "axe_strategique": "Maintenir l’interdit pénal, individualiser la sanction et cibler les profits des réseaux violents.",
+      "vision_directrice": "L’État conserve la sanction de l’usage et concentre les nouveaux moyens sur les patrimoines criminels et les ports. La réussite se juge à la baisse durable des violences dans les bassins ciblés et voisins, rapprochée du prix, de la teneur et de la disponibilité des produits.",
       "mecanismes_concrets": [
         {
-          "nom": "Frappe patrimoniale et contrôles portuaires",
-          "description": "Dans le prolongement de la loi de 2025 et du PNACO, recruter 150 enquêteurs financiers et numériques avec une grille ciblée et 300 douaniers. Couvrir Le Havre, Marseille, Dunkerque et l’arc antillais. Audits anticorruption, rotation des équipes sensibles et contrôles mobiles sur les itinéraires de substitution.",
-          "instrument": "investissement_public"
+          "nom": "Enquêtes patrimoniales et contrôles portuaires",
+          "description": "Recruter 150 enquêteurs financiers et numériques et 300 douaniers. Équiper Le Havre, Marseille, Dunkerque et l’arc antillais, organiser la rotation des équipes sensibles et contrôler les routes de substitution.",
+          "instrument": "organisation_etat"
         },
         {
-          "nom": "Dissuasion graduée",
-          "description": "Remplacer l’AFD d’usage par un examen individuel. Au premier constat, le parquet privilégie un avertissement lorsque les conditions légales sont réunies. En cas de répétition, le juge peut prononcer un jour-amende proportionné aux ressources ou proposer un travail d’intérêt général (TIG) avec accord. L’orientation vers une injonction thérapeutique dépend d’une évaluation médicale et d’un créneau disponible. La loi garantit contestation et individualisation.",
+          "nom": "Réponse judiciaire graduée",
+          "description": "Remplacer l’amende forfaitaire pour usage par un examen individuel. Prévoir un avertissement quand la loi le permet, puis un jour-amende adapté aux ressources ou un travail d’intérêt général avec accord. Conditionner l’orientation thérapeutique à un avis médical et à une place disponible.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Coopération numérique et tabac",
-          "description": "Coopération judiciaire ciblée sur les métadonnées légalement accessibles, les flux financiers et les livraisons par drones, sans affaiblissement du chiffrement. Des équipes communes suivent les reports vers les ports voisins. Contrôle de traçabilité du tabac avec les buralistes, sans quota de redressement ni restriction indifférenciée des achats licites.",
+          "nom": "Coopération transfrontalière et traçabilité du tabac",
+          "description": "Coordonner les enquêtes judiciaires sur les flux financiers et les déplacements entre ports. Tracer les demandes ciblées de données et préserver le chiffrement. Associer les buralistes au contrôle des produits en distinguant achats licites et fraude.",
           "instrument": "diplomatie_ue"
         },
         {
-          "nom": "Publicité des jeux",
-          "description": "Fixer par la loi les plages et publics protégés, plafonner les bonus d’acquisition et confier à l’ANJ un contrôle des campagnes. Révision à deux ans selon l’exposition des mineurs et les reports vers des sites sans agrément. La contribution existante de 15 % ne procure aucune recette supplémentaire.",
+          "nom": "Encadrement des promotions de jeux",
+          "description": "Définir dans la loi les publics et horaires protégés, plafonner les bonus d’acquisition et confier les contrôles à l’Autorité nationale des jeux. Réexaminer après deux ans l’exposition des mineurs et les reports vers les sites illégaux.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Prévention scolaire et socle opioïdes",
-          "description": "Déployer *Unplugged* au collège dans les zones prioritaires et évaluer séparément *Good Behavior Game* au primaire. Maintenir les traitements de substitution et développer la naloxone à emporter, notamment en sortie de détention, sans extension des HSA.",
+          "nom": "Prévention scolaire et continuité des traitements",
+          "description": "Former les équipes des collèges prioritaires au programme Unplugged, évaluer séparément la prévention au primaire et développer la remise de naloxone avec formation, notamment à la sortie de détention.",
           "instrument": "investissement_public"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Belgique et Pays-Bas",
-          "politique": "Surveillance des ports européens",
-          "resultat_observe": "De janvier 2019 à juin 2024, environ 443 tonnes de cocaïne saisies à Anvers et 181 à Rotterdam. Données incomplètes en 2024. Un report vers le fret routier, aérien ou des ports secondaires peut masquer le trafic.",
-          "condition_transposition_france": "En France, inclure l’outre-mer et suivre délais de dédouanement, prix et pureté en plus des saisies.",
+          "politique": "Surveillance des grands ports et suivi des saisies de cocaïne.",
+          "resultat_observe": "De janvier 2019 à juin 2024, environ 443 tonnes ont été saisies à Anvers et 181 à Rotterdam. La couverture de 2024 est partielle. Les reports vers d’autres ports, la route ou l’avion compliquent l’interprétation des volumes.",
+          "condition_transposition_france": "Inclure l’outre-mer et les terminaux secondaires. Comparer les temps de transit, la disponibilité, les prix, la pureté et les violences dans les bassins voisins.",
           "source": "EUDA (2025), surveillance des saisies dans les ports européens",
           "url": "https://www.euda.europa.eu/system/files/documents/2025-06/seaports-monitoring-the-eus-floodgates-for-illicit-drugs.pdf"
         },
         {
           "pays": "Espagne",
-          "politique": "Encadrement publicitaire des jeux en ligne",
-          "resultat_observe": "Le Tribunal Supremo annule en avril 2024 plusieurs dispositions du décret de 2020 sur les promotions d’acquisition, les personnalités et les réseaux sociaux. Une restriction mal fondée expose la prévention à un retrait brutal.",
-          "condition_transposition_france": "Fixer précisément dans la loi les publics et les canaux visés puis réexaminer la proportionnalité et le report vers les sites illégaux.",
-          "source": "Tribunal Supremo, Espagne (2024), arrêt du 2 avril sur le RD 958/2020",
+          "politique": "Restrictions sur la publicité et les promotions des jeux instaurées par décret en 2020.",
+          "resultat_observe": "En avril 2024, le Tribunal Supremo a annulé plusieurs dispositions concernant les promotions d’acquisition, les personnalités et les réseaux sociaux. Cet échec juridique a réduit la portée du dispositif.",
+          "condition_transposition_france": "Préciser dans la loi les canaux et publics visés, justifier la proportionnalité des restrictions et mesurer les reports vers les opérateurs sans agrément.",
+          "source": "Tribunal Supremo, Espagne (2024), arrêt du 2 avril sur le décret 958/2020, BOE",
           "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-10500&lang=es"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants possibles, les riverains des ports si les réseaux reculent et les filières viticole et brassicole épargnées par la hausse des droits.",
-        "Perdants, les intermédiaires de blanchiment, les usagers sanctionnés et les diffuseurs et clubs dépendants des promotions de paris.",
-        "V1 coûte 0,588 Md€ au centre et laisse sans réponse fiscale le poids sanitaire de l’alcool.",
-        "Une priorité au contrôle peut aussi écarter des jeunes précaires de l’emploi."
+        "Gagnants possibles, les riverains des ports et des quartiers concernés si les violences reculent durablement, ainsi que les filières viticole et brassicole qui conservent leurs tarifs.",
+        "Perdants, les bénéficiaires du blanchiment, les usagers sanctionnés et les diffuseurs ou clubs sportifs dépendants des promotions de paris.",
+        "Le maintien de la sanction peut compromettre l’insertion de jeunes précaires et éloigner certains usagers des soins. Les contrôles peuvent déplacer le trafic vers les quartiers voisins."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 0.412,
@@ -224,186 +178,165 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] 2031, Md€ 2026 par an. Fonctionnement 0,312 / 0,433 / 0,554, investissement 0,100 / 0,140 / 0,180, transferts 0,000 / 0,000 / 0,000. Soldes croisés -0,774 / -0,588 / -0,402. 450 enquêteurs et douaniers (0,060), scanners et sites (0,140), entretien (0,008), dépôts (0,015), témoins (0,030), 400 ETP judiciaires (0,040), défense (0,015), sécurité pénitentiaire (0,020). Tri 200 000 × 200 €, suivi 60 000 × 2 000 €, CPS 30 000 × 2 000 €, kits 200 000 × 50 €, contrôle 150 ETP × 100 k€. Confiscations définitives nettes 100 × 100 k€ et 25 000 paiements × 200 €, perte d’AFD 200 000 × 500 € × 30 %. Aucun gain sur taxe publicitaire existante. Échéancier central 2027 à 2031 en M€ 2026. Dépenses État 131/221/317/412/503, Sécurité sociale 12/24/41/58/70, communes 0/0/0/0/0. Recettes État -29/-28/-25/-21/-15, Sécurité sociale 0/0/0/0/0, communes 0. Soldes avant gages -172/-273/-383/-491/-588. Gage PLF conditionnel de 0,980 % × 60 Md€ d’IS brut = 588 M€ en 2031. Tout gage relève de 12-fiscalite-finances-publiques, sans addition au solde sectoriel."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026 en 2031, avant financement complémentaire. Fonctionnement de 0,433 et investissements de 0,140, dont 16 scanners à 5 M€ et 15 sites à 4 M€. Les 150 enquêteurs à 160 k€ et 300 douaniers à 120 k€ coûtent 0,060. Les 60 000 parcours à 2 000 € coûtent 0,120 et les 200 000 examens à 200 € coûtent 0,040. Recettes centrales de 100 confiscations définitives à 100 000 € nets et 25 000 paiements à 200 €, diminuées de 200 000 amendes à 500 € avec réalisation de 30 %. Soldes extrêmes de −0,774 et −0,402. Une vente différée des biens ramène le solde central à −0,598."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "neutre",
-          "explication": "Les contrôles peuvent ralentir le fret. Le gain de sûreté n’est pas valorisé."
+          "tendance": "incertain",
+          "explication": "La baisse éventuelle des violences pourrait faciliter l’activité locale. La congestion portuaire et le financement des renforts peuvent absorber ce gain."
         },
         "inflation": {
           "tendance": "neutre",
-          "explication": "Pas de choc fiscal sur les boissons ou le tabac."
+          "explication": "Les tarifs de l’alcool restent au niveau de référence. Un renchérissement du fret dépendrait de la durée des contrôles portuaires."
         },
         "emploi": {
-          "tendance": "neutre",
-          "explication": "450 postes spécialisés et douaniers s’ajoutent aux emplois judiciaires et de prévention, sous réserve de recrutement."
+          "tendance": "positif",
+          "explication": "Les recrutements publics soutiennent directement l’emploi spécialisé. Les vacances de postes et les difficultés d’insertion des personnes sanctionnées limitent le gain net."
         },
         "emissions_ges": {
-          "tendance": "neutre",
-          "explication": "Surcroît de congestion et reports de fret à surveiller."
+          "tendance": "incertain",
+          "explication": "La consommation des équipements et les détours du fret dépendent des itinéraires choisis après renforcement des contrôles."
         },
         "inegalites": {
-          "tendance": "negatif",
-          "explication": "Sanction et dettes peuvent peser sur les jeunes précaires malgré l’individualisation."
+          "tendance": "incertain",
+          "explication": "Une réduction des violences bénéficierait aux quartiers exposés. La concentration des contrôles sur des jeunes précaires peut aggraver leurs difficultés professionnelles."
         }
       },
       "contraintes_juridiques": {
-        "niveau_normatif": "droit_ue_ou_traites",
+        "niveau_normatif": "legislatif",
         "blocages_identifies": [
-          "Décision 2025-885 DC et arrêt Podchasov, contrôle ciblé et débat contradictoire.",
-          "Loi sur les suites de l’usage, l’individualisation et la publicité des jeux. Contrôle de proportionnalité et voies de recours."
+          "Modifier le régime de l’usage et des amendes prévu à l’article L. 3421-1 du code de la santé publique. Garantir l’individualisation, le contradictoire, la contestation et l’accord pour le travail d’intérêt général.",
+          "Encadrer l’accès aux données fiscales et numériques au regard de la décision 2025-885 DC et de l’arrêt Podchasov c. Russie de 2024. Exiger une autorisation ciblée, traçable et contestable.",
+          "Donner une base législative précise aux restrictions publicitaires sur les jeux et en justifier la proportionnalité."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "09-justice-prisons",
-          "condition_requise": "Contrôle des capacités SPIP, TIG, PNACO et protection des témoins.",
+          "condition_requise": "Confirmer les effectifs des juridictions et la capacité des services d’insertion et de probation à suivre les travaux d’intérêt général.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "10-securite-maintien-ordre",
-          "condition_requise": "Grille des 150 spécialistes, moyens douaniers et contrôle conjoint des sites.",
+          "condition_requise": "Recruter et former les enquêteurs spécialisés et organiser les contrôles mobiles sur les itinéraires de repli.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "14-numerique-ia",
-          "condition_requise": "Métadonnées sur autorisation ciblée, traçabilité et protection du chiffrement.",
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Garantir une évaluation médicale et des créneaux avant toute orientation thérapeutique.",
           "criticite": "forte"
         },
         {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Coopération entre ports, pays voisins et pays d’origine.",
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Garantir la traçabilité des demandes judiciaires et la protection du chiffrement.",
           "criticite": "forte"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Voter la compensation entre administrations et, à défaut de redéploiements, un gage résiduel sur l’IS brut. Rendement à actualiser et non acquis.",
-          "criticite": "bloquante"
+          "condition_requise": "Couvrir le besoin central annuel de 0,588 Md€ en 2031 et consolider les renforts avec les budgets de sécurité et de justice.",
+          "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "09-justice-prisons",
-          "nature": "tension",
-          "description": "Enquêtes plus longues et charge des mesures alternatives."
-        },
-        {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "tension",
-          "description": "Injonctions sans effet durable si les CSAPA sont saturés. Maintien du tarif sur le vin."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "Besoin annuel central de 0,588 Md€ à gager."
-        },
-        {
-          "theme_affecte": "15-culture-tourisme-amenagement",
-          "nature": "tension",
-          "description": "Risque de recul du sponsoring des opérateurs."
-        },
-        {
-          "theme_affecte": "06-travail-retraites",
-          "nature": "tension",
-          "description": "Prévenir la désinsertion des jeunes sanctionnés."
-        },
-        {
           "theme_affecte": "04-transports-mobilites",
           "nature": "tension",
-          "description": "Surveiller les temps de transit et les reports de fret."
-        },
-        {
-          "theme_affecte": "17-immigration-integration",
-          "nature": "tension",
-          "description": "Protection des mineurs isolés recrutés."
+          "description": "Les inspections portuaires peuvent allonger le transit et reporter une partie du fret vers des terminaux secondaires."
         },
         {
           "theme_affecte": "02-industrie-souverainete",
           "nature": "synergie",
-          "description": "Maintien de la confiance dans les services chiffrés."
+          "description": "La protection du chiffrement préserve la confiance des entreprises dans les services numériques utilisés pour leurs échanges."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "tension",
+          "description": "Le déplacement du recrutement criminel peut accroître les besoins de protection des mineurs isolés et des passeurs sous contrainte."
+        },
+        {
+          "theme_affecte": "15-culture-tourisme-amenagement",
+          "nature": "tension",
+          "description": "Le plafonnement des promotions de paris fragilise certains contrats de sponsoring sportif."
         }
       ],
       "objections_critiques_integrees": [
-        "Accès aux données sous contrôle judiciaire, sans porte dérobée ni collecte générale d’URL. Les reports hors UE restent possibles.",
-        "Abandon de la SATD automatique. Individualisation et places de soin ou TIG conditionnées aux moyens des SPIP. Risque résiduel d’impayés et de désinsertion.",
-        "Confiscations encaissées uniquement, 0 à 0,020 supplémentaire. Aucune reprise des 145 M€ toutes infractions de 2025, aucune double inscription de la taxe publicité. Coûts des scellés, maintenance et témoins distincts.",
-        "Coopération avec les ports voisins, surveillance des routes de substitution et de la congestion. Risque de hausse des teneurs et de départ des spécialistes."
+        "Évaluer simultanément les violences, le recrutement de mineurs et la disponibilité des produits dans les zones ciblées et voisines. Réviser les créneaux si le transit augmente de plus de 10 % deux trimestres de suite sans gain de détection par contrôle.",
+        "Passer de 10 000 parcours en 2027 à 60 000 en 2031 sous réserve des capacités judiciaires et médicales. Suspendre les équipements dépourvus d’équipe si 20 % des postes spécialisés restent vacants.",
+        "Inscrire uniquement les confiscations définitives nettes après frais et restitutions. Exclure les saisies conservatoires et les affectations déjà comptabilisées.",
+        "Écarter la collecte générale de données et les portes dérobées. Soumettre les demandes ciblées à un contrôle juridictionnel et garantir un recours effectif."
       ]
     },
     {
       "id": "depenalisation-sanitaire-integrale",
       "nom": "Dépénalisation sanitaire intégrale",
-      "axe_strategique": "Offre interdite et réponse sanitaire nationale pour tous les usages",
-      "vision_directrice": "V2 juge prioritaire de rapprocher du soin les personnes à risque, tout en maintenant l’interdiction du commerce du cannabis. L’État accepte le coût politique d’un relèvement du prix des vins ordinaires. L’effet recherché porte sur les usages nocifs, qui peuvent évoluer différemment des volumes taxés. La Suisse et le Portugal éclairent l’organisation des services. L’Oregon rappelle le risque d’une réforme pénale sans solution disponible.",
+      "axe_strategique": "Dépénaliser tous les usages après ouverture des soins et du logement, maintenir l’interdit commercial et relever les accises.",
+      "vision_directrice": "La priorité va aux personnes exposées aux dommages les plus graves. Une date nationale commune de dépénalisation dépend de l’accès effectif aux soins et au logement dans tous les bassins. Le programme assume une hausse du prix des vins ordinaires et mesure les consultations honorées sous trente jours puis la continuité du suivi à six mois.",
       "mecanismes_concrets": [
         {
-          "nom": "Dépénalisation séquencée et commissions",
-          "description": "Remplacer le délit d’usage de toutes les substances et son AFD par une réponse administrative nationale. Déployer une centaine de commissions départementales de dissuasion et d’orientation (CDDO), associant juriste, travailleur social et soignant. Entretien individuel, proposition de rendez-vous, relance par médiateur en cas d’absence, recours indépendant et absence de sanction pour refus d’un traitement. Le trafic et la vente restent pénaux. Sur 309 800 signalements de travail, 200 000 sont issus de l’ancien circuit AFD et 109 800 des autres circuits par hypothèse. Les contacts répétés sont triés sans présumer une récidive. Le volume à quatre heures dépasserait les 210 000 dossiers théoriques. Réserver 20 ETP au contrôle et 680 aux entretiens de 1/4/7 heures dans 60/30/10 % des cas. Charge de 774 500 heures sur 816 000. Tris sous 24 h et entretiens sous 7 jours, 5 jours ou 48 h. À 95 % de charge durant deux mois ou 10 % de retards dépassés, mobiliser jusqu’à 50 ETP sur les 5 M€ réservés dans les crédits des sites. À Paris, dans les Bouches-du-Rhône et en Gironde, environ 59/42/10 ETP sur les volumes du graphique SSMSI 2025.",
+          "nom": "Commissions départementales et bascule nationale",
+          "description": "Créer une centaine de commissions associant juristes, travailleurs sociaux et soignants. Remplacer le délit d’usage de toutes les substances par une réponse administrative après certification des capacités. Garantir un recours et la liberté de refuser un traitement. Maintenir les poursuites pour vente et trafic.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Offre de soin et logement",
-          "description": "Renforcer les centres, la psychiatrie et la médecine de ville, revaloriser les équipes existantes et déléguer des suivis protocolisés aux infirmiers en pratique avancée (IPA) avec recours au médecin. Prévoir 15 à 20 HSA supplémentaires et un programme de THA limité à 1 500–2 500 patients réfractaires. Sécuriser le financement de 6 000 à 10 000 places de Logement d’abord avec accompagnement. L’extension des HSA est subordonnée à une base légale au-delà de 2027. Le THA exige autorisation sanitaire, circuit du médicament sécurisé et surveillance des effets graves.",
+          "nom": "Soins spécialisés et logement accompagné",
+          "description": "Programmer au centre 5 000 postes supplémentaires, 8 000 places de logement accompagné, 18 haltes soins addictions supplémentaires et 2 000 suivis par héroïne médicalisée pour les patients en échec thérapeutique, sous autorisations sanitaires et législatives.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Droits sur le vin et la bière",
-          "description": "Sur cinq années et en cinq fractions égales de la hausse, porter le droit à 100 €/hl de vin tranquille fini au-dessus de 8,5 % vol. et 50 €/hl jusqu’à ce seuil. Au tarif normal, le supplément d’accise hors TVA est (100 − 4,19) × 0,0075 = 0,719 € par bouteille de 75 cl. Porter la bière au taux normal à 9,10 €/hl/degré, sous contrôle de non-discrimination. Le fonds de transition amortit la reconversion des exploitations et des buralistes.",
+          "nom": "Accises sur les boissons et reconversion",
+          "description": "Porter en cinq étapes le droit sur les vins tranquilles à 100 €/hl au-dessus de 8,5 % vol. et à 50 €/hl jusqu’à ce seuil. Porter le taux normal de la bière à 9,10 €/hl/degré. Financer des projets de reconversion viticole et des buralistes.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Contribution sur les jeux et droits tabac",
-          "description": "Voter une contribution santé de 1 % du PBJ, distincte de celle sur les frais publicitaires. Viser une augmentation réelle de 5 % par an du prélèvement moyen par unité de tabac sur cinq ans via le tarif et le minimum de perception, avec revue annuelle de la répercussion sur les prix et des achats frontaliers. Les crédits de sevrage relèvent des équipes de soin ci-dessous. La référence est de 12,6 Md€ de fiscalité tabac en 2025, ramenée à environ 12 Md€ 2026 en 2031 avec une tendance annuelle de −1 % sur les cigarettes, −2,5 % sur le tabac à rouler et 0 % ailleurs. La perte supplémentaire de 22 % résulte de 82 % × 23 % + 14 % × 19 % + 4 % × 12 %, scénario de forte fuite frontalière. Au-delà de 22,67 %, plafonner les engagements au rendement révisé. À 25 %, plafond de 1,090 Md€, sauf compensation votée.",
+          "nom": "Prélèvements sur les jeux et le tabac",
+          "description": "Prélever 1 % du produit brut des jeux et augmenter de 5 % par an en termes réels le prélèvement moyen par unité de tabac pendant cinq ans. Mesurer chaque trimestre les volumes taxés et les reports frontaliers.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Prévention et cannabis médical",
-          "description": "Viser un accès universel à une séquence de compétences psychosociales au collège. Étendre *Unplugged* par cohortes après formation et réserver *Good Behavior Game* au primaire à une évaluation distincte. Prévoir des crédits pour les seuls médicaments autorisés et remboursables après évaluation. L’article 78 ne suffit pas à lui seul à déclencher la dépense.",
+          "nom": "Prévention scolaire et accès aux médicaments",
+          "description": "Former les intervenants et généraliser progressivement les séances de compétences psychosociales au collège. Conditionner les dépenses de cannabis médical à l’autorisation des médicaments et à leur prise en charge après évaluation.",
           "instrument": "organisation_etat"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Portugal",
-          "politique": "Commissions de dissuasion et orientation",
-          "resultat_observe": "L’ICAD recense 5 794 auditions en 2024, dont 4 677 sur des dossiers ouverts la même année. Les dossiers baissent dans la majorité des commissions. 73 % des personnes mises en cause sont classées non dépendantes. Une convocation généralisée peut absorber du temps clinique sans gain sanitaire.",
-          "condition_transposition_france": "Trier les orientations et garantir un rendez-vous. La tension française sur le logement impose d’ouvrir les places avant la réforme.",
+          "politique": "Commissions de dissuasion et orientation des personnes signalées pour usage.",
+          "resultat_observe": "L’ICAD recense 5 794 auditions en 2024, dont 4 677 pour des dossiers ouverts la même année. Les dossiers reculent dans la majorité des commissions. La classification de 73 % des personnes comme non dépendantes pose la question du temps clinique consacré aux convocations.",
+          "condition_transposition_france": "Adapter la durée des entretiens au besoin individuel et vérifier la disponibilité des consultations et des logements avant la réforme nationale.",
           "source": "ICAD (2025), Dissuasão em Números 2024",
           "url": "https://www.icad.pt/NewsArticle/Article/349"
         },
         {
           "pays": "Suisse",
-          "politique": "Traitement assisté par héroïne (THA)",
-          "resultat_observe": "Dans la cohorte PROVE de 366 entrants en 1994–1995, 46 % des survivants suivent encore ou de nouveau le traitement à six ans. Les revenus illicites déclarés reculent. Chômage et recours aux prestations augmentent. Sans groupe témoin comparable, le suivi ne permet pas de chiffrer des économies pénales.",
-          "condition_transposition_france": "Retenir les patients en échec, financer la surveillance médicale, les urgences et la réinsertion. Associer les riverains au choix des sites.",
+          "politique": "Traitement assisté par héroïne sous surveillance médicale pour les dépendances réfractaires.",
+          "resultat_observe": "Parmi les 366 entrants de la cohorte PROVE en 1994–1995, 46 % des survivants suivent encore ou de nouveau le traitement à six ans. Les revenus illicites déclarés reculent, tandis que le chômage et le recours aux prestations augmentent. L’absence de groupe témoin comparable limite l’attribution causale.",
+          "condition_transposition_france": "Réserver le traitement aux échecs documentés, assurer la surveillance et les urgences sur site et financer la réinsertion professionnelle.",
           "source": "Güttinger et al. (2003), European Addiction Research, suivi suisse à six ans",
           "url": "https://pubmed.ncbi.nlm.nih.gov/12644733/"
         },
         {
-          "pays": "Écosse",
-          "politique": "Prix minimal de l’unité d’alcool",
-          "resultat_observe": "Dans une série temporelle contrôlée avec l’Angleterre, le prix minimal introduit en 2018 est associé jusqu’en 2020 à −13,4 % de décès entièrement attribuables à l’alcool (IC 95 % de −18,4 à −8,3 %). Hospitalisations −4,1 % (IC de −8,3 à +0,3 %), résultat compatible avec un effet nul. Les gains sont concentrés dans les zones défavorisées.",
-          "condition_transposition_france": "L’accise française frappe aussi des vins chers. Tester prix et substitutions par décile de revenu, sans appliquer le coefficient de mortalité écossais.",
-          "source": "Wyper et al. (2023), The Lancet, mortalité et hospitalisations en Écosse",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/36963415/"
-        },
-        {
           "pays": "États-Unis, Oregon",
-          "politique": "Mesure 110 et accès au soin",
-          "resultat_observe": "L’audit de 2025 documente des carences persistantes de coordination et de mesure des parcours. La mortalité par surdose ne peut être attribuée à la réforme sur cette seule base, notamment du fait de la diffusion du fentanyl.",
-          "condition_transposition_france": "Publier les présences à trente jours et les délais de soin avant de lever la sanction.",
+          "politique": "Mesure 110 associant dépénalisation de la possession et développement des services d’aide.",
+          "resultat_observe": "Après le déploiement de la mesure, la pénalisation de la possession a été rétablie en septembre 2024. L’audit de 2025 documente des défaillances persistantes de coordination et de mesure des parcours. La responsabilité de la réforme dans les surdoses demeure incertaine.",
+          "condition_transposition_france": "Certifier les places avant la date nationale, distinguer les orientations des consultations honorées et publier les ruptures de suivi par bassin.",
           "source": "Oregon Secretary of State (2025), audit 2025-29 de la mesure 110",
           "url": "https://sos.oregon.gov/audits/Documents/2025-29.pdf"
+        },
+        {
+          "pays": "Royaume-Uni, Écosse",
+          "politique": "Prix minimal de l’unité d’alcool introduit en 2018.",
+          "resultat_observe": "Jusqu’en 2020, la comparaison avec l’Angleterre associe la mesure à une baisse de 13,4 % des décès entièrement attribuables à l’alcool. La variation estimée des hospitalisations de −4,1 % reste compatible avec un effet nul. Les gains se concentrent dans les zones défavorisées.",
+          "condition_transposition_france": "L’accise française touche aussi les vins chers. Mesurer les substitutions et les effets par revenu avant d’attribuer un gain sanitaire à la hausse des droits.",
+          "source": "Wyper et al. (2023), The Lancet, mortalité et hospitalisations en Écosse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36963415/"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants possibles, les patients en attente, les ménages touchés par les dommages de l’alcool et les usagers exposés aux dettes pénales.",
-        "Les ménages modestes dépendants qui ne réduisent pas leurs achats perdent du pouvoir d’achat.",
-        "Les exploitations d’entrée de gamme, les saisonniers, les cafés et les buralistes supportent l’ajustement.",
-        "Les riverains peuvent refuser les HSA.",
-        "L’offre de stupéfiants reste criminelle et la police perd un motif d’intervention.",
-        "Le produit fiscal central excède les dépenses de 0,103 Md€, soit moins qu’un point de baisse supplémentaire des ventes taxées de tabac."
+        "Gagnants possibles, les patients en attente, les familles exposées aux dommages de l’alcool et les usagers qui accumulent des dettes pénales.",
+        "Perdants, les ménages modestes dépendants qui maintiennent leurs achats, les exploitations viticoles d’entrée de gamme, les saisonniers, les cafés et les buralistes.",
+        "Les riverains peuvent contester les implantations de haltes. Une pénurie locale de soignants peut retarder la dépénalisation dans toute la France.",
+        "Le commerce clandestin subsiste. Les enquêteurs perdent le motif d’intervention lié au seul usage et doivent établir des indices autonomes de trafic."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 1.05,
@@ -416,174 +349,158 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] 2031, Md€ 2026 par an. Fonctionnement 0,850 / 1,096 / 1,340, investissement 0,100 / 0,150 / 0,200, transferts 0,100 / 0,200 / 0,300. Soldes croisés -1,177 / 0,103 / 1,513. CDDO 700 ETP et 100 sites (0,100), soin 5 000 ETP × 100 k€, revalorisation 10 000 × 10 k€, 75 sites × 2 M€, 18 HSA × 2 M€, 2 000 THA et 8 000 places de logement × 20 k€, 70 000 classes × 2 k€, médicaments 10 000 × 2 k€. Fonds 0,60/0,60/0,60/0,40/0,20 par année. Vin (14,2416 Mhl × 100 € + 1,2384 Mhl × 50 € − 18 Mhl × 4,19 €) = +1,411 Md€. Bière 25 Mhl × 5 × (98 % × 9,10 − 8,10) = +0,102. Prémix zéro. PBJ 14 Md€ × 1 % − 0,020 = +0,120. Tabac 12 × (1,05⁵ × 78 % − 1) = −0,054. Perte AFD −0,030. Excédent fragile, financement initial à gager. Échéancier central 2027 à 2031 en M€ 2026. Dépenses État 680/760/840/720/600, Sécurité sociale 169/338/508/677/846, communes 0/0/0/0/0. Recettes État 0/0/0/0/-30, Sécurité sociale 412/704/995/1287/1579, communes 0. Soldes avant gages -437/-394/-353/-110/103. Déficits de démarrage 1 294 M€, avances de trésorerie soins, logement et fonds de 350,3/400,6/450,9/401,2/351,5 M€. Tout gage relève de 12-fiscalite-finances-publiques, sans addition au solde sectoriel."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026 en 2031. Fonctionnement de 1,096, investissements de 0,150 et transferts de 0,200. Les 5 000 postes à 100 k€ coûtent 0,500, les 8 000 places à 20 k€ coûtent 0,160 et les 10 000 aides à 20 k€ coûtent 0,200. Vin en M€ selon 14,2416 Mhl × 100 + 1,2384 Mhl × 50 − 18 Mhl × 4,19, soit 1,411 Md€ après arrondi. Ajouter 0,102 de bière et 0,120 de jeux, retrancher 0,030 d’amendes et intégrer le tabac selon 12 × [1,05⁵ × (1 − 0,22) − 1] = −0,054. Soldes extrêmes de −1,177 et +1,513. Les déficits centraux de 2027 à 2030 totalisent 1,294 Md€ avant financement."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "neutre",
-          "explication": "L’effet net des dépenses de soin et des pertes d’activité viticoles demeure incertain."
+          "tendance": "incertain",
+          "explication": "Le retour en activité des personnes durablement suivies dépend de la continuité des soins. La contraction des ventes taxées peut fragiliser les économies viticoles."
         },
         "inflation": {
-          "tendance": "negatif",
-          "explication": "Hausse possible des prix du vin, de la bière et du tabac selon répercussion."
+          "tendance": "positif",
+          "explication": "La hausse des droits exerce une pression à la hausse sur les prix des boissons et du tabac. Le supplément au tarif normal atteint 0,719 € par bouteille de vin de 75 cl hors TVA à répercussion intégrale."
         },
         "emploi": {
-          "tendance": "neutre",
-          "explication": "Recrutements de soin et pertes possibles dans les vignobles, la restauration et les bureaux de tabac."
+          "tendance": "incertain",
+          "explication": "Les recrutements sanitaires et sociaux augmentent la demande de travail. Les pertes possibles touchent la viticulture, les emplois saisonniers, les cafés et les débits de tabac."
         },
         "emissions_ges": {
-          "tendance": "neutre",
-          "explication": "Effet des reconversions agricoles et déplacements frontaliers à mesurer."
+          "tendance": "incertain",
+          "explication": "Les effets des achats frontaliers, des changements de production agricole et des déplacements vers les soins restent à mesurer."
         },
         "inegalites": {
-          "tendance": "positif",
-          "explication": "Amélioration sanitaire possible dans les ménages modestes, avec risque de perte de pouvoir d’achat si la consommation ne baisse pas."
+          "tendance": "incertain",
+          "explication": "Le logement et les soins renforcent l’accès des personnes précaires. La fiscalité réduit le revenu disponible des ménages modestes qui maintiennent leurs consommations."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Droit national de l’usage et détention personnelle à examiner au regard de l’article 3 § 2 de la convention de 1988.",
-          "Directive 92/83/CEE, art. 9, et TFUE, art. 110. Contrôle des aides à la reconversion.",
-          "Pérennisation législative des HSA au-delà de 2027, autorisation clinique du THA et évaluation des médicaments."
+          "Distinguer usage et détention personnelle au regard de la décision-cadre 2004/757/JAI et de la convention de 1988, article 3 § 2. Conserver l’incrimination de détention si la dérogation ne dispose pas d’un fondement suffisant.",
+          "Fixer une date pénale nationale commune et prévoir son report par la loi si les conditions d’accès aux soins échouent dans un bassin.",
+          "Donner une base légale aux haltes au-delà de 2027 et obtenir les autorisations sanitaires du traitement assisté par héroïne.",
+          "Contrôler le barème sur les boissons au regard de la directive 92/83/CEE et de l’article 110 TFUE. Examiner les aides de transition au titre des articles 107 et 108 TFUE."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Disponibilité médicale avant bascule nationale, supervision des IPA et contrôle des THA.",
+          "condition_requise": "Certifier dans chaque bassin une attente moyenne inférieure à 21 jours pendant deux trimestres et vérifier les créneaux réellement ouverts.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "05-logement-urbanisme",
-          "condition_requise": "Place de logement livrée et accompagnée avant la bascule.",
+          "condition_requise": "Livrer les places accompagnées contractualisées avant la bascule nationale et identifier les places déjà financées.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "09-justice-prisons",
+          "condition_requise": "Préparer la suppression nationale du délit d’usage et garantir le recours contre les décisions administratives.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Vote des droits et financement des premières annuités.",
+          "condition_requise": "Voter les accises, couvrir les déficits initiaux et autoriser les compensations entre l’État et la Sécurité sociale.",
           "criticite": "bloquante"
         },
         {
-          "theme_cible": "07-education-recherche",
-          "condition_requise": "Temps scolaire et formation aux CPS.",
-          "criticite": "moderee"
-        },
-        {
           "theme_cible": "10-securite-maintien-ordre",
-          "condition_requise": "Constituer une référence de douze mois par bassin, documenter les indices autonomes de trafic et assurer le contrôle judiciaire des actes coercitifs.",
+          "condition_requise": "Former les services de voie publique à documenter les indices autonomes de trafic et protéger la confidentialité des parcours.",
           "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "13-agriculture-alimentation",
-          "nature": "incompatibilite_potentielle",
-          "description": "Hausse du droit vin de 0,719 € par bouteille au tarif normal, fonds de 0,200 Md€ en 2031."
-        },
-        {
-          "theme_affecte": "15-culture-tourisme-amenagement",
           "nature": "tension",
-          "description": "Tension sur les cafés et l’œnotourisme."
-        },
-        {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "synergie",
-          "description": "Opportunité de réduire les dommages sans économie budgétée."
-        },
-        {
-          "theme_affecte": "09-justice-prisons",
-          "nature": "synergie",
-          "description": "Report possible des tâches pénales vers les commissions."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "synergie",
-          "description": "Marge de 0,103 Md€ à cinq ans sensible au tabac."
-        },
-        {
-          "theme_affecte": "10-securite-maintien-ordre",
-          "nature": "tension",
-          "description": "Suivi trimestriel des enquêtes sur indices de trafic autonomes et de leur rendement par heure, sans quota de contrôles ni accès aux données de soin. Revue des signalements et des suites par le parquet."
+          "description": "La hausse des droits sur le vin accélère les besoins de diversification des exploitations et fragilise les débouchés d’entrée de gamme."
         },
         {
           "theme_affecte": "06-travail-retraites",
           "nature": "tension",
-          "description": "Emploi saisonnier et ressources sociales agricoles exposés."
+          "description": "La baisse des ventes peut réduire l’activité saisonnière et les cotisations agricoles dans les bassins viticoles."
+        },
+        {
+          "theme_affecte": "09-justice-prisons",
+          "nature": "synergie",
+          "description": "La suppression des procédures pour usage permet une réaffectation des heures judiciaires dont le volume devra être mesuré."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "tension",
+          "description": "Les orientations administratives peuvent allonger les délais des personnes qui demandent directement un soin ou poursuivent un traitement."
         }
       ],
       "objections_critiques_integrees": [
-        "Les droits sont votés par hectolitre fini, avec deux taux. Le risque de discrimination indirecte et de substitution subsiste.",
-        "Projection depuis 2025, droits tendanciels soustraits, bière distincte, prémix inchangés. Un point supplémentaire de baisse des volumes taxés de tabac efface le gain.",
-        "Vagues locales de services puis bascule pénale nationale si les délais et places sont certifiés. Retard possible, montée en charge et revalorisation du personnel comprises.",
-        "Hébergement financé ici, sans double compte logement. Aides viticoles dégressives soumises au contrôle des aides d’État. Risques résiduels pour les saisonniers et les ressources locales.",
-        "Perte du motif d’intervention pour usage. Mesurer par bassin les transmissions pour trafic par 1 000 heures, leur suite à six mois, les violences et les contestations. Si baisse de plus de 15 % des transmissions deux trimestres avec violences stables ou en hausse, revue par le parquet sous trente jours et redéploiement à moyens constants. Indices autonomes de cession et contrôle des motifs des actes. Aucun accès aux données médicales ou des commissions, aucune fouille sur le seul usage dépénalisé. Suspendre immédiatement toute pratique sans base légale."
+        "Suivre les consultations honorées à trente jours, le maintien en soin à six mois, les personnes sans rendez-vous et les délais des patients déjà suivis. Reporter la bascule nationale si les capacités certifiées deviennent insuffisantes.",
+        "Avec 680 agents d’instruction à 1 200 heures utiles, la capacité atteint 816 000 heures. Mobiliser une réserve régionale si la charge dépasse 95 % deux mois de suite ou si plus de 10 % des délais sont manqués.",
+        "Une baisse supplémentaire des ventes taxées de tabac au-delà de 22,67 % efface le solde central, toutes les autres lignes restant au centre. Protéger les soins et logements ouverts et soumettre les nouvelles tranches au financement disponible.",
+        "Interdire la transmission des dossiers médicaux aux enquêteurs. Réexaminer les moyens du parquet si les transmissions pour trafic baissent de plus de 15 % pendant deux trimestres avec des violences stables ou croissantes."
       ]
     },
     {
       "id": "monopole-public-cannabis-regule",
       "nom": "Monopole public du cannabis régulé",
-      "axe_strategique": "Monopole public envisagé après accord et préparation nationale",
-      "vision_directrice": "Face à l’incertitude sur la composition des produits et aux risques d’une promotion commerciale, V3 réserverait la distribution à une société publique soumise à un mandat sanitaire. Le contrôle doit couvrir production et vente pour éviter une alimentation clandestine des points autorisés. Le conflit d’intérêts demeure réel si l’État dépend du volume vendu. La rémunération des dirigeants exclut donc tout objectif de chiffre d’affaires et les alertes sanitaires relèvent d’un évaluateur indépendant.",
+      "axe_strategique": "Préparer une distribution publique sous mandat sanitaire, conditionnée par les accords internationaux et un nouveau vote.",
+      "vision_directrice": "La puissance publique chercherait à remplacer les achats clandestins par des lots contrôlés tout en limitant les incitations à vendre davantage. De 2027 à 2031, elle finance la recherche, les soins et les enquêtes spécialisées. L’ouverture commerciale exige une solution juridique opposable et une nouvelle décision parlementaire.",
       "mecanismes_concrets": [
         {
-          "nom": "Deux étapes de droit et négociation",
-          "description": "En 2027–2031, préparer puis soumettre au vote une loi nationale de dépénalisation du seul usage de cannabis, lancer des recherches sous autorisation et réunir une coalition européenne. Une éventuelle distribution expérimentale exige un protocole scientifique, un effectif fermé, un avis éthique, une autorisation sanitaire et la maîtrise de la chaîne. En cas de refus, limiter les travaux à des cohortes observationnelles. Aucun point de vente récréatif ni stock marchand dans le quinquennat. La seconde étape nécessite des accords applicables et une nouvelle loi.",
+          "nom": "Préparation juridique et recherche autorisée",
+          "description": "Soumettre au vote la dépénalisation du seul usage de cannabis et négocier au niveau européen. Autoriser des essais en groupe fermé après avis éthique et sanitaire. En cas de refus, conduire des cohortes observationnelles. Exclure tout stock marchand et toute vente récréative jusqu’en 2031 inclus.",
           "instrument": "diplomatie_ue"
         },
         {
-          "nom": "Chaîne publique contrôlée après autorisation",
-          "description": "Après accord seulement, contrats d’approvisionnement ouverts aux opérateurs admissibles sans préférence de nationalité. Certification des lots, contrôles des résidus et normes d’eau et d’énergie. Un réseau de 600 à 800 points dédiés inclurait des guichets séparés dans des pharmacies volontaires seulement si la loi le permet, à rémunération fixe. À défaut, réduire la couverture plutôt que présumer leur disponibilité. Âge minimal de 21 ans, plafond de 15 % de THC, paquet neutre, aucun affichage promotionnel ni livraison. Réserver la délivrance aux résidents si la nécessité et la proportionnalité de cette condition sont établies. Sinon, limitations quantitatives et contrôle des flux sortants.",
+          "nom": "Distribution publique sous conditions",
+          "description": "Après autorisation, confier les ventes à une société publique sans intéressement au chiffre d’affaires. Prévoir 600 à 800 points dédiés selon les capacités, un âge minimal de 21 ans, un plafond de 15 % de THC, des contrôles de lots, un emballage neutre et une interdiction de promotion et de livraison.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Tarification après autorisation",
-          "description": "Tester un prix de lancement de 6,50 €/g, puis une moyenne de 7,50 €/g, avec accise par milligramme de THC. Le plafond de puissance est maintenu même si la résine illégale reste moins chère à quantité de THC comparable. Ne pas élargir le réseau si les ventes ne couvrent pas les charges des nouveaux points.",
+          "nom": "Prix et accise liés à la teneur",
+          "description": "Après ouverture, tester un lancement à 6,50 €/g puis un prix moyen de 7,50 €/g avec accise par milligramme de THC. Comparer le coût à teneur équivalente et conditionner l’extension du réseau à la couverture des charges additionnelles.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Réallocation des heures et lutte contre les autres trafics",
-          "description": "Fin de l’AFD cannabis après modification de la loi. Mesurer les heures réellement disponibles avant redéploiement vers la cocaïne, les cathinones, les nitazènes et le blanchiment. Les enquêteurs dédiés ci-dessous viennent en supplément. Un suivi des extorsions et violences par quartier déclenche le renfort des secteurs où les anciens vendeurs se reconvertissent. Les études routières portent sur la fiabilité des tests et leur confrontation aux accidents.",
+          "nom": "Renforcement des enquêtes sur les autres trafics",
+          "description": "Recruter au centre 1 500 agents supplémentaires et mesurer les heures effectivement libérées par la réforme de l’usage avant leur redéploiement vers les autres trafics, le blanchiment et les extorsions.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Priorité sanitaire et clause de révision",
-          "description": "Affecter au moins 35 % du produit public cannabis après coûts directs de la chaîne aux soins et à la prévention, dans les crédits déjà ouverts, avec complément seulement si nécessaire. Conserver la contribution jeux de 0,5 %. Si les passages aux urgences pour épisode psychotique avec cannabis ou les décès routiers avec conducteur positif augmentent de plus de 20 % relativement aux zones témoins pendant deux semestres consécutifs, suspendre toute extension, publier une expertise dans les trois mois et demander un nouveau vote. Utiliser des taux par habitant et par kilomètre, à dépistage comparable, avec deux années de référence avant ouverture. Le signal ne prouve pas l’imputabilité au cannabis.",
+          "nom": "Soins, prévention et clause de révision",
+          "description": "Financer les consultations, les laboratoires et les études routières avec une contribution de 0,5 % du produit brut des jeux. Après ouverture, réserver au moins 35 % du produit public du cannabis après coûts directs à la santé, en tenant compte des crédits existants.",
           "instrument": "investissement_public"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Canada",
-          "politique": "Approvisionnement réglementé depuis 2018",
-          "resultat_observe": "Part de répondants déclarant s’approvisionner légalement de 37 % en 2019 à 72 % en 2024. Cette mesure ne renseigne pas sur les tonnages.",
-          "condition_transposition_france": "Séparer vente et promotion de la santé. Mesurer l’accessibilité hors métropoles, la pression des livraisons illicites et les reventes transfrontalières.",
-          "source": "Santé Canada (2024), enquête canadienne sur le cannabis",
+          "politique": "Approvisionnement réglementé en cannabis depuis 2018.",
+          "resultat_observe": "La part des répondants qui déclarent une source légale passe de 37 % en 2019 à 72 % en 2024. Cette mesure déclarative laisse incertain le volume d’achats clandestins effectivement remplacé.",
+          "condition_transposition_france": "Mesurer les quantités achetées par circuit, la couverture hors métropoles, les livraisons clandestines et les reventes transfrontalières. Confier l’évaluation sanitaire à une autorité indépendante du distributeur.",
+          "source": "Santé Canada (2024), Enquête canadienne sur le cannabis",
           "url": "https://www.canada.ca/fr/sante-canada/nouvelles/2024/12/sante-canada-publie-de-nouvelles-donnees-sur-la-consommation-de-cannabis-au-canada.html"
         },
         {
-          "pays": "Pays-Bas",
-          "politique": "Expérimentation de la chaîne fermée",
-          "resultat_observe": "Deux villes démarrent en décembre 2023. La transition de juin 2024 précède la phase expérimentale du 7 avril 2025, prévue pour quatre ans. Le double approvisionnement complique la traçabilité. Le calendrier de déploiement ne démontre ni baisse des trafics ni innocuité.",
-          "condition_transposition_france": "Avec des commerces préexistants, les Pays-Bas pouvaient tester l’amont à réseau constant. La France devrait simultanément créer les deux maillons.",
-          "source": "Gouvernement néerlandais (2025), étapes de l’expérimentation en circuit fermé",
-          "url": "https://www.government.nl/themes/family-health-and-care/controlled-cannabis-supply-chain-experiment/background-information-and-experiment-design"
+          "pays": "Canada, Québec",
+          "politique": "Distribution par la Société québécoise du cannabis.",
+          "resultat_observe": "La SQDC déclare 104 succursales et 18,8 millions de transactions en 2024–2025, après 16,1 millions. Le prix moyen passe de 6,22 à 5,71 dollars canadiens par gramme. La baisse du prix peut accroître l’exposition.",
+          "condition_transposition_france": "Tester la distance réelle aux points de vente et la concurrence des livraisons clandestines. La distribution numérique québécoise limite la comparaison avec le réseau physique envisagé en France.",
+          "source": "SQDC (2025), résultats de l’exercice 2024–2025, communiqué diffusé par CNW",
+          "url": "https://www.newswire.ca/news-releases/la-sqdc-degage-un-resultat-global-de-118-0-m-pour-l-exercice-2024-2025-811744878.html"
         },
         {
-          "pays": "Canada, Québec",
-          "politique": "Distribution publique par la SQDC",
-          "resultat_observe": "104 succursales, 18,8 millions de transactions en 2024–2025 contre 16,1 millions en 2023–2024. Prix moyen passé de 6,22 à 5,71 dollars canadiens par gramme. Risque de normalisation de la demande.",
-          "condition_transposition_france": "Ordre de grandeur de 790 points à densité égale. Mesurer accès et prix par unité de THC, surtout face à la résine.",
-          "source": "SQDC (2025), communiqué de résultats 2024–2025 diffusé par CNW",
-          "url": "https://www.newswire.ca/news-releases/la-sqdc-degage-un-resultat-global-de-118-0-m-pour-l-exercice-2024-2025-811744878.html"
+          "pays": "Pays-Bas",
+          "politique": "Expérimentation d’une chaîne fermée de production et de distribution de cannabis.",
+          "resultat_observe": "Deux villes ont démarré en décembre 2023. La transition de juin 2024 a précédé la phase expérimentale ouverte le 7 avril 2025 pour quatre ans. La coexistence des filières complique la traçabilité et le calendrier laisse les effets sur les trafics à établir.",
+          "condition_transposition_france": "Créer simultanément l’approvisionnement contrôlé et le réseau de distribution, puis vérifier la conformité des lots à chaque étape.",
+          "source": "Gouvernement néerlandais (2025), conception et phases de l’expérimentation en circuit fermé",
+          "url": "https://www.government.nl/themes/family-health-and-care/controlled-cannabis-supply-chain-experiment/background-information-and-experiment-design"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants en année 5, les patients bénéficiant de nouvelles consultations et les enquêtes contre les réseaux violents.",
-        "Les contribuables portent le coût même si aucun traité ne change.",
-        "Après ouverture, les adultes éligibles gagneraient une garantie de composition.",
-        "Les revendeurs perdraient une partie de leurs clients, les buralistes resteraient hors du réseau et les maires devraient gérer l’implantation.",
-        "Les moins de 21 ans et les personnes sans point accessible pourraient conserver les filières illicites."
+        "Gagnants en 2031, les patients ayant accès aux nouvelles consultations et les équipes chargées des réseaux violents. Les contribuables assument les frais de préparation même si les négociations échouent.",
+        "Après ouverture, les adultes éligibles gagneraient une garantie de composition. Les revendeurs pourraient perdre des clients et les buralistes resteraient hors du réseau public.",
+        "Les moins de 21 ans, les habitants éloignés et les acheteurs sensibles au prix du THC pourraient conserver leurs fournisseurs clandestins. Les communes supporteraient les conflits d’implantation.",
+        "L’État distributeur risque de privilégier ses recettes au détriment de la prévention et de banaliser les risques auprès des jeunes adultes."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 0.32,
@@ -596,169 +513,153 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] 2031, Md€ 2026 par an. Fonctionnement 0,280 / 0,405 / 0,530, investissement 0,040 / 0,060 / 0,080, transferts 0,000 / 0,000 / 0,000. Soldes croisés -0,602 / -0,429 / -0,256. Préparation sans commerce, 15 centres × 1 M€, 200 ETP d’évaluation, 1 500 de lutte contre les trafics et 2 000 de soins à 100 k€, 200 000 contrôles × 100 €, 30 sites × 2 M€. PBJ 14 Md€ × 0,5 % − 0,010 et AFD cannabis −0,024. Ventes nulles. Hors référence, après accord puis déploiement, à 7,50 €/g, 166,49 t × 3,75 €/g après coûts variables, moins 0,735 de charges fixes, plus 0,036 de recettes hors ventes. Solde −0,075 (accès faible −0,269, fort +0,076), hors investissement de démarrage de 0,425 et stock initial de 0,035. Ce compte commercial ne vaut pas solde SEC 2010. Échéancier central 2027 à 2031 en M€ 2026. Dépenses État 38/76/114/152/190, Sécurité sociale 55/110/165/220/275, communes 0/0/0/0/0. Recettes État 0/0/-24/-24/-24, Sécurité sociale 60/60/60/60/60, communes 0. Soldes avant gages -33/-126/-243/-336/-429. Gage PLF conditionnel de 0,715 % × 60 Md€ d’IS brut = 429 M€ en 2031. Tout gage relève de 12-fiscalite-finances-publiques, sans addition au solde sectoriel."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Préparation seule en 2031, en Md€ constants 2026 par an au-delà du tendanciel. Fonctionnement de 0,405 pour 15 centres à 1 M€, 200 postes d’évaluation, 1 500 postes d’enquête et 2 000 postes de santé à 100 k€, puis 200 000 contrôles étudiés à 100 €. Investissement de 30 sites à 2 M€ = 0,060. Recettes de 14 Md€ de produit brut des jeux × 0,5 % − 0,010 d’érosion − 0,024 d’amendes cannabis. Ventes et fiscalité du cannabis nulles. Soldes extrêmes de −0,602 et −0,256. Le compte commercial éventuel relève d’un budget ultérieur distinct."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "neutre",
-          "explication": "Aucune filière commerciale n’est anticipée en 2031."
+          "tendance": "incertain",
+          "explication": "Les investissements de laboratoire et de soin créent des capacités réutilisables. Le rendement économique de la préparation dépend du résultat des négociations et du financement public."
         },
         "inflation": {
           "tendance": "neutre",
-          "explication": "Pas de hausse du prix du vin ni de marché légal à cet horizon."
+          "explication": "Le budget à cinq ans exclut les ventes de cannabis et conserve les droits de référence sur les boissons. L’incidence du prélèvement sur les jeux reste sectorielle."
         },
         "emploi": {
-          "tendance": "neutre",
-          "explication": "Recrutements de soin et de sécurité seulement en année 5."
+          "tendance": "positif",
+          "explication": "Les postes supplémentaires concernent les soins, les enquêtes et l’évaluation. Les emplois du réseau de vente dépendent d’une autorisation ultérieure."
         },
         "emissions_ges": {
-          "tendance": "neutre",
-          "explication": "Après ouverture seulement, les serres chauffées pourraient accroître les émissions."
+          "tendance": "incertain",
+          "explication": "La phase préparatoire mobilise des laboratoires. Les émissions d’une production commerciale dépendraient du mode de culture et des normes énergétiques retenues."
         },
         "inegalites": {
-          "tendance": "positif",
-          "explication": "Moindre pénalisation du cannabis sous réserve d’une réforme légale, accès aux centres encore inégal."
+          "tendance": "incertain",
+          "explication": "Les consultations supplémentaires peuvent réduire les écarts d’accès. Une ouverture ultérieure réserverait les points de vente aux adultes éligibles et accessibles géographiquement."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Usage et détention à distinguer, même pour la seule préparation. Essais scientifiques sous autorisations.",
-          "Conventions ONU de 1961 et 1988, décision-cadre 2004/757/JAI, Schengen art. 71 et TFUE art. 37. Le marché demeure interdit sans solution opposable.",
-          "Achats non discriminatoires et contrôle de proportionnalité de toute restriction de résidence. Le suivi routier conserve le droit en vigueur."
+          "Obtenir une solution opposable au regard des conventions des Nations unies de 1961 et de 1988, de l’article 71 de la convention d’application de Schengen et de la décision-cadre 2004/757/JAI avant toute vente récréative.",
+          "Contrôler le monopole au regard de l’article 37 TFUE et justifier toute condition de résidence au regard de sa nécessité et de sa proportionnalité.",
+          "Soumettre les pilotes scientifiques aux autorisations sanitaires et éthiques. Une loi ultérieure doit autoriser le réseau commercial et ses crédits de démarrage.",
+          "Distinguer juridiquement la réforme de l’usage, la détention personnelle et la distribution. Maintenir la sanction de la conduite après usage."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Accords internationaux indispensables à la mise en vente après 2031.",
+          "condition_requise": "Résoudre les contraintes internationales et européennes avant tout engagement commercial du monopole.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Autorisations de recherche et capacité de suivi des urgences psychotiques.",
+          "condition_requise": "Autoriser les protocoles, recruter les équipes de santé mentale et garantir une évaluation indépendante de la distribution.",
           "criticite": "forte"
         },
         {
-          "theme_cible": "09-justice-prisons",
-          "condition_requise": "Évolution de la réponse à l’usage de cannabis, redéploiement sans économies fictives et examen des contrôles routiers.",
+          "theme_cible": "10-securite-maintien-ordre",
+          "condition_requise": "Mesurer les heures redéployables et recruter les spécialistes des autres trafics et du blanchiment.",
           "criticite": "forte"
-        },
-        {
-          "theme_cible": "13-agriculture-alimentation",
-          "condition_requise": "Exigences de production économes en eau et énergie, achat non discriminatoire après accord.",
-          "criticite": "moderee"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Voter la compensation entre administrations et, à défaut de redéploiements, un gage résiduel sur l’IS brut. Rendement à actualiser et non acquis.",
-          "criticite": "bloquante"
+          "condition_requise": "Financer la préparation déficitaire et soumettre les investissements de démarrage à un vote distinct après autorisation.",
+          "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "18-europe-politique-etrangere",
-          "nature": "tension",
-          "description": "Coût politique de la coalition et des négociations."
-        },
-        {
-          "theme_affecte": "10-securite-maintien-ordre",
-          "nature": "tension",
-          "description": "Reports possibles des réseaux vers le racket et les autres trafics."
-        },
-        {
           "theme_affecte": "04-transports-mobilites",
-          "nature": "tension",
-          "description": "Évaluation de la fiabilité des tests routiers, sans assimiler positivité et intoxication."
+          "nature": "synergie",
+          "description": "Les études routières permettent de rapprocher les résultats de dépistage des accidents à intensité de contrôle comparable."
         },
         {
           "theme_affecte": "01-energie-climat",
           "nature": "tension",
-          "description": "Consommation des cultures en intérieur à encadrer après accord."
+          "description": "Une production contrôlée sous éclairage pourrait accroître la demande électrique et nécessiter des normes de consommation par lot."
         },
         {
-          "theme_affecte": "09-justice-prisons",
+          "theme_affecte": "08-sante-autonomie",
           "nature": "synergie",
-          "description": "Éventuel allègement des actes liés au seul usage de cannabis."
+          "description": "Les équipements et consultations supplémentaires restent utilisables si la distribution publique ne reçoit aucune autorisation."
         },
         {
-          "theme_affecte": "12-fiscalite-finances-publiques",
+          "theme_affecte": "18-europe-politique-etrangere",
           "nature": "tension",
-          "description": "Coût de préparation de 0,429 Md€ à cinq ans. Aucune recette commerciale."
-        },
-        {
-          "theme_affecte": "07-education-recherche",
-          "nature": "tension",
-          "description": "Surveillance des usages des jeunes et risque de normalisation."
-        },
-        {
-          "theme_affecte": "06-travail-retraites",
-          "nature": "tension",
-          "description": "Réserver à la médecine du travail le suivi des accidents."
+          "description": "La recherche d’un accord international peut mobiliser des ressources diplomatiques au détriment d’autres négociations."
         }
       ],
       "objections_critiques_integrees": [
-        "Pas de réserve unilatérale supposée acquise. Commerce exclu de 2031 et arrêté sans solution UE, Schengen et ONU. Les autorisations scientifiques restent distinctes.",
-        "Densité cible 600–800 points. La prime par unité de THC est de 60 % au lancement face à la résine. L’accès et la réaction des acheteurs restent hypothétiques.",
-        "Aucun bénéfice ou emploi commercial anticipé. Démarrage, stocks, fermeture et sécurité séparés. Les heures de police réaffectées ne sont pas encaissées.",
-        "Suspension des extensions au seuil de 20 % et surveillance des jeunes, réexportations, violences et consommations d’eau et d’énergie. Un test positif ne démontre pas à lui seul une altération de conduite."
+        "Limiter le quinquennat à la préparation et aux recherches autorisées. En cas de refus des essais avec distribution, suivre des cohortes observationnelles et préserver les capacités de soins.",
+        "À 6,50 €/g pour 15 % de THC, le coût théorique par milligramme dépasse d’environ 60 % celui de la résine de référence. Suivre les achats clandestins résiduels et maintenir le plafond de teneur même si le report est faible.",
+        "Après ouverture, suspendre toute extension si les urgences psychiatriques associées au cannabis ou les décès routiers avec conducteur positif augmentent de plus de 20 % relativement aux témoins durant deux semestres. Publier une expertise sous trois mois et demander un nouveau vote.",
+        "Écarter les objectifs de chiffre d’affaires de la rémunération des dirigeants. Publier les usages par âge et prévoir le rappel des stocks, la reconversion des salariés et la continuité des soins en cas de fermeture."
       ]
     },
     {
       "id": "voie-associative-subsidiarite",
-      "nom": "Voie associative, subsidiarité et fiscalité pigouvienne",
-      "axe_strategique": "Accès associatif sans commerce et prévention territoriale",
-      "vision_directrice": "V4 réserve la production aux ménages et aux associations à but non lucratif, sous conditions. Elle écarte les concessions commerciales municipales, les enchères et la distribution publique en magasin. Elle assume de moins bien servir les personnes sans espace de culture ou sans volonté d’adhérer. Son financement dépend de l’alcool et des jeux. Son critère de succès est la part de besoins couverte sans détournement, publicité ou exploitation commerciale.",
+      "nom": "Autoculture et associations à but non lucratif",
+      "axe_strategique": "Autoriser sous conditions la production personnelle et associative, avec contrôle national et prévention territoriale.",
+      "vision_directrice": "Les adultes pourraient produire pour leur propre usage ou adhérer à une association sans but lucratif si le droit le permet. Les communes organiseraient les soins de proximité et les implantations dans un cadre national. Le succès dépendrait de la couverture réelle des besoins, y compris pour les adultes sans espace de culture ou sans accès à un club.",
       "mecanismes_concrets": [
         {
-          "nom": "Détention personnelle et autoculture",
-          "description": "Proposer au niveau national la dépénalisation de l’usage de cannabis et, si la compatibilité est établie, une limite de trois plants par adulte, hors accès des mineurs et sans cession. Les autres stupéfiants restent soumis au droit commun. L’autoculture et la production collective font l’objet de deux décisions juridiques séparées.",
+          "nom": "Usage personnel et autoculture",
+          "description": "Proposer la dépénalisation nationale du seul usage de cannabis. Soumettre séparément à l’examen juridique la culture de trois plants par adulte, hors accès des mineurs et sans cession, puis la production collective.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Associations et compétence nationale",
-          "description": "Une éventuelle expérimentation nationale relève de l’art. 37-1 de la Constitution, avec durée proposée de trois ans, évaluation et extinction sans renouvellement par la loi. Aucune commune ne modifie la règle pénale au titre de l’art. 72 al. 4. Les municipalités instruisent les seules questions d’implantation, d’accès et de voisinage. Une association est limitée à 300 membres de 21 ans ou plus. L’adhésion ne donne aucun droit de vente.",
+          "nom": "Expérimentation associative nationale",
+          "description": "Après autorisation, ouvrir une expérimentation de trois ans avec extinction sauf renouvellement législatif. Limiter chaque association à 300 membres âgés d’au moins 21 ans. Confier aux communes l’implantation et le voisinage dans le respect de la règle pénale nationale.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Contrôle sanitaire et financier",
-          "description": "Cellule nationale de contrôle associatif (ARCA) et équipes régionales mutualisées. Dossier unique, vérification des dirigeants, des condamnations pertinentes et des bénéficiaires effectifs avant toute remise. Cible de 60 jours pour statuer, aucune autorisation tacite, décisions motivées et recours. Un seul club sous contrôle commun. Examiner prêts convertibles, prête-noms, marques et franchises, sans exclusion selon la cotation boursière. Vérifier l’âge sur place et limiter les remises à 5 g par passage, sans fichier central des achats.",
+          "nom": "Contrôle des associations et des lots",
+          "description": "Vérifier les dirigeants, les financeurs et les bénéficiaires effectifs avant toute remise. Motiver les décisions, ouvrir un recours et exclure l’autorisation tacite. Limiter chaque remise à 5 g, contrôler les stocks et séparer les données locales d’adhésion des données de remise.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Fiscalité modérée",
-          "description": "Sur cinq ans, relever l’accise des vins tranquilles à 50 €/hl au-dessus de 8,5 % vol. et 25 €/hl jusqu’au seuil. Au tarif normal, (50 − 4,19) × 0,0075 = 0,344 € supplémentaires par bouteille hors TVA. Bière au tarif normal de 8,60 €/hl/degré et contribution santé des jeux de 0,5 % du PBJ. Les calculs communs après V2 s’appliquent intégralement.",
+          "nom": "Accises modérées et contribution sur les jeux",
+          "description": "Relever en cinq ans le droit sur les vins tranquilles à 50 €/hl au-dessus de 8,5 % vol. et à 25 €/hl jusqu’à ce seuil. Fixer la bière au taux normal de 8,60 €/hl/degré et prélever 0,5 % du produit brut des jeux. Accompagner la reconversion viticole.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Contrats pluriannuels ARS–communes",
-          "description": "Renforcer les centres de proximité, la prévention scolaire, les analyses de lots et les études routières. Contrats indépendants de toute ouverture de club. Les équipes spécialisées de police se concentrent sur la cocaïne, les nitazènes et les associations infiltrées. Pour le cannabis médical, exiger une première évaluation clinique en présence du patient, sauf impossibilité médicale documentée, et un audit des prescriptions atypiques. Les renouvellements à distance ne sont admis qu’avec continuité de suivi.",
+          "nom": "Contrats territoriaux de prévention et de soins",
+          "description": "Financer au centre 250 conventions entre agences régionales de santé et communes. Réserver 70 % aux soins, 20 % aux compétences psychosociales et 10 % aux études routières. Renforcer les enquêtes sur les réseaux et contrôler les prescriptions médicales atypiques.",
           "instrument": "investissement_public"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Allemagne",
-          "politique": "Autoculture et associations à but non lucratif",
-          "resultat_observe": "Après la légalisation partielle de 2024, EKOCAN constate en 2025 peu de changements à court terme du nombre d’usagers et des problèmes sanitaires. Le faible nombre d’associations limite leur rôle. Le délai ne permet pas de conclure sur les jeunes à long terme.",
-          "condition_transposition_france": "Instruction nationale, équipes régionales mutualisées et contrôle avant distribution. Le précédent allemand ne dispense pas de l’examen des traités.",
+          "politique": "Légalisation partielle en 2024 de l’autoculture et des associations de culture à but non lucratif.",
+          "resultat_observe": "En 2025, la première évaluation constate peu de changements à court terme du nombre d’usagers et des problèmes sanitaires. Le faible nombre d’associations limite leur rôle dans l’approvisionnement et le recul disponible pour les jeunes reste court.",
+          "condition_transposition_france": "Mutualiser les équipes régionales, vérifier les dirigeants avant ouverture et suivre les places accessibles, les délais et les achats clandestins des personnes hors club.",
           "source": "UKE, EKOCAN (2025), premier rapport intermédiaire",
           "url": "https://www.uke.de/dateien/projekte/ekocan/pressemitteilungen/pressemitteilung_ekocan_zwischenbericht1.pdf"
         },
         {
-          "pays": "Pays-Bas",
-          "politique": "Expérimentation de la chaîne fermée",
-          "resultat_observe": "Deux villes démarrent en décembre 2023. La transition de juin 2024 précède la phase expérimentale du 7 avril 2025, prévue pour quatre ans. Le double approvisionnement complique la traçabilité. Le calendrier de déploiement ne démontre ni baisse des trafics ni innocuité.",
-          "condition_transposition_france": "Avec des commerces préexistants, les Pays-Bas pouvaient tester l’amont à réseau constant. La France devrait simultanément créer les deux maillons.",
-          "source": "Gouvernement néerlandais (2025), étapes de l’expérimentation en circuit fermé",
-          "url": "https://www.government.nl/themes/family-health-and-care/controlled-cannabis-supply-chain-experiment/background-information-and-experiment-design"
+          "pays": "Allemagne",
+          "politique": "Suivi de la légalisation partielle et des interactions avec le circuit médical.",
+          "resultat_observe": "La deuxième évaluation de 2026 relève une hausse parallèle des importations médicales depuis la réforme de 2024. L’évolution des importations laisse indéterminée la part des prescriptions détournées.",
+          "condition_transposition_france": "Séparer les contrôles des clubs et le suivi clinique. Prévoir un premier examen en présence du patient sauf impossibilité documentée et auditer les prescriptions atypiques.",
+          "source": "Gouvernement fédéral allemand (2026), deuxième évaluation de la légalisation partielle",
+          "url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/zweite-evaluation-zur-cannabis-teillegalisierung-283060"
+        },
+        {
+          "pays": "Royaume-Uni, Écosse",
+          "politique": "Prix minimal de l’unité d’alcool appliqué depuis 2018.",
+          "resultat_observe": "La comparaison avec l’Angleterre jusqu’en 2020 associe le dispositif à une baisse de 13,4 % des décès entièrement attribuables à l’alcool. L’intervalle de confiance des hospitalisations inclut zéro. Les gains de mortalité se concentrent dans les zones défavorisées.",
+          "condition_transposition_france": "Évaluer la répercussion de l’accise française sur les prix par gamme et par revenu, ainsi que les reports entre boissons. Le coefficient écossais ne fournit pas une prévision française.",
+          "source": "Wyper et al. (2023), The Lancet, mortalité et hospitalisations en Écosse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36963415/"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants possibles, les adultes pouvant cultiver, les adhérents et les communes qui renforcent leur offre de soin.",
-        "Perdants, les ménages sans espace, les acheteurs occasionnels exclus des clubs et les exploitations viticoles d’entrée de gamme.",
-        "Les réseaux conserveraient une part de la clientèle.",
-        "Le gain budgétaire central de 0,206 Md€ dépend des ventes de boissons taxées, sans profit de cannabis."
+        "Gagnants possibles, les adultes pouvant cultiver, les adhérents des associations et les communes qui renforcent durablement leurs services de soins.",
+        "Perdants, les personnes sans espace, les acheteurs occasionnels exclus des clubs et les exploitations viticoles dépendantes des vins d’entrée de gamme.",
+        "Les écarts territoriaux d’accès peuvent entretenir le marché clandestin. La concentration des associations peut susciter des tensions de voisinage et renchérir certains locaux.",
+        "La limitation des données nominatives protège la vie privée et laisse subsister un risque de passages multiples et de détournement des remises."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 0.44,
@@ -771,107 +672,93 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] 2031, Md€ 2026 par an. Fonctionnement 0,350 / 0,450 / 0,550, investissement 0,040 / 0,060 / 0,080, transferts 0,050 / 0,100 / 0,150. Soldes croisés -0,160 / 0,206 / 0,554. Contrôle 800 ETP × 100 k€, 40 000 analyses × 500 €, 30 équipements × 2 M€, 250 contrats × 1 M€, 1 000 ETP de police × 100 k€. Fonds 0,30/0,30/0,30/0,20/0,10 par année. Vin (15,4008 Mhl × 50 € + 1,3392 Mhl × 25 € − 18 Mhl × 4,19 €) = +0,728 Md€. Bière 25 Mhl × 5 × (99 % × 8,60 − 8,10) = +0,052. Prémix et produit des clubs nuls. PBJ 14 Md€ × 0,5 % − 0,010 = +0,060. Perte AFD cannabis −0,024. Si clubs refusés et dépenses correspondantes non engagées, repli +0,366. Échéancier central 2027 à 2031 en M€ 2026. Dépenses État 357/414/471/428/385, Sécurité sociale 35/70/105/140/175, communes 10/20/30/40/50. Recettes État 0/0/-24/-24/-24, Sécurité sociale 216/372/528/684/840, communes 0. Soldes avant gages -186/-132/-102/52/206. Déficits de démarrage 420 M€, avances de trésorerie soins et fonds de 158,75/167,50/176,25/135/93,75 M€. Tout gage relève de 12-fiscalite-finances-publiques, sans addition au solde sectoriel."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026 en 2031. Fonctionnement de 0,450 pour 800 inspecteurs à 100 k€, 40 000 analyses à 500 €, 250 contrats à 1 M€ et 1 000 policiers à 100 k€. Investissements de 30 sites à 2 M€ et transferts de 5 000 aides à 20 k€. Vin en M€ selon 15,4008 Mhl × 50 + 1,3392 Mhl × 25 − 18 Mhl × 4,19, soit 0,728 Md€ après arrondi. Ajouter 0,052 de bière et 0,060 de jeux et déduire 0,024 d’amendes cannabis. Produit public des clubs nul. Soldes extrêmes de −0,160 et +0,554. Si les clubs restent interdits, retirer 0,160 de capacités dédiées porte le solde central à +0,366. Les déficits initiaux cumulés atteignent 0,420 Md€ au centre."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "neutre",
-          "explication": "Activité associative hypothétique, risque d’ajustement des ventes de boissons."
+          "tendance": "incertain",
+          "explication": "L’activité des services de proximité progresse, tandis que la baisse des ventes viticoles et la production domestique ont des effets incertains sur la valeur ajoutée mesurée."
         },
         "inflation": {
-          "tendance": "negatif",
-          "explication": "Hausse de droit de 0,344 € par bouteille au tarif normal, hors TVA."
+          "tendance": "positif",
+          "explication": "À répercussion intégrale, le droit supplémentaire au taux normal représente 0,344 € par bouteille de vin de 75 cl hors TVA. La hausse de la bière ajoute une pression sur les prix."
         },
         "emploi": {
-          "tendance": "neutre",
-          "explication": "Les emplois de contrôle et soin ne garantissent pas la compensation des emplois viticoles perdus."
+          "tendance": "incertain",
+          "explication": "La création de postes de contrôle et de soins dépend des autorisations et des recrutements. Les exploitations viticoles et les saisonniers peuvent perdre des débouchés."
         },
         "emissions_ges": {
-          "tendance": "neutre",
-          "explication": "Surveillance des cultures intérieures et de l’éclairage."
+          "tendance": "incertain",
+          "explication": "L’éclairage des cultures intérieures peut accroître la consommation électrique. Les volumes domestiques et les modes de production restent inconnus."
         },
         "inegalites": {
-          "tendance": "neutre",
-          "explication": "Accès plus difficile sans local de culture ou club, fiscalité sensible pour les bas revenus."
+          "tendance": "incertain",
+          "explication": "Les contrats locaux peuvent élargir l’accès aux soins. Le logement, les cotisations et la distance aux associations conditionnent l’accès au circuit autorisé."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Contrôle préalable des conventions ONU, de Schengen et de la décision-cadre 2004/757/JAI, même pour les associations.",
-          "Loi nationale, éventuelle expérimentation art. 37-1. Pas de règle pénale locale sous l’art. 72.",
-          "Examen de la liberté d’entreprendre, du droit d’établissement et des art. 5, 6, 9 et 35 du RGPD. Fiscalité des boissons sous contrôle de l’art. 110 TFUE."
+          "Examiner séparément l’autoculture et la remise collective au regard des conventions internationales de 1961 et 1988, de Schengen et de la décision-cadre 2004/757/JAI. L’exception de consommation personnelle ne garantit pas la remise à des tiers.",
+          "Fonder l’expérimentation nationale sur l’article 37-1 de la Constitution et réserver la règle pénale au niveau national. Vérifier la proportionnalité des restrictions à l’établissement et à la liberté d’entreprendre.",
+          "Définir la base légale, la durée de conservation et l’analyse d’impact des données des adhérents au regard des articles 5, 6, 9 et 35 du RGPD.",
+          "Contrôler les droits sur les boissons et la compatibilité des aides viticoles avec les règles européennes de non-discrimination et d’aides d’État."
         ]
       },
       "dependances_entrantes": [
         {
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Établir la compatibilité de la culture individuelle puis de la production et de la remise associatives avec les engagements internationaux.",
+          "criticite": "bloquante"
+        },
+        {
           "theme_cible": "16-institutions-decentralisation",
-          "condition_requise": "Cadre national et contrats de proximité.",
+          "condition_requise": "Sécuriser le fondement de l’expérimentation nationale et délimiter les compétences communales d’implantation.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Valider la séparation des données d’adhésion et de remise ainsi que le contrôle agrégé des stocks.",
           "criticite": "forte"
         },
         {
           "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Accès aux soins, contrôle des prescriptions et protocoles sanitaires.",
+          "condition_requise": "Contractualiser les équipes de proximité et organiser les analyses de lots et le suivi clinique des prescriptions.",
           "criticite": "forte"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Droits à l’hectolitre et contribution PBJ, financement des aides initiales.",
+          "condition_requise": "Voter les droits sur les boissons et les jeux, couvrir les déficits initiaux et compenser les dépenses finales des communes.",
           "criticite": "forte"
-        },
-        {
-          "theme_cible": "09-justice-prisons",
-          "condition_requise": "Contrôle préalable motivé des dirigeants et voies de recours.",
-          "criticite": "moderee"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Compatibilité internationale de la culture et des remises en association.",
-          "criticite": "bloquante"
         }
       ],
       "effets_de_bord_sortants": [
         {
           "theme_affecte": "13-agriculture-alimentation",
           "nature": "tension",
-          "description": "Droit supplémentaire au tarif normal de 0,344 € par bouteille de vin et 0,100 Md€ de reconversion viticole en 2031."
-        },
-        {
-          "theme_affecte": "09-justice-prisons",
-          "nature": "synergie",
-          "description": "Allègement éventuel des procédures d’usage de cannabis, mais contentieux des agréments."
-        },
-        {
-          "theme_affecte": "10-securite-maintien-ordre",
-          "nature": "tension",
-          "description": "Risque d’infiltration des clubs et persistance de la distribution clandestine."
-        },
-        {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "synergie",
-          "description": "Marge de 0,206 Md€ au centre sans produit du cannabis, sous réserve de rendement des droits."
-        },
-        {
-          "theme_affecte": "05-logement-urbanisme",
-          "nature": "tension",
-          "description": "Suivi des loyers et des nuisances autour des sites."
-        },
-        {
-          "theme_affecte": "14-numerique-ia",
-          "nature": "tension",
-          "description": "Prévention du profilage des achats."
+          "description": "La hausse des accises pèse sur les vins d’entrée de gamme et requiert de coordonner les aides à la reconversion avec les dispositifs agricoles."
         },
         {
           "theme_affecte": "01-energie-climat",
           "nature": "tension",
-          "description": "Exigences de sobriété des installations associatives."
+          "description": "Les locaux de culture sous éclairage appellent des plafonds d’électricité et d’eau ainsi qu’un suivi des consommations réelles."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "Les contrats territoriaux financent des études sur la fiabilité des contrôles routiers et leur relation avec les accidents."
+        },
+        {
+          "theme_affecte": "16-institutions-decentralisation",
+          "nature": "tension",
+          "description": "Les communes doivent traiter les nuisances et les différends d’implantation avec des capacités administratives inégales."
         }
       ],
       "objections_critiques_integrees": [
-        "Ni concession, ni enchère, ni dérogation pénale municipale. L’exception personnelle du droit européen ne garantit pas la distribution collective. Repli sans clubs chiffré.",
-        "Instruction sous 60 jours visés, contrôle avant remise, recours, prêts et prête-noms examinés. Une file d’attente demeure possible.",
-        "Plafond par passage, contrôle d’âge, registre local séparé sans profilage des achats. Le cumul de passages n’est pas exclu. Évaluation médicale et prescriptions suivies pour prévenir les détournements.",
-        "Fiscalité modérée distincte du monopole. Pas de TVA additionnelle sur les intrants ou de cotisations privées dans les recettes, AFD perdues séparées. Suivi des loyers et nuisances."
+        "Si seule la culture personnelle est admissible, maintenir l’interdiction de remise collective. Si les deux autorisations échouent, poursuivre les soins et les mesures fiscales et limiter la réforme pénale aux dispositions juridiquement validées.",
+        "Ouvrir un premier palier conditionnel de 500 clubs et examiner les délais, les retraits, les recours et les écarts de stocks avant extension. Avec 400 auditeurs à 1 200 heures et 120 heures par club, la capacité théorique atteint 4 000 clubs.",
+        "À 4 000 clubs de 200 membres actifs recevant chacun 5 g par mois, le volume annuel atteindrait 48 tonnes avant détournements ou consommation nouvelle. Mesurer les achats clandestins des non-adhérents et les délais d’accès par bassin.",
+        "Dissocier les données d’adhésion des remises, contrôler les écarts entre récoltes, pertes et destructions et publier les nuisances par bassin. Prévoir des décisions motivées et un recours contre les refus d’agrément."
       ]
     }
   ]

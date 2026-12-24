@@ -1,172 +1,97 @@
 {
   "theme_id": "02-industrie-souverainete",
   "titre": "Industrie et souveraineté économique",
-  "date_generation": "2026-12-23",
+  "date_generation": "2026-12-21",
   "diagnostic_france": {
-    "constat_synthetique": "En 2025, la branche manufacturière représente 11,2 % de la valeur ajoutée totale selon la définition de l’Insee hors raffinage. Les extensions nettes (+76) compensent le recul du nombre de sites (−57) dans le baromètre de la DGE. Les Douanes constatent un déficit manufacturier CAF/FAB de 46,1 Md€. Le poids causal de la fiscalité, des équipements, du foncier, des compétences et des financements reste incertain. Les variantes donnent respectivement priorité aux décisions privées, aux facteurs collectifs dans dix bassins, aux capacités disponibles en Europe ou aux droits de contrôle en France. Les coûts sont en euros constants 2026 à la cinquième année, 2032.",
+    "constat_synthetique": "En 2025, les extensions de sites compensent les fermetures nettes dans le décompte industriel français. L’emploi industriel hors intérim recule et le déficit manufacturier se creuse. Pour évaluer la souveraineté économique, il reste à mesurer, produit par produit, combien de jours les stocks couvrent et combien de temps une seconde ligne mettrait à livrer un produit conforme. Les données du dossier laissent ces délais ouverts pour les batteries, les semi-conducteurs, les produits de santé et les métaux. Le choix politique porte sur les capacités dont la France accepte de financer la disponibilité, leur localisation et l’acteur chargé de les sélectionner. Les quatre variantes sont exclusives. Les soldes présentés correspondent à l’exercice 2032, cinq ans après le lancement en 2028. Les références et les URL proviennent du dossier fourni, sans vérification web indépendante.",
     "chiffres_cles": [
       {
-        "indicateur": "Part manufacturière dans la valeur ajoutée totale",
-        "valeur": "11,2 %, soit 298 Md€ hors raffinage",
+        "indicateur": "Part de la branche manufacturière dans la valeur ajoutée totale, hors cokéfaction et raffinage",
+        "valeur": "11,2 %, soit 298 Md€",
         "annee": "2025",
         "source": "Insee, Insee Analyses n° 126, tableau par branche, 2026",
         "url": "https://www.insee.fr/fr/statistiques/9070970"
       },
       {
-        "indicateur": "Variation nette de l'emploi industriel hors intérim",
-        "valeur": "−18 000 emplois",
+        "indicateur": "Solde des ouvertures et extensions de sites industriels, hors outre-mer",
+        "valeur": "+19 opérations, dont 103 ouvertures pour 160 fermetures et 158 extensions pour 82 réductions. Le solde élargi atteignait +189 en 2023 et +88 en 2024.",
         "annee": "2025",
-        "source": "Insee, emploi total hors intérim en 2025, publication 2026",
-        "url": "https://www.insee.fr/fr/statistiques/9184197?sommaire=4981513"
-      },
-      {
-        "indicateur": "Variation annuelle de l’emploi salarié industriel privé hors intérim",
-        "valeur": "−17 700 emplois",
-        "annee": "T3 2026",
-        "source": "INSEE, estimation d'emploi du troisième trimestre 2026",
-        "url": "https://www.insee.fr/fr/statistiques/9109624"
-      },
-      {
-        "indicateur": "Variation mensuelle de la production manufacturière CVS-CJO",
-        "valeur": "+2,2 %",
-        "annee": "Octobre 2026",
-        "source": "INSEE, publication du 4 décembre 2026",
-        "url": "https://www.insee.fr/fr/statistiques/9180144"
-      },
-      {
-        "indicateur": "Solde industriel élargi, hors outre-mer",
-        "valeur": "+19, dont −57 ouvertures nettes et +76 extensions nettes",
-        "annee": "2025",
-        "source": "DGE, Baromètre industriel de l'État 2025, relève de mars 2026, p. 3",
+        "source": "Direction générale des Entreprises, Baromètre industriel de l’État 2025, relève de mars 2026, p. 3",
         "url": "https://www.entreprises.gouv.fr/files/files/presse/2026/496%20-%20DP%20-%20Barom%C3%A8tre%20industriel%202025.pdf#page=3"
       },
       {
-        "indicateur": "Solde commercial des biens FAB/FAB",
-        "valeur": "−69,2 Md€",
+        "indicateur": "Variation nette de l’emploi industriel hors intérim",
+        "valeur": "−18 000 emplois après +16 000 en 2024",
         "annee": "2025",
-        "source": "DGDDI, bilan annuel du commerce extérieur 2025, février 2026",
-        "url": "https://www.douane.gouv.fr/sites/default/files/2026-02/09/chiffre-comex-Analyse-Annuelle-2025.pdf"
+        "source": "Insee, emploi total en 2025, 2026",
+        "url": "https://www.insee.fr/fr/statistiques/9184197?sommaire=4981513"
       },
       {
-        "indicateur": "Solde commercial manufacturier CAF/FAB",
-        "valeur": "−46,1 Md€, dégradation de 2,4 Md€ sur un an",
+        "indicateur": "Solde commercial manufacturier, importations CAF et exportations FAB",
+        "valeur": "−46,1 Md€, en dégradation de 2,4 Md€ sur un an",
         "annee": "2025",
-        "source": "DGDDI, bilan annuel du commerce extérieur 2025, février 2026",
+        "source": "Direction générale des douanes et droits indirects, bilan du commerce extérieur 2025, 2026",
         "url": "https://www.douane.gouv.fr/sites/default/files/2026-02/09/chiffre-comex-Analyse-Annuelle-2025.pdf"
-      },
-      {
-        "indicateur": "Rendement de la contribution sociale de solidarité des sociétés",
-        "valeur": "5,337 Md€ réalisés en 2025, prévisions nominales de 5,364 en 2026 et 5,466 en 2027",
-        "annee": "2025–2027",
-        "source": "Budget, annexe au PLF 2027, p. 47, 2026",
-        "url": "https://www.budget.gouv.fr/documentation/file-download/34477#page=47"
-      },
-      {
-        "indicateur": "Calendrier législatif d'extinction de la CVAE",
-        "valeur": "Suppression programmée en 2030",
-        "annee": "2026–2030",
-        "source": "DILA, Service Public Entreprendre, mise à jour du 30 mars 2026",
-        "url": "https://entreprendre.service-public.gouv.fr/actualites/A18078"
-      },
-      {
-        "indicateur": "Coût complet de production du nucléaire historique",
-        "valeur": "60,3 €/MWh sur 2026–2028 et 63,4 €/MWh sur 2029–2031, en euros constants 2026",
-        "annee": "2026–2031",
-        "source": "CRE, rapport sur les coûts complets du nucléaire, septembre 2025",
-        "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2025/Rapport_CRE_Couts_du_nucleaire.pdf"
-      },
-      {
-        "indicateur": "Seuils du Versement nucléaire universel",
-        "valeur": "78 et 110 € 2026/MWh, seuils indexés en 2027 et 2028. Minoration proposée nulle pour 2027",
-        "annee": "2026–2028",
-        "source": "CRE, délibération 2026-224 du 19 novembre 2026. Taux dans l’avis 2026-03",
-        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261119_2026-224_Proposition_TU_2027.pdf"
-      },
-      {
-        "indicateur": "Engagements France 2030 et composition des instruments",
-        "valeur": "Environ 33 Md€ contractualisés sur 54 Md€, dont 82 % de subventions, 12 % d'avances remboursables et 6 % de participations",
-        "annee": "Fin 2025",
-        "source": "Cour des comptes, Le plan d'investissement France 2030, octobre 2026",
-        "url": "https://www.ccomptes.fr/fr/publications/le-plan-dinvestissement-france-2030"
-      },
-      {
-        "indicateur": "Volume des marchés publics conclus",
-        "valeur": "233,3 Md€ de contrats, toutes durées confondues. [Estimation ordre de grandeur] Fournitures en Md€ courants 2024, 72,4 × 43 % + 42,6 × 63,63 % + 100,7 × 19,8 % + 17,5 × 42,3 % ≈ 85,58",
-        "annee": "2024",
-        "source": "OECP, Recensement économique de la commande publique 2024, mars 2026",
-        "url": "https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/Recensement2024-0326DEF.pdf"
       },
       {
         "indicateur": "Variation cumulée du coût salarial unitaire nominal manufacturier",
-        "valeur": "+15,7 % en France contre +24,7 % en Allemagne et +17,0 % en Italie",
+        "valeur": "+15,7 % en France, +24,7 % en Allemagne et +17,0 % en Italie",
         "annee": "2012–2024",
-        "source": "CPO, 2025, graphique 23 et texte, pp. 57–58",
+        "source": "Conseil des prélèvements obligatoires, Tracer un cadre fiscal et social pluriannuel pour l’industrie française, graphique 23, 2025",
         "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf"
       },
       {
-        "indicateur": "Simulation du CIR groupé à 95 % de détention, actualisation de données 2019",
-        "valeur": "569 M€",
-        "annee": "2025",
-        "source": "CPO, rapport fiscal et social pour l'industrie française, septembre 2025, p. 145",
-        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf#page=145"
+        "indicateur": "Engagements contractualisés du plan France 2030, tous secteurs",
+        "valeur": "Environ 33 Md€ sur une dotation de 54 Md€, pour 7 300 projets. Les subventions représentent 82 % des engagements.",
+        "annee": "Fin 2025",
+        "source": "Cour des comptes, Le plan d’investissement France 2030, octobre 2026",
+        "url": "https://www.ccomptes.fr/fr/publications/le-plan-dinvestissement-france-2030"
       },
       {
-        "indicateur": "Estimation de la réduction de cotisations salariales sur les heures supplémentaires",
-        "valeur": "2,48 Md€",
-        "annee": "2025",
-        "source": "CPO, septembre 2025, p. 89 du PDF",
-        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf"
-      },
-      {
-        "indicateur": "Part de C3S directement payée par l’industrie au sens large",
-        "valeur": "29,6 % soit environ 1,4 Md€ sur 4,8 Md€ au total",
-        "annee": "2023",
-        "source": "CPO, 2025, synthèse et graphique 34",
-        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf"
-      },
-      {
-        "indicateur": "Impôts sur la production nets des autres subventions, branche C manufacturière, raffinage inclus (D29 − D39)",
-        "valeur": "8 336,3 M€ courants sur 298 287,7 M€ de VA, soit 2,79 % en France contre 0,85 % en Allemagne. Droits constatés, hors impôts sur les produits et bénéfices.",
+        "indicateur": "Montant des marchés publics conclus, tous acheteurs recensés",
+        "valeur": "233,3 Md€, dont environ 85,6 Md€ de fournitures selon la reconstitution du dossier à partir des parts par acheteur",
         "annee": "2024",
-        "source": "Eurostat, comptes détaillés par branche, nama_10_a64, décembre 2026",
-        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=FR&geo=DE&nace_r2=C&nace_r2=C20&nace_r2=C21&nace_r2=C10-C12&time=2019&time=2024&na_item=D1&na_item=B1G&na_item=D29X39&unit=CP_MEUR&unit=CLV20_MEUR"
+        "source": "Observatoire économique de la commande publique, Recensement économique de la commande publique 2024, mars 2026",
+        "url": "https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/Recensement2024-0326DEF.pdf"
+      },
+      {
+        "indicateur": "Coût complet prévisionnel du parc nucléaire historique",
+        "valeur": "60,3 € constants 2026/MWh en 2026–2028 et 63,4 € en 2029–2031",
+        "annee": "2026–2031",
+        "source": "Commission de régulation de l’énergie, rapport sur les coûts du nucléaire historique, septembre 2025",
+        "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2025/Rapport_CRE_Couts_du_nucleaire.pdf"
       }
     ],
     "idees_recues_debunkees": [
       {
-        "idee_recue": "La désindustrialisation française provient principalement des délocalisations directes.",
-        "realite_empirique": "En 2018–2020, 1,7 % des entreprises de plus de 50 employés en France ont délocalisé au moins une activité. Cette fréquence tous secteurs ne pondère ni les emplois ni la valeur ajoutée perdue. La part imputable aux délocalisations dans le recul industriel reste indéterminée.",
-        "source": "Insee, 2024, https://www.insee.fr/fr/statistiques/8296880?sommaire=7667330"
+        "idee_recue": "Le solde industriel positif de 2025 signifie que les ouvertures d’usines dépassent les fermetures.",
+        "realite_empirique": "Les fermetures dépassent les ouvertures de 57. Les 76 extensions nettes portent le solde élargi à +19. Chaque opération compte pour une unité, quels que soient ses emplois et sa production.",
+        "source": "DGE, Baromètre industriel de l’État 2025, mars 2026, p. 3. https://www.entreprises.gouv.fr/files/files/presse/2026/496%20-%20DP%20-%20Barom%C3%A8tre%20industriel%202025.pdf#page=3"
       },
       {
-        "idee_recue": "L'industrie française bénéficie de 211 Md€ de subventions annuelles sans contrepartie.",
-        "realite_empirique": "Le chiffre de 211 Md€ pour 2023 couvre l'ensemble des secteurs économiques et inclut les allègements généraux de cotisations sociales. La concentration des aides spécifiquement industrielles soulève néanmoins des questions d'additionnalité.",
-        "source": "Sénat, commission d’enquête sur les aides publiques aux entreprises, 2025, https://www.senat.fr/rap/r24-808-1/r24-808-1_mono.html"
+        "idee_recue": "Les délocalisations expliquent l’essentiel du recul industriel français.",
+        "realite_empirique": "Entre 2018 et 2020, 1,7 % des entreprises de plus de 50 employés ont délocalisé au moins une activité. Cette fréquence tous secteurs confondus laisse inconnue leur contribution aux pertes d’emplois et de valeur ajoutée manufacturière sur plusieurs décennies.",
+        "source": "Insee, Délocalisations et relocalisations, 2024. https://www.insee.fr/fr/statistiques/8296880?sommaire=7667330"
       },
       {
-        "idee_recue": "Les salaires français rendent mécaniquement l'industrie moins compétitive que l'industrie allemande.",
-        "realite_empirique": "De 2019 à 2024, le coût salarial unitaire nominal augmente de 9,8 % en France et 14,6 % en Allemagne dans la branche manufacturière. Chimie +58,5 % contre +24,4 %, pharmacie −9,3 % contre +18,8 %. Calcul D1 par heure salariée divisé par la VA chaînée 2020 par heure totale. Ces différences ne mesurent ni un niveau de coûts ni l’effet isolé des salaires.",
-        "source": "Eurostat, décembre 2026, rémunérations et VA https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=FR&geo=DE&nace_r2=C&nace_r2=C20&nace_r2=C21&nace_r2=C10-C12&time=2019&time=2024&na_item=D1&na_item=B1G&na_item=D29X39&unit=CP_MEUR&unit=CLV20_MEUR et heures travaillées https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=FR&geo=DE&nace_r2=C&nace_r2=C20&nace_r2=C21&nace_r2=C10-C12&time=2019&time=2024&unit=THS_HW"
+        "idee_recue": "Les 211 Md€ d’aides aux entreprises recensés en 2023 sont disponibles pour financer l’industrie.",
+        "realite_empirique": "Le périmètre du Sénat couvre toutes les entreprises et inclut notamment les allègements de cotisations et les dépenses fiscales. Un redéploiement suppose de désigner les dispositifs supprimés et leurs bénéficiaires actuels.",
+        "source": "Sénat, commission d’enquête sur les aides publiques aux entreprises, 2025. https://www.senat.fr/rap/r24-808-1/r24-808-1_mono.html"
       },
       {
-        "idee_recue": "Le nucléaire historique permet de garantir gratuitement une électricité industrielle à 42 €/MWh.",
-        "realite_empirique": "Le coût complet du parc historique atteint 60,3 € constants 2026/MWh sur 2026–2028 et 63,4 €/MWh sur 2029–2031. Un tarif inférieur implique une redistribution, une compensation ou une dégradation des capacités financières du producteur.",
-        "source": "CRE, rapport de septembre 2025, https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2025/Rapport_CRE_Couts_du_nucleaire.pdf"
+        "idee_recue": "L’évolution des salaires suffit à expliquer l’écart industriel avec l’Allemagne.",
+        "realite_empirique": "Sur 2012–2024, le coût salarial unitaire manufacturier augmente de 15,7 % en France et de 24,7 % en Allemagne. Ce ratio dépend aussi de la productivité. Sa variation agrégée laisse ouverts les écarts de niveau et les différences entre branches.",
+        "source": "Conseil des prélèvements obligatoires, rapport sur l’industrie française, 2025, graphique 23. https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf"
       },
       {
-        "idee_recue": "La réindustrialisation française se poursuit à plein régime en 2025.",
-        "realite_empirique": "Le solde industriel élargi de +19 résulte des extensions nettes de sites existants, tandis que le solde des ouvertures et fermetures atteint −57 et que l'emploi industriel recule de 18 000 postes. Il s’agit de l’emploi industriel total hors intérim.",
-        "source": "DGE, Baromètre industriel 2025, mars 2026, https://www.entreprises.gouv.fr/files/files/presse/2026/496%20-%20DP%20-%20Barom%C3%A8tre%20industriel%202025.pdf#page=3"
+        "idee_recue": "Un tarif industriel de 42 €/MWh couvrirait le coût complet du nucléaire historique.",
+        "realite_empirique": "À prix constants 2026, ce tarif se situerait 18,3 €/MWh sous le coût complet estimé pour 2026–2028 et 21,4 €/MWh en dessous pour 2029–2031. Le prix livré dépend aussi du contrat et du partage des risques.",
+        "source": "Commission de régulation de l’énergie, rapport sur les coûts du nucléaire historique, 2025. https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2025/Rapport_CRE_Couts_du_nucleaire.pdf"
       },
       {
-        "idee_recue": "L'amélioration du déficit commercial en 2025 démontre un redressement manufacturier.",
-        "realite_empirique": "Les biens en FAB/FAB passent de −79,2 à −69,2 Md€. Dans le tableau par produits en CAF/FAB, le solde de l’énergie progresse de 11,2 Md€ tandis que celui des produits manufacturés recule de 2,4 Md€. Les deux conventions ne se décomposent pas directement l’une à partir de l’autre.",
-        "source": "DGDDI, bilan annuel 2025, février 2026, https://www.douane.gouv.fr/sites/default/files/2026-02/09/chiffre-comex-Analyse-Annuelle-2025.pdf"
-      },
-      {
-        "idee_recue": "Le crédit d'impôt recherche suffit à assurer le leadership technologique français.",
-        "realite_empirique": "Les incitations fiscales à la recherche ont des effets plus forts chez les PME. Les dépenses de recherche ne mesurent ni la mise en série en France ni la diffusion des brevets.",
-        "source": "OCDE, microBeRD+, 2023, https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/10/the-impact-of-r-d-tax-incentives_bc42ab04/1937ac6b-en.pdf#page=6"
+        "idee_recue": "Le crédit d’impôt recherche garantit une production en série en France.",
+        "realite_empirique": "Les évaluations mesurent une réponse des dépenses de recherche aux incitations, particulièrement chez les petites entreprises. La mise en série, le lieu de production et la diffusion des licences demandent un suivi distinct.",
+        "source": "OCDE, microBeRD+, The impact of R&D tax incentives, 2023, p. 6. https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/10/the-impact-of-r-d-tax-incentives_bc42ab04/1937ac6b-en.pdf#page=6"
       }
     ]
   },
@@ -174,66 +99,58 @@
     {
       "id": "comp-horizontale",
       "nom": "Compétitivité horizontale et capital productif",
-      "axe_strategique": "Horizontalité fiscale et financière, ouverture compétitive et allocation décentralisée du capital",
-      "vision_directrice": "Restaurer le rendement de l'investissement productif privé en supprimant la fiscalité cumulative sur le chiffre d'affaires, en facilitant la croissance des PME et en accélérant temporairement leur automatisation. La sélection des activités industrielles repose principalement sur les décisions entrepreneuriales et les signaux de marché. Cette philosophie accepte que certaines capacités stratégiques insuffisamment rentables demeurent dépendantes des importations et que les bénéfices de l'allègement fiscal dépassent le seul secteur manufacturier.",
+      "axe_strategique": "Allègement général des coûts de production et choix d’investissement décentralisés",
+      "vision_directrice": "Les entreprises choisissent les équipements, les procédés et les implantations selon le rendement attendu. L’État réduit la taxation en cascade et facilite l’accès des PME aux machines et aux fonds propres. Ce choix accepte qu’une activité peu rentable disparaisse malgré un délai de reconstruction potentiellement long en cas de crise.",
       "mecanismes_concrets": [
         {
-          "nom": "Extinction intégrale de la C3S avec compensation de la CNAV",
-          "description": "Suppression par paliers de la C3S (taux 0,16 % au-delà de 19 M€ de CA) entre 2028 et 2031, sans re-compter la CVAE (déjà programmée pour extinction en 2030). Compensation pérenne vers la CNAV consolidée au niveau APU (12-fiscalite-finances-publiques).",
+          "nom": "Extinction progressive de la contribution sociale de solidarité des sociétés",
+          "description": "Supprimer la C3S par paliers de 25 points par an de 2028 à 2031. Compenser intégralement la branche vieillesse de la Sécurité sociale et éliminer ce virement en consolidation. Conserver le calendrier prévu pour la CVAE.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Crédit d’impôt robotisation limité aux PME",
-          "description": "En 2028–2031, 20 % pour les petites entreprises et 10 % pour les moyennes au sens européen, avec plafond national d’aide de 1 M€ par groupe et par an, liens capitalistiques et fractionnements contrôlés. L’article 19 du RGEC 2026/2814, texte adopté le 16 décembre 2026, pp. 60–61 vise notamment créations, extensions, diversification et changement fondamental de procédé. Exclure les ETI et le simple remplacement. Déduire les autres aides sur la même facture. Vérifier également le plafond par entreprise et projet, 10,4 M€ puis 11,3 M€ à compter de 2031. Réserver les crédits avant commande et payer après réception technique.",
+          "nom": "Crédit temporaire de robotisation des PME",
+          "description": "De 2028 à 2031, réserver avant commande un crédit de 20 % aux petites entreprises et de 10 % aux moyennes, plafonné à 1 M€ par groupe et par an. Exclure les remplacements simples, déduire les aides cumulées et payer après réception technique.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "PEA-Industrie réservé aux souscriptions primaires",
-          "description": "Créer une réduction d’impôt à la souscription de 10 % sur 10 000 € par foyer et par an au maximum, sans cumul sur un même titre avec une autre incitation. Actions nouvelles ou fonds attestant le versement à des PME et ETI industrielles éligibles dans l’espace européen. Exclure dette, marché secondaire et simple transfert d’enveloppe. Reprise au prorata d’une sortie avant cinq ans sauf liquidation. L’avantage dépend de la souscription et de l’impôt imputable, sans hypothèse de rendement positif.",
+          "nom": "PEA-Industrie consacré aux émissions nouvelles",
+          "description": "Accorder une réduction de 10 % sur 10 000 € de souscriptions par foyer et par an au maximum. Vérifier les apports nouveaux aux PME et ETI industrielles européennes et reprendre l’avantage au prorata en cas de sortie avant cinq ans, sauf liquidation.",
           "instrument": "incitation_marche"
         },
         {
-          "nom": "Sécurisation des seuils d’effectif",
-          "description": "Préremplir le décompte sur les déclarations sociales et notifier à chaque employeur les obligations entrant effectivement dans les cinq années de l’article L. 130-1 CSS (DILA, fiche consultée en 2026). Aucun délai supplémentaire pour les droits collectifs protégés par la directive 2002/14/CE.",
+          "nom": "Décompte automatisé des seuils d’effectif",
+          "description": "Préremplir les effectifs à partir des déclarations sociales et notifier les obligations entrant dans le délai légal de cinq ans. Maintenir les échéances applicables aux droits collectifs protégés.",
           "instrument": "reglementation"
         },
         {
-          "nom": "CIR de groupe et réduction des exonérations salariales",
-          "description": "En loi de finances, appliquer le plafond du CIR aux sociétés détenues à au moins 95 % et supprimer le taux de 5 % au-dessus de 100 M€ (CGI, art. 244 quater B, BOFiP 2025). En loi de financement de la sécurité sociale, réduire de moitié au centre l’exonération de cotisations salariales sur les heures supplémentaires. Ni déduction patronale ni exonération d’impôt sur le revenu dans l’assiette.",
+          "nom": "Révision du crédit d’impôt recherche et des exonérations salariales",
+          "description": "Consolider le plafond du CIR pour les sociétés détenues à au moins 95 %, supprimer la tranche à 5 % au-delà de 100 M€ et réduire de moitié au centre l’exonération de cotisations salariales sur les heures supplémentaires.",
           "instrument": "fiscalite"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Italie",
-          "politique": "Transizione 4.0, crédits d'impôt pour les équipements automatisés et connectés",
-          "resultat_observe": "2020–2023, 35 Md€ de crédits tous volets dont 27 pour les matériels 4.0. Pour les seules sociétés de capitaux de toutes tailles, plus de 157 000 opérations en matériels 4.0, environ 60 Md€ investis et près de 22 Md€ de crédits inclus dans ces totaux (p. 2 du PDF, première et deuxième puces). Environ 1,5 à 2 € d’investissement matériel par euro de crédit selon l’évaluation et environ 70 % du crédit étudié dans le Nord.",
-          "condition_transposition_france": "Différencier les taux par taille d'entreprise, plafonner les aides au niveau du groupe et garantir l'accès aux intégrateurs techniques et au financement. Appliquer une clause d'extinction de quatre ans et respecter le régime européen des aides d'État.",
-          "source": "MIMIT, MEF et Banca d'Italia, évaluation Transizione 4.0, 5 mai 2026, p. 2",
+          "politique": "Transizione 4.0, crédit d’impôt sur les équipements avancés",
+          "resultat_observe": "Sur 2020–2023, les sociétés de capitaux étudiées ont réalisé plus de 157 000 opérations sur matériels 4.0, soit 60 Md€ d’investissements ouvrant près de 22 Md€ de crédits. L’évaluation estime 1,5 à 2 € d’investissement matériel par euro de crédit et un effet positif sur l’emploi. Environ 70 % du crédit étudié revient au Nord.",
+          "condition_transposition_france": "Réserver le crédit aux PME après consolidation des groupes. Comparer les prix, les refus et les mises en service par bassin pour identifier les obstacles liés au financement et à la maintenance. Évaluer séparément le rendement français.",
+          "source": "MIMIT, MEF et Banca d’Italia, Sintesi valutazione Transizione 4.0, 5 mai 2026, p. 2",
           "url": "https://www.mimit.gov.it/images/stories/documenti/allegati/Sintesi_Valutazione_transizione_40_ITA_5_maggio_2026.pdf#page=2"
         },
         {
           "pays": "Royaume-Uni",
-          "politique": "Regional Selective Assistance, aides à l'investissement manufacturier",
-          "resultat_observe": "L'évaluation quasi-expérimentale publiée en 2019 estime qu'une augmentation de dix points du taux maximal de subvention accroît l'emploi manufacturier de 10 %. Les effets se concentrent sur les petites entreprises, tandis qu'aucun gain significatif de productivité globale des facteurs n'est identifié.",
-          "condition_transposition_france": "Cibler les PME, contrôler l'additionnalité des investissements et éviter d'extrapoler les effets sur l'emploi à des gains automatiques de productivité.",
-          "source": "Criscuolo, Martin, Overman et Van Reenen, American Economic Review, 2019, Some Causal Effects of an Industrial Policy",
+          "politique": "Regional Selective Assistance, aides à l’investissement selon l’éligibilité territoriale",
+          "resultat_observe": "L’évaluation des variations d’éligibilité au fil du temps associe une hausse de dix points du taux maximal d’aide à 10 % d’emplois manufacturiers supplémentaires. L’effet se concentre dans les petites entreprises. Les auteurs ne détectent aucun gain de productivité globale des facteurs.",
+          "condition_transposition_france": "Comparer les PME françaises proches des seuils d’accès au crédit et mesurer séparément l’emploi, les machines effectivement installées et la productivité. Le dispositif britannique ciblait les territoires et couvrait un ensemble plus large d’investissements.",
+          "source": "Criscuolo, Martin, Overman et Van Reenen, Some Causal Effects of an Industrial Policy, American Economic Review, 2019",
           "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20160034"
-        },
-        {
-          "pays": "Suède",
-          "politique": "Northvolt, développement accéléré de capacités de production de batteries",
-          "resultat_observe": "Après des réductions d’effectifs annoncées en 2024, faillite le 12 mars 2025 et arrêt de la production le 22 mai. Les prêts de 1,5 Md$ visés par Riksgälden en 2023 n’ont pas été tirés et la garantie correspondante n’a pas été appelée. Aucun niveau de rendement industriel ne peut en être déduit.",
-          "condition_transposition_france": "Évaluer les rendements industriels et la viabilité commerciale avant toute concentration importante de ressources publiques. Maintenir une diversification des investissements et contrôler les décaissements.",
-          "source": "Commission européenne, COM(2025) 621, §§ 17–18. Prêts non tirés selon Riksgälden, décision 2023 et bilan, https://www.riksgalden.se/en/our-operations/guarantee-and-lending/credit-guarantees-for-green-investments/decided-credit-guarantees-for-green-investments/",
-          "url": "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2025/0621/COM_COM%282025%290621_EN.pdf#page=5"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : PME et ETI manufacturières, chaînes de sous-traitance domestiques soumises à la fiscalité en cascade et entreprises levant des capitaux primaires.",
-        "Perdants : grands groupes utilisant plusieurs plafonds de CIR, salariés bénéficiant de l'exonération sociale des heures supplémentaires et filières essentielles dont la rentabilité demeure insuffisante.",
-        "Risque territorial : les entreprises déjà dotées de trésorerie et de capacités d'intégration robotique captent davantage les incitations temporaires, amplifiant les écarts entre bassins industriels.",
-        "Risque économique et politique : les allègements de C3S peuvent alimenter les dividendes, le désendettement ou des investissements étrangers. Les salariés dont les tâches sont automatisées peuvent subir des transitions professionnelles difficiles. L'acceptabilité politique dépend notamment des reconversions et de la préservation des droits collectifs."
+        "Les PME équipées et les sous-traitants qui facturent plusieurs étapes de production bénéficient de la baisse de fiscalité. Le commerce et les importateurs en bénéficient également.",
+        "Les grands groupes perdent une partie du CIR et les salariés qui font des heures supplémentaires voient leur rémunération nette diminuer à salaire brut constant.",
+        "Les ménages imposables ayant une capacité d’épargne accèdent plus facilement à la réduction fiscale. Les bassins dépourvus d’intégrateurs risquent de moins profiter de la robotisation.",
+        "Une filière essentielle peu rentable peut perdre sa dernière ligne de production. Le programme assume ce risque en laissant la décision aux entreprises."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 5.6,
@@ -246,189 +163,156 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. Bornes de solde croisées. Fonctionnement 0,05 / 0,10 / 0,15 pour 1 / 2 / 3 lots de 100 ETP à 100 k€, 10 M€ d’informatique et 6 000 reconversions à 5 k€. Investissement public nul. Transferts fiscaux 5,55 / 6,00 / 6,45 dont C3S 5,20 / 5,40 / 5,50 (3 250 / 3 375 / 3 437,5 de base nette à 0,16 %) et PEA 0,35 / 0,60 / 0,95 (350 000 / 600 000 / 950 000 souscriptions équivalentes de 10 k€ à 10 %). Compensation CNAV éliminée en consolidation APU, une seule perte de recettes. CIR groupe 1,60 / 2,28 / 2,80 × 25 points et tranche haute 6 / 8 / 10 × 5 %, sans le supplément de 5 % sur la base déplacée. Cotisations salariales sur heures supplémentaires 2,40 × 25 / 50 / 100 %. Dès 2028 et chaque année suivante, CIR groupe 0,57, tranche 0,40 et cotisations 1,20 au centre. C3S 1,35 / 2,70 / 4,05 / 5,40 / 5,40 de 2028 à 2032. Robots 2028–2031, 3 / 4,5 / 7 à 20 % et 7 / 8 / 8 à 10 %, soit 1,30 / 1,70 / 2,20 par an. Zéro en 2032. Soldes centraux successifs −1,58, −2,93, −4,28, −5,63 au pic de 2031 puis −3,93, bornes 2032 −5,30 et −2,00. Cumul 2028–2031 −14,42 et moyenne −3,61. Cumul 2028–2032 −18,35. Sans économie de tranche haute, −4,33 en 2032. Aucun coût CVAE ni gage France 2030 ou VNU. Le pic suppose la saturation de la réservation annuelle de 12,5 en investissements éligibles, après exclusion du simple renouvellement et contrôle du cumul. En test alternatif, 25,612 de machines en euros 2026 à prix supposés constants, répartis selon les poids de VA de 40,386 et 37,076 sur 295,666, puis filtrés à 50 % de transformations et 75 % de recevabilité, donnent 1,312 et 1,204 à 20 % et 10 %. Crédit consommé 0,383, solde 2031 −4,313. Les seuils d’effectif ne prouvent pas le statut de PME."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en écart au tendanciel. Fonctionnement 0,10, investissement public 0, transferts fiscaux 6,00. Au centre, la C3S perdue vaut 3 375 × 0,16 % = 5,40. Le PEA coûte 600 000 × 10 000 € × 10 % = 0,60. Deux lots de gestion et de reconversion à 50 M€ coûtent 0,10. Les recettes et économies valent 2,28 × 25 % + 8 × 5 % + 2,40 × 50 % = 2,17, après neutralisation du chevauchement des deux mesures de CIR. La compensation vieillesse est consolidée. Le crédit robotisation expire fin 2031. À pleine utilisation, il coûte alors 4,5 × 20 % + 8 × 10 % = 1,70 et porte le solde 2031 à −5,63. Les soldes 2028–2031 cumulent −14,42. Aucun retour de croissance intégré."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "positif",
-          "explication": "La suppression de la fiscalité cumulative et l'accélération temporaire du renouvellement du capital peuvent améliorer la productivité et l'investissement. L'ampleur du gain dépend de l'usage des marges libérées et de la disponibilité des facteurs de production."
+          "tendance": "incertain",
+          "explication": "La baisse des coûts en cascade peut favoriser l’investissement. Son effet dépend du réinvestissement des marges, des importations de machines et du recul éventuel de la recherche privée."
         },
         "inflation": {
           "tendance": "incertain",
-          "explication": "La réduction des coûts fiscaux peut modérer les prix industriels, tandis que le crédit robotisation temporaire peut renchérir certains équipements lorsque l'offre d'intégrateurs est contrainte."
+          "explication": "La baisse de C3S peut se transmettre aux prix de vente. Une offre limitée de machines ou d’intégrateurs peut renchérir les équipements aidés."
         },
         "emploi": {
           "tendance": "incertain",
-          "explication": "L'investissement industriel peut créer des emplois et soutenir la croissance des PME. L'automatisation entraîne des substitutions de tâches et des besoins de reconversion dont le bilan net reste incertain."
+          "explication": "Les commandes supplémentaires peuvent soutenir l’emploi tandis que l’automatisation transforme certains postes. La reconversion dépend des métiers disponibles dans chaque bassin."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "Le renouvellement des équipements peut réduire l'intensité énergétique de la production. Une augmentation des volumes industriels et l'origine des intrants détermineront l'effet total sur les émissions."
+          "explication": "Mesurer l’électricité et les matières consommées par unité conforme, puis intégrer les émissions de fabrication des équipements importés et les variations de volumes."
         },
         "inegalites": {
-          "tendance": "incertain",
-          "explication": "La croissance des PME peut dynamiser les salaires et les bassins industriels. Les avantages accordés aux détenteurs de capital et la réduction du soutien social aux heures supplémentaires créent des effets distributifs opposés."
+          "tendance": "positif",
+          "explication": "Un creusement des écarts est plausible entre les ménages pouvant souscrire au PEA et les salariés qui perdent une partie de l’exonération sur les heures supplémentaires."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Le RGEC 2026/2814 adopté le 16 décembre 2026 s’applique le 1er janvier 2027. Article 19, 20 % petites et 10 % moyennes, transformation du procédé ou extension, simple remplacement exclu. Cumul et liens capitalistiques à contrôler.",
-          "Vérifier le plafond par entreprise et projet, 10,4 M€ puis 11,3 M€ en 2031, et l’effet incitatif préalable. Exclure les ETI du crédit robotisation et suspendre toute aide non exemptée en attente de décision favorable, y compris l’incitation aux apports primaires.",
-          "La directive 2002/14/CE protège les droits d'information-consultation. Le lissage doit respecter les obligations européennes et tenir compte du mécanisme existant de l'article L. 130-1 du Code de la sécurité sociale.",
-          "La suppression de la C3S exige une modification législative et une compensation durable de la CNAV dans les trajectoires des finances publiques."
+          "Voter les dispositions fiscales et sociales et garantir la compensation de la branche vieillesse.",
+          "Vérifier avant commande la taille consolidée, l’effet incitatif, les plafonds et le cumul des aides à la robotisation au titre de l’article 19 du règlement général d’exemption. Commission européenne, 2026. https://competition-policy.ec.europa.eu/state-aid/gber-review_en",
+          "Suspendre toute aide sélective soumise à notification jusqu’à décision favorable. TFUE, article 108, 2016. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E108",
+          "Préserver les droits d’information et de consultation lors du décompte des effectifs. Directive 2002/14/CE, 2002. https://eur-lex.europa.eu/legal-content/fr/ALL/?uri=CELEX%3A32002L0014"
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Assurer le financement de la perte de recettes liée à la C3S et intégrer la compensation CNAV, les économies de CIR et le déficit additionnel quinquennal.",
+          "condition_requise": "Réserver 3,93 Md€ en 2032 et couvrir le pic de 5,63 Md€ en 2031 à pleine utilisation du crédit. Vérifier les assiettes de CIR par groupe.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "06-travail-retraites",
-          "condition_requise": "Coordonner les reconversions liées à l'automatisation, le dialogue social sur les seuils et la réduction de l'exonération sociale des heures supplémentaires.",
+          "condition_requise": "Organiser la compensation vieillesse, la modification des cotisations salariales et les reconversions avant installation des machines.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Vérifier les délais de branchement et tester une demande additionnelle de 340 MW avant foisonnement dans le scénario de saturation.",
           "criticite": "forte"
         },
         {
           "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Contrôler la conformité aux conditions du RGEC 2026/2814 et sécuriser les aides non exemptées avant leur entrée en vigueur.",
+          "condition_requise": "Confirmer le régime d’exemption des investissements et notifier les avantages sélectifs qui le nécessitent.",
           "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "01-energie-climat",
-          "condition_requise": "Maintenir une fourniture électrique compétitive et des capacités de raccordement adaptées à l'investissement industriel supplémentaire.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "07-education-recherche",
-          "condition_requise": "Développer les compétences de maintenance, d'automatisation et d'intégration robotique nécessaires à la diffusion des nouveaux équipements.",
-          "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "14-numerique-ia",
-          "nature": "synergie",
-          "description": "La diffusion de la robotisation dans les PME accélère l'adoption des technologies numériques et des systèmes de production automatisés."
-        },
-        {
-          "theme_affecte": "14-numerique-ia",
-          "nature": "tension",
-          "description": "Une adoption rapide des automatismes peut accroître la dépendance aux équipements et logiciels industriels importés."
-        },
-        {
           "theme_affecte": "07-education-recherche",
           "nature": "tension",
-          "description": "Le plafonnement consolidé du CIR et l'extinction de sa tranche réduite peuvent entraîner une contraction ou une relocalisation de certains investissements privés de recherche."
+          "description": "La consolidation du CIR peut modifier les budgets de recherche des grands groupes et déplacer des contrats vers des prestataires."
         },
         {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "tension",
-          "description": "Les producteurs de principes actifs essentiels dont les coûts restent structurellement élevés bénéficient d'une protection limitée contre les ruptures d'approvisionnement."
-        },
-        {
-          "theme_affecte": "03-defense-armee",
-          "nature": "tension",
-          "description": "Les capacités duales ou stratégiques faiblement rentables peuvent demeurer insuffisantes pour une montée en cadence rapide de la production de défense."
+          "theme_affecte": "14-numerique-ia",
+          "nature": "synergie",
+          "description": "La robotisation accroît la demande de compétences en intégration, en automatisation et en maintenance des systèmes industriels."
         },
         {
           "theme_affecte": "06-travail-retraites",
           "nature": "tension",
-          "description": "La réduction de l'exonération des heures supplémentaires diminue l'avantage social associé et impose une gestion explicite de la transition professionnelle liée à l'automatisation."
+          "description": "La baisse de rémunération nette des heures supplémentaires s’ajoute aux besoins de reconversion des salariés affectés par l’automatisation."
         }
       ],
       "objections_critiques_integrees": [
-        "Le coût récurrent de la CVAE est retiré du chiffrage additionnel et le financement hypothétique par France 2030 est remplacé par trois mesures fiscales et sociales totalisant 2,17 Md€/an en scénario central.",
-        "Le crédit robotisation possède une durée légale limitée à quatre exercices, un barème différencié par taille, un plafond consolidé et des contrôles anti-fractionnement. Sa reconduction dépend d'une évaluation de l'additionnalité.",
-        "N’accorder le PEA qu’aux apports nouveaux effectivement reversés. Les simples échanges de titres et la dette sont exclus. Comparer les levées nettes, car l’épargne peut se substituer à d’autres financements.",
-        "La suppression de la C3S bénéficie également aux secteurs abrités. Ce coût distributif est assumé et l'effet effectif sur l'investissement manufacturier demeure une incertitude économique majeure.",
-        "Les droits d'information-consultation sont maintenus et les effets sociaux de l'automatisation doivent être traités par les dispositifs de reconversion.",
-        "Le chiffrage distingue explicitement la phase transitoire 2028–2031 du régime permanent 2032, avec un cumul quinquennal de −18,35 Md€ et une année de déficit maximal en 2031.",
-        "La simulation du CIR repose sur des données anciennes. Neutraliser le produit du taux résiduel sur la base déplacée par consolidation et contrôler les prestataires liés. Suivre commandes avancées, répercussion sur les prix et intégrateurs disponibles.",
-        "Les plafonds de crédits votés ne sont pas un minimum de consommation. Le volume des fabricants italiens toutes tailles ne fixe pas l’assiette française. Contrôler les groupes, les transformations de procédé et le reliquat de crédits sur les demandes reçues."
+        "Comparer pendant trois ans les commandes, les prix et les mises en service de PME proches des seuils. Conditionner toute prolongation après 2031 à la preuve d’investissements supplémentaires.",
+        "Publier les flux nets reçus par les émetteurs du PEA et les contrats de recherche externalisés. Une souscription aidée peut remplacer une levée de fonds déjà programmée.",
+        "Si la seconde économie sur le CIR reste invérifiable, retenir un solde de −4,33 Md€ en 2032. Différer le prochain palier de suppression de C3S si son financement manque.",
+        "Suivre le retour à l’emploi douze mois après reconversion et les écarts d’accès à la maintenance entre bassins. Les parcours financés ont une capacité limitée."
       ]
     },
     {
       "id": "clusters-facteurs",
       "nom": "Pôles industriels, transfert et compétences",
-      "axe_strategique": "Investissement dans les biens publics productifs et subsidiarité territoriale autour de dix pôles",
-      "vision_directrice": "Concentrer les moyens publics sur les facteurs de production collectifs dont la rareté bloque la croissance industrielle : foncier équipé, infrastructures de transport et d'énergie, compétences techniques et transfert de recherche appliquée. Dix bassins existants sélectionnés sur leurs capacités et leurs engagements privés bénéficient d'investissements complémentaires coordonnés. Cette stratégie fait le choix normatif de la concentration géographique et de l'efficacité des écosystèmes productifs, avec un risque assumé de divergence territoriale.",
+      "axe_strategique": "Concentration territoriale des équipements collectifs et décision partagée avec les collectivités",
+      "vision_directrice": "L’État et les collectivités réunissent dans dix bassins au maximum les terrains raccordés, les ateliers, la recherche appliquée et les enseignants nécessaires à plusieurs entreprises. Ils financent des actifs collectifs durables et acceptent que les territoires écartés perdent des projets et des compétences.",
       "mecanismes_concrets": [
         {
-          "nom": "Dix contrats de bassin",
-          "description": "Sélection concurrentielle sur les engagements d’au moins deux utilisateurs indépendants, les disponibilités de foncier, d’enseignants, de logements et de puissance. Classer le coût public par emploi supplémentaire attendu et comparer avec l’extension d’un équipement existant. Ne pas attribuer les dix contrats si les dossiers ne passent pas ce test.",
+          "nom": "Contrats d’investissement dans dix bassins au maximum",
+          "description": "Mettre les bassins en concurrence sur les engagements de deux utilisateurs indépendants, les raccordements, les logements et les enseignants disponibles. Comparer le coût par emploi supplémentaire à celui d’une extension existante avant chaque attribution.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Friches et instruction environnementale",
-          "description": "Dépolluer uniquement les terrains destinés à la production, après déduction des responsabilités privées et des crédits déjà ouverts. Renforcer les équipes d’instruction. Conserver la participation effective du public (Conseil constitutionnel, 2013-317 QPC), l’évaluation des risques industriels et les voies de recours de l’article 11 de la directive 2011/92/UE, version 2014. Un dossier incomplet reste suspendu.",
+          "nom": "Réhabilitation des friches et instruction des projets",
+          "description": "Déduire les responsabilités privées et les crédits déjà ouverts avant de dépolluer. Renforcer les équipes chargées du foncier, des réseaux et des études environnementales. Suspendre les dossiers incomplets et préserver la participation du public.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Consortiums Carnot–COMET",
-          "description": "Ouvrir aux instituts Carnot un appel pour des consortiums de quatre ans renouvelables une fois, avec au moins un laboratoire et cinq entreprises. Publier séparément contrats privés nets d’aides, licences et appels publics. Réserver un tiers des crédits de recherche aux travaux longs et imposer des licences accessibles aux PME. Au bout de quatre ans, évaluer les prototypes passés en série et leur usage par des entreprises indépendantes.",
+          "nom": "Consortiums de recherche appliquée Carnot–COMET",
+          "description": "Associer au moins un laboratoire et cinq entreprises pour quatre ans, renouvelables une fois. Réserver un tiers des crédits aux travaux longs et évaluer les licences utilisées par les PME ainsi que les prototypes passés en série.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "35 000 places techniques en alternance",
-          "description": "Ouvrir 35 000 places simultanées en cursus de deux ans, avec 17 500 entrées annuelles à partir de 2031 et 35 000 places occupées en 2032 hors abandon. Exiger un employeur, un maître d’apprentissage et une équipe pédagogique avant inscription. Coordonner avec les branches et les régions les spécialités, les stages et les emplois de sortie.",
+          "nom": "Cursus techniques en alternance",
+          "description": "Viser 35 000 places occupées en 2032 sur des cursus de deux ans, avec 17 500 entrées annuelles à partir de 2031. Conditionner chaque ouverture à la présence de candidats, d’employeurs, de maîtres d’apprentissage et d’enseignants.",
           "instrument": "organisation_etat"
         },
         {
-          "nom": "Baux sur terrains aménagés",
-          "description": "Conserver la propriété publique des parcelles maîtrisées, attribuer par concurrence des baux révisables selon la valeur locative et encaisser les loyers supplémentaires nets des loyers antérieurs. Cette captation partielle de la rente évite d’inscrire une taxe de zonage hypothétique. Aucune réforme du CIR dans cette variante.",
+          "nom": "Baux concurrentiels sur les parcelles publiques",
+          "description": "Conserver la propriété publique des parcelles aménagées et attribuer des baux révisables par concurrence. Comptabiliser uniquement les loyers supplémentaires après déduction des revenus fonciers antérieurs.",
           "instrument": "incitation_marche"
         }
       ],
       "benchmarks_references": [
         {
-          "pays": "Pays-Bas",
-          "politique": "Projet Beethoven autour du pôle de semi-conducteurs Brainport Eindhoven",
-          "resultat_observe": "Les autorités annoncent en 2024 une enveloppe de 2,51 Md€ pluriannuels. Le suivi régional de 2025 mesure +22 % d’emplois en dix ans contre +20,5 % nationalement, tous secteurs confondus. La tendance précède l’annonce et ne mesure pas son efficacité.",
-          "condition_transposition_france": "Sélectionner des bassins possédant déjà une densité productive suffisante, consolider les contributions locales et nationales, conditionner les tranches à des engagements privés contractuels et à la réalisation des infrastructures.",
-          "source": "Gouvernement néerlandais, 2024. Brainport Monitor, données 2025, https://brainporteindhoven.com/nl/strategie-en-organisatie/agenda-voor-de-regio/brainport-monitor/arbeidsmarkt",
-          "url": "https://www.government.nl/latest/news/2024/03/28/the-netherlands-to-invest--euro-2.5-billion-to-strengthen-business-climate-for-chip-industry-in-brainport-eindhoven"
-        },
-        {
           "pays": "Allemagne",
-          "politique": "Instituts Fraunhofer de recherche appliquée et de transfert industriel",
-          "resultat_observe": "Les recettes industrielles augmentent de 658 M€ en 2020 à 867 M€ en 2024. Les projets financés publiquement progressent simultanément de 895 M€ à 1 295 M€. La structure du financement demeure donc fortement mixte. Parmi les 867 M€ de 2024, 705 proviennent des contrats et 162 des licences.",
-          "condition_transposition_france": "Contractualiser des objectifs de transfert avec les instituts Carnot, distinguer les recettes industrielles privées des appels à projets publics et tenir compte de la densité allemande du Mittelstand et de la gouvernance des Länder.",
-          "source": "Fraunhofer-Gesellschaft, rapport annuel 2024, publié en 2025, p. 19",
+          "politique": "Instituts Fraunhofer de recherche appliquée sous contrat",
+          "resultat_observe": "De 2020 à 2024, les recettes industrielles passent de 658 à 867 M€ et les projets financés publiquement de 895 à 1 295 M€. En 2024, les recettes industrielles comprennent 705 M€ de contrats et 162 M€ de licences. Le poids des licences peut avantager les instituts déjà dotés de brevets.",
+          "condition_transposition_france": "Distinguer contrats privés nets d’aides, licences et financements publics. Ajuster les objectifs de transfert à la densité de PME et suivre la mise en série chez des utilisateurs indépendants.",
+          "source": "Fraunhofer-Gesellschaft, Annual Report 2024, publié en 2025, p. 19",
           "url": "https://www.fraunhofer.de/content/dam/zv/en/Publications/Annual-Report/2024/Fraunhofer-Annual-Report-2024.pdf#page=19"
         },
         {
           "pays": "Autriche",
-          "politique": "COMET, consortiums pluriannuels de recherche science-industrie",
-          "resultat_observe": "Le suivi 2024–2025 recense depuis 2008 un cumul de 991 brevets et 29 606 publications. Les femmes représentent 33 % des ETP scientifiques des centres K1 et 25 % des K2. L’effet sur la productivité nationale reste indéterminé.",
-          "condition_transposition_france": "Associer durablement laboratoires, PME et ETI, organiser l'accès à la propriété intellectuelle et soumettre le renouvellement des financements à des évaluations indépendantes.",
+          "politique": "Centres de compétences COMET associant scientifiques et entreprises",
+          "resultat_observe": "Depuis 2008, les centres et leurs partenaires ont recensé 991 brevets et 29 606 publications. Les femmes représentent 33 % des effectifs scientifiques en équivalent temps plein des centres K1 et 25 % des K2. Les cumuls scientifiques laissent incertaine la productivité industrielle obtenue.",
+          "condition_transposition_france": "Conditionner le renouvellement des consortiums à l’utilisation des licences par les PME et aux transferts effectifs. Préserver une part de recherche longue et suivre la composition des équipes.",
           "source": "FFG, COMET Monitoringbericht 2024–2025, publié en 2026",
           "url": "https://www.ffg.at/sites/default/files/2026-05/COMET_Monitoringbericht_24_25_Zentren_final_bf.pdf"
         },
         {
           "pays": "Suisse",
-          "politique": "Apprentissage en entreprise",
-          "resultat_observe": "Dans la fabrication, 19 %, 15 % puis 18 % des places proposées restent vacantes en août 2023, 2024 et 2025. Il s’agit d’une enquête déclarative avec recrutement modifié en 2023.",
-          "condition_transposition_france": "Sécuriser simultanément maîtres d’apprentissage, enseignants et candidatures. Compter les élèves présents puis vérifier l’insertion.",
-          "source": "SEFRI et gfs.bern, baromètre des transitions 2025, graphique 59",
+          "politique": "Apprentissage dual dans les métiers de fabrication",
+          "resultat_observe": "En août 2023, 2024 et 2025, respectivement 19 %, 15 % et 18 % des places proposées dans la fabrication restent vacantes. L’enquête repose sur les déclarations des employeurs et son recrutement a évolué en 2023.",
+          "condition_transposition_france": "Vérifier les candidatures et l’encadrement avant d’équiper les ateliers. Suivre la présence, la qualification et le maintien dans le métier après la formation.",
+          "source": "SEFRI et gfs.bern, Baromètre des transitions 2025, graphique 59",
           "url": "https://www.sbfi.admin.ch/dam/it/sd-web/j3z3gsAU2wus/253107_Barom%C3%A8tre_des_Transitions_rapport_final.pdf#page=55"
         },
         {
           "pays": "Allemagne",
-          "politique": "Projet Intel de Magdebourg",
-          "resultat_observe": "Le 24 juillet 2025, Intel renonce aux projets allemands et polonais dans sa revue des investissements. Ni les causes locales ni le calendrier d’un projet alternatif ne sont établis.",
-          "condition_transposition_france": "Exiger plusieurs utilisateurs indépendants des infrastructures et un scénario de réaffectation avant d’engager les travaux.",
-          "source": "Intel, résultats du deuxième trimestre 2025, et gouvernement allemand, 28 juillet 2025, https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-28-juli-2025-2373028",
+          "politique": "Projet d’usine de semi-conducteurs Intel à Magdebourg",
+          "resultat_observe": "Après l’accord annoncé en 2023, Intel a renoncé en juillet 2025 à ses projets allemand et polonais. La décision expose les infrastructures spécialisées au risque de perdre leur utilisateur principal. Le coût local évitable reste inconnu.",
+          "condition_transposition_france": "Exiger un second utilisateur indépendant et documenter une réaffectation possible avant de lancer les infrastructures spécialisées.",
+          "source": "Intel, résultats du deuxième trimestre, 24 juillet 2025",
           "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000107/q225_earningsrelease.htm"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : dix bassins industriels sélectionnés, PME et ETI intégrées aux consortiums de transfert, jeunes accédant aux filières techniques et habitants bénéficiant des infrastructures nouvelles.",
-        "Perdants parmi les bassins écartés, les établissements et employeurs tertiaires supportant le coût déplacé et les aménageurs payant les redevances locales.",
-        "Risque territorial et politique : la concentration des moyens peut accentuer les écarts entre métropoles industrielles et territoires délaissés, nourrissant une opposition des collectivités évincées.",
-        "Risque économique : les champions locaux peuvent capter les investissements publics ou menacer de quitter leur bassin. Les locataires peuvent subir une augmentation des loyers avant la livraison des logements et des transports.",
-        "Risque de gouvernance : une rémunération excessive des consortiums selon les seuls contrats commerciaux de court terme peut évincer les recherches plus risquées et les innovations à horizon long."
+        "Les PME des bassins retenus accèdent aux équipements partagés et les jeunes à des formations techniques adossées à des employeurs.",
+        "Les territoires écartés risquent de perdre des investissements et des formateurs. La concentration des crédits peut susciter un sentiment d’abandon.",
+        "Les employeurs et écoles du tertiaire assument une baisse de prise en charge de certains nouveaux contrats de niveau master.",
+        "Les locataires subissent une hausse possible des loyers si les emplois précèdent les logements. Les exploitants agricoles peuvent perdre des terres ou un accès à l’eau."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 3.95,
@@ -439,192 +323,163 @@
         "recettes_max": 0.5,
         "solde_net_central": -5.728,
         "type_depense": "mixte",
-        "horizon_effet": "long_terme_5plus",
+        "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. Bornes de solde croisées. APU consolidées, fonctionnement 0,650 / 0,8405 / 1,063, investissement 3,30 / 5,1875 / 7,455, transferts nuls. Dix pôles, 250 / 380 / 530 M€ de travaux chacun, dont 180 / 240 / 320 M€ État et 70 / 140 / 210 M€ locaux. Tranches 25 / 75 / 100 / 100 / 100 % en 2028–2032 puis fin des travaux. Entretien local à 2 % des trois tranches équivalentes livrées avant 2032, soit 0,150 / 0,228 / 0,318. Friches à 8 M€ pour 60 / 95 / 142,5 sites équivalents et 200 / 400 / 600 ETP à 100 k€. 30 / 50 / 80 consortiums à 10 M€ dont 8 de R&D. Stock de 35 000 places de deux ans à 12 / 13,5 / 15 k€ par an, dont au centre 2 500 enseignants à 90 k€, 1 250 personnels à 70 k€ et 0,16 de services. Ateliers livrés en 2032, 40 × 2 / 65 × 3,5 / 75 × 5 M€. Économie sur les seuls nouveaux contrats de niveau 7 hors tension, 40 000 / 80 000 / 120 000 × 2 500 €, en ressources une fois. Baux additionnels nets, 250 / 500 / 1 000 ha × 10 000 m² × 20 €/m². Aucun gage CIR, France 2030 ou RTE. Soldes −8,368 / −5,728 / −3,450. Sans les deux ressources, −6,028. À partir de 2033, entretien des travaux achevés 0,304 au centre. En milliers, promotions 2028–2032 de 7 / 7 / 10,5 / 17,5 / 17,5, sorties avant la rentrée 0 / 0 / 7 / 7 / 10,5, stocks 7 / 14 / 17,5 / 28 / 35. Dès 2033, 17,5 entrées et sorties chaque année. Fonctionnement sur le stock à 13 500 € au centre, 500 / 1 000 / 1 250 / 2 000 / 2 500 enseignants. Ateliers livrés 65 / 65 / 33 / 97 / 65 lots à 3,5 M€ sans renouvellement après 2032."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, État et collectivités consolidés. Fonctionnement 0,8405, investissement productif 5,1875, transferts 0. Au centre, 10 × (0,24 État + 0,14 collectivités) de travaux + 3 × 3,80 × 2 % d’entretien + 95 × 0,008 de dépollution + 400 × 100 000 € d’instruction + 50 × 0,010 de consortiums + 35 000 × 13 500 € de formation + 65 × 3,5 M€ d’ateliers = 6,028. Recettes et économies de 80 000 nouveaux contrats × 2 500 € et 500 ha × 10 000 m² × 20 €/m² = 0,30. En 2033, les travaux et les livraisons initiales d’ateliers s’achèvent et l’entretien central passe à 0,304. Les dépenses de 2032 représentent la dernière tranche de travaux."
       },
       "impacts_macro": {
         "croissance_pib": {
           "tendance": "positif",
-          "explication": "La levée des contraintes foncières, techniques et de transfert peut augmenter durablement les investissements privés, la productivité et le PIB potentiel. Le rendement dépend de l'utilisation effective des infrastructures et des externalités d'agglomération."
+          "explication": "Les travaux soutiennent la demande et les équipements mutualisés peuvent améliorer la productivité si plusieurs entreprises les utilisent. Le gain national dépend des déplacements d’activité entre bassins."
         },
         "inflation": {
           "tendance": "incertain",
-          "explication": "Les travaux et la concentration de la demande de logements peuvent créer des pressions locales sur les prix à court terme. L'augmentation ultérieure des capacités de production et de logement peut réduire ces tensions."
+          "explication": "Les loyers et les coûts du bâtiment peuvent augmenter localement si les logements et les dessertes arrivent après les employeurs. L’effet national reste à mesurer."
         },
         "emploi": {
           "tendance": "positif",
-          "explication": "Les formations techniques et les infrastructures mutualisées facilitent les recrutements, les créations de sites et les extensions industrielles dans les bassins sélectionnés."
+          "explication": "La formation en entreprise et les ateliers partagés peuvent faciliter les recrutements techniques. Le bilan net dépend des postes déplacés depuis les territoires écartés."
         },
         "emissions_ges": {
-          "tendance": "negatif",
-          "explication": "La réutilisation des friches, les dessertes ferroviaires, l'électrification des procédés et les équipements mutualisés peuvent diminuer les émissions par unité produite. Le bilan absolu dépend du volume d'activité supplémentaire et des émissions de construction."
+          "tendance": "incertain",
+          "explication": "La réutilisation des friches peut limiter l’artificialisation. Les travaux, les déplacements et la production supplémentaire augmentent les besoins en énergie et en matériaux."
         },
         "inegalites": {
           "tendance": "incertain",
-          "explication": "L'accès aux formations qualifiantes et aux emplois industriels peut réduire certaines inégalités sociales. La concentration dans dix bassins risque d'accroître les écarts territoriaux et les tensions immobilières locales."
+          "explication": "Les cursus techniques peuvent élargir l’accès à l’emploi qualifié. La concentration des équipements et la hausse des loyers peuvent accentuer les écarts territoriaux."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "L'article 7 de la Charte de l'environnement impose une participation effective du public. Les procédures accélérées doivent conserver les garanties environnementales prévues par la directive 2011/92/UE.",
-          "Les infrastructures réservées de fait à une entreprise doivent faire l'objet d'un examen au regard des règles européennes sur les aides d'État.",
-          "Les baux du foncier public doivent être attribués selon une procédure concurrentielle, sans avantage sélectif injustifié ni double valorisation des loyers existants.",
-          "Les obligations d'évaluation des risques industriels et les recours juridictionnels doivent être préservés conformément à la jurisprudence constitutionnelle et européenne."
+          "Préserver l’évaluation environnementale, la participation du public et les recours. Directive 2011/92/UE, version 2014. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A02011L0092-20140515",
+          "Examiner les avantages sélectifs liés aux baux et aux équipements réservés de fait à une entreprise. Suspendre les aides soumises à notification jusqu’à autorisation. TFUE, article 108, 2016. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E108",
+          "Conclure les conventions de financement et d’entretien avec les collectivités avant de commander les lots. Appliquer les nouveaux barèmes d’apprentissage aux seuls contrats futurs éligibles."
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "05-logement-urbanisme",
-          "condition_requise": "Fournir des logements supplémentaires autour des pôles, organiser la mobilisation foncière et articuler les implantations industrielles avec les objectifs de réduction de l'artificialisation.",
+          "condition_requise": "Synchroniser les logements accessibles aux salariés, le foncier productif et la remise en état des friches avant l’ouverture des sites.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "07-education-recherche",
-          "condition_requise": "Garantir les effectifs d'enseignants techniques et de chercheurs nécessaires aux 35 000 places et à la transformation des instituts Carnot.",
+          "condition_requise": "Réunir 2 500 enseignants techniques en équivalent temps plein pour 35 000 places et organiser les licences de recherche appliquée.",
           "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Couvrir le solde de 5,728 et vérifier l’économie de barème de 0,20 et les loyers de 0,10. Ne pas les déduire une seconde fois ailleurs.",
-          "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "01-energie-climat",
-          "condition_requise": "Synchroniser les raccordements haute tension, la disponibilité de puissance électrique et les conditions de financement tarifaire des infrastructures de réseau.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "04-transports-mobilites",
-          "condition_requise": "Organiser les dessertes ferroviaires, portuaires et de mobilité quotidienne nécessaires à la desserte des salariés et des sites productifs.",
-          "criticite": "forte"
         },
         {
           "theme_cible": "16-institutions-decentralisation",
-          "condition_requise": "Définir les contributions financières, les compétences d'aménagement et les responsabilités d'entretien entre l'État, les régions et les intercommunalités.",
+          "condition_requise": "Contractualiser les travaux locaux de 1,40 Md€ en 2032 et la répartition des charges d’entretien sur la durée de vie des actifs.",
+          "criticite": "forte"
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Confirmer par bassin la puissance raccordable et les dates de mise à disposition du réseau avant chaque tranche.",
           "criticite": "forte"
         },
         {
           "theme_cible": "06-travail-retraites",
-          "condition_requise": "Piloter avec les branches industrielles les places de formation duale et sécuriser la réallocation des aides à l'apprentissage tertiaire.",
+          "condition_requise": "Identifier les nouveaux contrats tertiaires éligibles à la baisse de prise en charge et compter l’économie une seule fois chez le financeur final.",
           "criticite": "forte"
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Couvrir le besoin central de 5,728 Md€ en 2032 et consolider les concours entre l’État et les collectivités.",
+          "criticite": "bloquante"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "05-logement-urbanisme",
-          "nature": "tension",
-          "description": "La concentration de l'activité peut accroître les prix du foncier et des loyers avant la livraison des logements, tout en imposant des arbitrages sur l'artificialisation."
-        },
-        {
           "theme_affecte": "04-transports-mobilites",
           "nature": "synergie",
-          "description": "La densification des pôles améliore les perspectives d'utilisation des infrastructures de fret ferroviaire, des ports et des transports collectifs locaux."
+          "description": "Les dessertes communes facilitent l’accès aux usines et aux formations. Retirer du chiffrage les infrastructures déjà votées."
         },
         {
           "theme_affecte": "13-agriculture-alimentation",
           "nature": "tension",
-          "description": "Les implantations industrielles supplémentaires peuvent entrer en concurrence avec les activités agricoles pour le foncier, l'eau et les infrastructures territoriales."
+          "description": "Les extensions industrielles et les nouveaux logements peuvent concurrencer les usages agricoles de l’eau et du foncier."
         },
         {
           "theme_affecte": "15-culture-tourisme-amenagement",
           "nature": "tension",
-          "description": "La concentration des moyens dans dix pôles peut accentuer le sentiment de délaissement des villes moyennes et des espaces ruraux non sélectionnés."
+          "description": "Les villes moyennes et les territoires ruraux hors sélection risquent de perdre des projets et des compétences techniques."
         },
         {
           "theme_affecte": "14-numerique-ia",
           "nature": "synergie",
-          "description": "Les infrastructures mutualisées, les consortiums de recherche et les compétences techniques facilitent le transfert de technologies numériques vers les PME manufacturières."
-        },
-        {
-          "theme_affecte": "16-institutions-decentralisation",
-          "nature": "tension",
-          "description": "Les contrats multi-niveaux peuvent créer des conflits sur les contributions initiales, les surcoûts et la responsabilité de l'entretien des équipements publics."
+          "description": "Les ateliers et les laboratoires mutualisés facilitent l’expérimentation de procédés automatisés par les PME."
         }
       ],
       "objections_critiques_integrees": [
-        "L’investissement local de 1,40 et son entretien de 0,228 sont consolidés au centre. Le programme repose sur des lots additionnels et des contrats de maintenance. Ni crédit de France 2030 ni CIR n’est redéployé.",
-        "Deux promotions de 17 500 donnent 35 000 présents en 2032 et demandent 2 500 enseignants. Avec 2 000 enseignants, limiter la rentrée 2032 à 10 500 nouveaux, le stock à 28 000, le fonctionnement à 0,378 et différer la dernière livraison. En cas de pénurie durable, alterner 17 500 et 10 500 entrants.",
-        "Le modèle Fraunhofer distingue rigoureusement les contrats privés des projets financés publiquement. Les indicateurs des consortiums Carnot–COMET doivent préserver cette séparation.",
-        "La sélection des pôles repose sur une procédure concurrentielle, des engagements privés contractualisés et des capacités physiques démontrées. Les nouvelles tranches peuvent être suspendues en cas de sous-utilisation durable.",
-        "La participation du public, les évaluations environnementales et les recours sont maintenus. L'accélération des procédures repose sur l'ingénierie administrative et la préparation des friches.",
-        "La captation partielle des plus-values foncières réduit le transfert des bénéfices des infrastructures publiques vers les propriétaires, tandis que l'effet causal du modèle Beethoven reste à démontrer.",
-        "Suspendre les nouvelles tranches sous 60 % d’utilisation pendant deux exercices. Contrôler les projets déjà votés par les collectivités et la disponibilité d’au moins deux utilisateurs indépendants."
+        "Geler la liste des opérations déjà votées avant sélection et identifier chaque lot par parcelle et maître d’ouvrage. Réduire les travaux en proportion des cofinancements manquants.",
+        "Suspendre les nouvelles tranches si les équipements restent utilisés à moins de 60 % pendant deux exercices. Prévoir un autre utilisateur avant tout engagement spécialisé.",
+        "Avec 2 000 enseignants disponibles, plafonner les effectifs à 28 000 élèves et différer la dernière vague d’ateliers pour conserver un enseignant pour quatorze places.",
+        "Sans économie sur les contrats de niveau master, le solde tombe à −5,928 Md€. Sans loyer supplémentaire, il atteint alors −6,028 Md€."
       ]
     },
     {
       "id": "souverainete-ue",
       "nom": "Souveraineté industrielle européenne",
-      "axe_strategique": "Pilotage sectoriel de l'offre et de la demande, garanties conditionnelles et intégration européenne",
-      "vision_directrice": "Construire à l'échelle européenne des capacités industrielles critiques capables de résister aux ruptures d'approvisionnement et aux politiques de subvention étrangères. La demande publique doit créer des débouchés prévisibles selon des critères de résilience juridiquement admissibles, tandis que les garanties, les investissements pilotes et les aides fiscales réduisent les risques de montée en production. La souveraineté recherchée est européenne et accepte la localisation de capacités supplémentaires hors de France, des surcoûts temporaires pour les acheteurs et un partage des décisions avec les partenaires européens.",
+      "axe_strategique": "Sélection de capacités critiques et mutualisation européenne des solutions de secours",
+      "vision_directrice": "La France accepte qu’une capacité essentielle se situe chez un partenaire européen si une source indépendante peut livrer avant épuisement des stocks. Les acheteurs publics paient pour la continuité, les banques conservent une part du risque et les entreprises partagent les résultats des démonstrateurs. Les emplois et les savoir-faire peuvent se développer ailleurs dans l’Union.",
       "mecanismes_concrets": [
         {
-          "nom": "Marchés de résilience",
-          "description": "Appliquer l’article 25 du règlement NZIA 2024/1735 aux seules technologies couvertes et aux dépendances constatées dans les conditions du texte. Pour les transports, les matières critiques achetées séparément et la santé, retenir qualité, continuité et coût du cycle de vie, liés au marché et vérifiables (directive 2014/24/UE, art. 25, 67 et 68). Le CRMA 2024/1252 identifie les matières critiques sans étendre son champ aux médicaments. Respecter les engagements internationaux applicables, notamment l’Accord sur les marchés publics.",
+          "nom": "Commande publique civile de résilience",
+          "description": "Vérifier la continuité, la qualité et le coût du cycle de vie par lot. Appliquer les critères spécifiques aux technologies couvertes par le règlement européen sur l’industrie zéro net. Qualifier une seconde source et tester les délais de livraison en cas de rupture.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Garanties de dette à jalons",
-          "description": "Cinq filières, 15 Md€ de principal garanti effectivement tiré au maximum, 3 par filière et 0,75 par groupe, intérêts exclus. Couverture de 75 % d’une dette de 20 Md€, banque engagée au même rang pour les 25 % restants. Autoriser au plus 0,60 de garanties nouvelles par filière et par an. Viser un encours de 3 / 6 / 9 / 12 / 15 en 2028–2032 sur prêts de six ans remboursables à terme, hors défaut. Publier à part les autorisations non tirées. Les primes, plafonds et audits relèvent uniquement de cet instrument.",
+          "nom": "Garanties de prêts conditionnées aux résultats industriels",
+          "description": "Garantir 75 % de 20 Md€ de prêts tirés au maximum, avec un plafond de 3 Md€ garantis par filière et de 0,75 Md€ par groupe. Laisser les banques exposées aux 25 % restants au même rang et vérifier les essais et les débouchés avant tirage.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Crédit d’impôt industrie verte après 2028",
-          "description": "La DGE (2026) décrit un C3IV prolongé jusqu’à fin 2028 sous le cadre européen des aides à l’industrie propre (CISAF). Proposer pour les agréments 2029–2032 une enveloppe limitée aux nouvelles lignes de fabrication de batteries, panneaux solaires, éoliennes et pompes à chaleur éligibles. Écarter les anciennes créances et toute extension automatique aux puces ou aux médicaments. La DGE recense plus de 70 projets et près de 22 Md€ d’investissements depuis 2024. Les 55 lignes et 11 Md€ annuels du scénario central supposent donc une accélération sensible. À 30 lignes seulement, le coût baisse de 0,50. Accord européen préalable si nécessaire, sinon aucun engagement.",
+          "nom": "Crédit d’impôt pour les nouvelles lignes de l’industrie verte",
+          "description": "Proposer pour les agréments 2029–2032 un crédit de 10 % sur les coûts nouveaux éligibles des lignes de batteries, panneaux solaires, éoliennes et pompes à chaleur. Exclure les anciennes créances et soumettre le dispositif au contrôle européen des aides.",
           "instrument": "fiscalite"
         },
         {
-          "nom": "Ajustement carbone et défense commerciale",
-          "description": "Suivre le MACF 2023/956, modifié en 2025, et le facteur de quotas gratuits du SEQE, directive 2023/959, égal à 39 % en 2031 sur les productions visées. Une extension à l’aval est un mandat de négociation. Demander une enquête européenne en cas d’indices de subvention et de préjudice, avec démonstration du lien causal avant mesures compensatoires (règlement 2016/1037).",
+          "nom": "Ajustement carbone et défense commerciale européenne",
+          "description": "Négocier l’extension éventuelle de l’ajustement carbone aux produits aval et demander une enquête européenne lorsque des indices de subvention et de préjudice le justifient. Documenter le lien causal avant toute mesure compensatoire.",
           "instrument": "diplomatie_ue"
         },
         {
-          "nom": "Démonstrateurs publics et licences partagées",
-          "description": "Un opérateur public achète par mise en concurrence des lignes pilotes et conserve les droits d’usage et de licence. Débloquer 20 % à la conception, 30 % aux essais et 50 % après validation indépendante d’une série conforme. L’accès des PME aux résultats fait partie du marché. Aucun achat d’actions ni prise en charge d’un déficit privé sous cette ligne. Séparer les factures pilotes de la fabrication commerciale aidée par le C3IV.",
+          "nom": "Lignes pilotes publiques et licences partagées",
+          "description": "Acquérir les démonstrateurs par concurrence avec des droits d’usage accessibles aux PME. Verser 20 % à la conception, 30 % aux essais et 50 % après validation indépendante d’une série conforme. Isoler les factures de la production commerciale aidée.",
           "instrument": "investissement_public"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Suède",
-          "politique": "Garanties de dette verte Riksgälden pour Stegra",
-          "resultat_observe": "Le prêt concerné par la décision de décembre 2023 pour Stegra s’élève à 1,2 Md€. La décision seule ne permet de déduire ni la part effectivement exposée, ni les résultats industriels ultérieurs.",
-          "condition_transposition_france": "Distinguer dette totale, encours garanti, perte attendue et primes. Exiger des contrats d'achat exécutoires, tarifer les risques et conditionner les décaissements à des résultats industriels vérifiés.",
-          "source": "Riksgälden, décisions de garanties pour les investissements verts, décembre 2023",
+          "politique": "Garanties publiques de prêts verts pour Northvolt et Stegra",
+          "resultat_observe": "Les prêts de 1,5 Md$ visés en 2023 pour Northvolt sont restés sans tirage jusqu’à la faillite de 2025. Aucun appel de cette garantie n’a eu lieu. Pour Stegra, le prêt visé atteint 1,2 Md€. L’exposition réelle dépend des tirages et de la quotité garantie.",
+          "condition_transposition_france": "Publier séparément autorisations, encours tirés, couverture publique et pertes après recouvrement. Maintenir la banque au risque et vérifier la solvabilité des clients avant chaque tirage.",
+          "source": "Riksgälden, décisions de garanties pour les investissements verts de 2023 et bilan Northvolt de 2025",
           "url": "https://www.riksgalden.se/en/our-operations/guarantee-and-lending/credit-guarantees-for-green-investments/decided-credit-guarantees-for-green-investments/"
         },
         {
           "pays": "Suède",
-          "politique": "Northvolt, stratégie de montée en capacité européenne dans les batteries",
-          "resultat_observe": "Après des réductions d’effectifs annoncées en 2024, faillite le 12 mars 2025 et arrêt de la production le 22 mai. Les prêts de 1,5 Md$ visés par Riksgälden en 2023 n’ont pas été tirés et la garantie correspondante n’a pas été appelée. Aucun niveau de rendement industriel ne peut en être déduit.",
-          "condition_transposition_france": "Conditionner les financements à la maîtrise des procédés, au rendement pilote et à des débouchés crédibles. Tester les défauts simultanés et les scénarios de guerre des prix, car les jalons réduisent seulement une partie des risques.",
-          "source": "Commission européenne, COM(2025) 621, §§ 17–18. Prêts non tirés selon Riksgälden, décision 2023 et bilan, https://www.riksgalden.se/en/our-operations/guarantee-and-lending/credit-guarantees-for-green-investments/decided-credit-guarantees-for-green-investments/",
+          "politique": "Développement industriel des batteries chez Northvolt",
+          "resultat_observe": "Après les réductions d’effectifs annoncées en 2024, Northvolt a fait faillite le 12 mars 2025 et la production s’est arrêtée le 22 mai. La disparition de la capacité physique peut survenir même en l’absence d’appel d’une garantie particulière.",
+          "condition_transposition_france": "Tester la défaillance commerciale après réussite technique, vérifier les intrants communs aux fournisseurs et qualifier une solution de repli avant de compter une ligne dans la capacité disponible.",
+          "source": "Commission européenne, COM(2025) 621, paragraphes 17 et 18, 2025",
           "url": "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2025/0621/COM_COM%282025%290621_EN.pdf#page=5"
         },
         {
-          "pays": "Pays-Bas",
-          "politique": "Projet Beethoven, coordination publique de la chaîne de valeur des semi-conducteurs",
-          "resultat_observe": "Les autorités annoncent en 2024 une enveloppe de 2,51 Md€ pluriannuels. Le suivi régional de 2025 mesure +22 % d’emplois en dix ans contre +20,5 % nationalement, tous secteurs confondus. La tendance précède l’annonce et ne mesure pas son efficacité.",
-          "condition_transposition_france": "Ancrer les projets critiques dans des écosystèmes industriels existants, coordonner les capacités européennes et vérifier la disponibilité effective des réseaux, des infrastructures et des compétences avant engagement.",
-          "source": "Gouvernement néerlandais, 2024. Brainport Monitor, données 2025, https://brainporteindhoven.com/nl/strategie-en-organisatie/agenda-voor-de-regio/brainport-monitor/arbeidsmarkt",
-          "url": "https://www.government.nl/latest/news/2024/03/28/the-netherlands-to-invest--euro-2.5-billion-to-strengthen-business-climate-for-chip-industry-in-brainport-eindhoven"
-        },
-        {
           "pays": "Allemagne",
-          "politique": "Photovoltaïque et réforme du soutien",
-          "resultat_observe": "Après la décision de plafonnement de 2012, 53 fabricants ont déclaré leur insolvabilité sur la période 2012–2014. Les causes restent indéterminées et les cessations définitives ne sont pas dénombrées.",
-          "condition_transposition_france": "Suivre séparément la capacité installée et la fabrication des composants, sans attribuer les défaillances à la seule chronologie des tarifs.",
-          "source": "Bundestag, Wissenschaftliche Dienste, WD 5-098/25, 2025, p. 18",
+          "politique": "Soutien au photovoltaïque et évolution de la production de cellules et modules",
+          "resultat_observe": "Entre 2012 et 2014, 53 déclarations d’insolvabilité de fabricants ont été enregistrées après la décision de plafonnement de 2012. Le rôle propre de cette réforme reste incertain face à la concurrence internationale, aux prix et aux conditions de financement.",
+          "condition_transposition_france": "Suivre séparément la demande d’équipements, la production des composants critiques et la viabilité des fournisseurs européens. Vérifier la capacité de reprise des sites en difficulté.",
+          "source": "Service scientifique du Bundestag, WD 5-098/25, 2025, p. 18",
           "url": "https://www.bundestag.de/resource/blob/1154954/WD-5-098-25.pdf#page=18"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : producteurs européens de batteries, d'acier bas-carbone, de chimie verte, de composants critiques et d'équipements de réseau, ainsi que leurs sous-traitants.",
-        "Perdants : acheteurs publics, hôpitaux et industries aval supportant le renchérissement des équipements et matériaux sous critères renforcés de résilience.",
-        "Risque budgétaire : les contribuables assument des pertes potentiellement corrélées sur les garanties et les co-investissements industriels lorsque plusieurs filières subissent un choc commun.",
-        "Risque commercial et politique : les secteurs exportateurs peuvent subir des représailles et les capacités européennes financées peuvent se localiser dans d'autres États membres. La France accepte cette mutualisation en contrepartie de sa sécurité d'approvisionnement.",
-        "Risque de captation : les grands groupes peuvent mieux absorber les exigences de certification, tandis qu'un assemblage final européen peut masquer des dépendances critiques persistantes aux intrants importés."
+        "Les producteurs européens de composants critiques et leurs sous-traitants gagnent des débouchés et des possibilités de financement. La France accepte que les emplois soient créés chez un partenaire.",
+        "Les hôpitaux et les autres acheteurs publics supportent le surcoût de la continuité. Les industries aval peuvent subir une hausse du coût des intrants.",
+        "Les contribuables assument des pertes potentiellement simultanées sur plusieurs filières. Les exportateurs peuvent subir des mesures de rétorsion commerciale."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 1.93,
@@ -637,179 +492,153 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. Bornes de solde croisées. Fonctionnement 0,075 / 0,205 / 0,480, investissement 1,120 / 2,025 / 3,370 et transferts attendus 0,735 / 1,415 / 2,240. Nouveaux marchés annuels 22 / 28 / 36, au centre 10 énergie, 11 transports, 3 matières et 4 santé. Paiements de 40 % en contrats annuels et 60 % par tiers sur trois ans, soit 16,8 / 22,4 / 28 / 28 / 28 de 2028 à 2032. Part restant à modifier 25 / 50 / 75 % × surcoût de 3 / 5 / 6 %, soit 0,165 / 0,700 / 1,620 à maturité. Encours tiré garanti de 15 sur 20 de prêts à six ans, cinq filières à 3, 0,60 de garanties nouvelles par filière et par an. Perte brute 15 × probabilité annuelle 1,5 / 3,5 / 6 % × 60 % après recouvrement, frais de 300 ETP × 100 k€, primes séparées 15 × 0,5 / 1 / 1,7 %. Net central 0,315 + 0,030 − 0,150 = 0,195. Pilotes publics 20 / 30 / 44 × 50 M€ et nouvelles lignes éligibles C3IV 30 / 55 / 85 × 200 M€ × 10 %, sous autorisation. Aucune recette CIR, MACF ou douanière. Soldes −6,015 / −3,495 / −1,675, estimation économique sans classement SEC acquis. Sans appel −3,180. Stress substitué aux pertes ordinaires, deux filières simultanément défaillantes, pertes 6 × 80 % + 9 × 3,5 % × 60 % = 4,989, primes restantes 0,09, solde −8,229. Sur un lot à modifier de 10 M€, qualification d’une seconde source 0,10 / 0,20 / 0,25 M€ et essais et adaptation 0,20 / 0,30 / 0,35 M€, soit 3 / 5 / 6 %. La prime de garantie centrale de 1 % est un choix de soutien, inférieur de 1,3 point au coût avec gestion."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement 0,205, investissement productif 2,025, transferts et pertes attendues 1,415. Au centre, surcoût civil de 28 × 50 % × 5 % = 0,70, pertes de garantie de 15 × 3,5 % × 60 % = 0,315, gestion de 300 × 100 000 € = 0,030, pilotes de 30 × 50 M€ = 1,50 et crédit fiscal de 55 × 200 M€ × 10 % = 1,10. Les primes valent 15 × 1 % = 0,15. L’encours garanti de 15 Md€ est un engagement conditionnel. Le solde attendu diffère du déficit constaté selon les appels et leur classement comptable. Les droits européens, les achats militaires et les retours de croissance sont exclus."
       },
       "impacts_macro": {
         "croissance_pib": {
-          "tendance": "positif",
-          "explication": "La création de capacités critiques et de débouchés prévisibles peut stimuler l'investissement et réduire certaines pertes liées aux pénuries. Le gain français dépend de la localisation des activités en Europe et de leur compétitivité à terme."
+          "tendance": "incertain",
+          "explication": "Les pilotes peuvent accélérer l’industrialisation et réduire les interruptions. La localisation des nouvelles lignes et le renchérissement des intrants déterminent la valeur ajoutée française."
         },
         "inflation": {
           "tendance": "positif",
-          "explication": "Les critères de résilience et les mesures de défense commerciale peuvent augmenter les prix des matériaux et équipements européens, en particulier lors de la montée en capacité des nouvelles productions."
+          "explication": "La qualification de solutions de secours augmente le prix des lots à modifier. La transmission aux prix finaux dépend des marges des producteurs et des volumes concernés."
         },
         "emploi": {
-          "tendance": "positif",
-          "explication": "Les capacités industrielles critiques et les commandes publiques créent des besoins de main-d'œuvre qualifiée. Une partie des emplois supplémentaires peut se situer dans d'autres États membres."
+          "tendance": "incertain",
+          "explication": "Les emplois de conception, de maintenance et de production peuvent se répartir entre plusieurs États membres. Les retombées françaises dépendent des sites retenus."
         },
         "emissions_ges": {
-          "tendance": "negatif",
-          "explication": "L'investissement dans les technologies bas-carbone, le retrait progressif des quotas gratuits et la disponibilité d'électricité décarbonée peuvent réduire les émissions industrielles et les fuites de carbone."
+          "tendance": "incertain",
+          "explication": "Les technologies propres peuvent réduire les émissions incorporées. Le bilan dépend du cycle de vie des équipements et des déplacements de production vers des pays tiers."
         },
         "inegalites": {
           "tendance": "incertain",
-          "explication": "Les emplois industriels qualifiés et la sécurisation des approvisionnements peuvent améliorer les revenus et la continuité des services essentiels. Les surcoûts des achats publics et des biens intermédiaires peuvent peser sur les ménages et les budgets locaux."
+          "explication": "Les PME peuvent accéder aux licences et aux marchés allotis. La concentration des garanties et les surcoûts supportés par les services publics peuvent limiter cette diffusion."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Le règlement NZIA 2024/1735 autorise des critères de résilience dans un champ défini de technologies et de dépendances. Les engagements internationaux visés par l'article 25 de la directive 2014/24/UE restent applicables.",
-          "Le règlement CRMA 2024/1252 concerne les matières premières stratégiques et critiques. Les achats de médicaments relèvent des critères objectifs de qualité et de continuité de la directive 2014/24/UE.",
-          "La prolongation du C3IV sous CISAF court jusqu’à fin 2028. Aucun droit automatique après cette date ou pour d’autres technologies. Ne rien engager sans base européenne applicable.",
-          "Les garanties publiques et les co-investissements doivent respecter les règles européennes sur les aides d'État et faire l'objet d'une qualification comptable adaptée à leur structure réelle.",
-          "Les droits compensateurs européens requièrent une procédure établissant les subventions et les préjudices conformément au règlement 2016/1037.",
-          "Aucune recette nationale additionnelle de droits de douane ou de MACF n’est présumée. La décision 2020/2053 encadre les ressources propres."
+          "Limiter les exigences spécifiques de résilience aux technologies et dépendances couvertes par l’article 25 du règlement européen sur l’industrie zéro net. Union européenne, 2024. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024R1735",
+          "Relier les critères des autres marchés à leur objet et respecter les engagements internationaux applicables. Directive 2014/24/UE, 2014. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32014L0024",
+          "Faire autoriser les aides nécessaires au futur crédit fiscal et aux garanties sous-tarifées. Commission européenne, communication sur les garanties, 2008. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A52008XC0620%2802%29",
+          "Les mesures compensatoires relèvent de la procédure européenne et exigent une démonstration du préjudice et du lien causal. Règlement antisubventions, 2016. https://eur-lex.europa.eu/eli/reg/2016/1037/oj?locale=fr"
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Former une coalition européenne sur les filières critiques, les critères NZIA, la défense commerciale, le MACF et le régime des aides d'État applicable après 2026.",
+          "condition_requise": "Obtenir les autorisations requises, négocier la coopération industrielle et vérifier les engagements internationaux de commande publique.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Financer le solde annuel, fixer les plafonds d'engagement des garanties, valider leur qualification comptable et provisionner les scénarios de défauts simultanés.",
+          "condition_requise": "Couvrir 3,495 Md€ de solde attendu, autoriser les plafonds de garantie et préparer la trésorerie en cas de défauts simultanés.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "01-energie-climat",
-          "condition_requise": "Sécuriser une électricité décarbonée compétitive, les contrats CAPN disponibles, les raccordements et le calendrier de décarbonation industrielle.",
+          "condition_requise": "Coordonner les exigences carbone et les achats d’équipements énergétiques en retirant les lots déjà financés.",
           "criticite": "forte"
         },
         {
           "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Déterminer les achats de santé critiques, leurs critères objectifs de continuité et les mesures transitoires assurant la disponibilité des médicaments.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "07-education-recherche",
-          "condition_requise": "Mettre à disposition des experts capables d'évaluer indépendamment les rendements pilotes, la maturité technologique et les capacités de montée en production.",
+          "condition_requise": "Valider les stocks, les délais de substitution et les fournisseurs qualifiés avant de modifier les marchés hospitaliers.",
           "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "03-defense-armee",
-          "nature": "synergie",
-          "description": "Le développement de capacités européennes en métaux, électronique, composants et chimie renforce les chaînes de fournisseurs duales utiles à la défense."
-        },
-        {
           "theme_affecte": "08-sante-autonomie",
           "nature": "synergie",
-          "description": "Les critères licites de continuité d'approvisionnement et le développement des capacités critiques peuvent réduire les risques de rupture sur les produits sanitaires essentiels."
-        },
-        {
-          "theme_affecte": "08-sante-autonomie",
-          "nature": "tension",
-          "description": "Les surcoûts d'achat et la transition entre fournisseurs peuvent créer des tensions sur les budgets hospitaliers et des ruptures temporaires d'approvisionnement."
+          "description": "Une seconde source qualifiée peut sécuriser les consommables essentiels si ses intrants restent disponibles lors de la rupture."
         },
         {
           "theme_affecte": "04-transports-mobilites",
           "nature": "tension",
-          "description": "Les critères renforcés de qualité, de résilience et de cycle de vie peuvent renchérir le matériel roulant et certains équipements d'infrastructure."
-        },
-        {
-          "theme_affecte": "01-energie-climat",
-          "nature": "synergie",
-          "description": "Les commandes d'équipements de réseau et de technologies bas-carbone facilitent le déploiement des capacités nécessaires à la transition énergétique."
-        },
-        {
-          "theme_affecte": "05-logement-urbanisme",
-          "nature": "tension",
-          "description": "Les surcoûts des matériaux et équipements européens peuvent accroître le coût des opérations de construction et de rénovation."
+          "description": "Les essais et adaptations des matériels de transport peuvent augmenter le prix des lots et décaler les livraisons."
         },
         {
           "theme_affecte": "13-agriculture-alimentation",
           "nature": "tension",
-          "description": "Les mesures européennes de défense commerciale peuvent exposer les exportations agroalimentaires et les spiritueux à des représailles de partenaires commerciaux."
+          "description": "Les exportateurs agroalimentaires et de spiritueux peuvent subir des représailles liées aux mesures commerciales européennes."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "synergie",
+          "description": "La cartographie des fournisseurs civils à usage dual peut éclairer les achats de défense, dont le surcoût reste imputé au seul budget militaire."
         }
       ],
       "objections_critiques_integrees": [
-        "Les 85,58 de fournitures OECP 2024 sont des engagements. Après échelonnement, 14 de paiements sont à modifier sur 28 au centre en 2032. Exclure tout achat déjà conforme, militaire ou inscrit dans un autre thème.",
-        "Les matières premières critiques relevant du CRMA sont explicitement séparées des achats de santé. Ces derniers reposent sur les critères objectifs de qualité et de continuité des articles 67–68 de la directive 2014/24/UE.",
-        "La prime unique du mécanisme de garantie de 1 % est inférieure au point d’équilibre actuariel de 2,3 %. Obtenir une autorisation si nécessaire ou exiger le prix du marché. Le solde en défaut simultané de deux filières est de −8,229, avant classement SEC.",
-        "Riksgälden vise un prêt de 1,2 pour Stegra. Les prêts Northvolt de ce dispositif ne sont pas tirés. Contrôler le rendement pilote, les clauses de résiliation et les acheteurs liés avant décaissement. La banque conserve 25 % de la dette.",
-        "La France accepte une implantation européenne hors de son territoire. Les démonstrateurs relèvent d’un marché de recherche avec droits publics, sans acquisition de titres ni cumul de factures avec le C3IV.",
-        "Réexaminer les critères facultatifs tous les six mois en situation de pénurie. Limiter les exceptions obligatoires aux cas justifiés du NZIA. Protéger l’accès des PME par allotissement et preuves équivalentes."
+        "Exiger deux trimestres de rendement pilote conforme et simuler le retrait du premier fournisseur amont. Deux fournisseurs directs peuvent partager le même intrant critique.",
+        "Une prime centrale de 1 % couvre partiellement un coût attendu de 2,3 % avec gestion. Obtenir une cotation privée et appliquer le prix de marché ou refuser la garantie si l’aide reste sans autorisation.",
+        "En cas de défaut simultané de deux filières avec 20 % de récupération, le solde annuel atteint −8,229 Md€ en remplaçant la perte ordinaire par la perte de crise. Geler les engagements nouveaux et publier les appels attendus.",
+        "Échelonner les changements de fournisseurs hospitaliers. En cas de risque de pénurie documenté, suspendre les critères facultatifs du prochain lot pendant six mois et réexaminer les conditions avant renouvellement."
       ]
     },
     {
       "id": "planification-nationale",
       "nom": "Maîtrise nationale des capacités essentielles",
-      "axe_strategique": "Actionnariat public stratégique, contrôle des actifs critiques et souveraineté physique nationale",
-      "vision_directrice": "Garantir la disponibilité nationale d'un ensemble fermé de capacités indispensables à la sécurité économique, sanitaire et militaire, y compris lorsque leur rentabilité privée est insuffisante ou lorsque la stratégie industrielle européenne ne permet pas de sécuriser leur accès. L'État acquiert des droits de contrôle sur les actifs critiques, finance certaines pertes d'exploitation et contractualise la continuité productive. Ce choix assume un coût d'assurance collective élevé, une mobilisation supplémentaire de dette et les risques de conflits d'intérêts inhérents à l'État actionnaire, financeur et client.",
+      "axe_strategique": "Contrôle public d’actifs critiques et rémunération de leur disponibilité physique en France",
+      "vision_directrice": "L’État acquiert des droits sur les lignes et les savoir-faire indispensables lorsque les stocks et les fournisseurs européens de secours couvrent mal le risque de rupture. Il accepte de maintenir en France des équipes et des équipements sous-utilisés et de supporter des pertes récurrentes pour garantir un service essentiel mesurable.",
       "mecanismes_concrets": [
         {
-          "nom": "Fonds souverain de résilience",
-          "description": "Voter une enveloppe de 40 / 50 / 60 Md€ sur dix exercices (2028–2037). Chaque année, 8 / 10 / 12 opérations équivalentes de 500 M€ au total par opération, comprenant achats de titres et apports nouveaux. Comparer les coûts d’une réserve, d’un second contrat fournisseur et d’une prise de contrôle. Exiger une expertise de valeur contradictoire et un droit statutaire ou conventionnel vérifié sur les cessions, les brevets, la localisation, la maintenance et les investissements. Aucun pourcentage de capital ne suffit en soi.",
+          "nom": "Fonds souverain de résilience industrielle",
+          "description": "Prévoir au centre 50 Md€ d’acquisitions brutes sur 2028–2037. Comparer chaque opération à un stock ou à un second contrat fournisseur. Négocier des droits vérifiables sur les cessions, brevets, investissements, équipes et opérations de maintenance.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Continuité après acquisition",
-          "description": "Séparer les dépenses d’exploitation éligibles et les recapitalisations ultérieures. Déduire des besoins les contrats commerciaux, indemnités et autres soutiens publics déjà obtenus. Tester la continuité avec les stocks disponibles, les équipes de remplacement et les licences utilisables en crise avant tout renouvellement. Toute aide doit avoir une base juridique propre, y compris au sauvetage d’une entreprise fragile. Limiter le soutien courant à deux ans par site et les recapitalisations à une seule intervention sur des sites distincts. Revoir la nécessité de détenir les titres au bout de cinq ans.",
+          "nom": "Financement de la continuité après acquisition",
+          "description": "Distinguer les déficits d’exploitation des recapitalisations ultérieures. Déduire les soutiens déjà versés et conditionner tout renouvellement à un test de production avec les stocks, licences et équipes de relève réellement disponibles.",
           "instrument": "investissement_public"
         },
         {
-          "nom": "Achats de sécurité civile et de santé",
-          "description": "Retenir uniquement les matériels de sécurité des infrastructures et les consommables sanitaires, sous exigences proportionnées de disponibilité, qualité et maintenance dans le cadre de la directive 2014/24/UE. Toute préférence civile générale est écartée. La protection des renseignements sensibles et les mesures nécessaires aux intérêts essentiels de sécurité liés aux produits militaires de l’article 346 TFUE ne constituent pas une dérogation industrielle générale. L’assiette militaire initialement envisagée, 6 / 8 / 10 Md€, et son éventuelle prime sont entièrement exclues de ce thème.",
+          "nom": "Disponibilité vérifiée dans les achats civils",
+          "description": "Limiter les exigences aux matériels de sécurité des infrastructures et aux consommables sanitaires. Rémunérer le service de secours après un exercice de rupture et exclure les coûts déjà couverts par les aides aux sites.",
           "instrument": "reglementation"
         },
         {
-          "nom": "Garanties CAPN et contrats pour différence carbone",
-          "description": "L’article 5 de la directive électricité, version 2024 ne permet pas de présumer une liberté générale d’administrer le prix industriel. Laisser le prix et les risques de production aux cocontractants. Garantir seulement une fraction des avances contractuelles finançables, sans présumer un prix de vente ou un revenu garanti pour EDF. Pour les contrats carbone, rémunérer par enchère les tonnes évitées auditées sur une production de référence, après déduction des économies de quotas et autres aides. Prévoir le reversement symétrique lorsque le prix de référence dépasse le prix convenu.",
+          "nom": "Garanties électriques et contrats carbone symétriques",
+          "description": "Garantir une fraction des avances privées liées aux contrats d’allocation de production nucléaire dans une limite de 5 Md€ d’encours. Attribuer par enchère les contrats carbone sur tonnes évitées auditées, déduire les autres aides et prévoir des reversements symétriques.",
           "instrument": "incitation_marche"
         },
         {
-          "nom": "Cotisations salariales et restitution proportionnée",
-          "description": "Réduire l’exonération de cotisations salariales sur les heures supplémentaires selon la formule de V1, sans cumul de recettes avec celle-ci. Renoncer au prélèvement frontalier et à toute économie sur le CIR. Le remboursement d’une aide contractuelle est limité au montant reçu × fraction d’engagement restant à courir × part de capacité manquante, après contradictoire, prise en compte de la force majeure et recours. Exclure les remboursements de la recette centrale. Une récupération d’aide illégale suit ses règles propres.",
+          "nom": "Financement salarial et restitution proportionnée des aides",
+          "description": "Réduire de moitié au centre l’exonération de cotisations salariales sur les heures supplémentaires. Limiter la restitution contractuelle au montant reçu multiplié par la durée restante et la part de capacité manquante, avec contradictoire et recours.",
           "instrument": "fiscalite"
         }
       ],
       "benchmarks_references": [
         {
           "pays": "Royaume-Uni",
-          "politique": "Maintien en activité de la sidérurgie de British Steel à Scunthorpe",
-          "resultat_observe": "Du 12 avril 2025 au 31 janvier 2026, 377 M£ sont versés pour maintenir le fonctionnement du site. L’intervention est enregistrée comme un prêt sans échéancier à la date du rapport. La perte finale dépend du recouvrement.",
-          "condition_transposition_france": "Séparer acquisitions, pertes récurrentes et recapitalisations, évaluer les solutions de remplacement disponibles et intégrer les règles européennes des aides d'État propres à la situation française.",
-          "source": "National Audit Office, rapport sur les dépenses engagées pour Scunthorpe, mars 2026",
+          "politique": "Intervention publique pour maintenir le site sidérurgique de British Steel à Scunthorpe",
+          "resultat_observe": "Entre le 12 avril 2025 et le 31 janvier 2026, le gouvernement a versé 377 M£ pour maintenir l’activité. Les sommes étaient classées en prêt, avec un échéancier de remboursement encore indéterminé au moment du rapport. La perte finale dépend du recouvrement.",
+          "condition_transposition_france": "Séparer les achats de titres, les prêts, les déficits courants et les recapitalisations. Réévaluer chaque année la possibilité de remboursement et le coût de la solution de remplacement.",
+          "source": "National Audit Office, Government spends £377 million in 9 months to keep British Steel’s Scunthorpe site operating, mars 2026",
           "url": "https://www.nao.org.uk/press-releases/government-spends-377-million-in-9-months-to-keep-british-steels-scunthorpe-site-operating/"
         },
         {
-          "pays": "Suède",
-          "politique": "Northvolt, tentative de constitution de capacités industrielles nationales et européennes dans les batteries",
-          "resultat_observe": "Après des réductions d’effectifs annoncées en 2024, faillite le 12 mars 2025 et arrêt de la production le 22 mai. Les prêts de 1,5 Md$ visés par Riksgälden en 2023 n’ont pas été tirés et la garantie correspondante n’a pas été appelée. Aucun niveau de rendement industriel ne peut en être déduit.",
-          "condition_transposition_france": "Évaluer la viabilité technologique, les débouchés et la dépendance aux intrants étrangers avant une prise de participation publique. Prévoir des droits de gouvernance effectifs, des financements conditionnels et des possibilités de réexamen des engagements.",
-          "source": "Commission européenne, COM(2025) 621, §§ 17–18. Prêts non tirés selon Riksgälden, décision 2023 et bilan, https://www.riksgalden.se/en/our-operations/guarantee-and-lending/credit-guarantees-for-green-investments/decided-credit-guarantees-for-green-investments/",
-          "url": "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2025/0621/COM_COM%282025%290621_EN.pdf#page=5"
+          "pays": "Allemagne",
+          "politique": "Projet de fabrication de semi-conducteurs Intel à Magdebourg",
+          "resultat_observe": "L’accord annoncé en 2023 a été suivi de l’abandon du projet allemand en juillet 2025 lors de la révision des investissements d’Intel. Les engagements initiaux ont laissé le territoire exposé à une décision du groupe sur l’allocation de son capital.",
+          "condition_transposition_france": "Vérifier les droits de décision sur la ligne, les licences et la maintenance avant l’apport public. Prévoir une solution de remplacement si l’investisseur se retire avant la mise en service.",
+          "source": "Intel, résultats du deuxième trimestre, 24 juillet 2025",
+          "url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000107/q225_earningsrelease.htm"
         },
         {
           "pays": "Suède",
-          "politique": "Garanties publiques pour la sidérurgie décarbonée Stegra",
-          "resultat_observe": "Le prêt concerné par la décision de décembre 2023 pour Stegra s’élève à 1,2 Md€. La décision seule ne permet de déduire ni la part effectivement exposée, ni les résultats industriels ultérieurs.",
-          "condition_transposition_france": "Appliquer une tarification des garanties, vérifier la persistance des débouchés privés et comparer chaque prise de contrôle public aux solutions contractuelles moins capitalistiques disponibles.",
-          "source": "Riksgälden, décisions de garanties pour les investissements verts, décembre 2023",
-          "url": "https://www.riksgalden.se/en/our-operations/guarantee-and-lending/credit-guarantees-for-green-investments/decided-credit-guarantees-for-green-investments/"
+          "politique": "Maintien d’une capacité industrielle de batteries chez Northvolt",
+          "resultat_observe": "Les réductions d’effectifs annoncées en 2024 ont précédé la faillite du 12 mars 2025 et l’arrêt de la production du 22 mai. La présence d’une usine sur le territoire laisse subsister le risque de perdre les équipes et la production en crise.",
+          "condition_transposition_france": "Avant tout nouvel apport, tester les stocks, la relève des personnels, les pièces et les licences. Comparer le coût annuel de disponibilité à celui d’une autre source qualifiée.",
+          "source": "Commission européenne, COM(2025) 621, paragraphes 17 et 18, 2025",
+          "url": "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2025/0621/COM_COM%282025%290621_EN.pdf#page=5"
         }
       ],
       "arbitrages_et_perdants": [
-        "Gagnants : salariés et fournisseurs des sites industriels essentiels préservés, bassins spécialisés dans les matériaux et principes actifs critiques, services sanitaires et capacités nationales de défense.",
-        "Perdants : contribuables finançant les recapitalisations et les pertes récurrentes, salariés bénéficiant des exonérations sur les heures supplémentaires et entreprises supportant des clauses de remboursement proportionnées.",
-        "Risque budgétaire : les acquisitions publiques peuvent accroître la dette brute même lorsqu'elles sont qualifiées d'actifs financiers hors déficit SEC 2010. Les participations insuffisamment rentables peuvent être requalifiées en transferts en capital.",
-        "Risque de sélection adverse : les investisseurs privés peuvent chercher à transférer les actifs les plus fragiles à l'État, tandis que la préservation de certaines usines peut évincer des investissements plus productifs.",
-        "Risque institutionnel et politique : l'État cumule les responsabilités d'actionnaire, de régulateur, de financeur et de client. Le maintien d'emplois fortement visibles peut compliquer les décisions de restructuration ou de fermeture.",
-        "Risque de souveraineté apparente : la localisation physique d'une usine reste insuffisante si les intrants, les brevets, la maintenance ou les compétences critiques demeurent entièrement dépendants de fournisseurs étrangers."
+        "Les salariés des sites critiques et les utilisateurs de principes actifs, de métaux raffinés, d’aciers spéciaux et d’équipements de réseau bénéficient du maintien des capacités en France.",
+        "Les contribuables supportent le risque de pertes prolongées et de recapitalisations. Les salariés effectuant des heures supplémentaires financent une partie du dispositif par une baisse de leur revenu net.",
+        "Les autres entreprises disposent de moins de capital et de techniciens si les lignes de secours restent sous-utilisées. Les bénéficiaires d’aides acceptent des obligations de disponibilité et de restitution.",
+        "Les rôles d’actionnaire, de client et de régulateur de l’État créent un risque de conflit d’intérêts et de maintien politique de sites devenus substituables."
       ],
       "impact_budgetaire_annuel_mdeur": {
         "depenses_min": 2.285,
@@ -822,119 +651,95 @@
         "type_depense": "mixte",
         "horizon_effet": "moyen_terme_3_5ans",
         "niveau_confiance": "faible_ordre_grandeur",
-        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an, cinquième exercice 2032. Bornes de solde croisées. Fonctionnement 0,045 / 0,170 / 0,400, investissement 0,030 / 0,150 / 0,360 et transferts attendus 2,210 / 4,430 / 8,160. Fonds 8 / 10 / 12 opérations à 500 M€ chaque année sur dix ans. Part de transfert 30 / 50 / 80 % de 4 / 5 / 6, soit 1,20 / 2,50 / 4,80. Actifs financiers hors solde 2,80 / 2,50 / 1,20. Soutien courant 4 / 8 / 14 sites à 100 M€ et recapitalisations sur pertes distinctes 1 / 2 / 4 à 100 M€. Achats civils 4 / 6 / 8, moitié sécurité et moitié santé. 40 % payés sur un an, 60 % par tiers sur trois ans, soit au centre 3,6 en 2028, 4,8 en 2029 puis 6 en 2030, 2031 et 2032. Part à modifier 25 / 50 / 75 % × prime 6 / 10 / 12 %. Aucune dépense militaire. CAPN, 5 garantis × risque 2 / 6 / 12 % × perte 60 %, gestion 150 / 200 / 400 ETP à 100 k€. Primes brutes en recettes 5 × 0,5 / 1 / 2 %. Carbone 9 / 12,5 / 15 Mt × 50 / 60 / 80 €/t. Cotisations salariales supplémentaires sur heures majorées, 2,40 × 25 / 50 / 100 % dès 2028. Frontière, CIR, VNU et restitutions à zéro. Soldes −8,295 / −3,500 / +0,215, avant fixation du traitement SEC des sinistres et injections. Trésorerie à trouver 2,585 / 6,00 / 9,495 actifs inclus. À portefeuille central de 5, fraction requalifiée de 30 / 50 / 80 / 100 % donnant des soldes de −2,50 / −3,50 / −5,00 / −6,00 à besoin constant de 6,00. Intérêts éventuels à financer séparément. Sur un lot modifié de 10 M€, la capacité de secours testée ajoute 0,30 / 0,50 / 0,60 M€ aux exigences de 3 / 5 / 6 % de V3. Déduire toute aide au site finançant déjà ce service. Le défaut annuel de 6 % est une hypothèse de concentration sur vingt avances de dix ans. À 1 % de prime centrale, l’écart au coût de 4 % gestion comprise atteint 3 points. À facturation de 4 %, solde −3,35 et besoin 5,85 sous encours constant. Sur dix sites acquis en n, quatre sont soutenus en n+1 et n+2, deux autres recapitalisés une fois en n+3. Sortie en n+5 sans gain inscrit. En 2032, 4 sites de 2030 et 4 de 2031 reçoivent 0,80 ensemble, 2 de 2029 reçoivent 0,20. De 2028 à 2032, 10 entrées par an, aucune sortie, portefeuille de 10 / 20 / 30 / 40 / 50 sites, puis 10 entrées et 10 sorties par an de 2033 à 2037. Soutien 0 / 0,40 / 0,80 puis 1,00 par an en 2031–2037, cumul 8,20. Après 2037, encore 1,00 / 0,60 / 0,20 et dernières sorties en 2042. Stress de quatre ans de pertes sur 16 sites en 2032, solde −4,30 et trésorerie 6,80."
+        "hypothese_chiffrage": "[Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement 0,17, investissement productif 0,15, transferts 4,43. Au centre, 5 × 50 % d’apports sans rendement crédible + 8 × 0,10 de pertes courantes + 2 × 0,10 de recapitalisations + 6 × 50 % × 10 % de surcoût civil + 5 × 6 % × 60 % de pertes attendues sur garanties + 200 × 100 000 € de gestion + 12,5 MtCO₂ × 60 €/t de contrats carbone = 4,75. Recettes de 2,40 × 50 % sur les heures supplémentaires et 5 × 1 % de primes = 1,25. Les 2,50 d’actifs financiers acquis à juste valeur hors solde portent le besoin de trésorerie attendu à 6,00. À enveloppe fixe de 5, une requalification intégrale des apports en transferts porterait le solde à −6,00. Les intérêts éventuels sont à arbitrer séparément."
       },
       "impacts_macro": {
         "croissance_pib": {
           "tendance": "incertain",
-          "explication": "La préservation de capacités essentielles réduit certaines pertes de production lors de crises d'approvisionnement. La mobilisation prolongée de capitaux dans des activités déficitaires peut toutefois réduire le rendement agrégé de l'investissement."
+          "explication": "Le maintien de lignes critiques peut éviter des arrêts de production en crise. En période normale, les actifs sous-utilisés immobilisent du capital et du personnel qualifié."
         },
         "inflation": {
           "tendance": "incertain",
-          "explication": "Le maintien de capacités plus coûteuses et les exigences de sécurité peuvent augmenter certains prix. En situation de rupture d'approvisionnement, les capacités nationales disponibles peuvent limiter les hausses de prix et les pénuries."
+          "explication": "La disponibilité de secours renchérit les achats civils concernés. Une capacité utilisable en crise peut limiter les hausses de prix liées aux pénuries."
         },
         "emploi": {
-          "tendance": "positif",
-          "explication": "Les interventions préservent les emplois et les compétences dans certains sites essentiels. L'effet agrégé dépend du coût d'opportunité des financements publics et de l'évolution de la productivité des actifs protégés."
+          "tendance": "incertain",
+          "explication": "Les sites retenus conservent des équipes et des savoir-faire. Le bilan national dépend des recrutements évincés dans les autres entreprises et de la durée du soutien."
         },
         "emissions_ges": {
           "tendance": "incertain",
-          "explication": "Les contrats pour différence carbone et l'accès à l'électricité nucléaire favorisent l'électrification des procédés. La préservation éventuelle de sites lourds structurellement émetteurs peut limiter le bénéfice climatique global."
+          "explication": "Les contrats carbone incitent à réduire les émissions par unité produite. Le bilan dépend des tonnes évitées auditées, de la production maintenue et des importations remplacées."
         },
         "inegalites": {
           "tendance": "incertain",
-          "explication": "La protection de bassins industriels fragiles peut réduire les pertes de revenus et la désindustrialisation locale. Les contribuables et les salariés perdant une partie des exonérations sur les heures supplémentaires supportent une partie du financement."
+          "explication": "Les bassins industriels protégés peuvent conserver leurs revenus. La réduction des exonérations touche les salariés effectuant des heures supplémentaires dans tous les secteurs."
         }
       },
       "contraintes_juridiques": {
         "niveau_normatif": "droit_ue_ou_traites",
         "blocages_identifies": [
-          "Les prises de participation doivent être examinées au regard des règles européennes sur les aides d'État, du principe de l'investisseur en économie de marché et des règles de qualification des injections de capital selon le SEC 2010.",
-          "L'article 346, paragraphe 1, point b, du TFUE concerne les intérêts essentiels de sécurité liés aux produits militaires. Son point a vise la protection des informations sensibles. Ces dispositions ne permettent aucune préférence civile générale.",
-          "Les achats civils de sécurité et de santé sont soumis à la directive 2014/24/UE. Écarter toute dérogation industrielle générale et toute commande militaire du calcul.",
-          "Les achats sanitaires relèvent des critères objectifs de qualité et de continuité des articles 67–68 de la directive 2014/24/UE.",
-          "L'article 3 du TFUE attribue la politique commerciale commune à l'Union européenne. Une taxe frontalière nationale unilatérale est juridiquement incompatible avec cette compétence.",
-          "L'article 5 de la directive 2019/944 encadre les interventions sur les prix de l'électricité. Les garanties CAPN et contrats pour différence carbone nécessitent des fondements conformes aux règles européennes postérieures à 2026.",
-          "Contrôler la proportionnalité, les droits patrimoniaux et les recours au regard notamment de la décision constitutionnelle 2014-692 DC. Distinguer récupération des aides illégales et restitution contractuelle."
+          "Justifier les apports par une valorisation contradictoire et examiner séparément les aides aux pertes, les recapitalisations et les garanties. TFUE, article 108, 2016. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016E108",
+          "Limiter chaque obligation de localisation à une fonction de sécurité mesurable et proportionnée. L’article 346 du TFUE encadre des situations de sécurité spécifiques. Union européenne, 2012. https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_346/oj/fra",
+          "Respecter la concurrence dans les achats civils et justifier chaque exigence de disponibilité par l’objet du marché. Directive 2014/24/UE, 2014. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32014L0024",
+          "Laisser les cocontractants déterminer le prix industriel de l’électricité et examiner la compatibilité des garanties avec le droit européen. Directive électricité, article 5, version 2024. https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02019L0944-20240716",
+          "Prévoir des clauses de restitution proportionnées, une procédure contradictoire et un recours. Conseil constitutionnel, décision 2014-692 DC, 2014. https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2014-692-dc-0"
         ]
       },
       "dependances_entrantes": [
         {
           "theme_cible": "12-fiscalite-finances-publiques",
-          "condition_requise": "Couvrir le solde attendu de −3,50 et le besoin de trésorerie de 6,00 actifs inclus, qualifier chaque apport, les garanties et le risque de recapitalisation.",
-          "criticite": "bloquante"
-        },
-        {
-          "theme_cible": "18-europe-politique-etrangere",
-          "condition_requise": "Établir les fondements européens des interventions capitalistiques et des aides, leur compatibilité avec le marché intérieur et les scénarios de résolution des contentieux.",
+          "condition_requise": "Financer 6,00 Md€ de trésorerie centrale, dont 2,50 Md€ d’actifs hors solde, et examiner les intérêts et la qualification de chaque apport.",
           "criticite": "bloquante"
         },
         {
           "theme_cible": "01-energie-climat",
-          "condition_requise": "Assurer la disponibilité et la rémunération du parc électrique, l'accès conforme aux CAPN et le financement de l'électrification des procédés industriels lourds.",
+          "condition_requise": "Vérifier les avances réellement finançables, les volumes électriques disponibles et les références d’émissions servant aux contrats carbone.",
           "criticite": "forte"
         },
         {
-          "theme_cible": "03-defense-armee",
-          "condition_requise": "Identifier les intrants à double usage. Réserver exclusivement au thème défense les marchés militaires et leur éventuel surcoût, y compris les 8 Md€ d’assiette précédemment envisagés.",
+          "theme_cible": "18-europe-politique-etrangere",
+          "condition_requise": "Valider les aides, les conditions de localisation et les exigences de disponibilité avant toute prise de contrôle engageante.",
+          "criticite": "bloquante"
+        },
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Modifier l’exonération salariale des heures supplémentaires et organiser la transmission des compétences et la reconversion lors des sorties du fonds.",
           "criticite": "forte"
         },
         {
           "theme_cible": "08-sante-autonomie",
-          "condition_requise": "Déterminer la liste des principes actifs et fournitures sanitaires critiques, leurs solutions alternatives et les volumes nécessaires à la continuité des soins.",
-          "criticite": "forte"
-        },
-        {
-          "theme_cible": "06-travail-retraites",
-          "condition_requise": "Coordonner la réduction de l'exonération sociale des heures supplémentaires et sécuriser les compétences techniques nécessaires aux sites industriels préservés.",
+          "condition_requise": "Identifier les principes actifs essentiels et fixer le délai maximal de reprise compatible avec les stocks utilisables par les patients.",
           "criticite": "forte"
         }
       ],
       "effets_de_bord_sortants": [
         {
-          "theme_affecte": "03-defense-armee",
-          "nature": "synergie",
-          "description": "Le contrôle des capacités essentielles de métallurgie, d'électronique et de production duale peut augmenter la résilience des fournisseurs de la base industrielle de défense."
-        },
-        {
           "theme_affecte": "08-sante-autonomie",
           "nature": "synergie",
-          "description": "La maîtrise de certaines capacités nationales de production de principes actifs et de stocks sanitaires peut assurer une continuité d'approvisionnement en situation de crise."
+          "description": "Les lignes de principes actifs qualifiées et testées peuvent prolonger la couverture des besoins sanitaires pendant une rupture."
         },
         {
-          "theme_affecte": "12-fiscalite-finances-publiques",
-          "nature": "tension",
-          "description": "Les acquisitions d'actifs financiers, les recapitalisations et les pertes récurrentes augmentent les besoins de financement public et les risques de requalification du déficit."
-        },
-        {
-          "theme_affecte": "14-numerique-ia",
-          "nature": "tension",
-          "description": "La réservation de capacités industrielles et électriques aux actifs jugés essentiels peut accroître la concurrence pour les équipements et raccordements numériques."
-        },
-        {
-          "theme_affecte": "13-agriculture-alimentation",
-          "nature": "tension",
-          "description": "Les capacités industrielles lourdes peuvent exercer une pression supplémentaire sur les ressources foncières et hydriques, tandis que des différends commerciaux peuvent affecter les secteurs agricoles exportateurs."
+          "theme_affecte": "03-defense-armee",
+          "nature": "synergie",
+          "description": "La disponibilité des aciers spéciaux et des équipements de réseau peut renforcer les chaînes duales. Les achats militaires relèvent du budget de défense."
         },
         {
           "theme_affecte": "01-energie-climat",
-          "nature": "synergie",
-          "description": "Les contrats pour différence carbone et les garanties d'accès aux CAPN contribuent à la stabilité de la demande industrielle d'électricité décarbonée et à l'électrification des procédés."
+          "nature": "tension",
+          "description": "Le maintien de procédés électro-intensifs mobilise de la puissance et expose les garanties à des défauts liés au même marché électrique."
         },
         {
-          "theme_affecte": "18-europe-politique-etrangere",
+          "theme_affecte": "06-travail-retraites",
           "nature": "tension",
-          "description": "La priorité accordée au contrôle national des capacités peut créer des divergences avec les partenaires européens sur la localisation des investissements et les conditions de concurrence."
+          "description": "Le financement réduit le revenu net des heures supplémentaires et accroît la demande de techniciens pour des lignes de secours peu utilisées."
         }
       ],
       "objections_critiques_integrees": [
-        "Recette frontalière exclue. Les cotisations salariales rapporteraient 1,20 au centre, hors déduction patronale. Les primes de garantie de 0,05 s’ajoutent une seule fois.",
-        "Le fonds de 50 Md€ sur dix ans distingue au centre 2,50 d’actifs et 2,50 de transferts. Si toute l’enveloppe annuelle de 5 devient un transfert, le solde atteint −6,00 à besoin de trésorerie constant de 6,00.",
-        "Les 377 M£ de Scunthorpe sont un prêt, sans préjuger de la perte britannique. En France, séparer 0,80 de pertes courantes et 0,20 de recapitalisations pour des besoins distincts.",
-        "Seuls les marchés civils de sécurité et de santé sont couverts ici. Les marchés militaires et leur prime éventuelle sont exclus et réservés à 03-defense-armee.",
-        "Rejeter le tarif industriel administré et vérifier la tarification réelle des garanties et des contrats carbone. L’encours de 5 dépend des avances CAPN effectivement éligibles. Un appel intégral sans recouvrement porte le besoin à 10,82 si les primes restent reçues.",
-        "Droits de gouvernance vérifiés, alternatives comparées annuellement, clauses dégressives et contestables. Publier les prestations intragroupe et séparer les fonctions d’acheteur, d’actionnaire et de régulateur. Les dépendances aux brevets et à la maintenance étrangers peuvent subsister.",
-        "Les 4 / 8 / 14 sites en soutien courant correspondent à 2 / 4 / 7 bénéficiaires sur deux cohortes. Les 1 / 2 / 4 recapitalisations concernent des sites distincts. En cas de cession impossible, différer les entrées pour respecter le plafond central de 50 sites. Au-delà des pertes prévues, geler les nouveaux achats et saisir le Parlement."
+        "Comparer chaque année le coût d’une rupture évitée à celui d’un stock ou d’une deuxième source qualifiée. Préparer la sortie et la reconversion dès qu’une alternative assure le même service à moindre coût.",
+        "Séparer les équipes chargées des participations, des marchés et de la régulation. Publier les transactions intragroupe et imposer le déport des administrateurs intéressés.",
+        "Si les pertes courantes durent quatre ans au lieu de deux, le solde attendu atteint −4,30 Md€ et le besoin de trésorerie 6,80 Md€. Suspendre les acquisitions nouvelles avant de demander des crédits supplémentaires.",
+        "Tester chaque année la production avec les équipes de relève, les licences, les pièces et les intrants disponibles. Différer les acquisitions si les sorties impossibles conduisent à dépasser 50 sites détenus au centre.",
+        "La prime électrique centrale de 1 % reste inférieure au coût d’équilibre simulé de 4 % avec gestion. Revoir la tarification ou suspendre les garanties si l’avantage public ne dispose pas d’une base autorisée."
       ]
     }
   ]
