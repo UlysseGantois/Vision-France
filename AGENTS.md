@@ -23,7 +23,8 @@ Posture obligatoire pour tous les agents :
 - Inclus aussi au moins un **échec documenté** (une réforme populaire qui a échoué ou produit l'inverse de l'effet attendu).
 
 ## 4. Règle sur les variantes politiques
-- Propose **2 à 4 variantes réellement distinctes** par thème (jamais 3 déclinaisons tièdes de la même idée).
+- Propose **2 à 4 variantes réellement distinctes** par thème (jamais 3 déclinaisons tièdes de la même idée). Pour la compatibilité du corpus et de l'interface Vision France, maintenir **4 variantes contrastées** par thème.
+- **Anti-censure financière :** les finances publiques sont **un indicateur précieux et vérifiable parmi d'autres** (et modulable par la fiscalité), **jamais un filtre censeur**. Ne micro-neutralise jamais des variantes sérieuses du débat public autour de 0 Md€ sous prétexte de prudence comptable.
 - **Ne te limite pas à un axe droite/gauche.** Utilise des axes structurants adaptés au sujet :
   - *Incitation par les prix vs Norme/interdiction vs Investissement public direct*
   - *Centralisation régalienne vs Décentralisation/expérimentation locale*
@@ -43,11 +44,16 @@ Posture obligatoire pour tous les agents :
 - **Validation obligatoire :** un thème n'est considéré terminé qu'après passage réussi du validateur Python et commit Git dédié.
 
 ## 7. Architecture Codex natif, routage des agents et discipline coût
+- **Source unique du routage :** les fichiers `.agents/agents/*.md` décrivent le **métier** ; les modèles et `thinking_effort` effectifs sont pilotés exclusivement par `config/codex_routing.json` et `.codex/agents/*.toml`.
+- **Partage sélectif des comptes rendus (anti-biais) :**
+  - `avocat-du-diable` ouvre `notes/04_critique.md` par un résumé structuré compact (`objections_bloquantes`, `risques_chiffrage`, `angles_morts_intersectoriels`) consommé par `redacteur-schema`, `jury-editorial`, `auditeur-interdependances` et `economiste-macro`.
+  - **`jury-editorial` ne lit JAMAIS** les anciens rapports `synthese/jury/*.json` ni les auto-justifications de `D1_fix` (indépendance stricte, pas d'ancrage).
 - **Utiliser les profils de `.codex/agents/*.toml` (ne pas tout lancer en `worker` `gpt-6.3-astra`/`xhigh`) :**
   - `jury-editorial` (`gpt-6.3-astra`, `xhigh`, lecture seule, contexte isolé) : **bon ROI** (~1,2 M tokens/thème) grâce à un passage court sans édition.
   - `architecte-ux` (`gpt-6.3-astra`, `high`) : conception de parcours / `web/DESIGN_SPEC.md`.
   - `dev-frontend` (`gpt-6.2-sol`, `medium`) : implémentation React/TS, scripts, tests, remplacement d'URLs 404, extraction JSON.
   - `qa-visuelle` (`gpt-6.1-terra`, `medium`, sous-agent éphémère) : inspection Playwright (**2–4 captures ciblées par passe max**, retour texte court ; ne jamais accumuler une quinzaine d'images base64 dans le fil orchestrateur).
+  - `journal-phase` (`gpt-6-luna`, `low` côté Codex ; `.agents/agents/journal-phase.md` en `Gemini Helium / low` côté Gemini) : maintient la section **« Journal d’avancement »** de `CURRENT_PHASE_DEV.md`. À déclencher **uniquement à chaque fin de vague / gros jalon** (jamais à chaque petit commit) ; lit uniquement `git log --oneline -n 10`, `CURRENT_PHASE_DEV.md` et les JSON de statut compacts.
   - **Workers d'édition / correction de thème :** utiliser `gpt-6.3-astra` ou `gpt-6.2-astra` en **`high`** (jamais `xhigh`/`persistent` par défaut). Escalader en `xhigh` **uniquement** après un échec concret documenté en `high`.
 - **Contexte minimal & lecture ciblée :**
   - Ne jamais lire intégralement un `dossier.md`, un `manifest.json` ou `synthese/_input_audit.json` par tranches successives quand un script Python ciblé (`uv run --no-sync python -c ...`) ou un JSON de diagnostic suffit.

@@ -2,7 +2,7 @@
 
 > **Rôle de ce fichier** : brief opérationnel vivant et autosuffisant pour l’orchestrateur **`Gemini Neon (Medium)`** (`agy`).  
 > **Branche Git active** : `feat/v2-recadrage-ux-politique` *(renommée depuis `feat/v2-ux-programmes-politiques`)*.  
-> **État actuel** : passe d’audit **`-1.0` → `-1.3` TERMINÉE** (`5982c7f`). **Option A validée** → exécution par **Vagues 1 à 4**.  
+> **État actuel** : audits **`-1.0` → `-1.3` TERMINÉS** (`5982c7f`) et **Vague 1 (`12`, `18`) VALIDÉE** (`dbc92a5`, contre-audit `Neon High` PASS). **Prochaine étape : Vagues 2 → 3 → 4.**  
 > **Périmètre interdit** : aucune modification dans `web/`, `politique/`, `HISTORIQUE.md` ou `TECHNICAL.md` (ces deux derniers portent des modifications locales de l’utilisateur).
 
 ---
@@ -38,9 +38,9 @@
    - Préserver les sources primaires vérifiées et réutiliser tout ce qui reste valide.
 3. **Discipline de contexte (orchestrateur `Gemini Neon`)** :
    - Ne **jamais** charger un `dossier.md`, `notes/*.md` ou `scenarios-globaux.md` complet dans le contexte orchestrateur. Piloter uniquement via JSON compacts, validateurs Python et paquets compacts.
-4. **Hygiène Git & mise à jour de ce fichier** :
+4. **Hygiène Git & agent `journal-phase` (mise à jour de ce fichier)** :
    - Un commit Git dédié par vague (ou par thème pour la Vague 1), **sans jamais** inclure `HISTORIQUE.md` / `TECHNICAL.md` ni `logs/phase_m1/` temporaire sauf si explicitement demandé.
-   - À la fin de chaque **gros jalon** (fin Vague 1, Vague 2, Vague 3, Vague 4), mettre à jour brièvement la section **« Journal d’avancement »** ci-dessous (via `gpt-6-luna / low` ou `Gemini Helium / low`, uniquement à partir de `git log --oneline` et des JSON de statut).
+   - **Règle d’automatisation `journal-phase`** : déclencher l’agent léger `journal-phase` (`.codex/agents/journal-phase.toml` en `gpt-6-luna / low`, ou `.agents/agents/journal-phase.md` en `Gemini Helium / low`) **uniquement à chaque fin de vague ou gros jalon validé** (pas à chaque petit commit, afin d’éviter le bruit inutile). Il ne lit que `git log --oneline -n 10`, ce fichier et les JSON de statut compacts pour cocher et résumer la section **« Journal d’avancement »** en quelques secondes.
 
 ---
 
@@ -80,7 +80,7 @@
 ## 4. Journal d’avancement (à mettre à jour à chaque fin de vague)
 
 - [x] **Audits `-1.0` → `-1.3`** — `5982c7f` (`18/18` thèmes + `_synthese.json` + `_contre_audit_neon.json` + plan consolidé).
-- [ ] **Vague 1** (`12`, `18`) + contre-audit `Neon High` + point d’étape.
+- [x] **Vague 1** (`12`, `18`) — `dbc92a5` (`12` : `17 217` mots, Axe A `2→5`, Axe B `2→4`, soldes `[−29,54 ; +35,0]` ; `18` : `17 742` mots, Axe A `2→4`, Axe B `1→4`, soldes `[−1,401 ; −4,102]` ; `validate_manifests.py` OK + contre-audit `Neon High` PASS).
 - [ ] **Vague 2** (`01`, `03`, `06`, `08`, `13`, `14`, `17`).
 - [ ] **Vague 3** (`02`, `04`, `05`, `11`, `15`, `16`).
 - [ ] **Vague 4** (Étape 2 différentielle + rééquilibrage synthèse + suite de vérifications + jury final).
