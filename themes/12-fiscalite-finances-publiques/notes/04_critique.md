@@ -1,44 +1,125 @@
 # Audit contradictoire — Fiscalité et finances publiques
 
 **Thème** `12-fiscalite-finances-publiques`  
-**Date d’arrêté documentaire** 21 décembre 2026  
-**Périmètre** Variantes A à D de la note 03, déploiement 2027–2032 et soutenabilité jusqu’en 2037.
+**Phase -1** · `REFONTE_COMPLETE`  
+**Arrêté documentaire** · 24 décembre 2026  
+**Horizon** · 2027–2037  
+**Exercice de comparaison** · 2032  
+**Documents examinés** · Notes 01, 02 et 03 reproduites dans le mandat
 
-> **Verdict général.** Les quatre tableaux de la note 03 sont arithmétiquement équilibrés selon leurs hypothèses. Aucun ne constitue encore une prévision budgétaire suffisamment étayée. La variante A surestime vraisemblablement le périmètre des achats mobilisables. La variante B repose sur un taux de TVA juridiquement incompatible avec la structure française actuelle. La variante C ne démontre ni l’existence des subventions supprimables ni la soutenabilité de l’entretien après 2032. La variante D confond encore une population fiscale hypothétique avec une assiette administrativement observable.
+---
 
-Les variantes ont été examinées à partir des textes intégralement reproduits dans la mission. La lecture directe des fichiers locaux et de `themes/taxonomy.json` a été refusée par l’environnement d’exécution. Les identifiants intersectoriels employés ci-dessous sont exclusivement ceux présents dans les notes fournies.
+## 1. Verdict général
 
-## 1. Contrôle transversal des comptes, du droit et de la trajectoire
+La reconstruction rétablit quatre choix de société suffisamment distincts pour justifier leur maintien. Elle corrige le défaut central de la première génération, qui confrontait des mécanismes intéressants à une échelle insuffisante pour transformer la trajectoire nationale.
 
-### 1.1. Une référence macroéconomique déjà dégradée
+Elle demeure toutefois **inapte à une consolidation macroéconomique sans corrections substantielles des chiffrages et des instruments juridiques**.
 
-Les comptes définitifs ou provisoires disponibles imposent de distinguer les résultats de 2025, les observations trimestrielles de 2026 et les prévisions pour les exercices suivants.
+| Variante | Solidité de la vision | Crédibilité du chiffrage central | Obstacle principal | Verdict |
+|---|---|---|---|---|
+| V1 — Consolidation | Forte | Faible | 26 Md€ de réductions de transferts sans programmes suffisamment identifiés | Conserver et reconstruire les assiettes |
+| V2 — Bascule fiscale | Forte | Faible | Taux réduit supplémentaire juridiquement problématique, dépenses induites et contreparties productives incomplètes | Réécriture fiscale indispensable |
+| V3 — État investisseur | Forte | Intermédiaire | Portefeuille inexistant, financement de sortie et compatibilité européenne insuffisamment démontrés | Conserver l’emprunt et compléter la trajectoire |
+| V4 — Justice fiscale | Forte | Faible | Assiettes déduites des recettes recherchées, interactions fiscales et plafond successoral ambigu | Reconstruction paramétrique indispensable |
 
-| Indicateur | Valeur | Statut |
-|---|---:|---|
-| Déficit public 2025 | 152,5 Md€, soit 5,1 % du PIB | Compte annuel provisoire |
-| Dette publique fin 2025 | 115,7 % du PIB | Compte annuel provisoire |
-| Consommations intermédiaires publiques 2025 | 163,5 Md€ | Toutes administrations |
-| Consommations intermédiaires de l’État 2025 | 36,1 Md€ | Périmètre État |
-| Investissement public 2025 | 132,2 Md€ | Formation brute de capital fixe |
-| Dette publique au troisième trimestre 2026 | 3 631,2 Md€, soit 119,6 % du PIB | Observation trimestrielle |
-| Déficit 2026 | 5,5 % du PIB | Prévision européenne de novembre |
-| Déficit 2027 | 5,4 % du PIB | Prévision européenne |
-| Déficit 2028 | 5,7 % du PIB | Prévision à politiques inchangées |
+Les quatre soldes centraux annoncés constituent des **objectifs conditionnels de simulation**. Aucun ne peut encore être inscrit intégralement comme rendement garanti de l’Étape 2.
 
-Sources vérifiées en décembre 2026 — INSEE, [compte des administrations publiques en 2025](https://www.insee.fr/fr/statistiques/8997691), [dépenses par administration](https://www.insee.fr/fr/statistiques/2381404) et [dette publique au troisième trimestre 2026](https://www.insee.fr/fr/statistiques/9203481). Commission européenne, 17 novembre 2026, [Economic forecast for France](https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages/france/economic-forecast-france_en).
+Trois niveaux de preuve seront distingués.
 
-La Commission prévoit également une croissance réelle de 0,4 % en 2026 et de 0,6 % en 2027. Une consolidation supplémentaire engagée en 2027 intervient donc dans une conjoncture fragile. L’hypothèse commune d’une activité suffisamment dynamique pour absorber sans difficulté les restructurations doit être abandonnée.
+- **Faits établis** — statistiques vérifiées, règles juridiques applicables, résultats empiriques documentés.
+- **Incertitudes** — réactions comportementales, capacité d’exécution, rendement fiscal, effets macroéconomiques.
+- **Choix normatifs** — répartition des sacrifices, priorité donnée au désendettement, à la production, au patrimoine collectif ou à l’égalité des chances.
 
-**[Estimation ordre de grandeur]** Sur le PIB nominal 2025 reconstitué approximativement par 152,5 / 5,1 %, soit 2 990 Md€, l’amélioration centrale de 2,65 Md€ revendiquée par A représente environ 0,09 point de PIB. Celle de D représente 0,02 point. Cette comparaison d’échelle utilise des millésimes monétaires différents et ne constitue pas une projection de ratio en 2032.
+Tous les chiffrages prospectifs propres au présent audit portent la mention `[Estimation ordre de grandeur]`. Ils sont exprimés en milliards d’euros constants 2026 par an, sauf indication explicite de cumul ou de stock.
 
-Aucune variante ne suffit isolément à résoudre le déséquilibre français. B et C revendiquent une neutralité budgétaire. Leur contribution à la consolidation est donc nulle par construction. Présenter l’une des quatre comme une stratégie complète de retour sous 3 % du PIB serait trompeur.
+## 2. Contrôle du socle commun
 
-### 1.2. La contrainte européenne s’apprécie chaque année
+### 2.1. Les fonctions collectives et les contributions doivent rester en première lecture
 
-La recommandation du Conseil du 21 janvier 2025, prise dans le cadre de l’article 126, paragraphe 7, du TFUE, demande à la France de corriger son déficit excessif d’ici 2029.
+Le diagnostic doit commencer par les résultats du système fiscal et social, la disponibilité des services et la qualité des actifs transmis.
 
-| Exercice | Croissance nominale annuelle maximale des dépenses nettes | Progression cumulée depuis 2023 |
+| Dimension | Observation vérifiée | Insuffisance à corriger |
+|---|---|---|
+| Redistribution monétaire | Gini 2024 de 0,378 avant redistribution et 0,302 après redistribution | Intégrer les pertes de prestations et de services en nature |
+| Patrimoine | Patrimoine net médian de 148 100 €, seuil du dernier décile de 750 400 € début 2024 | Croiser patrimoine, revenus disponibles et endettement |
+| Satisfaction administrative | 52 % en 2023 et 59 % en 2025 | Identifier les usagers qui renoncent aux démarches |
+| Confiance dans l’utilisation des fonds publics | 33 % en 2023 et 22 % en 2025 | Distinguer qualité du service et légitimité de son financement |
+| Accessibilité territoriale | 3 minutes médianes en voiture dans les grands centres urbains, 9 dans le rural non périurbain | Mesurer également l’accès sans voiture, les horaires et les délais |
+| Complexité déclarative | 87,8 % de déclarations en ligne en 2025 | Mesurer les heures de conformité, rectifications et recours |
+| Patrimoine public | 2 945 Md€ d’actifs non financiers fin 2025, dont 1 430 Md€ de bâtiments hors logements et d’ouvrages de génie civil | Établir l’état physique et le coût de renouvellement |
+| Capacité territoriale | 70,7 Md€ de FBCF locale sur 132,2 Md€ de FBCF publique en 2025 | Vérifier les capacités de maîtrise d’ouvrage et d’entretien |
+
+Sources primaires de ces observations — [Insee, redistribution, 2026](https://www.insee.fr/fr/statistiques/8996928), [Insee, patrimoine des ménages, 2026](https://www.insee.fr/fr/statistiques/2388851), [OCDE, enquête de confiance, 2026](https://www.oecd.org/fr/publications/2026/06/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results-country-notes_6dae3a76/france_8cc554a8.html), [CPO, baromètre 2025](https://ccomptes.fr/fr/publications/barometre-des-prelevements-fiscaux-et-sociaux-en-france-troisieme-edition-2025), [Insee, accès aux services, 2026](https://www.insee.fr/fr/statistiques/9032268), [DGFiP–Insee, numérisation, 2026](https://www.impots.gouv.fr/numerisation-de-la-declaration-de-revenus-et-de-la-gestion-de-limpot-entre-2002-et-2024-en), [Insee–Banque de France, patrimoine national, 2026](https://www.insee.fr/fr/statistiques/2830290) et [Insee, dépenses par administration, 2026](https://www.insee.fr/fr/statistiques/2381404).
+
+La progressivité de l’IR est correctement documentée.
+
+| Dixième de revenu fiscal par part | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Taux moyen d’IR net 2024, % | n.s. | −0,8 | −0,7 | −0,7 | −0,3 | 1,0 | 2,6 | 4,3 | 6,9 | 15,6 |
+| Taux moyen d’IR net 2025, % | n.s. | −0,8 | −0,7 | −0,7 | −0,2 | 1,1 | 2,7 | 4,4 | 7,0 | 15,7 |
+
+Le dernier centième atteint 20,8 % en 2025 et le dernier millième 21,6 %. Le premier dixième demeure non significatif compte tenu des caractéristiques de son dénominateur. [DGFiP, novembre 2026, tableau 5](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf).
+
+**Objection déterminante.** Ces taux ne renseignent directement ni sur la fiscalité indirecte, ni sur les cotisations, ni sur l’imposition des bénéfices conservés. Une comparaison distributive complète doit rapprocher les déclarations fiscales des [comptes distribués de l’Insee pour 2023, publiés en 2026](https://www.insee.fr/fr/statistiques/8974371).
+
+Chaque variante devra publier les gains et pertes par dixième de niveau de vie, puis leur dispersion selon le patrimoine, la composition familiale, l’âge et les transmissions reçues. Une moyenne positive pour un décile peut masquer une perte importante chez les familles nombreuses, les ménages ruraux ou les propriétaires modestes.
+
+### 2.2. Préservation des séries macro-budgétaires et correction des millésimes
+
+Les séries rétrospectives sont indispensables à l’appréciation de la soutenabilité.
+
+| Année | Dépenses, % PIB | Recettes, % PIB | Solde, % PIB |
+|---|---:|---:|---:|
+| 2005 | 54,3 | 50,8 | −3,5 |
+| 2010 | 57,7 | 50,6 | −7,2 |
+| 2015 | 57,6 | 53,7 | −3,9 |
+| 2019 | 55,3 | 53,0 | −2,4 |
+| 2020 | 61,7 | 52,8 | −8,9 |
+| 2022 | 58,4 | 53,7 | −4,7 |
+| 2023 | 56,8 | 51,4 | −5,4 |
+| 2024 | 57,0 | 51,2 | −5,8 |
+| 2025 | 57,3 | 52,2 | −5,1 |
+
+Source — [Insee Première n° 2106, mai 2026, figure 2](https://www.insee.fr/fr/statistiques/8997691).
+
+| Indicateur | Valeurs à conserver | Contrôle contradictoire |
+|---|---|---|
+| Dépenses et recettes 2025 | 1 714,1 et 1 561,6 Md€ dans le cadrage initial | La publication de mai présente également 1 714,2 et 1 561,7 Md€. Conserver les deux couples datés |
+| Déficit 2024 et 2025 | 169,1 puis 152,5 Md€ | Identité comptable préservée dans les deux couples précédents |
+| Dépenses 2025 | 57,2 % en mars, 57,3 % ensuite | Révision statistique |
+| Prélèvements Insee | Moyenne initiale des années 2010 de 44,0 %, puis 42,7 % en 2024 et 43,6 % en 2025 | Mars indiquait encore 42,8 % pour 2024 |
+| Prélèvements OCDE | 43,3 % en 2024, 44,2 % en 2025, moyenne OCDE de 34,2 % | Convention distincte |
+| Dette brute | 109,5 % fin 2023, 112,6 % fin 2024, 115,6 puis 115,7 % fin 2025 | Révisions à conserver |
+| Dette T3 2026 | 3 631,2 Md€, soit 119,6 % du PIB | Stock trimestriel |
+| Dette nette | 108,4 puis 108,5 % fin 2025, 112,3 % au T3 2026 | Le chiffre de 108,5 % figure déjà dans les comptes de mai |
+| Intérêts publics | 64,7 Md€ en 2025, hausse initialement documentée de 6,5 Md€ | Ensemble des APU |
+| Émissions de l’État | 2,91 % en 2024 selon la série initiale, 3,14 % en 2025, 347,7 Md€ émis en 2025 | Coût marginal distinct du taux apparent |
+| Maturité moyenne | 8 ans et 184 jours fin 2025 | Dette négociable de l’État |
+
+Recoupements — [Insee, notification de mars 2026](https://www.insee.fr/fr/statistiques/8956575), [Insee, comptes de mai 2026](https://www.insee.fr/fr/statistiques/8997691), [Insee, dépenses actualisées en août 2026](https://www.insee.fr/fr/statistiques/2381404), [Insee, prélèvements obligatoires](https://www.insee.fr/fr/statistiques/2381412), [Insee, dette du troisième trimestre 2026](https://www.insee.fr/fr/statistiques/9203481), [OCDE, Revenue Statistics 2026](https://www.oecd.org/en/publications/revenue-statistics-2026_fa604a27-en/france_16c4e18c-en.html) et [Agence France Trésor, rapport d’activité 2025 publié en juillet 2026](https://www.aft.gouv.fr/fr/publications/communiques-presse/07072026-lagence-france-tresor-publie-son-rapport-dactivite-2025).
+
+La Banque de France projette en décembre 2026 une croissance réelle de 0,5 / 1,0 / 1,2 % en 2027–2029, une inflation de 2,5 / 2,9 % en 2026–2027, des déficits de 5,5 / 5,4 % et une dette atteignant environ 126 % du PIB en 2029. Ces projections intègrent les projets financiers initiaux pour 2027. Leur utilisation comme scénario à législation constante exige une réconciliation avec les textes finalement adoptés. [Banque de France, projections de décembre 2026](https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026).
+
+### 2.3. Les quatre comptabilités à réconcilier
+
+Chaque mesure doit présenter séparément son incidence sur le besoin de financement SEC 2010, le budget de l’État, la trésorerie consolidée et la dette de Maastricht.
+
+Le [règlement SEC 2010 n° 549/2013](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32013R0549) et les [conventions de l’Insee, 2026](https://www.insee.fr/fr/statistiques/8988845?sommaire=8988934) imposent notamment de traiter correctement les crédits d’impôt restituables, les impôts irrécouvrables et les opérations financières.
+
+Quatre erreurs entraîneraient le rejet du chiffrage.
+
+1. Comptabiliser l’émission d’une OAT comme recette publique ou son remboursement en principal comme dépense SEC.
+2. Additionner une subvention versée à une collectivité et l’investissement final correspondant.
+3. Enregistrer simultanément la suppression d’un crédit d’impôt restituable comme baisse de dépense et augmentation de recette nette intégrale.
+4. Assimiler un paiement retardé, un redressement fiscal notifié ou une garantie accordée à une ressource définitivement acquise.
+
+La Cour des comptes rappelle que les estimations de manque à gagner de TVA divergent fortement, entre 6 et 10 Md€ pour la DGFiP et 20 à 25 Md€ dans l’étude antérieure de l’Insee. Ces estimations ne sont pas cumulables. Le rendement additionnel de la lutte contre la fraude reste fixé à zéro dans les quatre scénarios centraux, jusqu’à démonstration du recouvrement supplémentaire net. [Cour des comptes, décembre 2025, p. 31](https://www.ccomptes.fr/sites/default/files/2025-12/20251216-Lutte-contre-la-fraude-fiscale.pdf).
+
+### 2.4. La contrainte européenne doit être calculée chaque année
+
+La recommandation du Conseil du 21 janvier 2025 demeure la référence confirmée par l’avis de la Commission de novembre 2026.
+
+| Année | Croissance nominale maximale des dépenses nettes | Croissance cumulée maximale depuis 2023 |
 |---|---:|---:|
 | 2025 | 0,8 % | 4,6 % |
 | 2026 | 1,2 % | 5,8 % |
@@ -46,521 +127,565 @@ La recommandation du Conseil du 21 janvier 2025, prise dans le cadre de l’arti
 | 2028 | 1,2 % | 8,4 % |
 | 2029 | 1,1 % | 9,5 % |
 
-Source — Conseil de l’Union européenne, 2025, [recommandation concernant la France, annexe p. 9](https://data.consilium.europa.eu/doc/document/ST-5033-2025-REV-1/en/pdf).
+L’avis du 24 novembre 2026 maintient la procédure de déficit excessif en suspens, sous surveillance. La correction reste visée pour 2029. Une conformité anticipée du projet budgétaire pour 2027 n’ouvre aucune enveloppe automatique pour les programmes suivants.
 
-Trois erreurs seraient bloquantes dans la rédaction finale.
+Sources — [Conseil de l’Union européenne, janvier 2025](https://data.consilium.europa.eu/doc/document/ST-5033-2025-REV-1/en/pdf), [Commission européenne, avis C(2026)9506, novembre 2026](https://economy-finance.ec.europa.eu/document/download/d9859437-3474-40c0-a9a9-3c4924ee7601_en?filename=C_2026_9506_1_EN_France_v2.pdf) et [règlement UE 2024/1263, article 2](https://eur-lex.europa.eu/eli/reg/2024/1263/oj?locale=fr).
 
-1. **Assimiler une économie réelle en 2032 à un effort européen dès 2027.** Il faut convertir chaque flux différentiel en euros courants de l’exercice et l’ajouter à un scénario nominal complet.
-2. **Oublier les mesures discrétionnaires de recettes.** Une hausse de TVA et un dégrèvement de CFE entrent dans le rapprochement européen selon leur incidence respective. Leur calendrier peut créer un écart significatif pendant la transition.
-3. **Exclure les investissements nationaux du plafond.** Les dépenses de rénovation financées exclusivement par la France restent dans le champ pertinent. Les exclusions concernant les programmes européens et leurs cofinancements répondent à des conditions spécifiques.
+L’agrégat européen retranche notamment les intérêts, les mesures discrétionnaires de recettes, certaines dépenses financées ou cofinancées par l’Union, les éléments cycliques des dépenses de chômage et les mesures ponctuelles admissibles.
 
-Le règlement européen prévoit également des retraitements des intérêts, des composantes cycliques du chômage et de certaines mesures temporaires. Une qualification nationale d’« investissement stratégique » ne dispense d’aucun de ces contrôles. Voir le [règlement 2024/1263, article 2](https://eur-lex.europa.eu/eli/reg/2024/1263/oj) et la définition reproduite dans la recommandation précitée.
+Une baisse d’impôt de production augmente donc, toutes choses égales par ailleurs, la dépense nette européenne. Une recette fiscale discrétionnaire supplémentaire produit l’effet inverse. Les investissements nationaux ordinaires demeurent inclus.
 
-La référence de janvier 2025 doit être rapprochée avant consolidation du dernier acte du Conseil éventuellement intervenu depuis. Les prévisions d’automne 2026 montrent que l’exécution anticipée s’écarte fortement de l’objectif initial. Elles ne constituent pas elles-mêmes une modification juridique de celui-ci.
-
-### 1.3. SEC 2010, trésorerie et dette
-
-Le SEC 2010 distingue les opérations non financières qui déterminent le solde B.9, les opérations financières et les décalages de paiement. Le besoin de financement des administrations publiques au sens des comptes nationaux correspond au solde B.9 négatif. Le besoin brut de trésorerie de l’État comprend d’autres éléments, notamment le remboursement des emprunts arrivant à échéance.
-
-Source — Union européenne, [règlement 549/2013 établissant le SEC 2010, annexe A](https://eur-lex.europa.eu/eli/reg/2013/549/oj?locale=fr).
-
-| Opération | Incidence sur le solde public | Incidence distincte sur la trésorerie |
-|---|---|---|
-| Marché effectivement renégocié | Économie sur les prestations exécutées | Décaissement réduit à l’échéance |
-| Facture simplement retardée | Aucune économie | Décaissement reporté |
-| Subvention entre administrations | Neutralisation en consolidation | Mouvement entre budgets |
-| Travaux publics exécutés | Dépense d’investissement si capitalisables | Acomptes et règlements parfois décalés |
-| Dégrèvement fiscal au profit d’une entreprise | Moindre prélèvement ou traitement spécifique selon l’instrument | Décaissement ou moindre encaissement |
-| Droit successoral recouvrable payé à terme | Enregistrement selon la naissance et la mesure de la créance fiscale | Encaissement différé |
-| Refinancement d’une obligation arrivée à échéance | Aucun effet direct sur B.9 | Besoin brut d’émission |
-
-Les logiciels de A, B et D ne sont capitalisables que dans la mesure où ils constituent des actifs durables identifiables. Les abonnements, corrections courantes, formations, traitements manuels et prestations récurrentes doivent rester en fonctionnement.
-
-**[Estimation ordre de grandeur]** Une hausse durable de 100 points de base du coût des nouvelles émissions appliquée à 250 / 300 / 350 Md€ refinancés ou émis sur un exercice représente une charge annuelle supplémentaire en année pleine de 2,5 / 3,0 / 3,5 Md€. Ces volumes sont des hypothèses de sensibilité. Appliquer immédiatement ce choc à la totalité des 3 631,2 Md€ de dette observée produirait un résultat économiquement erroné.
-
-Le risque de taux peut ainsi absorber l’intégralité du rendement central de A. Aucune économie sur la prime de risque ne doit être inscrite avant observation.
-
-### 1.4. Registre des doubles comptes à interdire
-
-| Objet | Risque de double compte | Règle de consolidation |
-|---|---|---|
-| Achats groupés | Addition des économies ministérielles et des gains déjà prévus par les acheteurs | Compter uniquement le supplément par rapport au tendanciel |
-| Subventions économiques | Même convention supprimée dans A, C et un thème sectoriel | Identifiant unique du bénéficiaire, convention et exercice |
-| TVA réduite | Addition du rendement fiscal et de la diminution de la dépense fiscale | Un seul produit fiscal consolidé |
-| CFE | Moindre recette locale et compensation nationale additionnées | Neutraliser les flux internes |
-| Rénovations | Dépense inscrite dans C et dans les budgets des propriétaires | Une seule dépense finale, plusieurs indicateurs physiques possibles |
-| Transmissions | Addition du produit de D et du coût théorique des exonérations existantes | Microsimulation conjointe des droits ordinaires et supplémentaires |
-| Informatique | Quatre registres facturés séparément lors d’une combinaison de mesures | Mutualiser les composants communs après identification des coûts réellement évitables |
-
-La Cour des comptes recense 474 dépenses fiscales pour 105,6 Md€ en 2025. Cet agrégat ne constitue aucune des assiettes directement mobilisables ci-dessus. Voir [Cour des comptes, novembre 2026, Note thématique sur les dépenses fiscales](https://www.ccomptes.fr/fr/publications/note-thematique-les-depenses-fiscales).
+**Condition de recevabilité commune.** Produire un tableau annuel 2027–2037 en euros courants avec conversion depuis les euros constants, scénario de référence, mesures nouvelles, retraitements européens et écart cumulé. La trajectoire après 2029 devra être actualisée avec les décisions européennes effectivement applicables.
 
 ---
 
-## 2. Variante A — Plafonnement de la dépense
+## 3. V1 — Consolidation structurelle de la dépense
 
-**Verdict — Architecture institutionnelle défendable après reformulation. Rendement central de 2,65 Md€ insuffisamment justifié.**
+### 3.1. Effets pervers et sacrifices réels
 
-### 2.1. Effets pervers et comportements stratégiques
+Le plafond triennal peut déplacer les dépenses vers les opérateurs, les collectivités, les contrats pluriannuels, les garanties et les avantages fiscaux. Un ministère peut respecter son plafond en dégradant l’entretien d’un actif ou en supprimant un service dont le coût réapparaît dans une autre administration.
 
-Un plafond triennal crée une incitation immédiate au déplacement des dépenses. Un ministère peut transformer une prestation achetée en subvention, transférer une activité à un opérateur, reporter le renouvellement des équipements ou réduire les quantités commandées tout en présentant la différence comme une amélioration des prix.
+Les achats centralisés peuvent également favoriser les fournisseurs capables d’absorber les coûts de candidature et réduire la concurrence future.
 
-La centralisation des marchés peut également éliminer des fournisseurs régionaux capables de répondre à un lot limité. Les grands prestataires acceptent une réduction initiale de marge pour obtenir une position dominante, puis renégocient les avenants, les volumes minimaux ou les prestations complémentaires.
+Les principaux gagnants seraient les contribuables futurs et les missions effectivement protégées. Les perdants immédiats seraient les bénéficiaires des transferts réduits, les personnels redéployés, les fournisseurs évincés et les usagers contraints de financer eux-mêmes certains services.
 
-Le contrôle doit comparer des paniers constants de fournitures et de services, intégrer les coûts de changement de fournisseur et suivre le nombre d’offres recevables. Une baisse du coût d’achat accompagnée d’une augmentation des délais ou des interventions correctives peut accroître le coût complet.
+### 3.2. Audit du chiffrage
 
-### 2.2. Audit des assiettes et du rendement
+L’arithmétique de la note 03 est correcte.
 
-La Direction des achats de l’État chiffre son périmètre 2025 à 49,4 Md€ hors défense et sécurité, dont 24,4 Md€ pour les ministères et 25 Md€ pour les établissements publics et organismes couverts.
-
-Pour les seuls ministères, les prestations et fournitures générales représentent 4,6 Md€. L’informatique et les télécommunications représentent 4,2 Md€, les achats immobiliers et travaux 9,8 Md€. Les économies d’achat déclarées atteignent 413 M€.
-
-Sources — DAE, 2026, [chiffres clés 2025](https://www.economie.gouv.fr/dae/chiffres-cles) et [rapport d’activité 2025, p. 9](https://www.economie.gouv.fr/files/files/directions_services/dae/media-document/Rapport_activite_2025_en_telechargement.pdf#page=9).
-
-Les hypothèses centrales de la note 03 supposent 25 Md€ de fournitures et prestations générales distinctes renouvelées, soit plus de cinq fois le poste ministériel immédiatement comparable. Le recours aux établissements publics pourrait élargir l’assiette, mais leur inclusion exige une ventilation par activité, échéance et classement institutionnel.
-
-Les 1,2 Md€ d’économies d’achat centrales représentent presque trois fois les performances déclarées des services de l’État en 2025. Les périmètres diffèrent. Cette comparaison suffit néanmoins à exiger un inventaire avant toute inscription ferme.
-
-L’autre fragilité porte sur les 8 Md€ de conventions renouvelables dont 20 % seraient abandonnés. Aucun tableau n’en établit la composition. Les subventions aux associations, les prestations de service public et les concours entre administrations ne sont pas interchangeables.
-
-#### Pivot prudent
-
-**[Estimation ordre de grandeur]** Md€ constants 2026 par an en 2032. Les enveloppes constituent des hypothèses prospectives conditionnelles à l’inventaire.
-
-| Poste et formule | Min | Central | Max |
+| Flux 2032 | Min | Central | Max |
 |---|---:|---:|---:|
-| Fonctionnement évité, achats additionnels de 2 / 3 / 4 Md€ × 2 / 3 / 4 % | −0,040 | −0,090 | −0,160 |
-| Transferts éteints, 0 / 0,5 / 1,5 Md€ de conventions externes × 20 % | 0,000 | −0,100 | −0,300 |
-| Fonctionnement supplémentaire, 1 000 ETP × 100 000 € | +0,100 | +0,100 | +0,100 |
-| Investissement logiciel, 10 lots × 5 M€ | +0,050 | +0,050 | +0,050 |
-| **Dépenses nettes** | **+0,110** | **−0,040** | **−0,310** |
-| Recettes nouvelles | 0,000 | 0,000 | 0,000 |
-| **Variation du solde SEC** | **−0,110** | **+0,040** | **+0,310** |
+| Économies de fonctionnement | 6 | 11 | 16 |
+| Réduction des aides et conventions | 8 | 14 | 20 |
+| Réduction des autres interventions et prestations | 7 | 12 | 17 |
+| Fonctionnement supplémentaire | −0,8 | −1,6 | −2,4 |
+| Investissement supplémentaire | −0,2 | −0,4 | −0,6 |
+| **Solde primaire direct recherché** | **+20** | **+35** | **+50** |
 
-Le maintien des coûts administratifs initiaux met en évidence le risque d’une réforme dont les frais absorbent les économies. Le scénario bas est volontairement déficitaire. Le scénario central suppose encore l’identification de 500 M€ de conventions réellement arbitrables.
+**[Estimation ordre de grandeur]**
 
-En cas d’absence d’inventaire, la règle de dépense demeure applicable, avec un rendement autonome de zéro.
+La faiblesse réside dans les trois assiettes de 200 Md€. En 2025, les comptes de mai recensent 548,8 Md€ de fonctionnement, 771 Md€ de prestations et 192,1 Md€ d’autres transferts et subventions. Les consommations intermédiaires actualisées s’élèvent à 163,5 Md€ et les rémunérations à 370 Md€. [Insee, comptes des APU, 2026](https://www.insee.fr/fr/statistiques/8997691) et [Insee, dépenses par administration](https://www.insee.fr/fr/statistiques/2381404).
 
-### 2.3. Biais de transposition
+La deuxième enveloppe de 200 Md€ dépasse donc le poste agrégé comparable de 192,1 Md€ en 2025, avant même exclusion des interventions protégées ou difficilement modifiables. L’évolution tendancielle jusqu’en 2032 peut changer cette comparaison, mais exige une justification détaillée.
 
-La Suisse a réduit son ratio de dette fédérale de 25,3 % en 2003 à 13,5 % en 2019. Son administration attribue aussi cette évolution à la croissance. La pandémie a révélé des difficultés dans l’estimation du cycle et conduit à modifier les modalités de correction.
+Le scénario historique de 4,6 Md€ de fournitures ministérielles et son gain central de 0,04 Md€ restent utiles. Ils représentent environ 0,11 % de la cible centrale de 35 Md€.
 
-Source — Administration fédérale des finances, documentation consultée en 2026, [Le frein à l’endettement de la Confédération](https://www.efv.admin.ch/fr/frein-endettement-confederation).
+**Pivot de reconstruction — `[Estimation ordre de grandeur]`**
 
-Le mécanisme suisse lie constitutionnellement les autorités fédérales. La France propose un plafond glissant de programmation, sur un périmètre où subsistent les administrations sociales et locales. Le degré de contrainte institutionnelle est profondément différent. La réduction suisse de dette ne fournit aucun coefficient de rendement pour les achats français.
+| Assiette de travail à identifier | Réduction centrale | Gain brut |
+|---|---:|---:|
+| Achats récurrents éligibles de 120 Md€ | 5 % | 6 |
+| Masse salariale et organisation sur 200 Md€ de missions sélectionnées | 3 % | 6 |
+| Subventions et conventions externes de 100 Md€ | 12 % | 12 |
+| Prestations et interventions révisables de 200 Md€ | 7 % | 14 |
+| Réorganisation, systèmes et compensation transitoire | Coût annuel | −3 |
+| **Solde primaire direct** | | **+35** |
 
-### 2.4. Obstacles juridiques
+Ces assiettes constituent un programme de revue à documenter. Une baisse de masse salariale de 6 Md€ implique des suppressions de missions, une réduction des effectifs relativement au tendanciel ou une modification de la progression des rémunérations. La présenter comme une économie technique serait trompeur.
 
-L’article 34 de la Constitution confie à la loi de programmation la définition des orientations pluriannuelles des finances publiques. Les lois financières annuelles déterminent les autorisations correspondantes.
-
-Le Conseil constitutionnel a expressément préservé la liberté d’appréciation du Gouvernement et du Parlement lors de l’examen du mécanisme de programmation et de correction. Une loi de programmation ordinaire ne peut donc imposer mécaniquement une réduction future des crédits.
-
-Sources — [Constitution du 4 octobre 1958, articles 20 et 34](https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html), Conseil constitutionnel, 2012, [commentaire de la décision 2012-658 DC](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2012-658-dc-0).
-
-L’expression « rendre les arbitrages opposables au gouvernement » doit être remplacée par une obligation de publication, d’explication et de présentation d’une trajectoire corrective, sous réserve du véhicule juridique approprié.
-
-La mutualisation des marchés doit par ailleurs respecter les articles L. 2113-10 et L. 2113-11 du code de la commande publique. Le regroupement des volumes n’autorise pas automatiquement la suppression de l’allotissement. Les exceptions doivent être justifiées au regard des caractéristiques du marché. Voir [Légifrance, code de la commande publique, version 2026](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000037701019/LEGISCTA000037703510/2026-08-16).
-
-### 2.5. Exécution et acceptabilité
-
-Le recrutement de 1 000 acheteurs et contrôleurs supplémentaires implique des compétences en droit des marchés, connaissance sectorielle et analyse de coûts. Une affectation administrative uniforme risque de créer davantage de procédures que d’économies.
-
-Les perdants organisés seront les fournisseurs évincés, les associations conventionnées et les administrations dont les marges de redéploiement disparaissent. Les contribuables futurs ne constituent pas un groupe capable de défendre directement les économies lors des arbitrages annuels.
-
-### 2.6. Angles morts intersectoriels
-
-Les dépendances entrantes concernent `14-numerique-ia` pour la qualité des données et `16-institutions-decentralisation` pour les reports de charges.
-
-Les effets sortants touchent `15-culture-tourisme-amenagement` pour les associations locales, `07-education-recherche` pour les établissements autonomes, `08-sante-autonomie` pour les achats spécialisés et `02-industrie-souverainete` pour la concentration des fournisseurs.
-
-Une économie issue de la suppression d’une prestation de proximité doit être accompagnée d’un relevé des heures de service perdues et du coût privé reporté sur les ménages.
-
----
-
-## 3. Variante B — TVA contre CFE
-
-**Verdict — Instrument de TVA à réécrire intégralement. Neutralité budgétaire envisageable sous condition de recalibrage.**
-
-### 3.1. Effets pervers et incidence économique
-
-Le déplacement de l’impôt bénéficie aux entreprises redevables de CFE, y compris celles dont l’activité est peu exposée à la concurrence internationale. Les établissements touristiques et de restauration peuvent subir une contraction de demande supérieure à leur économie de CFE.
-
-Les entreprises auront intérêt à modifier la composition des offres, la ventilation des prestations mixtes, les formules comprenant hébergement et restauration, et la frontière entre consommation immédiate et vente de produits alimentaires.
-
-Le transfert uniforme de 200 € crée également un effet de seuil. Deux ménages aux revenus presque identiques peuvent supporter des charges nettes très différentes. À revenu comparable, un ménage rural utilisant peu les restaurants et un salarié prenant régulièrement ses repas hors domicile ne subissent pas la même incidence.
-
-L’échec français de 2009 reste instructif. Après trente mois, la baisse de TVA dans la restauration n’avait réduit les prix que de 1,9 %, tandis que les bénéfices des propriétaires augmentaient d’environ 24 %. L’évaluation relève aussi une asymétrie de transmission des hausses et des baisses. Voir Benzarti et Carloni, IPP, 2018, [évaluation de la TVA dans la restauration](https://www.ipp.eu/note-ipp-n32-qui-a-beneficie-de-la-baisse-de-la-tva-dans-la-restauration-en-2009/).
-
-### 3.2. Audit des assiettes
-
-L’annexe au PLF 2027 fournit des références plus pertinentes que le chiffre d’affaires sectoriel brut.
-
-| Dépense fiscale | 2025 réalisé | 2026 prévu | 2027 prévu |
-|---|---:|---:|---:|
-| 730601, hébergement et catégories associées | 0,900 | 0,910 | 0,965 |
-| 730602, restauration incluant certaines cantines | 2,335 | 2,360 | 2,510 |
-
-Montants en Md€ courants du millésime concerné. Source — Direction du budget, 2026, [Évaluation des voies et moyens, tome II, PLF 2027, p. 11 et 158–159](https://www.budget.gouv.fr/documentation/file-download/34342).
-
-**Correction décisive.** Depuis le PLF 2024, ces coûts de TVA portent uniquement sur la fraction supportée par l’État après affectations aux administrations locales et sociales. Diviser directement 3,270 Md€ par dix points pour reconstituer l’assiette nationale conduirait à une sous-estimation. Additionner ensuite les transferts de TVA aux autres administrations comme recettes nouvelles constituerait un double compte.
-
-Les catégories couvrent également des prestations dépassant le périmètre politique annoncé. L’assiette doit être reconstruite en ventes finales hors taxes, déduction faite des opérations ouvrant effectivement droit à récupération et des catégories exclues.
-
-Du côté de la CFE, la DGFiP constate un produit local de 8,381 Md€ en 2025. La baisse centrale de 1,25 Md€ représente environ 15 % de ce produit. Il s’agit d’une réforme importante de fiscalité locale.
-
-Source — DGFiP, mai 2026, [Analyse de l’évolution des produits 2025](https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Taux%20de%20fiscalit%C3%A9%20directe%20locale%20vot%C3%A9s%20par%20les%20collectivit%C3%A9s/2025/Note%20analyse%20REI_2025.pdf#page=4).
-
-La population d’un million de bénéficiaires n’est pas démontrée. Un abattement national de base dépend des valeurs locatives, des taux locaux, des exonérations et des mécanismes de cotisation minimale. Un dégrèvement uniforme en euros produit une distribution différente. Il faut choisir l’un des instruments et publier son incidence par taille d’entreprise.
+Si le dernier bloc ne produit que 7 Md€, le rendement tombe à 28 Md€. Le rétablissement de la cible exige, par exemple, une réduction supplémentaire de sept points sur les 100 Md€ de conventions sélectionnées, avec publication des bénéficiaires concernés.
 
 ### 3.3. Biais de transposition
 
-Le Danemark applique depuis longtemps une TVA largement assise. Son ratio de rendement est passé de 0,55 en 1995 à 0,66 en 2022. Cette évolution sur vingt-sept ans ne mesure pas l’effet causal d’une hausse française sur deux branches.
+La Suède et la Suisse disposent d’institutions et de marges monétaires différentes. Le recul de la dette fédérale nette suisse ne constitue pas un objectif directement comparable à la dette française consolidée de Maastricht.
 
-Source — OCDE, 2024, [Consumption Tax Trends, Denmark](https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/consumption-tax-trends/consumption-tax-trends-denmark.pdf).
+Le Portugal offre un avertissement plus directement exploitable. Ses excédents de 1,3 % du PIB en 2023 et 0,5 % en 2024 ont accompagné une hausse des recettes, une croissance nominale soutenue et une sous-exécution régulière de l’investissement. [OCDE, étude économique du Portugal, 2026](https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en/full-report/strengthening-fiscal-policy-and-long-term-growth_0e777c26.html).
 
-La France conserverait ses mécanismes contributifs, ses taux réduits alimentaires et sa fiscalité locale. L’avantage comparatif d’une baisse de CFE doit donc être établi par des simulations d’implantation, de maintien des établissements et d’emploi. Les résultats d’un changement national de TVA ne peuvent être déduits d’un ratio agrégé danois.
+Une consolidation française qui reproduirait cette sous-exécution devrait publier simultanément la dégradation des actifs et les économies financières.
 
-### 3.4. Obstacle juridique bloquant
+### 3.4. Obstacles constitutionnels et européens
 
-L’article 98 de la directive TVA autorise au maximum deux taux réduits ordinaires. La France applique déjà, en métropole, les taux de 5,5 % et 10 %, auxquels s’ajoutent le taux normal de 20 % et des régimes particuliers.
+Le Conseil constitutionnel rappelle que les orientations pluriannuelles ne peuvent retirer au Gouvernement sa liberté d’appréciation ni au Parlement ses prérogatives lors du vote des lois financières. [Décision n° 2012-658 DC du 13 décembre 2012](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147053).
 
-Sources — Union européenne, [directive 2006/112/CE, version consolidée, article 98](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A02006L0112-20220406), [directive modificative 2022/542](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A32022L0542), ministère de l’Économie, décembre 2025, [taux applicables en France](https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tva-quels-sont-les-taux-de-votre-quotidien).
+Le plafond doit donc organiser une obligation de transparence, d’explication et de correction soumise au vote. Une sanction automatique rendant impossible un choix budgétaire ultérieur dépasserait la portée d’une programmation ordinaire.
 
-Créer un taux sectoriel de 15 % tout en conservant les deux taux réduits actuels excède cette architecture. Les étapes intermédiaires envisagées aggravent le problème. Le plancher européen de 15 % applicable au taux normal ne permet pas de créer un second taux normal sectoriel.
+Les restructurations doivent respecter les engagements contractuels, les obligations de continuité et d’égalité ainsi que les règles européennes de concurrence dans la commande publique. Les clauses d’achat privilégiant une origine nationale exposeraient les marchés concernés à des recours.
 
-**Instrument de rechange.** Revenir directement au taux normal de 20 % sur une catégorie juridiquement définie, avec ouverture progressive par catégories de services distinctes. Le périmètre doit respecter la neutralité fiscale entre prestations comparables. L’hébergement marchand constitue un premier candidat, sous réserve de délimiter les prestations concurrentes et les régimes territoriaux.
+### 3.5. Exécution et acceptabilité
 
-Pour la CFE, l’article 72-2 de la [Constitution](https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.html) impose de préserver une part déterminante de ressources propres par catégorie de collectivités. Une compensation budgétaire ne garantit pas mécaniquement le respect de cette exigence. Le calcul du ratio d’autonomie financière doit accompagner le projet.
+Le scénario manque d’un calendrier des départs, reconversions, résiliations et renouvellements conventionnels. Les économies salariales et immobilières apparaissent souvent après les dépenses de transition.
 
-Un avantage réservé à certaines activités industrielles soulèverait en outre une question de sélectivité au sens des articles 107 et 108 du TFUE. La voie la plus robuste consiste en un dispositif général reposant sur des critères objectifs, avec examen préalable de la qualification d’aide. Voir [TFUE consolidé](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2020-03-01?eliuri=eli%3Atreaty%3Atfeu_2016%3A2020-03-01&locale=fr) et CJUE, 2013, [Deutsche Lufthansa, C-284/12, points 34–38](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62012CJ0284).
+**[Estimation ordre de grandeur]** Une réduction nouvelle de 10 Md€ dans une année, avec un multiplicateur de sensibilité de 0,3 à 0,6 repris de la note 02, implique 3 à 6 Md€ de PIB en moins à court terme. Avec une sensibilité hypothétique des recettes de 45 %, la perte fiscale correspondante atteint 1,35 à 2,70 Md€, avant prestations induites.
 
-### 3.5. Pivot budgétaire et capacité d’exécution
-
-Une hausse de 10 % à 20 % augmente le prix TTC de 9,09 % à prix hors taxes et volume constants. Ce choc justifie un périmètre initial plus étroit et un mécanisme de compensation effectivement opérationnel.
-
-**[Estimation ordre de grandeur]** Premier scénario de remplacement limité à l’hébergement marchand. Les bases prospectives restent à confirmer par les déclarations fiscales.
-
-| Poste, Md€ constants 2026/an en 2032 | Min | Central | Max |
-|---|---:|---:|---:|
-| TVA, 10 / 14 / 18 Md€ HT × 10 points × 70 / 75 / 80 % de rendement conservé | +0,700 | +1,050 | +1,440 |
-| Transferts, 2,5 millions de ménages × 200 € | +0,500 | +0,500 | +0,500 |
-| Fonctionnement, 1 million de dossiers × 100 € | +0,100 | +0,100 | +0,100 |
-| Investissement logiciel, 5 lots × 10 M€ | +0,050 | +0,050 | +0,050 |
-| Enveloppe maximale de réduction de CFE | −0,050 | −0,400 | −0,790 |
-| **Variation du solde SEC après calibrage** | **0,000** | **0,000** | **0,000** |
-
-Le choix de 2,5 millions de ménages constitue un compromis politique révisé. Il réduirait fortement la couverture annoncée initialement. Maintenir les six millions de bénéficiaires centraux de la note 03 coûterait 1,2 Md€, auxquels s’ajouteraient 0,15 Md€ de gestion et d’investissement. Dans le scénario central révisé, le déficit serait alors de 0,30 Md€ avant toute baisse de CFE.
-
-La DGFiP devra apparier les foyers fiscaux et les ménages réels, traiter les séparations, les changements rapides de revenu et les non-déclarants. Le coût administratif proposé n’est crédible qu’après expérimentation. Un premier versement tardif compromettrait l’acceptabilité de tout le dispositif.
+Le résultat dépend fortement des dépenses supprimées. Les transferts aux ménages contraints en liquidités et les investissements utiles exigent des tests distincts.
 
 ### 3.6. Angles morts intersectoriels
 
-`16-institutions-decentralisation` doit définir la répartition des pertes de CFE et l’exposition des collectivités aux variations de TVA. `14-numerique-ia` doit assurer le versement et la correction des erreurs.
+- **Entrants** — `06-travail-retraites` pour la délimitation des prestations, `16-institutions-decentralisation` pour les compétences et conventions, `18-europe-politique-etrangere` pour le contrôle européen.
+- **Sortants** — `02-industrie-souverainete` pour les aides supprimées, `01-energie-climat` pour la maintenance énergétique, `07-education-recherche` pour les opérateurs, `04-transports-mobilites` pour les infrastructures différées.
 
-Les pertes sont concentrées dans `15-culture-tourisme-amenagement`, avec des répercussions sur `06-travail-retraites` par l’emploi saisonnier. Les bénéfices pour `02-industrie-souverainete` restent incertains si la réduction de CFE profite principalement aux activités disposant déjà de sites rentables.
-
-Les compensations de `01-energie-climat` doivent être croisées avec l’allocation proposée afin d’éviter des seuils cumulés incohérents.
-
----
-
-## 4. Variante C — Conversion des aides courantes en investissements
-
-**Verdict — Priorité économique cohérente. Programme de 1,5 Md€ de travaux sans assiette de financement démontrée et sans équilibre permanent après 2032.**
-
-### 4.1. Effets pervers
-
-Les ministères peuvent requalifier des prestations de promotion en missions régaliennes, transformer des subventions en commandes publiques ou maintenir les mêmes structures sous une autre ligne budgétaire. Les bénéficiaires les mieux organisés feront valoir leurs emplois existants et la disparition de services mutualisés.
-
-Du côté des travaux, la sélection par disponibilité immédiate favorise les grandes administrations capables de préparer des dossiers complexes. Une petite commune possédant un bâtiment réellement dangereux risque d’être dépassée par une métropole disposant d’une ingénierie abondante et d’un projet moins urgent.
-
-La rémunération des experts par nombre de dossiers peut produire une inflation d’études et de variantes techniques. Les maîtres d’ouvrage ont également intérêt à présenter comme rénovation lourde des opérations d’entretien courant pour accéder à l’enveloppe protégée.
-
-### 4.2. Audit du financement
-
-L’hypothèse centrale exige l’extinction annuelle de 800 conventions de promotion à 1 M€ et de 2 000 conventions de conseil à 500 000 €. Elle implique 2 800 conventions distinctes et 1,8 Md€ d’aides effectivement supprimables.
-
-Un contrôle d’échelle est disponible. La subvention prévue en 2026 pour Business France sur le programme 134 atteignait environ 86 M€. L’opérateur indiquait en septembre 2026 percevoir 87 M€ de subventions sur trois programmes et réaliser parallèlement 140 M€ de chiffre d’affaires.
-
-Sources — Sénat, 2025, [PLF 2026, mission Économie](https://www.senat.fr/rap/l25-139-311/l25-139-311_mono.html) et Sénat, septembre 2026, [audition de Business France](https://www.senat.fr/compte-rendu-commissions/20260921/cs_agencification.html).
-
-Les seuls 800 M€ de promotion de la variante représentent plus de neuf fois la subvention de cet opérateur national. D’autres organismes existent, mais leur chiffre d’affaires, les prestations financées par les entreprises et les flux internes aux administrations ne sont pas des transferts budgétaires librement récupérables.
-
-L’existence du portefeuille proposé reste donc à démontrer. Il faut obtenir les conventions, leurs échéances, les bénéficiaires finaux, les obligations contractuelles et le coût administratif résiduel après suppression.
-
-#### Défaut de phasage et de cumul
-
-La note 03 prévoit 150 équivalents-chantiers annuels et 450 sites en exploitation en 2032. Cette combinaison est possible si le rythme de livraison augmente progressivement. Elle ne constitue pas un régime permanent.
-
-**[Estimation ordre de grandeur]** Si 150 nouveaux sites sont réellement livrés chaque année après 2032, sans sortie du parc, l’exploitation supplémentaire augmente de 150 × 0,5 M€, soit 0,075 Md€ par an.
-
-| Année | Sites en exploitation | Exploitation additionnelle, Md€ 2026/an | Besoin supplémentaire par rapport à 2032 |
-|---|---:|---:|---:|
-| 2032 | 450 | 0,225 | 0,000 |
-| 2033 | 600 | 0,300 | 0,075 |
-| 2035 | 900 | 0,450 | 0,225 |
-| 2037 | 1 200 | 0,600 | 0,375 |
-
-Le manque de financement cumulé sur 2033–2037 atteint 0,075 × (1 + 2 + 3 + 4 + 5), soit 1,125 Md€ constants 2026.
-
-Cette simulation suppose un coût intégralement additionnel. Une rénovation d’un actif existant peut au contraire réduire certains frais. Il faut mesurer le différentiel d’exploitation par rapport au bâtiment qui aurait subsisté en l’absence de travaux.
-
-### 4.3. Biais de transposition
-
-Le Portugal a réduit sa dette d’environ 40 points de PIB entre 2020 et 2024, jusqu’à 93,6 %. L’OCDE relève parmi les facteurs explicatifs une sous-exécution régulière de l’investissement public, conjointement à une croissance nominale forte et des recettes dynamiques.
-
-Source — OCDE, 2026, [Economic Surveys: Portugal, section 1.3](https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en/full-report/strengthening-fiscal-policy-and-long-term-growth_0e777c26.html).
-
-Cette expérience montre qu’une enveloppe votée ne garantit aucun actif livré. La France devrait contrôler les travaux effectivement exécutés, les jours d’interruption de service évités et l’évolution du patrimoine. Une économie temporaire obtenue en retardant une rénovation peut masquer une aggravation ultérieure du coût de remise en état.
-
-### 4.4. Obstacles juridiques et comptables
-
-L’extinction d’une convention arrivée à échéance n’autorise pas nécessairement l’arrêt d’une mission prévue par un autre texte. Les engagements pluriannuels et les contreparties déjà exécutées doivent être honorés ou faire l’objet d’un traitement juridique spécifique.
-
-Le financement d’un actif exploité économiquement par une entreprise, même sous propriété publique, nécessite un examen des règles d’aides d’État et des conditions d’accès des opérateurs concurrents. Le risque existe notamment pour certains équipements touristiques et économiques.
-
-La suppression d’une aide et sa transformation en crédit d’impôt ne produisent aucune économie automatique. L’incidence SEC dépend du caractère payable ou non du crédit et de la structure retenue.
-
-Les travaux doivent être distingués entre amélioration durable de l’actif et maintenance récurrente. Les études directement incorporables à un actif peuvent relever de l’investissement, tandis que les expertises génériques et les audits de portefeuille relèvent du fonctionnement. Les conventions pertinentes figurent dans le [SEC 2010, annexe A, chapitre 3](https://eur-lex.europa.eu/eli/reg/2013/549/oj?locale=fr).
-
-### 4.5. Pivot d’exécution
-
-Le programme devrait démarrer par une enveloppe expérimentale dont la taille dépend exclusivement des crédits libérés et certifiés.
-
-**[Estimation ordre de grandeur]** Exemple de première tranche annuelle reproductible, en Md€ constants 2026.
-
-| Poste et formule | Min | Central | Max |
-|---|---:|---:|---:|
-| Transferts externes supprimés, 24 / 48 / 72 conventions × 0,5 M€ | −0,012 | −0,024 | −0,036 |
-| Investissement, 1 / 2 / 3 chantiers × 10 M€ | +0,010 | +0,020 | +0,030 |
-| Fonctionnement, 2 / 4 / 6 expertises × 0,25 M€ | +0,0005 | +0,001 | +0,0015 |
-| Exploitation, 3 / 6 / 9 sites × 0,5 M€ | +0,0015 | +0,003 | +0,0045 |
-| **Variation du solde SEC** | **0,000** | **0,000** | **0,000** |
-
-Cette tranche illustre un mécanisme de financement. Son rendement suppose toujours la certification des conventions. À défaut, l’enveloppe autorisée demeure nulle.
-
-Pour maintenir la neutralité en 2037, le montant de travaux doit ensuite être recalculé chaque année après déduction des charges du parc livré. Avec les hypothèses initiales, un financement maintenu à 1,8 Md€ et des frais d’expertise de 0,075 Md€ laisseraient 1,125 Md€ de travaux en 2037 si l’exploitation atteint 0,6 Md€.
-
-La capacité réelle dépendra des ingénieurs publics, architectes, diagnostiqueurs, bureaux d’études et entreprises locales disponibles. Les fermetures temporaires, relogements et désamiantages doivent être inclus dans chaque coût de projet.
-
-### 4.6. Angles morts intersectoriels
-
-`16-institutions-decentralisation` doit préciser qui engage et qui entretient les actifs. `01-energie-climat` doit fournir les hypothèses énergétiques sans créditer deux fois les économies de consommation.
-
-Les effets sortants touchent `07-education-recherche`, `08-sante-autonomie` et `15-culture-tourisme-amenagement` pour les bâtiments rénovés. `02-industrie-souverainete` et `13-agriculture-alimentation` peuvent perdre des prestations de conseil utiles à des entreprises insuffisamment équipées en expertise interne.
-
-L’arbitrage politique doit comparer explicitement les entreprises privées perdant un service collectif et les usagers gagnant un équipement rénové.
+Le risque principal demeure le déplacement du coût vers les territoires et les ménages dont les capacités de substitution sont les plus faibles.
 
 ---
 
-## 5. Variante D — Contribution sur les grandes transmissions
+## 4. V2 — Bascule nationale de la production vers la consommation
 
-**Verdict — Instrument envisageable sous conditions constitutionnelles, européennes et administratives. Rendement central de 0,60 Md€ non établi.**
+### 4.1. Effets pervers et incidence économique
 
-### 5.1. Comportements stratégiques
+La réduction de CFE peut être capitalisée dans les loyers commerciaux. Une baisse de taxe foncière bénéficie directement au propriétaire, avec une transmission variable à l’entreprise occupante. La suppression de la C3S avantage particulièrement certaines structures de production à multiples transactions intermédiaires.
 
-La contribution prospective crée une incitation à accélérer les donations avant son entrée en vigueur. Ce comportement pourrait provoquer un surcroît ponctuel de droits ordinaires en 2027 suivi d’une contraction durable des mutations imposables.
+La hausse de TVA peut accélérer les achats avant son entrée en vigueur, modifier les marges, encourager les achats transfrontaliers et dégrader le pouvoir d’achat des ménages dont les revenus progressent lentement.
 
-Les autres substitutions concernent l’assurance-vie, le démembrement, les donations à plusieurs bénéficiaires, les structures sociétaires, les dettes intrafamiliales, les changements de résidence et les différences de valorisation des actifs non cotés.
+Les entreprises bénéficiaires gagnent immédiatement sur leurs coûts fiscaux. L’avantage des salariés et des consommateurs dépend de la concurrence, des investissements et des négociations salariales.
 
-Le fractionnement entre plusieurs héritiers peut correspondre à un véritable choix familial. Toute clause anti-abus doit distinguer cette redistribution réelle des montages dans lesquels le bénéficiaire économique demeure unique.
+### 4.2. Audit des assiettes productives
 
-La définition de la « valeur économique » reste trop indéterminée pour calculer la contribution. Il faut établir le traitement de l’usufruit, des charges attachées au bien, des engagements de conservation et des reprises d’entreprises.
+Le produit national de TVA atteint 211,7 Md€ en 2025. Les 96 Md€ d’impôts de production recensés en 2024 couvrent un périmètre beaucoup plus large que les instruments effectivement supprimables. [DGFiP, recettes 2025](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num43_03/dgfip_stat43_budget_2025.pdf) et [DGFiP, impôts de production 2024, mai 2026](https://www.impots.gouv.fr/dgfip-statistiques-les-impots-de-production-en-2024).
 
-### 5.2. Audit des assiettes
+Les vérifications permettent de préciser les contreparties.
 
-Le rapport sénatorial consacré au PLF 2027 présente des recettes de droits de mutation à titre gratuit de 21,2 Md€ en 2025, une prévision révisée de 23 Md€ en 2026 et 22 Md€ en 2027. La prévision 2026 bénéficie d’éléments exceptionnels.
+| Instrument | Produit ou coût de référence | Limite |
+|---|---:|---|
+| CFE 2025 | 8,381 | Produit des collectivités confirmé |
+| TFPB sur locaux professionnels non industriels 2025 | 10,88 | Périmètre large, incluant des activités peu exposées à la concurrence internationale |
+| TFPB sur locaux industriels 2025 | 2,90 | Sous-ensemble spécifique |
+| Suppression de la C3S | 5,4 | Estimation parlementaire discutée pour 2026 |
 
-Source — Sénat, novembre 2026, [rapport budgétaire sur le PLF 2027, tome I, p. 133](https://www.senat.fr/fileadmin/Commissions/Finances/2026-2027/PLF_2027/Divers_PLF_2027/Rapport_provisoire_Tome_I.pdf#page=133).
+Sources — [DGFiP, REI 2025, tableaux de CFE](https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Taux%20de%20fiscalit%C3%A9%20directe%20locale%20vot%C3%A9s%20par%20les%20collectivit%C3%A9s/2025/Note%20analyse%20REI_2025.pdf), [DGFiP, taxes foncières 2025, tableau 2](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num46_05/dgfip_stat_46_tf_2026.pdf) et [Sénat, rapport sur le PLFSS 2026](https://www.senat.fr/rap/l25-131-1/l25-131-1_mono.html).
 
-Ces recettes agrègent des relations de parenté, des taux et des abattements très différents. Leur division par un taux moyen ne permet pas de reconstituer les transmissions nouvelles excédant 1 M€ par bénéficiaire.
+Le dégrèvement central de 4 Md€ représente 47,7 % du produit historique de CFE. Il faudrait identifier 5,6 Md€ d’allègements fonciers après suppression intégrale de la C3S pour atteindre la cible de 15 Md€.
 
-La dépense fiscale 520110, relative aux transmissions d’entreprises relevant des articles 787 B et 787 C du CGI, est évaluée à 3,8 Md€ pour chacun des exercices 2025 à 2027. L’administration qualifie elle-même la fiabilité du montant d’ordre de grandeur et ne publie pas de nombre déterminé de bénéficiaires. Voir [PLF 2027, Voies et moyens, tome II, p. 134](https://www.budget.gouv.fr/documentation/file-download/34342).
-
-Pour les assurances-vie, le CAE relevait, à partir de données 2017–2018, environ 1 900 bénéficiaires annuels recevant plus de 852 500 €, avec une transmission moyenne de 2,8 M€. Ce résultat ancien concerne une catégorie particulière d’actifs. Il ne valide pas les 10 000 contribuables centraux de la note 03. Voir [CAE, décembre 2021, Repenser l’héritage, p. 7](https://cae-eco.fr/static/pdf/cae-note069s.pdf).
-
-#### Vérification de la formule
-
-Soit \(S_{i,t-1}\) le cumul des transmissions éligibles reçues par le bénéficiaire \(i\) depuis l’entrée en vigueur, \(X_{i,t}\) les nouvelles transmissions de l’année et \(K_t\) le seuil correctement indexé.
-
-La nouvelle assiette doit être calculée, après mise en unités monétaires homogènes, par :
+**[Estimation ordre de grandeur]**
 
 \[
-B_{i,t}=\max(0,S_{i,t-1}+X_{i,t}-K_t)
--\max(0,S_{i,t-1}-K_t)
+4+5,4+5,6=15
 \]
 
-Cette formulation empêche de taxer à nouveau les fractions déjà soumises à la contribution. Elle exige une règle d’actualisation cohérente du cumul et du seuil.
+Les 5,6 Md€ correspondent à environ 40,6 % du produit professionnel et industriel combiné de 13,78 Md€. Une mesure réservée aux seuls locaux industriels ne permettrait pas d’atteindre cet objectif.
 
-Le scénario central suppose 20 Md€ de nouvelles fractions excédentaires annuelles. La présence d’un patrimoine cumulé de ce montant dans le registre ne suffit pas. Seules les fractions supplémentaires de l’exercice entrent dans le produit.
+Au maximum, 23 Md€ de baisse nécessiteraient, après 5,5 Md€ de CFE et 5,4 Md€ de C3S, 12,1 Md€ supplémentaires, soit près de 88 % du produit foncier professionnel historique. Les exonérations, la présence de propriétaires publics et les taxes annexes rendent cette borne particulièrement fragile.
 
-#### Pivot de sensibilité
+### 4.3. Audit de TVA et coûts oubliés
 
-**[Estimation ordre de grandeur]** Md€ constants 2026 par an en 2032. Les populations et assiettes constituent des hypothèses de simulation, sans prétention à reproduire une distribution administrative observée.
+La direction générale du Trésor estime à 11,4 Md€ le rendement net d’une augmentation d’un point de **l’ensemble des taux** en 2025, hors réactions de consommation. Le rendement propre au taux normal doit être extrait du modèle par emploi et consommateur. [DG Trésor, Trésor-Éco n° 371, septembre 2025](https://www.tresor.economie.gouv.fr/Articles/2025/09/25/analyse-de-la-composition-des-recettes-de-tva).
 
-| Poste et formule | Min | Central | Max |
+L’IPP estime, pour une augmentation générale d’un point, environ 13 Md€ de recettes supplémentaires, 2 Md€ de dépenses supplémentaires des administrations et 2,8 Md€ d’indexations de retraites et prestations, soit 8,2 Md€ d’amélioration avant certains effets supplémentaires sur l’IR. [IPP, Perspectives budgétaires, avril 2026, tableau 2.1](https://www.ipp.eu/wp-content/uploads/2026/04/chapitre_2_fiscalite_web.pdf#page=8).
+
+La note 03 inclut les indexations dans les compensations, sans identifier le surcoût des achats publics. Cette omission menace directement le solde central.
+
+**[Estimation ordre de grandeur] — test de sensibilité, avec une structure de recettes analogue à celle de l’IPP**
+
+| Flux | Min | Central | Max |
 |---|---:|---:|---:|
-| Bénéficiaires effectivement imposables dans l’année | 2 500 | 5 000 | 10 000 |
-| Fraction nouvelle moyenne, M€ | 0,8 | 1,0 | 1,5 |
-| Produit brut à 5 % | 0,100 | 0,250 | 0,750 |
-| Produit conservé après décote de 40 / 30 / 20 % | 0,060 | 0,175 | 0,600 |
-| Érosion des droits ordinaires, effectif × 10 000 € | −0,025 | −0,050 | −0,100 |
-| Fonctionnement, 600 / 800 / 1 000 ETP × 100 000 € | 0,060 | 0,080 | 0,100 |
-| Investissement informatique | 0,020 | 0,020 | 0,020 |
-| **Variation du solde SEC** | **−0,045** | **+0,025** | **+0,380** |
+| TVA mécanique initiale | 15 | 25 | 40 |
+| TVA retenue après érosion | 13,5 | 24 | 38 |
+| Allègements productifs | −10 | −15 | −23 |
+| Compensation et indexations | −5 | −7,5 | −10 |
+| Administration et informatique | −0,5 | −0,5 | −1 |
+| Solde de la note 03 | −2 | +1 | +4 |
+| Surcoût potentiel des achats publics, TVA retenue × 2/13 | −2,08 | −3,69 | −5,85 |
+| **Solde éprouvé** | **−4,08** | **−2,69** | **−1,85** |
 
-Le rendement central devient très faible sous ces hypothèses. Cette sensibilité justifie de dissocier la décision normative de progressivité de la promesse de désendettement.
+L’extrapolation est indicative. La répartition des achats publics au taux normal peut différer de celle d’une hausse générale.
 
-### 5.3. Biais de transposition
+Au centre, une répercussion complète du passage de 20 à 23 % augmente de 2,5 % le prix TTC des biens concernés, puisque \(123/120-1=2,5\%\). Cette hausse doit être appliquée aux paniers réels de consommation.
 
-Les expériences nordiques de taxation annuelle du patrimoine concernent un prélèvement récurrent sur un stock. D porte sur des mutations intervenant à des dates choisies ou contraintes par le décès.
+### 4.4. Obstacle juridique majeur et pivot de remplacement
 
-Les différences de fréquence, de liquidité et de possibilités d’anticipation rendent les élasticités difficilement transférables. Les résultats danois et scandinaves de la note 02 peuvent justifier des scénarios de réaction. Leur utilisation comme coefficient quantitatif français doit être exclue tant que les études originales et leurs populations n’ont pas été revérifiées.
+Les articles 96 à 98 de la directive TVA autorisent un taux normal et, dans le régime général, deux taux réduits d’au moins 5 %, avec des possibilités dérogatoires spécifiques. [Directive 2006/112/CE consolidée en 2025](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A02006L0112-20250101).
 
-### 5.4. Constitution, libre circulation et CEDH
+La création d’un taux hôtelier de 15 % tout en conservant les taux réduits ordinaires de 5,5 et 10 % introduirait un troisième taux réduit ordinaire. Le fait qu’il atteigne le minimum européen du taux normal ne résout pas la difficulté.
 
-L’article 777 du CGI prévoit notamment un taux marginal de 45 % en ligne directe au-delà de 1 805 677 € de part nette taxable et de 60 % pour certaines transmissions entre personnes sans lien de parenté. L’article 784 organise un rappel fiscal des donations antérieures suivant une logique différente du cumul individuel proposé.
+Le traitement différencié doit également respecter la neutralité fiscale entre prestations comparables. [CJUE, affaires jointes concernant l’hébergement, C-409/24 et suivantes, 2026](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A62024CJ0409).
 
-Sources — Légifrance, 2026, [CGI, article 777 et dispositions tarifaires](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069577/LEGISCTA000006191748/2026-05-30) et [CGI, mutations à titre gratuit, article 784](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069577/LEGISCTA000006179724/2026-07-29/).
+**Pivot national conservant l’ambition productive — `[Estimation ordre de grandeur]`**
 
-Une contribution additionnelle de cinq points peut porter la charge marginale combinée à 50 % ou 65 % lorsque les deux assiettes coïncident. Lorsque leurs assiettes divergent, la comparaison doit porter sur la charge effective rapportée à la valeur nette véritablement reçue.
+- Porter le taux normal de 20 à 23 % sur 800 Md€ de base hypothétique, soit 24 Md€ mécaniques.
+- Faire passer au taux normal une sélection de consommations actuellement à 10 %, sur 40 Md€ de base hors taxe, soit 5,2 Md€ supplémentaires.
+- Appliquer un coefficient de réalisation de 94 %, soit \(29,2\times0,94=27,45\) Md€.
+- Maintenir 15 Md€ d’allègements productifs, 7,5 Md€ de compensation, 0,5 Md€ de gestion et réserver 4,2 Md€ au surcoût des achats publics.
 
-L’article 34 impose au législateur de déterminer les éléments essentiels de l’impôt. Le renvoi du plafond à un calibrage ultérieur laisse une lacune majeure. Au regard de l’égalité devant les charges publiques, il faut justifier la capacité contributive retenue, les différences de traitement et l’absence de charge excessive. Aucun seuil constitutionnel universel de 50 % ou de 60 % ne peut être présumé.
+Solde indicatif de +0,25 Md€. Si l’assiette transférable est plus faible, la trajectoire peut assumer un déficit transitoire de plusieurs milliards ou relever davantage le taux normal. La compensation des ménages doit suivre leurs pertes réelles.
 
-La décision 2012-662 DC constitue une référence à réexaminer directement avant d’affirmer la constitutionnalité d’un plafond précis. Son commentaire a été repéré pendant la recherche, mais sa consultation intégrale n’a pas abouti.
+Les avantages productifs sélectifs doivent passer le contrôle des articles 107 et 108 du TFUE. Une aide soumise à notification ne peut être exécutée avant autorisation, sauf régime d’exemption applicable. [TFUE consolidé](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/oj?locale=fr).
 
-**Instrument de rechange.** Fixer dans la loi une contribution marginale plafonnée par le montant positif restant entre une limite effective et les droits ordinaires afférents à la même transmission.
+Concernant les collectivités, le Conseil constitutionnel distingue autonomie financière et maîtrise des taux. Une perte de pouvoir fiscal peut être constitutionnellement admissible tout en constituant une régression démocratique assumée. [Décision n° 2009-599 DC du 29 décembre 2009](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000021668038/).
 
-**[Estimation ordre de grandeur]** Pour une limite politique provisoire de 50 % de la valeur nette nouvelle et 2 M€ reçus, la borne totale serait de 1 M€. Si les droits ordinaires atteignent 0,96 M€, la contribution supplémentaire ne pourrait dépasser 0,04 M€, même si son calcul brut produit davantage. Ce plafond proposé ne bénéficie d’aucune validation constitutionnelle préalable.
+### 4.5. Test du jury sur le décalage de CFE
 
-La libre circulation des capitaux s’étend à certaines transmissions impliquant des États tiers. Dans son arrêt du 12 octobre 2023, BA, C-670/21, la CJUE a censuré une différence de valorisation successorale immobilière fondée sur la localisation du bien dans les circonstances examinées.
+La simulation initiale des trois flux est conservée.
 
-Source — CJUE, [sélection des grands arrêts de 2023, affaire BA, p. 83](https://curia.europa.eu/site/upload/docs/application/pdf/2024-04/selection_grands_arrets_2023_fr.pdf#page=83).
+| Flux central | Droits annuels | Caisse N | Régularisation de la cohorte en N+1 |
+|---|---:|---:|---:|
+| TVA supplémentaire | +24 | +22 | +2 |
+| Compensation des ménages | −7,5 | −7,5 | 0 |
+| Dégrèvement de CFE | −4 | −3 | −1 |
+| **Sous-total initial** | **+12,5** | **+11,5** | **+1** |
 
-La France devra appliquer des critères comparables de valorisation, de preuve de dette et de liquidité. Il faut préciser les règles de territorialité, le traitement des périodes de non-résidence et les imputations conventionnelles. Une promesse générale d’échanges internationaux ne garantit pas l’accès aux historiques étrangers.
+**[Estimation ordre de grandeur]**
 
-Enfin, l’article premier du protocole additionnel à la CEDH permet la perception de l’impôt sous contrôle de proportionnalité. L’arrêt *N.K.M. c. Hongrie* du 14 mai 2013 illustre le risque d’une imposition exceptionnelle imposant une charge individuelle excessive dans des circonstances particulières. Il n’établit aucun taux maximal directement transposable aux successions françaises.
+La régularisation de N+1 concerne exclusivement la cohorte N. Les nouveaux droits de N+1 génèrent à leur tour un décalage. Le gain de trésorerie ne peut être reproduit chaque année comme une recette supplémentaire.
 
-Source — CEDH, 2013, [N.K.M. c. Hongrie, requête 66529/11](https://hudoc.echr.coe.int/eng?i=001-119704).
+Si la première compensation mensuelle précède une hausse entrant en vigueur au 1er janvier, 0,625 Md€ doivent être avancés en N−1, soit \(7,5/12\). La simulation doit également intégrer les onze milliards d’autres allègements, les achats publics et les remboursements de TVA.
 
-### 5.5. Exécution, acceptabilité et différés
+### 4.6. Transposition, exécution et effets intersectoriels
 
-Le registre individuel doit assurer l’identification durable, la rectification des erreurs et la traçabilité des valorisations. Les 800 ETP centraux représentent une hypothèse de coût, sans démonstration de la disponibilité de spécialistes des entreprises non cotées et des patrimoines internationaux.
+Le ratio danois de rendement de TVA est passé de 0,55 en 1995 à 0,66 en 2022. Ce résultat dépend d’une assiette et d’une architecture sociale différentes. [OCDE, Consumption Tax Trends, Danemark, 2024](https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/consumption-tax-trends/consumption-tax-trends-denmark.pdf).
 
-Une entreprise viable peut ne pas distribuer les liquidités nécessaires à l’héritier. Une sûreté excessive imposée sur les titres peut également dégrader sa capacité d’emprunt. Des organisations agricoles, des entreprises familiales et des professionnels du conseil patrimonial constituent les principaux opposants prévisibles.
+L’échec français de la baisse de TVA dans la restauration est mieux identifié. Après trente mois, les prix ont diminué de 1,9 % et les bénéfices des propriétaires augmenté d’environ 24 %. [Benzarti et Carloni, IPP, 2018](https://www.ipp.eu/note-ipp-n32-qui-a-beneficie-de-la-baisse-de-la-tva-dans-la-restauration-en-2009/).
 
-Le SEC 2010 classe les droits de succession et de donation parmi les impôts en capital D.91. Les montants déclarés doivent être corrigés des sommes durablement irrécouvrables lorsque cette méthode de comptabilisation est utilisée. Voir [SEC 2010, paragraphes 4.148 à 4.150](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?qid=1786565936741&uri=CELEX%3A02013R0549-20250901#page=191).
+L’opposition des commerçants, retraités, professionnels du tourisme et élus locaux sera d’autant plus forte que la hausse des prix précédera les bénéfices productifs.
 
-Le calcul de trésorerie initial est arithmétiquement juste. Dans le scénario central, 0,20 Md€ de nouveaux différés et 0,12 Md€ d’anciens remboursements augmentent la créance de 0,08 Md€. L’amélioration de trésorerie de 0,52 Md€ suppose néanmoins une chronologie compatible des cohortes antérieures.
-
-**[Estimation ordre de grandeur]** Avec le produit central révisé de 0,175 Md€, une part différée de 25 % créerait 43,75 M€ de nouvelles créances en 2032. Sans aucun remboursement antérieur, le gain de trésorerie correspondant au solde central de 25 M€ deviendrait négatif de 18,75 M€, hors intérêts. Les remboursements antérieurs doivent être calculés à partir des droits réellement établis depuis 2028.
-
-### 5.6. Angles morts intersectoriels
-
-Les dépendances entrantes relèvent de `14-numerique-ia` pour les fichiers et de `18-europe-politique-etrangere` pour les conventions internationales.
-
-Les effets sortants concernent `02-industrie-souverainete` et `13-agriculture-alimentation` pour les transmissions d’entreprises et d’exploitations, ainsi que `05-logement-urbanisme` pour les indivisions et ventes contraintes.
-
-Le risque distributif central oppose les détenteurs d’actifs liquides, capables de payer immédiatement, aux bénéficiaires d’entreprises et de biens indivis. La progressivité nominale doit être accompagnée d’une évaluation des ventes forcées et du coût des garanties.
+- **Entrants** — `02-industrie-souverainete`, `06-travail-retraites`, `16-institutions-decentralisation`, `18-europe-politique-etrangere`.
+- **Sortants** — `15-culture-tourisme-amenagement` pour l’hébergement, `05-logement-urbanisme` pour les loyers commerciaux, `01-energie-climat` pour les prix énergétiques et `14-numerique-ia` pour les systèmes de compensation.
 
 ---
 
-## 6. Phasage obligatoire avant consolidation
+## 5. V3 — État investisseur et règle d’or patrimoniale
 
-| Exercice | A | B | C | D |
+### 5.1. Effets pervers et capacité productive
+
+L’autorisation exceptionnelle d’emprunter incite au reclassement de dépenses courantes en investissements, à la surestimation des bénéfices futurs et à l’accélération de projets insuffisamment préparés.
+
+Les collectivités disposant d’ingénieurs, de réserves foncières et de marchés prêts capteront les financements. Les territoires les plus dégradés pourraient rester à l’écart.
+
+Les gagnants sont les usagers des actifs réellement renouvelés et les entreprises complémentaires du capital public. Les contribuables futurs supportent les intérêts, l’entretien et les erreurs de sélection.
+
+### 5.2. Vérification indépendante de l’échéancier
+
+La convention de décaissement en fin d’année est reproductible.
+
+\[
+I_t=\frac{iB_{t-1}}{1,02}
+\]
+
+\[
+B_t=\frac{B_{t-1}}{1,02}+I_t+P_t
+\]
+
+**[Estimation ordre de grandeur]**
+
+| Indicateur | Min | Central | Max |
+|---|---:|---:|---:|
+| Investissement annuel 2028–2032 | 15 | 25 | 35 |
+| Fonctionnement annuel | 0,75 | 1,25 | 1,75 |
+| Besoin primaire annuel | 15,75 | 26,25 | 36,75 |
+| Taux nominal des émissions | 2,5 % | 3,14 % | 4,5 % |
+| Intérêts 2032 | 1,56 | 3,29 | 6,73 |
+| **Besoin SEC 2032** | **17,31** | **29,54** | **43,48** |
+| Cumul des besoins primaires sur cinq ans | 78,75 | 131,25 | 183,75 |
+| Cumul des intérêts aux prix 2026 | 3,88 | 8,17 | 16,62 |
+| **Dette additionnelle fin 2032** | **79,53** | **134,22** | **192,98** |
+
+Les trois résultats de 2032 sont confirmés. La différence entre cumul des déficits réels et stock réel final provient de la déflation des encours nominaux antérieurs.
+
+Le scénario initial de 125 Md€ de travaux, soit \(25\times5\), et sa charge indicative de 3,925 Md€ en année pleine à 3,14 % restent valables à leur périmètre.
+
+La rénovation historique financée par crédits libérés et certifiés demeure un comparateur. Les crédits redéployés doivent réduire le montant emprunté une seule fois.
+
+### 5.3. Deux fragilités budgétaires insuffisamment traitées
+
+**L’entretien doit dépendre du stock livré.** La provision constante de 1,25 Md€ représente 5 % du flux annuel de travaux et seulement 1 % des 125 Md€ livrés en cinq ans. Il faut distinguer ingénierie de lancement, entretien annuel et renouvellement.
+
+**[Estimation ordre de grandeur]** Avec une maintenance de 1 / 1,5 / 2 % du capital additionnel de 125 Md€, le besoin annuel après livraison atteint 1,25 / 1,875 / 2,50 Md€. Les dépenses d’exploitation supplémentaires s’ajoutent lorsqu’elles existent.
+
+**Le financement de sortie doit être votable.** En 2033, le stock central après déflation représente 131,59 Md€. Les intérêts atteignent 4,13 Md€ et le remboursement d’un vingtième du principal 6,58 Md€.
+
+| Besoin de ressources 2033 | Min | Central | Max |
+|---|---:|---:|---:|
+| Intérêts, entretien initial et remboursement | 6,60 | 11,96 | 19,72 |
+
+**[Estimation ordre de grandeur]**
+
+Le remboursement du principal réduit le besoin de refinancement. Seuls les intérêts et l’entretien constituent ici des dépenses SEC.
+
+Un prélèvement supplémentaire de 11,96 Md€ représente environ 12,6 % du produit historique de l’IR de 94,94 Md€. Cette comparaison dimensionnelle montre l’ampleur politique du financement différé.
+
+**Pivot de sortie — `[Estimation ordre de grandeur]`**
+
+Combiner 6 Md€ de prélèvement additionnel sur 600 Md€ d’assiette imposable à 1 %, 4 Md€ sur 200 Md€ d’assiette supérieure à 2 % supplémentaires et 2 Md€ d’économies d’exploitation certifiées. Les bases doivent être simulées conjointement. Si les économies ne se réalisent pas, le financement fiscal ou l’échéancier de remboursement doit être ajusté explicitement.
+
+Avec amortissement nominal linéaire sur vingt ans, taux fixe et déflateur maintenu à 2 %, environ 91,17 Md€ de dette additionnelle subsisteraient fin 2037 aux prix 2026. La sortie du programme d’investissement laisse donc un engagement financier au-delà de l’horizon présidentiel.
+
+### 5.4. Rendement, transposition et coût du report
+
+Le FMI estime dans son échantillon d’économies avancées qu’un choc d’investissement d’un point de PIB augmente le niveau de production d’environ 0,4 % la première année et de 1,5 % quatre ans après. [FMI, World Economic Outlook, 2014](https://www.imf.org/en/news/articles/2015/09/28/04/54/tr093014).
+
+**[Estimation ordre de grandeur]** Appliquer mécaniquement ces multiplicateurs à une tranche de 25 Md€ donnerait 10 Md€ de production supplémentaire initiale et 37,5 Md€ après quatre ans. Ces résultats illustrent une sensibilité. La répétition annuelle des chocs, les importations et les tensions de capacité interdisent de cumuler automatiquement ces effets.
+
+Le retard d’investissement municipal allemand atteint 215,7 Md€ dans l’enquête KfW de 2025, en hausse de 15,9 % sur un an. Il mesure un besoin déclaré. [KfW, Kommunalpanel 2025](https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-Kommunalpanel/KfW-Kommunalpanel-2025-%E2%80%93-KF.pdf).
+
+En France, le [Cerema, Programme national Ponts Travaux, 2026](https://www.cerema.fr/fr/programmenationalpontstravaux) fournit un modèle de suivi entre diagnostic, financement et réalisation.
+
+**Test de report sur un ouvrage — `[Estimation ordre de grandeur]`**
+
+Une intervention immédiate de 50 M€ est comparée à une intervention de 70 M€ dans cinq ans. Avec un taux d’actualisation réel hypothétique de 3 %, la valeur présente des travaux différés atteint :
+
+\[
+70/(1,03)^5=60,38\ \text{M€}
+\]
+
+Le surcoût actualisé atteint 10,38 M€, avant pertes de service. Un détour affectant 5 000 déplacements quotidiens pendant 200 jours à 5 € de coût social unitaire ajoute 5 M€ avant actualisation.
+
+Le coût financier doit être suivi séparément. Ajouter les intérêts nominaux à une évaluation socio-économique qui incorpore déjà un coût équivalent du capital créerait un double compte.
+
+### 5.5. Droit européen et capacité d’exécution
+
+Une règle d’or nationale peut structurer la sélection et la programmation des projets. Elle ne modifie ni le déficit de Maastricht ni le calcul européen des dépenses nettes.
+
+Le besoin central supplémentaire de 26,25 Md€ représente environ 0,88 point d’un PIB illustratif de 3 000 Md€. Son introduction en 2028 exige une modification importante de la trajectoire de dépenses, des recettes supplémentaires, des financements européens éligibles ou une négociation institutionnelle compatible avec le règlement 2024/1263.
+
+L’allongement français de la période d’ajustement à sept ans figure déjà dans l’appréciation européenne de novembre 2026. Cette flexibilité ne peut être inscrite une deuxième fois comme marge nouvelle.
+
+**Pivot d’exécution — `[Estimation ordre de grandeur]`**
+
+Une montée en charge de 10 / 20 / 30 / 32,5 / 32,5 Md€ conserve 125 Md€ de travaux cumulés. Elle laisse davantage de temps à l’ingénierie et réduit l’endettement initial. Elle augmente en contrepartie la capacité annuelle nécessaire en fin de programmation et exige un nouvel échéancier d’intérêts.
+
+### 5.6. Effets intersectoriels
+
+- **Entrants** — `01-energie-climat`, `04-transports-mobilites`, `16-institutions-decentralisation`, `18-europe-politique-etrangere`.
+- **Sortants** — `02-industrie-souverainete` pour les fournitures et compétences, `05-logement-urbanisme` pour la concurrence dans le bâtiment, `07-education-recherche` pour la continuité d’usage des établissements.
+
+Chaque chantier doit posséder un identifiant unique. Une rénovation scolaire financée par V3 est retirée de toute enveloppe additionnelle concurrente du thème éducatif.
+
+---
+
+## 6. V4 — Justice fiscale, capital, niches et transmissions
+
+### 6.1. Effets pervers et capacité contributive
+
+La variante cherche à réduire les écarts entre revenu économique, revenu déclaré et avantage patrimonial reçu. Sa difficulté principale est d’éviter que le changement de statut juridique devienne plus rentable que l’activité productive.
+
+Les contribuables peuvent modifier la date de distribution des bénéfices, la composition des rémunérations, les modalités de donation, la localisation des actifs et les conventions de valorisation.
+
+Les bénéficiaires de la réforme sont les contribuables actuellement défavorisés par les écarts de traitement. Les perdants comprennent les bénéficiaires des niches supprimées, certains retraités, les détenteurs de capitaux fortement rémunérés et les héritiers importants. Une amélioration d’équité relative ne garantit aucun gain monétaire aux ménages modestes.
+
+### 6.2. Audit des grandes assiettes
+
+| Grandeur | Valeur historique | Interprétation |
+|---|---:|---|
+| IR net de l’État 2025 | 94,94 | Recette budgétaire |
+| IS net de l’État 2025 | 59,92 | Recette après remboursements et dégrèvements |
+| Bénéfices fiscaux positifs des entreprises à l’IS en 2024 | 284 | Avant identification du rendement excédentaire |
+| Déficits fiscaux correspondants | 112 | Leur imputation dépend des règles applicables |
+| Revenus mobiliers déclarés 2024 / 2025 | 70 / 61 | Assiette sensible au calendrier des distributions |
+| Patrimoine immobilier net imposable à l’IFI en 2025 | 493 | Stock immobilier déclaré |
+| Produit d’IFI établi | 2,3 | Prélèvement annuel |
+| DMTG 2025 | 21,2 | Droits perçus sur donations et successions |
+
+Sources — [Direction du budget, exécution 2025](https://www.budget.gouv.fr/documentation/file-download/33360), [Insee, fiscalité des entreprises, 2026](https://www.insee.fr/fr/statistiques/8996930), [DGFiP, revenus 2025](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf), [DGFiP, IFI 2025](https://www.impots.gouv.fr/dgfip-statistiques-limpot-sur-la-fortune-immobiliere-en-2025) et [DGFiP, DMTG 2025](https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num43_03/dgfip_stat43_budget_2025.pdf).
+
+La note 03 suppose 60 Md€ de bénéfices excédentaires, 100 Md€ de revenu personnel résiduel et 20 Md€ de transmissions marginales imposables. Ces trois valeurs sont calculées à rebours des recettes recherchées.
+
+Le complément d’IS suppose à lui seul que 21,1 % des bénéfices positifs historiques subsistent après rémunération normale du capital, déficits, dispositions transitoires et réactions comportementales.
+
+Le rendement normal doit préciser le traitement de l’endettement, des actifs incorporels, des pertes antérieures, des groupes et des entreprises jeunes. Une formule excessivement généreuse favoriserait l’accumulation artificielle d’actifs.
+
+### 6.3. Les niches doivent être nommées
+
+La Cour recense 474 dépenses fiscales pour 105,6 Md€ en 2025, contre 54,6 Md€ en 2005 à périmètre constant. [Cour des comptes, novembre 2026](https://www.ccomptes.fr/fr/publications/note-thematique-les-depenses-fiscales).
+
+Son inventaire détaillé fournit des leviers réels.
+
+| Dispositif | Coût 2025 retenu dans le PLF 2026, Md€ | Risque de réforme |
+|---|---:|---|
+| Crédit d’impôt recherche | 8,068 | Réduction de R&D, interaction avec les aides industrielles |
+| Crédit d’impôt emploi à domicile | 7,029 | Travail dissimulé, renchérissement de l’aide à domicile |
+| Abattement sur pensions et retraites | 5,322 | Charge sur retraités intermédiaires |
+| Pacte Dutreil | 4,000 | Transmission d’entreprises et liquidité |
+| Participation, intéressement et épargne salariale | 2,890 | Substitution vers d’autres rémunérations |
+
+Source — [Cour des comptes, note structurelle de novembre 2026, tableau 1](https://www.ccomptes.fr/sites/default/files/2026-11/20261109-note-structurelle-Depenses-fiscales.pdf#page=18).
+
+Les deux crédits d’impôt exigent un classement SEC distinct. Le pacte Dutreil interagit directement avec la contribution successorale.
+
+Les inventaires sociaux doivent rester séparés. Les 77,3 Md€ d’allègements généraux en 2024, les 14,6 Md€ de cotisations et 2 Md€ de CSG-CRDS liés aux différences d’assiette, ainsi que les 72,8 Md€ de réductions et exonérations pour les régimes de base ne constituent pas une réserve additionnable.
+
+Sources — [Cour des comptes, allègements généraux, 2025](https://www.ccomptes.fr/fr/documents/75397), [Cour des comptes, assiettes sociales, 2025](https://ccomptes.fr/fr/publications/faut-il-rapprocher-les-assiettes-de-la-contribution-sociale-generalisee-et-des) et [Cour des comptes, contribution au rétablissement des finances publiques, 2026, p. 40](https://www.ccomptes.fr/sites/default/files/2026-11/20261109-Contribution-retablissement-finances-publiques.pdf#page=40).
+
+### 6.4. Test de rendement et pivot fiscal
+
+**[Estimation ordre de grandeur]**
+
+| Instrument | Min initial | Central initial | Max initial | Central éprouvé |
+|---|---:|---:|---:|---:|
+| Niches | 6 | 12 | 20 | 6 |
+| Complément d’IS | 1 | 3 | 6 | 2 |
+| Complément personnel | 3 | 5 | 8 | 2,5 |
+| Transmissions | 1 | 2 | 3 | 0,75 |
+| Fonctionnement et investissement | −1 | −2 | −2 | −2 |
+| **Solde primaire** | **+10** | **+20** | **+35** | **+9,25** |
+
+Le stress suppose un portefeuille de niches de 15 Md€ réalisable à 40 %, une assiette excédentaire d’IS de 40 Md€ à 5 %, une base personnelle de 50 Md€ à 5 % et 7,5 Md€ de transmissions marginales à 10 %.
+
+Il démontre que les erreurs d’assiette sont corrélées. Le rendement central de 20 Md€ demeure accessible comme ambition politique, sous réserve d’une contribution plus large.
+
+**Pivot à soumettre au législateur — `[Estimation ordre de grandeur]`**
+
+- Remplacer le complément complexe sur les bénéfices excédentaires par trois points supplémentaires d’IS sur 200 Md€ de bénéfices effectivement éligibles après réactions, soit 6 Md€.
+- Porter le complément personnel à quatre points sur 200 Md€ de fractions supérieures de revenu réalisées après imputation, soit 8 Md€.
+- Maintenir 6 Md€ de niches effectivement récupérables et 0,75 Md€ de transmissions.
+- Examiner une contribution patrimoniale supplémentaire de 0,25 % sur 500 Md€ de bases nettes éligibles, soit 1,25 Md€.
+- Déduire 2 Md€ de fonctionnement et d’investissement.
+
+Le total atteint 20 Md€. Il exige un élargissement assumé de la contribution au-delà des contribuables les plus fortunés. L’assiette patrimoniale proposée doit être réconciliée avec l’IFI existant, les dettes déductibles et les actifs professionnels.
+
+### 6.5. Test successoral du jury et obstacle constitutionnel
+
+Le registre individuel prospectif doit être articulé avec le rappel fiscal des donations prévu par [l’article 784 du CGI, version 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033809289/2026-08-26), qui exclut du rappel ordinaire les donations de plus de quinze ans.
+
+Soient \(C\) le cumul prospectif antérieur, \(A\) la transmission nette du jour, \(D\) les droits ordinaires liquidés, \(S\) le seuil et \(p\) le plafond conjoint.
+
+\[
+Q=10\%\left[\max(0,C+A-S)-\max(0,C-S)\right]
+\]
+
+Si le plafond limite uniquement la contribution supplémentaire :
+
+\[
+Q_{\mathrm{dû}}=\min\left(Q,\max(0,pA-D)\right)
+\]
+
+**[Estimation ordre de grandeur] — cas de contrôle, en milliers d’euros**
+
+| Cumul antérieur | Nouvelle transmission | Droits ordinaires | Supplément brut | Supplément dû avec plafond de 45 % |
+|---:|---:|---:|---:|---:|
+| 900 | 400 | 160 | 30 | 20 |
+| 900 | 400 | 40 | 30 | 30 |
+| 900 | 400 | 220 | 30 | 0 |
+| 1 500 | 400 | 240 | 40 | 0 |
+
+Les deux derniers cas révèlent une contradiction. Le [barème de l’article 777 du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030061736/2026-09-15/) comporte des taux de 55 et 60 % pour certaines transmissions. Un plafond absolu de 45 % pourrait donc réduire les droits ordinaires eux-mêmes.
+
+Sur une transmission de 400 000 € supportant 240 000 € de droits ordinaires, un véritable plafond conjoint de 45 % implique une réduction de 60 000 €. La variante doit choisir entre protéger uniquement contre le supplément excessif ou réformer également le barème ordinaire, puis chiffrer cette seconde décision.
+
+Le scénario initial de 0,125 Md€ de recettes, 0,10 Md€ de gestion et 0,025 Md€ nets demeure conservé. Pour le scénario élargi, 25 % de 2 Md€ différés donnent 1,5 Md€ encaissé et 0,5 Md€ de créances, sous réserve que les conditions de constatation SEC soient réunies.
+
+Le Conseil constitutionnel a censuré, dans le calcul du plafonnement de l’ISF, l’intégration de revenus dont le contribuable n’avait pas effectivement disposé. Ce précédent impose une prudence particulière pour les bénéfices conservés en société. [Décision n° 2012-662 DC du 29 décembre 2012](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147057).
+
+La CEDH examine également le caractère disproportionné d’une charge fiscale au regard des circonstances et des garanties transitoires. Son arrêt [N.K.M. c. Hongrie, 14 mai 2013](https://hudoc.echr.coe.int/eng?i=001-119704) ne définit aucun plafond fiscal universel.
+
+Les différences de traitement des successions transfrontières doivent respecter la libre circulation des capitaux, notamment l’article 63 TFUE et la jurisprudence [CJUE, Welte, C-181/12, 2013](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A62012CJ0181).
+
+### 6.6. Transposition, exécution et effets intersectoriels
+
+L’Irlande cumule les transmissions imposables depuis décembre 1991 au sein de groupes familiaux. Ses recettes de donation passent de 71 M€ en 2020 à 146,6 M€ en 2025. Cette expérience démontre la possibilité administrative d’un suivi longitudinal. Elle ne valide aucun rendement français à cinq ans. [Irish Revenue, règles d’agrégation](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-aggregation-rules.aspx) et [recettes fiscales, 2026](https://www.revenue.ie/en/corporate/documents/statistics/receipts/cat-receipts.pdf).
+
+Les estimations françaises de l’IPP de 46 % puis 26 % d’imposition effective au sommet concernent 2016 et une définition élargie du revenu économique. Leur actualisation est indispensable. [IPP, note n° 92, 2023](https://www.ipp.eu/publication/note-ipp-n92-quels-impots-les-milliardaires-paient-ils/).
+
+Le registre suppose une base légale précise, des durées de conservation justifiées, des accès journalisés et des procédures de rectification conformes au [RGPD, règlement 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra).
+
+- **Entrants** — `02-industrie-souverainete`, `05-logement-urbanisme`, `14-numerique-ia`, `18-europe-politique-etrangere`.
+- **Sortants** — `06-travail-retraites` pour les arbitrages de rémunération, `07-education-recherche` pour les incitations à la R&D et `16-institutions-decentralisation` pour les effets patrimoniaux territoriaux.
+
+---
+
+## 7. Phasage, cumul et soutenabilité commune
+
+### 7.1. Le régime de croisière ne peut être multiplié uniformément par cinq
+
+La note 03 chiffre principalement 2032. Un échéancier intermédiaire est indispensable pour comparer les effets cumulés.
+
+**[Estimation ordre de grandeur] — simulation conventionnelle des soldes primaires centraux avant corrections contradictoires**
+
+| Variante | 2028 | 2029 | 2030 | 2031 | 2032 | Cumul |
+|---|---:|---:|---:|---:|---:|---:|
+| V1 | +3 | +10 | +19 | +28 | +35 | +95 |
+| V2 | −0,5 | +1 | +1 | +1 | +1 | +3,5 |
+| V3 | −26,25 | −26,25 | −26,25 | −26,25 | −26,25 | −131,25 |
+| V4 | +2 | +6,25 | +10,5 | +15 | +20 | +53,75 |
+
+Les hypothèses de construction sont les suivantes.
+
+- V1 réalise 5 / 13 / 22 / 30 / 37 Md€ d’économies brutes, avec 2 / 3 / 3 / 2 / 2 Md€ de transition.
+- V2 finance ses systèmes en 2028 et bascule en 2029. Le coût des achats publics identifié dans l’audit reste à intégrer.
+- V3 reproduit les cinq tranches initiales.
+- V4 réalise progressivement 20 / 40 / 60 / 80 / 100 % des vingt milliards de recettes hors transmissions, auxquels s’ajoutent 0 / 0,25 / 0,5 / 1 / 2 Md€ de transmissions, pour 2 Md€ annuels de gestion.
+
+Ces chronologies illustrent les effets de montée en charge. Elles ne constituent pas des prévisions administratives.
+
+Sous l’hypothèse commune de financement marginal à 3,14 %, de déflateur de 2 % et de flux en fin d’exercice, les variations théoriques de dette fin 2032 atteignent −96,22 / −3,54 / +134,22 / −54,46 Md€ respectivement. Elles excluent les réactions macroéconomiques, les ajustements stock-flux et les corrections d’assiettes.
+
+### 7.2. Test commun de stabilisation
+
+\[
+\Delta d_t \approx \frac{r_t-g_t}{1+g_t}d_{t-1}-s_t+a_t
+\]
+
+**[Estimation ordre de grandeur] — dette initiale de 120 % du PIB et ajustements stock-flux nuls**
+
+| Scénario | Taux apparent | Croissance nominale | Solde primaire stabilisant |
+|---|---:|---:|---:|
+| Favorable | 2,5 % | 4 % | −1,73 % du PIB |
+| Intermédiaire | 3 % | 3 % | 0 % du PIB |
+| Défavorable | 4 % | 2 % | +2,35 % du PIB |
+
+En 2025, le déficit primaire approché atteint \(152,5-64,7=87,8\) Md€. Une consolidation isolée de 35 Md€ laisserait donc, à environnement inchangé, un déficit primaire de 52,8 Md€.
+
+Cette comparaison statique ne prédit pas le déficit de 2032. Elle établit que V1 seule ne garantit pas la stabilisation de la dette et que V3 nécessite une stratégie nationale de sortie.
+
+La remontée d’un point du taux apparent sur une dette de 120 % du PIB représente à terme 1,2 point de PIB d’intérêts supplémentaires. Sa propagation dépend du refinancement effectif. La maturité moyenne ne suffit pas à en déduire une transmission annuelle linéaire.
+
+---
+
+## 8. Grille contradictoire commune
+
+| Critère | V1 — Consolidation | V2 — Bascule | V3 — Investissement | V4 — Justice fiscale |
 |---|---|---|---|---|
-| 2027 | Inventaire et coûts de lancement | Législation, simulation et préparation des versements | Recensement des conventions et diagnostics | Définition de l’assiette et développement du registre |
-| 2028 | Premiers renouvellements | Première catégorie au taux normal et compensation simultanée | Premières extinctions et études | Première cohorte prospective |
-| 2029 | Mesure des économies additionnelles | CFE ajustée aux recettes observées | Premières réceptions et dépenses exécutées | Deuxième année de cumul et premiers remboursements |
-| 2030–2031 | Révision du plafond et contrôle des reports | Ajustements annuels des dégrèvements | Montée en charge et entretien des actifs livrés | Extension progressive du cumul |
-| 2032 | Mesure du rendement annuel | Contrôle annuel de neutralité | Contrôle du stock d’actifs entretenus | Cinquième année de cumul |
-| 2033–2037 | Réexamen des services abandonnés | Surveillance des bases et de la compensation locale | Recalcul annuel des investissements disponibles | Suivi des cohortes, recours et échéanciers |
+| Équité | Pertes concentrées sur bénéficiaires des dispositifs révisés | Régressivité possible après compensation | Bénéfices territoriaux inégaux et charge future | Progressivité dépendante des assiettes et plafonds |
+| Efficacité productive | Contraction initiale possible | Gains conditionnés aux entreprises effectivement allégées | Rendement lié aux contraintes physiques levées | Risque de réduction des distributions, réorganisations et mobilité |
+| Services publics | Fermetures, délais et entretien différé | Surcoût des achats et fragilité des ressources locales | Amélioration conditionnée aux livraisons | Préservation du tendanciel si les recettes se réalisent |
+| Capacité administrative | Inventaire, restructurations et contrôle des économies | Coordination DGFiP, organismes sociaux et collectivités | Ingénierie territoriale et capacité des entreprises | Valorisation, appariement, registre et contentieux |
+| Autonomie locale | Effort déplacé vers les élus locaux | Érosion du pouvoir fiscal marginal | Capacité d’investissement renforcée, sélection territoriale biaisée | Incidence territoriale des régimes patrimoniaux |
+| Consentement fiscal | Dépend de la visibilité des sacrifices | Fragile si prix immédiats et gains différés | Dépend des résultats physiques observables | Dépend de la compréhension et de l’équité des règles |
+| Solde primaire central initial | +35 | +1 | −26,25 | +20 |
+| Risque budgétaire principal | Assiettes non identifiées | Achats publics et indexations | Intérêts, entretien et sortie de dette | Érosion simultanée des bases |
+| Mesure décisive en 2032 | Économies durables nettes des charges déplacées | Investissement et emploi supplémentaires par euro allégé | Services rétablis par euro de coût complet | Taux effectifs après toutes interactions fiscales |
 
-La période 2028–2032 représente cinq exercices de déploiement, auxquels s’ajoute l’année préparatoire 2027. Les coûts de cette année doivent figurer dans le cumul 2027–2032.
+## 9. Conditions de différenciation et garde-fous
 
-**[Estimation ordre de grandeur]** Pour une montée en charge uniforme à 20 / 40 / 60 / 80 / 100 % du rendement final sur cinq années, le cumul des gains bruts correspond à trois années de régime de croisière. Cette règle illustrative ne convient ni aux charges fixes engagées dès le lancement ni aux créances fiscales différées.
+### V1 — Trois garde-fous
 
-Appliquée au pivot central de A, elle donne 0,19 × 3 = 0,57 Md€ d’économies brutes cumulées. Si les coûts annuels de 0,15 Md€ commencent intégralement en 2028, ils atteignent 0,75 Md€ sur cinq ans. Le bilan devient négatif de 0,18 Md€, avant les dépenses préparatoires de 2027.
+1. **Certifier chaque économie** par son programme, son bénéficiaire final, son échéance et sa traduction juridique. Toute économie non attribuée reste une cible politique.
+2. **Protéger l’entretien nécessaire et mesurer les services perdus** par bassin de vie, avec publication des charges déplacées vers les ménages ou collectivités.
+3. **Instituer un inventaire commun des conventions** et un contrôle parlementaire annuel des écarts, incluant les niches créées en substitution.
 
-Ce résultat montre pourquoi les tableaux annuels doivent être accompagnés d’un compte cumulé séparé.
+### V2 — Trois garde-fous
 
-## 7. Comparaison des variantes après contradiction
+1. **Réécrire la grille de TVA** en respectant les taux réduits autorisés et publier les bases hors taxe par consommateur, avec les dépenses induites des administrations.
+2. **Verser la compensation avant la hausse**, assurer un guichet de correction et publier les pertes résiduelles par composition familiale.
+3. **Plafonner chaque allègement au produit effectivement mobilisable** et publier la fraction de fiscalité économique restant sous contrôle local, avec simulation mensuelle des avances de CFE.
 
-| Variante | Solde central initial | Solde central du pivot | Motif principal de révision |
-|---|---:|---:|---|
-| A | +2,650 | +0,040 | Achats et conventions mobilisables non démontrés |
-| B | 0,000 | 0,000 sous recalibrage | Taux sectoriel de 15 % juridiquement bloqué |
-| C | 0,000 | 0,000 sous enveloppe certifiée | Financement initial et entretien futur non garantis |
-| D | +0,600 | +0,025 | Population annuelle et réactions comportementales inconnues |
+### V3 — Trois garde-fous
 
-**[Estimation ordre de grandeur]** Md€ constants 2026 par an en 2032. Les pivots sont des tests de robustesse et des propositions de remplacement conditionnelles. Ils ne constituent pas des évaluations officielles. Les variantes sont alternatives et leurs soldes ne doivent pas être additionnés.
+1. **Conditionner les tranches à un portefeuille techniquement prêt**, avec expertise indépendante, coût complet et comparaison documentée du report.
+2. **Séparer entretien, renouvellement et extension** dans le registre des actifs. Certifier les redéploiements lorsqu’ils existent, tout en maintenant la possibilité d’un emprunt additionnel.
+3. **Voter dès l’origine une trajectoire de sortie** comportant recettes, intérêts, amortissement et tests européens annuels, révisable en cas de choc de taux ou de retard.
 
-### 7.1. Variantes insuffisamment différenciées
+### V4 — Trois garde-fous
 
-A et C dépendent excessivement du même mécanisme d’extinction de subventions discrétionnaires. Leur distinction politique demeure pertinente puisque l’une privilégie le solde et l’autre les actifs publics. Leur distinction opérationnelle doit être renforcée.
+1. **Microsimuler conjointement niches, IR, IS, capital et transmissions**, en conservant un identifiant unique des contribuables et des avantages supprimés.
+2. **Définir explicitement la portée du plafond successoral**, le traitement des droits ordinaires, les modalités de paiement différé et les sûretés.
+3. **Garantir une procédure contradictoire de valorisation** et publier les droits liquidés, créances différées, défauts et encaissements supplémentaires nets des coûts de gestion.
 
-- **A** devrait concentrer son action sur les marchés, la norme de dépense, la suppression des prestations redondantes et le contrôle des engagements futurs.
-- **C** devrait organiser une sélection patrimoniale et une programmation sur le cycle de vie des actifs, avec financement identifié par portefeuille sectoriel.
+## 10. Vérifications restant indispensables avant rédaction finale
 
-B et D sont suffisamment différentes. La première déplace une charge fiscale sur la consommation pour financer une baisse d’impôt économique. La seconde renforce la progressivité des ressources héritées et affecte le rendement éventuel au solde.
+| Priorité | Élément | Travail complémentaire |
+|---|---|---|
+| Critique | Assiettes de V1 | Identifier les missions et prestations produisant effectivement 37 Md€ d’économies brutes centrales |
+| Critique | TVA nationale | Extraire les bases ventilées par taux, consommateur et emploi du modèle du Trésor |
+| Critique | Fiscalité productive | Réconcilier CFE, foncier professionnel, C3S, plafonnements et affectations sociales |
+| Critique | Investissement | Constituer un portefeuille de projets sectoriels avec calendrier, prix, entretien et maître d’ouvrage |
+| Critique | Justice fiscale | Établir la distribution des bénéfices excédentaires, revenus résiduels et transmissions au-dessus des seuils |
+| Critique | Trajectoire européenne | Calculer les écarts annuels et cumulés de dépenses nettes pour les quatre variantes |
+| Élevée | Progressivité globale | Construire la matrice revenu × patrimoine × composition familiale × transmissions |
+| Élevée | Jurisprudence et droit applicable | Vérifier article par article les dispositions fiscales rédigées, le droit de la commande publique et les textes financiers définitivement adoptés pour 2027 |
+| Élevée | Multiplicateurs | Reprendre les estimations originales par instrument et horizon, notamment les références FMI de la note 02 |
+| Élevée | Références historiques | Récupérer les fourchettes individuelles des quatre fiches initiales et la pièce justificative des 4,6 Md€ de fournitures |
+| Élevée | Benchmarks | Confirmer les documents originaux du CPB, le détail de la transmission allemande de TVA et les conventions exactes de dette suisse |
 
-Le dossier final devra toutefois reconnaître que le champ de ces quatre variantes laisse largement inchangés l’impôt sur le revenu, l’impôt sur les sociétés, les prélèvements sociaux et la fiscalité foncière résidentielle. Cette limitation réduit la portée de la comparaison au regard du brief général.
+Les restrictions d’accès au dépôt ont empêché la consultation indépendante des fichiers locaux et de la taxonomie complète. L’audit repose sur les trois notes reproduites dans le mandat. Les fourchettes historiques absentes restent indéterminées, sans reconstruction fictive. Les références antérieures de la TVA hôtelière et de la rénovation conservent leur plage commune de soldes centraux comprise entre zéro et +0,04 Md€.
 
-### 7.2. Garde-fous exigés pour chaque variante
+## 11. Conclusion contradictoire
 
-| Variante | Premier garde-fou | Deuxième garde-fou | Troisième garde-fou |
-|---|---|---|---|
-| A | Certification indépendante des économies supplémentaires à qualité constante | Publication des transferts de charges et des délais de service | Correction soumise au débat budgétaire annuel, avec clause de crise |
-| B | Retour au taux normal sur des catégories juridiquement validées | Versement préalable de la compensation et mécanisme de recours | Dégrèvement de CFE plafonné au rendement net constaté, avec contrôle de l’autonomie locale |
-| C | Engagement uniquement après extinction certifiée des financements correspondants | Provision annuelle pour l’exploitation du parc effectivement livré | Expertise indépendante, suivi des réceptions et contrôle du coût complet |
-| D | Plafond légal de charge cumulée et traitement symétrique des actifs comparables | Échéancier rémunéré assorti de garanties proportionnées | Microsimulation commune des droits ordinaires, de la contribution et des comportements induits |
+**Aucune des quatre variantes ne doit être supprimée ou fusionnée.**
 
-## 8. Vérifications complémentaires indispensables
+V1 et V4 sont les plus exposées à une convergence éditoriale si elles sont présentées principalement par leur amélioration du déficit. Leur opposition fondamentale porte sur les personnes appelées à supporter l’ajustement. V1 réduit des droits, des missions et des interventions. V4 augmente les contributions effectives sur les capacités économiques supérieures et certains avantages dérogatoires.
 
-Les recherches documentaires complémentaires devront être hiérarchisées selon leur capacité à modifier le verdict.
+V2 transforme les prix relatifs et la répartition des prélèvements entre producteurs et consommateurs. Son éventuelle neutralité budgétaire est compatible avec une transformation structurelle dès lors que la bascule brute atteint effectivement plusieurs dizaines de milliards et que son incidence est mesurée.
 
-### Priorité 1 — Conditions préalables au chiffrage définitif
+V3 doit conserver la possibilité d’un déficit temporaire important. La pertinence de cet emprunt dépend de la valeur des actifs livrés, du coût physique du report et de la capacité à financer durablement leur entretien et les engagements financiers associés.
 
-- **Achats publics.** Obtenir la ventilation des 25 Md€ d’achats des établissements couverts par la DAE, les échéances, les économies déjà inscrites et le statut SEC des organismes.
-- **Subventions.** Constituer un inventaire nominatif des conventions de promotion et de conseil. Écarter les prestations marchandes, les aides déjà supprimées et les flux internes aux administrations.
-- **TVA.** Reconstituer les assiettes nationales des catégories 730601 et 730602 et la fraction exacte affectée à chaque administration. Vérifier les articles du code des impositions sur les biens et services issus de la recodification de 2026.
-- **CFE.** Exploiter les rôles individuels, la cotisation minimale, les exonérations et les taux locaux. Simuler séparément l’abattement de base et le dégrèvement national.
-- **Transmissions.** Apparier donations, successions, assurances-vie et régimes dérogatoires sur une population de bénéficiaires identifiables. Sans ces microdonnées, les fourchettes de D demeurent exploratoires.
+Le classement `REFONTE_COMPLETE` est confirmé. La phase suivante doit conserver les quatre ambitions macroéconomiques, corriger les mécanismes juridiquement fragiles, identifier les assiettes et publier des trajectoires comparables jusqu’en 2037.
 
-### Priorité 2 — Sécurisation juridique et macroéconomique
-
-- Vérifier les actes européens postérieurs à janvier 2025, le compte de contrôle des dépenses nettes et le dernier scénario national de référence.
-- Examiner directement la jurisprudence constitutionnelle relative aux charges excessives et aux différences de traitement fiscal, notamment la décision 2012-662 DC, avant de retenir un plafonnement patrimonial.
-- Contrôler les conventions fiscales successorales applicables, le traitement des partenaires liés par un PACS et la territorialité des transmissions multiples.
-- Obtenir une doctrine de comptabilisation SEC pour les différés de D, les dégrèvements de B et les composants logiciels communs.
-- Vérifier les études étrangères de comportement patrimonial et de multiplicateurs avant toute utilisation dans une simulation dynamique française.
-
-### Priorité 3 — Assiettes sociales et cohérence intersectorielle
-
-Les quatre variantes ne modifient directement aucun taux de cotisation retraite ou chômage. Aucun rendement de suppression d’allègements généraux ne doit leur être attribué.
-
-Les montants historiques d’exonérations sociales cités dans les notes initiales devront être actualisés au regard des dispositions effectivement applicables en 2026 avant toute réintroduction dans un scénario consolidé. Il faudra distinguer assiette salariale, cotisations effectivement dues, compensation budgétaire et recettes perdues à la suite des réactions d’emploi.
-
-Cette vérification relève d’une coordination avec `06-travail-retraites`. Elle ne justifie aucune recette supplémentaire pour le présent audit.
-
-## 9. Bilan épistémologique
-
-### Faits établis
-
-- Le déficit français demeure supérieur à 5 % du PIB en 2025 et la dette atteint 119,6 % du PIB au troisième trimestre 2026.
-- Les achats ministériels généraux immédiatement identifiables sont très inférieurs aux volumes centraux supposés par A.
-- La structure française de TVA utilise déjà les deux taux réduits ordinaires permis par la directive européenne.
-- Les coûts publiés des dépenses fiscales de TVA correspondent à la fraction conservée par l’État.
-- La CFE représente plus de 8 Md€ de produit local annuel.
-- Une programmation budgétaire ordinaire ne peut lier mécaniquement les votes financiers futurs.
-- Le cumul des charges d’exploitation de C et le calendrier des créances fiscales de D modifient substantiellement leur soutenabilité.
-
-### Incertitudes économiques et administratives
-
-Le nombre de conventions supprimables, les gains d’achat supplémentaires, la transmission des hausses de TVA, le rendement des dégrèvements de CFE, le coût d’exploitation différentiel des bâtiments et la distribution annuelle des grandes transmissions ne sont pas suffisamment documentés.
-
-Les intervalles proposés dans cet audit rendent visibles les risques. Ils ne remplacent ni les données administratives nécessaires ni l’expertise statistique.
-
-### Choix normatifs irréductibles
-
-A accepte de supprimer des services actuels pour préserver une marge budgétaire future. B rend certains services plus coûteux afin de réduire le coût fixe d’exploitation des entreprises. C retire des aides économiques immédiates pour protéger le patrimoine public. D limite les avantages liés aux grandes transmissions au prix d’une contrainte supplémentaire sur les héritiers et repreneurs familiaux.
-
-**Conclusion contradictoire.** La rédaction finale peut conserver les quatre philosophies. Elle doit abandonner le taux de TVA sectoriel de 15 %, conditionner les économies de A et C à des assiettes identifiées, intégrer les coûts récurrents après 2032 et soumettre D à une microsimulation patrimoniale conjointe. Tant que ces conditions ne sont pas réunies, aucun rendement positif incertain ne doit financer un engagement permanent dans la synthèse macro-budgétaire.
+**Le critère décisif de l’Étape 2 sera la possibilité de retracer chaque choix de société jusqu’aux contribuables, bénéficiaires, services, actifs et engagements financiers qu’il transforme effectivement.**
