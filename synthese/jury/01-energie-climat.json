@@ -1,33 +1,33 @@
 {
   "theme_id": "01-energie-climat",
   "modele": "gpt-6.3-astra",
-  "effort": "xhigh",
+  "effort": "high",
   "axes": {
     "rigueur_empirique": {
-      "note": 4,
-      "justification": "Le § 2.2 signale que 547,5 TWh × 19,6 g/kWh donnent 10,731 Mt et laisse ouverte la divergence avec les 10,9 Mt citées. Le manifeste conserve cette réserve. Les § 3.1–3.2 distinguent modélisation, évaluation causale et effet conjoint de la TVA et de la taxe suédoise. Le § 6.3 explicite les choix de répartition des risques. Au § 6.1, le gain de V3 dépend toutefois de 500 heures d’effacement par site au gaz marginal et d’une recharge peu carbonée, sans profil horaire qui établisse leur concordance. Les références externes n’ont pas été vérifiées dans cette revue."
+      "note": 3,
+      "justification": "Les sections 2.2 et 3.1 distinguent correctement observations, évaluations causales et simulations. Les quatre échecs documentés en 3.3 éclairent les mécanismes de risque. Toutefois, la section 6.1 laisse inexpliqués 107, 56, 14 et 70 TWh de demande électrique selon les variantes. Le coefficient uniforme de substitution de 0,4 demeure sans ventilation sectorielle. Les tests de pointe sont reproductibles, mais insuffisants pour établir la fiabilité et les émissions à service comparable. Plusieurs séries héritées restent sans source primaire directement rattachée."
     },
     "differenciation_variantes": {
-      "note": 5,
-      "justification": "La matrice du § 5.1 et les mécanismes du manifeste permettent d’identifier qui décide et qui supporte une perte dans chaque variante. V1 engage la garantie souveraine et réserve les équipes de maintenance, V2 restitue intégralement le complément carbone, V3 impose une couverture privée de remplacement et rémunère la flexibilité mesurée, V4 fait porter le risque de fréquentation au service collectif. L’accise gaz reste commune à V1, V3 et V4, avec des taux alternatifs. Le retrait des contrats privilégiés de V1 et la séparation entre stockage industriel et réseau collectif lèvent les redondances relevées au § 6.1 de la critique."
+      "note": 4,
+      "justification": "La matrice 5.1 et les mécanismes A1–D5 portent quatre visions de société réellement contrastées et d’échelle nationale. A engage une industrie nucléaire de série, B organise les arbitrages individuels par le prix et la redistribution, C assume le non-renouvellement nucléaire et une majorité renouvelable, D territorialise les infrastructures thermiques et le partage de l’eau. Les gagnants, perdants et sacrifices sont explicites. Aucune micro-neutralisation financière artificielle autour de zéro ne subsiste dans les comptes présentés, dont les soldes centraux vont de −0,800 à −2,910 Md€/an et les investissements de 17,10 à 21,49 Md€/an. La réserve tient au maintien de la série initiale dans A, B et D ainsi qu’aux instruments communs A4/C4 et B4/C3, qui réduisent partiellement la différenciation opérationnelle."
     },
     "transposabilite_france": {
       "note": 4,
-      "justification": "Les § 3.2–3.3 relient les échecs finlandais, danois et britanniques aux contrôles de chantier, à la solvabilité des acheteurs et au remplacement des fournisseurs. Le § 5.5 confronte les 500 km supplémentaires de réseaux aux 643 km aidés cités pour 2025 et exige 70 % de souscriptions fermes. Le manifeste V4 reconnaît que le nombre de projets français admissibles reste inconnu. Le pilote fictif de l’Auxance illustre la mesure des restitutions, mais ne permet pas de déduire les 700 millions de m³ agricoles taxables retenus au centre."
+      "justification": "Les six comparaisons de la section 3.2 et les contre-exemples de 3.3 débouchent sur des adaptations françaises précises. A1 reprend les enseignements d’Olkiluoto, B1 traite les accises et l’égalité devant les charges publiques, C3 intègre les contraintes européennes de cumul et D4 identifie la réforme législative nécessaire. Les responsabilités institutionnelles et interdépendances sont bien identifiées en 6.2. La capacité effective de déploiement demeure insuffisamment établie, notamment pour les raccordements éoliens de C et les volumes hydriques mesurables de D."
     },
     "integration_avocat_du_diable": {
       "note": 4,
-      "justification": "En réponse aux § 2.2 et 4.2 de la critique, les § 5.2 et 5.4 remplacent le prêt direct par une bonification sur encours, ajoutent 25 M€ d’expertise et retirent les 200 M€ d’aide des 600 M€ d’investissement marchand. Le § 5.5 traite le classement de chaque exploitant et chiffre la perte du principal client. L’objection du § 5.1 de la critique sur la disparition du fournisseur industriel reste partiellement ouverte. Le dossier demande un test du secours prolongé sans recalculer son coût ni ses émissions, et le manifeste V4 reprend cette condition sans en chiffrer les conséquences."
+      "justification": "L’objection 04 §6.2 reçoit une réponse substantielle en 5.4. Le dossier chiffre l’achat supplémentaire de 10 GW longs à 1 Md€/an, recalcule le solde à −3,910 Md€ et reconnaît les 9,60 GW encore manquants après les deux achats longs. Les objections 04 §5.1 et §7.1 conduisent également au pivot forfaitaire de B et à la reconnaissance explicite du retard thermique de D. La critique est intégrée aux mécanismes et aux comptes. Les exigences de validation horaire du §2.3 et de rapprochement financier du §10 restent cependant ouvertes."
     },
     "credibilite_chiffrage": {
-      "note": 4,
-      "justification": "Les soldes centraux du § 6.1 concordent avec les quatre blocs budgétaires du manifeste. En V1, 152 TWh × 4 €/MWh rapportent 0,608 Md€. Après 0,24 de fonctionnement, 0,15 de transferts en capital et 10 × 3 % de bonification, le solde atteint −0,082 Md€, hors tirages garantis. En V2, 0,360 − 0,072 − 0,01515 laisse 0,27285 Md€ de baisse électrique. En V4, l’annuité de 1,28024 M€ conduit bien à 74,54 €/MWh à pleine vente. Les assiettes fiscales demeurent hypothétiques et le plancher nul de la baisse électrique ne garantit pas l’équilibre dès le premier palier."
+      "note": 3,
+      "justification": "Les comptes des sections 5.2 à 5.5 sont arithmétiquement cohérents avec le manifeste. Pour B, 100 Mt × 40 €/t donnent 4 Md€, puis 0,4 Md€ de remboursements et 1 Md€ d’allégement électrique ramènent les recettes à 2,6 Md€. Les dépenses de 4 Md€, dividende compris, établissent bien un solde de −1,4 Md€/an. La distinction entre investissements, transferts, prêts et garanties est rigoureuse. Toutefois, la section 6.1 retient une même tranche EPR2 de 7,5 Md€ pour A, B et D, avec 4 Md€ de prêts nouveaux uniquement pour A, sans rapprochement suffisant avec le financement annoncé. Les assiettes fiscales, les indemnités C1 et l’additionnalité des subventions D3 demeurent indéterminées. Les bornes corrélées de ±20 % mesurent principalement le déploiement."
     }
   },
-  "verdict": "SOLID",
+  "verdict": "A_RENFORCER",
   "defauts_majeurs": [
-    "Au § 6.1, confronter les heures de disponibilité récupérées en V1 et les effacements et recharges de V3 à des chroniques horaires françaises communes. Publier les résultats par année météorologique et distinguer gaz évincé, exportations et recharge fossile. En V3, le dossier lui-même fait passer le gain de 0,226 Mt à une hausse de 0,032 Mt si le gaz assure la recharge.",
-    "Au § 5.3, tester le plancher de la baisse électrique dès 2028. Avec 6 milliards de litres à titre de stress, le premier palier rapporte 0,0675 Md€ pour 0,072 Md€ de gestion et 0,0037875 Md€ d’intérêts centraux. Même sans baisse électrique, il manque 8,29 M€. Préciser le crédit de couverture ou la règle de report et reprendre ce cas dans le manifeste V2.",
-    "Au § 5.5, établir par sous-bassin les volumes agricoles dont les restitutions sont vérifiables et isoler le scénario où seule l’assiette industrielle centrale de 200 millions de m³ est certifiée. La recette hydrique tombe alors à 20 M€ et le solde public à −45 M€ avant report. Identifier les lots reportables en préservant les équipements indispensables au comptage."
+    "Réconcilier les bilans énergétiques de la section 6.1 par usage et par saison, puis simuler les quatre systèmes sur des chroniques horaires européennes communes. Publier les heures de défaillance, l’énergie non servie, les émissions marginales et le coût à fiabilité égale.",
+    "Établir un compte différentiel 2027–2037 commun aux quatre variantes, rapprochant les engagements EPR2, les prêts et garanties, les indemnités C1, les aides existantes et les rémunérations de capacité. Documenter les financements résiduels et leur coût de dette.",
+    "Établir les assiettes fiscales effectivement mobilisables pour A4, B1, C4 et D4. Produire une microsimulation distributive par catégorie d’usager et des bilans hydriques saisonniers par sous-bassin, avec scénarios de rendement dégradé et financement de remplacement."
   ]
 }

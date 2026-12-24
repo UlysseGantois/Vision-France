@@ -1,33 +1,33 @@
 {
   "theme_id": "12-fiscalite-finances-publiques",
   "modele": "gpt-6.3-astra",
-  "effort": "xhigh",
+  "effort": "high",
   "axes": {
     "rigueur_empirique": {
       "note": 4,
-      "justification": "Le § 2.2 distingue comptes annuels, dette trimestrielle et prévisions, ainsi que les périmètres français et OCDE des prélèvements. Les § 3.1 et 3.3 explicitent les limites causales des comparaisons et l’asymétrie des variations de TVA. Le § 6.3 sépare faits, incertitudes et valeurs. En revanche, aucun résultat présenté ne permet de calibrer les 70 à 80 % de rendement conservé sur l’hébergement au § 5.3."
+      "justification": "Les §§2.2, 3.1 et 3.3 distinguent correctement les populations statistiques, les révisions comptables, les résultats causaux et les corrélations historiques. Les contre-exemples français, britannique et suédois éclairent les mécanismes d'échec. Le §6.3 explicite les incertitudes persistantes. La matrice distributive croisant revenus, patrimoine, composition familiale et transmissions reste cependant à produire. Évaluation fondée sur les pièces fournies, sans vérification externe des références."
     },
     "differenciation_variantes": {
-      "note": 4,
-      "justification": "La matrice du § 5.1 sépare la source des fonds de leur emploi. La baisse de CFE financée par les séjours et la contribution sur les transmissions modifient des assiettes distinctes. Les variantes 1 et 3 arbitrent entre solde et patrimoine public, mais reprennent toutes deux l’extinction de conventions et le contrôle de leur remplacement fiscal. Au § 5.2, ces conventions fournissent 100 des 190 M€ de gains bruts centraux. Le chevauchement signalé en 04 § 7.1 reste donc substantiel, même si les variantes sont exclusives."
+      "note": 5,
+      "justification": "Les §§5.1 à 5.5 présentent quatre véritables visions de société à échelle nationale, sans micro-neutralisation financière artificielle. V1 réduit les engagements publics de 35 Md€ nets, V2 déplace 27,448 Md€ de TVA vers des allègements productifs et des compensations, V3 assume 29,54 Md€ de déficit supplémentaire intérêts compris, V4 recherche 20 Md€ de consolidation contributive. Le quasi-équilibre de V2 correspond à une transformation substantielle des prélèvements. Les instruments décisifs, les bénéficiaires et les sacrifices distinguent clairement les quatre options malgré des dispositifs administratifs communs."
     },
     "transposabilite_france": {
-      "note": 4,
-      "justification": "Les § 3.2 et 5.2 retiennent du frein suisse le suivi des écarts en préservant le vote annuel français. Le dossier distingue aussi l’assiette allemande de la CFE et refuse d’appliquer aux successions les coefficients nordiques sur la fortune. Au § 5.3, le paiement préalable et les recours sont prévus, mais le barème de sortie de l’allocation et les ratios de ressources propres par catégorie de collectivités restent à établir."
+      "note": 3,
+      "justification": "Le §3.2 traite sérieusement les différences institutionnelles, monétaires et sociales des comparateurs étrangers. Les §§5.2 à 5.5 précisent les responsabilités françaises, les contraintes constitutionnelles, la fiscalité locale et les conditions européennes. Toutefois, le §5.1 ne calcule pas les écarts effectifs aux plafonds européens faute de tendanciel harmonisé. V3 ne dispose pas encore du portefeuille de chantiers permettant d'établir la faisabilité de 25 Md€ de travaux annuels."
     },
     "integration_avocat_du_diable": {
-      "note": 5,
-      "justification": "À l’objection de 04 § 3.4 sur le taux de TVA de 15 %, le § 5.3 répond par un passage direct de 10 à 20 % limité à l’hébergement éligible, avec compensation recalibrée et dégrèvement différé. Le § 5.4 répond à 04 § 4.2 en comptant huit sites début 2033 et 24 − 4 − 1 = 19 M€ disponibles pour les travaux. Le § 5.5 reconstruit les remboursements réclamés en 04 § 5.5 et explique le passage de +25 M€ en solde public à −1,25 M€ en trésorerie."
+      "note": 4,
+      "justification": "Les objections des §§4.3 et 4.4 de la critique entraînent au §5.3 l'abandon du troisième taux réduit hôtelier et l'intégration de 4,20 Md€ de surcoût des achats publics. Le §5.5 résout précisément l'ambiguïté successorale du §6.5 de la critique avec quatre cas de contrôle. Le §5.4 introduit également un entretien dépendant du stock livré. En revanche, les objections majeures des §§3.2 et 2.4 concernant l'identification des prestations réduites et la conformité européenne restent partiellement traitées."
     },
     "credibilite_chiffrage": {
       "note": 3,
-      "justification": "Les quatre soldes centraux du manifeste concordent avec les § 5.2 à 5.5. Au § 5.3, 14 Md€ HT de ventes finales admissibles × 10 points × 75 % donnent 1,050 Md€. Après 0,400 Md€ de moindre CFE et 0,650 Md€ de dépenses, le solde consolidé est nul, sans doubler la compensation interne. Cette égalité suppose un produit stable puisque le dégrèvement dépend de l’année précédente. Les portefeuilles de conventions et les 5 000 bénéficiaires du § 5.5 restent hypothétiques, avec un effet décisif sur le signe des soldes."
+      "justification": "Les calculs directs sont reproductibles. Au §5.3, (800 × 3 % + 40 × 13 %) × 94 % − 15 − 12,20 donne bien +0,248 Md€ sur le périmètre consolidé des APU. Au §5.4, les 11,96 Md€ de ressources nécessaires en 2033 correspondent à 10 Md€ de prélèvements et 1,96 Md€ d'économies conditionnelles, avec distinction correcte du principal hors solde SEC. La crédibilité économique demeure limitée par les 26 Md€ de transferts non attribués de V1, les bases fiscales hypothétiques de V2 et V4 et l'absence de certification des économies de sortie de V3. Le stress à +9,25 Md€ de V4 porte sur les anciennes assiettes."
     }
   },
-  "verdict": "SOLID",
+  "verdict": "A_RENFORCER",
   "defauts_majeurs": [
-    "Aux § 5.2 et 5.4, établir un inventaire commun des conventions par bénéficiaire, échéance, obligation résiduelle et montant externe net. Isoler les conventions communes aux deux options et publier le solde de la variante 1 sans extinction, soit −60 M€ en 2032 à achats et coûts centraux inchangés.",
-    "Au § 5.3 et dans l’hypothèse budgétaire du manifeste, simuler le décalage d’un an de la CFE. Si la TVA supplémentaire passe de 1,050 à 0,700 Md€, le dégrèvement déjà fixé à 0,400 Md€ et les dépenses de 0,650 Md€ créent un déficit de 0,350 Md€ cette année-là. Afficher la correction de l’exercice suivant.",
-    "Au § 5.5, simuler conjointement les droits ordinaires et la contribution par bénéficiaire. Ventiler les pertes dues au plafond, aux imputations, aux comportements et aux irrécouvrables. À effectif et coûts centraux, conserver 60 % des 250 M€ théoriques au lieu de 70 % suffit à annuler le gain de 25 M€."
+    "V1 (§5.2) reste dépourvue d'une ventilation opposable des 26 Md€ de transferts supprimés. Identifier les programmes, bénéficiaires, dispositions juridiques, échéances et coûts de substitution permettant de reconstituer chaque économie.",
+    "V2 et V4 (§§5.3 et 5.5) nécessitent une microsimulation des assiettes réellement éligibles, des interactions fiscales et des pertes par catégorie de ménage. Recalculer les scénarios dégradés sur les instruments définitifs, notamment le stress conjoint de V4.",
+    "La trajectoire européenne et la capacité d'exécution de V3 (§§5.1 et 5.4) restent insuffisamment démontrées. Établir le tendanciel nominal harmonisé, calculer les écarts annuels et cumulés pour les quatre variantes et adosser les tranches d'investissement à des projets identifiés avec financement de sortie vérifiable."
   ]
 }

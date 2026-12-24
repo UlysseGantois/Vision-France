@@ -1,33 +1,33 @@
 {
   "theme_id": "13-agriculture-alimentation",
   "modele": "gpt-6.3-astra",
-  "effort": "xhigh",
+  "effort": "high",
   "axes": {
     "rigueur_empirique": {
       "note": 4,
-      "justification": "Les § 2.1 et 2.2 séparent les périmètres des aides et distinguent prélèvements et consommation nette d’eau. Le § 3.1 précise les limites de sélection des 946 exploitations étudiées et la portée du tirage au sort américain. Le § 6.3 distingue constats, incertitudes et valeurs. Au § 3.2, le barème danois reste sans bilan pluriannuel chiffré des dommages et les quatorze mois du pilote américain laissent ouverte la persistance de l’effet."
+      "justification": "Les §§2.2 et 3.1 distinguent correctement les populations statistiques, les observations agronomiques, les méta-analyses et les résultats expérimentaux. Les limites causales de Lechenet et de l’expérience américaine sont explicitées. Le §3.3 documente quatre échecs instructifs. Le §6.3 reconnaît toutefois des réserves documentaires persistantes sur les données SDES, Insee et Secten. Les références externes n’ont pas été vérifiées indépendamment."
     },
     "differenciation_variantes": {
       "note": 5,
-      "justification": "Les § 5.1 à 5.5 et 6.1 lèvent le risque de convergence relevé en 04, § 8.1. Malgré des contrats agricoles communs, V1 laisse le producteur arbitrer face à un prix national et consacre 540 M€ aux remises alimentaires. V3 impose d’abord une limite physique locale puis consacre 450 M€ aux services supplémentaires. V2 juge l’atelier privé sur le débouché et la marge fournisseur, V4 la régie sur l’accès des ménages au repas. Les perdants et les motifs d’arrêt diffèrent dans chaque cas."
+      "justification": "La matrice du §5.1 structure quatre véritables visions de société. V1 privilégie la liberté technique sous contrainte de prix, V2 redistribue le pouvoir économique et foncier, V3 impose des limites physiques opposables et V4 organise directement un service alimentaire. Les sacrifices distributifs et les gagnants sont explicités au §6.1. Aucune micro-neutralisation financière artificielle autour de zéro n’apparaît. Les dépenses centrales atteignent 0,700 à 1,070 Md€/an, auxquelles s’ajoute en V2 une redistribution de 0,900 Md€ de PAC. La proximité des besoins résiduels ne gomme aucune différence structurelle."
     },
     "transposabilite_france": {
       "note": 4,
-      "justification": "Les § 3.2 et 3.3 débouchent sur des adaptations précises. Le rebond espagnol motive le plafond préalable et le contrôle des restitutions de V3. Les limites du recours britannique justifient le suivi des lots refusés et des paiements nets jusqu’à la ferme en V2. En V4, aucune des trois références du manifeste ne mesure directement les résultats d’une régie de repas comparable. Le § 5.5 propose une comparaison locale par vagues, mais la capacité réelle des sites reste à établir."
+      "justification": "Les §§3.2 à 3.3 et 5.2 à 5.5 traduisent les précédents étrangers en contraintes françaises précises. Les baux écossais éclairent le portage durable, le rebond espagnol justifie les plafonds saisonniers et le précédent néerlandais encadre les autorisations. Les obstacles européens, constitutionnels et administratifs sont identifiés. La démonstration opérationnelle reste incomplète concernant les remplaçants agricoles, les capacités industrielles accessibles et les 850 000 repas quotidiens supplémentaires de V4."
     },
     "integration_avocat_du_diable": {
       "note": 4,
-      "justification": "Face à 04, § 3.2, le § 5.2 écarte le méthane des recettes fermes, prévoit deux campagnes à blanc et déduit 10 M€ d’érosion de la redevance existante. En réponse à 04, § 5.4 et 5.5, le § 5.4 maintient les contrats signés après le bilan des trois étés et ventile les 900 M€ restant dus de 2033 à 2036. En revanche, la cible de capacité industrielle demandée en 04, § 7.2, reste indéterminée au § 5.3."
+      "justification": "Les objections de 04 §§4.5–4.8 modifient effectivement V2 au §5.3. La recette foncière passe de 60 à 21,6 M€, le remplacement reçoit 50 M€ et le besoin corrigé atteint 672,4 M€. Le §5.4 intègre également l’obstacle tarifaire de 04 §5.2, tandis que le §5.5 recalcule l’investissement par place selon le phasage réel. Plusieurs garde-fous de 04 §9 restent néanmoins programmatiques, notamment les simulations individuelles de PAC et la validation territoriale des capacités. Le raccord historique demandé en 04 §7.1 demeure incomplet."
     },
     "credibilite_chiffrage": {
       "note": 3,
-      "justification": "Les quatre soldes centraux du manifeste concordent avec le § 6.1. En V2 (§ 5.3), 30 projets × 20 M€ × 30 % donnent 180 M€ de transferts en capital. La réduction sur 300 autres équipements × 0,5 M€ × 20 % diminue les recettes de 30 M€ une seule fois. Avec 435 M€ de dépenses consolidées, le solde B.9 atteint −465 M€. Le § 5.1 distingue la trésorerie et laisse le financement résiduel à arbitrer. Les assiettes de V1 et V3 restent simulées et la montée en charge physique de V4 ne justifie pas encore la trajectoire de ventes."
+      "justification": "Les tableaux des §§5.1–5.5 et le manifeste concordent sur les scénarios retenus. En V2, 5,4 × 25 % × 80 % × 2 % = 0,0216 Md€ de contribution foncière, puis 0,700 − 0,0216 − 0,006 = 0,6724 Md€ de besoin. La redistribution PAC reste correctement hors solde additionnel. Le financement général de 0,81 % sur une base indicative de 83,34 Md€ couvre ce besoin. Les distinctions SEC, les cumuls et les scénarios dégradés sont utiles. Les assiettes fiscales, le coût complet des repas et les volumes de bénéficiaires restent cependant insuffisamment étayés pour rendre les montants centraux robustes."
     }
   },
   "verdict": "SOLID",
   "defauts_majeurs": [
-    "V4 (§ 5.1 et 5.5). À 20 % du déploiement, 20 millions de repas sur 200 jours exigeraient 2 500 repas par jour et par site si seuls les 40 sites aménagés en 2028 contribuaient, contre 833 en 2032. Ventiler chaque année la capacité déjà disponible, les cuisines mises en service et les points de retrait, puis ajuster volumes, ventes et coûts fixes.",
-    "V2 (§ 5.3 et 04, § 7.2). Les 30 projets annuels et les 18 plateformes cumulées ne mesurent pas la capacité manquante. Chiffrer par bassin les tonnes de protéines digestibles demandées, les capacités voisines mobilisables et le déficit résiduel qui commande la fermeture des appels.",
-    "Financement (§ 5.1, 6.1 et 6.2). Les besoins centraux de 465 à 760 M€ en 2032 restent à couvrir. Pour chaque option prise isolément, proposer au thème 12-fiscalite-finances-publiques une ressource ou un redéploiement chiffré et distinguer, de 2033 à 2037, les charges permanentes, les engagements déjà signés et les renouvellements d’actifs."
+    "Reconstituer les assiettes fiscales des quatre variantes à partir des données administratives pertinentes, publier les hypothèses comportementales et microsimuler la contribution générale sur les cotisations effectivement positives (§§5.1–5.5).",
+    "Établir pour V4 un inventaire territorial des capacités additionnelles réellement disponibles, des effectifs et des tournées, puis recalculer le coût complet par repas consommé et les investissements nécessaires pour atteindre 850 000 repas quotidiens (§5.5).",
+    "Achever le raccord budgétaire historique demandé en 04 §7.1, particulièrement pour les anciens concours industriels de V2, avec identification des projets, financeurs, crédits remplacés et écarts entre chaque ancienne et nouvelle décomposition."
   ]
 }

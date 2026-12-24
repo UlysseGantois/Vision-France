@@ -1,33 +1,33 @@
 {
   "theme_id": "14-numerique-ia",
   "modele": "gpt-6.3-astra",
-  "effort": "xhigh",
+  "effort": "high",
   "axes": {
     "rigueur_empirique": {
       "note": 4,
-      "justification": "Les § 2.2 et 3.1 précisent les populations, distinguent les deux versions de l’étude sur le support client et séparent gains sur une tâche et emploi agrégé. Le § 6.3 distingue les incertitudes des priorités politiques. Le manifeste perd cette prudence quand il code une croissance du PIB positive pour D alors que sa propre explication dit le gain net incertain. Évaluation limitée aux trois pièces, sans vérification externe."
+      "justification": "Les sections 2.2 et 3.1 distinguent soigneusement populations, dénominateurs et niveaux de preuve. La distinction entre les deux versions de Brynjolfsson et al., la méta-analyse de 106 études et l’effet expérimental de 1,8 point des invitations aux rendez-vous des droits évitent plusieurs extrapolations abusives. Les limites causales des comparaisons internationales sont explicites. Les résultats français sur l’exposition des mineurs et la demande industrielle de calcul restent toutefois insuffisamment établis. Le manifeste reconnaît une incohérence de datation documentaire. Évaluation limitée aux pièces fournies, sans vérification externe des références."
     },
     "differenciation_variantes": {
-      "note": 4,
-      "justification": "La matrice du § 5.1 se traduit dans les décisions. B laisse la PME choisir et abandonner un essai, C engage un responsable public sur le dépôt et le recours. A réserve du calcul national et D partage des astreintes locales. Ces deux dernières variantes réutilisent toutefois le même mécanisme européen de secours après essai. Les crédits de A et la dotation de D, classés en fiscalité aux § 5.2 et 5.5, ne constituent pas deux leviers fiscaux distincts."
+      "note": 5,
+      "justification": "La matrice 2×2 du §5.1 structure quatre véritables visions de société à échelle pertinente. A privilégie la capacité productive européenne et la résilience, B accepte les technologies étrangères pour transformer le travail, C engage la responsabilité administrative jusqu’au paiement et D redistribue le pouvoir entre plateformes, utilisateurs et régulateurs. Les mécanismes, bénéficiaires et sacrifices sont substantiellement distincts. Aucune micro-neutralisation financière artificielle autour de zéro n’est observable. Les dépenses centrales s’échelonnent de 0,085 à 1,680 Md€/an et les soldes de −0,055 à −1,160 Md€/an. Le faible coût public de D correspond à une stratégie réglementaire dont les coûts privés sont explicitement reconnus."
     },
     "transposabilite_france": {
       "note": 4,
-      "justification": "Les § 3.2 et 3.3 distinguent les exemptions danoises de l’illectronisme français et tirent de l’échec allemand l’exigence d’une chaîne complète. Le § 5.5 précise qui conserve les compétences cliniques et municipales. En C, le § 5.4 finance la correction des données, mais laisse ouverte la procédure d’arbitrage si l’administration détentrice refuse de corriger, difficulté soulevée par la critique 04 au § 5.6."
+      "justification": "Les §§3.2 et 3.3 exploitent les expériences étrangères en précisant leurs limites institutionnelles et leurs effets indésirables. L’échec allemand de dématérialisation débouche sur une réception des marchés fondée sur des dossiers réellement achevés. Les contraintes électriques irlandaises sont traduites en arbitrages locaux français. Les §§5.2 à 5.5 distinguent les compétences nationales et européennes, notamment pour les aides d’État et le DSA. La faisabilité opérationnelle reste conditionnelle aux capacités de recrutement, aux conventions entre organismes payeurs et aux régimes d’aide applicables en 2032."
     },
     "integration_avocat_du_diable": {
       "note": 4,
-      "justification": "La critique 04 (§ 5.2) montre que le dernier décile seul aurait produit environ 0,469 Md€ à 1 %, au-delà du maximum annoncé de 0,200 Md€. Le § 5.4 refait le calcul et ramène le taux à 0,30 %. Le § 5.3 prévoit aussi de suspendre les bons sans fondement européen après 2030, conformément à 04 (§ 2.3). L’exigence de 04 (§ 9) reste partielle en C, où la suspension pour erreur grave est possible sans seuil publié ni taille d’échantillon."
+      "justification": "Le traitement des objections est précis et vérifiable. À la critique §3.3 répondent les tests de dimensionnement et de consommation électrique du §5.2. L’objection §4.4 sur l’expiration du régime de minimis est reprise au §5.3 avec une solution de substitution conditionnelle. Le §5.4 répond à la critique §5.2 en distinguant stock et flux de bénéficiaires et en recalculant le solde à −0,304117 Md€. Le §5.5 respecte la compétence exclusive de la Commission signalée au §6.2 de la critique. Plusieurs garde-fous restent néanmoins programmatiques, notamment les seuils de suspension des usages professionnels et la validation indépendante des besoins matériels."
     },
     "credibilite_chiffrage": {
-      "note": 4,
-      "justification": "Les quatre soldes centraux du manifeste et les cumuls du § 5.1 se recalculent. En C (§ 5.4), 52 Md€ × 0,30 % donnent 0,156 Md€ pour 0,336 Md€ de dépenses, soit −0,180 Md€ en 2032. En D (§ 5.5), les 0,210 Md€ de l’État et 0,105 Md€ des membres couvrent une même dépense finale, sans double compte ni recette consolidée. La couverture des soldes reste à arbitrer. En A, les 110 M€ par site demeurent sans quantité de machines ni devis comparable."
+      "note": 3,
+      "justification": "Les comptes des §§5.1 à 5.5 sont arithmétiquement cohérents et distinguent fonctionnement, acquisitions, renouvellement, transferts et trésorerie. Pour B, 20 000 × 20 000 € × 50 % donnent bien 0,200 Md€ de crédit payable, inclus dans les 0,400 Md€ financés sur ressources générales. Pour A, 0,520 − 1,680 donne −1,160 Md€ de solde public et les participations portent le besoin de trésorerie à 1,560 Md€. Les cotisations publiques internes et les coûts privés sont correctement isolés. Toutefois, les assiettes de 50 Md€ d’IS et de 6 Md€ d’intermédiation publicitaire demeurent simulées, les équipements ne disposent pas de devis et A ne présente pas un régime stabilisé en 2032. Les sensibilités sont utiles, mais la reproductibilité économique des hypothèses centrales reste insuffisante."
     }
   },
   "verdict": "SOLID",
   "defauts_majeurs": [
-    "En A (§ 5.2 et critique 04, § 10.1), chiffrer la première paire de sites à partir de charges à reprendre, des délais exigés et des heures de calcul réservées. Relier ces besoins au nombre d’accélérateurs, aux licences, à la puissance disponible et à un devis comparable.",
-    "En C (§ 5.4 et critique 04, § 5.6 et § 9), désigner l’autorité qui tranche un refus de correction, fixer le délai de réponse et publier avant déploiement les seuils de suspension et la taille de l’échantillon d’abandons par canal.",
-    "Dans le manifeste, revoir les tendances de PIB de B, C et D et d’emploi de C à la lumière du § 6.3. Coder les effets nets incertains comme tels et distinguer les 2 679 ETP nécessaires à l’accueil des créations nettes d’emploi."
+    "A — Établir un inventaire des charges productives et de secours, obtenir des devis par configuration et publier un échéancier complet des acquisitions, raccordements et renouvellements jusqu’en 2037. Distinguer le coût de déploiement de 2032 du coût annuel stabilisé.",
+    "B et C — Mesurer par des pilotes français les journées d’ingénierie par projet, les heures de traitement par catégorie de dossier et les moyens supplémentaires nécessaires chez les organismes partenaires. Fixer des seuils explicites de suspension ou de redimensionnement avant généralisation.",
+    "A, C et D — Reconstituer les assiettes fiscales sur données déclaratives, documenter exemptions, reversements, recouvrement et comportements, puis recalculer les recettes centrales et leurs bornes indépendamment des scénarios de dépenses."
   ]
 }

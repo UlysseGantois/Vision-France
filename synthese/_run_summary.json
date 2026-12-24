@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-22T12:05:30+00:00",
+  "started_at": "2026-12-24T16:00:24+00:00",
   "status": "failed",
   "force": false,
   "steps": [
@@ -8,7 +8,7 @@
       "name": "audit",
       "status": "ok",
       "usage": null,
-      "duration_sec": 0.169
+      "duration_sec": 0.23
     },
     {
       "stage": 1,
@@ -19,13 +19,13 @@
       "model": "gpt-6.2-astra",
       "effort": "high",
       "search": false,
-      "prompt_bytes": 185020,
-      "request_sha256": "564911b98ea0d3005bb4de3e71b0a1d33361f2bc0e55e91eef5edffc64a5eb22",
+      "prompt_bytes": 156568,
+      "request_sha256": "25873201cae0614b7beb89bd1b77e78b556017d4544d13716c94b6be8b9d2829",
       "variantes_ecartees": [],
       "themes_a_choix_unique": {},
       "conflits_bloquants": 0,
-      "sha256": "a32382620e2d6fbc3aee216105683f19a167b435f6b06c13835218544803032f",
-      "duration_sec": 0.102
+      "sha256": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
+      "duration_sec": 0.156
     },
     {
       "stage": 1,
@@ -36,187 +36,200 @@
       "model": "gpt-6.2-astra",
       "effort": "high",
       "search": false,
-      "prompt_bytes": 172104,
-      "request_sha256": "e64280e719d67fc2867a76431afdf2347cb3949c2522868bc92a8eb95ac69051",
-      "sha256": "b34da143355511b61c224996f44fd456b119c969ac1b47223aecd80ba00bd8d1",
-      "duration_sec": 0.026
+      "prompt_bytes": 184184,
+      "request_sha256": "b15e099e44855e3e576aab5f0397cc7f4eff2f66ce0cd6e40a05f4d012cf4c68",
+      "sha256": "345a901095c6abea8b6634eda3e31465a2ef0185bf5b7ef698f0cfee556ddb9d",
+      "duration_sec": 0.042
     },
     {
       "stage": 2,
       "name": "modele-macro.json",
-      "status": "skipped",
-      "usage": null,
+      "status": "ok",
+      "usage": {
+        "input_tokens": 2692240,
+        "cached_input_tokens": 2556704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 31391,
+        "reasoning_output_tokens": 9935
+      },
       "agent": "economiste-macro",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "search": true,
-      "prompt_bytes": 330626,
-      "request_sha256": "b26faad75b96e3b5bf45501ecb74996ed45b82015d4f859760997b6bbcaad7ef",
+      "prompt_bytes": 299584,
+      "request_sha256": "356cfa7f765cf41ecbb6bc38de67f173e479327c4a4067d9285caa9f46d024a2",
+      "worker_duration_sec": 796.15,
+      "worker_sha256": "dbef88fb2542954b764645ce443b5026a64bb031ce2a7f7af51090b8938217e0",
       "requetes_declarees": 20,
-      "sha256": "92d8836651b8eade7d51e80deb78ff3e70e0d3e4a0c2f81429789b87c8927ec6",
-      "duration_sec": 0.036
+      "sha256": "dbef88fb2542954b764645ce443b5026a64bb031ce2a7f7af51090b8938217e0",
+      "duration_sec": 798.595
     },
     {
       "stage": 2,
       "name": "coherence-budgetaire.md",
-      "status": "skipped",
-      "usage": null,
+      "status": "ok",
+      "usage": {
+        "input_tokens": 63982,
+        "cached_input_tokens": 9728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 30492,
+        "reasoning_output_tokens": 4322
+      },
       "agent": "economiste-macro",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "search": false,
-      "prompt_bytes": 206928,
-      "request_sha256": "dca2234f943f3d247a877307095b26bb8b6a70754f089bf38fbc16121a00970e",
-      "sha256": "f5f6750fdd9751dababdc50dac94f98a5c831ff07bc8ba923c4de3fa0895b9c8",
-      "duration_sec": 0.034
+      "prompt_bytes": 193208,
+      "request_sha256": "baf99eb1d11245f9e5d7f499c0cc5f1e9173e40363996e8d0c8e5fc168f1533a",
+      "worker_duration_sec": 617.16,
+      "sha256": "4306b4f4b443cb344dd1819cdc6b36ede146562b96a4751225187c5d2931a157",
+      "duration_sec": 619.568
     },
     {
       "stage": 3,
       "name": "scenarios-globaux.json",
-      "status": "skipped",
-      "usage": null,
+      "status": "ok",
+      "usage": {
+        "input_tokens": 110581,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24902,
+        "reasoning_output_tokens": 10058
+      },
       "agent": "assembleur-programmes",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "search": false,
-      "prompt_bytes": 365795,
-      "request_sha256": "2bdba9a2b4fff72fec07ea67b94f6c58b1e9b104f8dc90a1850b4fe8d5d3447f",
+      "prompt_bytes": 356669,
+      "request_sha256": "efeb1936be6b6b735015b5e68a712cc5bd1e04811e503a118284cb475ae039c9",
+      "worker_duration_sec": 583.01,
       "conditions_par_programme": {
-        "capacites-essentielles": 25,
-        "liberte-entree-transitions": 23,
-        "bassins-emploi-services": 22,
-        "sobriete-resilience-territoires": 29
+        "solidarites-et-puissance-europeennes": 27,
+        "liberte-de-produire-etat-regalien": 28,
+        "bassins-emploi-et-securite-des-parcours": 29,
+        "temps-partage-et-resilience-territoriale": 25
       },
-      "sha256": "886d1a952e096eb39841b93d4b2d635a0b3904655e75f39d837985eb651c519d",
-      "duration_sec": 0.058
+      "sha256": "4f127b8e8dfccb7ac87f6833c2795a12624f83afc0194d31a9ef894bc26c2e7f",
+      "duration_sec": 585.447
     },
     {
       "stage": 3,
       "name": "scenarios-globaux.md",
       "status": "ok",
       "usage": {
-        "input_tokens": 102815,
-        "cached_input_tokens": 9728,
+        "input_tokens": 98486,
+        "cached_input_tokens": 98432,
         "cache_write_input_tokens": 0,
-        "output_tokens": 29157,
-        "reasoning_output_tokens": 3670
+        "output_tokens": 32469,
+        "reasoning_output_tokens": 3077
       },
       "agent": "assembleur-programmes",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "search": false,
-      "prompt_bytes": 364985,
-      "request_sha256": "9f4f4aeca545ab6465a87294d4775861716e6de67432650407912857a38d197b",
-      "worker_duration_sec": 639.06,
-      "sha256": "3b76469387c3004253822b872e484be28f0c9c4965ba2f2cd9b5b0b8646a956e",
-      "duration_sec": 640.362
+      "prompt_bytes": 349203,
+      "request_sha256": "9d3b0e67f76c79cb559070b146c2bfac28edd8d7682884b6bc91cd8e4118bf25",
+      "worker_duration_sec": 658.76,
+      "sha256": "a7a9f7db12d93bcdcc0c61a955d6fde2027bf33f0e9d2418184e7d34d2ea29bc",
+      "duration_sec": 661.369
     },
     {
       "stage": 3,
       "name": "check_synthese",
       "status": "ok",
       "usage": null,
-      "duration_sec": 0.492
+      "duration_sec": 0.483
     },
     {
       "stage": 4,
       "name": "critique-finale.json",
       "status": "ok",
       "usage": {
-        "input_tokens": 214023,
+        "input_tokens": 201708,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 24126,
-        "reasoning_output_tokens": 10726
+        "output_tokens": 23947,
+        "reasoning_output_tokens": 13278
       },
       "agent": "avocat-du-diable",
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
       "search": false,
-      "prompt_bytes": 814016,
-      "request_sha256": "3ca766ca0a076aa24b3f768f8e9ed22cff206d0e4da89abe9b7f3a5f60d8bf70",
-      "worker_duration_sec": 519.68,
-      "sha256": "774d3cceba4109e56fc53a9b0f7cb2386368ecbf097a8f3df2dfac79ad4cda75",
-      "duration_sec": 521.11
+      "prompt_bytes": 759194,
+      "request_sha256": "cca63712ebb96b1e65e5a6a02d2d514f7c5eb3b952fb96e39043ce328186bc95",
+      "worker_duration_sec": 526.46,
+      "sha256": "e5dca1e22b7942291cc74ea808a61cf28cb22aeeace493dd0ca5ba6c87f70896",
+      "duration_sec": 528.207
     },
     {
       "stage": 4,
       "name": "correction-differentielle.json",
       "status": "ok",
       "usage": {
-        "input_tokens": 201896,
+        "input_tokens": 196507,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 22358,
-        "reasoning_output_tokens": 2547
+        "output_tokens": 9238,
+        "reasoning_output_tokens": 4009
       },
       "agent": "assembleur-programmes",
       "model": "gpt-6.3-astra",
       "effort": "high",
       "search": false,
-      "prompt_bytes": 782335,
-      "request_sha256": "81a55ae451ea4e3b00bf2de7ffe922a0503edea7aa85f8175b7979e3615f90b1",
-      "worker_duration_sec": 456.08,
-      "sha256": "7d010143eefe786a60d04a44ae3e8b9302e463a42dfc6219bb322c4689dbeec0",
-      "duration_sec": 457.955
+      "prompt_bytes": 760856,
+      "request_sha256": "aa8d76b320966aea5a5813705d1c2b85738c8631fa872620d85165bec3bf89e4",
+      "worker_duration_sec": 194.43,
+      "sha256": "2c2a2bc20a688395ee8a1b8ed17ecd85464140a672994d58aeac21a2d56a041f",
+      "duration_sec": 197.032
     },
     {
       "stage": 4,
       "name": "check_synthese_final",
+      "status": "ok",
+      "usage": null,
+      "duration_sec": 1.654
+    },
+    {
+      "stage": 4,
+      "name": "publication",
       "status": "failed",
       "usage": null,
-      "error": "Non résolus : ['B01 — Le tendanciel national détaillé, les assiettes fiscales et les crédits effectivement annulables manquent pour démontrer le redressement primaire. Les trajectoires corrigées restent conditionnelles.', 'B02 — Le calendrier de la première paire est rétabli. Les échéanciers détaillés des autres équipements et les coûts d’exploitation par site ne figurent pas dans les extraits.', 'B03 — Les assiettes et barèmes des trois produits contestés restent insuffisamment documentés. Le financement prudent les exclut.', 'B04 — Aucun inventaire des aides effectivement supprimables ne permet de certifier les annulations. La suppression de C3S reste suspendue à leur constatation.', 'B05 — La ventilation annuelle du CIR et des exonérations reste à établir. La série proposée réconcilie le cumul sectoriel sous une convention explicite.', 'B08 — Les volumes par catégorie, les deux tarifs du vin et les assiettes de bière, prémix et jeux restent inconnus. Le financement prudent exclut leurs produits.', 'B09 — Les délibérations locales, les dépenses facultatives supprimables et les coûts de remplacement restent inconnus.', 'B10 — La perte d’amendes incluse dans le produit associatif net ne peut être isolée. Le besoin prudent demeure un minimum.', 'B11 — La portée juridique de l’exception applicable aux activités collectives ne peut être établie sur les seules pièces. L’expérimentation reste suspendue.', 'B12 — Les dépenses et recettes propres à la première phase du monopole ne sont pas ventilées. Son coût net demeure une variable explicite.', 'B13 — Les assiettes financières effectivement recouvrables après franchise et arbitrages restent inconnues. Les simulations proposées sont des tests de seuil.', 'B14 — Les puissances, durées d’utilisation, tarifs et coûts par réseau ne permettent pas de certifier les ventes de chaleur et la couverture des exploitants.']",
-      "duration_sec": 0.028
+      "error": "Périmètre des corrections divergent",
+      "duration_sec": 0.894
     }
   ],
   "usage": {
-    "input_tokens": 518734,
-    "cached_input_tokens": 9728,
+    "input_tokens": 3363504,
+    "cached_input_tokens": 2664864,
     "cache_write_input_tokens": 0,
-    "output_tokens": 75641,
-    "reasoning_output_tokens": 16943
+    "output_tokens": 152439,
+    "reasoning_output_tokens": 44679
   },
-  "duration_sec": 1620.408,
-  "fingerprint": "21c98df5ead03daf6ea5ed43eed6e21a040a7c9417affd323d5d07172769ea5a",
-  "references_sans_url": [
-    {
-      "theme_id": "05-logement-urbanisme",
-      "champ": "diagnostic_france.chiffres_cles[2]",
-      "source": "SDES (Sitadel3)"
-    },
-    {
-      "theme_id": "05-logement-urbanisme",
-      "champ": "diagnostic_france.chiffres_cles[3]",
-      "source": "USH (RPLS) et Cour des comptes (RPA 2026)"
-    },
-    {
-      "theme_id": "05-logement-urbanisme",
-      "champ": "diagnostic_france.chiffres_cles[4]",
-      "source": "ONRE / SDES"
-    },
-    {
-      "theme_id": "05-logement-urbanisme",
-      "champ": "service_public_foncier.benchmarks_references[2]",
-      "source": "BWO (Suisse) et OCDE Economic Surveys"
-    },
-    {
-      "theme_id": "05-logement-urbanisme",
-      "champ": "subsidiarite_incitative.benchmarks_references[0]",
-      "source": "MEF Italie et Fitch Ratings (2024)"
-    }
-  ],
-  "audit_sha256": "9234bedef11e10881c4139eff42b6498918391ffcc657bcdc2a933551b24e690",
-  "workdir": "run-e8cc4e47c16f4ddfa2ffb6ad902be45a",
+  "duration_sec": 3393.757,
+  "fingerprint": "e39dd3935c113faebd383d6cce3540e5023c59adf80e45808431cab4bff8bf14",
+  "references_sans_url": [],
+  "audit_sha256": "37805c9e8d0b78996c08dad51ff450686a973eb2365d2850292f04c1ed811f4a",
+  "workdir": "run-c2cbba82c89f4ae9aaecec683d83a7b5",
   "previous_usage": {
-    "input_tokens": 6252119,
-    "cached_input_tokens": 5920271,
+    "input_tokens": 2633416,
+    "cached_input_tokens": 1886617,
     "cache_write_input_tokens": 0,
-    "output_tokens": 129679,
-    "reasoning_output_tokens": 23226
+    "output_tokens": 186379,
+    "reasoning_output_tokens": 40593
   },
-  "blocking_issues": 14,
-  "warnings": 22,
+  "blocking_issues": 4,
+  "warnings": 18,
+  "published": {
+    "_input_audit.json": "37805c9e8d0b78996c08dad51ff450686a973eb2365d2850292f04c1ed811f4a",
+    "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
+    "rapport-interdependances.md": "1c7a3796a63febce6b07b45ba9398c81e6b4f774d5209a7c8082a0a3ea467c09",
+    "modele-macro.json": "fd080f1054b830aa822cb0dc76d9f9217aaa75520f00b4768864d8ced58b8b86",
+    "coherence-budgetaire.md": "4306b4f4b443cb344dd1819cdc6b36ede146562b96a4751225187c5d2931a157",
+    "scenarios-globaux.json": "05a302661a5a0d40d227d013094e49fd2a88e38250ee2b1f40a2d8d1a7e91d81",
+    "scenarios-globaux.md": "93089f7f9cc80065fe2c1015e17548b4676d5128b5d45b8c26a4e4f723be6097",
+    "critique-finale.json": "aa962248346af8deb18cfa3a76dbd50caebc3242b3a5ea901f94cc4b4b37dd8a"
+  },
   "exit_code": 1,
-  "error": "Non résolus : ['B01 — Le tendanciel national détaillé, les assiettes fiscales et les crédits effectivement annulables manquent pour démontrer le redressement primaire. Les trajectoires corrigées restent conditionnelles.', 'B02 — Le calendrier de la première paire est rétabli. Les échéanciers détaillés des autres équipements et les coûts d’exploitation par site ne figurent pas dans les extraits.', 'B03 — Les assiettes et barèmes des trois produits contestés restent insuffisamment documentés. Le financement prudent les exclut.', 'B04 — Aucun inventaire des aides effectivement supprimables ne permet de certifier les annulations. La suppression de C3S reste suspendue à leur constatation.', 'B05 — La ventilation annuelle du CIR et des exonérations reste à établir. La série proposée réconcilie le cumul sectoriel sous une convention explicite.', 'B08 — Les volumes par catégorie, les deux tarifs du vin et les assiettes de bière, prémix et jeux restent inconnus. Le financement prudent exclut leurs produits.', 'B09 — Les délibérations locales, les dépenses facultatives supprimables et les coûts de remplacement restent inconnus.', 'B10 — La perte d’amendes incluse dans le produit associatif net ne peut être isolée. Le besoin prudent demeure un minimum.', 'B11 — La portée juridique de l’exception applicable aux activités collectives ne peut être établie sur les seules pièces. L’expérimentation reste suspendue.', 'B12 — Les dépenses et recettes propres à la première phase du monopole ne sont pas ventilées. Son coût net demeure une variable explicite.', 'B13 — Les assiettes financières effectivement recouvrables après franchise et arbitrages restent inconnues. Les simulations proposées sont des tests de seuil.', 'B14 — Les puissances, durées d’utilisation, tarifs et coûts par réseau ne permettent pas de certifier les ventes de chaleur et la couverture des exploitants.']",
-  "finished_at": "2026-12-22T12:32:30+00:00"
+  "error": "Périmètre des corrections divergent",
+  "finished_at": "2026-12-24T16:56:58+00:00"
 }

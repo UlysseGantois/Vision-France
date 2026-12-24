@@ -1,33 +1,33 @@
 {
   "theme_id": "06-travail-retraites",
   "modele": "gpt-6.3-astra",
-  "effort": "xhigh",
+  "effort": "high",
   "axes": {
     "rigueur_empirique": {
       "note": 4,
-      "justification": "Les §§ 2.2, 3.1 à 3.3 et 6.3 distinguent observations, résultats d’évaluation, projections et arbitrages de valeur. La comparaison des estimations Unédic et IPP précise les populations touchées. Le § 4 refuse d’attribuer toute la hausse française de l’emploi senior à la réforme. Les signes positifs retenus pour le PIB de V1 et V3 dans le manifeste dépassent toutefois les éléments présentés sur les gains nets de productivité. Les références externes n’ont pas été contrôlées dans cette revue."
+      "justification": "Les §§ 2.2 et 3.1 distinguent soigneusement populations, périodes, corrélations et effets causaux. La méta-analyse sur la formation et les contre-exemples danois et britannique du § 3.3 éclairent les arbitrages. Deux limites documentaires persistent au § 6.3, notamment le coefficient français de baisse des allocations de 18 %. Évaluation fondée sur les pièces fournies, sans vérification externe des références."
     },
     "differenciation_variantes": {
       "note": 5,
-      "justification": "La matrice du § 5.1 se traduit par des conditions d’accès et des porteurs de risque distincts. V1 finance la personne après rupture. En V3, le CDI et la réservation ferme des heures conditionnent la formation cofinancée par les employeurs (§ 5.4). V2 ouvre le diagnostic indépendamment des primes et de la branche, tandis que les congés de V4 dépendent de rémunérations converties. Ces frontières répondent aux deux risques de redondance du § 8 de la critique et se retrouvent dans les mécanismes du manifeste."
+      "justification": "La matrice du § 5.1 oppose quatre véritables visions de société à échelle présidentielle. V1 privilégie les 32 heures, V2 la retraite à 62 ans par répartition, V3 la prolongation de carrière avec capitalisation obligatoire et V4 la sécurité du revenu pendant les transitions professionnelles. Les droits, les instruments dominants et les porteurs du risque diffèrent réellement. Aucune micro-neutralisation financière artificielle autour de zéro. Les soldes centraux atteignent respectivement −9,25, +2,49, −2,05 et −3,40 Md€ par an, avec 10 Md€ supplémentaires d’épargne privée en V3."
     },
     "transposabilite_france": {
       "note": 4,
-      "justification": "Les §§ 3.2, 5.3 et 5.4 distinguent le report britannique de la pension d’un aménagement horaire français et la permanence du contrat espagnol de la continuité de la paie. V2 chiffre les besoins par bassin et V3 éprouve la réserve sur deux comptes français. La faisabilité territoriale reste incertaine. Les 100 secteurs de charge égale de V2 sont simulés et les bilans de 2020 et 2022 de V3 ne renseignent ni la concentration réelle des clients ni le nombre de structures admissibles."
+      "justification": "Le § 3.2 explicite les résultats étrangers, leurs effets secondaires et les différences institutionnelles françaises. Les §§ 5.2 à 5.5 précisent les véhicules juridiques, les responsabilités administratives et les recours. Le § 6.2 identifie les dépendances sectorielles pertinentes. La capacité effective à recruter 240 000 ETP de relève en V1 et à fournir 800 000 formations supplémentaires en V4 reste toutefois insuffisamment établie par métier et territoire."
     },
     "integration_avocat_du_diable": {
       "note": 4,
-      "justification": "A2 et A7 conduisent au recalcul de la tranche salariale, à la réduction des volumes et à la déduction de l’IS au § 5.2. B2.3 distingue liquidation provisoire et définitive. C2.3 fait retirer les économies fictives. D2.2 et D7 conduisent à retenir 0,540 Md€ de versements en 2032 et à suspendre la consolidation avant avis de classement. Le manifeste conserve ces réserves. Une objection d’A2.3 reste partiellement ouverte. Le relais moyen réduit à 2 100 € détermine l’excédent central sans rapprochement des dossiers d’indemnisation, même si le scénario à 4 000 € est aussi publié."
+      "justification": "Les objections bloquantes ont entraîné des corrections substantielles. Face au § 5.1 de la critique, le dossier § 5.4 reporte le premier effet démographique à 2033 et remplace le surplus initial de 3,35 Md€ par un déficit de 2,05 Md€ en 2032. Le § 5.2 finance les 100 000 relèves manquantes et le § 5.5 double les places de formation tout en neutralisant le rendement central du bonus-malus. L’objection du § 4.2 sur les liquidations par génération reste partiellement traitée, la microsimulation étant encore annoncée."
     },
     "credibilite_chiffrage": {
       "note": 3,
-      "justification": "Les tableaux des §§ 5.2 à 5.5 et les soldes du manifeste concordent. En V1, 102,3504 Md€ × 0,40 % × 87,5 % − 0,3376 donne +0,0206 Md€. En V2, les quatre profils donnent 0,192 Md€ de transferts et le seuil de financement vaut (0,332 + 0,045) / 2 % = 18,85 Md€. Aucun double compte repéré sur la réserve privée de V3, les versements conditionnels de V4 ou l’amorçage au § 6.1. La base centrale de V2 est toutefois reconstruite à partir de clés choisies pour reproduire 24 Md€. À charges constantes, les assiettes basses inversent le signe des deux excédents. Les engagements pluriannuels de V2 en cas d’arrêt du pilote restent sans échéancier budgétaire."
+      "justification": "Les calculs directs sont reproductibles et concordent avec le manifeste. En V1 (§ 5.2), 240 000 × 50 000 € donnent 12 Md€ de relève. Les recettes atteignent 0,02 × 45 + 0,005 × 760 = 4,70 Md€, pour 13,95 Md€ de dépenses et un besoin résiduel de 9,25 Md€. Le périmètre public consolidé, les flux privés de V3 et les intérêts sont distingués. Les assiettes fiscales, les six mois moyens de liquidation anticipée en V2 et les écarts moyens de cotisations en V4 restent hypothétiques. Le financement durable du déficit de V1 et les engagements de retraite après 2032 demeurent insuffisamment documentés."
     }
   },
   "verdict": "SOLID",
   "defauts_majeurs": [
-    "V1, § 5.2 et critique A2.3. Apparier les mois de formation aux droits France Travail effectivement servis et publier la distribution des durées et des compléments. À recettes centrales, passer de 2 100 à 4 000 € par stagiaire fait basculer le solde de +0,0206 à −0,0098 Md€. Fixer le plafond d’admissions à partir du coût résiduel observé.",
-    "V2, § 5.3 et critique B2.1 à B2.2. Remplacer les clés conventionnelles de répartition par les effectifs uniques et dépassements par centile après appariement fiscal interrégimes. Vérifier le franchissement du seuil de 18,85 Md€ et simuler séparément le barème de repli au niveau du foyer.",
-    "V2, § 5.3, calendrier et cohortes. Chiffrer la sortie sans généralisation après 2031. Avec les entrées de janvier et les droits de trois ans retenus, il reste 24 000 équivalents année pleine à servir en 2032 puis 16 000 en 2033, soit 0,192 Md€ de prestations cumulées à 4 800 €, hors suivi et pertes sociales. Préciser les crédits et le devenir du prélèvement dans ce scénario."
+    "V1 — Établir le périmètre des 2,56 millions d’ETP exposés, décliner les recrutements par qualification et territoire à chaque palier et présenter une trajectoire de financement du besoin récurrent de 9,25 Md€.",
+    "V2 — Produire une microsimulation mensuelle par génération et régime jusqu’en 2037, intégrant proratisation, complémentaires, droits familiaux, décès et cotisations perdues. Vérifier également les 30 Md€ de fractions excédentaires imposables avant de mobiliser le surplus central.",
+    "V4 — Appliquer le nouveau barème et le bonus-malus aux déclarations individuelles de paie en différence avec les règles de 2026. Publier les coûts marginaux par tranche et justifier les assiettes centrales de 250 et 300 Md€ ainsi que la capacité territoriale de formation."
   ]
 }

@@ -108,10 +108,10 @@ Planifie les contrôles avant engagement dans le calendrier et les ajustements. 
 le risque de non-réalisation dans le financement. Un prérequis conditionnel reste à lever.
 En cas de doute, reprends une sélection témoin intacte. Le script ajoutera budget,
 conditions_suspensives et corrections_appliquees. Ne fournis aucun total alternatif.""",
-    BOOK: """Rédige les quatre méta-programmes du JSON validé. Précise les préalables au déploiement
-et leurs replis, sans tenir un vote, une recette ou une autorisation pour acquis. Développe les choix et ajustements,
-le financement, le passage SEC/trésorerie, la trajectoire de dette, An 1 à An 5 et chaque talon
-d'Achille. Renvoie à l'annexe pour les 18 IDs et les totaux budgétaires exacts de chacun.
+    BOOK: """Rédige les quatre méta-programmes du JSON validé selon une architecture en deux couches :
+- **Couche 1 (en tête de chaque programme et de la comparaison initiale)** : vision de société, promesse collective à horizon 2037, arbitrages de valeurs, gagnants/perdants, vulnérabilité sociétale et institutionnelle du talon d'Achille.
+- **Couche 2 (stress-test financier et opérationnel, intégralement préservé)** : préalables au déploiement et replis (sans tenir un vote, une recette ou une autorisation pour acquis), choix et ajustements, financement, passage SEC/trésorerie, trajectoire de dette, An 1 à An 5 et volet budgétaire du talon d'Achille.
+Renvoie à l'annexe pour les 18 IDs et les totaux budgétaires exacts de chacun.
 Cette annexe sera ajoutée automatiquement, ne la rédige pas. N'arrondis ni ne recopie les totaux.""",
     REVIEW: """Adapte tes six angles de critique à chacun des quatre programmes complets.
 Vérifie que le calendrier et le financement respectent les conditions suspensives et leurs replis.
@@ -221,6 +221,32 @@ def compact(data):
     return json.dumps(data, ensure_ascii=False, default=decimal_number, separators=(",", ":"))
 
 
+def _extract_critique_handoffs(themes, field_name):
+    """Extrait la section `## Résumé structuré (handoff)` (ou le champ ciblé) de `notes/04_critique.md`."""
+    extracted = {}
+    for tid in themes:
+        p = ROOT / "themes" / tid / "notes" / "04_critique.md"
+        if not p.is_file():
+            continue
+        lines = p.read_text(encoding="utf-8-sig").splitlines()
+        in_handoff = False
+        block = []
+        for line in lines[:80]:
+            s = line.strip()
+            if s.lower().startswith("## résumé structuré"):
+                in_handoff = True
+                continue
+            if in_handoff and s.startswith("## "):
+                break
+            if in_handoff and s:
+                block.append(s)
+        if not block:
+            continue
+        matching = [b for b in block if field_name in b.lower()]
+        extracted[tid] = matching if matching else block[:10]
+    return extracted
+
+
 def input_context(name, directory):
     """Transmettre les pièces utiles sur stdin, sans supposer un accès shell du modèle."""
     audit = read_json(directory / AUDIT)
@@ -230,6 +256,14 @@ def input_context(name, directory):
         parts.append(matrix_context(audit))
     elif name in (REPORT, MACRO, SCENARIOS, REVIEW, FIX):
         parts.append("Conditions Dxxx\n" + compact(audit["dependances_bloquantes"]))
+    if name in (MATRIX, REPORT):
+        handoffs_inter = _extract_critique_handoffs(audit["themes"], "angles_morts_intersectoriels")
+        if handoffs_inter:
+            parts.append("Extraits `angles_morts_intersectoriels` (notes/04_critique.md)\n" + compact(handoffs_inter))
+    if name in (MACRO, COHERENCE):
+        handoffs_chif = _extract_critique_handoffs(audit["themes"], "risques_chiffrage")
+        if handoffs_chif:
+            parts.append("Extraits `risques_chiffrage` (notes/04_critique.md)\n" + compact(handoffs_chif))
     if name in (MACRO, COHERENCE, REVIEW):
         parts.append("Pré-détection à instruire\n" + compact(audit["assiettes_partagees"]))
 
