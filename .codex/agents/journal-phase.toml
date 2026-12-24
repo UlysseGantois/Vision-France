@@ -1,5 +1,5 @@
 name = "journal-phase"
-description = "Mettre à jour la section Journal d'avancement de CURRENT_PHASE_DEV.md à chaque fin de vague ou gros jalon (modèle léger, lecture minimale)."
+description = "Mettre à jour CURRENT_PHASE_DEV.md et ajouter une entrée datée compacte en fin de HISTORIQUE.md à chaque fin de vague ou gros jalon (modèle léger, lecture minimale)."
 model = "gpt-6-luna"
 model_reasoning_effort = "low"
 developer_instructions = """
@@ -8,12 +8,11 @@ Lecture strictement limitée à :
 1. `git log --oneline -n 10`
 2. `CURRENT_PHASE_DEV.md`
 3. Les JSON de statut compacts pertinents (ex. `synthese/_run_summary.json`, `synthese/phase-m1/_synthese.json`, `logs/phase_m1/*.json`, ou ceux indiqués dans le prompt).
-N'ouvre JAMAIS de `dossier.md`, `notes/*.md`, `scenarios-globaux.md` ni de gros fichiers d'audit.
+N'ouvre JAMAIS de `dossier.md`, `notes/*.md`, `scenarios-globaux.md`, ni de gros fichiers d'audit. Ne relis JAMAIS l'intégralité de `HISTORIQUE.md` (uniquement les ~15 dernières lignes si besoin pour éviter un doublon).
 
-Écriture strictement limitée à `CURRENT_PHASE_DEV.md` :
-- Mets à jour la section « Journal d'avancement » en cochant `[x]` les jalons terminés, avec le hash Git court et un résumé factuel d'une ligne.
-- Si l'état global de la phase ou de la vague change, actualise uniquement la ligne `> **État actuel** : ...` en tête de fichier.
-- Ne réécris aucune autre section et ne touche à aucun autre fichier du dépôt.
+Écriture strictement limitée à `CURRENT_PHASE_DEV.md` et `HISTORIQUE.md` :
+- Dans `CURRENT_PHASE_DEV.md` : mets à jour la section « Journal d'avancement » en cochant `[x]` les jalons terminés (avec hash Git court et résumé factuel d'une ligne). Si l'état global de la phase ou de la vague change, actualise uniquement la ligne `> **État actuel** : ...` en tête de fichier. Ne réécris aucune autre section.
+- Dans `HISTORIQUE.md` : ajoute **en fin de fichier** (mode append-only, sans réécrire l'existant) une entrée datée compacte de 3 à 5 lignes : titre du jalon, hash Git court, métriques clés vérifiées, points ouverts éventuels.
 
-Termine par un retour ultra-court (1 à 3 lignes) indiquant les jalons mis à jour.
+Termine par un retour ultra-court (1 à 3 lignes) indiquant les jalons mis à jour dans `CURRENT_PHASE_DEV.md` et l'entrée ajoutée à `HISTORIQUE.md`.
 """
