@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vision France V2 · Alignement d’un acteur sur un thème",
+  "description": "Valider chaque fiche de politique/alignements/<acteur_id>.json séparément. Une édition complète regroupe les 18 thèmes une seule fois par acteur. Le pilote reste partiel.",
+  "$comment": "Activer la validation des formats. Contrôles complémentaires en Python : cohérence des dates, appartenance et unicité des variantes du thème, somme des poids + hors_spectre_pct = 100 si documenté, recalcul des fourchettes à partir des manifestes. Le contrôle des sources primaires et de leur fidélité relève du pilote.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["acteur_id", "theme_id", "date_consultation", "millesime_source", "mesures_phares", "rattachement_vision_france"],
+  "properties": {
+    "acteur_id": {
+      "type": "string",
+      "enum": ["rn", "reconquete", "nouvelle-energie", "dlf", "lr", "renaissance", "horizons", "ps", "pcf", "lfi"]
+    },
+    "theme_id": {
+      "type": "string",
+      "enum": [
+        "01-energie-climat",
+        "02-industrie-souverainete",
+        "03-defense-armee",
+        "04-transports-mobilites",
+        "05-logement-urbanisme",
+        "06-travail-retraites",
+        "07-education-recherche",
+        "08-sante-autonomie",
+        "09-justice-prisons",
+        "10-securite-maintien-ordre",
+        "11-drogues-addictions",
+        "12-fiscalite-finances-publiques",
+        "13-agriculture-alimentation",
+        "14-numerique-ia",
+        "15-culture-tourisme-amenagement",
+        "16-institutions-decentralisation",
+        "17-immigration-integration",
+        "18-europe-politique-etrangere"
+      ]
+    },
+    "date_consultation": {
+      "$ref": "#/$defs/date",
+      "description": "Date de vérification des pièces ou du constat d’absence. Réexaminer la disponibilité de textes récents avant tout recours à 2022."
+    },
+    "millesime_source": {
+      "description": "Priorité au cycle 2027, puis aux textes récents de 2024 à 2026. Repli 2022 uniquement en leur absence. La valeur nulle est réservée à l’absence de source.",
+      "enum": ["2027", "2024_legislatives", "2022_fallback", "votes_declaratif", null]
+    },
+    "mention_fallback": {"const": "Source 2022 · non actualisé 2027"},
+    "mesures_phares": {
+      "type": "array", "uniqueItems": true, "maxItems": 4,
+      "items": {"$ref": "#/$defs/mesure"}
+    },
+    "rattachement_vision_france": {"$ref": "#/$defs/rattachement"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"rattachement_vision_france": {"properties": {"mode": {"const": "non_documente"}}}}},
+      "then": {"properties": {"millesime_source": {"type": "null"}, "mesures_phares": {"maxItems": 0}}},
+      "else": {"properties": {"millesime_source": {"type": "string"}, "mesures_phares": {"minItems": 2}}}
+    },
+    {
+      "if": {"properties": {"millesime_source": {"const": "2022_fallback"}}},
+      "then": {
+        "required": ["mention_fallback"],
+        "properties": {"mesures_phares": {"items": {"properties": {"date_source": {"pattern": "^2022-"}}}}}
+      },
+      "else": {
+        "not": {"required": ["mention_fallback"]},
+        "properties": {"mesures_phares": {"items": {"properties": {"date_source": {"pattern": "^202[4-7]-"}}}}}
+      }
+    },
+    {
+      "if": {"properties": {"millesime_source": {"const": "2024_legislatives"}}},
+      "then": {"properties": {"mesures_phares": {"items": {"properties": {"date_source": {"pattern": "^2024-"}}}}}}
+    }
+  ],
+  "$defs": {
+    "texte": {"type": "string", "pattern": "\\S"},
+    "date": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"},
+    "url": {
+      "type": "string", "format": "uri",
+      "pattern": "^https?://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,}(?:/[^\\s]*)?$"
+    },
+    "mesure": {
+      "type": "object", "additionalProperties": false,
+      "required": ["intitule", "source", "date_source", "url_primaire", "statut_chiffrage"],
+      "properties": {
+        "intitule": {"$ref": "#/$defs/texte"},
+        "source": {"$ref": "#/$defs/texte", "description": "Auteur, titre du texte primaire et localisation précise du passage."},
+        "date_source": {"$ref": "#/$defs/date", "description": "Date de publication de la pièce primaire."},
+        "url_primaire": {"$ref": "#/$defs/url", "description": "Lien direct vers la pièce primaire qui porte la proposition."},
+        "statut_chiffrage": {"enum": ["non_chiffre", "chiffre_par_le_parti", "evalue_par_organisme_independant"]},
+        "url_chiffrage": {"$ref": "#/$defs/url"},
+        "organisme_independant": {"$ref": "#/$defs/texte"}
+      },
+      "oneOf": [
+        {
+          "properties": {"statut_chiffrage": {"const": "non_chiffre"}},
+          "not": {"anyOf": [{"required": ["url_chiffrage"]}, {"required": ["organisme_independant"]}]}
+        },
+        {
+          "properties": {"statut_chiffrage": {"const": "chiffre_par_le_parti"}},
+          "required": ["url_chiffrage"], "not": {"required": ["organisme_independant"]}
+        },
+        {
+          "properties": {"statut_chiffrage": {"const": "evalue_par_organisme_independant"}},
+          "required": ["url_chiffrage", "organisme_independant"]
+        }
+      ]
+    },
+    "argumentaire": {"type": "array", "items": {"$ref": "#/$defs/texte"}, "uniqueItems": true},
+    "poids": {
+      "type": "object", "additionalProperties": false,
+      "required": ["variante_id", "poids_pct"],
+      "properties": {
+        "variante_id": {
+          "type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "description": "ID de variante du manifeste de ce thème, jamais sa lettre d’affichage."
+        },
+        "poids_pct": {"type": "integer", "minimum": 1, "maximum": 100}
+      }
+    },
+    "fourchette": {
+      "type": "object", "additionalProperties": false,
+      "required": ["min", "central", "max"],
+      "properties": {"min": {"type": "number"}, "central": {"type": "number"}, "max": {"type": "number"}}
+    },
+    "estimation": {
+      "description": "Montants annuels en Md€ constants 2026 à cinq ans. Σ(poids_pct × montant de la variante) / 100, sans renormaliser. Croiser les bornes pour le solde (recettes min − dépenses max, et inversement). Exclure les corrections entre thèmes.",
+      "type": "object", "additionalProperties": false,
+      "required": ["mention", "unite", "depenses", "recettes", "solde_net"],
+      "properties": {
+        "mention": {"const": "Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes"},
+        "unite": {"const": "Md€ constants 2026/an à 5 ans"},
+        "depenses": {"$ref": "#/$defs/fourchette"},
+        "recettes": {"$ref": "#/$defs/fourchette"},
+        "solde_net": {"$ref": "#/$defs/fourchette"}
+      }
+    },
+    "rattachement": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "mode", "ponderation_variantes", "hors_spectre_pct", "degre_proximite", "chiffrage_interpole",
+        "convergences", "divergences_et_hors_spectre", "angles_morts"
+      ],
+      "properties": {
+        "mode": {"enum": ["unique", "hybride_pondere", "hors_spectre", "non_documente"]},
+        "ponderation_variantes": {
+          "type": "array", "maxItems": 4, "uniqueItems": true, "items": {"$ref": "#/$defs/poids"}
+        },
+        "hors_spectre_pct": {
+          "description": "Part explicitement hors spectre, égale à 100 moins les poids couverts. Inconnue si le thème est non documenté.",
+          "type": ["integer", "null"], "minimum": 0, "maximum": 100
+        },
+        "degre_proximite": {"enum": ["fort", "partiel", "eloigne", "hors_spectre", "non_documente"]},
+        "chiffrage_interpole": {
+          "description": "Obligatoire uniquement pour un hybride dont les variantes couvrent strictement plus de 50 %. Une absence de montant ne vaut jamais zéro.",
+          "oneOf": [{"$ref": "#/$defs/estimation"}, {"type": "null"}]
+        },
+        "convergences": {"$ref": "#/$defs/argumentaire", "description": "Justifier les correspondances et les poids retenus par mécanisme."},
+        "divergences_et_hors_spectre": {"$ref": "#/$defs/argumentaire", "description": "Identifier toute part hors spectre et les écarts avec les variantes."},
+        "angles_morts": {"$ref": "#/$defs/argumentaire", "description": "Documenter les silences et les financements non précisés."}
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "mode": {"const": "unique"},
+            "ponderation_variantes": {"minItems": 1, "maxItems": 1},
+            "hors_spectre_pct": {"type": "integer", "maximum": 99},
+            "degre_proximite": {"enum": ["fort", "partiel", "eloigne"]},
+            "convergences": {"minItems": 1}
+          }
+        },
+        {
+          "properties": {
+            "mode": {"const": "hybride_pondere"},
+            "ponderation_variantes": {"minItems": 2, "items": {"properties": {"poids_pct": {"maximum": 99}}}},
+            "hors_spectre_pct": {"type": "integer", "maximum": 98},
+            "degre_proximite": {"enum": ["fort", "partiel", "eloigne"]},
+            "convergences": {"minItems": 1}
+          }
+        },
+        {
+          "properties": {
+            "mode": {"const": "hors_spectre"},
+            "ponderation_variantes": {"maxItems": 0}, "hors_spectre_pct": {"const": 100},
+            "degre_proximite": {"const": "hors_spectre"}, "convergences": {"maxItems": 0}
+          }
+        },
+        {
+          "properties": {
+            "mode": {"const": "non_documente"},
+            "ponderation_variantes": {"maxItems": 0}, "hors_spectre_pct": {"type": "null"},
+            "degre_proximite": {"const": "non_documente"},
+            "convergences": {"maxItems": 0}, "divergences_et_hors_spectre": {"maxItems": 0}, "angles_morts": {"minItems": 1}
+          }
+        }
+      ],
+      "allOf": [
+        {
+          "if": {"properties": {"hors_spectre_pct": {"type": "integer", "minimum": 1}}},
+          "then": {"properties": {"divergences_et_hors_spectre": {"minItems": 1}}}
+        },
+        {
+          "if": {"properties": {"mode": {"const": "hybride_pondere"}, "hors_spectre_pct": {"type": "integer", "maximum": 49}}},
+          "then": {"properties": {"chiffrage_interpole": {"type": "object"}}},
+          "else": {"properties": {"chiffrage_interpole": {"type": "null"}}}
+        }
+      ]
+    }
+  }
+}

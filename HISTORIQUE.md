@@ -112,3 +112,9 @@ Volumes cumulés observés dans `~/.codex/sessions` (66 journaux, 3 fils princip
 - L’audit `cab9e28` réindexe avec `--reuse-http` 1 519 URL actives du relevé de 1 600 URL de la vague 4, sans nouvelle mesure HTTP.
 - Le jury maintient la synthèse provisoire (`synthese/jury/synthese.json`, SHA-256 vérifiés, `A_RENFORCER`). Les ventilations, calendriers et financements restent à préciser.
 - Les 5 profils sont validés (`fd101d3`). La Phase 0 V2 reste à démarrer.
+
+## Phase 0 V2 · Clôture technique du 24 décembre 2026
+- Le jalon `ecf0706` figure dans le bundle local. La branche reste sur `897c05f`, sans commit dans le dépôt ni envoi distant.
+- La spécification V2 fixe la navigation 4+1, trois profondeurs et huit arbitrages. Le schéma JSON Schema 2020-12 couvre les 18 thèmes.
+- Les 28 tests de contrat passent pour 10 acteurs, dont DLF à évaluer. Le minimum des 40 contrastes mesurés est de 5,53:1.
+- La collecte politique et le développement React restent en attente. Le démarrage de la Phase 1 dépend de la validation explicite du cadrage.

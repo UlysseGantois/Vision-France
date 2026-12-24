@@ -1,87 +1,51 @@
-# CURRENT_PHASE_DEV.md — Phase -1 (Exécution Option A) : Recadrage éditorial & rééquilibrage vision / finances
+# Vision France V2 · Phase 1 — Refonte UX & Indicateurs
 
-> **Rôle de ce fichier** : brief opérationnel vivant et autosuffisant pour l’orchestrateur **`Gemini Neon (Medium)`** (`agy`).  
-> **Branche Git active** : `feat/v2-recadrage-ux-politique` *(renommée depuis `feat/v2-ux-programmes-politiques`)*.  
-> **État actuel** : **Phase -1 techniquement close le 24 décembre 2026** sur `feat/v2-recadrage-ux-politique`. La synthèse reste provisoire (`A_RENFORCER`). Prochaine étape, **Phase 0 V2**, à démarrer.
-> **Périmètre interdit** : aucune modification dans `web/`, `politique/`, `HISTORIQUE.md` ou `TECHNICAL.md` (ces deux derniers portent des modifications locales de l’utilisateur).
+> **Branche** `feat/v2-recadrage-ux-politique` · **Orchestration** Gemini Neon / medium (`agy`).
+> **État actuel** La Phase 0 V2 est livrée en local. La Phase 1 attend la validation explicite du cadrage et n’a pas démarré.
+> **But** En moins de 30 secondes, un nouveau lecteur sait ce qu’il peut comprendre, comparer ou composer. Chaque chiffre, critique et hypothèse reste accessible à la demande.
 
----
+## 1. Point de départ
 
-## 1. État acquis (ne pas refaire)
+- Lire [la spécification V2](web/DESIGN_SPEC.md) §§ 1–5 et 7–9, [la feuille de route](ROADMAP.md) §§ 2–4 et 7–8, [le fonctionnement du site](TECHNICAL.md) §§ 5–6 et [les types](web/src/types.ts). Le § 6 de la spécification décrit la Phase 3.
+- La Phase −1 a livré 18 thèmes, 72 variantes et 4 scénarios de 18 choix. La synthèse reste provisoire (`A_RENFORCER`), notamment sur les ventilations, calendriers et financements. Conserver les limites publiées. Calculer les compteurs d’après l’édition compilée, sans figer les anciens effectifs de la feuille de route.
+- Les [acteurs](politique/acteurs.json) et le [schéma d’alignement](schemas/alignement_politique.schema.json) sont des contrats pour la suite. **Aucune collecte, aucun rattachement, aucune commande partisane en Phase 1.** La décision sur DLF appartient au pilote 2A.
+- **Périmètre de travail après validation** · Interface, compilation et tests dans `web/`, documentation de suivi aux jalons. Préserver `themes/`, `synthese/`, `politique/`, les schémas et les calculs de référence. Laisser les modifications locales de l’utilisateur intactes. Aucune édition manuelle de `web/src/generated/` ou de `web/public/data/`.
 
-- **Schémas & scripts prêts** : `schemas/phase_m1_audit.schema.json`, `schemas/phase_m1_synthese.schema.json`, `scripts/export_phase_m1_packets.py`, `scripts/run_phase_m1_audits.py`, `scripts/build_phase_m1_plan.py`.
-- **Audits isolés validés** : `18/18` fichiers dans `synthese/phase-m1/<theme_id>.json`, audit synthèse `synthese/phase-m1/_synthese.json` (`REEQUILIBRAGE_EDITORIAL`, ouverture sociétale `5/5`, équilibre éditorial `2/5`), contre-audit inter-familles `synthese/phase-m1/_contre_audit_neon.json`.
-- **Plan de référence** : `synthese/plan-recadrage-phase-m1.json` (source de vérité) et `synthese/plan-recadrage-phase-m1.md`.
-- **Répartition validée (Option A)** :
-  - **`3` OK (aucune action)** : `07-education-recherche`, `09-justice-prisons`, `10-securite-maintien-ordre`.
-  - **`6` `REEQUILIBRAGE_LEGER`** : `02-industrie-souverainete`, `04-transports-mobilites`, `05-logement-urbanisme`, `11-drogues-addictions`, `15-culture-tourisme-amenagement`, `16-institutions-decentralisation`.
-  - **`7` `REFONTE_PARTIELLE`** : `01-energie-climat`, `03-defense-armee`, `06-travail-retraites` *(brief renforcé)*, `08-sante-autonomie`, `13-agriculture-alimentation`, `14-numerique-ia`, `17-immigration-integration`.
-  - **`2` `REFONTE_COMPLETE`** : `12-fiscalite-finances-publiques` *(variantes actuelles macro-neutralisées 0,00 à +0,04 Md€/an)*, `18-europe-politique-etrangere` *(Axe A 2/5, Axe B 1/5)*.
+## 2. Ordre d’exécution après validation
 
----
+1. **Établir la référence.** Vérifier branche et état Git, puis une seule fois la possibilité d’écrire dans `.git`. Depuis `web/`, lancer `uv run --no-sync npm run data`. Le catalogue généré localement peut précéder la Phase −1. Vérifier les 18 identifiants de la [taxonomie](themes/taxonomy.json), les quatre options par thème, les quatre pôles d’affichage de `build_data.py` et les états `ready` et `draft`. Distinguer une source indisponible d’une publication provisoire.
+2. **Ouvrir les parcours.** Installer `#accueil` par défaut avec promesse en trois lignes, trois portes et contrat de confiance. Ajouter Thèmes, Comparer et Mon programme, puis le lien secondaire Méthode & Audit. Maintenir les liens profonds et les redirections de `#cockpit` et `#carte`. Tester retour, focus, filtres, choix en mémoire et rechargement.
+3. **Réorganiser la lecture.** Appliquer la matrice N1 Essentiel / N2 Approfondir / N3 Expert & Audit et les huit arbitrages du § 3 de la spécification. Au plus trois repères au premier écran. Ouvrir sur visions, gagnants, perdants, risques et concessions. Garder la critique et le dossier en N2. Déplacer le graphe complet et les contrôles d’édition en N3.
+4. **Rendre les montants lisibles.** Compiler les trois constantes sourcées du § 4, leurs dates, unités et périmètres. Proposer Md€/an par défaut, €/ménage/an, % du budget de l’État et % du PIB. Préserver les valeurs natives, les signes et les bornes. Ajouter le glossaire accessible et les explications des incertitudes. Montrer le solde ajusté en N1/N2, réserver la décomposition au N3. Regrouper dette et déficit nationaux dans le seul stress-test 2027–2032 des scénarios publiés.
+5. **Recetter et s’arrêter.** Vérifier les parcours ci-dessous, corriger les défauts constatés et produire un bilan court. Attendre la validation de Phase 1 avant de traiter la Phase 2.
 
-## 2. Règles d’exécution strictes
+## 3. Répartition et discipline de travail
 
-1. **Délégation 100 % Codex (`scripts/codex_worker.py`, `max_concurrency: 2`)** :
-   - **Aucun sous-agent Gemini** pour rédiger ou éditer les dossiers ou les manifestes.
-   - Respecter exactement les modèles et `thinking_effort` de `synthese/plan-recadrage-phase-m1.json` :
-     - `etat-des-lieux` / `benchmark-voisins` : `gpt-6.2-sol` / `medium` (`--search`).
-     - `architecte-variantes` / `redacteur-schema` : `gpt-6.2-astra` / `high`.
-     - `avocat-du-diable` / `quality_gate` : `gpt-6.3-astra` / `high`.
-     - `D2` JSON : `gpt-6.2-sol` / `medium` (`--no-search`, `--output-schema schemas/manifest.schema.json`).
-     - `REEQUILIBRAGE_LEGER` : `gpt-6.2-astra` / `medium` (édition ciblée) + `gpt-6.2-sol` / `low` (JSON), **sans** relance de recherche web.
-   - Escalade `xhigh` **uniquement** après un échec concret documenté en `high`. Plafond : **1 passe de correction ciblée (`D1_fix`) max** par thème.
-   - Sur code `42` (`rate_limited`), **arrêt propre immédiat** sans écraser aucun fichier validé.
-2. **Règle d’or éditoriale & compatibilité** :
-   - Conserver **exactement 4 variantes par thème** (remplacer/réouvrir les variantes redondantes ou macro-neutralisées plutôt que d’ajouter une 5e).
-   - **Zéro suppression** du travail financier existant : les finances publiques sont **un indicateur arithmétiquement vérifiable parmi d’autres** (recettes modulables par la fiscalité), jamais un filtre censeur.
-   - Préserver les sources primaires vérifiées et réutiliser tout ce qui reste valide.
-3. **Discipline de contexte (orchestrateur `Gemini Neon`)** :
-   - Ne **jamais** charger un `dossier.md`, `notes/*.md` ou `scenarios-globaux.md` complet dans le contexte orchestrateur. Piloter uniquement via JSON compacts, validateurs Python et paquets compacts.
-4. **Hygiène Git & agent `journal-phase` (mise à jour de ce fichier)** :
-   - Un commit Git dédié par vague (ou par thème pour la Vague 1), **sans jamais** inclure `HISTORIQUE.md` / `TECHNICAL.md` ni `logs/phase_m1/` temporaire sauf si explicitement demandé.
-   - **Règle d’automatisation `journal-phase`** : déclencher l’agent léger `journal-phase` (`.codex/agents/journal-phase.toml` en `gpt-6-luna / low`, ou `.agents/agents/journal-phase.md` en `Gemini Helium / low`) **uniquement à chaque fin de vague ou gros jalon validé** (pas à chaque petit commit, afin d’éviter le bruit inutile). Il ne lit que `git log --oneline -n 10`, ce fichier et les JSON de statut compacts pour cocher et résumer la section **« Journal d’avancement »** en quelques secondes.
+- `architecte-ux` porte la spécification. `dev-frontend` implémente la compilation, les vues React/TypeScript et les tests. Faire relire séparément l’exactitude des montants et des libellés, puis la compréhension par un lecteur sans connaissance du dépôt. Appliquer le routage de [la configuration](config/codex_routing.json) et les profils `.codex/agents/`.
+- `qa-visuelle` inspecte deux à quatre captures ciblées par passe. Pour le test de compréhension prévu avec Gemini Carbon, transmettre uniquement l’accueil, les libellés et les définitions. Consigner ce qui a été testé et ce qui reste à vérifier.
+- Exécuter les commandes via `uv run --no-sync`. Utiliser des extractions ciblées et les artefacts compilés. Aucun chargement intégral des dossiers dans le contexte. Écrire les gros livrables par fichier temporaire vérifié puis remplacement atomique.
+- À chaque fin de vague ou jalon majeur validé, déclencher `journal-phase` pour ce journal et une entrée datée en fin de [l’historique](HISTORIQUE.md). En cas de protection Git, conserver les fichiers locaux et produire un seul bundle cumulatif vérifié en fin de phase.
 
----
+## 4. Recette de sortie de Phase 1
 
-## 3. Plan d’exécution par vagues (Option A)
+Depuis `web/`, actualiser les assertions V1 de `tests/engine.test.mjs` et `scripts/qa.mjs` pour les nouveaux parcours, puis exécuter les contrôles.
 
-### Vague 1 · Pilote fort (`REFONTE_COMPLETE`) — POINT D’ÉTAPE OBLIGATOIRE
-- Thèmes : **`12-fiscalite-finances-publiques`** et **`18-europe-politique-etrangere`**.
-- Boucle par thème : `etat-des-lieux` + `benchmark-voisins` (`6.2-sol / med --search`) → `architecte-variantes` (`6.2-astra / high`) → `avocat-du-diable` (`6.3-astra / high`) → `redacteur-schema` (`6.2-astra / high`) → `quality_gate` (`6.3-astra / high`, max 1 `D1_fix`) → `D2` manifeste (`6.2-sol / med`).
-- Validation : `uv run --no-sync python scripts/validate_manifests.py themes/<theme_id>`.
-- **Contre-audit inter-familles obligatoire** : `Gemini Neon (High)` relit uniquement les **paquets compacts régénérés** (via `export_phase_m1_packets.py`) pour confirmer la réouverture réelle des visions et l’absence de dérive.
-- Commit dédié par thème, mise à jour du journal ci-dessous, puis **point d’étape compact à l’utilisateur** avant les Vagues 2–4.
+```powershell
+uv run --no-sync npm test
+uv run --no-sync npm run build
+uv run --no-sync npm run qa
+```
 
-### Vague 2 · `REFONTE_PARTIELLE` (lots de 2)
-- Thèmes : `01-energie-climat`, `03-defense-armee`, `06-travail-retraites` *(brief renforcé)*, `08-sante-autonomie`, `13-agriculture-alimentation`, `14-numerique-ia`, `17-immigration-integration`.
-- Boucle ciblée : `benchmark-voisins` ciblé → `architecte-variantes` (variante(s) à remplacer/ouvrir) → `avocat-du-diable` → `redacteur-schema` → `quality_gate` (max 1 `D1_fix`) → `D2` manifeste.
-- Validation : `validate_manifests.py` sur chaque thème + commit par lot.
+- Vérifier les quatre scénarios et une sélection libre, les conflits, les corrections, les bornes, le changement d’unité et les retours à l’identique. Ne jamais fabriquer une trajectoire nationale pour une sélection libre.
+- Tester à 1 440 × 900 et 390 × 844, en clair et sombre, à la souris, au clavier et au zoom. Contrôler les erreurs de chargement, la récupération après échec, les liens historiques et le retour au passage d’origine. Appliquer les critères du § 9 de la spécification.
+- Faire reformuler la promesse et choisir la bonne porte en moins de 30 secondes. Vérifier que le lecteur distingue solde des mesures, déficit national et équivalent théorique par ménage. Rapporter les hésitations observées.
+- Depuis la racine, relancer `uv run --no-sync pytest -q tests/test_contrats_phase0.py` si la palette ou les fonds changent. Fournir résultats et limites, sans lancer la collecte.
 
-### Vague 3 · `REEQUILIBRAGE_LEGER` (sans recherche web)
-- Thèmes : `02-industrie-souverainete`, `04-transports-mobilites`, `05-logement-urbanisme`, `11-drogues-addictions`, `15-culture-tourisme-amenagement`, `16-institutions-decentralisation`.
-- Retouche chirurgicale des `chiffres_cles` et du cadrage pour rééquilibrer dimensions non financières et indicateurs comptables, **sans** modifier le fond des 4 variantes ni relancer l’Étape 1.
-- Validation : `validate_manifests.py` + commit groupé.
+## 5. Journal d’avancement
 
-### Vague 4 · Étape 2 différentielle & rééquilibrage éditorial de la synthèse
-- **Déclenchée uniquement une fois les 15 thèmes modifiés validés.**
-- `auditeur-interdependances` (`gpt-6.3-astra / high`) sur les **9 thèmes refondus** → `economiste-macro` (`gpt-6.3-astra / high`) + `scripts/simulate_macro_trajectories.py` → `assembleur-programmes` (`gpt-6.3-astra / high`, si un choix ou un scénario doit bouger).
-- Rééquilibrage éditorial **Couche 1** de `synthese/_resume.md` et `synthese/scenarios-globaux.md` : visions de société et arbitrages de valeurs en tête ; bouclage macro 2027–2032, `coherence-budgetaire.md` et chocs OAT conservés **intacts** en Couche 2.
-- Vérifications finales obligatoires :
-  - `uv run --no-sync python scripts/validate_manifests.py --strict-all`
-  - `uv run --no-sync python scripts/simulate_macro_trajectories.py`
-  - `uv run --no-sync python scripts/check_synthese.py`
-  - `uv run --no-sync python scripts/passage_budgetaire.py`
-  - `uv run --no-sync pytest -q`
-- Contre-audit final court : `gpt-6.3-astra` (lecture seule, `xhigh` court autorisé ici) + sondage `Gemini Neon (High)`.
-
----
-
-## 4. Journal d’avancement (à mettre à jour à chaque fin de vague)
-
-- [x] **Audits `-1.0` → `-1.3`** — `5982c7f` (`18/18` thèmes + `_synthese.json` + `_contre_audit_neon.json` + plan consolidé).
-- [x] **Vague 1** (`12`, `18`) — `dbc92a5` (`12` : `17 217` mots, Axe A `2→5`, Axe B `2→4`, soldes `[−29,54 ; +35,0]` ; `18` : `17 742` mots, Axe A `2→4`, Axe B `1→4`, soldes `[−1,401 ; −4,102]` ; `validate_manifests.py` OK + contre-audit `Neon High` PASS).
-- [x] **Vague 2** (`01`, `03`, `06`, `08`, `13`, `14`, `17`) — `c029f22` (`7/7` thèmes `REFONTE_PARTIELLE` validés par `validate_manifests.py`, `7/7` en-têtes `## Résumé structuré (handoff)` vérifiés, poussé sur `origin/feat/v2-recadrage-ux-politique`).
-- [x] **Vague 3** (`02`, `04`, `05`, `11`, `15`, `16`) — `89a8ed9` (`6/6` thèmes `REEQUILIBRAGE_LEGER` validés, `validate_manifests.py --strict-all` = `18/18` OK, poussé sur `origin/feat/v2-recadrage-ux-politique`).
-- [x] **Vague 4** (Étape 2 différentielle + rééquilibrage synthèse + vérifications + jury V2) — `2a9f037` (Étape 2 différentielle publiée avec handoffs critiques, rééquilibrage Couche 1 de `_resume.md` et `scenarios-globaux.md`, `jury-editorial` V2 sur 9 thèmes refondus = `7/9` `SOLID` et `8/9` à `5/5` en différenciation, `validate_manifests --strict-all` `18/18` OK, `check_synthese.py` OK, `passage_budgetaire.py` OK ; point ouvert recalibrage dédié : `simulate_macro_trajectories.py` et `tests/test_simulate_macro_trajectories.py` encodant encore les invariants V1 `105` conditions / `P2-01=2,02` / `P2-12` CFE).
-- [x] **Clôture technique de la Phase -1 · 24 décembre 2026** — Macro `cf5a30a` (4 programmes × 18 thèmes, 109 conditions), audit `cab9e28` (relevé `audit_deterministe.py` de 1 600 URL en vague 4, puis 1 519 références actives réindexées avec `--reuse-http` sans nouvelle mesure), profils `fd101d3` (5/5). Empreintes SHA-256 de `synthese/jury/synthese.json` vérifiées. Avis `A_RENFORCER` sur les ventilations, les calendriers et le financement. Les 94 tests et la compilation des données web passent.
+- [x] **Phase −1 · 24 décembre 2026** — Clôture technique consignée dans [l’historique](HISTORIQUE.md). Les réserves de la synthèse restent visibles.
+- [x] **Phase 0 · Cadrage & Contrats · 24 décembre 2026** — Le jalon `ecf0706` du bundle local couvre la navigation 4+1, les trois profondeurs et les huit arbitrages. Les 28 tests de contrat passent pour le schéma et le registre de 10 acteurs, dont DLF à évaluer. Les 40 contrastes dépassent le seuil AA.
+- [ ] **Validation explicite du cadrage** — Feu vert pour démarrer la Phase 1.
+- [ ] **Phase 1 · Parcours** — Accueil, navigation, index et liens historiques.
+- [ ] **Phase 1 · Indicateurs** — Trois profondeurs, unités, glossaire, stress-test et audit.
+- [ ] **Phase 1 · Recette** — Tests, build, vérifications visuelles et compréhension.

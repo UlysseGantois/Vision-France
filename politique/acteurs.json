@@ -1,0 +1,138 @@
+{
+  "date_maj": "2026-12-24",
+  "accessibilite": {
+    "reference": "W3C, WCAG 2.2 (2024), 1.4.3, niveau AA pour le texte courant",
+    "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+    "contraste_minimum": 4.5,
+    "fonds": {
+      "clair": { "paper": "#FAF9F5", "surface": "#FFFFFF" },
+      "sombre": { "paper": "#111A29", "surface": "#192536" }
+    },
+    "usage": "La référence est un repère graphique usuel choisi pour Vision France. Afficher couleurs.clair ou couleurs.sombre en premier plan opaque sur les fonds indiqués de web/src/styles.css. Toujours joindre repere_texte visible et donner le nom complet aux technologies d’assistance.",
+    "mesure": "Rapports de contraste sRGB WCAG par fond, arrondis à deux décimales après contrôle du seuil sur les valeurs exactes. Recalculer à chaque changement de couleur ou de fond."
+  },
+  "acteurs": [
+    {
+      "id": "rn",
+      "nom": "Rassemblement National",
+      "repere_texte": "RN",
+      "personnalite": "Marine Le Pen",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#1B4677",
+      "couleurs": { "clair": "#1B4677", "sombre": "#91BCEA" },
+      "contraste": {
+        "clair": { "paper": 9.11, "surface": 9.59 },
+        "sombre": { "paper": 8.79, "surface": 7.79 }
+      }
+    },
+    {
+      "id": "reconquete",
+      "nom": "Reconquête",
+      "repere_texte": "REC",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#101644",
+      "couleurs": { "clair": "#101644", "sombre": "#AEAFFB" },
+      "contraste": {
+        "clair": { "paper": 16.34, "surface": 17.21 },
+        "sombre": { "paper": 8.58, "surface": 7.6 }
+      }
+    },
+    {
+      "id": "nouvelle-energie",
+      "nom": "Nouvelle Énergie",
+      "repere_texte": "NE",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#1D257A",
+      "couleurs": { "clair": "#1D257A", "sombre": "#A2ACFF" },
+      "contraste": {
+        "clair": { "paper": 12.47, "surface": 13.14 },
+        "sombre": { "paper": 8.21, "surface": 7.27 }
+      }
+    },
+    {
+      "id": "dlf",
+      "nom": "Debout la France",
+      "repere_texte": "DLF",
+      "personnalite": "Nicolas Dupont-Aignan",
+      "statut_pilote": "a_evaluer",
+      "couleur_reference": "#0082C4",
+      "couleurs": { "clair": "#00689C", "sombre": "#65C7FA" },
+      "contraste": {
+        "clair": { "paper": 5.76, "surface": 6.07 },
+        "sombre": { "paper": 9.22, "surface": 8.17 }
+      }
+    },
+    {
+      "id": "lr",
+      "nom": "Les Républicains",
+      "repere_texte": "LR",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#0045AE",
+      "couleurs": { "clair": "#0045AE", "sombre": "#8CABFF" },
+      "contraste": {
+        "clair": { "paper": 8.1, "surface": 8.53 },
+        "sombre": { "paper": 7.8, "surface": 6.9 }
+      }
+    },
+    {
+      "id": "renaissance",
+      "nom": "Renaissance",
+      "repere_texte": "RE",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#FFCC00",
+      "couleurs": { "clair": "#805C00", "sombre": "#FFDA53" },
+      "contraste": {
+        "clair": { "paper": 5.78, "surface": 6.09 },
+        "sombre": { "paper": 12.8, "surface": 11.33 }
+      }
+    },
+    {
+      "id": "horizons",
+      "nom": "Horizons",
+      "repere_texte": "HOR",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#0085B3",
+      "couleurs": { "clair": "#006F83", "sombre": "#66D6EB" },
+      "contraste": {
+        "clair": { "paper": 5.53, "surface": 5.83 },
+        "sombre": { "paper": 10.29, "surface": 9.11 }
+      }
+    },
+    {
+      "id": "ps",
+      "nom": "Parti socialiste",
+      "repere_texte": "PS",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#FF3D86",
+      "couleurs": { "clair": "#AC1557", "sombre": "#FF94C1" },
+      "contraste": {
+        "clair": { "paper": 6.65, "surface": 7.0 },
+        "sombre": { "paper": 8.52, "surface": 7.55 }
+      }
+    },
+    {
+      "id": "pcf",
+      "nom": "Parti communiste français",
+      "repere_texte": "PCF",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#E30613",
+      "couleurs": { "clair": "#BD0815", "sombre": "#FF908E" },
+      "contraste": {
+        "clair": { "paper": 6.21, "surface": 6.54 },
+        "sombre": { "paper": 8.0, "surface": 7.09 }
+      }
+    },
+    {
+      "id": "lfi",
+      "nom": "La France insoumise",
+      "repere_texte": "LFI",
+      "statut_pilote": "retenu",
+      "couleur_reference": "#7B13D6",
+      "couleurs": { "clair": "#7B13D6", "sombre": "#D0A1FF" },
+      "contraste": {
+        "clair": { "paper": 6.86, "surface": 7.23 },
+        "sombre": { "paper": 8.49, "surface": 7.52 }
+      }
+    }
+  ]
+}

@@ -57,6 +57,7 @@ Posture obligatoire pour tous les agents :
   - **Workers d'édition / correction de thème :** utiliser `gpt-6.3-astra` ou `gpt-6.2-astra` en **`high`** (jamais `xhigh`/`persistent` par défaut). Escalader en `xhigh` **uniquement** après un échec concret documenté en `high`.
 - **Contexte minimal & lecture ciblée :**
   - Ne jamais lire intégralement un `dossier.md`, un `manifest.json` ou `synthese/_input_audit.json` par tranches successives quand un script Python ciblé (`uv run --no-sync python -c ...`) ou un JSON de diagnostic suffit.
+  - Grouper dans un même appel les lectures ou vérifications **indépendantes** (plages ciblées, `rg`, statuts), et tronquer uniquement les sorties redondantes ou hors-sujet — sans jamais sacrifier le contexte nécessaire ni brider les boucles itératives édition → test → correction quand elles servent la qualité du résultat.
   - Garder les workers de correction sous **~100 K de contexte** et interdire les sous-agents imbriqués (`worker` ne spawn pas d'autres agents).
   - Limite commune : `max_concurrent_threads_per_session = 6` (vagues de 3 thèmes max recommandées).
 - **Anti-polling (`wait`) :** privilégier l'exécution synchrone ou des attentes longues (`yield_time_ms >= 30000`). **Interdiction** de boucler sur `wait` à `1 ms`, `100 ms` ou `1000 ms`.
