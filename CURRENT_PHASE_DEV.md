@@ -1,7 +1,7 @@
 # Vision France V2 · Phase 3 · Intégration UI Politique, Panorama 18×10 & Mixage
 
-> **Branche** `feat/v2-recadrage-ux-politique` · **Orchestration** Codex.
-> **État actuel** Phase 3 V2 close et validée ; aucune V3 lancée. Recette complète PASS. Livraison locale dans `web/Vision-France-V2-Phase-3.bundle`, dépôt Git protégé.
+> **Branche** `feat/v2-recadrage-ux-politique` · **Commit V2 final** `b02167b` · **Orchestration** Codex / Gemini.
+> **État actuel** Vision France V2 close, commitée et validée (189 tests Python, 29 tests web, build et QA PASS) ; en attente de test humain et fusion sur `main`. Feuille de route V3 préparée dans [ROADMAP.md](ROADMAP.md) (aucune implémentation V3 démarrée).
 > **But** Permettre au lecteur de comparer les positions documentées, d’en vérifier les sources et de les combiner en sachant toujours quelle part de chaque choix le modèle couvre.
 
 ## 1. Point de départ

@@ -1,6 +1,6 @@
 # Vision France · État du projet au 25 décembre 2026
 
-**L’application V2 permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** Le corpus analytique de référence (`7a1bfa9`) et ses comptes 2027–2032 restent intacts et reproductibles ; la couche politique (`politique/`) et l’interface V2 (Phases −1 à 3) sont achevées sur la branche `feat/v2-recadrage-ux-politique`, en attente de test humain avant fusion sur `main`. Aucune V3 n’est engagée.
+**L’application V2 permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** Le corpus analytique de référence (`7a1bfa9`) et ses comptes 2027–2032 restent intacts et reproductibles ; la couche politique (`politique/`) et l’interface V2 (Phases −1 à 3) sont achevées et commitées (`b02167b`) sur la branche `feat/v2-recadrage-ux-politique`, en attente de test humain avant fusion sur `main`. Le cadrage V3 est préparé dans [ROADMAP.md](ROADMAP.md) (aucune implémentation V3 engagée).
 
 [Guide de lecture](README.md) · [Reproduire les contrôles](TECHNICAL.md) · [Comprendre les versions](HISTORIQUE.md)
 
@@ -59,8 +59,8 @@ Les **61 incidents** regroupent les deux dernières lignes. Aucun lien n’a ét
 
 ### Reproductibilité technique
 
-- **Contrôles relancés en clôture Phase 3 V2** — `validate_politique.py --full` PASS (10 acteurs, 180 fiches, 207 URL sans contrôle HTTP), 95 tests Python (contrats + politique) PASS, `npm run data` PASS, 29 tests web (`node --test`) PASS, `npm run build` PASS, recette Playwright (`npm run qa`, 20 captures bureau/mobile, clair/sombre, clavier/focus, zoom 200 % Edge validé séparément) PASS sans erreur ni débordement. Relecture indépendante (`jury-editorial`) : `SOLID` ; `qa-visuelle` : `PASS` avec réserve mineure (centre de la carte 2D encore dense, compensé par la liste accessible équivalente).
-- **Contrôles vérifiés antérieurement (non relancés en Phase 3)** — 207 URL politiques HTTP 200 et 189 tests Python complets vérifiés en clôture Phase 2B ; audit HTTP global du corpus (1 474 URL) daté du 23 décembre 2026.
+- **Contrôles relancés en clôture V2 (`b02167b`)** — `validate_politique.py --full` PASS (10 acteurs, 180 fiches, 207 URL sans contrôle HTTP), `pytest -q` suite complète **189 tests** PASS, `npm run data` PASS (18 thèmes, 4 scénarios, 983 relations), `tsc --noEmit` + `vite build` PASS, 29 tests web (`node --test`) PASS ; recette Playwright Phase 3 (`npm run qa`, 20 captures bureau/mobile, clair/sombre, clavier/focus, zoom 200 % Edge validé séparément) PASS sans erreur ni débordement. Relecture indépendante (`jury-editorial`) : `SOLID` ; `qa-visuelle` : `PASS` avec réserve mineure (centre de la carte 2D encore dense, compensé par la liste accessible équivalente).
+- **Contrôles vérifiés antérieurement (non relancés en Phase 3)** — 207 URL politiques HTTP 200 vérifiées en clôture Phase 2B ; audit HTTP global du corpus (1 474 URL) daté du 23 décembre 2026.
 - **Écart local identifié** — `check_synthese.py` réussit sur une copie de `7a1bfa9`. Dans le répertoire de travail, il s’arrête sur « Audit périmé ou altéré » en raison de l’empreinte de `AGENTS.md` modifiée localement. L’inventaire publié a été conservé.
 
 ## Priorités proposées

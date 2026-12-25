@@ -176,3 +176,8 @@ Volumes cumulés observés dans `~/.codex/sessions` (66 journaux, 3 fils princip
 - `--full` PASS : 10 acteurs, 180 fiches, 207 URL distinctes sans HTTP ; contrats + politique 95 PASS, `npm run data`, 29 tests, build et QA 20 captures PASS.
 - Interface validée à 1 440×900 et 390×844, clair/sombre, clavier/focus ; reflow automatisé et zoom Edge 200 % contrôlé séparément, PASS.
 - Panorama 18×10, face-à-face, ACP, mixage et Boussole sans renormalisation ; 138 faux prérequis supprimés. DLF drogues 17/83 et seuils 50/51 vérifiés. V2 close ; aucune V3 lancée.
+
+## Clôture V2 complète (`b02167b`) · 25 décembre 2026
+- Commit `b02167b` sur `feat/v2-recadrage-ux-politique` (35 fichiers) : livraison complète de la Phase 3 V2, suppression des 10 fichiers `*.bundle` temporaires et synchronisation chirurgicale de `STATE.md`, `README.md`, `TECHNICAL.md` et `ROADMAP.md`.
+- Batterie finale post-commit 100 % PASS : `validate_politique.py --full` (10 acteurs, 180 fiches, 207 URL), `pytest -q` (189 tests), `npm run data`, `tsc --noEmit`, `vite build` et `node --test` (29 tests).
+- V2 archivée, prête pour test humain et fusion sur `main`. Cadrage V3 préparé dans `ROADMAP.md` (extension du spectre analytique sur le hors-spectre mesuré à 85,2 % moyen, actualisation 2027 et ergonomie carte 2D) ; aucune implémentation V3 démarrée.
