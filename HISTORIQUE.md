@@ -181,3 +181,10 @@ Volumes cumulés observés dans `~/.codex/sessions` (66 journaux, 3 fils princip
 - Commit `b02167b` sur `feat/v2-recadrage-ux-politique` (35 fichiers) : livraison complète de la Phase 3 V2, suppression des 10 fichiers `*.bundle` temporaires et synchronisation chirurgicale de `STATE.md`, `README.md`, `TECHNICAL.md` et `ROADMAP.md`.
 - Batterie finale post-commit 100 % PASS : `validate_politique.py --full` (10 acteurs, 180 fiches, 207 URL), `pytest -q` (189 tests), `npm run data`, `tsc --noEmit`, `vite build` et `node --test` (29 tests).
 - V2 archivée, prête pour test humain et fusion sur `main`. Cadrage V3 préparé dans `ROADMAP.md` (extension du spectre analytique sur le hors-spectre mesuré à 85,2 % moyen, actualisation 2027 et ergonomie carte 2D) ; aucune implémentation V3 démarrée.
+
+
+## Fusion V2 sur `main`, renommage Visions France (`9ce62c3`) & Ouverture Phase V3-−1 · 25 décembre 2026
+- Fusion fast-forward de la V2 sur `main`, renommage du projet en « Visions France », ajout de `web/wrangler.jsonc` (`visions-france` Workers Static Assets) et ouverture de `feat/v3-extension-spectre` (`9ce62c3`).
+- Double contre-audit indépendant Codex (`gpt-6.3-astra / high`) sur `ROADMAP.md` concluant `A_RENFORCER` (GO conditionnel sur V3-0, NO-GO avant résolution de 7 objections bloquantes R1–R7).
+- Ouverture de la **Phase V3-−1 · Pré-requis bloquants (R1–R7) & Gel de référence** dans `ROADMAP.md` et `CURRENT_PHASE_DEV.md` : abolition de l'interpolation linéaire par `poids_pct` (R1), migration atomique des 180 fiches (R2), conservation à 4 masses (R3), protocole d'impartialité préenregistré (R4), porte juridique multi-niveaux + 3 scénarios (R5), registre `D001`–`D113`/`D114+` inter-vagues (R6) et spécification ACP corrigée + build fail-fast (R7).
+- Aucune implémentation V3 ni nouvelle variante engagée avant levée complète de R1–R7 et GO humain.
