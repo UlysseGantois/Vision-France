@@ -12,6 +12,12 @@ function usePoliticalState(requested: boolean) {
   const [labels, setLabels] = useState(visibility(false))
   const [started, start] = useState(requested)
 
+  useEffect(() => {
+    // R2 : invalider d'éventuelles sauvegardes locales V2 issues d'interpolations obsolètes.
+    try {
+      for (const key of ['vf-program', 'vf-program-v2', 'vf-mix']) localStorage.removeItem(key)
+    } catch { /* stockage indisponible */ }
+  }, [])
   useEffect(() => { if (requested) start(true) }, [requested])
   useEffect(() => {
     if (!started) return

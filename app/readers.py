@@ -74,7 +74,8 @@ def ideas(rows):
 
 
 INSTRUMENTS = {
-    "fiscalite": "Fiscalité", "reglementation": "Réglementation",
+    "fiscalite": "Fiscalité", "investissement_public": "Investissement public",
+    "reglementation": "Réglementation",
     "diplomatie_ue": "Diplomatie et UE", "organisation_etat": "Organisation de l’État",
     "incitation_marche": "Incitation de marché",
 }
@@ -136,7 +137,9 @@ def explorer(data, tid):
     ideas(diagnostic["idees_recues_debunkees"])
     st.subheader("Comparer les variantes", anchor=False)
     st.caption("Md€ constants 2026/an à 5 ans · Solde positif = amélioration · Bornes croisées hors corrélations")
-    with st.grid(4, min_column_width=245, border=True) as grid:
+    n_variants = len(manifest["variantes"])
+    cols = min(max(n_variants, 2), 6) if n_variants <= 4 else 3
+    with st.grid(cols, min_column_width=245, border=True) as grid:
         for i, v in enumerate(manifest["variantes"]):
             with grid.cell():
                 variant_card(v, chr(65 + i))

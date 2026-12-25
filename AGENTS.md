@@ -23,7 +23,8 @@ Posture obligatoire pour tous les agents :
 - Inclus aussi au moins un **échec documenté** (une réforme populaire qui a échoué ou produit l'inverse de l'effet attendu).
 
 ## 4. Règle sur les variantes politiques
-- Propose **2 à 4 variantes réellement distinctes** par thème (jamais 3 déclinaisons tièdes de la même idée). Pour la compatibilité du corpus et de l'interface Vision France, maintenir **4 variantes contrastées** par thème.
+- **Socle historique et parcimonie V3 :** chaque thème repose sur **4 variantes historiques contrastées** qui restent sanctuarisées (aucune suppression ni affadissement, même à 0 % de rattachement partisan). Une extension exceptionnelle à **5 ou 6 variantes** est autorisée uniquement pour les thèmes approuvés en Niveau 2 dans le cadre V3, sous **plafond strict de 9 ajouts** sur l'ensemble du corpus (au plus 7 thèmes de Niveau 2, dont au maximum **2 sixièmes variantes** ; total maximal de `81` variantes) et **sans quota minimal** (`0` ajout explicitement admis).
+- **Indépendance substantielle :** toute variante Visions France doit se justifier par principes premiers même si tous les programmes partisans disparaissent. Les fiches politiques ne commandent jamais l'ouverture ni la suppression d'une variante.
 - **Anti-censure financière :** les finances publiques sont **un indicateur précieux et vérifiable parmi d'autres** (et modulable par la fiscalité), **jamais un filtre censeur**. Ne micro-neutralise jamais des variantes sérieuses du débat public autour de 0 Md€ sous prétexte de prudence comptable.
 - **Ne te limite pas à un axe droite/gauche.** Utilise des axes structurants adaptés au sujet :
   - *Incitation par les prix vs Norme/interdiction vs Investissement public direct*
@@ -40,7 +41,7 @@ Posture obligatoire pour tous les agents :
 
 ## 6. Discipline d'exécution multi-agents (Étape 1)
 - **Isolation stricte :** en Étape 1, chaque pipeline travaille exclusivement dans `themes/<theme_id>/`. Aucun agent ne modifie un fichier partagé (`taxonomy.json`, `AGENTS.md`, `synthese/*`) pendant un run parallèle.
-- **Idempotence :** avant de traiter un thème, vérifie si `dossier.md` et `manifest.json` existent déjà et passent `python scripts/validate_manifests.py themes/<theme_id>`. Si oui, passe au suivant.
+- **Idempotence et exception ciblée V3 :** avant de traiter un thème, vérifie si `dossier.md` et `manifest.json` existent déjà et passent `python scripts/validate_manifests.py themes/<theme_id>`. Si oui, passe au suivant — **sauf** exception explicite pour un thème formellement approuvé en Niveau 2 dans un plan V3 validé (`synthese/v3/plan-extension-v3.json` ou Plan Pilote V3-1) ou dans une passe de consolidation arbitrée par l'utilisateur (`01`, `12`), auquel cas les 4 variantes historiques du thème demeurent intactes.
 - **Validation obligatoire :** un thème n'est considéré terminé qu'après passage réussi du validateur Python et commit Git dédié.
 
 ## 7. Architecture Codex natif, routage des agents et discipline coût

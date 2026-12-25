@@ -98,6 +98,7 @@ def check_inputs(audit, model, scenarios, portfolios, inputs):
     require(set(policies) == set(portfolios), "Barème manquant ou surnuméraire")
     require({p["code"] for p in policies.values()} == {"P1", "P2", "P3", "P4"}, "Codes incohérents")
     expected = {}
+    expected_variants = {}
     costs = {}
     rules = {r["id"]: r for r in model["corrections"]}
     for p in scenarios["programmes"]:
@@ -106,20 +107,34 @@ def check_inputs(audit, model, scenarios, portfolios, inputs):
         for field in ("activite_points", "tva_points", "sous_indexation_points"):
             seq = policies[pid][field]
             require(len(seq) == 5 and min(seq) >= 0, f"{pid} · barème {field} invalide")
+        choice_by_vid = {}
         for choice in p["choix"]:
             vid = choice["variante_id"]
             key = code + "-" + choice["theme_id"][:2]
+            choice_by_vid[vid] = key
             require(key in keys and vid == keys[key]["variante"], f"{key} · variante civile erronée")
             budget = audit["variantes"][vid]["budget"]
             expected[key] = budget["recettes"]["central"]
+            expected_variants[key] = vid
             costs[key] = {k: inputs["ventilation"][vid][k] for k in KINDS}
-            for corr in portfolios[pid]["corrections"]:
-                if vid in rules[corr]["variantes_requises"]:
-                    require(rules[corr]["variantes_requises"] == [vid], "Affecter le reclassement partagé")
-                    expected[key] += rules[corr]["delta_recettes"]["central"]
-                    for k in KINDS:
-                        costs[key][k] += inputs["reclassements"][corr][k]
-    require(len(keys) == 72 and keys.keys() == expected.keys(), "Périmètre des échéanciers civils")
+        # Affectation explicite des corrections SEC / DC (mono- et multi-variantes, appliquée 1 fois chacune)
+        for corr in portfolios[pid]["corrections"]:
+            rule = rules[corr]
+            req_vids = rule["variantes_requises"]
+            require(all(v in choice_by_vid for v in req_vids), f"{corr} · variante requise absente de {pid}")
+            if len(req_vids) == 1:
+                target_key = choice_by_vid[req_vids[0]]
+            else:
+                target_key = rule.get("affectation_cle")
+                require(bool(target_key) and target_key in expected and target_key.startswith(code + "-"),
+                        f"{corr} · affectation_cle explicite requise pour correction multi-variantes ({target_key})")
+            expected[target_key] += rule["delta_recettes"]["central"]
+            for k in KINDS:
+                costs[target_key][k] += inputs["reclassements"][corr][k]
+    # Contrôle ensembliste exact des 72 identifiants P1-P4 (indépendant du nombre total de variantes catalogue 72..81)
+    require(len(expected) == 72 and keys.keys() == expected.keys()
+            and all(keys[k]["variante"] == expected_variants[k] for k in expected),
+            "Périmètre exact des 72 échéanciers civils P1-P4 altéré")
     for key, row in keys.items():
         require(row["calcul"] and set(row["hors_demande"]) <= set(KINDS), f"{key} · ventilation")
         for kind in KINDS:

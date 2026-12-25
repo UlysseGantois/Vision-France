@@ -1,70 +1,72 @@
 # Visions France · État du projet au 25 décembre 2026
 
-**L’application V2 permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** Le corpus analytique de référence (`7a1bfa9`) et ses comptes 2027–2032 restent intacts et reproductibles ; la couche politique (`politique/`) et l’interface V2 (Phases −1 à 3) sont achevées, validées (`b02167b`) et fusionnées sur `main`. Le cadrage V3 est consolidé dans [ROADMAP.md](ROADMAP.md) pour la branche `feat/v3-extension-spectre` (aucune implémentation V3 engagée).
+**L’application permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** La référence factuelle de la branche active `feat/v3-extension-spectre` (`cf07fdf`) est gelée automatiquement dans [synthese/v3/baseline_ref.json](synthese/v3/baseline_ref.json). La **Phase V3-−1 (pré-requis bloquants R1–R7)** est en cours d’exécution selon [ROADMAP.md](ROADMAP.md).
 
 [Guide de lecture](README.md) · [Reproduire les contrôles](TECHNICAL.md) · [Comprendre les versions](HISTORIQUE.md)
 
 ## Ce que l’on peut conclure
 
-### Les dossiers sont mieux étayés, les coûts restent incertains
+### Trois verdicts indépendants à ne jamais confondre
+
+1. **Validation éditoriale des dossiers** : **16 dossiers `SOLID` et 2 dossiers `A_RENFORCER`** (`01-energie-climat` à `3,6/5` et `12-fiscalite-finances-publiques` à `3,8/5`), pour une moyenne de **`4,03/5`**.
+2. **Intégrité technique de la simulation `P1`–`P4`** : les 4 scénarios, leurs 72 choix, les 7 corrections (`SEC01`–`SEC05`, `DC01`–`DC02`) et les 109 conditions suspensives se réconcilient arithmétiquement.
+3. **Soutenabilité macroéconomique et revue globale** : la revue de synthèse [synthese/jury/synthese.json](synthese/jury/synthese.json) conclut **`A_RENFORCER`** (édition marquée `provisoire`, 3 défauts majeurs sur la ventilation 30/35/35, le calendrier linéaire civil et l’absence de couverture chiffrée complète de l’écart aux 3 % en 2029). Le [jury global de financement](synthese/jury/global.json) antérieur reste archivé (`SOLID`).
+
+### Les dossiers sont étayés, les coûts restent des ordres de grandeur
 
 L’[audit éditorial](synthese/rapport-audit.md) examine les preuves, la différence entre les variantes, leur transposition en France, le traitement des objections et la crédibilité des coûts. Des agents d’IA ont réalisé ces évaluations. La note mesure leur appréciation de la documentation. Elle ne donne aucune probabilité de réussite.
 
-| Indicateur | Audit initial `82928c8` | Édition de référence |
+| Indicateur | Audit initial `82928c8` | Référence gelée (`cf07fdf`) |
 |---|---:|---:|
 | Thèmes valides au contrôle strict | 18/18 | 18/18 |
-| Dossiers jugés solides | 9/18 | 18/18 |
-| Moyenne des notes sur 5 | 3,77 | 4,09 |
-| Chiffrages classés comme ordres de grandeur | 60/72 | 71/72 |
-| Conditions suspensives | 100 | 105 |
+| Dossiers jugés `SOLID` / `A_RENFORCER` | 9 / 9 | **16 / 2** (`01`, `12`) |
+| Moyenne des notes sur 5 | 3,77 | **4,03** |
+| Chiffrages classés en ordre de grandeur | 60/72 | **72/72** |
+| Dépendances bloquantes / conditions activées (`P1`–`P4`) | 100 / 100 | **113 (`D001`–`D113`) / 109** |
 
-La meilleure note s’accompagne d’une appréciation plus prudente des coûts. Dans l’[audit détaillé](synthese/audit-qualite.json), le seul autre chiffrage est une extrapolation en agriculture. Aucun des 72 budgets complets ne relève de la catégorie de confiance la plus élevée. Chaque dossier conserve trois réserves majeures. En énergie, par exemple, les émissions évitées dépendent de la façon dont les batteries sont rechargées.
+Aucun des **72 chiffrages** sectoriels ne relève d’une confiance élevée ni d’une extrapolation moyenne : tous sont explicitement classés `faible_ordre_grandeur` dans les manifestes. Les réserves sectorielles sur `01-energie-climat` et `12-fiscalite-finances-publiques` ainsi que les 3 défauts majeurs de `synthese/jury/synthese.json` restent visibles.
 
-### Les choix sont compatibles sous conditions
+### Les choix sont compatibles sous conditions, la dette reste orientée à la hausse
 
-Les quatre programmes n’activent aucun conflit bloquant dans la [matrice](synthese/rapport-interdependances.md). Parmi les 105 conditions, **32 sont à instruire en 2028**, 54 concernent la suite de la mise en œuvre et 19 l’accompagnement. Une autorisation manquante peut suspendre une mesure précise, même si les travaux préparatoires peuvent commencer.
+Les quatre programmes n’activent aucun conflit bloquant dans la [matrice](synthese/rapport-interdependances.md). Parmi les **109 conditions suspensives** activées (sur 113 dépendances bloquantes `D001`–`D113`), **28 sont critiques dès l’an 1** (7 par programme). Une autorisation manquante suspend les flux conditionnels concernés.
 
-Le [jury global](synthese/jury/global.json) juge la démonstration du financement `SOLID`. Elle suppose que les barèmes proposés sont votés, que les recettes se matérialisent et que l’État peut emprunter. Le modèle finance les besoins restants par l’emprunt.
+**[Estimation ordre de grandeur]** Résultats vérifiés des [comptes annuels](synthese/coherence-budgetaire.md) (`synthese/scenarios-globaux.json`), en pourcentage du produit intérieur brut (PIB).
 
-**[Estimation ordre de grandeur]** Résultats des [comptes annuels](synthese/coherence-budgetaire.md), en pourcentage du produit intérieur brut (PIB).
-
-| Programme | Déficit 2029 | Déficit 2032 | Dette 2032 | Dette 2032 si les taux augmentent de 1 point |
+| Programme | Déficit 2029 | Déficit 2032 | Dette 2032 (central) | Dette 2032 (+100 pb) |
 |---|---:|---:|---:|---:|
-| P1 · Capacités essentielles | 5,21 | 5,96 | 132,25 | 134,60 |
-| P2 · Offre et transitions | 5,27 | 5,82 | 131,67 | 134,01 |
-| P3 · Bassins de vie | 5,12 | 5,80 | 131,26 | 133,59 |
-| P4 · Sobriété et résilience | 5,15 | 5,87 | 131,38 | 133,71 |
+| P1 · Investir et protéger ensemble en Europe | 6,20 | 7,70 | **135,02** | 137,44 |
+| P2 · Liberté de produire, autorité de l’État | 5,63 | 6,53 | **133,81** | 136,19 |
+| P3 · Changer de métier sans quitter son territoire | 5,79 | 7,05 | **133,59** | 135,97 |
+| P4 · Partager le temps et préserver les lieux de vie | 5,71 | 6,84 | **133,66** | 136,04 |
 
-Le choc de taux touche les nouveaux emprunts de l’État et la dette renouvelée à échéance. Dans les quatre trajectoires centrales, le déficit dépasse 3 % du PIB en 2029 et la dette continue de progresser en 2032. Le projet identifie un arbitrage européen à mener. Aucun accord n’est acquis.
+Le choc de taux touche les nouveaux emprunts de l’État et la dette renouvelée à échéance. Dans les quatre trajectoires centrales, le déficit dépasse largement 3 % du PIB en 2029 (5,63 à 6,20 %) et 2032 (6,53 à 7,70 %), et la dette continue de progresser en 2032 sans stabilisation acquise.
 
 ## Ce qui a été vérifié
 
 ### Accessibilité des sources
 
-Au 23 décembre à 14 h 11 UTC, l’audit compte **1 474 adresses distinctes** après dédoublonnage des thèmes et de la synthèse. La répartition suivante permet de retrouver le total sans compter deux fois les incidents.
+Dans l’[audit détaillé](synthese/audit-qualite.json) du **24 décembre 2026 (17 h 09 UTC)**, le contrôle global dénombre **1 519 adresses distinctes** après dédoublonnage des dossiers et de la synthèse (**1 370** réponses HTTP exploitables).
 
-| Résultat de la requête | Adresses |
-|---|---:|
-| Succès ou redirection | 1 154 (78,3 %) |
-| Accès refusé au robot (403) | 259 |
-| Erreur du serveur (500) | 2 |
-| Aucune réponse HTTP exploitable | 59 |
+| Résultat du contrôle global (`audit-qualite.json`) | Adresses | Part |
+|---|---:|---:|
+| Accessibles (`2xx` : 1 051 · `3xx` : 49) | **1 100** | **72,4 %** |
+| Accès refusé au robot (`403` / `429`) | **248** | 16,3 % |
+| Liens morts (`404` : 8 · `DNS` : 1) | **9** | 0,6 % |
+| Autres incidents (TLS, timeouts, 5xx, connexion) | **162** | 10,7 % |
 
-Les **61 incidents** regroupent les deux dernières lignes. Aucun lien n’a été classé mort (404, 410 ou échec DNS). Une redirection peut mener à une page générale. Pour juger de la preuve, il faut retrouver la publication et le passage cité. La [contre-vérification réseau](synthese/controle-http-complementaire.md) documente une mesure antérieure.
+Une redirection ou un code 200 ne démontre pas que la source valide le propos ; il faut retrouver le passage cité. La [contre-vérification réseau](synthese/controle-http-complementaire.md) documente une mesure antérieure.
 
-### Couche politique et interface V2 (Phases 1 à 3)
+### Couche politique et diagnostics de référence (`baseline_ref.json`)
 
-- **Couche `politique/` complète** — 10 acteurs × 18 thèmes = **180 fiches** validées contre [alignement_politique.schema.json](schemas/alignement_politique.schema.json), **551 mesures** sourcées et **207 URL distinctes** (HTTP 200 vérifié en clôture de Phase 2B, zéro lien bloqué ou mort). Aucune fiche `non_documente`, aucun repli sur 2022 ; Debout la France (DLF) retenu et maintenu. Aucun acteur ne reçoit de note `/5` ni d’étiquette idéologique.
-- **Interface V2 complète (`web/`)** — Accueil `#accueil`, navigation 4+1 (*Accueil*, *Thèmes*, *Comparer*, *Mon programme*, *Méthode & Audit*), trois profondeurs de lecture, sélecteur d’unités (défaut `Md€/an`), glossaire inline et séparation stricte entre solde des mesures et déficit national. En Phase 3 : étiquettes partisanes masquées par défaut dans *Thèmes* et *Mon programme* (révélation locale ou globale indépendante par vue), *Panorama 18×10* (matrice filtrable, tiroir de détail et face-à-face mobile à 390 px), *Carte de proximité 2D* (ACP déterministe, distance euclidienne, poids non renormalisés, liste accessible équivalente), mixage multi-programmes avec annulation (chargement strict `unique` à 100 %, interpolation hybride strictement > 50 %, 138 faux prérequis supprimés) et *Boussole* sans renormalisation.
+- **Couche `politique/` (180 fiches, 551 mesures)** — 10 acteurs × 18 thèmes validés (`82 unique`, `23 hybride_pondere`, `75 hors_spectre`, `0 non_documente`), **551 mesures** dont **478 non chiffrées (86,8 %)**, **73 chiffrées par le parti** et **0 évaluée par organisme indépendant** ; millésimes : **140** `2027`, **33** `votes_declaratif`, **7** `2024_legislatives`, **0** `2022_fallback` ; part hors spectre moyenne **`85,19 %`** (médiane **`87 %`**).
+- **Contrôles de référence V2 → V3-−1** — Avant migration R2 : 1 seule fiche interpolée (`nouvelle-energie/02-industrie-souverainete`), 3 fiches à couverture > 50 % (`nouvelle-energie/02`, `lr/06`, `rn/06`), 8 à exactement 50 %. Dans l’ACP 2D globale (`all`), `P1`–`P4` concentrent **`90,06 %`** de l’inertie contre **`9,94 %`** pour les 10 acteurs, avec $\sigma_2/\sigma_3 = 1{,}0029$ (quasi-dégénérescence du plan 2D, traitée par R7).
 
 ### Reproductibilité technique
 
-- **Contrôles relancés en clôture V2 (`b02167b`)** — `validate_politique.py --full` PASS (10 acteurs, 180 fiches, 207 URL sans contrôle HTTP), `pytest -q` suite complète **189 tests** PASS, `npm run data` PASS (18 thèmes, 4 scénarios, 983 relations), `tsc --noEmit` + `vite build` PASS, 29 tests web (`node --test`) PASS ; recette Playwright Phase 3 (`npm run qa`, 20 captures bureau/mobile, clair/sombre, clavier/focus, zoom 200 % Edge validé séparément) PASS sans erreur ni débordement. Relecture indépendante (`jury-editorial`) : `SOLID` ; `qa-visuelle` : `PASS` avec réserve mineure (centre de la carte 2D encore dense, compensé par la liste accessible équivalente).
-- **Contrôles vérifiés antérieurement (non relancés en Phase 3)** — 207 URL politiques HTTP 200 vérifiées en clôture Phase 2B ; audit HTTP global du corpus (1 474 URL) daté du 23 décembre 2026.
-- **Écart local identifié** — `check_synthese.py` réussit sur une copie de `7a1bfa9`. Dans le répertoire de travail, il s’arrête sur « Audit périmé ou altéré » en raison de l’empreinte de `AGENTS.md` modifiée localement. L’inventaire publié a été conservé.
+- **Instantané de référence `cf07fdf`** — `pytest -q` : **189 PASS** ; `npm.cmd --prefix web test` : **29 PASS** ; `validate_politique.py --full` : **PASS** (10 acteurs, 180 fiches, 207 URL distinctes sans contrôle HTTP) ; `check_synthese.py` : échoue sur l’empreinte unique mélangeant corpus et `AGENTS.md` (résolu par la séparation en 4 empreintes de Phase V3-−1).
 
-## Priorités proposées
+## Priorités en cours (Phase V3-−1)
 
-1. **Surveiller la publication V2 sur `main`.** Vérifier en production les parcours citoyens (masquage par défaut, Panorama 18×10, mixage, Boussole, carte 2D et liste accessible).
-2. **Tester les hypothèses qui changent une décision.** Commencer par les 32 conditions prioritaires du [registre](synthese/registre-financement.md). Pour chacune, identifier le responsable, la pièce attendue, l’échéance et la mesure de repli. Faire vérifier les recettes les plus sensibles et la charge par catégorie de ménage.
-3. **Préparer la V3 (hors périmètre V2).** Intégrer les grandes propositions hors-spectre dans de nouvelles variantes sectorielles (et actualiser la matrice d’interdépendances), suivre l’actualisation des programmes 2027, et distinguer les règles d’organisation des hypothèses de calcul dans les empreintes.
+1. **Lever intégralement les 7 pré-requis bloquants R1–R7** ([ROADMAP.md](ROADMAP.md) § 1) sans modifier les 72 variantes historiques pendant V3-−1.
+2. **Arbitrage humain consigné sur les réserves historiques (`01`, `12`, `synthese`)** : une passe éditoriale et macro dédiée devra **consolider `01-energie-climat`, `12-fiscalite-finances-publiques` et `synthese/jury/synthese.json` après clôture de V3-−1 et avant l’ouverture de V3-0** (hors périmètre immédiat de R1–R7).
+3. **Valider les 4 empreintes, le registre `D001`–`D113`, la migration atomique R2 des 180 fiches et le build Cloudflare fail-fast** avant la porte Go/No-Go finale de V3-−1.

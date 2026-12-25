@@ -107,7 +107,7 @@ function CoverageReport({ name, http }: { name: string; http?: Coverage | null }
 function Guide() {
   return <div className="audit-text">
     <Heading kicker={'Essentiel · Édition du ' + new Date(data.date).toLocaleDateString('fr-FR', { timeZone: 'UTC' })}>Méthode &amp; Audit</Heading>
-    <p>Chaque dossier confronte quatre réponses à un même problème. Les scénarios combinent des options pour explorer des choix de société. Ils ne représentent aucun programme électoral réel.</p>
+    <p>Chaque dossier confronte quatre à six réponses contrastées à un même problème. Les scénarios combinent des options pour explorer des choix de société. Ils ne représentent aucun programme électoral réel.</p>
     <Draft/>
     <p>Les financements, les calendriers et la répartition des dépenses restent à vérifier. Les hypothèses de mise en œuvre peuvent modifier le résultat.</p>
     <h2>Comment lire un dossier ?</h2>

@@ -269,9 +269,10 @@ async function checkMix(ctx) {
   const hybrid = row(industry).locator('.choice-desc')
   await hybrid.locator('summary').first().press('Space')
   await hybrid.locator('.model-budget').waitFor()
-  const budget = edition.positions['nouvelle-energie'][industry.id].rattachement_vision_france.chiffrage_interpole
-  assert.equal(Number(await active.locator('[data-balance]').getAttribute('data-balance')), budget.solde_net.central)
-  assert.match(await summary.innerText(), /partiel/i)
+  // Contrat R1/R2 : nouvelle-energie/02 est un contrôle négatif (aucune interpolation linéaire)
+  assert.match(await hybrid.locator('.model-budget').innerText(), /indisponible/i)
+  assert.equal(await active.locator('[data-balance]').count(), 0)
+  assert.match(await summary.innerText(), /indisponible/i)
   await zoom(ctx, 'Mixage')
   await active.locator('[data-actor-bases]').click()
   await preview.click()
@@ -341,10 +342,19 @@ async function checkFailures({ page, active, view, setFault, drugs, mobile, edit
   for (const empty of Object.values(fixture.positions.horizons)) {
     empty.millesime_source = null
     empty.mesures_phares = []
+    empty.statut_qualification = 'indeterminee'
     empty.rattachement_vision_france = {
-      mode: 'non_documente', degre_proximite: 'non_documente', hors_spectre_pct: null,
+      mode: 'non_documente', degre_proximite: 'non_documente',
+      hors_spectre_pct: null, hors_spectre_etabli_pct: null,
+      indetermine_pct: null, reoriente_inter_themes_pct: null,
+      transfert_budgetaire: {
+        statut: 'indetermine', mecanismes_couverts: [],
+        perimetre_identique: null, financements_documentes: null,
+        calibrage_comparable: null, table_externe_reconciliee: null,
+        justification: 'Pièce fictive non documentée.',
+      },
       ponderation_variantes: [], chiffrage_interpole: null, convergences: [],
-      divergences_et_hors_spectre: [], angles_morts: [],
+      divergences_et_hors_spectre: [], angles_morts: ['Pièce absente'],
     }
   }
   await page.route(path, route => route.fulfill({ json: fixture }), { times: 1 })

@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "max_concurrency": 2,
   "default_timeout_sec": 1200,
   "effort_timeouts_sec": {
@@ -13,12 +13,34 @@
   },
   "ignore_user_config": true,
   "hybrid_ownership": {
-    "codex_roles": ["A1_etat_des_lieux", "A2_benchmarks", "B_architecte_variantes", "C_critique", "D1_redaction_dossier_md", "D1_fix_dossier_md", "quality_gate", "D2_extraction_manifest", "complement_search", "synthese_macro"],
-    "agy_roles": ["orchestration", "deterministic_checks_json", "git_checkpoints"],
+    "codex_roles": [
+      "A1_etat_des_lieux",
+      "A2_benchmarks",
+      "B_architecte_variantes",
+      "C_critique",
+      "D1_redaction_dossier_md",
+      "D1_fix_dossier_md",
+      "quality_gate",
+      "jury_editorial",
+      "D2_extraction_manifest",
+      "complement_search",
+      "synthese_macro",
+      "analyste_alignement",
+      "collecteur_programme"
+    ],
+    "agy_roles": [
+      "orchestration",
+      "deterministic_checks_json",
+      "git_checkpoints",
+      "inter_family_counter_audit",
+      "v3_wave_coordination"
+    ],
+    "agy_restrictions": "agy (Gemini Neon / high) pilote l'orchestration, les contrôles déterministes, les points de passage Git et les contre-audits inter-familles isolés ; il n'agit jamais comme évaluateur aveugle principal sur des fiches partisanes nominatives.",
     "overlap_policy": "Exécuter toute la production lourde sur Codex (max_concurrency: 2, read-only via -o) en chevauchant les thèmes distincts ; ne jamais charger notes/*.md ni dossier.md complets dans agy."
   },
   "retry_escalation": {
     "escalate_after_validation_failures": 2,
+    "max_auto_escalations": 1,
     "effort_ladder": [
       "low",
       "medium",
@@ -27,6 +49,18 @@
       "max",
       "ultra"
     ],
+    "states": [
+      "initial",
+      "retry_same_effort",
+      "escalated_once",
+      "blocked_for_human"
+    ],
+    "transitions": {
+      "initial": "Si échec validation #1 -> retry_same_effort ; si validation OK -> done.",
+      "retry_same_effort": "Si échec validation #2 (validation_failures >= escalate_after_validation_failures) et effort non forcé -> escalated_once (+1 cran effort_ladder) ; si validation OK -> done.",
+      "escalated_once": "Exécution à effort+1 (xhigh jamais par défaut pour workers d'édition). Si nouvel échec -> blocked_for_human (aucune boucle infinie, arrêt et rapport explicite).",
+      "blocked_for_human": "Arrêt propre, journalisation du défaut bloquant et arbitrage humain requis."
+    },
     "persistent_allowed_models": [
       "gpt-6.3-astra"
     ]
@@ -89,28 +123,49 @@
       "effort": "high",
       "write_access": false,
       "search": false,
-      "description": "Conception de 2 à 4 variantes programmatiques contrastées, chiffrées et articulées."
+      "description": "Conception de 4 variantes de base (jusqu'à 6 en extension V3 Niveau 2, hors fiches partisanes), contrastées, chiffrées et articulées."
     },
     "critique": {
       "model": "gpt-6.3-astra",
       "effort": "high",
       "write_access": false,
       "search": true,
-      "description": "Crash-test contradictoire (effets pervers, chiffrage, droit UE/Constitution, transposabilité)."
+      "description": "Crash-test contradictoire (effets pervers, chiffrage, droit UE/Constitution R5, transposabilité)."
     },
     "quality_gate": {
       "model": "gpt-6.3-astra",
       "effort": "high",
       "write_access": false,
       "search": false,
-      "description": "Audit critique indépendant inter-modèles d'un dossier final face aux références."
+      "description": "Contre-audit technique/méthodologique intermédiaire et porte Go/No-Go (distinct de jury_editorial en xhigh)."
+    },
+    "jury_editorial": {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "write_access": false,
+      "search": false,
+      "description": "Jury éditorial indépendant final (lecture seule, contexte isolé, sans lecture des jurys antérieurs ni D1_fix) pour verdict SOLID sur dossiers Niveau 2 et synthèse."
+    },
+    "analyste_alignement": {
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": false,
+      "description": "Qualification structurée et re-projection des fiches politiques (4 masses R3, transfert_budgetaire R1, protocole R4) sans inférence budgétaire par poids_pct."
+    },
+    "collecteur_programme": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "write_access": false,
+      "search": true,
+      "description": "Collecte vérifiée des sources primaires partisanes (millésime 2027 prioritaire, dates exactes, URLs profondes directes sans proxy)."
     },
     "redaction_dossier": {
       "model": "gpt-6.2-astra",
       "effort": "high",
       "write_access": false,
       "search": false,
-      "description": "Rédaction complète D1 (dossier.md, ~7 500–10 500 mots) au gabarit complet avec anti-surcorrection et URLs directes."
+      "description": "Rédaction complète D1 (dossier.md, 4 à 6 variantes selon statut du thème) au gabarit complet avec anti-surcorrection et URLs directes."
     },
     "fix_dossier": {
       "model": "gpt-6.2-astra",
@@ -153,6 +208,10 @@
     "benchmark-voisins": "exploration",
     "architecte-variantes": "architecte_variantes",
     "avocat-du-diable": "critique",
+    "quality-gate": "quality_gate",
+    "jury-editorial": "jury_editorial",
+    "analyste-alignement": "analyste_alignement",
+    "collecteur-programme": "collecteur_programme",
     "redacteur-schema": "redaction_dossier",
     "redacteur-schema-json": "extraction",
     "auditeur-interdependances": "synthese_macro",

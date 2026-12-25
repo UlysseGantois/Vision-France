@@ -1,5 +1,5 @@
 import { budgetOf, calculate, kinds, levels } from './engine.ts'
-import { interpolation, weights, wholeSelection, type Mix, type Position } from './political.ts'
+import { describeUncoveredPosition, transferablePartialBudget, weights, wholeSelection, type Mix, type Position } from './political.ts'
 import type { Budget, Edge, Relations, Theme } from './types.ts'
 
 export function documented(choice: string | Position | undefined) {
@@ -15,7 +15,11 @@ function add(target: Budget, extra: Budget) {
 }
 
 export function evaluateMix(themes: Theme[], mix: Mix, relations: Relations, ready = true) {
-  const selection = wholeSelection(mix)
+  const mechByTheme = Object.fromEntries(themes.map(t => [
+    t.id,
+    Object.fromEntries(t.options.filter(o => o.mechanisms?.length).map(o => [o.id, o.mechanisms!])),
+  ]))
+  const selection = wholeSelection(mix, mechByTheme)
   const priced = { ...selection }
   const chosen = themes.filter(t => documented(mix[t.id]))
   const exclusions = new Map<string, string>()
@@ -37,16 +41,17 @@ export function evaluateMix(themes: Theme[], mix: Mix, relations: Relations, rea
       continue
     }
     const link = choice.rattachement_vision_france
-    const estimate = interpolation(choice)
-    if (estimate) {
-      interpolated.set(theme.id, estimate)
+    const tb = link.transfert_budgetaire
+    const partialBudget = transferablePartialBudget(choice)
+    if (partialBudget) {
+      interpolated.set(theme.id, partialBudget)
       for (const id of Object.keys(weights(choice))) components.add(id)
     }
-    if (link.mode === 'non_documente') exclusions.set(theme.id, 'Non documenté · à compléter')
-    else if (link.mode === 'hors_spectre') exclusions.set(theme.id, 'Hors spectre · aucun équivalent chiffrable')
-    else if (link.mode === 'unique') exclusions.set(theme.id, 'Rattachement partiel · option entière exclue')
-    else if (!estimate) exclusions.set(theme.id, 'Hybride sans estimation admissible')
-    else if (link.hors_spectre_pct) exclusions.set(theme.id, link.hors_spectre_pct + ' % hors spectre exclus')
+    if (link.mode === 'non_documente' || link.mode === 'hors_spectre') exclusions.set(theme.id, describeUncoveredPosition(choice))
+    else if (partialBudget) exclusions.set(theme.id, 'Transfert partiel réconcilié · hors mécanismes non transférés')
+    else if (tb?.statut === 'partiel_identifie') exclusions.set(theme.id, 'Transfert partiel sans table externe réconciliée · budget indisponible')
+    else if (tb?.statut === 'non_transferable') exclusions.set(theme.id, 'Budget non transférable depuis les variantes du modèle')
+    else exclusions.set(theme.id, 'Transfert budgétaire indéterminé · budget indisponible (R1)')
   }
 
   // Ne pas déclarer un prérequis absent si la position cible existe mais échappe au moteur.
@@ -56,18 +61,12 @@ export function evaluateMix(themes: Theme[], mix: Mix, relations: Relations, rea
   })
   const { alerts } = calculate(themes, selection, { ...relations, required, corrections: [] })
   result.alerts = alerts
-  for (const [id, estimate] of interpolated) {
+  // Contrat R1 : seule une table externe réconciliée (partiel_identifie) s'ajoute au solde.
+  // Aucune pondération des ventilations F/I/T par poids_pct.
+  for (const [, estimate] of interpolated) {
     add(result.raw, estimate)
     add(result.adjusted, estimate)
-    for (const [variant, weight] of Object.entries(weights(mix[id]))) {
-      const amounts = relations.allocations?.variants[variant]
-      for (const spending of [result.rawSpending, result.adjustedSpending]) {
-        if (!amounts || !spending) continue
-        for (const [kind, value] of Object.entries(amounts))
-          spending[kind] = rounded((spending[kind] ?? 0) + value * weight / 100)
-      }
-      if (!amounts) result.rawSpending = result.adjustedSpending = undefined
-    }
+    result.rawSpending = result.adjustedSpending = undefined
   }
   result.pricedCount += interpolated.size
   result.count = chosen.length

@@ -14,6 +14,11 @@ from collections import defaultdict
 from decimal import Decimal
 from pathlib import Path
 
+if __package__:
+    from .dependency_registry import load_registry, resolve_dependencies
+else:
+    from dependency_registry import load_registry, resolve_dependencies
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "synthese"
 AUDIT = "_input_audit.json"
@@ -24,6 +29,104 @@ CONVENTION = (
     "Bornes croisées calculées = Rmin − Dmax et Rmax − Dmin, hors corrélations. "
     "Les mentions comptables ne valent pas certification du périmètre SEC 2010."
 )
+
+GOVERNANCE_FILES = (
+    "AGENTS.md",
+    "ROADMAP.md",
+    "politique/protocole_v3.json",
+    "schemas/manifest.schema.json",
+    "schemas/alignement_politique.schema.json",
+)
+
+EXECUTION_FILES = (
+    "uv.lock",
+    "config/codex_routing.json",
+    "scripts/codex_worker.py",
+    "scripts/audit_manifests.py",
+    "scripts/check_synthese.py",
+    "scripts/validate_manifests.py",
+    "scripts/validate_politique.py",
+    "scripts/migrate_politique_v3_r2.py",
+    "scripts/partition_r4.py",
+    "scripts/synthese_constraints.py",
+    "scripts/dependency_registry.py",
+    "scripts/porte_juridique.py",
+    "scripts/run_synthese.py",
+    "scripts/passage_budgetaire.py",
+    "scripts/simulate_macro_trajectories.py",
+    "scripts/update_ventilation_bridge.py",
+    "web/scripts/build_data.py",
+    "web/scripts/political_data.py",
+    "web/scripts/verify_build_env.py",
+    "web/scripts/build-cloudflare.sh",
+    ".agents/agents/auditeur-interdependances.md",
+    ".agents/agents/economiste-macro.md",
+    ".agents/agents/assembleur-programmes.md",
+    ".agents/agents/avocat-du-diable.md",
+    ".agents/agents/architecte-variantes.md",
+    ".agents/agents/redacteur-schema.md",
+    ".agents/agents/analyste-alignement.md",
+    ".agents/agents/collecteur-programme.md",
+)
+
+PUBLICATION_FILES = (
+    "synthese/matrice-dependances.json",
+    "synthese/rapport-interdependances.md",
+    "synthese/modele-macro.json",
+    "synthese/coherence-budgetaire.md",
+    "synthese/scenarios-globaux.json",
+    "synthese/scenarios-globaux.md",
+    "synthese/critique-finale.json",
+    "synthese/ventilation-programmes.json",
+    "synthese/registre-financement.md",
+)
+
+
+def _hash_normalized_file(path: Path) -> str:
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
+
+
+def _group_sha256(root: Path, rel_paths: list[str] | tuple[str, ...]) -> tuple[str, dict[str, str]]:
+    per_file = {}
+    for rel in rel_paths:
+        p = root / rel
+        if p.is_file():
+            per_file[rel] = _hash_normalized_file(p)
+        else:
+            per_file[rel] = "ABSENT"
+    digest = hashlib.sha256(
+        json.dumps(per_file, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()
+    return digest, per_file
+
+
+def compute_fingerprints(root: Path = ROOT, theme_ids: list[str] | None = None) -> dict:
+    """Calcule les 4 empreintes disjointes (corpus, governance, execution, publication) et leurs listes exhaustives."""
+    if theme_ids is None:
+        tax = loads((root / "themes/taxonomy.json").read_text(encoding="utf-8-sig"))
+        theme_ids = [t["id"] for t in tax["themes"]]
+    corpus_files = [
+        "themes/taxonomy.json",
+        *(f"themes/{tid}/manifest.json" for tid in theme_ids),
+        "synthese/registre-dependances.json",
+    ]
+    corpus_sha, _ = _group_sha256(root, corpus_files)
+    gov_sha, _ = _group_sha256(root, GOVERNANCE_FILES)
+    exec_sha, _ = _group_sha256(root, EXECUTION_FILES)
+    pub_sha, _ = _group_sha256(root, PUBLICATION_FILES)
+    return {
+        "corpus_sha256": corpus_sha,
+        "governance_sha256": gov_sha,
+        "execution_sha256": exec_sha,
+        "publication_sha256": pub_sha,
+        "fichiers": {
+            "corpus": corpus_files,
+            "governance": list(GOVERNANCE_FILES),
+            "execution": list(EXECUTION_FILES),
+            "publication": list(PUBLICATION_FILES),
+        },
+    }
 
 
 def require(condition, message):
@@ -144,19 +247,21 @@ def build_audit(root=ROOT, *, source_urls=None):
         digests[name] = hashlib.sha256(data).hexdigest()
         return data.decode("utf-8-sig")
 
-    require(source("AGENTS.md").strip(), "AGENTS.md vide")
+    require((root / "AGENTS.md").read_text(encoding="utf-8-sig").strip(), "AGENTS.md vide")
     themes = loads(source("themes/taxonomy.json"))["themes"]
     ids = [t["id"] for t in themes]
     require(len(ids) == len(set(ids)) == 18, "18 thèmes distincts requis")
     found = {p.parent.name for p in (root / "themes").glob("*/manifest.json")}
     require(found == set(ids), f"Manifests manquants ou inattendus : {sorted(found ^ set(ids))}")
-    variants, deps, matches = {}, [], defaultdict(list)
+    manifests = {}
+    variants, matches = {}, defaultdict(list)
     for theme in themes:
         tid = theme["id"]
         require(set(theme["liens_prioritaires"]) <= set(ids) - {tid}, f"{tid} : liens invalides")
         manifest = loads(source(f"themes/{tid}/manifest.json"))
         require(manifest["theme_id"] == tid, f"{tid} : theme_id incohérent")
-        require(len(manifest["variantes"]) == 4, f"{tid} : 4 variantes requises")
+        require(4 <= len(manifest["variantes"]) <= 6, f"{tid} : 4 à 6 variantes requises")
+        manifests[tid] = manifest
         references(tid, "diagnostic_france.chiffres_cles", manifest["diagnostic_france"]["chiffres_cles"])
         for v in manifest["variantes"]:
             vid = v["id"]
@@ -168,9 +273,6 @@ def build_audit(root=ROOT, *, source_urls=None):
                 for link in v[key]:
                     target = link[field]
                     require(target in ids and target != tid, f"{vid} : {field} invalide {target}")
-                    if key == "dependances_entrantes" and link["criticite"] == "bloquante":
-                        deps.append({"id": f"D{len(deps)+1:03}", "variante": vid,
-                                     "theme_cible": target, "condition": link["condition_requise"]})
             b = v["impact_budgetaire_annuel_mdeur"]
             amounts = budget({k: {l: b[f"{k}_{l}"] for l in LEVELS} for k in FLOWS})
             require(type(b["solde_net_central"]) in (int, Decimal)
@@ -195,10 +297,29 @@ def build_audit(root=ROOT, *, source_urls=None):
                     if match := re.search(pattern, normalized):
                         matches[base].append({"theme_id": tid, "variante": vid,
                                               "champ": field, "indice": match.group()})
+
+    # Contrôle global des plafonds de parcimonie V3 (AGENTS.md § 4)
+    counts_by_theme = [len(m["variantes"]) for m in manifests.values()]
+    require(72 <= len(variants) <= 81, f"Plafond V3 violé : {len(variants)} variantes (bornes 72..81)")
+    require(sum(c > 4 for c in counts_by_theme) <= 7, "Plafond V3 violé : au plus 7 thèmes au-delà de 4 variantes")
+    require(sum(c == 6 for c in counts_by_theme) <= 2, "Plafond V3 violé : au plus 2 thèmes à 6 variantes")
+
+    # Résolution déterministe R6 via le registre persistant (jamais de numérotation séquentielle locale).
+    source("synthese/registre-dependances.json")
+    registry = load_registry(root)
+    resolved_deps, _ = resolve_dependencies(manifests, registry, allow_append=False)
+    deps = [
+        {"id": d["id"], "cle_metier": d["cle_metier"], "variante": d["variante"],
+         "theme_cible": d["theme_cible"], "condition": d["condition"]}
+        for d in resolved_deps
+    ]
     shared = [{"assiette_ou_gage": base, "occurrences": hits}
               for base, hits in sorted(matches.items()) if len({h["theme_id"] for h in hits}) > 1]
+    empreintes = compute_fingerprints(root, ids)
     return {
-        "sources_sha256": digests, "convention": CONVENTION, "themes": ids,
+        "sources_sha256": digests,
+        "empreintes": empreintes,
+        "convention": CONVENTION, "themes": ids,
         "nb_themes": len(ids), "nb_variantes": len(variants), "variantes": variants,
         "dependances_bloquantes": deps,
         "references_sans_url": missing,

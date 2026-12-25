@@ -13,6 +13,7 @@ SCENARIOS = "scenarios-globaux.json"
 MATRIX = "matrice-dependances.json"
 MODEL = "modele-macro.json"
 REVIEW = "critique-finale.json"
+REGISTRY = "registre-dependances.json"
 DOCUMENTS = ("coherence-budgetaire.md", "scenarios-globaux.md", "rapport-interdependances.md")
 
 
@@ -57,6 +58,7 @@ class Catalog:
     model: dict
     programs: list[dict]
     review: dict
+    registry: dict | None = None
 
     @property
     def draft(self) -> bool:
@@ -82,7 +84,7 @@ class Catalog:
 def load_data(root: Path = ROOT) -> Catalog:
     themes = read(root / "themes/taxonomy.json")["themes"]
     manifests = {}
-    # Conserver cet ordre pour la numérotation D001… de l'audit.
+    # Les identifiants Dxxx proviennent du registre persistant R6 (indépendant de l'ordre).
     for theme in themes:
         tid = theme["id"]
         manifest = read(root / "themes" / tid / "manifest.json")
@@ -98,8 +100,11 @@ def load_data(root: Path = ROOT) -> Catalog:
             path = directory.parent / name
         return read(path) if path.is_file() else {}
 
+    reg_path = root / "synthese" / REGISTRY
+    registry = read(reg_path) if reg_path.is_file() else None
+
     return Catalog(
         root, directory, {t["id"]: t for t in sorted(themes, key=lambda t: t["id"])},
         manifests, optional(MATRIX), optional(MODEL),
-        optional(SCENARIOS).get("programmes", []), optional(REVIEW),
+        optional(SCENARIOS).get("programmes", []), optional(REVIEW), registry,
     )

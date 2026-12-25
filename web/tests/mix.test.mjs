@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { evaluateMix } from '../src/mix.ts'
 import { calculate } from '../src/engine.ts'
-import { interpolation, weights } from '../src/political.ts'
+import { transferablePartialBudget, weights } from '../src/political.ts'
 
 const read = path => JSON.parse(readFileSync(new URL('../' + path, import.meta.url), 'utf8'))
 const { positions } = read('public/data/political.json')
@@ -21,13 +21,26 @@ test('les scénarios conservent leurs fourchettes croisées, corrections, ventil
   }
 })
 
-test('les rattachements partiels restent en mémoire, avec un solde indisponible', () => {
+test('les rattachements partiels ou indéterminés restent en mémoire avec budget indisponible (R1/R2)', () => {
   const { result, exclusions, potential } = evaluate(positions.dlf)
   assert.equal(result.count, themes.length)
   assert.equal(result.pricedCount, 0)
   assert.equal(exclusions.size, themes.length)
   assert.equal(result.alerts.conflit.size, 0)
   assert.equal(potential.conflit.size, 0)
+
+  // Contrôles négatifs R1 : nouvelle-energie/02, lr/06, rn/06 n'ont aucun montant importé
+  for (const [actor, tid] of [
+    ['nouvelle-energie', '02-industrie-souverainete'],
+    ['lr', '06-travail-retraites'],
+    ['rn', '06-travail-retraites'],
+  ]) {
+    const pos = positions[actor][tid]
+    assert.equal(transferablePartialBudget(pos), null)
+    const solo = evaluate({ [tid]: pos })
+    assert.equal(solo.result.pricedCount, 0)
+    assert.equal(solo.selection[tid], undefined)
+  }
 })
 
 test('un prérequis vers une position pondérée reste à vérifier et ne génère pas de conflit', () => {
@@ -57,15 +70,39 @@ test('une arête explicite portée par une option minoritaire est potentielle, j
   assert.equal(evaluate({ ...mix, [right.id]: right.options[1].id }, rules).potential.conflit.size, 0)
 })
 
-test('une interpolation admissible conserve les bornes publiées et rend une correction pondérée indéterminée', () => {
-  const pos = Object.values(positions['nouvelle-energie']).find(p => interpolation(p))
-  const other = themes.find(t => t.id !== pos.theme_id)
+test('seule une table externe réconciliée (partiel_identifie) contribue au solde et rend une correction partagée indéterminée (R1)', () => {
+  const base = structuredClone(positions['nouvelle-energie']['02-industrie-souverainete'])
+  base.statut_qualification = 'qualifiee_v3'
+  const firstVar = Object.keys(weights(base))[0]
+  const table = {
+    reference: 'Table réconciliée synthétique R1',
+    lignes: [{
+      variante_id: firstVar,
+      mecanisme: 'Suppression C3S',
+      depenses: { min: 1, central: 2, max: 3 },
+      recettes: { min: 0.5, central: 1, max: 1.5 },
+      justification: 'Réconcilié mécanisme par mécanisme.',
+    }],
+    depenses: { min: 1, central: 2, max: 3 },
+    recettes: { min: 0.5, central: 1, max: 1.5 },
+    solde_net: { min: -2.5, central: -1, max: 0.5 },
+  }
+  base.rattachement_vision_france.transfert_budgetaire = {
+    statut: 'partiel_identifie',
+    mecanismes_couverts: ['Suppression C3S'],
+    perimetre_identique: false,
+    financements_documentes: true,
+    calibrage_comparable: true,
+    table_externe_reconciliee: table,
+    justification: 'Test R1 table externe réconciliée.',
+  }
+  const other = themes.find(t => t.id !== base.theme_id)
   const option = other.options[0]
-  const mix = { [pos.theme_id]: pos }
+  const mix = { [base.theme_id]: base }
   const solo = evaluate(mix)
   assert.equal(solo.result.pricedCount, 1)
-  assert.deepEqual(solo.result.raw.solde_net, interpolation(pos).solde_net)
-  const correction = { id: 'test', variantes_requises: [option.id, Object.keys(weights(pos))[0]] }
+  assert.deepEqual(solo.result.raw.solde_net, table.solde_net)
+  const correction = { id: 'test', variantes_requises: [option.id, firstVar] }
   const mixed = evaluate({ ...mix, [other.id]: option.id }, { ...relations, corrections: [correction] })
   assert.equal(mixed.unavailable, true)
   assert.deepEqual(mixed.uncertain, [correction])

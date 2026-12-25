@@ -4,6 +4,7 @@
     "theme_id": "01-energie-climat",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Diviser par deux les émissions de gaz à effet de serre en dix ans",
@@ -32,7 +33,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -49,6 +62,7 @@
     "theme_id": "06-travail-retraites",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Supprimer l’âge légal de départ et fonder le calcul de la pension sur la durée de cotisation",
@@ -81,7 +95,19 @@
         }
       ],
       "hors_spectre_pct": 67,
+      "hors_spectre_etabli_pct": 67,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "Chaque mesure pèse 1/3. M2 combine la généralisation d’un complément professionnel par capitalisation et le fléchage des placements vers l’innovation française. Le premier levier correspond directement à la retraite professionnelle de la variante (1/6). M3 impose une affectation à l’épargne retraite, avec une assiette différente de la cotisation sur salaire. La moitié de M3 ajoute 1/6, soit 1/3 de la fiche (33 %)."
@@ -99,6 +125,7 @@
     "theme_id": "12-fiscalite-finances-publiques",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Ramener le déficit public sous 3 % du PIB avant 2032",
@@ -132,7 +159,19 @@
         }
       ],
       "hors_spectre_pct": 92,
+      "hors_spectre_etabli_pct": 92,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "Chacune des trois mesures pèse 1/3. Dans M2, le plafond de fonctionnement reçoit la moitié du poids de la double règle constitutionnelle. Il ne couvre qu’une catégorie de dépenses et dépend du niveau d’investissement. Cette correspondance partielle avec le plafond triennal vaut la moitié de ce levier, soit 1/12 du total (8 %)."
@@ -150,6 +189,7 @@
     "theme_id": "02-industrie-souverainete",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Favoriser les achats publics français et européens et couvrir 30 % des besoins en matières premières par la réutilisation et le recyclage",
@@ -175,7 +215,19 @@
         }
       ],
       "hors_spectre_pct": 62,
+      "hors_spectre_etabli_pct": 62,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1. Pour sécuriser des approvisionnements critiques, la fiche prévoit une préférence française et européenne dans les achats publics ainsi que le recours aux matières recyclées. La préférence admet un fournisseur d’un autre État membre, ce qui rejoint partiellement la commande européenne de résilience pour 1/8 de la fiche. M2 vise les importations vendues à perte par un droit à l’entrée. Cet instrument de défense commerciale apporte 1/4 à la même variante."
@@ -193,6 +245,7 @@
     "theme_id": "04-transports-mobilites",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Étendre le leasing social et le bonus aux voitures électriques d’occasion",
@@ -218,7 +271,19 @@
         }
       ],
       "hors_spectre_pct": 75,
+      "hors_spectre_etabli_pct": 75,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1. Le leasing social et le bonus appliqués à l’occasion forment une même famille d’aides aux ménages pour se procurer une voiture électrique. La variante cible les gros rouleurs modestes dépendants de la route. Le passage privilégie l’ouverture du marché de l’occasion et mentionne les travailleurs de première ligne sans reprendre ce critère de kilométrage. La correspondance partielle couvre un quart de la fiche."
@@ -237,6 +302,7 @@
     "theme_id": "05-logement-urbanisme",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Programmer la politique du logement sur cinq ans par une loi",
@@ -262,7 +328,19 @@
         }
       ],
       "hors_spectre_pct": 75,
+      "hors_spectre_etabli_pct": 75,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1 inscrit la rénovation dans une loi de programmation sur cinq ans. La subsidiarité prévoit le même outil de programmation pluriannuelle pour la rénovation. Le champ de la loi s’étend aussi à la construction et à la formation des artisans. Cet écart laisse un quart de la fiche rattaché à la variante et un quart hors spectre."
@@ -280,6 +358,7 @@
     "theme_id": "07-education-recherche",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Relever le salaire des enseignants de 200 € nets par mois à la rentrée 2027 et jusqu’à 500 € en milieu de carrière",
@@ -307,7 +386,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -324,6 +415,7 @@
     "theme_id": "08-sante-autonomie",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans",
@@ -351,7 +443,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -368,6 +472,7 @@
     "theme_id": "11-drogues-addictions",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Multiplier les opérations conjointes contre le trafic de drogue aux frontières, dans les ports et les aéroports",
@@ -400,7 +505,19 @@
         }
       ],
       "hors_spectre_pct": 50,
+      "hors_spectre_etabli_pct": 50,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1 prévoit des contrôles inopinés de cargaisons menés conjointement par la douane, la police et la gendarmerie. La « Dissuasion patrimoniale ciblée » contrôle les ports. M1 couvre aussi les frontières terrestres et les aéroports, d’où une correspondance de moitié, soit 1/6 de la fiche.",
@@ -419,6 +536,7 @@
     "theme_id": "03-defense-armee",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Porter le budget de la défense à 3 % du PIB en 2032 puis à 3,5 % en 2035",
@@ -458,7 +576,19 @@
         }
       ],
       "hors_spectre_pct": 87,
+      "hors_spectre_etabli_pct": 87,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M3. Le bouclier créé en commun rejoint le partage de moyens de la variante européenne. Il vise la protection contre missiles et drones, alors que la variante mutualise le soutien. Cet écart laisse 1/8 de la fiche à la variante et 1/8 hors spectre."
@@ -478,6 +608,7 @@
     "theme_id": "09-justice-prisons",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Ouvrir la comparution immédiate aux mineurs",
@@ -510,7 +641,19 @@
         }
       ],
       "hors_spectre_pct": 83,
+      "hors_spectre_etabli_pct": 83,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M2 associe le recrutement de magistrats et de greffiers au ciblage de juridictions chargées et de dossiers en attente. Constituer des équipes mixtes rejoint le traitement des stocks anciens. Le candidat inclut aussi les procédures concernant des mineurs, sans retenir de seuil d’ancienneté ni cibler le contentieux civil et administratif. La moitié du tiers de M2 est retenue (1/6)."
@@ -528,6 +671,7 @@
     "theme_id": "10-securite-maintien-ordre",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Interconnecter les fichiers de la police, de la gendarmerie, de la justice et de l’Éducation nationale",
@@ -560,7 +704,19 @@
         }
       ],
       "hors_spectre_pct": 83,
+      "hors_spectre_etabli_pct": 83,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M2 affecte des renforts nationaux à des lieux déterminés. Cette répartition territoriale rejoint « Présence nationale ciblée ». Le critère tient aux grands passages estivaux et aux occupations de terrains, quand la variante retient l’exposition aux atteintes et l’accès au service. La moitié de M2 est couverte, soit 1/6 de la fiche, et l’autre 1/6 reste hors spectre."
@@ -578,6 +734,7 @@
     "theme_id": "13-agriculture-alimentation",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Indexer les prix planchers du lait, de la viande et des céréales sur les coûts de production",
@@ -617,7 +774,19 @@
         }
       ],
       "hors_spectre_pct": 62,
+      "hors_spectre_etabli_pct": 62,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M2 couvre un huitième de la fiche. Gabriel Attal imposerait des contrats de trois à cinq ans entre distributeurs et producteurs, reprenant le levier contractuel de la variante Transmission. M3 lui correspond pour un quart en réservant les aides de la PAC aux exploitants actifs."
@@ -636,6 +805,7 @@
     "theme_id": "14-numerique-ia",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Financer une politique européenne commune de l’IA par le budget de l’Union et un emprunt commun",
@@ -668,7 +838,19 @@
         }
       ],
       "hors_spectre_pct": 83,
+      "hors_spectre_etabli_pct": 83,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M3 étend la formation à l’IA à la vie professionnelle, y compris à la reconversion. Ce volet rejoint la formation aux usages de l’IA dans les métiers de la variante de diffusion (1/6 de la fiche)."
@@ -686,6 +868,7 @@
     "theme_id": "15-culture-tourisme-amenagement",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Créer avec des fondations un organisme inspiré du National Trust britannique pour restaurer des monuments privés et les ouvrir au public",
@@ -733,7 +916,19 @@
         }
       ],
       "hors_spectre_pct": 50,
+      "hors_spectre_etabli_pct": 50,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1. La restauration rejoint la sauvegarde des lieux, sur des biens privés avec des fondations. M2. Les internats relèvent du réemploi des bâtiments, mais en haute saison. Un huitième rejoint l’accès en M1, un huitième les destinations en M2.",
@@ -752,6 +947,7 @@
     "theme_id": "16-institutions-decentralisation",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Organiser chaque année à date fixe un référendum national sur plusieurs questions préparées avec les citoyens, les partis et les partenaires sociaux",
@@ -777,7 +973,19 @@
         }
       ],
       "hors_spectre_pct": 75,
+      "hors_spectre_etabli_pct": 75,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M2 porte sur la procédure qui permet de soumettre une question aux électeurs d’une collectivité. Cet instrument figure dans « Pactes territoriaux soumis au vote ». L’abaissement des seuils proposé par Gabriel Attal s’applique au référendum local en général. La variante réserve sa procédure aux actes locaux facultatifs relevant d’une compétence habilitée. La moitié du poids de M2, soit un quart de la fiche, revient aux pactes."
@@ -795,6 +1003,7 @@
     "theme_id": "17-immigration-integration",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Associer un barème à points fondé sur l’emploi, le logement, le français et ce que Gabriel Attal appelle « nos valeurs » à des quotas de travail par métier, origine géographique et nationalité",
@@ -820,7 +1029,19 @@
         }
       ],
       "hors_spectre_pct": 75,
+      "hors_spectre_etabli_pct": 75,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1 associe deux instruments de sélection, chacun pour un quart de la fiche. Les quotas de travail soumis au Parlement tous les deux ans reprennent le contingent par métier de la variante de maîtrise nationale. Cette ventilation est explicite dans la fiche du 6 septembre, ce qui conserve le quart entier."
@@ -839,6 +1060,7 @@
     "theme_id": "18-europe-politique-etrangere",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Instaurer entre pays européens volontaires un droit du travail commun et un droit des affaires unique et rapprocher leurs principaux impôts",
@@ -871,7 +1093,19 @@
         }
       ],
       "hors_spectre_pct": 83,
+      "hors_spectre_etabli_pct": 83,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M2 réunit budget commun et emprunt d’investissement par un Trésor européen. Ce financement des grands projets rejoint Europe puissance. Le Trésor proposé couvrirait les seuls pays participants. La moitié du tiers de M2 est retenue, soit 1/6 de la fiche."

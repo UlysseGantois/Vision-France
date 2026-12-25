@@ -33,10 +33,14 @@ function Weights({ entry, theme, only2027 }: { entry: Entry; theme: Theme; only2
     if (entry.actor && only2027 && choice.millesime_source !== '2027') return <>Hors filtre</>
   }
   const shares = weights(choice)
-  const outside = typeof choice === 'string' ? 0 : choice.rattachement_vision_france.hors_spectre_pct
+  const outside = typeof choice === 'string' ? 0 : choice.rattachement_vision_france.hors_spectre_etabli_pct
+  const undetermined = typeof choice === 'string' ? 0 : (choice.rattachement_vision_france.indetermine_pct ?? 0)
+  const redirected = typeof choice === 'string' ? 0 : (choice.rattachement_vision_france.reoriente_inter_themes_pct ?? 0)
   return <>{theme.options.map((option, i) => shares[option.id] ?
-    <div key={option.id}><b>{'ABCD'[i]} · {shares[option.id]} %</b> {option.name}</div> : null)}
-    {!!outside && <div>Hors spectre · {outside} %</div>}</>
+    <div key={option.id}><b>{'ABCDEF'[i]} · {shares[option.id]} %</b> {option.name}</div> : null)}
+    {!!outside && <div>Hors spectre établi · {outside} %</div>}
+    {!!undetermined && <div>Indéterminé (F2) · {undetermined} %</div>}
+    {!!redirected && <div>Réorienté (F1) · {redirected} %</div>}</>
 }
 
 function PointDetail({ entry, entries, themes, only2027, close }: {
@@ -142,8 +146,14 @@ export function ProximityMap({ edition, pole, only2027, actors }: {
 }) {
   const { mix } = usePolitics()
   const [detail, show] = useState<Entry>()
+  const [actorsOnly, setActorsOnly] = useState(false)
   const themes = data.themes.filter(t => !pole || t.pole === pole)
-  const points = projection(edition, pole, only2027, mix)
+  const hasActorsOnly = !!edition.framesActorsOnly?.[pole]?.[only2027 ? '2027' : 'all']
+  const effectiveActorsOnly = actorsOnly && hasActorsOnly
+  const frameSource = effectiveActorsOnly ? edition.framesActorsOnly : edition.frames
+  const frame = frameSource?.[pole]?.[only2027 ? '2027' : 'all']
+  const diag = frame?.diagnostics
+  const points = projection(edition, pole, only2027, mix, effectiveActorsOnly)
   const entries: Entry[] = [
     ...actors.map(actor => ({ id: actor.id, label: actor.nom, code: actor.repere_texte,
       actor, choices: edition.positions[actor.id] })),
@@ -155,16 +165,27 @@ export function ProximityMap({ edition, pole, only2027, actors }: {
   return <section className="pano-map">
     <p>Les points rapprochés indiquent des choix similaires. La projection sur deux dimensions peut déformer
       les distances. Ouvrez un point ou son nom dans la liste pour vérifier les accords et les écarts thème par thème.</p>
-    <details><summary>Méthode de projection et limites</summary>
+    {edition.framesActorsOnly && <div className="pano-tools">
+      <label className="check">
+        <input type="checkbox" checked={effectiveActorsOnly} disabled={!hasActorsOnly}
+          onChange={e => setActorsOnly(e.target.checked)}/>
+        ACP sur acteurs seuls (P1–P4 projetés en individus supplémentaires)
+      </label>
+    </div>}
+    <details><summary>Méthode de projection et diagnostics ACP (R7)</summary>
       <p>Une analyse en composantes principales (ACP) calculée en Python place les partis et les scénarios
-        selon les distances euclidiennes entre leurs poids de variantes. Chaque variante occupe une dimension.
-        Les poids restent exprimés sur 100, même si une partie du programme sort du spectre.</p>
-      <p>Pour un thème absent, hors filtre ou entièrement hors spectre, on utilise les poids moyens de ce thème.
+        selon les distances euclidiennes entre leurs poids de variantes (4 à 6 dimensions par thème).
+        Les poids restent exprimés sur 100, sans renormalisation et sans présumer qu’un hybride se situe au centre.</p>
+      <p>Pour un thème absent, hors filtre ou sans variante couverte, la contribution centrée est nulle.
         La couverture compte les thèmes avec au moins une variante. Un point exige au moins un thème couvert.</p>
+      {diag && <p>Diagnostics du repère actif ({diag.mode === 'acteurs_seuls_p_supp' ? 'acteurs seuls, P1–P4 supplémentaires' : 'conjoint P1–P4 + acteurs'}) · Variance expliquée 2D : <b>{num(diag.variance_expliquee_2d_pct, 1)} %</b>
+        {' '}(axe 1 : {num(diag.variance_expliquee_pc1_pct, 1)} %, axe 2 : {num(diag.variance_expliquee_pc2_pct, 1)} %)
+        {' · '}Inertie P1–P4 : <b>{num(diag.part_inertie_p1_p4_pct, 1)} %</b> vs acteurs : <b>{num(diag.part_inertie_acteurs_pct, 1)} %</b>
+        {diag.ratio_sigma2_sigma3 != null && <> · σ₂/σ₃ = <b>{num(diag.ratio_sigma2_sigma3, 3)}</b></>}.</p>}
       <p>Les deux axes qui conservent le plus de variation sont orientés de manière déterministe.
         Le pôle et le millésime déterminent le repère. Masquer un parti conserve ses coordonnées.
-        Votre sélection utilise les mêmes moyennes et les mêmes axes. Le filtre 2027 s’applique aux fiches
-        des partis, y compris lors de la comparaison avec vos choix conservés.</p>
+        Votre sélection utilise les mêmes moyennes et les mêmes axes. La projection 2D reste strictement
+        dissociée des calculs de recouvrement de la Boussole.</p>
     </details>
     {!Object.keys(points).length ? <p className="notice">Projection indisponible pour ce périmètre.</p> :
       <div className="pano-atlas">

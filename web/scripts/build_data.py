@@ -123,13 +123,14 @@ def compile_data():
             amounts = v[IMPACT]
             options.append({
                 "id": v["id"], "name": v["nom"], "axis": v["axe_strategique"],
+                "mechanisms": [m["nom"] for m in v.get("mecanismes_concrets", [])],
                 "allocation": detail.get("allocations", {}).get("variants", {}).get(v["id"]),
                 "budget": {k: val for k, val in amounts.items() if k != "hypothese_chiffrage"},
                 "macro": {k: val["tendance"] for k, val in v["impacts_macro"].items()},
                 "macroReasons": {k: val["explication"] for k, val in v["impacts_macro"].items()},
             })
-        if len(options) != 4:
-            raise ValueError(f"Quatre variantes attendues dans {tid}.")
+        if not (4 <= len(options) <= 6):
+            raise ValueError(f"Quatre à six variantes attendues dans {tid} (trouvé {len(options)}).")
         cards.append({
             "id": tid, "title": theme["titre"], "pole": POLE[int(tid[:2])],
             "options": options, "audit": {k: grade[k] for k in (
@@ -154,15 +155,13 @@ def compile_data():
             "gates": len(program["conditions_suspensives"]), "budget": program["budget"],
             "expectedAlerts": {KINDS_UI[k]: len(v) for k, v in result.alerts.items()},
         })
-    try:
-        political = political_data(ROOT, cards, programs)
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        print(f"Données indisponibles · {error}", file=sys.stderr)
-        political = {"unavailable": True}
+    # Contrat R2 / Cloudflare fail-fast : aucun repli silencieux {"unavailable": true} en production.
+    political = political_data(ROOT, cards, programs)
     emit(PUBLIC / "political.json", political)
+    verified_date = str(audit["date_utc"])[:10]
     emit(GENERATED / "catalog.json", {
         "themes": cards, "poles": list(POLES), "programs": programs,
-        "references": {k: {**v, "verified": "2026-12-24"} for k, v in REFERENCES.items()},
+        "references": {k: {**v, "verified": verified_date} for k, v in REFERENCES.items()},
         "draft": source != ROOT / "synthese" or audit["synthese"]["provisoire"],
         "date": audit["date_utc"], "http": audit["http"], "ready": ready,
         "httpGlobal": audit.get("http_global"),

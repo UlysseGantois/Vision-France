@@ -182,9 +182,17 @@ function Evidence({ variant: v, option }: { variant: Variant; option: Option }) 
 
 type ReaderProps = { theme: Theme; optionId?: string }
 
+function themeMechanisms(theme: Theme) {
+  return {
+    [theme.id]: Object.fromEntries(
+      theme.options.filter(o => o.mechanisms?.length).map(o => [o.id, o.mechanisms!]),
+    ),
+  }
+}
+
 function Options({ topic, theme, optionId }: ReaderProps & { topic: Topic }) {
   const { mix, update, undo, lastChange, visible, toggle, data: political } = usePolitics()
-  const chosen = wholeSelection(mix)[theme.id]
+  const chosen = wholeSelection(mix, themeMechanisms(theme))[theme.id]
   const existing = theme.options.find(o => o.id === chosen)
   const confidences = theme.options.map(option => option.budget.niveau_confiance)
   const common = confidences.find(level => level && confidences.filter(item => item === level).length > confidences.length / 2)
@@ -212,7 +220,7 @@ function Options({ topic, theme, optionId }: ReaderProps & { topic: Topic }) {
     <p className="meta">Effet annuel à cinq ans en euros constants 2026.
       {common && <> Incertitude · Confiance dans le chiffrage · {autoGlossary(confidence[common] || clean(common))}.</>}
     </p>
-    <div className="option-grid">
+    <div className="option-grid" data-count={topic.variants.length}>
       {topic.variants.map((v, index) => {
         const option = theme.options.find(o => o.id === v.id)!
         const budget = v.impact_budgetaire_annuel_mdeur
@@ -398,7 +406,7 @@ function Documents({ topic, theme }: { topic: Topic; theme: Theme }) {
 export function Reader(props: ReaderProps) {
   const { theme } = props
   const { mix } = usePolitics()
-  const chosen = wholeSelection(mix)[theme.id]
+  const chosen = wholeSelection(mix, themeMechanisms(theme))[theme.id]
   return <div className="reader" data-view="reader">
     <div className="theme-tools">
       <a href="#themes">← Tous les thèmes</a>

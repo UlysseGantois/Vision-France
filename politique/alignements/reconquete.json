@@ -4,6 +4,7 @@
     "theme_id": "01-energie-climat",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Supprimer l’accise sur l’électricité",
@@ -38,7 +39,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -55,6 +68,7 @@
     "theme_id": "06-travail-retraites",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Faire passer les retraites de la répartition à la capitalisation",
@@ -80,7 +94,19 @@
         }
       ],
       "hors_spectre_pct": 87,
+      "hors_spectre_etabli_pct": 87,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "Chaque mesure pèse 1/2. M1 se partage entre la fin de la répartition et le financement des pensions par capitalisation. Ce second levier pèse 1/4. La variante de vie active prolongée limite la capitalisation à une épargne professionnelle complémentaire. La moitié de ce quart rejoint la variante, soit 1/8 de la fiche (13 % après arrondi)."
@@ -98,6 +124,7 @@
     "theme_id": "12-fiscalite-finances-publiques",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Supprimer les impôts de production",
@@ -130,7 +157,19 @@
         }
       ],
       "hors_spectre_pct": 83,
+      "hors_spectre_etabli_pct": 83,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "eloigne",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "Chacune des trois mesures pèse 1/3. M1 supprime les impôts de production. Cet allègement reprend un volet de la bascule vers la consommation. L’annonce ne prévoit pas la hausse de TVA qui financerait la réforme dans la variante. La moitié de M1 est donc retenue, soit 1/6 du total (17 %)."
@@ -148,6 +187,7 @@
     "theme_id": "02-industrie-souverainete",
     "date_consultation": "2026-12-24",
     "millesime_source": "votes_declaratif",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Supprimer les impôts de production",
@@ -177,7 +217,19 @@
         }
       ],
       "hors_spectre_pct": 50,
+      "hors_spectre_etabli_pct": 50,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M1. Supprimer les impôts de production mobilise la même famille de prélèvements que la variante de compétitivité, qui éteint progressivement la C3S. La moitié du poids de la mesure, soit 1/4 de la fiche, revient à cette variante. M2 relève les droits à l’importation pour protéger l’industrie automobile face à la concurrence chinoise. L’instrument douanier rejoint la défense commerciale européenne pour 1/4."
@@ -195,6 +247,7 @@
     "theme_id": "04-transports-mobilites",
     "date_consultation": "2026-12-24",
     "millesime_source": "votes_declaratif",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Réduire d’un tiers l’accise sur l’essence et supprimer les certificats d’économies d’énergie",
@@ -215,7 +268,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -232,6 +297,7 @@
     "theme_id": "05-logement-urbanisme",
     "date_consultation": "2026-12-24",
     "millesime_source": "votes_declaratif",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Donner la priorité aux Français pour l’attribution des logements sociaux",
@@ -252,7 +318,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -269,6 +347,7 @@
     "theme_id": "07-education-recherche",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Rétablir le certificat d’études pour entrer en sixième",
@@ -296,7 +375,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -313,6 +404,7 @@
     "theme_id": "08-sante-autonomie",
     "date_consultation": "2026-12-24",
     "millesime_source": "votes_declaratif",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Remplacer le concours de médecine par un examen",
@@ -333,7 +425,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -350,6 +454,7 @@
     "theme_id": "11-drogues-addictions",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Appliquer une peine plancher dès la première condamnation pour trafic de stupéfiants",
@@ -377,7 +482,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -395,6 +512,7 @@
     "theme_id": "03-defense-armee",
     "date_consultation": "2026-12-24",
     "millesime_source": "votes_declaratif",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "S’opposer à la création d’une armée européenne",
@@ -415,7 +533,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -432,6 +562,7 @@
     "theme_id": "09-justice-prisons",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Appliquer des peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants",
@@ -471,7 +602,19 @@
         }
       ],
       "hors_spectre_pct": 75,
+      "hors_spectre_etabli_pct": 75,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "partiel",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [
         "M3 engage la construction de 100 000 places en deux ans. Ce levier d’augmentation de la capacité pénitentiaire correspond aux extensions nettes de la variante d’exécution pénale. M3 compte pour 1/4 de la fiche. Le rapprochement porte sur la construction et ne chiffre pas le volume annoncé."
@@ -489,6 +632,7 @@
     "theme_id": "10-securite-maintien-ordre",
     "date_consultation": "2026-12-24",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Faire lever les blocages de lycées par la police, au besoin par la force",
@@ -509,7 +653,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -525,6 +681,7 @@
     "theme_id": "13-agriculture-alimentation",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Supprimer en une loi les exigences françaises ajoutées lors de la transposition des directives européennes, notamment en agriculture",
@@ -545,7 +702,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -562,6 +731,7 @@
     "theme_id": "14-numerique-ia",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Réserver 50 % de la commande publique numérique aux entreprises françaises",
@@ -596,7 +766,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -612,6 +794,7 @@
     "theme_id": "15-culture-tourisme-amenagement",
     "date_consultation": "2026-12-25",
     "millesime_source": "votes_declaratif",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Privatiser l’audiovisuel public",
@@ -632,7 +815,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -649,6 +844,7 @@
     "theme_id": "16-institutions-decentralisation",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Après la censure d’une loi que le président juge « essentielle », la soumettre à référendum ou à un vote du Parlement à la majorité des deux tiers",
@@ -669,7 +865,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -686,6 +894,7 @@
     "theme_id": "17-immigration-integration",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Viser chaque année davantage de départs que d’arrivées en France",
@@ -706,7 +915,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [
@@ -723,6 +944,7 @@
     "theme_id": "18-europe-politique-etrangere",
     "date_consultation": "2026-12-25",
     "millesime_source": "2027",
+    "statut_qualification": "indeterminee",
     "mesures_phares": [
       {
         "intitule": "Pour les pays qui refusent de reprendre leurs ressortissants, bloquer les visas, y compris ceux des dirigeants, et les envois de fonds de leurs ressortissants depuis la France vers ces pays",
@@ -743,7 +965,19 @@
       "mode": "hors_spectre",
       "ponderation_variantes": [],
       "hors_spectre_pct": 100,
+      "hors_spectre_etabli_pct": 100,
+      "indetermine_pct": 0,
+      "reoriente_inter_themes_pct": 0,
       "degre_proximite": "hors_spectre",
+      "transfert_budgetaire": {
+        "statut": "indetermine",
+        "mecanismes_couverts": [],
+        "perimetre_identique": null,
+        "financements_documentes": null,
+        "calibrage_comparable": null,
+        "table_externe_reconciliee": null,
+        "justification": "Migration structurelle atomique V3--1 (R2) : transférabilité budgétaire en attente de qualification V3 ; toute interpolation linéaire par poids_pct est abolie (R1)."
+      },
       "chiffrage_interpole": null,
       "convergences": [],
       "divergences_et_hors_spectre": [

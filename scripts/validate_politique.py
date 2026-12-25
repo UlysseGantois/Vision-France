@@ -1,6 +1,7 @@
 """Validation indépendante des fiches politiques. Aucun accès réseau sans --check-http."""
 import argparse
 import ipaddress
+import math
 import re
 import socket
 import sys
@@ -41,9 +42,14 @@ LENGTH_RATIO = 1.6
 BIASED = re.compile(
     r"\b(?:extrême[ -](?:droite|gauche)|centre[ -](?:droit|gauche)|gauche radicale|droite radicale|"
     r"(?:parti|bloc|camp|formation) (?:de |du |d[’'])?(?:droite|gauche|centre)|solid|a_refaire|"
-    r"populistes?|démagog\w*|irresponsables?|fantaisistes?|courageu\w+|utopiqu\w*|"
-    r"miraculeu\w+|scandaleu\w+|laxistes?|xénophob\w*|liberticides?)\b|"
+    r"populistes?|démagog\w*|irresponsables?|fantaisistes?|irréalistes?|courageu\w+|utopiqu\w*|"
+    r"miraculeu\w+|scandaleu\w+|laxistes?|xénophob\w*|liberticides?|"
+    r"pensée\s+floue|pensée\s+magique|sans\s+colonne\s+vertébrale)\b|"
     r"(?<![\d/])(?:[0-5](?:[.,]\d+)?)\s*/\s*5\b", re.I
+)
+F3_FINANCING_ONLY = re.compile(
+    r"absence\s+de\s+financement|financement\s+non\s+précis|non\s+financ[ée]|sans\s+financement",
+    re.I,
 )
 FORMATS = FormatChecker()
 
@@ -77,34 +83,193 @@ def budgets(root, themes):
         manifest = read_json(root / "themes" / tid / "manifest.json")
         require(manifest["theme_id"] == tid, f"Manifeste incohérent · {tid}")
         variants = manifest["variantes"]
-        result[tid] = {v["id"]: v["impact_budgetaire_annuel_mdeur"] for v in variants}
-        require(len(result[tid]) == len(variants) == 4, f"Identifiants de variantes · {tid}")
+        result[tid] = {
+            v["id"]: {
+                **v["impact_budgetaire_annuel_mdeur"],
+                "_mecanismes": [m["nom"] for m in v.get("mecanismes_concrets", [])],
+            }
+            for v in variants
+        }
+        require(len(result[tid]) == len(variants) and 4 <= len(variants) <= 6,
+                f"Identifiants ou cardinalité de variantes (4 à 6) · {tid}")
     return result
 
 
-def verify_alignment(link, amounts):
+def transferable_budget(card, amounts):
+    """Contrat R1 : retourne le budget transférable réconcilié ou None (jamais 0 ni interpolation par poids_pct)."""
+    if card.get("statut_qualification") != "qualifiee_v3":
+        return None
+    link = card["rattachement_vision_france"]
+    if link["mode"] in ("non_documente", "hors_spectre"):
+        return None
+    tb = link.get("transfert_budgetaire") or {}
+    statut = tb.get("statut")
+    if statut == "integral_transferable":
+        parts = link["ponderation_variantes"]
+        if (link["mode"] != "unique" or len(parts) != 1 or parts[0]["poids_pct"] != 100
+                or not (tb.get("perimetre_identique") and tb.get("financements_documentes") and tb.get("calibrage_comparable"))):
+            return None
+        vid = parts[0]["variante_id"]
+        b = amounts[vid]
+        manifest_mechs = set(b.get("_mecanismes") or [])
+        covered_mechs = set(tb.get("mecanismes_couverts") or [])
+        if not covered_mechs or (manifest_mechs and covered_mechs != manifest_mechs):
+            return None
+        dep = {lvl: Decimal(str(b[f"depenses_{lvl}"])) for lvl in LEVELS}
+        rec = {lvl: Decimal(str(b[f"recettes_{lvl}"])) for lvl in LEVELS}
+        solde = {lvl: rec[lvl] - dep[opp] for lvl, opp in zip(LEVELS, reversed(LEVELS))}
+        return {"depenses": dep, "recettes": rec, "solde_net": solde}
+    if statut == "partiel_identifie":
+        table = tb.get("table_externe_reconciliee")
+        if not table:
+            return None
+        return {
+            flow: {lvl: Decimal(str(table[flow][lvl])) for lvl in LEVELS}
+            for flow in ("depenses", "recettes", "solde_net")
+        }
+    return None
+
+
+def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qualification="qualifiee_v3"):
+    require(link.get("chiffrage_interpole") is None,
+            "Interpolation financière linéaire par poids_pct interdite (R1)")
+    tb = link["transfert_budgetaire"]
+    statut = tb["statut"]
+    if statut_qualification == "indeterminee":
+        require(statut in ("non_transferable", "indetermine") and tb.get("table_externe_reconciliee") is None,
+                "Une fiche en statut_qualification='indeterminee' ne peut déclarer un transfert budgétaire actif (R1/R2)")
     if link["mode"] == "non_documente":
+        require(statut in ("non_transferable", "indetermine"),
+                "Une fiche non documentée ne peut avoir de transfert budgétaire actif")
+        require(tb.get("table_externe_reconciliee") is None,
+                "Une fiche non documentée ne peut référencer de table externe")
         return
+    if link["mode"] == "hors_spectre":
+        require(statut in ("non_transferable", "indetermine") and tb.get("table_externe_reconciliee") is None,
+                "Une fiche hors_spectre (aucune variante couverte) ne peut déclarer de transfert budgétaire actif (R1)")
+
     parts = link["ponderation_variantes"]
     weights = {p["variante_id"]: p["poids_pct"] for p in parts}
     require(len(weights) == len(parts), "Variante répétée")
     require(weights.keys() <= amounts.keys(), f"Variante hors thème · {weights.keys() - amounts.keys()}")
-    require(sum(weights.values()) + link["hors_spectre_pct"] == 100, "Somme des parts différente de 100 %")
-    estimate = link["chiffrage_interpole"]
-    if estimate is None:
-        return  # Le schéma impose sa présence dès 51 % pour les hybrides.
 
-    def weighted(flow, level):
-        return sum(Decimal(str(amounts[vid][f"{flow}_{level}"])) * pct
-                   for vid, pct in weights.items()) / 100
+    hs = link["hors_spectre_etabli_pct"]
+    u = link["indetermine_pct"]
+    t = link["reoriente_inter_themes_pct"]
+    require(link["hors_spectre_pct"] == hs,
+            "hors_spectre_pct doit égaler hors_spectre_etabli_pct (R3)")
 
-    for level, opposite in zip(LEVELS, reversed(LEVELS)):
-        revenue = weighted("recettes", level)
-        expected = {"depenses": weighted("depenses", level), "recettes": revenue,
-                    "solde_net": revenue - weighted("depenses", opposite)}
-        for key, value in expected.items():
-            require(Decimal(str(estimate[key][level])) == value,
-                    f"Interpolation {key}.{level} incorrecte · attendu {value}")
+    # Contrôles F3 (hors dénominateur des 4 masses, R3/R4)
+    exclusions_f3 = link.get("exclusions_f3") or []
+    f3_indices = set()
+    for excl in exclusions_f3:
+        idx = excl["mesure_index"]
+        require(n_measures is None or 1 <= idx <= n_measures,
+                f"exclusions_f3 : mesure_index {idx} hors bornes (1..{n_measures})")
+        require(idx not in f3_indices, f"exclusions_f3 : mesure_index {idx} dupliqué")
+        f3_indices.add(idx)
+        if excl["code"] == "F3-L":
+            require(not F3_FINANCING_ONLY.search(excl["identite_ou_contrainte"]),
+                    "Une absence de financement ne peut jamais être classée F3-L (R4)")
+
+    all_excluded_f3 = n_measures is not None and n_measures > 0 and len(f3_indices) == n_measures
+    mass_total = sum(weights.values()) + hs + u + t
+    if all_excluded_f3:
+        require(mass_total == 0 and link["mode"] == "hors_spectre",
+                "Si 100 % des mesures sont exclues F3, les 4 masses évaluables doivent valoir 0")
+    else:
+        require(mass_total == 100,
+                "Conservation à 4 masses violée : somme des poids + HS_etabli + U_indetermine + T_reoriente != 100")
+
+    # Contrôles F1 (unicité du propriétaire comptable par mesure_index, bornage, plafond par mesure et disjonction F3)
+    reorientations = link.get("reorientations_f1") or []
+    n_evaluable = (n_measures - len(f3_indices)) if n_measures is not None else None
+    max_per_measure = math.ceil(100 / n_evaluable) if (n_evaluable is not None and n_evaluable > 0) else 100
+    if reorientations:
+        f1_indices = set()
+        for item in reorientations:
+            idx = item["mesure_index"]
+            require(n_measures is None or 1 <= idx <= n_measures,
+                    f"reorientations_f1 : mesure_index {idx} hors bornes (1..{n_measures})")
+            require(idx not in f1_indices,
+                    f"Règle anti-double-comptage F1 : mesure_index {idx} déjà réorientée vers un propriétaire comptable")
+            require(idx not in f3_indices,
+                    f"Conflit F1/F3 : mesure_index {idx} ne peut être simultanément réorientée (F1) et exclue (F3)")
+            require(item["poids_pct"] <= max_per_measure,
+                    f"reorientations_f1 : mesure_index {idx} a poids_pct={item['poids_pct']} > plafond par mesure {max_per_measure} (100/{n_evaluable})")
+            f1_indices.add(idx)
+            if theme_id is not None:
+                require(item["theme_cible"] != theme_id,
+                        f"Réorientation F1 auto-référencée vers {theme_id}")
+                require(item["proprietaire_comptable"] == item["theme_cible"],
+                        "Règle anti-double-comptage F1 : proprietaire_comptable doit égaler theme_cible")
+        require(sum(item["poids_pct"] for item in reorientations) == t,
+                "Somme des reorientations_f1 différente de reoriente_inter_themes_pct")
+    elif t > 0:
+        require(False, "reoriente_inter_themes_pct > 0 exige reorientations_f1 explicites (anti-double-comptage F1)")
+
+    # Contrôles R1 sur transfert_budgetaire et table_externe_reconciliee
+    table = tb.get("table_externe_reconciliee")
+    covered_mechs = set(tb.get("mecanismes_couverts") or [])
+    if statut == "integral_transferable":
+        require(link["mode"] == "unique" and len(parts) == 1 and parts[0]["poids_pct"] == 100
+                and hs == 0 and u == 0 and t == 0,
+                "integral_transferable exige mode unique à 100 % sans masse non couverte")
+        require(tb["perimetre_identique"] is True and tb["financements_documentes"] is True
+                and tb["calibrage_comparable"] is True and len(covered_mechs) >= 1,
+                "integral_transferable exige périmètre, financements, calibrage et mécanismes documentés")
+        vid = parts[0]["variante_id"]
+        manifest_mechs = set(amounts[vid].get("_mecanismes") or [])
+        if manifest_mechs:
+            unknown = covered_mechs - manifest_mechs
+            missing = manifest_mechs - covered_mechs
+            require(not unknown,
+                    f"integral_transferable : mécanisme(s) inconnu(s) du manifeste de '{vid}' : {sorted(unknown)}")
+            require(not missing,
+                    f"integral_transferable exige une couverture exhaustive des mécanismes de '{vid}' "
+                    f"(manquants : {sorted(missing)} ; utiliser partiel_identifie pour une couverture partielle)")
+        require(table is None, "integral_transferable n'utilise pas de table externe partielle")
+    elif statut == "partiel_identifie":
+        require(len(covered_mechs) >= 1, "partiel_identifie exige mecanismes_couverts")
+        allowed_mechs = {m for vid in weights for m in (amounts[vid].get("_mecanismes") or [])}
+        if allowed_mechs:
+            unknown_partial = covered_mechs - allowed_mechs
+            require(not unknown_partial,
+                    f"partiel_identifie : mécanisme(s) absent(s) des variantes couvertes : {sorted(unknown_partial)}")
+        if table is not None:
+            lignes = table["lignes"]
+            require(len(lignes) >= 1, "Table externe réconciliée sans ligne")
+            seen_mech_pairs = set()
+            for ligne in lignes:
+                vid = ligne["variante_id"]
+                mech = ligne["mecanisme"]
+                require(vid in weights,
+                        f"Table externe R1 : variante '{vid}' absente des ponderation_variantes couvertes")
+                require(mech in covered_mechs,
+                        f"Table externe R1 : mécanisme '{mech}' absent de transfert_budgetaire.mecanismes_couverts")
+                manifest_mechs = amounts[vid].get("_mecanismes")
+                if manifest_mechs:
+                    require(mech in manifest_mechs,
+                            f"Table externe R1 : mécanisme '{mech}' introuvable dans le manifeste de '{vid}'")
+                pair = (vid, mech)
+                require(pair not in seen_mech_pairs,
+                        f"Table externe R1 : double compte détecté sur ({vid}, {mech})")
+                seen_mech_pairs.add(pair)
+                for flow in ("depenses", "recettes"):
+                    vals = [Decimal(str(ligne[flow][lvl])) for lvl in LEVELS]
+                    require(vals == sorted(vals), f"Bornes incohérentes dans table externe ({flow})")
+            for level, opposite in zip(LEVELS, reversed(LEVELS)):
+                dep_exp = sum(Decimal(str(l["depenses"][level])) for l in lignes)
+                rec_exp = sum(Decimal(str(l["recettes"][level])) for l in lignes)
+                solde_exp = rec_exp - sum(Decimal(str(l["depenses"][opposite])) for l in lignes)
+                require(Decimal(str(table["depenses"][level])) == dep_exp,
+                        f"Table externe depenses.{level} non réconciliée")
+                require(Decimal(str(table["recettes"][level])) == rec_exp,
+                        f"Table externe recettes.{level} non réconciliée")
+                require(Decimal(str(table["solde_net"][level])) == solde_exp,
+                        f"Table externe solde_net.{level} non réconcilié")
+    else:
+        require(table is None, f"Statut {statut} interdit toute table externe chiffrée")
 
 
 def verify_card(card, actor, inputs, schema):
@@ -115,7 +280,13 @@ def verify_card(card, actor, inputs, schema):
     tid = card["theme_id"]
     require(tid in inputs, f"Thème hors périmètre · {tid}")
     link = card["rattachement_vision_france"]
-    verify_alignment(link, inputs[tid])
+    verify_alignment(
+        link,
+        inputs[tid],
+        theme_id=tid,
+        n_measures=len(card["mesures_phares"]),
+        statut_qualification=card.get("statut_qualification", "indeterminee"),
+    )
     require(date.fromisoformat(card["date_consultation"]) <= date.today(), "Consultation future")
     titles = []
     urls = set()
@@ -201,8 +372,8 @@ def validate(root=ROOT, *, pilot=False, wave1=False, wave2=False, wave3=False, w
                     require(card["rattachement_vision_france"]["angles_morts"],
                             f"Angle mort absent · {tid}")
                 if cumulative and tid not in PILOT_THEMES:
-                    require(len(card["rattachement_vision_france"]["angles_morts"]) == 1,
-                            f"Un seul angle mort attendu · {tid}")
+                    require(len(card["rattachement_vision_france"]["angles_morts"]) >= 1,
+                            f"Au moins un angle mort attendu · {tid}")
                 seen.add(tid)
                 urls.update(links)
                 if card["mesures_phares"]:

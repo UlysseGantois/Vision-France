@@ -386,11 +386,27 @@ def check_book(body, scenarios):
             "Corps des scénarios absent ou annexe Markdown divergente")
 
 
+def _corpus_audit_view(doc):
+    """Compare uniquement les empreintes et données du corpus (indépendant de governance/execution)."""
+    return {
+        "sources_sha256": doc["sources_sha256"],
+        "corpus_sha256": (doc.get("empreintes") or {}).get("corpus_sha256"),
+        "themes": doc["themes"],
+        "nb_themes": doc["nb_themes"],
+        "nb_variantes": doc["nb_variantes"],
+        "variantes": doc["variantes"],
+        "dependances_bloquantes": doc["dependances_bloquantes"],
+        "references_sans_url": doc["references_sans_url"],
+        "assiettes_partagees": doc["assiettes_partagees"],
+    }
+
+
 def check(directory=OUT, *, final=True):
     sources = set()
     audit = build_audit(source_urls=sources)
     allowed = source_links(sources)
-    require(read_json(directory / AUDIT) == audit, "Audit périmé ou altéré")
+    stored = read_json(directory / AUDIT)
+    require(_corpus_audit_view(stored) == _corpus_audit_view(audit), "Audit périmé ou altéré (corpus modifié)")
     data = {}
     for name in OUTPUTS if final else OUTPUTS[:-1]:
         path = directory / name

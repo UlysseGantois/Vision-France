@@ -52,8 +52,8 @@ JOBS = {
 TASKS = {
     MATRIX: """Évalue les compatibilités de programme puis les conditions d'exécution.
 Chaque variante est un axe sectoriel, elle ne décrit pas l'intégralité des actes du ministère.
-Pour CHAQUE dépendance bloquante de D001 à la dernière, classe les quatre variantes du thème
-cible en suivant la légende A/B/C/D propre à ce thème. Les quatre décisions sont obligatoires.
+Pour CHAQUE dépendance bloquante de D001 à la dernière, classe toutes les variantes (4 à 6) du thème
+cible en suivant la légende A à F propre à ce thème. Toutes les décisions sont obligatoires.
 • couvert si l'option fournit déjà le mécanisme nécessaire.
 • conditionnel si un acte complémentaire précis permet de satisfaire la dépendance sans
 contredire l'option. Une microsimulation, un vote fiscal, un accord ou une autorisation à
@@ -130,15 +130,17 @@ matrice pour lever un veto. Inscris toute difficulté insoluble dans non_resolus
 
 
 def matrix_schema(audit):
-    # La normalisation du worker retire minItems. Deux champs scalaires obligatoires
+    # La normalisation du worker retire minItems. Des champs scalaires obligatoires
     # garantissent que les références restent exigées dans le schéma envoyé à Codex.
     variant = enum(*audit["variantes"])
     theme = enum(*audit["themes"])
     fields = dict(SCHEMAS[MATRIX]["properties"])
     decision = enum("couvert", "conditionnel", "incompatible")
+    max_variants = max(len(ids) for ids in domains_for(audit).values())
+    letter_fields = {letter: decision for letter in "ABCDEF"[:max_variants]}
     fields["dependances_bloquantes"] = array(obj(
         id=enum(*(d["id"] for d in audit["dependances_bloquantes"])),
-        A=decision, B=decision, C=decision, D=decision,
+        **letter_fields,
         justification=TEXT, avant_execution=checks.CLAUSE, si_echec=checks.CLAUSE))
     fields["goulots_ressources"] = array(obj(
         ressource=TEXT, variante_reference=variant, theme_concurrent=theme,
@@ -152,11 +154,15 @@ def expand_matrix(data, audit):
     domains = domains_for(audit)
     targets = {dep["id"]: dep["theme_cible"] for dep in audit["dependances_bloquantes"]}
     keys = {"couvert": "compatibles", "conditionnel": "sous_conditions", "incompatible": "incompatibles"}
+    max_variants = max(len(ids) for ids in domains.values())
     for row in data["dependances_bloquantes"]:
         for key in keys.values():
             row[key] = []
-        for letter, vid in zip("ABCD", domains[targets[row["id"]]], strict=True):
-            row[keys[row.pop(letter)]].append(vid)
+        target_ids = domains[targets[row["id"]]]
+        for idx, letter in enumerate("ABCDEF"[:max_variants]):
+            decision = row.pop(letter)
+            if idx < len(target_ids):
+                row[keys[decision]].append(target_ids[idx])
     for row in data["goulots_ressources"]:
         first = row.pop("variante_reference")
         other = row.pop("theme_concurrent")
@@ -174,7 +180,7 @@ def matrix_context(audit):
     deps = audit["dependances_bloquantes"]
     lines = ["Index officiel des variantes par thème"]
     for tid, ids in domains_for(audit).items():
-        lines.append(tid + " | " + " | ".join(f"{letter}={v}" for letter, v in zip("ABCD", ids)))
+        lines.append(tid + " | " + " | ".join(f"{letter}={v}" for letter, v in zip("ABCDEF", ids)))
     lines.append(f"Dépendances à traiter exactement une fois chacune ({len(deps)} entrées)")
     for dep in deps:
         lines.append(f"{dep['id']} | {dep['variante']} -> {dep['theme_cible']} | {dep['condition']}")
@@ -359,6 +365,14 @@ def digest(path):
 
 
 def fingerprint(audit):
+    """Empreinte d'exécution : invalide les caches si corpus, gouvernance (AGENTS/schémas) ou scripts/agents changent."""
+    emp = audit.get("empreintes")
+    if isinstance(emp, dict):
+        return hashlib.sha256(encode_json([
+            emp["corpus_sha256"],
+            emp["governance_sha256"],
+            emp["execution_sha256"],
+        ])).hexdigest()
     files = [ROUTING, WORKER, Path(__file__), ROOT / "scripts/audit_manifests.py",
              ROOT / "scripts/check_synthese.py", ROOT / "scripts/synthese_constraints.py"]
     files.extend(AGENTS / f"{role}.md" for role in sorted({r for _, r in JOBS.values()}))

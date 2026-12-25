@@ -14,7 +14,7 @@ Lis `AGENTS.md`, `schemas/manifest.schema.json`, `themes/taxonomy.json` et l'ens
 
 ### Exigences pour `dossier.md` (Passe D1)
 Rédige un dossier de référence clair, dense, pédagogique et agréable à lire :
-- Conserve **4 variantes contrastées** (aucune micro-neutralisation comptable autour de 0 Md€ : les finances sont un indicateur vérifiable parmi d'autres, pas un filtre censeur).
+- Conserve **4 variantes contrastées de base** (ou **5 à 6 variantes** pour les seuls thèmes approuvés en Niveau 2 V3, sans modifier ni affadir les 4 variantes historiques, et sans micro-neutralisation comptable autour de 0 Md€ : les finances sont un indicateur vérifiable parmi d'autres, pas un filtre censeur).
 - Exploite explicitement l'en-tête `## Résumé structuré (handoff)` de `notes/04_critique.md`.
 - **1. Synthèse exécutive** (15–20 lignes : le cœur du problème et les grands choix possibles).
 - **2. Diagnostic de la France** (chiffres clés sourcés en tableau, verrous structurels, ce qui marche déjà).

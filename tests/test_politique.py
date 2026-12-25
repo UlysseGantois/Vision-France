@@ -101,7 +101,7 @@ def test_perimetre_vague(monkeypatch, defect, reason):
 
 @pytest.mark.parametrize("defect,reason", [
     ("missing", "thèmes manquants"), ("duplicate", "Thème répété"),
-    ("angle", "Un seul angle mort"), ("unknown", "Thème hors périmètre"),
+    ("angle_empty", "Au moins un angle mort"), ("angle_multi", None), ("unknown", "Thème hors périmètre"),
     ("undocumented", None), ("fallback", None), ("unmarked", "mention_fallback"),
 ])
 @pytest.mark.parametrize("wave", [wave for wave in WAVES if wave > 1])
@@ -118,14 +118,19 @@ def test_vagues_cumulees(monkeypatch, defect, reason, wave):
             data.remove(card)
         elif defect == "duplicate":
             data.append(card)
-        elif defect == "angle":
-            link["angles_morts"].append("Autre question")
+        elif defect == "angle_empty":
+            link["angles_morts"] = []
+        elif defect == "angle_multi":
+            # R3 : la limite d'un seul angle mort hors thèmes pilotes est levée
+            link["angles_morts"].append("Second angle mort documenté (R3)")
         elif defect == "unknown":
             card["theme_id"] = OUT_OF_SCOPE
         elif defect == "undocumented":
             card.update(millesime_source=None, mesures_phares=[])
             card.pop("mention_fallback", None)
-            link.update(mode="non_documente", degre_proximite="non_documente", hors_spectre_pct=None,
+            link.update(mode="non_documente", degre_proximite="non_documente",
+                        hors_spectre_pct=None, hors_spectre_etabli_pct=None,
+                        indetermine_pct=None, reoriente_inter_themes_pct=None,
                         chiffrage_interpole=None, ponderation_variantes=[], convergences=[],
                         divergences_et_hors_spectre=[], angles_morts=["Aucune pièce vérifiable dans ce test."])
         else:
@@ -134,7 +139,9 @@ def test_vagues_cumulees(monkeypatch, defect, reason, wave):
                 dict(intitule=f"Test {n}", source="Test", date_source="2022-01-01",
                      url_primaire=f"https://exemple.invalid/{n}", statut_chiffrage="non_chiffre")
                 for n in (1, 2)]
-            link.update(mode="hors_spectre", degre_proximite="hors_spectre", hors_spectre_pct=100,
+            link.update(mode="hors_spectre", degre_proximite="hors_spectre",
+                        hors_spectre_pct=100, hors_spectre_etabli_pct=100,
+                        indetermine_pct=0, reoriente_inter_themes_pct=0,
                         chiffrage_interpole=None, ponderation_variantes=[], convergences=[],
                         divergences_et_hors_spectre=["Exemple fictif"])
             card.pop("mention_fallback", None)
@@ -225,39 +232,55 @@ def test_inventaire_pilote():
 
 @pytest.fixture
 def hybrid():
-    # Deux budgets fictifs, taux de couverture de 51 %.
     data = {"a": dict(depenses_min=1, depenses_central=2, depenses_max=3,
-                      recettes_min=0, recettes_central=1, recettes_max=2),
+                      recettes_min=0, recettes_central=1, recettes_max=2, _mecanismes=["Mécanisme A1"]),
             "b": dict(depenses_min=2, depenses_central=4, depenses_max=6,
-                      recettes_min=4, recettes_central=6, recettes_max=8)}
+                      recettes_min=4, recettes_central=6, recettes_max=8, _mecanismes=["Mécanisme B1"])}
     card = vp.read_json(vp.ROOT / "politique/alignements/lfi.json")[1]
+    card["statut_qualification"] = "qualifiee_v3"
     schema = vp.validator(vp.ROOT)
-    fixed = schema.schema["$defs"]["estimation"]["properties"]
     card["rattachement_vision_france"].update(
-        mode="hybride_pondere", hors_spectre_pct=49,
+        mode="hybride_pondere",
+        hors_spectre_pct=49, hors_spectre_etabli_pct=49, indetermine_pct=0, reoriente_inter_themes_pct=0,
         ponderation_variantes=[dict(variante_id="a", poids_pct=31), dict(variante_id="b", poids_pct=20)],
-        chiffrage_interpole={
-            "mention": fixed["mention"]["const"], "unite": fixed["unite"]["const"],
-            "depenses": dict(min=0.71, central=1.42, max=2.13),
-            "recettes": dict(min=0.8, central=1.51, max=2.22),
-            "solde_net": dict(min=-1.33, central=0.09, max=1.51),
+        chiffrage_interpole=None,
+        transfert_budgetaire={
+            "statut": "partiel_identifie",
+            "mecanismes_couverts": ["Mécanisme A1"],
+            "perimetre_identique": False,
+            "financements_documentes": True,
+            "calibrage_comparable": True,
+            "table_externe_reconciliee": {
+                "reference": "Table externe réconciliée de test",
+                "lignes": [
+                    {
+                        "variante_id": "a",
+                        "mecanisme": "Mécanisme A1",
+                        "depenses": dict(min=1, central=2, max=3),
+                        "recettes": dict(min=0, central=1, max=2),
+                        "justification": "Réconciliation exacte sur le mécanisme A1.",
+                    }
+                ],
+                "depenses": dict(min=1, central=2, max=3),
+                "recettes": dict(min=0, central=1, max=2),
+                "solde_net": dict(min=-3, central=-1, max=1),
+            },
+            "justification": "Transfert partiel réconcilié pour le test unitaire.",
         })
     return card, lambda: vp.verify_card(card, "lfi", {card["theme_id"]: data}, schema)
 
 
-def test_seuil_et_bornes_croisees(hybrid):
+def test_table_externe_et_reconciliation_bornes_croisees(hybrid):
     card, check = hybrid
     link = card["rattachement_vision_france"]
     check()
-    link["chiffrage_interpole"]["solde_net"]["min"] = 0.09
+    link["transfert_budgetaire"]["table_externe_reconciliee"]["solde_net"]["min"] = 0
     with pytest.raises(ValueError, match="solde_net.min"):
         check()
-    link["chiffrage_interpole"] = None
-    with pytest.raises(ValueError):
-        check()
-    link["ponderation_variantes"][0]["poids_pct"] = 30
-    link["hors_spectre_pct"] = 50
+    # Sans table externe, partiel_identifie est valide mais produit un budget None (jamais 0)
+    link["transfert_budgetaire"]["table_externe_reconciliee"] = None
     check()
+    assert vp.transferable_budget(card, {"a": {}, "b": {}}) is None
 
 
 @pytest.mark.parametrize("key,value", [

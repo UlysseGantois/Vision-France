@@ -27,23 +27,23 @@ Sous macOS ou Linux, remplacez `npm.cmd` par `npm`. La première installation n�
 
 ## Comparer les quatre programmes
 
-Chaque programme retient une variante par thème. Les quatre passent les contrôles de compatibilité. Chacun doit encore instruire huit conditions prioritaires en 2028.
+Chaque programme retient une variante par thème. Les quatre passent les contrôles techniques de compatibilité (zéro conflit bloquant), tout en activant **109 conditions suspensives** au total dont **7 conditions critiques dès 2028 par programme** (`28` au total). L’édition de synthèse reste marquée **provisoire** (`synthese/jury/synthese.json` : `A_RENFORCER`).
 
 | Programme | Arbitrage central | Solde à cinq ans | Conditions au total |
 |---|---|---:|---:|
-| P1 · Capacités essentielles | L’État investit pour préserver des capacités industrielles et des services essentiels. Les actifs financent une part importante de l’effort. | −12,11 | 26 |
-| P2 · Offre et transitions | Faciliter l’entrée sur les marchés et alléger des charges sur les entreprises reporte une partie de l’effort sur les consommateurs et retraités. | −5,48 | 25 |
-| P3 · Bassins de vie | Les territoires organisent les services de proximité. La solidarité nationale fait aussi contribuer les habitants des zones moins desservies. | −9,52 | 24 |
-| P4 · Sobriété et résilience | Réutiliser l’existant et réduire les consommations préserve les ressources. Les ménages qui disposent de peu d’alternatives restent exposés. | −8,42 | 30 |
+| P1 · Investir et protéger ensemble en Europe | Mutualisation européenne, investissement public massif et protection sociale élargie ; besoin de financement sectoriel élevé. | −55,33 | 27 |
+| P2 · Liberté de produire, autorité de l’État | Allègement de la dépense publique et priorité régalienne ; améliore le solde sectoriel avant trajectoire nationale. | +14,05 | 28 |
+| P3 · Changer de métier sans quitter son territoire | Sécurisation des parcours professionnels et investissement territorial ciblé ; besoin intermédiaire. | −17,52 | 29 |
+| P4 · Partager le temps et préserver les lieux de vie | Sobriété matérielle, partage du temps de travail et réallocation écologique ; exposition forte aux conditions de mise en œuvre. | −4,95 | 25 |
 
-**[Estimation ordre de grandeur]** Le solde central correspond aux recettes moins les dépenses des mesures, après retrait des doubles comptes et avant financement national. Il est exprimé en milliards d’euros par an aux prix de 2026, la cinquième année. Ainsi, pour P1, 7,24 milliards de recettes moins 19,35 de dépenses laissent **12,11 milliards à financer cette année-là**. Les [comptes détaillés](synthese/coherence-budgetaire.md) donnent aussi les hypothèses défavorables et favorables.
+**[Estimation ordre de grandeur]** Le solde central correspond aux recettes moins les dépenses des mesures, après retrait des doubles comptes (`DC01`–`DC02`) et reclassements de périmètre (`SEC01`–`SEC05`), avant financement national. Il est exprimé en milliards d’euros par an aux prix de 2026, la cinquième année. Ainsi, pour P1, 35,37 milliards de recettes moins 90,70 de dépenses laissent **55,33 milliards à financer cette année-là**. Les [comptes détaillés](synthese/coherence-budgetaire.md) donnent aussi les hypothèses défavorables et favorables.
 
 ## Lire les résultats avec prudence
 
-- **Qui paie ?** Les simulations supposent des hausses de la contribution sociale généralisée (CSG) sur les revenus d’activité et de la TVA, ainsi qu’une moindre revalorisation des pensions. Ces décisions restent à voter. Le [registre de financement](synthese/registre-financement.md) détaille les calculs et les conditions.
-- **Que reste-t-il à emprunter ?** Le déficit public inclut aussi les comptes existants, les intérêts et les effets sur l’activité. Les quatre simulations dépassent 3 % du produit intérieur brut en 2029 et la dette augmente encore en 2032. Les courbes de taux montrent ce qui se passerait si l’État empruntait plus cher.
-- **Que vaut un verdict `SOLID` ?** Un jury d’agents d’IA a évalué la documentation selon [cinq critères](scripts/jury_editorial.md). Le verdict laisse ouvertes les décisions politiques et la vérification des hypothèses. Sur 72 chiffrages, 71 restent des ordres de grandeur et un repose sur une extrapolation. Un lien accessible ne garantit pas que la source démontre le propos.
-- **Comment lire la couche politique ?** Aucun parti ne reçoit de note ni d’étiquette idéologique. Les noms des partis restent masqués par défaut dans *Thèmes* et *Mon programme*. Les rattachements pondérés affichent toujours la part **hors spectre** ; la Boussole ne renormalise pas les poids et l’estimation budgétaire interpolée d’un hybride n’apparaît que si la couverture dépasse strictement 50 %.
+- **Qui paie ?** Les simulations macroéconomiques exposent l’écart aux 3 % de déficit en 2029 (5,63 à 6,20 % du PIB) sans présumer de barèmes fiscaux nationaux votés ; les pistes de financement restent à arbitrer. Le [registre de financement](synthese/registre-financement.md) détaille les calculs et les conditions.
+- **Que reste-t-il à emprunter ?** Le déficit public inclut aussi les comptes existants, les intérêts et les effets sur l’activité. Les quatre simulations dépassent largement 3 % du PIB en 2029 et la dette atteint **133,59 à 135,02 % du PIB en 2032** (hors choc de taux).
+- **Distinguer trois verdicts indépendants :** (1) la *validation éditoriale* (**16 dossiers `SOLID` et 2 `A_RENFORCER`** : `01-energie-climat` et `12-fiscalite-finances-publiques` ; moyenne `4,03/5` ; **72/72** chiffrages en ordre de grandeur) ; (2) l’*intégrité technique* de la simulation `P1`–`P4` ; (3) la *soutenabilité macroéconomique* et la revue de synthèse (`A_RENFORCER`, provisoire). Un lien accessible ne garantit pas que la source démontre le propos.
+- **Comment lire la couche politique ?** Aucun parti ne reçoit de note ni d’étiquette idéologique. Les noms des partis restent masqués par défaut dans *Thèmes* et *Mon programme*. Les poids doctrinaux (`poids_pct`) mesurent la part des propositions rattachées et sont strictement séparés des flux budgétaires (`transfert_budgetaire`, aucune interpolation linéaire par défaut) ; la Boussole ne renormalise pas les poids et affiche les masses d’incertitude et hors spectre.
 
 ## Pour aller plus loin
 

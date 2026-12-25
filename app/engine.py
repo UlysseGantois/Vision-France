@@ -5,6 +5,14 @@ import unicodedata
 from dataclasses import dataclass
 from decimal import Decimal
 from itertools import combinations
+from pathlib import Path
+import sys
+
+_SCRIPTS_DIR = str(Path(__file__).resolve().parents[1] / "scripts")
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+from dependency_registry import REGISTRY_PATH, load_registry, resolve_dependencies, stable_key
 
 LEVELS = ("min", "central", "max")
 FLOWS = ("depenses", "recettes")
@@ -102,7 +110,16 @@ class Result:
 
 
 class Engine:
-    def __init__(self, manifests: dict, matrix: dict, model: dict):
+    def __init__(
+        self,
+        manifests: dict,
+        matrix: dict,
+        model: dict,
+        registry: dict | None = None,
+        *,
+        allow_ephemeral_registry: bool = False,
+    ):
+        self.manifests = manifests
         self.variants = {}
         self.owner = {}
         self.options = {}
@@ -116,8 +133,42 @@ class Engine:
                 self.owner[vid] = tid
         self.types = sorted({v[IMPACT]["type_depense"] for v in self.variants.values()})
         self.corrections = model.get("corrections", [])
+        self.allow_ephemeral_registry = allow_ephemeral_registry
+        self.registry = registry if registry is not None else (
+            load_registry(REGISTRY_PATH.parents[1]) if REGISTRY_PATH.is_file() else None
+        )
         self.required = []
         self.edges = list(dict.fromkeys(self._edges(matrix)))
+
+    def _dependency_code_map(self) -> dict[str, str]:
+        """Résout chaque dépendance bloquante strictement via le registre persistant R6.
+
+        Toute dépendance inconnue ou absence de registre lève une erreur en exploitation
+        (zéro dérive silencieuse). Le mode éphémère exige `allow_ephemeral_registry=True`.
+        """
+        has_blocking = any(
+            dep.get("criticite") == "bloquante"
+            for v in self.variants.values()
+            for dep in v.get("dependances_entrantes", [])
+        )
+        if not has_blocking:
+            return {}
+        if self.registry is None:
+            if not self.allow_ephemeral_registry:
+                raise FileNotFoundError(
+                    "Registre persistant R6 (synthese/registre-dependances.json) requis en exploitation."
+                )
+            resolved, _ = resolve_dependencies(
+                self.manifests, {"next_id": 1, "dependances": []}, allow_append=True, vague="ephemeral-test"
+            )
+            return {row["cle_metier"]: row["id"] for row in resolved}
+        resolved, _ = resolve_dependencies(
+            self.manifests,
+            self.registry,
+            allow_append=self.allow_ephemeral_registry,
+            vague="ephemeral-test",
+        )
+        return {row["cle_metier"]: row["id"] for row in resolved}
 
     def _edges(self, matrix: dict):
         for key in ("conflits", "synergies"):
@@ -140,6 +191,7 @@ class Engine:
                     yield Edge(left, right, a, b, TENSION, "Goulot", item["analyse"], item["ressource"])
 
         rules = {d["id"]: d for d in matrix.get("dependances_bloquantes", [])}
+        dep_codes = self._dependency_code_map()
         for vid, v in self.variants.items():
             tid = self.owner[vid]
             for dep in v.get("dependances_entrantes", []):
@@ -148,8 +200,7 @@ class Engine:
                 if dep["criticite"] != "bloquante":
                     yield Edge(tid, target, vid, "", TENSION, "Dépendance " + dep["criticite"], condition)
                     continue
-                # Comme build_audit, numéroter AVANT de filtrer sur la sélection.
-                ref = f"D{len(self.required) + 1:03}"
+                ref = dep_codes[stable_key(vid, target, condition, dep.get("dep_id"))]
                 self.required.append(Edge(tid, target, vid, "", CONFLICT, ref + " · choix manquant", condition))
                 rule = rules.get(ref)
                 if not rule:

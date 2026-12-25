@@ -29,23 +29,29 @@ export function Preview({ preset, actor, cancel, apply }: {
   const existing = Object.keys(mix).length > 0
   const coverage = data.themes.filter(t => documented(proposed[t.id])).length
   const linked = data.themes.filter(t => Object.keys(weights(proposed[t.id])).length).length
-  const full = wholeSelection(proposed)
+  const mechByTheme = Object.fromEntries(data.themes.map(t => [
+    t.id,
+    Object.fromEntries(t.options.filter(o => o.mechanisms?.length).map(o => [o.id, o.mechanisms!])),
+  ]))
+  const full = wholeSelection(proposed, mechByTheme)
   const priced = data.themes.filter(t => {
     const choice = proposed[t.id]
     return Number.isFinite(optionOf(t, full[t.id])?.budget?.solde_net_central)
       || typeof choice === 'object' && interpolation(choice) !== null
   }).length
   const hybrids = positions.filter(p => p.rattachement_vision_france.mode === 'hybride_pondere').length
-  const outside = positions.filter(p => p.rattachement_vision_france.mode === 'hors_spectre').length
+  const uncovered = positions.filter(p => p.rattachement_vision_france.mode === 'hors_spectre').length
+  const outsideFull = positions.filter(p => p.rattachement_vision_france.mode === 'hors_spectre'
+    && (p.rattachement_vision_france.hors_spectre_etabli_pct ?? 0) === 100).length
   const partial = positions.filter(p => {
-    const share = p.rattachement_vision_france.hors_spectre_pct
+    const share = p.rattachement_vision_france.hors_spectre_etabli_pct
     return share !== null && share > 0 && share < 100
   }).length
   const fallback = positions.filter(p => p.millesime_source === '2022_fallback').length
   return <Modal title={preset ? 'Aperçu du scénario' : 'Aperçu du programme'} close={cancel}>
     <h3>{actor ? <ActorName actor={actor}/> : preset && scenarioName(preset)}</h3>
     <p>Sur {data.themes.length} thèmes, {coverage} documentés, {linked} rattachés à au moins une option et {priced} chiffrables.</p>
-    {actor && <p>{hybrids} hybrides · {outside} thèmes entièrement hors spectre · {partial} partiellement hors spectre
+    {actor && <p>{hybrids} hybrides · {uncovered} sans variante couverte ({outsideFull} entièrement hors spectre établi) · {partial} partiellement hors spectre établi
       {' · '}{data.themes.length - coverage} non documentés à compléter.
       {fallback > 0 && <> Source 2022 · non actualisé 2027 ({fallback}).</>}</p>}
     {existing && <p>Les choix précédents figurent avant les propositions de remplacement.</p>}
@@ -121,12 +127,12 @@ function parts(theme: Theme, choice: Mix[string]) {
   return theme.options.flatMap(o => weights(choice)[o.id] ? [o.name + ' · ' + weights(choice)[o.id] + ' %'] : []).join(', ')
 }
 
-function CompassResult({ themes, other, reference, actor, preset }: {
-  themes: Theme[]; other: Mix; reference: string; actor?: Actor; preset?: Preset
+function CompassResult({ themes, other, reference, actor, preset, isPole }: {
+  themes: Theme[]; other: Mix; reference: string; actor?: Actor; preset?: Preset; isPole?: boolean
 }) {
   const { mix } = usePolitics()
-  const summary = comparable(mix, other, themes.map(t => t.id))
-  const { count, score, chosen, missing, undocumented, outside } = summary
+  const summary = comparable(mix, other, themes.map(t => t.id), !!isPole)
+  const { count, score, chosen, missing, undocumented, outside, avgCovered, avgHs, avgIndetermineOther, avgReoriente, fragile, fragileReasons } = summary
   const entries = themes.flatMap(t => {
     const value = overlap(mix[t.id], other[t.id])
     return value == null ? [] : [{ theme: t, value }]
@@ -134,9 +140,14 @@ function CompassResult({ themes, other, reference, actor, preset }: {
   return <details className="compass-result" data-reference={reference}>
     <summary><span>{actor ? <ActorName actor={actor}/> : preset && scenarioName(preset)}</span>
       <span>{score == null ? 'Aucun thème comparable' : <strong data-overlap={score}>{percentage(score)}</strong>}
-        {' · '}{count} comparable{count === 1 ? '' : 's'} sur {chosen} choisi{chosen === 1 ? '' : 's'}</span>
+        {' · '}{count} comparable{count === 1 ? '' : 's'} sur {chosen} choisi{chosen === 1 ? '' : 's'}
+        {fragile && ` · Comparaison fragile (${fragileReasons.join(' ; ')})`}</span>
     </summary>
-    <p>Exclusions · {missing} sans choix, {undocumented} sans documentation, {outside} entièrement hors spectre.</p>
+    <p>Exclusions · {missing} sans choix, {undocumented} sans documentation, {outside} sans variante couverte (hors spectre établi, indéterminé, réorienté ou F3).</p>
+    {avgCovered !== null && <p className="meta">Masses moyennes de la référence sur thèmes comparables · Couvert {percentage(avgCovered)}
+      {' · '}Hors spectre établi {percentage(avgHs ?? 0)}
+      {' · '}Indéterminé {percentage(avgIndetermineOther ?? 0)}
+      {' · '}Réorienté {percentage(avgReoriente ?? 0)}.</p>}
     {score == null ? <p>Complétez votre sélection avec une option ou une position rattachée.</p> : <>
       <p>Plus fort recouvrement · {entries[0].theme.title} ({percentage(entries[0].value)}).
         {' '}Plus faible · {entries.at(-1)!.theme.title} ({percentage(entries.at(-1)!.value)}).</p>
@@ -144,7 +155,7 @@ function CompassResult({ themes, other, reference, actor, preset }: {
         <strong>{theme.title} · {percentage(value)}</strong>
         <div>Votre choix · <Choice theme={theme} choice={mix[theme.id]}/></div>
         <div>Référence · {actor ? <span>{parts(theme, other[theme.id])}
-          {' · '}Hors spectre {(other[theme.id] as Position).rattachement_vision_france.hors_spectre_pct} %</span>
+          {' · '}Hors spectre {(other[theme.id] as Position).rattachement_vision_france.hors_spectre_etabli_pct} %</span>
           : <Choice theme={theme} choice={other[theme.id]}/>}</div>
       </div>)}
     </>}
@@ -163,13 +174,13 @@ export function Compass() {
       </select>
     </label>
     <p>Chaque thème comparable compte autant. On additionne les plus petits poids de chaque option commune,
-      puis on prend la moyenne entre thèmes. Les parts hors spectre restent exclues.
+      puis on prend la moyenne entre thèmes. Les masses non couvertes (hors spectre établi, indéterminé, réorienté) restent à part sans renormalisation.
       Ce recouvrement décrit des choix communs, sans juger leur qualité ni mesurer votre adhésion.</p>
     <h3>Scénarios d’analyse</h3>
-    {data.programs.map(p => <CompassResult key={p.id} themes={themes} other={p.selection} reference={p.id} preset={p}/>)}
+    {data.programs.map(p => <CompassResult key={p.id} themes={themes} other={p.selection} reference={p.id} preset={p} isPole={!!pole}/>)}
     {!data.programs.length && <p>Scénarios indisponibles</p>}
     <h3>Programmes des partis</h3>
     {politics ? politics.actors.map(a => <CompassResult key={a.id} themes={themes} other={politics.positions[a.id]}
-      reference={a.id} actor={a}/>) : <PoliticalStatus/>}
+      reference={a.id} actor={a} isPole={!!pole}/>) : <PoliticalStatus/>}
   </div>
 }

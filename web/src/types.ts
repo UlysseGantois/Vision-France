@@ -6,6 +6,7 @@ export type Impact = Record<`depenses_${Level}` | `recettes_${Level}` | 'solde_n
 }
 export type Option = {
   id: string; name: string; axis: string; budget: Impact
+  mechanisms?: string[]
   macro: Record<string, string>; macroReasons: Record<string, string>
   allocation?: Allocation | null
 }

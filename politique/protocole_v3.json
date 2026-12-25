@@ -1,0 +1,203 @@
+{
+  "schema_version": "v3-protocole-r4-1.3",
+  "statut": "preenregistre_avant_v3_0",
+  "date_preenregistrement": "2026-12-25",
+  "reference_baseline": "synthese/v3/baseline_ref.json",
+  "arbitrage_reserves_historiques": {
+    "decision": "consolider_avant_v3_0",
+    "themes_concernes": [
+      "01-energie-climat",
+      "12-fiscalite-finances-publiques"
+    ],
+    "synthese_concernee": "synthese/jury/synthese.json",
+    "regle_blocage": "Les 72 variantes historiques restent intactes pendant V3--1. Une passe de consolidation éditoriale et macro sur 01, 12 et synthese est exigée avant toute ouverture de V3-0."
+  },
+  "taxonomie_qualification_separee": {
+    "description": "Taxonomie de qualification hors manifest.json distinguant explicitement investissement_public et monopole_public afin d'éviter toute confusion entre intervention budgétaire directe et appropriation publique.",
+    "instruments": [
+      "fiscalite",
+      "investissement_public",
+      "monopole_public",
+      "reglementation",
+      "organisation_etat",
+      "incitation_marche",
+      "diplomatie_ue",
+      "transfert_social",
+      "inconnu"
+    ],
+    "champs_obligatoires_par_mesure": [
+      "mesure_id",
+      "source",
+      "unite_analyse",
+      "finalite",
+      "instrument",
+      "cible_ou_assiette",
+      "regle_decision",
+      "echelle",
+      "contraintes_juridiques_r5"
+    ],
+    "motifs_falsifiables_uniques": {
+      "F1": {
+        "masse_cible": "reoriente_inter_themes_pct",
+        "exigence": "theme_cible officiel + proprietaire_comptable unique par mesure_index (interdiction stricte de double comptage inter-thèmes ou multi-propriétaires sur une même mesure)."
+      },
+      "F2": {
+        "masse_cible": "indetermine_pct",
+        "exigence": "champ manquant exact + passage source cité. N'augmente jamais hors_spectre_etabli_pct."
+      },
+      "F3-L": {
+        "masse_cible": "hors_denominateur_4_masses",
+        "exigence": "Mesure exclue du dénominateur des 4 masses (journalisée dans exclusions_f3) sur identité comptable/logique violée + calcul reproductible. Les 4 masses totalisent 100 sur les mesures évaluables restantes (ou 0 si 100 % des mesures sont F3). L'absence de financement n'est JAMAIS classée F3-L."
+      },
+      "F3-P": {
+        "masse_cible": "hors_denominateur_4_masses",
+        "exigence": "Mesure exclue du dénominateur des 4 masses (journalisée dans exclusions_f3) sur contrainte physique démontrée + source scientifique primaire. Les 4 masses totalisent 100 sur les mesures évaluables restantes (ou 0 si 100 % des mesures sont F3)."
+      }
+    },
+    "exclusions_interdites_de_f3": [
+      "incertitude_empirique",
+      "financement_non_precise",
+      "obstacle_juridique"
+    ],
+    "lexique_subjectif_interdit": [
+      "pensee floue",
+      "pensee magique",
+      "sans colonne vertebrale",
+      "irrealiste",
+      "demagogique",
+      "populiste"
+    ]
+  },
+  "partition_corpus_anti_contamination": {
+    "principe": "Séparation stricte, déterministe et gelée avant toute qualification V3-0 ou conception Niveau 2. Tout regroupement de quasi-doublons précède l'affectation des strates afin qu'un même cluster ne soit jamais scindé entre découverte et validation externe.",
+    "unite_partitionnee": "fiche (couple acteur_id x theme_id) regroupée en composante connexe atomique dès que deux fiches d'un même thème partagent au moins une mesure quasi-doublon.",
+    "algorithme_deterministe": {
+      "implementation_reference": "scripts/partition_r4.py",
+      "entrees_gelees_pre_v3_0": "Champs exclusivement disponibles dans les 180 fiches migrées R2 avant V3-0 : theme_id, acteur_id, millesime_source, rattachement_vision_france.mode et mesures_phares[].intitule.",
+      "source_pole_navigation": "Table fixe à 4 pôles (web/scripts/build_data.py:POLE et scripts/partition_r4.py:POLE_BY_THEME_NUM).",
+      "fonction_hash_unique": "SHA-256 hexadécimal sur la chaîne UTF-8 '{seed}|{cluster_key}' (aucun PRNG concurrent ni dépendance plateforme).",
+      "seed": "visions-france-v3-r4-seed-20261225",
+      "cle_canonique_cluster": "cluster_key = min(f'{theme_id}::{acteur_id}' pour chaque fiche du cluster), avec membres triés lexicographiquement par (theme_id, acteur_id).",
+      "strate_cluster": "(pole_navigation, mode_v2_majoritaire, millesime_dominant) avec départage lexicographique en cas d'égalité de fréquence intra-cluster.",
+      "priorite_atomicite_vs_cibles": "L'atomicité d'un cluster prime toujours sur un effectif exact. Le tourniquet sélectionne dans chaque strate le premier cluster déterministe dont la taille <= reste_cible (interdisant tout dépassement de cible tant qu'un cluster compatible existe) ; si aucun cluster restant ne tient dans le reste sans dépasser la cible, l'allocation s'arrête sous la cible et le reliquat rejoint decouverte.",
+      "procedure_affectation_unique": [
+        "1. Calculer les composantes connexes (Union-Find) des fiches d'un même theme_id partageant au moins une mesure quasi-doublon selon regle_quasi_doublons.",
+        "2. Affecter en priorité à 'cas_temoins' chaque cluster contenant au moins une fiche de cas_obligatoires (nouvelle-energie/02, lr/06, rn/06).",
+        "3. Pour tous les clusters restants, grouper par strate_cluster triée lexicographiquement et trier les clusters de chaque strate par (sha256('{seed}|{cluster_key}'), cluster_key).",
+        "4. Fixer les cibles exactes en nombre de fiches sur N=180 : validation_externe_gelee=45 (25 %), cas_temoins=27 (15 %, incluant l'étape 2), decouverte=108 (60 %).",
+        "5. Parcourir les strates en tourniquet lexicographique et allouer à validation_externe_gelee le premier cluster de la strate vérifiant size <= (45 - effectif_val), jusqu'à atteindre 45 ou épuisement des clusters <= reste.",
+        "6. Répéter le même tourniquet pour compléter cas_temoins avec size <= (27 - effectif_temoins), puis affecter l'intégralité des clusters restants à decouverte."
+      ],
+      "artefact_gel_obligatoire": "politique/v3/partition_gelee_v3.json (généré et signé SHA-256 avant le premier appel de qualification V3-0)"
+    },
+    "regle_quasi_doublons": {
+      "calculabilite_pre_v3_0": "Directement calculable sur mesures_phares[].intitule des fiches migrées R2 sans aucun champ issu de la qualification V3-0 ni lemmatiseur externe.",
+      "normalisation": "NFKD sans diacritiques, minuscules, ponctuation remplacée par espaces, suppression de stopwords_fr ci-dessous, conservation des tokens alphanumériques non purement numériques de longueur >= 3 et extraction séparée des ancres numériques (regex \\d+(?:[.,]\\d+)?%?).",
+      "stopwords_fr": [
+        "les", "des", "une", "pour", "par", "avec", "dans", "sur", "aux", "qui", "que",
+        "est", "sont", "plus", "moins", "tout", "tous", "toute", "toutes", "cette",
+        "cet", "ces", "son", "ses", "leur", "leurs", "entre", "sous", "sans", "vers",
+        "chez", "dont", "mais", "comme", "aussi", "afin", "etre", "avoir", "faire"
+      ],
+      "formule_similarite": "Si au moins une des deux mesures contient une ancre numérique : 0.70 * Jaccard(tokens_lexicaux) + 0.30 * Jaccard(ancres_numeriques) >= 0.80 ; sinon Jaccard(tokens_lexicaux) >= 0.80 ; ou égalité exacte de la chaîne normalisée de l'intitulé.",
+      "seuil": 0.8,
+      "affectation_atomique": "Chaque composante connexe est affectée en bloc à une seule partition selon procedure_affectation_unique (jamais partagée entre decouverte et validation_externe_gelee)."
+    },
+    "partitions": {
+      "decouverte": {
+        "usage": "Analyse exploratoire des angles morts doctrinaux et préparation du cahier des charges abstrait (sans identités partisanes).",
+        "part_cible_pct": 60
+      },
+      "cas_temoins": {
+        "usage": "Étalonnage des règles R1/R3/R5 et contrôles négatifs obligatoires (inclut nouvelle-energie/02, lr/06, rn/06).",
+        "cas_obligatoires": [
+          "nouvelle-energie/02-industrie-souverainete",
+          "lr/06-travail-retraites",
+          "rn/06-travail-retraites"
+        ],
+        "part_cible_pct": 15
+      },
+      "validation_externe_gelee": {
+        "usage": "Test externe aveugle post-conception Niveau 2. Jamais consulté ni communiqué à benchmark-voisins ou architecte-variantes.",
+        "part_cible_pct": 25,
+        "regle_declassement": "Toute modification guidée par un échec sur un cas de validation_externe_gelee déclasse immédiatement ce cas en corpus de diagnostic et impose une nouvelle validation indépendante, sans ouvrir de droit automatique à créer une nouvelle variante."
+      }
+    }
+  },
+  "plan_echantillonnage_et_codage": {
+    "strates_obligatoires": [
+      "millesime_source (2027, votes_declaratif, 2024_legislatives)",
+      "acteur_id (10 acteurs équilibrés)",
+      "pole_navigation (4 pôles)",
+      "mode_v2 (unique, hybride_pondere, hors_spectre)"
+    ],
+    "regles_codage_fractionnaire": {
+      "unite_base": "1 / N_evaluable où N_evaluable = N_mesures - |exclusions_f3| (les mesures F3 sont exclues du dénominateur des 4 masses).",
+      "sous_fractions_par_mesure": ["1/4", "1/2", "3/4", "1"],
+      "arrondi": "Méthode du plus fort reste (Hamilton) sur les 4 masses afin que la somme exacte vaille strictement 100 sur les mesures évaluables.",
+      "distance_boussole": "Recouvrement brut L1 min(w_a, w_b) sans renormalisation, moyenne arithmétique sur thèmes comparables.",
+      "sensibilite": "Publication conjointe des 4 masses (couvert, HS_etabli, U_indetermine, T_reoriente) sur le périmètre comparable et test de sensibilité sur le sous-ensemble millésime 2027 seul."
+    },
+    "seuils_comparaison_fragile_preenregistres": {
+      "min_themes_comparables_global": 6,
+      "min_themes_comparables_pole": 2,
+      "max_part_indeterminee_moyenne_pct": 30,
+      "min_paires_comparables_panorama": 10,
+      "denominateur_indetermination": "Boussole : max(moyenne indetermine_pct de l'opérande A, moyenne indetermine_pct de l'opérande B) calculée strictement sur les thèmes comparables (symétrie exacte A/B). Panorama : moyenne de indetermine_pct sur les positions participant aux paires comparables du thème.",
+      "regle_affichage": "Toute comparaison (Boussole ou Panorama) violant l'un de ces seuils affiche explicitement 'Comparaison fragile' accompagné du motif exact, de la valeur observée et du seuil."
+    }
+  },
+  "double_evaluation_a_priori": {
+    "applicable_des": "V3-0",
+    "symetrie_aveuglement": "Les deux familles reçoivent exactement le même paquet anonymisé (acteur_id, noms de partis, URL identifiantes et couleurs retirés) dans des contextes strictement isolés.",
+    "familles_independantes": [
+      "Codex (gpt-6.3-astra / high, contexte isolé anonymisé sans accès aux scores Gemini)",
+      "Gemini (Gemini Neon / high, sous-agent isolé anonymisé sans accès aux scores Codex)"
+    ],
+    "perimetre_obligatoire": {
+      "exclusions_f3_pct": 100,
+      "candidatures_niveau_2_pct": 100,
+      "strate_aleatoire_min_pct": 20,
+      "strates_rares_exhaustives_n_lt_10": true,
+      "seed_tirage_aleatoire": "visions-france-v3-r4-double-eval-20261225"
+    },
+    "variables_evaluees": [
+      "etiquette_mesure (enum: couvert, HS_etabli, F1, F2, F3-L, F3-P)",
+      "transfert_budgetaire.statut (enum: integral_transferable, partiel_identifie, non_transferable, indetermine)",
+      "vecteur_4_masses (couvert, HS_etabli, U_indetermine, T_reoriente)"
+    ],
+    "seuils_numeriques_reprise": {
+      "accord_brut_min_pct": 85.0,
+      "kappa_cohen_min": 0.75,
+      "ecart_mae_masses_max_pts": 10.0,
+      "ecart_biais_moyen_strate_max_pts": 8.0,
+      "effectif_min_strate_biais": 10,
+      "desaccord_bloquant_f3_ou_r1": 0,
+      "protocole_arbitrage": "Tout désaccord sur F3, R1 ou une candidature Niveau 2 déclenche une passe d'arbitrage aveugle documentée (tiers indépendant + validation humaine finale) avant décision ; aucun évaluateur initial n'arbitre son propre désaccord.",
+      "action_si_echec": "FAIL immédiat de la porte ; arbitrage documenté sur 100 % des désaccords + révision du guide de codage avant toute ré-évaluation."
+    }
+  },
+  "separation_plans_v3": {
+    "plan_pilote_v3_1": {
+      "fichier_cible": "synthese/v3/plan-pilote-v3-1.json",
+      "perimetre": [
+        "18-europe-politique-etrangere",
+        "01-energie-climat",
+        "06-travail-retraites"
+      ],
+      "regle": "Approuvé à la sortie de V3-0 uniquement. Niveaux (0, 1 ou 2) déduits du diagnostic sans forcer aucun Niveau 1 artificiel. Arbitrage humain bloquant avant tout passage en V3-2."
+    },
+    "plan_global_v3_2": {
+      "fichier_cible": "synthese/v3/plan-extension-v3.json",
+      "perimetre": "15 thèmes restants, par vagues verticales <= 3 thèmes.",
+      "plafond_strict_corpus": {
+        "max_nouvelles_variantes_total": 9,
+        "min_nouvelles_variantes_total": 0,
+        "max_themes_niveau_2": 7,
+        "max_themes_a_6_variantes": 2,
+        "min_themes_a_4_variantes": 11,
+        "max_variantes_corpus_total": 81
+      }
+    }
+  }
+}

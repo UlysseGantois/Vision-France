@@ -1,0 +1,45 @@
+{
+  "schema_version": "v2-archive-estimations-1.0",
+  "date_archivage": "2026-12-25",
+  "motif": "Archive historique V2 des estimations budgétaires interpolées supprimées lors de la migration atomique R2 (Phase V3--1). La suppression résulte de la correction méthodologique R1 abolissant toute multiplication linéaire d'agrégats par poids_pct.",
+  "total_fiches_migrees": 180,
+  "nb_estimations_v2_supprimees": 1,
+  "estimations_supprimees": [
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "02-industrie-souverainete",
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "comp-horizontale",
+          "poids_pct": 50
+        },
+        {
+          "variante_id": "clusters-facteurs",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct_v2": 33,
+      "chiffrage_interpole_v2_supprime": {
+        "mention": "Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes",
+        "unite": "Md€ constants 2026/an à 5 ans",
+        "depenses": {
+          "min": 3.4715,
+          "central": 4.07476,
+          "max": 4.74806
+        },
+        "recettes": {
+          "min": 0.6755,
+          "central": 1.136,
+          "max": 1.885
+        },
+        "solde_net": {
+          "min": -4.07256,
+          "central": -2.93876,
+          "max": -1.5865
+        }
+      },
+      "motif_suppression": "Correction méthodologique R1/R2 : abolition de l'interpolation financière linéaire par poids_pct ; l'accès au budget exige une qualification transfert_budgetaire réconciliée."
+    }
+  ]
+}

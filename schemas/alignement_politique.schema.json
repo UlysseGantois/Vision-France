@@ -1,38 +1,26 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Vision France V2 · Alignement d’un acteur sur un thème",
-  "description": "Valider chaque fiche de politique/alignements/<acteur_id>.json séparément. Une édition complète regroupe les 18 thèmes une seule fois par acteur. Le pilote reste partiel.",
-  "$comment": "Activer la validation des formats. Contrôles complémentaires en Python : cohérence des dates, appartenance et unicité des variantes du thème, somme des poids + hors_spectre_pct = 100 si documenté, recalcul des fourchettes à partir des manifestes. Le contrôle des sources primaires et de leur fidélité relève du pilote.",
+  "title": "Visions France V3 · Alignement d’un acteur sur un thème",
+  "description": "Contrat V3 (R1, R2, R3) : séparation stricte entre poids doctrinaux (poids_pct) et transfert budgétaire (transfert_budgetaire), conservation explicite à 4 masses (somme w_k + HS_etabli + U_indetermine + T_reoriente = 100) et support de 4 à 6 variantes par thème.",
+  "$comment": "Activer la validation des formats. Contrôles complémentaires en Python : cohérence des dates, appartenance et unicité des variantes du thème, somme exacte des 4 masses = 100 si documenté, égalité hors_spectre_pct == hors_spectre_etabli_pct, cohérence transfert_budgetaire / table_externe_reconciliee et règle anti-double-comptage F1.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["acteur_id", "theme_id", "date_consultation", "millesime_source", "mesures_phares", "rattachement_vision_france"],
+  "required": [
+    "acteur_id",
+    "theme_id",
+    "date_consultation",
+    "millesime_source",
+    "statut_qualification",
+    "mesures_phares",
+    "rattachement_vision_france"
+  ],
   "properties": {
     "acteur_id": {
       "type": "string",
       "enum": ["rn", "reconquete", "nouvelle-energie", "dlf", "lr", "renaissance", "horizons", "ps", "pcf", "lfi"]
     },
     "theme_id": {
-      "type": "string",
-      "enum": [
-        "01-energie-climat",
-        "02-industrie-souverainete",
-        "03-defense-armee",
-        "04-transports-mobilites",
-        "05-logement-urbanisme",
-        "06-travail-retraites",
-        "07-education-recherche",
-        "08-sante-autonomie",
-        "09-justice-prisons",
-        "10-securite-maintien-ordre",
-        "11-drogues-addictions",
-        "12-fiscalite-finances-publiques",
-        "13-agriculture-alimentation",
-        "14-numerique-ia",
-        "15-culture-tourisme-amenagement",
-        "16-institutions-decentralisation",
-        "17-immigration-integration",
-        "18-europe-politique-etrangere"
-      ]
+      "$ref": "#/$defs/themeIdEnum"
     },
     "date_consultation": {
       "$ref": "#/$defs/date",
@@ -41,6 +29,10 @@
     "millesime_source": {
       "description": "Priorité au cycle 2027, puis aux textes récents de 2024 à 2026. Repli 2022 uniquement en leur absence. La valeur nulle est réservée à l’absence de source.",
       "enum": ["2027", "2024_legislatives", "2022_fallback", "votes_declaratif", null]
+    },
+    "statut_qualification": {
+      "description": "Statut de qualification V3 de la fiche : 'indeterminee' après migration structurelle atomique R2 avant requalification V3-0/V3-2, ou 'qualifiee_v3' après qualification complète conforme au protocole R4.",
+      "enum": ["indeterminee", "qualifiee_v3"]
     },
     "mention_fallback": {"const": "Source 2022 · non actualisé 2027"},
     "mesures_phares": {
@@ -69,9 +61,49 @@
     {
       "if": {"properties": {"millesime_source": {"const": "2024_legislatives"}}},
       "then": {"properties": {"mesures_phares": {"items": {"properties": {"date_source": {"pattern": "^2024-"}}}}}}
+    },
+    {
+      "if": {"properties": {"statut_qualification": {"const": "indeterminee"}}},
+      "then": {
+        "properties": {
+          "rattachement_vision_france": {
+            "properties": {
+              "transfert_budgetaire": {
+                "properties": {
+                  "statut": {"enum": ["indetermine", "non_transferable"]},
+                  "table_externe_reconciliee": {"type": "null"}
+                }
+              }
+            }
+          }
+        }
+      }
     }
   ],
   "$defs": {
+    "themeIdEnum": {
+      "type": "string",
+      "enum": [
+        "01-energie-climat",
+        "02-industrie-souverainete",
+        "03-defense-armee",
+        "04-transports-mobilites",
+        "05-logement-urbanisme",
+        "06-travail-retraites",
+        "07-education-recherche",
+        "08-sante-autonomie",
+        "09-justice-prisons",
+        "10-securite-maintien-ordre",
+        "11-drogues-addictions",
+        "12-fiscalite-finances-publiques",
+        "13-agriculture-alimentation",
+        "14-numerique-ia",
+        "15-culture-tourisme-amenagement",
+        "16-institutions-decentralisation",
+        "17-immigration-integration",
+        "18-europe-politique-etrangere"
+      ]
+    },
     "texte": {"type": "string", "pattern": "\\S"},
     "date": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"},
     "url": {
@@ -122,41 +154,169 @@
       "required": ["min", "central", "max"],
       "properties": {"min": {"type": "number"}, "central": {"type": "number"}, "max": {"type": "number"}}
     },
-    "estimation": {
-      "description": "Montants annuels en Md€ constants 2026 à cinq ans. Σ(poids_pct × montant de la variante) / 100, sans renormaliser. Croiser les bornes pour le solde (recettes min − dépenses max, et inversement). Exclure les corrections entre thèmes.",
-      "type": "object", "additionalProperties": false,
-      "required": ["mention", "unite", "depenses", "recettes", "solde_net"],
+    "ligneReconciliee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["variante_id", "mecanisme", "depenses", "recettes", "justification"],
       "properties": {
-        "mention": {"const": "Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes"},
-        "unite": {"const": "Md€ constants 2026/an à 5 ans"},
+        "variante_id": {"type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"},
+        "mecanisme": {"$ref": "#/$defs/texte"},
+        "depenses": {"$ref": "#/$defs/fourchette"},
+        "recettes": {"$ref": "#/$defs/fourchette"},
+        "justification": {"$ref": "#/$defs/texte"}
+      }
+    },
+    "tableExterneReconciliee": {
+      "description": "Table externe réconciliée par mécanisme avec le manifeste (seul fondement autorisé pour chiffrer un statut partiel_identifie, jamais par multiplication linéaire par poids_pct).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reference", "lignes", "depenses", "recettes", "solde_net"],
+      "properties": {
+        "reference": {"$ref": "#/$defs/texte"},
+        "lignes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/ligneReconciliee"}},
         "depenses": {"$ref": "#/$defs/fourchette"},
         "recettes": {"$ref": "#/$defs/fourchette"},
         "solde_net": {"$ref": "#/$defs/fourchette"}
       }
     },
+    "transfertBudgetaire": {
+      "description": "Contrat R1 : conditionne exclusivement l'accès aux montants budgétaires du modèle, indépendamment des poids doctrinaux poids_pct.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statut",
+        "mecanismes_couverts",
+        "perimetre_identique",
+        "financements_documentes",
+        "calibrage_comparable",
+        "justification"
+      ],
+      "properties": {
+        "statut": {
+          "enum": ["integral_transferable", "partiel_identifie", "non_transferable", "indetermine"]
+        },
+        "mecanismes_couverts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/texte"}
+        },
+        "perimetre_identique": {"type": ["boolean", "null"]},
+        "financements_documentes": {"type": ["boolean", "null"]},
+        "calibrage_comparable": {"type": ["boolean", "null"]},
+        "table_externe_reconciliee": {
+          "oneOf": [{"$ref": "#/$defs/tableExterneReconciliee"}, {"type": "null"}]
+        },
+        "justification": {"$ref": "#/$defs/texte"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"statut": {"const": "integral_transferable"}}},
+          "then": {
+            "properties": {
+              "mecanismes_couverts": {"minItems": 1},
+              "perimetre_identique": {"const": true},
+              "financements_documentes": {"const": true},
+              "calibrage_comparable": {"const": true},
+              "table_externe_reconciliee": {"type": "null"}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"statut": {"const": "partiel_identifie"}}},
+          "then": {
+            "properties": {
+              "mecanismes_couverts": {"minItems": 1}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"statut": {"enum": ["non_transferable", "indetermine"]}}},
+          "then": {
+            "properties": {
+              "table_externe_reconciliee": {"type": "null"}
+            }
+          }
+        }
+      ]
+    },
+    "reorientationF1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mesure_index", "theme_cible", "proprietaire_comptable", "poids_pct", "motif"],
+      "properties": {
+        "mesure_index": {"type": "integer", "minimum": 1, "maximum": 4},
+        "theme_cible": {"$ref": "#/$defs/themeIdEnum"},
+        "proprietaire_comptable": {"$ref": "#/$defs/themeIdEnum"},
+        "poids_pct": {"type": "integer", "minimum": 1, "maximum": 100},
+        "motif": {"$ref": "#/$defs/texte"}
+      }
+    },
+    "exclusionF3": {
+      "description": "Mesure exclue du dénominateur des 4 masses pour contradiction logique-comptable (F3-L) ou impossibilité physique (F3-P). Ne gonfle jamais HS_etabli ni U_indetermine.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mesure_index", "code", "identite_ou_contrainte", "preuve"],
+      "properties": {
+        "mesure_index": {"type": "integer", "minimum": 1, "maximum": 4},
+        "code": {"enum": ["F3-L", "F3-P"]},
+        "identite_ou_contrainte": {"$ref": "#/$defs/texte"},
+        "preuve": {"$ref": "#/$defs/texte"}
+      }
+    },
     "rattachement": {
       "type": "object", "additionalProperties": false,
       "required": [
-        "mode", "ponderation_variantes", "hors_spectre_pct", "degre_proximite", "chiffrage_interpole",
-        "convergences", "divergences_et_hors_spectre", "angles_morts"
+        "mode",
+        "ponderation_variantes",
+        "hors_spectre_pct",
+        "hors_spectre_etabli_pct",
+        "indetermine_pct",
+        "reoriente_inter_themes_pct",
+        "degre_proximite",
+        "transfert_budgetaire",
+        "chiffrage_interpole",
+        "convergences",
+        "divergences_et_hors_spectre",
+        "angles_morts"
       ],
       "properties": {
         "mode": {"enum": ["unique", "hybride_pondere", "hors_spectre", "non_documente"]},
         "ponderation_variantes": {
-          "type": "array", "maxItems": 4, "uniqueItems": true, "items": {"$ref": "#/$defs/poids"}
+          "type": "array", "maxItems": 6, "uniqueItems": true, "items": {"$ref": "#/$defs/poids"}
         },
         "hors_spectre_pct": {
-          "description": "Part explicitement hors spectre, égale à 100 moins les poids couverts. Inconnue si le thème est non documenté.",
+          "description": "Alias strict de hors_spectre_etabli_pct (HS_etabli). N'inclut jamais indetermine_pct ni reoriente_inter_themes_pct.",
+          "type": ["integer", "null"], "minimum": 0, "maximum": 100
+        },
+        "hors_spectre_etabli_pct": {
+          "description": "Masse 2 (R3) : part de propositions documentées hors spectre doctrinal établi. Somme des 4 masses = 100 si documenté.",
+          "type": ["integer", "null"], "minimum": 0, "maximum": 100
+        },
+        "indetermine_pct": {
+          "description": "Masse 3 (R3) : part indéterminée faute de précision ou preuve documentaire (F2). Une dégradation documentaire accroît indetermine_pct sans augmenter hors_spectre_etabli_pct.",
+          "type": ["integer", "null"], "minimum": 0, "maximum": 100
+        },
+        "reoriente_inter_themes_pct": {
+          "description": "Masse 4 (R3) : part réorientée vers un autre thème officiel (F1) avec propriété comptable unique (anti-double-comptage).",
           "type": ["integer", "null"], "minimum": 0, "maximum": 100
         },
         "degre_proximite": {"enum": ["fort", "partiel", "eloigne", "hors_spectre", "non_documente"]},
+        "transfert_budgetaire": {"$ref": "#/$defs/transfertBudgetaire"},
         "chiffrage_interpole": {
-          "description": "Obligatoire uniquement pour un hybride dont les variantes couvrent strictement plus de 50 %. Une absence de montant ne vaut jamais zéro.",
-          "oneOf": [{"$ref": "#/$defs/estimation"}, {"type": "null"}]
+          "description": "Aboli par R1 : toute interpolation financière linéaire par poids_pct est interdite ; ce champ vaut obligatoirement null.",
+          "type": "null"
+        },
+        "reorientations_f1": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/reorientationF1"}
+        },
+        "exclusions_f3": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/exclusionF3"}
         },
         "convergences": {"$ref": "#/$defs/argumentaire", "description": "Justifier les correspondances et les poids retenus par mécanisme."},
-        "divergences_et_hors_spectre": {"$ref": "#/$defs/argumentaire", "description": "Identifier toute part hors spectre et les écarts avec les variantes."},
-        "angles_morts": {"$ref": "#/$defs/argumentaire", "description": "Documenter les silences et les financements non précisés."}
+        "divergences_et_hors_spectre": {"$ref": "#/$defs/argumentaire", "description": "Identifier toute part hors spectre établi et les écarts avec les variantes."},
+        "angles_morts": {"$ref": "#/$defs/argumentaire", "description": "Documenter les silences, indéterminations F2 et financements non précisés."}
       },
       "oneOf": [
         {
@@ -164,6 +324,9 @@
             "mode": {"const": "unique"},
             "ponderation_variantes": {"minItems": 1, "maxItems": 1},
             "hors_spectre_pct": {"type": "integer", "maximum": 99},
+            "hors_spectre_etabli_pct": {"type": "integer", "maximum": 99},
+            "indetermine_pct": {"type": "integer", "maximum": 99},
+            "reoriente_inter_themes_pct": {"type": "integer", "maximum": 99},
             "degre_proximite": {"enum": ["fort", "partiel", "eloigne"]},
             "convergences": {"minItems": 1}
           }
@@ -173,6 +336,9 @@
             "mode": {"const": "hybride_pondere"},
             "ponderation_variantes": {"minItems": 2, "items": {"properties": {"poids_pct": {"maximum": 99}}}},
             "hors_spectre_pct": {"type": "integer", "maximum": 98},
+            "hors_spectre_etabli_pct": {"type": "integer", "maximum": 98},
+            "indetermine_pct": {"type": "integer", "maximum": 98},
+            "reoriente_inter_themes_pct": {"type": "integer", "maximum": 98},
             "degre_proximite": {"enum": ["fort", "partiel", "eloigne"]},
             "convergences": {"minItems": 1}
           }
@@ -180,28 +346,63 @@
         {
           "properties": {
             "mode": {"const": "hors_spectre"},
-            "ponderation_variantes": {"maxItems": 0}, "hors_spectre_pct": {"const": 100},
-            "degre_proximite": {"const": "hors_spectre"}, "convergences": {"maxItems": 0}
+            "ponderation_variantes": {"maxItems": 0},
+            "hors_spectre_pct": {"type": "integer", "minimum": 0, "maximum": 100},
+            "hors_spectre_etabli_pct": {"type": "integer", "minimum": 0, "maximum": 100},
+            "indetermine_pct": {"type": "integer", "minimum": 0, "maximum": 100},
+            "reoriente_inter_themes_pct": {"type": "integer", "minimum": 0, "maximum": 100},
+            "degre_proximite": {"const": "hors_spectre"},
+            "convergences": {"maxItems": 0}
           }
         },
         {
           "properties": {
             "mode": {"const": "non_documente"},
-            "ponderation_variantes": {"maxItems": 0}, "hors_spectre_pct": {"type": "null"},
+            "ponderation_variantes": {"maxItems": 0},
+            "hors_spectre_pct": {"type": "null"},
+            "hors_spectre_etabli_pct": {"type": "null"},
+            "indetermine_pct": {"type": "null"},
+            "reoriente_inter_themes_pct": {"type": "null"},
             "degre_proximite": {"const": "non_documente"},
-            "convergences": {"maxItems": 0}, "divergences_et_hors_spectre": {"maxItems": 0}, "angles_morts": {"minItems": 1}
+            "convergences": {"maxItems": 0},
+            "divergences_et_hors_spectre": {"maxItems": 0},
+            "angles_morts": {"minItems": 1}
           }
         }
       ],
       "allOf": [
         {
-          "if": {"properties": {"hors_spectre_pct": {"type": "integer", "minimum": 1}}},
+          "if": {"properties": {"hors_spectre_etabli_pct": {"type": "integer", "minimum": 1}}},
           "then": {"properties": {"divergences_et_hors_spectre": {"minItems": 1}}}
         },
         {
-          "if": {"properties": {"mode": {"const": "hybride_pondere"}, "hors_spectre_pct": {"type": "integer", "maximum": 49}}},
-          "then": {"properties": {"chiffrage_interpole": {"type": "object"}}},
-          "else": {"properties": {"chiffrage_interpole": {"type": "null"}}}
+          "if": {"properties": {"mode": {"enum": ["hors_spectre", "non_documente"]}}},
+          "then": {
+            "properties": {
+              "transfert_budgetaire": {
+                "properties": {
+                  "statut": {"enum": ["non_transferable", "indetermine"]},
+                  "table_externe_reconciliee": {"type": "null"}
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {"properties": {"transfert_budgetaire": {"properties": {"statut": {"const": "integral_transferable"}}}}},
+          "then": {
+            "properties": {
+              "mode": {"const": "unique"},
+              "ponderation_variantes": {
+                "minItems": 1,
+                "maxItems": 1,
+                "items": {"properties": {"poids_pct": {"const": 100}}}
+              },
+              "hors_spectre_etabli_pct": {"const": 0},
+              "indetermine_pct": {"const": 0},
+              "reoriente_inter_themes_pct": {"const": 0}
+            }
+          }
         }
       ]
     }

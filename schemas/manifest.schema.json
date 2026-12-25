@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ThemeManifest",
-  "description": "Fiche technique structurée d'un thème du programme 2027 pour l'analyse de cohérence globale (Étape 2) et l'interface Streamlit.",
+  "description": "Fiche technique structurée d'un thème du programme 2027 (contrats V3 : 4 à 6 variantes, clés stables R6, porte juridique multi-niveaux R5).",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -34,6 +34,35 @@
         "17-immigration-integration",
         "18-europe-politique-etrangere"
       ]
+    },
+    "niveauNormatifR5": {
+      "type": "string",
+      "enum": [
+        "reglementaire",
+        "loi_ordinaire",
+        "loi_organique",
+        "constitution_art_54",
+        "constitution_art_55",
+        "constitution_art_88_1",
+        "constitution_art_89_projet",
+        "constitution_art_89_proposition",
+        "acte_ue_art_288_tfue",
+        "revision_traite_art_48_tue",
+        "retrait_ue_art_50_tue",
+        "traite_international"
+      ]
+    },
+    "scenarioJuridiqueR5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["depenses_central", "recettes_central", "solde_net_central", "indetermine", "detail"],
+      "properties": {
+        "depenses_central": { "type": ["number", "null"] },
+        "recettes_central": { "type": ["number", "null"] },
+        "solde_net_central": { "type": ["number", "null"] },
+        "indetermine": { "type": "boolean" },
+        "detail": { "type": "string", "minLength": 10 }
+      }
     },
     "directionImpact": {
       "type": "object",
@@ -92,8 +121,8 @@
     },
     "variantes": {
       "type": "array",
-      "minItems": 2,
-      "maxItems": 4,
+      "minItems": 4,
+      "maxItems": 6,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -113,14 +142,18 @@
           "objections_critiques_integrees"
         ],
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9_-]+$" },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+            "description": "Identifiant canonique harmonisé avec alignement_politique.schema.json."
+          },
           "nom": { "type": "string", "minLength": 5 },
           "axe_strategique": { "type": "string", "minLength": 10 },
           "vision_directrice": { "type": "string", "minLength": 120 },
           "mecanismes_concrets": {
             "type": "array",
             "minItems": 3,
-            "maxItems": 6,
+            "maxItems": 5,
             "items": {
               "type": "object",
               "additionalProperties": false,
@@ -223,6 +256,73 @@
               "blocages_identifies": {
                 "type": "array",
                 "items": { "type": "string" }
+              },
+              "niveaux_normatifs_r5": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "$ref": "#/definitions/niveauNormatifR5" }
+              },
+              "conditions_juridiques": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["id", "niveau_normatif", "autorite", "delai_indicatif", "preuve_attendue", "mesure_repli"],
+                  "properties": {
+                    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$" },
+                    "niveau_normatif": { "$ref": "#/definitions/niveauNormatifR5" },
+                    "autorite": { "type": "string", "minLength": 3 },
+                    "delai_indicatif": { "type": "string", "minLength": 3 },
+                    "preuve_attendue": { "type": "string", "minLength": 10 },
+                    "mesure_repli": { "type": "string", "minLength": 10 },
+                    "sans_incidence_budgetaire_justifiee": { "type": "string", "minLength": 10 }
+                  }
+                }
+              },
+              "flux_juridiques": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "libelle",
+                    "type_flux",
+                    "conditionnel",
+                    "conditions_requises",
+                    "montant_mdeur_central",
+                    "decomposable"
+                  ],
+                  "properties": {
+                    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$" },
+                    "libelle": { "type": "string", "minLength": 5 },
+                    "type_flux": {
+                      "type": "string",
+                      "enum": ["depense", "economie", "recette", "cout_transition"]
+                    },
+                    "conditionnel": { "type": "boolean" },
+                    "conditions_requises": {
+                      "type": "array",
+                      "items": { "type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$" },
+                      "uniqueItems": true
+                    },
+                    "montant_mdeur_central": { "type": ["number", "null"] },
+                    "montant_repli_central": { "type": ["number", "null"] },
+                    "repli_indetermine": { "type": "boolean" },
+                    "decomposable": { "type": "boolean" }
+                  }
+                }
+              },
+              "scenarios_juridiques": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["a_droit_constant", "apres_realisation", "refus_repli"],
+                "properties": {
+                  "a_droit_constant": { "$ref": "#/definitions/scenarioJuridiqueR5" },
+                  "apres_realisation": { "$ref": "#/definitions/scenarioJuridiqueR5" },
+                  "refus_repli": { "$ref": "#/definitions/scenarioJuridiqueR5" }
+                }
               }
             }
           },
@@ -234,6 +334,11 @@
               "additionalProperties": false,
               "required": ["theme_cible", "condition_requise", "criticite"],
               "properties": {
+                "dep_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+                  "description": "Clé métier stable de la dépendance (R6), indépendante de l'ordre des thèmes."
+                },
                 "theme_cible": { "$ref": "#/definitions/themeIdEnum" },
                 "condition_requise": { "type": "string", "minLength": 20 },
                 "criticite": { "type": "string", "enum": ["bloquante", "forte", "moderee"] }

@@ -1,0 +1,849 @@
+{
+  "schema_version": "v3-baseline-1.0",
+  "git": {
+    "branch": "feat/v3-extension-spectre",
+    "head_sha": "cf07fdf7e48765c205a27b5ae3458533c466609f",
+    "head_short": "cf07fdf"
+  },
+  "arbitrage_humain": {
+    "reserves_historiques_01_12_synthese": "consolider_avant_v3_0",
+    "themes_concernes": [
+      "01-energie-climat",
+      "12-fiscalite-finances-publiques"
+    ],
+    "synthese_concernee": "synthese/jury/synthese.json",
+    "regle": "Les 72 variantes historiques restent intactes pendant V3--1 (périmètre R1-R7). Une passe éditoriale/macro dédiée devra consolider 01, 12 et synthese avant l'ouverture de V3-0."
+  },
+  "corpus": {
+    "themes_count": 18,
+    "variantes_count": 72,
+    "variantes_par_theme": {
+      "01-energie-climat": 4,
+      "02-industrie-souverainete": 4,
+      "03-defense-armee": 4,
+      "04-transports-mobilites": 4,
+      "05-logement-urbanisme": 4,
+      "06-travail-retraites": 4,
+      "07-education-recherche": 4,
+      "08-sante-autonomie": 4,
+      "09-justice-prisons": 4,
+      "10-securite-maintien-ordre": 4,
+      "11-drogues-addictions": 4,
+      "12-fiscalite-finances-publiques": 4,
+      "13-agriculture-alimentation": 4,
+      "14-numerique-ia": 4,
+      "15-culture-tourisme-amenagement": 4,
+      "16-institutions-decentralisation": 4,
+      "17-immigration-integration": 4,
+      "18-europe-politique-etrangere": 4
+    },
+    "niveau_confiance_distribution": {
+      "faible_ordre_grandeur": 72
+    },
+    "verdicts_sectoriels": {
+      "solid_count": 16,
+      "a_renforcer_count": 2,
+      "themes_a_renforcer": [
+        "01-energie-climat",
+        "12-fiscalite-finances-publiques"
+      ],
+      "moyenne_globale_notes": 4.0333,
+      "par_theme": {
+        "01-energie-climat": {
+          "verdict": "A_RENFORCER",
+          "moyenne": 3.6,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "02-industrie-souverainete": {
+          "verdict": "SOLID",
+          "moyenne": 4.2,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "03-defense-armee": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "04-transports-mobilites": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "05-logement-urbanisme": {
+          "verdict": "SOLID",
+          "moyenne": 4.2,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "06-travail-retraites": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "07-education-recherche": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "08-sante-autonomie": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "09-justice-prisons": {
+          "verdict": "SOLID",
+          "moyenne": 4.2,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "10-securite-maintien-ordre": {
+          "verdict": "SOLID",
+          "moyenne": 4.2,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "11-drogues-addictions": {
+          "verdict": "SOLID",
+          "moyenne": 4.4,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "12-fiscalite-finances-publiques": {
+          "verdict": "A_RENFORCER",
+          "moyenne": 3.8,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "13-agriculture-alimentation": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "14-numerique-ia": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "15-culture-tourisme-amenagement": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "16-institutions-decentralisation": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "xhigh"
+        },
+        "17-immigration-integration": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "18-europe-politique-etrangere": {
+          "verdict": "SOLID",
+          "moyenne": 4.0,
+          "modele": "gpt-6.3-astra",
+          "effort": "high"
+        }
+      }
+    },
+    "jury_global": {
+      "verdict": "SOLID",
+      "modele": "gpt-6.3-astra",
+      "effort": "xhigh"
+    },
+    "jury_synthese": {
+      "verdict": "A_RENFORCER",
+      "modele": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "provisoire": true,
+      "defauts_majeurs_count": 3
+    },
+    "audit_http_global": {
+      "date_utc": "2026-12-24T17:09:37+00:00",
+      "total": 1519,
+      "controles": 1370,
+      "accessibles": 1100,
+      "taux_accessibles": 0.724161,
+      "repartition": {
+        "ok": {
+          "nombre": 1100,
+          "taux": 0.7241606319947334
+        },
+        "acces_bloque": {
+          "nombre": 248,
+          "taux": 0.16326530612244897
+        },
+        "morts": {
+          "nombre": 9,
+          "taux": 0.005924950625411455
+        },
+        "autres": {
+          "nombre": 162,
+          "taux": 0.10664911125740618
+        }
+      },
+      "urls_mortes_count": 9
+    }
+  },
+  "synthese": {
+    "programmes": [
+      {
+        "code": "P1",
+        "id": "solidarites-et-puissance-europeennes",
+        "nom": "Investir et protéger ensemble en Europe",
+        "budget_mdeur_central": {
+          "depenses": 90.6989,
+          "recettes": 35.3696,
+          "solde_net": -55.3293
+        },
+        "conditions_suspensives_count": 27,
+        "critique_an1_count": 7,
+        "corrections_appliquees": [],
+        "macro_2029_central": {
+          "deficit_pib_pct": 6.1995,
+          "dette_pib_pct": 125.0874
+        },
+        "macro_2032": {
+          "deficit_pib_pct_central": 7.6979,
+          "dette_pib_pct_central": 135.0168,
+          "dette_pib_pct_plus50": 136.2167,
+          "dette_pib_pct_plus100": 137.439
+        }
+      },
+      {
+        "code": "P2",
+        "id": "liberte-de-produire-etat-regalien",
+        "nom": "Liberté de produire, autorité de l’État",
+        "budget_mdeur_central": {
+          "depenses": -8.83585,
+          "recettes": 5.217,
+          "solde_net": 14.05285
+        },
+        "conditions_suspensives_count": 28,
+        "critique_an1_count": 7,
+        "corrections_appliquees": [
+          "SEC01",
+          "SEC02"
+        ],
+        "macro_2029_central": {
+          "deficit_pib_pct": 5.6317,
+          "dette_pib_pct": 125.7577
+        },
+        "macro_2032": {
+          "deficit_pib_pct_central": 6.5326,
+          "dette_pib_pct_central": 133.8102,
+          "dette_pib_pct_plus50": 134.9905,
+          "dette_pib_pct_plus100": 136.1928
+        }
+      },
+      {
+        "code": "P3",
+        "id": "bassins-emploi-et-securite-des-parcours",
+        "nom": "Changer de métier sans quitter son territoire",
+        "budget_mdeur_central": {
+          "depenses": 42.4672,
+          "recettes": 24.9498,
+          "solde_net": -17.5174
+        },
+        "conditions_suspensives_count": 29,
+        "critique_an1_count": 7,
+        "corrections_appliquees": [
+          "SEC03"
+        ],
+        "macro_2029_central": {
+          "deficit_pib_pct": 5.7887,
+          "dette_pib_pct": 125.4322
+        },
+        "macro_2032": {
+          "deficit_pib_pct_central": 7.0458,
+          "dette_pib_pct_central": 133.5914,
+          "dette_pib_pct_plus50": 134.7697,
+          "dette_pib_pct_plus100": 135.97
+        }
+      },
+      {
+        "code": "P4",
+        "id": "temps-partage-et-resilience-territoriale",
+        "nom": "Partager le temps et préserver les lieux de vie",
+        "budget_mdeur_central": {
+          "depenses": 38.5527,
+          "recettes": 33.604,
+          "solde_net": -4.9487
+        },
+        "conditions_suspensives_count": 25,
+        "critique_an1_count": 7,
+        "corrections_appliquees": [
+          "SEC04",
+          "SEC05"
+        ],
+        "macro_2029_central": {
+          "deficit_pib_pct": 5.7071,
+          "dette_pib_pct": 125.5424
+        },
+        "macro_2032": {
+          "deficit_pib_pct_central": 6.8368,
+          "dette_pib_pct_central": 133.6604,
+          "dette_pib_pct_plus50": 134.839,
+          "dette_pib_pct_plus100": 136.0396
+        }
+      }
+    ],
+    "conditions_suspensives_total": 109,
+    "critique_an1_total": 28,
+    "corrections": [
+      {
+        "id": "SEC01",
+        "motif": "perimetre_sec",
+        "variantes_requises": [
+          "comp-horizontale"
+        ]
+      },
+      {
+        "id": "SEC02",
+        "motif": "perimetre_sec",
+        "variantes_requises": [
+          "choc-offre-georgiste"
+        ]
+      },
+      {
+        "id": "SEC03",
+        "motif": "perimetre_sec",
+        "variantes_requises": [
+          "subsidiarite-incitative"
+        ]
+      },
+      {
+        "id": "SEC04",
+        "motif": "perimetre_sec",
+        "variantes_requises": [
+          "sobriete-reallocation"
+        ]
+      },
+      {
+        "id": "SEC05",
+        "motif": "perimetre_sec",
+        "variantes_requises": [
+          "priorite-aux-competences-des-residents"
+        ]
+      },
+      {
+        "id": "DC01",
+        "motif": "double_compte",
+        "variantes_requises": [
+          "comp-horizontale",
+          "bascule-production-consommation"
+        ]
+      },
+      {
+        "id": "DC02",
+        "motif": "double_compte",
+        "variantes_requises": [
+          "comp-horizontale",
+          "justice-fiscale-capital-transmissions"
+        ]
+      }
+    ],
+    "dependances_bloquantes": {
+      "count": 113,
+      "first_id": "D001",
+      "last_id": "D113",
+      "ids": [
+        "D001",
+        "D002",
+        "D003",
+        "D004",
+        "D005",
+        "D006",
+        "D007",
+        "D008",
+        "D009",
+        "D010",
+        "D011",
+        "D012",
+        "D013",
+        "D014",
+        "D015",
+        "D016",
+        "D017",
+        "D018",
+        "D019",
+        "D020",
+        "D021",
+        "D022",
+        "D023",
+        "D024",
+        "D025",
+        "D026",
+        "D027",
+        "D028",
+        "D029",
+        "D030",
+        "D031",
+        "D032",
+        "D033",
+        "D034",
+        "D035",
+        "D036",
+        "D037",
+        "D038",
+        "D039",
+        "D040",
+        "D041",
+        "D042",
+        "D043",
+        "D044",
+        "D045",
+        "D046",
+        "D047",
+        "D048",
+        "D049",
+        "D050",
+        "D051",
+        "D052",
+        "D053",
+        "D054",
+        "D055",
+        "D056",
+        "D057",
+        "D058",
+        "D059",
+        "D060",
+        "D061",
+        "D062",
+        "D063",
+        "D064",
+        "D065",
+        "D066",
+        "D067",
+        "D068",
+        "D069",
+        "D070",
+        "D071",
+        "D072",
+        "D073",
+        "D074",
+        "D075",
+        "D076",
+        "D077",
+        "D078",
+        "D079",
+        "D080",
+        "D081",
+        "D082",
+        "D083",
+        "D084",
+        "D085",
+        "D086",
+        "D087",
+        "D088",
+        "D089",
+        "D090",
+        "D091",
+        "D092",
+        "D093",
+        "D094",
+        "D095",
+        "D096",
+        "D097",
+        "D098",
+        "D099",
+        "D100",
+        "D101",
+        "D102",
+        "D103",
+        "D104",
+        "D105",
+        "D106",
+        "D107",
+        "D108",
+        "D109",
+        "D110",
+        "D111",
+        "D112",
+        "D113"
+      ]
+    },
+    "matrice_counts": {
+      "conflits": 16,
+      "synergies": 17,
+      "goulots_ressources": 11,
+      "dependances_bloquantes": 113
+    },
+    "simulation_populations": {
+      "depenses_civiles_count": 72,
+      "priorites_count": 109
+    }
+  },
+  "politique": {
+    "acteurs_count": 10,
+    "fiches_count": 180,
+    "mesures_count": 551,
+    "modes_distribution": {
+      "hors_spectre": 75,
+      "hybride_pondere": 23,
+      "unique": 82
+    },
+    "millesimes_distribution": {
+      "2024_legislatives": 7,
+      "2027": 140,
+      "votes_declaratif": 33
+    },
+    "statut_chiffrage_distribution": {
+      "chiffre_par_le_parti": 73,
+      "non_chiffre": 478
+    },
+    "hors_spectre_pct": {
+      "mean": 85.1944,
+      "median": 87.0,
+      "min": 33,
+      "max": 100,
+      "q1": 75.0,
+      "q3": 100.0,
+      "buckets": {
+        "100": 75,
+        "1_49": 3,
+        "50_74": 27,
+        "75_99": 75
+      },
+      "fiches_couverture_gt_50": 3,
+      "fiches_couverture_eq_50": 8
+    },
+    "fiches_interpolees_v2": [
+      "nouvelle-energie/02-industrie-souverainete"
+    ],
+    "cas_controle_negatif": {
+      "nouvelle-energie/02": {
+        "acteur_id": "nouvelle-energie",
+        "theme_id": "02-industrie-souverainete",
+        "millesime_source": "2027",
+        "mesures_count": 3,
+        "mode": "hybride_pondere",
+        "ponderation_variantes": [
+          {
+            "variante_id": "comp-horizontale",
+            "poids_pct": 50
+          },
+          {
+            "variante_id": "clusters-facteurs",
+            "poids_pct": 17
+          }
+        ],
+        "hors_spectre_pct": 33,
+        "degre_proximite": "partiel",
+        "chiffrage_interpole_present": true,
+        "chiffrage_interpole": {
+          "mention": "Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes",
+          "unite": "Md€ constants 2026/an à 5 ans",
+          "depenses": {
+            "min": 3.4715,
+            "central": 4.07476,
+            "max": 4.74806
+          },
+          "recettes": {
+            "min": 0.6755,
+            "central": 1.136,
+            "max": 1.885
+          },
+          "solde_net": {
+            "min": -4.07256,
+            "central": -2.93876,
+            "max": -1.5865
+          }
+        }
+      },
+      "lr/06": {
+        "acteur_id": "lr",
+        "theme_id": "06-travail-retraites",
+        "millesime_source": "2027",
+        "mesures_count": 4,
+        "mode": "unique",
+        "ponderation_variantes": [
+          {
+            "variante_id": "vie-active-prolongee",
+            "poids_pct": 63
+          }
+        ],
+        "hors_spectre_pct": 37,
+        "degre_proximite": "partiel",
+        "chiffrage_interpole_present": false,
+        "chiffrage_interpole": null
+      },
+      "rn/06": {
+        "acteur_id": "rn",
+        "theme_id": "06-travail-retraites",
+        "millesime_source": "votes_declaratif",
+        "mesures_count": 3,
+        "mode": "unique",
+        "ponderation_variantes": [
+          {
+            "variante_id": "retraite-soixante-deux-ans",
+            "poids_pct": 67
+          }
+        ],
+        "hors_spectre_pct": 33,
+        "degre_proximite": "partiel",
+        "chiffrage_interpole_present": false,
+        "chiffrage_interpole": null
+      }
+    }
+  },
+  "acp": {
+    "global": {
+      "all": {
+        "n_observations": 14,
+        "n_themes": 18,
+        "n_colonnes": 72,
+        "singular_values_top5": [
+          427.37747,
+          425.605927,
+          424.391956,
+          234.453385,
+          99.702973
+        ],
+        "variance_expliquee_pc1_pct": 28.4597,
+        "variance_expliquee_pc2_pct": 28.2242,
+        "variance_expliquee_2d_pct": 56.6839,
+        "ratio_sigma2_sigma3": 1.00286,
+        "inertie_totale": 641790.4651,
+        "inertie_p1_p4": 578014.7243,
+        "inertie_acteurs": 63775.7408,
+        "part_inertie_p1_p4_pct": 90.0628,
+        "part_inertie_acteurs_pct": 9.9372
+      },
+      "2027": {
+        "n_observations": 14,
+        "n_themes": 18,
+        "n_colonnes": 72,
+        "singular_values_top5": [
+          426.43275,
+          425.280139,
+          424.43105,
+          225.890708,
+          94.38207
+        ],
+        "variance_expliquee_pc1_pct": 28.8888,
+        "variance_expliquee_pc2_pct": 28.7328,
+        "variance_expliquee_2d_pct": 57.6215,
+        "ratio_sigma2_sigma3": 1.002001,
+        "inertie_totale": 629466.1038,
+        "inertie_p1_p4": 574164.0738,
+        "inertie_acteurs": 55302.03,
+        "part_inertie_p1_p4_pct": 91.2145,
+        "part_inertie_acteurs_pct": 8.7855
+      }
+    },
+    "Economie, transition et souverainete": {
+      "all": {
+        "n_observations": 14,
+        "n_themes": 5,
+        "n_colonnes": 20,
+        "singular_values_top5": [
+          227.15015,
+          227.051241,
+          224.201747,
+          122.765381,
+          53.9335
+        ],
+        "variance_expliquee_pc1_pct": 28.8398,
+        "variance_expliquee_pc2_pct": 28.8147,
+        "variance_expliquee_2d_pct": 57.6545,
+        "ratio_sigma2_sigma3": 1.01271,
+        "inertie_totale": 178909.6891,
+        "inertie_p1_p4": 160669.3157,
+        "inertie_acteurs": 18240.3734,
+        "part_inertie_p1_p4_pct": 89.8047,
+        "part_inertie_acteurs_pct": 10.1953
+      },
+      "2027": {
+        "n_observations": 14,
+        "n_themes": 5,
+        "n_colonnes": 20,
+        "singular_values_top5": [
+          226.895218,
+          225.906277,
+          224.34204,
+          118.961316,
+          52.145841
+        ],
+        "variance_expliquee_pc1_pct": 29.3438,
+        "variance_expliquee_pc2_pct": 29.0885,
+        "variance_expliquee_2d_pct": 58.4323,
+        "ratio_sigma2_sigma3": 1.006973,
+        "inertie_totale": 175442.4568,
+        "inertie_p1_p4": 159177.1864,
+        "inertie_acteurs": 16265.2704,
+        "part_inertie_p1_p4_pct": 90.729,
+        "part_inertie_acteurs_pct": 9.271
+      }
+    },
+    "Regalien et affaires etrangeres": {
+      "all": {
+        "n_observations": 14,
+        "n_themes": 6,
+        "n_colonnes": 24,
+        "singular_values_top5": [
+          247.908048,
+          245.840067,
+          245.478038,
+          134.479775,
+          51.163891
+        ],
+        "variance_expliquee_pc1_pct": 29.3942,
+        "variance_expliquee_pc2_pct": 28.9058,
+        "variance_expliquee_2d_pct": 58.3,
+        "ratio_sigma2_sigma3": 1.001475,
+        "inertie_totale": 209083.4411,
+        "inertie_p1_p4": 192045.6039,
+        "inertie_acteurs": 17037.8372,
+        "part_inertie_p1_p4_pct": 91.8512,
+        "part_inertie_acteurs_pct": 8.1488
+      },
+      "2027": {
+        "n_observations": 14,
+        "n_themes": 6,
+        "n_colonnes": 24,
+        "singular_values_top5": [
+          248.111186,
+          245.918449,
+          245.344755,
+          131.790281,
+          46.086847
+        ],
+        "variance_expliquee_pc1_pct": 29.6629,
+        "variance_expliquee_pc2_pct": 29.141,
+        "variance_expliquee_2d_pct": 58.8039,
+        "ratio_sigma2_sigma3": 1.002338,
+        "inertie_totale": 207528.8413,
+        "inertie_p1_p4": 190979.3422,
+        "inertie_acteurs": 16549.4991,
+        "part_inertie_p1_p4_pct": 92.0254,
+        "part_inertie_acteurs_pct": 7.9746
+      }
+    },
+    "Territoires et cadre de vie": {
+      "all": {
+        "n_observations": 14,
+        "n_themes": 3,
+        "n_colonnes": 12,
+        "singular_values_top5": [
+          177.839902,
+          174.022558,
+          173.556709,
+          86.98015,
+          40.402919
+        ],
+        "variance_expliquee_pc1_pct": 30.5229,
+        "variance_expliquee_pc2_pct": 29.2266,
+        "variance_expliquee_2d_pct": 59.7496,
+        "ratio_sigma2_sigma3": 1.002684,
+        "inertie_totale": 103617.2778,
+        "inertie_p1_p4": 95577.871,
+        "inertie_acteurs": 8039.4068,
+        "part_inertie_p1_p4_pct": 92.2412,
+        "part_inertie_acteurs_pct": 7.7588
+      },
+      "2027": {
+        "n_observations": 14,
+        "n_themes": 3,
+        "n_colonnes": 12,
+        "singular_values_top5": [
+          177.162658,
+          173.917076,
+          173.472032,
+          80.101287,
+          36.368052
+        ],
+        "variance_expliquee_pc1_pct": 30.9611,
+        "variance_expliquee_pc2_pct": 29.8371,
+        "variance_expliquee_2d_pct": 60.7982,
+        "ratio_sigma2_sigma3": 1.002566,
+        "inertie_totale": 101374.2421,
+        "inertie_p1_p4": 94485.6807,
+        "inertie_acteurs": 6888.5614,
+        "part_inertie_p1_p4_pct": 93.2048,
+        "part_inertie_acteurs_pct": 6.7952
+      }
+    },
+    "Social et capital humain": {
+      "all": {
+        "n_observations": 14,
+        "n_themes": 4,
+        "n_colonnes": 16,
+        "singular_values_top5": [
+          209.737593,
+          201.893579,
+          200.645136,
+          121.505616,
+          61.041747
+        ],
+        "variance_expliquee_pc1_pct": 29.2914,
+        "variance_expliquee_pc2_pct": 27.1414,
+        "variance_expliquee_2d_pct": 56.4328,
+        "ratio_sigma2_sigma3": 1.006222,
+        "inertie_totale": 150180.0571,
+        "inertie_p1_p4": 129721.9337,
+        "inertie_acteurs": 20458.1235,
+        "part_inertie_p1_p4_pct": 86.3776,
+        "part_inertie_acteurs_pct": 13.6224
+      },
+      "2027": {
+        "n_observations": 14,
+        "n_themes": 4,
+        "n_colonnes": 16,
+        "singular_values_top5": [
+          207.995247,
+          200.975238,
+          200.234865,
+          117.260813,
+          53.296559
+        ],
+        "variance_expliquee_pc1_pct": 29.8111,
+        "variance_expliquee_pc2_pct": 27.8328,
+        "variance_expliquee_2d_pct": 57.6438,
+        "ratio_sigma2_sigma3": 1.003698,
+        "inertie_totale": 145120.5636,
+        "inertie_p1_p4": 129521.8645,
+        "inertie_acteurs": 15598.6991,
+        "part_inertie_p1_p4_pct": 89.2512,
+        "part_inertie_acteurs_pct": 10.7488
+      }
+    }
+  },
+  "tests_baseline": {
+    "pytest": {
+      "command": "uv run --no-sync pytest -q",
+      "exit_code": 0,
+      "passed": 189,
+      "failed": 0
+    },
+    "web_test": {
+      "command": "npm.cmd --prefix web test",
+      "exit_code": 0,
+      "total": 29,
+      "passed": 29,
+      "failed": 0
+    },
+    "validate_politique_full": {
+      "command": "uv run --no-sync python scripts/validate_politique.py --full",
+      "exit_code": 0
+    },
+    "check_synthese": {
+      "command": "uv run --no-sync python scripts/check_synthese.py",
+      "exit_code": 1,
+      "stderr_summary": "Échec du contrôle : Audit périmé ou altéré"
+    }
+  }
+}

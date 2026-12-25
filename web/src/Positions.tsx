@@ -1,7 +1,7 @@
 import { useId, useLayoutEffect, useState, type CSSProperties } from 'react'
 import { budgetOf, flowNames, levels } from './engine'
 import { usePolitics } from './PoliticsContext'
-import { interpolation, weights, type Actor, type Position } from './political'
+import { isAllExcludedF3, isIntegralTransferable, transferablePartialBudget, VARIANT_LETTERS, weights, type Actor, type Position } from './political'
 import { go, Modal, themeById } from './shared'
 import type { Budget, Theme } from './types'
 import './positions.css'
@@ -47,20 +47,28 @@ type PositionProps = { position: Position; theme: Theme; compact?: boolean; with
 export function Distribution({ position, theme, compact, withHelp = !compact }: PositionProps) {
   const link = position.rattachement_vision_france
   const vintage = position.millesime_source
-  const outside = link.hors_spectre_pct
+  const outside = link.hors_spectre_etabli_pct
+  const undetermined = link.indetermine_pct ?? 0
+  const redirected = link.reoriente_inter_themes_pct ?? 0
   const parts = link.ponderation_variantes.map(part => {
     const index = theme.options.findIndex(o => o.id === part.variante_id)
-    return { ...part, letter: 'ABCD'[index], name: theme.options[index].name }
+    return { ...part, letter: VARIANT_LETTERS[index], name: theme.options[index].name }
   })
   if (outside === null) return <span className="distribution">Non documenté · Part inconnue</span>
+  const allF3 = isAllExcludedF3(position)
   return <span className={'distribution' + (compact ? ' is-compact' : '')}>
     <span className="share-track" aria-hidden="true">
       {parts.map(p => <span key={p.variante_id} data-part={p.letter} style={{ width: p.poids_pct + '%' }}/>)}
       {outside > 0 && <span className="outside" style={{ width: outside + '%' }}/>}
+      {undetermined > 0 && <span className="indetermine" style={{ width: undetermined + '%' }}/>}
+      {redirected > 0 && <span className="reoriente" style={{ width: redirected + '%' }}/>}
     </span>
     <span className="share-labels">
       {parts.map(p => <span key={p.variante_id}><b data-part={p.letter}>{p.letter}</b> {p.poids_pct} %{!compact && ' · ' + p.name}</span>)}
-      {(outside > 0 || !compact) && <strong className="share-rest">Hors spectre {outside} %</strong>}
+      {allF3 && <span className="share-indetermine">Exclu hors dénominateur (F3)</span>}
+      {!allF3 && (outside > 0 || (!compact && undetermined === 0 && redirected === 0)) && <strong className="share-rest">Hors spectre {outside} %</strong>}
+      {undetermined > 0 && <span className="share-indetermine">Indéterminé {undetermined} %</span>}
+      {redirected > 0 && <span className="share-reoriente">Réorienté {redirected} %</span>}
     </span>
     {link.mode === 'hybride_pondere' && <span className="share-mode">Hybride</span>}
     {vintage && <span className="share-date">{vintage === 'votes_declaratif' && withHelp ? <VintageHelp/>
@@ -102,31 +110,42 @@ export function Matches({ theme, optionId }: { theme: Theme; optionId?: string }
 
 const flows = Object.keys(flowNames) as (keyof Budget)[]
 const bounds = { min: 'Basse', central: 'Centrale', max: 'Haute' }
+const transferLabels = {
+  integral_transferable: 'Transfert intégral démontré',
+  partiel_identifie: 'Transfert partiel identifié',
+  non_transferable: 'Non transférable',
+  indetermine: 'Indéterminé (en attente de qualification V3)',
+}
 export function ModelBudget({ position, theme }: PositionProps) {
   const link = position.rattachement_vision_france
+  const tb = link.transfert_budgetaire
   const parts = link.ponderation_variantes.map(p => ({
     weight: p.poids_pct,
     amounts: budgetOf(theme.options.find(o => o.id === p.variante_id)!.budget),
   }))
-  const estimate = interpolation(position)
-  const budget = link.mode === 'unique' && parts[0]?.weight === 100 ? parts[0].amounts : estimate
-  if (!budget) return <p>Chiffrage du modèle indisponible. {link.mode === 'unique'
-    ? 'Un rattachement partiel ne reprend pas le budget de l’option entière.'
-    : link.mode === 'hybride_pondere' ? 'Il faut une couverture supérieure à 50 % et une estimation publiée.'
-    : 'Aucune option chiffrable pour cette position.'}</p>
+  const partialTable = transferablePartialBudget(position)
+  const themeMechs = Object.fromEntries(
+    theme.options.filter(o => o.mechanisms?.length).map(o => [o.id, o.mechanisms!]),
+  )
+  const isIntegral = isIntegralTransferable(position, themeMechs)
+  const budget = isIntegral ? parts[0].amounts : partialTable
+  if (!budget) return <div className="model-budget">
+    <p><strong>Budget du modèle indisponible</strong> · {transferLabels[tb.statut]}.</p>
+    <p className="meta">Les poids doctrinaux ne sont jamais convertis linéairement en montants budgétaires (règle R1). {tb.justification}</p>
+  </div>
   return <div className="model-budget">
-    {estimate && <p>{link.chiffrage_interpole?.mention.replace('Vision France', 'Visions France')}</p>}
+    <p>{transferLabels[tb.statut]} · {tb.justification}</p>
     <table>
       <caption>Visions France · Md€ constants 2026/an à 5 ans</caption>
       <thead><tr><th scope="col">Flux</th>{levels.map(l => <th key={l} scope="col">{bounds[l]}</th>)}</tr></thead>
       <tbody>{flows.map(f => <tr key={f}><th scope="row">{flowNames[f]}</th>
         {levels.map(l => <td key={l}>{number(budget[f][l])}</td>)}</tr>)}</tbody>
     </table>
-    {estimate && <details><summary>Vérifier les pondérations</summary>
-      <p>Chaque poids porte sur le montant de l’option à cinq ans. Le solde bas associe les recettes basses et les dépenses hautes, et inversement pour le solde haut.</p>
-      {flows.map(f => <div key={f}><b>{flowNames[f]}</b>
-        {levels.map(l => <p key={l}>{bounds[l]} · ({parts.map(p => p.weight + ' × (' + number(p.amounts[f][l]) + ')').join(' + ')}) / 100 ≈ {number(budget[f][l])}</p>)}
-      </div>)}
+    {tb.table_externe_reconciliee && <details><summary>Table externe réconciliée par mécanisme</summary>
+      <p>{tb.table_externe_reconciliee.reference}</p>
+      <ul>{tb.table_externe_reconciliee.lignes.map((ligne, idx) => <li key={idx}>
+        <b>{ligne.mecanisme}</b> ({ligne.variante_id}) · Dépenses {number(ligne.depenses.central)} / Recettes {number(ligne.recettes.central)} Md€ — {ligne.justification}
+      </li>)}</ul>
     </details>}
   </div>
 }
@@ -157,7 +176,7 @@ export function PositionDrawer() {
     <ActorName actor={actor}/>
     <p>{proximity[link.degre_proximite]}</p>
     <Distribution position={position} theme={theme}/>
-    <p className="meta">Les poids indiquent la part des propositions couverte par chaque option. Le reste est hors spectre.</p>
+    <p className="meta">Les poids indiquent la part doctrinale des propositions couverte par chaque option. Le reste se répartit entre hors spectre établi, indéterminé (F2) et réorienté inter-thèmes (F1).</p>
     {([
       ['Convergences', link.convergences], ['Divergences et hors spectre', link.divergences_et_hors_spectre],
       ['Angles morts', link.angles_morts],

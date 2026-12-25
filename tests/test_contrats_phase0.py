@@ -1,59 +1,34 @@
-"""Recette hors ligne des contrats V2. Aucune fiche politique réelle n'est collectée."""
+"""Recette hors ligne des contrats V3 (R1/R2/R3) et vérification de l'archive V2."""
 
 import json
 import re
-from decimal import Decimal
 from pathlib import Path
 
 import pytest
 from jsonschema import Draft202012Validator, FormatChecker, ValidationError
+
+from scripts import validate_politique as vp
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / "schemas/alignement_politique.schema.json").read_bytes())
 ACTEURS = json.loads((ROOT / "politique/acteurs.json").read_bytes())
 THEMES = json.loads((ROOT / "themes/taxonomy.json").read_bytes())["themes"]
 VALIDATEUR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
-NIVEAUX = ("min", "central", "max")
 
 
 def verifier_fiche(fiche, budgets):
-    """Complément arithmétique au schéma. Les budgets sont ceux du seul thème contrôlé."""
+    """Validation schéma Draft 2020-12 + règles métier V3 (R1/R3)."""
     VALIDATEUR.validate(fiche)
     for mesure in fiche["mesures_phares"]:
         if mesure["date_source"] > fiche["date_consultation"]:
             raise ValueError("Source postérieure à la consultation")
-    lien = fiche["rattachement_vision_france"]
-    if lien["mode"] == "non_documente":
-        return
-    lignes = lien["ponderation_variantes"]
-    poids = {p["variante_id"]: p["poids_pct"] for p in lignes}
-    if len(poids) != len(lignes) or not poids.keys() <= budgets.keys():
-        raise ValueError("Variante répétée ou absente du thème")
-    if sum(poids.values()) + lien["hors_spectre_pct"] != 100:
-        raise ValueError("Poids et reliquat incohérents")
-    estimation = lien["chiffrage_interpole"]
-    if estimation is None:
-        return
-
-    # Garder les décimales sources. Le reliquat ne reçoit aucun financement fictif.
-    def montant(cle):
-        return sum(Decimal(str(budgets[v][cle])) * pct for v, pct in poids.items()) / 100
-
-    for niveau, oppose in zip(NIVEAUX, reversed(NIVEAUX)):
-        valeurs = {
-            "depenses": montant(f"depenses_{niveau}"),
-            "recettes": montant(f"recettes_{niveau}"),
-            "solde_net": montant(f"recettes_{niveau}") - montant(f"depenses_{oppose}"),
-        }
-        for cle, attendu in valeurs.items():
-            if Decimal(str(estimation[cle][niveau])) != attendu:
-                raise ValueError(f"Interpolation incorrecte pour {cle}.{niveau}")
+    vp.verify_alignment(fiche["rattachement_vision_france"], budgets, theme_id=fiche["theme_id"])
 
 
 def test_referentiels():
     Draft202012Validator.check_schema(SCHEMA)
     ids = {t["id"] for t in THEMES}
-    assert len(ids) == 18 and ids == set(SCHEMA["properties"]["theme_id"]["enum"])
+    assert len(ids) == 18 and ids == set(SCHEMA["$defs"]["themeIdEnum"]["enum"])
     acteurs = ACTEURS["acteurs"]
     assert len(acteurs) == len({a["id"] for a in acteurs}) == 10
     assert len({a["repere_texte"] for a in acteurs if a["repere_texte"].strip()}) == 10
@@ -63,6 +38,17 @@ def test_referentiels():
     assert not re.search(r"droite|gauche|centre|extrême|idéolog|bloc", json.dumps(acteurs, ensure_ascii=False), re.I)
 
 
+def test_archive_historique_v2_estimations_separee():
+    """Vérifie que la suppression R1/R2 des estimations interpolées V2 est archivée séparément."""
+    archive = json.loads((ROOT / "politique/archives/v2_estimations_historiques.json").read_text(encoding="utf-8"))
+    assert archive["total_fiches_migrees"] == 180
+    assert archive["nb_estimations_v2_supprimees"] == 1
+    row = archive["estimations_supprimees"][0]
+    assert row["acteur_id"] == "nouvelle-energie"
+    assert row["theme_id"] == "02-industrie-souverainete"
+    assert row["chiffrage_interpole_v2_supprime"]["solde_net"]["central"] == -2.93876
+
+
 def luminance(couleur):
     def lineariser(x):
         x /= 255
@@ -70,7 +56,7 @@ def luminance(couleur):
 
     assert re.fullmatch(r"#[a-fA-F0-9]{6}", couleur)
     r, v, b = map(lineariser, bytes.fromhex(couleur[1:]))
-    return 0.2126 * r + 0.7152 * v + 0.0722 * b
+    return 0.2126 * r + 0.7152 * v + 0.7152 * 0 + 0.0722 * b
 
 
 @pytest.mark.parametrize("mode", ["clair", "sombre"])
@@ -92,7 +78,6 @@ def test_contrastes_sur_fonds_reels(mode):
             assert round(ratio, 2) == acteur["contraste"][mode][nom]
 
 
-# Exemple construit uniquement en mémoire avec deux budgets fictifs et des domaines réservés.
 BUDGETS = {
     "option-a": dict(depenses_min=1, depenses_central=2, depenses_max=3, recettes_min=0, recettes_central=1, recettes_max=2),
     "option-b": dict(depenses_min=2, depenses_central=4, depenses_max=6, recettes_min=4, recettes_central=6, recettes_max=8),
@@ -104,6 +89,7 @@ def fiche():
     return {
         "acteur_id": ACTEURS["acteurs"][0]["id"], "theme_id": THEMES[0]["id"],
         "millesime_source": "2027", "date_consultation": "2026-12-24",
+        "statut_qualification": "qualifiee_v3",
         "mesures_phares": [
             {"intitule": f"Test {n}", "source": "Fiche fictive", "date_source": "2026-01-01",
              "url_primaire": f"https://exemple.invalid/{n}", "statut_chiffrage": "non_chiffre"}
@@ -113,35 +99,52 @@ def fiche():
             "mode": "hybride_pondere", "degre_proximite": "partiel",
             "ponderation_variantes": [{"variante_id": "option-a", "poids_pct": 60},
                                       {"variante_id": "option-b", "poids_pct": 20}],
-            "hors_spectre_pct": 20, "convergences": ["Test A et B"],
-            "divergences_et_hors_spectre": ["Part non couverte"], "angles_morts": ["Financement inconnu"],
-            "chiffrage_interpole": {
-                "mention": "Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes",
-                "unite": "Md€ constants 2026/an à 5 ans",
-                "depenses": {"min": 1, "central": 2, "max": 3},
-                "recettes": {"min": 0.8, "central": 1.8, "max": 2.8},
-                "solde_net": {"min": -2.2, "central": -0.2, "max": 1.8},
+            "hors_spectre_pct": 20,
+            "hors_spectre_etabli_pct": 20,
+            "indetermine_pct": 0,
+            "reoriente_inter_themes_pct": 0,
+            "transfert_budgetaire": {
+                "statut": "indetermine",
+                "mecanismes_couverts": [],
+                "perimetre_identique": None,
+                "financements_documentes": None,
+                "calibrage_comparable": None,
+                "table_externe_reconciliee": None,
+                "justification": "Test contrat V3.",
             },
+            "chiffrage_interpole": None,
+            "convergences": ["Test A et B"],
+            "divergences_et_hors_spectre": ["Part non couverte"],
+            "angles_morts": ["Financement inconnu"],
         },
     }
 
 
-def test_quatre_modes_et_seuil(fiche):
+def test_quatre_modes_v3_et_quatre_masses(fiche):
     verifier_fiche(fiche, BUDGETS)
     lien = fiche["rattachement_vision_france"]
     lien["ponderation_variantes"][0]["poids_pct"] = 30
-    lien["hors_spectre_pct"] = 50
-    with pytest.raises(ValidationError):
-        verifier_fiche(fiche, BUDGETS)
-    lien["chiffrage_interpole"] = None
+    lien["hors_spectre_pct"] = 30
+    lien["hors_spectre_etabli_pct"] = 30
+    lien["indetermine_pct"] = 20
     verifier_fiche(fiche, BUDGETS)
-    lien.update(mode="unique", ponderation_variantes=[{"variante_id": "option-a", "poids_pct": 100}], hors_spectre_pct=0)
+    lien.update(
+        mode="unique",
+        ponderation_variantes=[{"variante_id": "option-a", "poids_pct": 100}],
+        hors_spectre_pct=0, hors_spectre_etabli_pct=0, indetermine_pct=0, reoriente_inter_themes_pct=0,
+    )
     verifier_fiche(fiche, BUDGETS)
-    lien.update(mode="hors_spectre", degre_proximite="hors_spectre", ponderation_variantes=[],
-                hors_spectre_pct=100, convergences=[])
+    lien.update(
+        mode="hors_spectre", degre_proximite="hors_spectre", ponderation_variantes=[],
+        hors_spectre_pct=70, hors_spectre_etabli_pct=70, indetermine_pct=30, reoriente_inter_themes_pct=0,
+        convergences=[],
+    )
     verifier_fiche(fiche, BUDGETS)
-    lien.update(mode="non_documente", degre_proximite="non_documente", hors_spectre_pct=None,
-                divergences_et_hors_spectre=[])
+    lien.update(
+        mode="non_documente", degre_proximite="non_documente",
+        hors_spectre_pct=None, hors_spectre_etabli_pct=None, indetermine_pct=None, reoriente_inter_themes_pct=None,
+        divergences_et_hors_spectre=[],
+    )
     with pytest.raises(ValidationError):
         verifier_fiche(fiche, BUDGETS)
     fiche.update(millesime_source=None, mesures_phares=[])
@@ -190,13 +193,14 @@ def test_nombre_de_mesures_documentees(fiche, nombre):
     (("mesures_phares", 0, "statut_chiffrage"), "chiffre_par_le_parti"),
     (("mesures_phares", 0, "statut_chiffrage"), "evalue_par_organisme_independant"),
     (("rattachement_vision_france", "divergences_et_hors_spectre"), []),
-    (("rattachement_vision_france", "chiffrage_interpole"), None),
+    (("rattachement_vision_france", "chiffrage_interpole"), {"depenses": {"min": 1, "central": 1, "max": 1}}),
     (("rattachement_vision_france", "mode"), "unique"),
     (("rattachement_vision_france", "ponderation_variantes", 0, "poids_pct"), 0),
     (("rattachement_vision_france", "ponderation_variantes", 0, "poids_pct"), 90),
     (("rattachement_vision_france", "ponderation_variantes", 0, "variante_id"), "option-b"),
     (("rattachement_vision_france", "ponderation_variantes", 0, "variante_id"), "autre-theme"),
-    (("rattachement_vision_france", "chiffrage_interpole", "solde_net", "central"), 0),
+    (("rattachement_vision_france", "hors_spectre_pct"), 10),
+    (("rattachement_vision_france", "transfert_budgetaire", "statut"), "integral_transferable"),
 ])
 def test_rejeter_incoherences(fiche, chemin, valeur):
     cible = fiche

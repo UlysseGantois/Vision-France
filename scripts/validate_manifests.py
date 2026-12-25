@@ -26,10 +26,15 @@ import json
 import os
 import subprocess
 import sys
+from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+from porte_juridique import verifier_scenarios_juridiques
 
 
 def _maybe_reexec_in_venv() -> None:
@@ -178,7 +183,7 @@ def validate_theme_dir(
         return errors, warnings, info
 
     try:
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"), parse_float=Decimal)
     except json.JSONDecodeError as exc:
         errors.append(
             f"manifest.json invalide (erreur JSON ligne {exc.lineno}, colonne {exc.colno}) : {exc.msg}"
@@ -189,8 +194,9 @@ def validate_theme_dir(
         return errors, warnings, info
 
     # 3. Validation stricte contre le schéma JSON (Draft 07)
+    manifest_for_schema = json.loads(manifest_path.read_text(encoding="utf-8"))
     schema_errors = sorted(
-        validator.iter_errors(manifest),
+        validator.iter_errors(manifest_for_schema),
         key=lambda e: (list(e.absolute_path), e.message),
     )
     for err in schema_errors:
@@ -244,14 +250,14 @@ def validate_theme_dir(
                 errors.append(f"Identifiant de variante dupliqué : '{var_id}'")
             seen_ids.add(var_id)
 
-        # Cohérence budgétaire
+        # Cohérence budgétaire (unifiée en Decimal exact avec audit_manifests.py)
         budget = var.get("impact_budgetaire_annuel_mdeur")
         if isinstance(budget, dict):
             d_min = budget.get("depenses_min")
             d_cen = budget.get("depenses_central")
             d_max = budget.get("depenses_max")
-            if all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in (d_min, d_cen, d_max)):
-                if not (d_min <= d_cen <= d_max):
+            if all(isinstance(v, (int, float, Decimal)) and not isinstance(v, bool) for v in (d_min, d_cen, d_max)):
+                if not (Decimal(str(d_min)) <= Decimal(str(d_cen)) <= Decimal(str(d_max))):
                     errors.append(
                         f"{label} : incohérence dépenses ({d_min} <= {d_cen} <= {d_max} non vérifié)"
                     )
@@ -259,22 +265,29 @@ def validate_theme_dir(
             r_min = budget.get("recettes_min")
             r_cen = budget.get("recettes_central")
             r_max = budget.get("recettes_max")
-            if all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in (r_min, r_cen, r_max)):
-                if not (r_min <= r_cen <= r_max):
+            if all(isinstance(v, (int, float, Decimal)) and not isinstance(v, bool) for v in (r_min, r_cen, r_max)):
+                if not (Decimal(str(r_min)) <= Decimal(str(r_cen)) <= Decimal(str(r_max))):
                     errors.append(
                         f"{label} : incohérence recettes ({r_min} <= {r_cen} <= {r_max} non vérifié)"
                     )
 
             solde = budget.get("solde_net_central")
-            if all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in (r_cen, d_cen, solde)):
-                attendu = r_cen - d_cen
-                ecart = abs(solde - attendu)
-                if ecart > tolerance:
+            if all(isinstance(v, (int, float, Decimal)) and not isinstance(v, bool) for v in (r_cen, d_cen, solde)):
+                attendu = Decimal(str(r_cen)) - Decimal(str(d_cen))
+                ecart = abs(Decimal(str(solde)) - attendu)
+                tol = Decimal(str(tolerance))
+                if ecart > tol:
                     errors.append(
                         f"{label} : incohérence solde_net_central "
-                        f"({solde} vs recettes_central - depenses_central = {attendu:.4f}, "
-                        f"écart = {ecart:.4f} > tolérance {tolerance})"
+                        f"({solde} vs recettes_central - depenses_central = {attendu}, "
+                        f"écart = {ecart} > tolérance {tol})"
                     )
+
+        # Porte juridique multi-niveaux R5 (si renseignée)
+        cj = var.get("contraintes_juridiques")
+        if isinstance(cj, dict):
+            for err_r5 in verifier_scenarios_juridiques(cj):
+                errors.append(f"{label} [R5] : {err_r5}")
 
         # Absence d'auto-référencement (theme_cible & theme_affecte)
         if isinstance(theme_id, str):
@@ -349,8 +362,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--tolerance",
         type=float,
-        default=0.15,
-        help="Tolérance numérique maximale sur |solde_net_central - (recettes_central - depenses_central)|.",
+        default=0.0,
+        help="Tolérance numérique maximale sur |solde_net_central - (recettes_central - depenses_central)| (0.0 exact Decimal, aligné sur audit_manifests.py).",
     )
     parser.add_argument(
         "--strict-all",

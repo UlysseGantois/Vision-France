@@ -7,7 +7,7 @@ import type { Theme } from './types'
 import { ProximityMap } from './ProximityMap'
 import './panorama.css'
 
-type Row = { theme: Theme; score: number | null; count: number }
+type Row = { theme: Theme; score: number | null; count: number; fragile: boolean; fragileReason: string | null }
 type Filter = { pole: string; only2027: boolean; actors: Actor[] }
 
 function excluded(pos: Position, only2027: boolean) {
@@ -33,12 +33,13 @@ function rowsFor(edition: Political, { actors, pole, only2027 }: Filter, order: 
 
 function Score({ row }: { row: Row }) {
   return <small>{row.score == null ? 'Aucune paire comparable' :
-    <>{num(row.score, 1)} % en commun · {row.count} paire{row.count > 1 ? 's' : ''}</>}</small>
+    <>{num(row.score, 1)} % en commun · {row.count} paire{row.count > 1 ? 's' : ''}
+      {row.fragile && row.fragileReason && <> · Comparaison fragile ({row.fragileReason})</>}</>}</small>
 }
 
 function Legend({ theme }: { theme: Theme }) {
   return <ul className="pano-legend">{theme.options.map((option, i) =>
-    <li key={option.id}><b>{'ABCD'[i]}</b> {option.name}</li>)}</ul>
+    <li key={option.id}><b>{'ABCDEF'[i]}</b> {option.name}</li>)}</ul>
 }
 
 function Cell({ pos, theme, actor, only2027, ...props }: {
@@ -232,8 +233,8 @@ export function Panorama() {
       </select></label>
       {!map && <label className="field">Trier dans chaque pôle<select value={order} onChange={e => setOrder(e.target.value)}>
         <option value="number">Ordre des thèmes</option>
-        <option value="low">Plus clivants</option>
-        <option value="high">Plus consensuels</option>
+        <option value="low">Recouvrement faible</option>
+        <option value="high">Recouvrement élevé</option>
       </select></label>}
       <label className="check"><input type="checkbox" checked={only2027}
         onChange={e => setOnly2027(e.target.checked)}/>Programmes 2027 uniquement</label>
@@ -262,11 +263,12 @@ export function Panorama() {
       <button className="plain" onClick={reset}>Effacer les filtres</button>
     </div>}
     {map ? <ProximityMap edition={edition} {...filter}/> : <>
-      <details className="pano-guide"><summary>Lire les poids et le recouvrement</summary>
-        <p>Les lettres suivent l’ordre des variantes de chaque thème. Les pourcentages indiquent la part des propositions
-          rattachée à chaque variante. La trame indique la part hors spectre.</p>
+      <details className="pano-guide"><summary>Lire les poids, les 4 masses et le recouvrement</summary>
+        <p>Les lettres (A à F) suivent l’ordre des variantes de chaque thème. Les pourcentages indiquent la part doctrinale
+          des propositions rattachée à chaque variante (jamais une fraction de budget). La conservation distingue 4 masses :
+          variantes couvertes, hors spectre établi, indéterminé (F2) et réorienté inter-thèmes (F1).</p>
         <p>Pour chaque paire comparable, on additionne les plus petits poids de chaque variante commune.
-          La moyenne des paires donne le recouvrement du thème. Les parts hors spectre restent à part.
+          La moyenne des paires donne le recouvrement du thème. Les parts non couvertes restent à part.
           Les thèmes sans paire comparable apparaissent en fin de pôle lors du tri par recouvrement.</p>
         <p>« Hors filtre » signale un autre millésime. « Non documenté » signale une absence de pièce.</p>
         {edition.actors.some(a => rows.some(r => edition.positions[a.id][r.theme.id].millesime_source === '2022_fallback')) &&

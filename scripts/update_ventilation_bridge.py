@@ -29,11 +29,18 @@ def _num(d: D) -> float | int:
     return float(d)
 
 
-def _split_variant(vid: str, row: dict) -> dict:
+def _split_variant(vid: str, row: dict, explicit_splits: dict | None = None) -> dict:
     dep = _d(row["budget"]["depenses"]["central"])
     tdep = row.get("type_depense", "mixte")
     hyp = (row.get("hypothese_chiffrage") or "").strip()
     just = hyp[:220] + ("…" if len(hyp) > 220 else "") if hyp else f"Ventilation issue du type_depense ({tdep}) du manifeste {row['theme_id']}."
+
+    if explicit_splits and vid in explicit_splits:
+        cand = explicit_splits[vid]
+        total = _d(cand["fonctionnement"]) + _d(cand["investissement"]) + _d(cand["transferts"])
+        if total != dep:
+            raise ValueError(f"{vid} : ventilation explicite ({total}) != depenses_central ({dep})")
+        return cand
 
     if dep == 0:
         return {"fonctionnement": 0, "investissement": 0, "transferts": 0, "justification": just}
@@ -44,27 +51,12 @@ def _split_variant(vid: str, row: dict) -> dict:
     if tdep == "transfert":
         return {"fonctionnement": 0, "investissement": 0, "transferts": _num(dep), "justification": just}
 
-    if dep < 0:
-        f_part = (dep * D("0.40")).quantize(D("0.001"))
-        t_part = dep - f_part
-        return {
-            "fonctionnement": _num(f_part),
-            "investissement": 0,
-            "transferts": _num(t_part),
-            "justification": f"[Économies fonctionnement/transferts] {just}",
-        }
-
-    # Cas mixte positif : répartir fonctionnement / investissement / transferts exact
-    # (somme strictement égale à dep en Decimal)
-    f_part = (dep * D("0.30")).quantize(D("0.001"))
-    i_part = (dep * D("0.35")).quantize(D("0.001"))
-    t_part = dep - f_part - i_part
-    return {
-        "fonctionnement": _num(f_part),
-        "investissement": _num(i_part),
-        "transferts": _num(t_part),
-        "justification": f"[Ventilation mixte calibrée] {just}",
-    }
+    # Contrat V3 : la clé forfaitaire 30/35/35 (ou 40/0/60) est strictement interdite
+    # pour toute variante mixte sans ventilation explicite documentée par mécanisme.
+    raise ValueError(
+        f"Variante mixte '{vid}' ({dep} Md€) sans ventilation explicite documentée : "
+        "la clé forfaitaire 30/35/35 est interdite en V3."
+    )
 
 
 def _split_correction(rule: dict) -> dict:
