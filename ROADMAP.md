@@ -1,204 +1,241 @@
 # Vision France V3 · Roadmap, Méthode d'Intégration Philosophique & Architecture Multi-Agents
 
-> **Statut** : feuille de route V3 auditée et consolidée (aucune implémentation V3 démarrée).  
-> **Point de départ** : **Vision France V2 livrée, validée et fusionnée sur `main`** (`eddd701`, consignée dans [HISTORIQUE.md](HISTORIQUE.md), [STATE.md](STATE.md), [README.md](README.md) et [TECHNICAL.md](TECHNICAL.md)) ; développement V3 isolé sur la branche `feat/v3-extension-spectre`.  
-> **Socle acquis** : 18 dossiers `SOLID`, 72 variantes conçues par principes premiers, 4 scénarios `P1`–`P4`, 1 139 interdépendances, trajectoires macro 2027–2032, couche `politique/` (10 acteurs × 18 thèmes = 180 fiches, 551 mesures, 207 URL HTTP 200), interface V2 complète (navigation 4+1, Panorama 18×10, Carte 2D ACP, Mixage, Boussole sans renormalisation).
+> **Statut** : feuille de route V3 consolidée après contre-audit contradictoire indépendant (aucune implémentation V3 démarrée ; **porte Go/No-Go V3-0 requise avant toute exécution**).  
+> **Branche V3** : `feat/v3-extension-spectre` (ouverte depuis `main`, hébergeant également `web/wrangler.jsonc` pour Cloudflare Workers Static Assets).  
+> **Référence factuelle mesurée sur la branche active** *(voir [synthese/rapport-audit.md](synthese/rapport-audit.md) et [synthese/rapport-interdependances.md](synthese/rapport-interdependances.md), distincte de l'édition historique `7a1bfa9` encore citée par endroits dans `STATE.md`)* : **18 dossiers** (**16 `SOLID`**, **2 `A_RENFORCER`** : `01-energie-climat` et `12-fiscalite-finances-publiques`), **72 variantes** (72/72 chiffrages en faible confiance / ordre de grandeur), **4 scénarios `P1`–`P4`** (dette centrale 2032 : `135,02 / 133,81 / 133,59 / 133,66 %` du PIB ; revue macro `synthese/jury/synthese.json` en `A_RENFORCER` ; synthèse marquée `provisoire`), **113 dépendances bloquantes (`D001`–`D113`)**, **109 conditions suspensives activées** (dont 28 critiques en an 1), **983 relations compilées**, **1 519 URL** dans l'audit global (`72,4 %` 2xx/3xx), et couche `politique/` (**10 acteurs × 18 thèmes = 180 fiches**, **551 mesures**, **207 URL** vérifiées HTTP 200 en Phase 2B).
 
 ---
 
-## 0. Boussole philosophique de la V3 : les programmes se projettent dans les visions, jamais l'inverse
+## 0. Boussole philosophique de la V3 : indépendance des visions, parcimonie et probité budgétaire
 
-Vision France **n'est pas et ne doit pas devenir un site d'analyse ou de compilation des programmes électoraux**. Par construction ([AGENTS.md](AGENTS.md) § 1), le corpus part de **visions politico-philosophiques cohérentes** déduites par principes premiers (incitations économiques, démographie, physique/énergie, capacités administratives, droit), puis regarde **comment les offres partisanes réelles s'intègrent — ou non — dans cet espace de visions**.
+Vision France **n'est pas un comparateur ou un catalogue de programmes électoraux**. Par construction ([AGENTS.md](AGENTS.md) § 1), le corpus repose sur des **visions politico-philosophiques cohérentes** déduites par principes premiers (incitations économiques, démographie, physique/énergie, capacités administratives, droit). Les programmes des partis viennent ensuite se projeter dans cet espace — **jamais l'inverse**.
 
-Toute la difficulté de la V3 consiste donc à **résoudre le hors-spectre artificiel sans dénaturer ni faire exploser le corpus existant** :
-1. **Ne pas multiplier les variantes proches** : passer à 8 ou 10 variantes par thème noierait le lecteur dans des nuances partisanes et détruirait la clarté des arbitrages de société. La majorité des thèmes a vocation à **rester à 4 variantes** (et le plafond absolu est fixé à **5 variantes, exceptionnellement 6** sur un très petit nombre de thèmes multipolaires).
-2. **Exploiter d'abord la géométrie des variantes existantes (familles philosophiques & combinaisons `hybride_pondere`)** : avant d'imaginer une nouvelle variante, vérifier si une position partisane relève d'une **combinaison pondérée de 2 ou 3 variantes existantes** ou d'une variante existante exprimée via un sous-instrument voisin.
-3. **Assumer qu'une part substantielle des propositions partisanes reste hors-spectre** : il n'y a **aucun objectif chiffré de réduction à tout prix de `hors_spectre_pct`**. Une proposition incohérente au regard de la logique/science empirique, ou une position partisane floue/hétéroclite sans colonne vertébrale doctrinale, **doit rester telle quelle hors-spectre** — à condition d'appliquer ces filtres avec une **symétrie et une impartialité absolues** entre les 10 acteurs.
+**Principe d'indépendance substantielle** : toute variante Vision France doit conserver sa pleine justification intellectuelle si l'ensemble des programmes partisans disparaît du corpus. Les fiches politiques servent uniquement à détecter des arbitrages absents et à éprouver le pouvoir discriminant des visions. **Le taux de couverture ne commande ni l'ouverture, ni la conservation, ni la suppression d'une variante.**
+
+Quatre garde-fous non négociables gouvernent la V3 :
+1. **Parcimonie radicale (0 à 9 ajouts max, aucun quota minimal)** : la majorité stricte des 18 thèmes reste à **4 variantes**. Le plafond indicatif est fixé à **0 à 9 nouvelles variantes** sur l'ensemble du corpus (au plus 7 thèmes enrichis, dont au maximum 2 thèmes passant à 6 variantes ; la possibilité de n'ajouter aucune variante sur un thème est explicitement assumée).
+2. **Séparation stricte entre proximité doctrinale et transférabilité budgétaire** : un poids de rattachement politique mesure une fraction de propositions rattachées, **jamais** une fraction de dépenses ou de recettes publiques. Aucune proximité philosophique ne doit être convertie mécaniquement en flux budgétaire dans *Mon programme* sans preuve explicite de transférabilité des mécanismes et financements.
+3. **Hors-spectre assumé et filtres falsifiables symétriques** : toute exclusion repose sur des critères auditables, factuels et sourcés, appliqués à niveau de précision documentaire comparable et dans un registre strictement neutre.
+4. **Réconciliation explicite de la référence avant toute migration** : aucune phase V3 ne peut promettre simultanément l'invariance de `7a1bfa9` et l'invariance de la branche courante. La référence de départ est figée par un état calculé automatiquement en ouverture de V3-0.
 
 ---
 
-## 1. Diagnostic factuel post-V2 : cinq constats structurels mesurés
+## 1. Diagnostic factuel post-V2 : six constats mesurés sur la branche active
 
-L'exploitation statistique et technique des 180 fiches politiques (`politique/alignements/*.json`), des schémas et du code V2 met en évidence **cinq constats structurels** :
+### 1.1 Écart documentaire sur le socle analytique (réconciliation obligatoire en ouverture de V3-0)
+Les révisions de la Phase −1 (`897c05f`) ont fait évoluer le corpus par rapport à l'édition historique `7a1bfa9`, tandis que certains documents racine (`STATE.md`, `README.md`) conservaient encore les anciens indicateurs :
 
-### 1.1 Un hors-spectre mesuré à 85,2 % qui mélange vrais angles morts doctrinaux, rigidité de rattachement et hors-spectre légitime
-| Indicateur mesuré sur les 180 fiches et 72 variantes V2 | Valeur | Lecture critique pour la V3 |
+| Indicateur | Ancienne édition `7a1bfa9` (citée dans `STATE.md`) | État vérifié sur la branche active |
+|---|---:|---:|
+| Dossiers `SOLID` / `A_RENFORCER` | 18 / 0 | **16 / 2** (`01-energie-climat`, `12-fiscalite-finances-publiques`) |
+| Revue macro globale (`synthese/jury/synthese.json`) | `SOLID` | **`A_RENFORCER`** (synthèse `provisoire`) |
+| Chiffrages en faible confiance | 71 / 72 | **72 / 72** |
+| Dépendances bloquantes / conditions activées / critiques an 1 | 105 / 105 / 32 | **113 (`D001`–`D113`) / 109 / 28** |
+| Relations compilées (`build_data.py`) | 1 139 | **983** |
+| URL dédupliquées de l'audit global | 1 474 | **1 519** (`72,4 %` 2xx/3xx) |
+| Dette centrale 2032 (`P1 / P2 / P3 / P4`, % PIB) | `132,25 / 131,67 / 131,26 / 131,38` | **`135,02 / 133,81 / 133,59 / 133,66`** |
+
+**Décision préalable exigée en V3-0** : produire un état de référence versionné calculé automatiquement depuis la branche active, resynchroniser `STATE.md` et `README.md` sur les chiffres réels, et **arbitrer explicitement** avant V3-1 si les réserves `A_RENFORCER` de `01`, `12` et `synthese` sont levées en préambule ou conservées avec affichage transparent pendant la V3.
+
+### 1.2 Ce que montrent — et ne démontrent pas — les 180 fiches politiques V2
+| Indicateur recalculé sur `politique/alignements/*.json` | Valeur | Interprétation rigoureuse |
 |---|---:|---|
-| Moyenne de `hors_spectre_pct` | **85,2 %** | Chiffre gonflé par le matching micro-instrumental strict ($1/M$ mot-à-mot) |
-| Fiches avec `hors_spectre_pct >= 50 %` | **177 / 180** (98,3 %) | Seules 3 fiches dépassent 50 % de couverture (`lr/06`, `nouvelle-energie/02`, `rn/06`) |
-| Fiches en mode `hors_spectre` (100 %) | **75 / 180** (41,7 %) | Exclues de la Boussole ; mêle vraies doctrines absentes et catalogues partisans flous |
-| Fiches en mode `hybride_pondere` ($\ge 2$ variantes) | **23 / 180** (12,8 %) | **Sous-exploitation manifeste des combinaisons** de variantes existantes (82 `unique`, 75 `hors_spectre`) |
-| Fiches avec `chiffrage_interpole` actif | **1 / 180** | Le solde budgétaire reste indisponible sur presque tous les mixages partisans |
-| Variantes existantes à **0 % de poids cumulé** chez les 10 acteurs | **18 / 72** (25,0 %) | Sur **6 thèmes** (`01`, `09`, `10`, `14`, `16`, `18`), seules **2 variantes sur 4** captent des poids |
+| Mesures sourcées / non chiffrées / chiffrées parti / organisme indépendant | **551** / 478 / 73 / 0 | 86,8 % des mesures partisanes ne comportent aucun chiffrage |
+| Fiches de 2 / 3 / 4 mesures | 45 / 79 / 56 | Quantification mécanique par fractions de mesures (`25 %`, `17 %`, `13 %` dominent) |
+| Modes `unique` / `hybride_pondere` / `hors_spectre` | **82 / 23 / 75** | 21 hybrides à 2 variantes, 2 hybrides à 3 variantes |
+| `hors_spectre_pct` moyen / médian | **85,19 %** / **87 %** | Indice descriptif : ne prouve pas à lui seul que le hors-spectre est « excessif » |
+| Fiches `> 50 %` / exactement `= 50 %` / `chiffrage_interpole` actif | **3 / 8 / 1** | Seules `lr/06` (63 %), `rn/06` (67 %) et `nouvelle-energie/02` (67 %) dépassent 50 % |
+| Variantes existantes à **0 % de poids cumulé** chez les 10 acteurs | **18 / 72** (25,0 %) | Architectures de référence (`dividende-climatique`, `choc-offre-georgiste`, etc.) à **sanctuariser** |
 
-**Neuf thèmes dépassent 87 % de part hors-spectre moyenne** : `18-europe-politique-etrangere` (95,2 %), `14-numerique-ia` (92,8 %), `07-education-recherche` (92,7 %), `03-defense-armee` (91,6 %), `16-institutions-decentralisation` (89,9 %), `05-logement-urbanisme` (89,4 %), `01-energie-climat` (89,2 %), `15-culture-tourisme-amenagement` (88,2 %) et `04-transports-mobilites` (87,5 %).
+**Deux biais de lecture à corriger dès le diagnostic** :
+1. **Ne pas présumer que le hors-spectre est artificiel sans échantillon témoin** : `tests/test_politique.py` admet déjà des correspondances partielles (`1/4`, `1/2`, `3/4` d'une mesure). La part réelle de hors-spectre « évitable » par combinaisons existantes vs « légitime » doit être **mesurée** sur un échantillon de référence en V3-0, non postulée.
+2. **Asymétrie documentaire par millésime** : sur 180 fiches, 140 sont en `2027` (`83,98 %` HS moyen ; 421/433 mesures issues de pièces 2026 et 12 de 2025), 33 en `votes_declaratif` (`87,97 %` HS) et 7 en `2024_legislatives` (`96,43 %` HS — toutes sur le RN, qui compte 0 fiche `2027` et 11 `votes_declaratif`). **Comparer des taux bruts d'exclusion entre acteurs sans contrôler le niveau de précision documentaire créerait un biais structurel.**
 
-**Trois conclusions directrices** :
-1. **Sanctuariser les 18 variantes à 0 % d'usage partisan** (`dividende-climatique`, `choc-offre-georgiste`, `route-tarifee`, `courtes-peines-milieu-ouvert`, etc.) : issues de la littérature scientifique et des benchmarks étrangers ([AGENTS.md](AGENTS.md) §§ 2–3), elles représentent précisément les options structurantes que la compétition électorale française délaisse. **Aucune variante V1/V2 ne sera supprimée ni affadie pour coller aux partis.**
-2. **Corriger l'effet de loupe du matching V2** : en V2, chaque fiche pèse équipondérément ses 2 à 4 `mesures_phares` et n'accorde un poids que lorsque le *sous-instrument exact* figure dans `mecanismes_concrets`. Ainsi, un parti portant clairement une philosophie de justice fiscale patrimoniale ou de consolidation de la dépense publique — ou combinant deux variantes existantes — se retrouve à 75–85 % `hors_spectre` dès qu'il utilise un barème ou un levier adjacent.
-3. **Distinguer cinq causes hétérogènes derrière le 85,2 %** :
-   - *(a) Combinaison ou variante philosophique déjà présente* mais non reconnue par excès de littéralisme instrumental → **à absorber par `hybride_pondere` ou clarification mineure à iso-modèle (0 nouvelle variante)** ;
-   - *(b) Mesure transversale relevant d'un autre thème $t'$ de `taxonomy.json`* (ex. TVA/accises énergie en `01` vs `12-fiscalite`, visas/APD en `18` vs `17-immigration`) → **zéro duplication sur $t$ (risque de double compte SEC 2010), renvoi croisé** ;
-   - *(c) Pensée partisane floue, vœu pieux ou agrégat électoral sans ligne directrice* → **maintien hors-spectre assumé** ;
-   - *(d) Proposition sans fondement logique, physique, juridique ou empirique justifiable* → **maintien hors-spectre assumé** ;
-   - *(e) Vraie école politico-philosophique structurante absente de l'enveloppe des 4 variantes* (ex. souverainisme / primauté constitutionnelle nationale ou non-alignement militaire en Europe-Défense ; monopole public à tarifs administrés hors marché UE en Énergie ; moratoire / préférence nationale par révision constitutionnelle en Immigration) → **seul cas justifiant l'ouverture d'une 5e (très exceptionnellement 6e) variante**.
+### 1.3 Danger méthodologique critique : conversion d'une proximité doctrinale en flux budgétaires fictifs
+Dans le contrat V2 (`validate_politique.py`, `alignement_politique.schema.json`), `chiffrage_interpole` calcule $\hat{B} = \sum_k \frac{w_k}{100} B_k$, et `wholeSelection()` charge 100 % du budget d'une variante dès `poids_pct === 100`. **Étendre aveuglément cette formule à `mode: "unique"` (51–99 %) ou à des rattachements philosophiques élargis produirait des montants faux**, parfois de signe inversé :
+- *Contre-exemple réel `rn/06` (67 % sur `retraite-soixante-deux-ans`)* : les 2 mesures rattachées portent sur l'âge et la durée d'assurance, **sans** les hausses de cotisations qui financent la variante analytique (`+11,07 Md€` de recettes). Une interpolation mécanique attribuerait **`+1,67 Md€/an` d'excédent budgétaire fictif** au RN.
+- *Contre-exemple réel `lr/06` (63 %)* : confondrait collecte privée de capitalisation et flux publics.
+- *Contre-exemple réel `nouvelle-energie/02` (hybride 67 % déjà interpolé en V2)* : `clusters-facteurs` (17 %) importe des dépenses de recherche, formation et foncier absentes des 3 mesures non chiffrées de la fiche.
 
-### 1.2 Un angle mort contractuel qui bloque le chiffrage interpolé sur `mode: "unique"` entre 51 % et 99 %
-Sur les 3 fiches V2 dépassant 50 % de couverture, seule `nouvelle-energie/02` (hybride `50 % + 17 % = 67 %`) dispose d'un `chiffrage_interpole`. Les deux autres — `lr/06` (`63 %` `unique`) et `rn/06` (`67 %` `unique`) — tombent dans une **zone morte du contrat V2** : `wholeSelection()` refuse à juste titre de charger 100 % du budget sous 100 %, mais `schemas/alignement_politique.schema.json` et `interpolation()` (`web/src/political.ts`) interdisent `chiffrage_interpole` dès que `mode === "unique"`. Un parti rattaché à 55 % sur deux variantes est chiffré, mais un parti rattaché à **80 % sur une seule variante** affiche « Solde indisponible ».
+**Conclusion** : `lr/06` et `rn/06` ne doivent **pas** être interpolées en V3-0 ; elles deviennent les **cas de contrôle négatifs** d'un nouveau verrou contractuel explicite (`comparabilite_budgetaire`, § 3.2 Étape 3).
 
-### 1.3 Verrous « 4 variantes / 72 options / `'ABCD'` » et deux pièges critiques en cardinalité variable $N_t \in \{4, 5, 6\}$
-Outre les assertions `== 4`, `== 72` et `'ABCD'[i]` recensées en § 4.1, deux mécanismes cassent dès que certains thèmes restent à 4 variantes pendant que d'autres passent à 5 ou 6 :
-1. **Crash NumPy de l'ACP 2D (`web/scripts/political_data.py`)** : `axes.T.reshape(len(themes), 4, 2)` et `(np.asarray(means)[:, :, None] * coefficients)` exigent une forme rectangulaire homogène $18 \times 4$ et lèvent une `ValueError` sur des blocs thématiques de tailles mixtes $\{4, 5, 6\}$.
-2. **Renumérotation en cascade de `D001..D105` (`scripts/audit_manifests.py`)** : l'attribution séquentielle en une seule passe (`01` → `18`) décalerait tous les identifiants `Dxxx` des thèmes suivants dès l'ajout d'une dépendance bloquante sur une 5e variante en amont, cassant `P1`–`P4` dans `scenarios-globaux.json` et `registre-financement.md`.
-
-### 1.4 Quarante fiches politiques en attente de millésime 2027 officiel
-Sur 180 fiches : **140** sont en millésime `2027` (77,8 %), **33** en `votes_declaratif` (18,3 %) et **7** en `2024_legislatives` (3,9 %), à actualiser incrémentalement au fil des publications officielles de campagne.
-
-### 1.5 Empreintes couplées, densité centrale de la Carte 2D et sobriété Cloudflare Pages
-1. **Couplage des empreintes (`check_synthese.py`, `run_synthese.py`, `empreintes-audit.json`)** : modifier `AGENTS.md` invalide `_input_audit.json`, et toute retouche d'un thème impose de resynchroniser `jury/<theme>.json` → `audit_deterministe.py` → `empreintes-audit.json` → `aggregate_audit.py`.
-2. **Densité au centre de la Carte 2D** *(réserve mineure QA Phase 3)* : l'utilisation accrue des combinaisons `hybride_pondere` et de quelques variantes nouvelles étalera les points aujourd'hui écrasés à l'origine, à compléter par un placement anti-collision / zoom contrôlé.
-3. **Invariant Cloudflare Pages (`web/scripts/build-cloudflare.sh`)** : `build_data.py` doit compiler uniquement avec Python standard + `numpy` + `jsonschema`.
+### 1.4 Pièges techniques critiques identifiés dans le code
+1. **Double générateur instable de `D001`–`D113`** : `D106` à `D113` existent déjà dans `matrice-dependances.json`, `modele-macro.json` et `scenarios-globaux.json` (première référence libre : **`D114`**). De plus, `app/engine.py:142–165` régénère indépendamment les `Dxxx` en parcourant `self.variants` (tout comme `audit_manifests.py`). Une numérotation en deux passes reste insuffisante entre vagues V3 successives : il faut un **registre persistant append-only partagé** entre audit, moteur Python et compilation web.
+2. **Confusion catalogue vs échéanciers macro `P1`–`P4`** : dans `simulate_macro_trajectories.py:100–155` et `passage_budgetaire.py:86–115`, les 72 clés de `depenses_civiles` sont les **$4 \times 18 = 72$ choix des scénarios `P1`–`P4`** (`P1-01`..`P4-18`), et non le catalogue des variantes. Y ajouter une 73e clé fait échouer le simulateur. De même, `simulation.priorites` (`check_synthese.py:337–339`) porte exclusivement sur les conditions activées par `P1`–`P4`.
+3. **ACP 2D instable et crash NumPy en cardinalité mixte** : `web/scripts/political_data.py:53–66` plante (`ValueError: cannot reshape`) dès que les thèmes n'ont plus tous 4 variantes. Sur le fond, **90,06 % de l'inertie ACP actuelle provient des 4 portefeuilles complets `P1`–`P4`** et $\sigma_2 / \sigma_3 = 1{,}00286$ (plan 2D quasi dégénéré et instable). Par ailleurs, à couverture égale, une hybridation (`50/50`) **rapproche** du centre ($\|(50,50)\|^2 = 5\,000 < \|(100,0)\|^2 = 10\,000$) au lieu de le désengorger.
+4. **Faux positif de déploiement Cloudflare (`{"unavailable": true}`)** : `web/scripts/build_data.py:157–162` capture `ValueError`/`KeyError`/`TypeError` dans `political_data()` et laisse la compilation réussir avec une couche politique muette.
+5. **Couplage strict manifestes ↔ synthèse ↔ empreintes** : modifier un manifeste en V3-2 avant de mettre à jour matrice, ventilation et jurys (`synthese/jury/synthese.json` inclus) casse `build_data.py` et `passage_budgetaire.py`. Le travail doit donc procéder par **vagues verticales intégrées** (ou en zone isolée jusqu'à publication atomique).
+6. **Décalage entre `AGENTS.md` / `config/codex_routing.json` et la V3** : `AGENTS.md` §§ 4 & 6 impose encore exactement 4 variantes et l'idempotence stricte ; `config/codex_routing.json` fixe `max_concurrency: 2` et `critique = gpt-6.3-astra/high` ; `schemas/manifest.schema.json` n'autorise qu'un seul `niveau_normatif` par contrainte juridique (insuffisant pour cumuler article 89 de la Constitution et règlement UE / article 288 TFUE).
 
 ---
 
-## 2. Cap produit V3 : sobriété du corpus, symétrie absolue et rétro-compatibilité
+## 2. Cap produit V3 : gouvernance en 3 niveaux et conditions préalables
 
-### Trois règles d'or de gouvernance éditoriale V3
-1. **Hiérarchie stricte d'intervention en 3 niveaux par thème (parcimonie maximale)** :
-   - **Niveau 0 · Zéro retouche du dossier/manifeste *(cible : majorité des thèmes, ~10 à 13 / 18)*** : les 4 variantes existantes suffisent ; l'amélioration passe uniquement par la projection sur les **combinaisons `hybride_pondere`** de variantes existantes et les filtres de hors-spectre assumé.
-   - **Niveau 1 · Élargissement léger de formulation à iso-modèle *(~2 à 4 thèmes)*** : clarifier la portée philosophique (`vision_directrice` / sous-instruments équivalents dans `dossier.md`) d'une variante existante trop étroitement rédigée, **sous contrainte stricte d'invariance** de son `id`, de son chiffrage `min/central/max`, de ses `dependances_entrantes` et de `P1`–`P4`. *(Si le budget ou les dépendances doivent changer, le Niveau 1 est interdit.)*
-   - **Niveau 2 · Ajout d'une 5e variante, très exceptionnellement 6e *(~4 à 7 thèmes, budget global sobre de +5 à +12 variantes sur tout le site, soit 77 à 84 variantes au total)*** : réservé aux vraies visions politico-philosophiques cohérentes et irréductibles à toute combinaison convexe des 4 variantes existantes.
-2. **Neutralité et symétrie de traitement à l'aveugle** : les filtres d'exclusion (proposition non justifiable scientifiquement/logiquement ou pensée partisane floue) comportent une part irréductible d'appréciation ; ils ne sont légitimes que s'ils sont appliqués **sur énoncés anonymisés et abstraits**, selon des **critères falsifiables identiques pour les 10 acteurs**, vérifiés par contre-audit croisé GPT + Gemini, et formulés dans un **registre factuel sobre** (aucun adjectif disqualifiant, respect strict du validateur lexical `validate_politique.py`).
-3. **Invariance bit-à-bit du socle macro V1/V2** : les 72 variantes existantes, `D001..D105` et les trajectoires 2027–2032 de `P1`–`P4` restent intacts.
+### Préalable normatif (en ouverture de V3-0)
+Avant toute autorisation d'ajout de variante, amender explicitement :
+- [AGENTS.md](AGENTS.md) § 4 (passage de « maintenir 4 variantes » à « 4 variantes par défaut, jusqu'à 5 — exceptionnellement 6 — sur validation explicite de Niveau 2 ») et § 6 (exception ciblée d'idempotence pour les thèmes explicitement ouverts en V3) ;
+- [web/DESIGN_SPEC.md](web/DESIGN_SPEC.md) §§ 4 & 6 (contrats 4–6 variantes, verrou `comparabilite_budgetaire`, lecture de la Boussole et du Panorama).
+
+### Hiérarchie stricte d'intervention en 3 niveaux (parcimonie sans quota minimal)
+- **Niveau 0 · Invariance complète du dossier et du manifeste** *(cas par défaut, majorité stricte des 18 thèmes)* : aucune retouche des 4 variantes ni du texte sectoriel.
+- **Niveau 1 · Clarification exclusivement interprétative dans une couche séparée** : les `themes/*/manifest.json` et `dossier.md` historiques restent **strictement intacts à l'octet près** (aucune modification de `vision_directrice`, des bénéficiaires, assiettes, instruments, financements ou conditions d'exécution). Les repères de correspondance doctrinale (sous-instruments équivalents ou frontières d'interprétation) sont externalisés dans un référentiel versionné dédié (`politique/guide-correspondances.json`). **Toute extension réelle d'assiette, de bénéficiaires, de droits ou de mécanismes sort du Niveau 1.**
+- **Niveau 2 · Ajout d'une vision politico-philosophique substantiellement distincte** : ouvert uniquement sur justification indépendante des partis + contrôle d'irréductibilité. **Le nombre total d'ajouts peut être nul (`0` à `9` variantes max, au plus 7 thèmes enrichis et au maximum 2 sixièmes variantes).**
 
 ---
 
-## 3. Chantier 1 · Méthode en 4 étapes : Qualification philosophique, Filtres symétriques, Combinaisons existantes & Ouverture parcimonieuse
+## 3. Chantier 1 · Protocole V3 en 4 étapes : Qualification formelle, Exclusions falsifiables, Contrats de proximité séparés & Conception indépendante
 
-### 3.1 Pourquoi un algorithme purement mathématique échoue seul — et où placer l'outil formel
-Un *clustering* automatique ou une maximisation brute de couverture sur les 551 mesures partisanes produirait l'inverse de l'objectif de Vision France : il fabriquerait des « variantes Frankenstein » collant des slogans populaires incompatibles, dupliquerait la fiscalité générale dans les thèmes sectoriels et pousserait à créer 8–10 variantes par thème pour épouser les programmes.
+### 3.1 Rejet de l'optimisation aveugle et rôle exact des outils déterministes
+Un *clustering* automatique ou une maximisation mécanique du taux de couverture fabriquerait des variantes composites incohérentes (« effet Frankenstein ») et détournerait Vision France de sa méthode par principes premiers. Les scripts déterministes en V3 servent exclusivement à : (1) extraire et versionner les paquets de mesures, (2) contrôler les incompatibilités non compensables et l'analyse de sensibilité, et (3) fournir un **outil d'aide au diagnostic** soumis à l'arbitrage humain — **jamais une boîte noire qui décide l'ouverture d'une variante**.
 
-À l'inverse, **une approche en entonnoir (qualification philosophique $\to$ filtrage symétrique à l'aveugle $\to$ projection barycentrique sur les 4 variantes existantes $\to$ test géométrique d'irréductibilité)** utilise le formalisme mathématique à sa juste place : **vérifier si une vision candidate est déjà engendrée par la combinaison des variantes existantes, et sélectionner avec parcimonie les seules visions réellement orthogonales**.
+### 3.2 Le protocole opérationnel V3-0 (4 étapes auditables)
 
-### 3.2 Le protocole opérationnel V3-0 (4 étapes reproductibles)
+#### Étape 1 · Extraction déterministe, codage structuré et contrôle anti-reconnaissance
+Distinction nette entre **extraction déterministe** (`scripts/audit_hors_spectre_v3.py`, 0 token LLM) et **qualification sémantique** (coût tracé séparément) :
+- Chaque mesure des 180 fiches reçoit un **identifiant stable**, sa source, son unité d'analyse et un **codage structuré versionné avant qualification** séparant : *finalité*, *instrument* (en distinguant explicitement `investissement_public` et `monopole_public`), *cible/assiette*, *règle de décision*, *échelle/calibrage* et *contraintes juridiques*. Toute information absente de la source est codée explicitement `inconnu` (jamais imputée).
+- **Protocole anti-biais en 5 contrôles** (l'anonymisation seule ne masquant pas les mesures-signatures comme un taux à 2 % au-delà de 100 M€, 14 tranches d'IR ou des EPR2) :
+  1. Qualification initiale sur **mécanismes abstraits** dans un **contexte isolé neuf** (distinct de l'orchestrateur ayant lu les fiches nominatives) ;
+  2. Seconde passe sur **paramètres exacts** après verrouillage de la première décision ;
+  3. **Cas témoins** identiques présentés sous formulations variées et ordre aléatoire ;
+  4. **Double évaluation indépendante** (inter-familles GPT + Gemini) sur **100 % des exclusions F3**, sur tous les désaccords et sur un échantillon stratifié des autres décisions ;
+  5. Mesure des divergences de décision et de poids entre évaluateurs, avec **arbitrage humain motivé** (l'accord entre deux LLM est un indice de reproductibilité, non une preuve absolue d'impartialité).
 
-#### Étape 1 · Anonymisation abstraite et qualification par descripteurs politico-philosophiques
-Un script (`scripts/audit_hors_spectre_v3.py`, 0 token LLM) extrait par thème les 4 variantes existantes et l'ensemble des propositions partisanes. Pour neutraliser à la fois le biais partisan direct et la « dé-anonymisation implicite » des mesures-signatures (ex. nom propre d'une taxe ou slogan connu), un pré-traitement reformule chaque mesure en **mécanisme générique abstrait** (objet, instrument, assiette/cible, règle de décision) sans `acteur_id`.
+#### Étape 2 · Exclusions et qualifications falsifiables (fin des étiquettes subjectives)
+L'unité d'évaluation est **chaque mécanisme/mesure individuellement** (jamais un jugement global qualifiant une coalition de « patchwork »). Les expressions subjectives tolérées à tort par la regex `BIASED` (`pensée floue`, `pensée magique`, `sans colonne vertébrale`) sont **interdites** dans les fiches ; le motif repose sur une structure factuelle obligatoire :
 
-En contexte isolé par thème, chaque mécanisme abstrait — ainsi que chacune des 4 variantes existantes — est qualifié par un **vecteur de descripteurs philosophiques neutres** propres au thème (3 dimensions structurantes hors axe droite/gauche, reprises d'[AGENTS.md](AGENTS.md) § 4, par ex. : *logique d'action* `[prix_incitation | norme_interdiction | investissement_monopole_public | transfert_assurance]`, *échelle de souveraineté* `[intégration_UE | subsidiarité_coopération | primauté_nationale | décentralisation_locale]`, *philosophie allocative* `[universel | ciblé_sous_conditions | contributif_capitalisation | sobriété_rationnement]`). Ce regroupement par qualificatifs fait émerger les **familles de visions** plutôt qu'une poussière de mesures.
-
-#### Étape 2 · Passage aux trois filtres d'exclusion symétriques (hors-spectre légitime et assumé)
-Avant toute tentative de rattachement élargi ou de création de variante, chaque proposition ou position d'acteur passe **à l'aveugle** devant trois filtres objectifs. Tout ce qui est retenu par un filtre **n'entraîne aucune modification des variantes Vision France** :
-
-| Filtre symétrique | Critère falsifiable (identique pour les 10 acteurs) | Traitement dans Vision France |
+| Qualification | Condition opératoire falsifiable | Preuve obligatoire consignée |
 |---|---|---|
-| **F1 · Hors-thème / Transversal** | L'instrument principal relève d'un autre thème $t'$ de `taxonomy.json` (ex. TVA/accises générales en `12`, politique des visas en `17`) | **Exclu de la création sur $t$** (zéro double compte SEC 2010) ; renvoi factuel vers $t'$ dans `divergences_et_hors_spectre` |
-| **F2 · Pensée floue, indécise ou agrégat sans vision** | La position sur le thème juxtapose des mesures ponctuelles hétéroclites sans mécanisme directeur, reste purement déclarative/contradictoire, ou ne tranche aucun arbitrage | **Laissé tel quel hors-spectre** (ou rattachement partiel minimal) : aucun effort artificiel pour « reconstruire » une doctrine que l'acteur n'a pas formulée ; constat factuel sobre dans `angles_morts` |
-| **F3 · Absence de justification logique, physique ou empirique** | La proposition viole une identité comptable, physique/énergétique ou un mécanisme causal élémentaire sans levier de bouclage, ou contredit frontalement l'état établi des connaissances ([AGENTS.md](AGENTS.md) § 2 niveau 1) sans hypothèse alternative testable | **Maintenu hors-spectre assumé** ; aucune variante Vision France ne peut reposer sur une prémisse logiquement ou scientifiquement invalide |
+| **F1 · Hors-thème / Transversal** | Le levier relève principalement d'un autre thème $t'$ (en distinguant *propriété comptable du flux* et *rôle sectoriel de l'instrument* : une accise intégrée au bouclage d'une variante énergétique n'est pas renvoyée mécaniquement en `12`) | Identifiant `theme_id` cible, propriétaire comptable unique, ID commun de mesure |
+| **F2 · Mécanisme indéterminable** | L'objet, l'assiette ou la règle de décision reste impossible à identifier après lecture de la source primaire *(ex. « La source consultée ne précise pas l'assiette du prélèvement »)* | Champ manquant exact + passage source cité |
+| **F3-L · Contradiction logique ou comptable** | Contradiction formelle ou violation d'une identité comptable démontrée sur le même périmètre *(une absence de financement précisé n'est JAMAIS classée F3-L)* | Identité violée + calcul reproductible |
+| **F3-P · Impossibilité physique** | Violation d'une contrainte physique, énergétique ou matérielle sous les hypothèses explicites | Contrainte, unité, horizon et source scientifique |
+| **Incertitude empirique** *(hors exclusion F3)* | Effet plausible mais scientifiquement ou économiquement contesté | Hypothèses concurrentes + conditions de falsification |
+| **Financement non précisé** *(hors exclusion F3)* | Dépense ou baisse de recette dont le financeur (emprunt, réallocation, prélèvement) n'est pas désigné | Mention factuelle sobre + blocage de la transférabilité budgétaire |
+| **Obstacle juridique** *(hors exclusion F3)* | Réforme nécessitant révision constitutionnelle (art. 89), révision/dérogation de traité ou règlement UE (art. 288 TFUE) | Autorités compétentes, procédure, condition suspensive et repli |
 
-> **Garde-fou crucial d'impartialité sur le filtre F3 (distinction radicalité $\neq$ inconsistance)** : une vision politique **radicale ou hétérodoxe** qui implique une révision constitutionnelle, la dénonciation d'un traité européen, un changement profond de régime de propriété ou un coût transitoire élevé **n'est JAMAIS exclue par F3** dès lors que sa chaîne causale est explicite et que ses coûts, contraintes juridiques et perdants sont assumables dans le cadre du crash-test `avocat-du-diable`. F3 ne filtre que l'incohérence logique/physique (« pensée magique » sans mécanisme), jamais une préférence normative tranchée ([AGENTS.md](AGENTS.md) § 2 niveau 3).
+Toute décision conserve sa justification, son passage source et la **condition explicite susceptible de la faire réviser**. L'audit d'impartialité compare les taux de décisions **à niveau de précision documentaire comparable** (en tenant compte de l'asymétrie `2027` vs `votes_declaratif` / `2024_legislatives`), sans aucun quota par acteur.
 
-#### Étape 3 · Projection prioritaire sur les combinaisons de variantes existantes (`hybride_pondere`)
-Pour toutes les propositions cohérentes ayant franchi F1–F3, on teste d'abord leur **décomposabilité dans le simplexe des 4 variantes existantes** $V_t^{(0)} = \{v_1, v_2, v_3, v_4\}$ :
-- Si la philosophie et la famille fonctionnelle d'instruments d'un acteur correspondent à une variante existante $v_k$ ou à une **combinaison convexe $\sum_{k=1}^4 \alpha_k v_k$ (`hybride_pondere`)** ($\sum \alpha_k \le 100\,\%$), la position est rattachée à cette variante ou combinaison existante (**Niveau 0**, ou **Niveau 1** si une légère clarification textuelle à iso-budget suffit).
-- **Garde-fou d'échelle budgétaire sur le rattachement par famille philosophique** : rattacher un acteur à `40 % A + 30 % C` au titre de la convergence de vision et de famille d'instruments impose de vérifier la **commensurabilité des ordres de grandeur**. Si l'acteur partage la philosophie et le levier d'une variante mais propose un calibrage budgétaire radicalement différent (ex. $\times 3$), l'écart de calibrage est explicitement signalé dans `divergences_et_hors_spectre` à côté de la mention légale du `chiffrage_interpole` (*« Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes »*), et le chiffrage publié par le parti reste affiché séparément.
+#### Étape 3 · Séparation des trois contrats de proximité et verrou `comparabilite_budgetaire`
+Le contrat JSON (`schemas/alignement_politique.schema.json`) sépare explicitement trois dimensions qui ne doivent plus jamais se confondre :
+1. **Correspondance analytique / doctrinale** (`ponderation_variantes` + `hors_spectre_pct`, somme = `100 %`, combinaison **sous-convexe** $\sum \alpha_k \le 1$ avec reliquat explicite — jamais qualifiée abusivement de convexe si $\sum \alpha_k < 1$).
+2. **Correspondance des mécanismes** (liste explicite des `mecanismes_concrets` réellement couverts vs absents).
+3. **Transférabilité budgétaire démontrée** (`comparabilite_budgetaire`, nouvel objet obligatoire) :
 
-#### Étape 4 · Test d'irréductibilité et sélection combinatoire parcimonieuse des rares nouvelles variantes (`scripts/optimize_v3_variants.py`)
-Ce n'est que sur le **résidu irréductible** (les familles philosophiques cohérentes ayant franchi F1–F3 **et** situées hors de l'enveloppe convexe des 4 variantes existantes) qu'un script déterministe léger évalue l'opportunité d'ouvrir $k_t \in \{0, 1\}$ (exceptionnellement $2$) nouvelle(s) variante(s) sous budget global strict $K_{\max} \in [5, 12]$ sur l'ensemble des 18 thèmes :
-- Chaque vision candidate $S$ doit former un **noyau cohérent sans conflit interne** ($C_{i,j} = 0$ entre ses mécanismes sur le plan incitatif, physique et juridique) et pouvoir s'incarner en **3 à 5 mécanismes concrets** indépendamment de tout parti.
-- **Critère d'ouverture très sélectif** : une 5e variante n'est proposée au Go/No-Go humain que si elle incarne **une école politico-philosophique majeure du débat français/européen réellement absente des 4 axes du thème** (orthogonalité doctrinale) **ET** permet d'éclairer au moins un pôle structurant du paysage 2027 sans doublonner un autre thème. Une 6e variante reste l'exception absolue (au plus 1 à 2 thèmes sur 18 si deux écoles antagonistes irréductibles manquent simultanément, ex. `18-europe-politique-etrangere`).
-- **Porte Go/No-Go humaine** sur `synthese/v3/plan-extension-v3.json` (classant les 18 thèmes en Niveau 0 / Niveau 1 / Niveau 2 + audit d'impartialité des filtres F1–F3) avant toute rédaction.
+```json
+"comparabilite_budgetaire": {
+  "statut": "comparable | partiellement_comparable | non_comparable | indeterminee",
+  "mecanismes_couverts": [],
+  "perimetre_identique": null,
+  "financements_documentes": null,
+  "calibrage_comparable": null,
+  "justification": "Explication factuelle vérifiable."
+}
+```
 
-### 3.3 Pipeline de conception d'une variante de Niveau 2 (« Vision d'abord, partis ensuite »)
-Lorsqu'une 5e (ou 6e) variante est validée au Go/No-Go sur un thème :
-1. **Conception abstraite hors partis** : `benchmark-voisins` (`--search`) + `architecte-variantes` construisent la variante **à partir de la doctrine philosophique et des précédents internationaux** (succès + 1 échec étranger documenté + transposabilité France, 3–5 mécanismes bouclés, gagnants/perdants, chiffrage `min/central/max`), **sans copier le programme d'un parti**.
-2. **Crash-test & intégration isolée** : `avocat-du-diable` (résumé structuré mis à jour dans `notes/04_critique.md`) → `redacteur-schema` (D1 `dossier.md` + D2 `manifest.json` par écriture atomique `.tmp`, **diff déterministe garantissant 0 modification sur `variantes[:4]`**) → `jury-editorial` (`xhigh`, contexte isolé, verdict **`SOLID`** requis).
-3. **Projection a posteriori des partis** : ce n'est qu'**une fois la variante analytique figée et validée `SOLID`** que `analyste-alignement` projette les 10 acteurs sur l'espace des variantes du thème.
+**Règle d'accès au budget dans *Mon programme*** :
+- `chiffrage_interpole` (pour `hybride_pondere` **ET** `unique` entre 51 % et 99 %) n'est admissible **que si** la couverture dépasse strictement 50 % **ET** `comparabilite_budgetaire.statut === "comparable"` (ou `partiellement_comparable` sur des flux isolables par mécanisme, avec `null` pour toute valeur inconnue).
+- Le **chargement intégral à 100 %** dans `wholeSelection()` exige également l'équivalence opérationnelle et budgétaire démontrée (`comparabilite_budgetaire.statut === "comparable"`).
+- Les simulations purement illustratives restent séparées du solde consolidé ; **`lr/06` et `rn/06` deviennent des cas de contrôle négatifs** vérifiant que des recettes absentes ne sont jamais importées.
+
+#### Étape 4 · Aide au diagnostic d'irréductibilité (`scripts/optimize_v3_variants.py`) et porte Go/No-Go
+L'outil de diagnostic travaille sur l'encodage versionné de l'Étape 1 avec **contraintes non compensables** (deux instruments juridiquement ou physiquement exclusifs ne peuvent jamais être combinés dans un même barycentre ni dans une même variante), une **distance explicite** et une **analyse de sensibilité**.
+- Une candidature de **Niveau 2** exige : (1) un **arbitrage politico-philosophique irréductible** aux 4 variantes existantes et à leurs combinaisons admissibles, (2) une justification intellectuelle indépendante des partis, et (3) au moins un **contre-exemple discriminant**.
+- **Arbitrage humain obligatoire** sur `synthese/v3/plan-extension-v3.json` avant toute rédaction (plafond `0` à `9` ajouts, max 2 sixièmes variantes).
+
+### 3.3 Conception d'une variante de Niveau 2 : indépendance, porte juridique & test externe sur cas réservés
+1. **Conception indépendante hors fiches partisanes** : `benchmark-voisins` (`--search`) + `architecte-variantes` reçoivent uniquement le **cahier des charges doctrinal abstrait** et les arbitrages manquants (jamais les JSON des partis) pour bâtir 3 à 5 mécanismes bouclés, gagnants/perdants, benchmarks comparables + 1 échec étranger et chiffrage `min/central/max`.
+2. **Porte juridique multi-niveaux obligatoire** (`schemas/manifest.schema.json` étendu) : chaque contrainte juridique peut déclarer **plusieurs niveaux normatifs cumulés** (révision constitutionnelle art. 89, loi organique/ordinaire, négociation/dérogation UE art. 288 TFUE, traité international), les autorités compétentes, l'ordre des décisions, les délais, le scénario de repli (`si_echec`), et **suspend tout rendement budgétaire dépendant d'une rupture juridique incertaine** jusqu'à explicitation de la condition.
+3. **Crash-test, intégration isolée & jury `SOLID`** : `avocat-du-diable` → `redacteur-schema` (D1 `dossier.md` + D2 `manifest.json` `.tmp`, diff garantissant 0 modification de `variantes[:4]`) → `jury-editorial` (`xhigh`, lecture seule, contexte isolé).
+4. **Test externe de pouvoir discriminant (cas de contrôle réservés)** : un évaluateur indépendant qui a conservé les mesures réelles vérifie après rédaction que la variante (a) reconnaît les mécanismes ayant motivé son ouverture, (b) distingue les doctrines voisines, (c) rejette les contre-exemples abusifs, et (d) éclaire le lecteur. À défaut de pouvoir discriminant, la candidature est révisée ou abandonnée avant publication.
 
 ---
 
-## 4. Chantier 2 · Contrats $N_t \in [4, 6]$, Stabilité `D001..D105`, Synthèse différentielle & Empreintes
+## 4. Chantier 2 · Contrats logiciels $N_t \in [4, 6]$, Registre `Dxxx`, Synthèse verticale & Publication fiable
 
-### 4.1 Levée exhaustive du verrou « 4 variantes / 72 options / `'ABCD'` » et correction du chiffrage `unique`
-Même avec une majorité de thèmes restant à 4 variantes, toute l'architecture doit supporter proprement une cardinalité **hétérogène** $N_t \in \{4, 5, 6\}$ par thème :
+### 4.1 Inventaire vérifié des verrous à adapter dès V3-0
 
-| Composant | Évolution V3-0 requise |
+| Zone / Fichiers exacts | Adaptation technique requise |
 |---|---|
-| `schemas/manifest.schema.json` | `variantes`: passer à `minItems: 4, maxItems: 6` |
-| `schemas/alignement_politique.schema.json` | `ponderation_variantes.maxItems`: `4` → `6` ; **corriger `allOf` de `chiffrage_interpole`** pour l'exiger dès que `hors_spectre_pct <= 49` en `hybride_pondere` **OU** `1 <= hors_spectre_pct <= 49` en `mode: "unique"` (en gardant `null` pour `unique` à `100 %` où `wholeSelection()` charge déjà le budget exact) |
-| `scripts/audit_manifests.py` | Autoriser `4 <= len(manifest["variantes"]) <= 6` ; **numéroter `dependances_bloquantes` en deux passes** : Passe 1 sur `variantes[:4]` (figeant `D001..D105`), Passe 2 sur `variantes[4:]` (allouant `D106+` sans décalage) |
-| `scripts/validate_manifests.py` & `scripts/validate_politique.py` | Autoriser 4 à 6 variantes par thème ; vérifier `chiffrage_interpole` sur `unique` 51–99 % comme sur `hybride_pondere` > 50 % ; conserver le filtre lexical anti-biais `BIASED` |
-| `scripts/simulate_macro_trajectories.py` | Remplacer `len(keys) == 72` par l'égalité stricte d'ensemble `keys.keys() == expected.keys()` sur toutes les variantes publiées |
-| `scripts/export_variantes_compact.py`, `pipeline_tools.py`, `run_synthese.py`, `dry_run_synthese.py`, `aggregate_audit.py`, `macro_tables.py` | Remplacer les assertions `== 4` / `== 72`, les chaînes figées `"72 options"` / `"72 choix"` et `zip("ABCD", ...)` par des bornes dynamiques et l'alphabet `"ABCDEF"[:len(ids)]` |
-| `web/scripts/political_data.py` & `web/scripts/build_data.py` | **Corriger le crash NumPy en cardinalité hétérogène** : remplacer `axes.T.reshape(len(themes), 4, 2)` par un découpage par offsets cumulés `np.split(axes.T, offsets)` et calculer `lower`, `upper` et `centers[tid]` bloc par bloc |
-| `web/src/political.ts` | Autoriser `4 <= ids.length <= 6`, `Object.keys(axes).length === data.variants[id].length`, et étendre `interpolation()` à `mode === 'unique'` lorsque `1 <= hors_spectre_pct <= 49` |
-| `web/src/Panorama.tsx`, `Positions.tsx`, `ProximityMap.tsx` | Remplacer `'ABCD'[i]` par `'ABCDEF'[i]` (cohérent avec `String.fromCharCode(65 + index)` dans `Reader.tsx`) |
-| `app/` (Streamlit) & `tests/` + `web/tests/` | Maintenir la compatibilité de `app/engine.py` et `app/streamlit_app.py` ; adapter les assertions fixes `72` / `4` et ajouter des tests dédiés à cardinalité mixte `{4, 5, 6}` et à `unique` 51–99 % |
+| **Schémas** · `schemas/manifest.schema.json` (`:93-96`, `:116`, `:120-124`, `:214-227`) & `schemas/alignement_politique.schema.json` (`:113-115`, `:145-155`, `:196-205`) | Passer `variantes` à `minItems: 4, maxItems: 6` ; harmoniser la regex d'ID entre les deux schémas ; aligner `mecanismes_concrets` sur `3–5` (ou documenter le plafond `6`) ; supporter des `niveaux_normatifs` multiples en `contraintes_juridiques` ; passer `ponderation_variantes.maxItems` à `6` ; ajouter `comparabilite_budgetaire` conditionnant `chiffrage_interpole` et le chargement `100 %` |
+| **Registre persistant `Dxxx`** · `synthese/registre-dependances.json` *(nouveau)*, `scripts/audit_manifests.py:147-173`, `app/engine.py:142-165`, `app/data_loader.py:82-91` | **Supprimer les deux générateurs séquentiels parallèles** (`audit_manifests.py` et `app/engine.py`) ; initialiser le registre persistant append-only avec `D001`–`D113` gelés ; allouer `D114+` par clé métier stable (jamais par index de tableau) |
+| **Validation & Cohérence** · `scripts/validate_manifests.py:268-276`, `scripts/validate_politique.py:74-107,199-205` | Aligner la tolérance de solde (`0,15 Md€` vs égalité exacte dans `audit_manifests.py`) ; passer `validate_politique.py` à `4..6` variantes ; lever la limite d'un seul `angles_morts` hors thèmes pilotes (pour accueillir plusieurs motifs factuels F2/financement) ; contrôler `comparabilite_budgetaire` ; ne plus considérer la regex `BIASED` (attention au faux positif `3/5`) comme seul garde-fou |
+| **Chaîne de production & Synthèse** · `scripts/export_variantes_compact.py:20-25`, `pipeline_tools.py:107-133,186-188,288-297,470,565-577`, `run_synthese.py:55-68,132-158,172-177,465-467`, `codex_worker.py:344-392`, `dry_run_synthese.py:68-72,169-171`, `run_jury_v2.py:95-96`, `update_ventilation_bridge.py:32-79`, `aggregate_audit.py:261,357-360`, `macro_tables.py:184,311-326` | Étendre les sections Markdown `5.[2-7]`, prompts et schémas indexés par **identifiant de variante** (et non `A–D` fixes) ; retirer `run_phase_m1_wave.py` / `export_phase_m1_packets.py` / `build_phase_m1_plan.py` du chemin V3 ; **interdire la ventilation automatique 30/35/35** de `update_ventilation_bridge.py` sur les variantes V3 ; conserver les **4 programmes** et les **72 échéanciers `P1`–`P4`** dans `simulate_macro_trajectories.py:100-155` |
+| **Compilation Web & ACP** · `web/scripts/build_data.py:118-132,157-162`, `web/scripts/political_data.py:53-66` | Accepter `4..6` variantes ; **faire échouer le build de production** si `political_data()` lève une erreur (interdire le fallback silencieux `{"unavailable": true}` en CI/prod) ; remplacer `axes.T.reshape(len(themes), 4, 2)` par `np.split` sur offsets cumulés et calcul des centres bloc par bloc ; vérifier l'identité exacte Python/TS |
+| **Frontend React & CSS** · `web/src/political.ts`, `PoliticsContext.tsx:22-24`, `mix.ts:40-90`, `Panorama.tsx:41`, `Positions.tsx:53,105-130`, `ProximityMap.tsx:38`, `Reader.tsx:73-98`, `Cockpit.tsx:110`, `positions.css:12-22`, `reader.css:47` | Passer à `4..6` variantes et `'ABCDEF'` + ajouter les styles/couleurs contrastés WCAG AA des lettres `E`/`F` dans `positions.css` et les grilles 5–6 dans `reader.css` ; imposer égalité exacte et ordre des IDs dans `PoliticsContext.tsx` ; sécuriser l'extraction gagnants/payeurs/risques de `Reader.tsx` (sans exceptions codées par indice) ; adapter `mix.ts` et `Positions.tsx` au verrou `comparabilite_budgetaire` (y compris à 100 %) ; corriger le libellé « quatre réponses » de `Cockpit.tsx` |
+| **Streamlit & Tests** · `app/readers.py:139-150`, `tests/test_app_engine.py`, `test_edition.py`, `test_simulate_macro_trajectories.py`, `test_audit_qualite.py`, `test_politique.py`, `test_contrats_phase0.py`, `web/tests/*.test.mjs`, `web/scripts/qa-political.mjs` | Adapter les colonnes de `app/readers.py` ; **séparer les tests de référence historique V2** (inventaires `vague_*`, `evaluation_dlf.json`, seuils `83 %`/`17 %`) des **tests de propriétés V3** sur jeux synthétiques `{4, 5, 6}` et édition active |
 
-### 4.2 Mise à jour différentielle et bidirectionnelle de `synthese/` (sans casser `P1`–`P4`)
-Sur les seuls thèmes de **Niveau 2** (+5 à +12 nouvelles variantes au total, surface de modification très contenue) :
-- **Interdépendances bidirectionnelles (`auditeur-interdependances` + `check_matrix`)** :
-  1. *Sens sortant* : instruire les nouvelles dépendances bloquantes `D106+` émises par les variantes V3.
-  2. *Sens entrant (exigence bloquante de `check_synthese.py`)* : dans chacune des dépendances existantes `D001..D105` ciblant un thème enrichi, classer `v_5` (et éventuelle `v_6`) dans `compatibles`, `sous_conditions` ou `incompatibles` pour préserver la partition complète de `domains[target]`.
-  3. Compléter `conflits`, `synergies` et `goulots_ressources` pour les seules paires touchant une nouvelle variante.
-- **Doubles comptes (`C0xx`) et ventilation (`passage_budgetaire.py`)** : ajouter la ventilation et l'échéancier 2028–2032 des nouvelles variantes dans `ventilation-programmes.json` et `modele-macro.json` (`depenses_civiles`), ainsi que les éventuelles règles `C008+` détectées via `assiettes_partagees` pour le configurateur libre.
-- **Non-régression stricte `P1`–`P4`** : résultats bit-à-bit identiques sur `simulate_macro_trajectories.py`, `passage_budgetaire.py` et `macro_tables.py`.
+### 4.2 Séparation stricte des trois ensembles macro et intégration bidirectionnelle
+1. **Trois périmètres distincts** :
+   - *Catalogue des options* : $\sum_t N_t$ variantes (`72` à `81` max) ;
+   - *Ventilation sectorielle (`ventilation-programmes.json`)* : 1 entrée explicite et documentée par variante publiée ;
+   - *Échéanciers civils (`depenses_civiles`) et `simulation.priorites` (`modele-macro.json`)* : **strictement les $4 \times 18 = 72$ choix et les conditions activées des 4 scénarios `P1`–`P4`**. Tout éventuel échéancier des variantes libres est stocké dans un espace distinct.
+2. **Interdépendances bidirectionnelles & test de faisabilité** :
+   - Pour chaque variante V3 : enregistrer ses dépendances sortantes (`D114+`), classer la nouvelle variante dans toutes les `D001`–`D113` existantes qui ciblent son thème, mettre à jour `conflits`, `synergies`, `goulots_ressources` et les corrections selon les conventions existantes (**`SEC01`–`SEC05` / `DC01`–`DC02`**, et non `C008+`).
+   - **Nouveau contrôle bloquant (`synthese_constraints.py`)** : vérifier pour chaque variante ajoutée qu'il existe **au moins une sélection complète compatible de 18 thèmes** la contenant (sinon publier explicitement son caractère conditionnel ou revoir son intégration).
+   - **Faux prérequis (`mix.ts:52-90`)** : ne jamais supprimer les arêtes de prérequis à la compilation (`build_data.py`), qui restent indispensables aux sélections analytiques entières ; conserver le filtrage dynamique côté `mix.ts` / `engine.ts` / `Configurator.tsx`.
 
-### 4.3 Découplage des empreintes, chaîne d'audit documentaire & invariant Cloudflare
-1. **Séparation `corpus_sha256` vs `governance_sha256`** dans `audit_manifests.py`, `check_synthese.py` et `run_synthese.py` : `AGENTS.md` et `config/codex_routing.json` passent dans `governance_sha256` (informatif) et n'invalident plus la synthèse macro.
-2. **Resynchronisation de l'audit qualité** : sur tout thème de Niveau 1 ou 2, mettre à jour dans l'ordre `synthese/jury/<theme_id>.json` → `audit_deterministe.py` (nouvelles URL) → `synthese/empreintes-audit.json` → `aggregate_audit.py` pour compiler `build_data.py` en statut `ready`.
-3. **Invariant Cloudflare Pages** : conserver zéro dépendance hors Python standard + `numpy` + `jsonschema` dans `build_data.py` (`npm run build` / `npm run build:cf`).
-
----
-
-## 5. Chantier 3 · Re-projection politique symétrique, Vie du corpus 2027 & Ergonomie V3
-
-### 5.1 Re-projection des positions partisanes dans l'espace des visions
-- **Conservation intégrale des preuves primaires** : sur les 140 fiches déjà en millésime `2027`, les `mesures_phares` et les 207 URL validées HTTP 200 restent intactes.
-- **Rattachement par vision et combinaison de variantes (`hybride_pondere`)** :
-  - mobiliser pleinement `hybride_pondere` lorsqu'un programme articule cohéremment des briques relevant de 2 ou 3 visions existantes ;
-  - rattacher les variantes d'instruments relevant de la même philosophie directrice tout en consignant avec précision les différences de barème, d'ampleur ou de sous-instrument dans `divergences_et_hors_spectre` ;
-  - laisser **sans forçage** en `hors_spectre` (partiel ou 100 %) les propositions relevant des filtres **F1** (autre thème), **F2** (pensée floue / patchwork sans colonne vertébrale) et **F3** (absence de justification logique/empirique), avec explication factuelle neutre et symétrique.
-- **Contrôle d'impartialité inter-acteurs** : vérifier statistiquement et par contre-audit indépendant (GPT + Gemini) que l'application des filtres F2/F3 et le recours aux combinaisons `hybride_pondere` obéissent aux mêmes seuils de preuve pour les 10 acteurs (zéro asymétrie de sévérité ou de charité interprétative).
-
-### 5.2 Actualisation incrémentale 2027
-- Mise à jour incrémentale des **33 fiches `votes_declaratif`** et **7 fiches `2024_legislatives`** au fil des publications programmatiques officielles 2027 (`collecteur-programme --search` → `analyste-alignement` → `validate_politique.py --full --check-http` → contre-audit Gemini sur le seul diff JSON).
-
-### 5.3 Évolutions UI V3 (`web/`) et Carte 2D
-- **Support fluide 4 à 6 variantes (`A`–`F`)** : grilles adaptatives de *Thèmes*, pastilles/barres du *Panorama 18×10*, fiches *Positions* et *Mon programme* sans alourdir les thèmes restés à 4 variantes.
-- **Carte 2D ACP** : contrôle de l'équilibre de variance entre thèmes à 4 et 5–6 variantes + placement déterministe anti-collision des étiquettes (avec lignes de rappel courtes) et zoom sur la zone centrale, tout en conservant les coordonnées ACP exactes et la liste accessible équivalente.
+### 4.3 Empreintes à 4 niveaux, chaîne documentaire complète & déploiement Cloudflare
+1. **Quatre empreintes distinctes** (`audit_manifests.py`, `check_synthese.py`, `run_synthese.py`) :
+   - `corpus_sha256` (manifestes, taxonomie, calculs — bloquant pour la reproductibilité),
+   - `governance_sha256` (`AGENTS.md`, `config/codex_routing.json` — traçabilité),
+   - `execution_sha256` (prompts, scripts, modèles — contrôle la réutilisation des caches de `run_synthese.py` pour ne jamais réutiliser un travail produit sous d'anciennes consignes),
+   - `publication_sha256` (cohérence atomique du lot diffusé).
+2. **Chaîne d'audit complète exigée à chaque vague verticale** : `synthese/jury/<theme>.json` **et** `synthese/jury/synthese.json` (dès que la matrice ou la ventilation change) → `audit_deterministe.py` (URL actives) → `synthese/empreintes-audit.json` → `aggregate_audit.py` (`audit-qualite.json`, `rapport-audit.md`) → `macro_tables.py` (`registre-financement.md`).
+3. **Déploiement Cloudflare reproductible** :
+   - Clarifier et tester la cible unique retenue (**Cloudflare Workers Static Assets** via `web/wrangler.jsonc` `assets.directory = "./dist"` ou Cloudflare Pages) ;
+   - Déclarer explicitement `numpy` dans `pyproject.toml`, **épingler les versions exactes de `numpy` et `jsonschema`** dans `web/scripts/build-cloudflare.sh`, supprimer les replis pip non reproductibles (`--break-system-packages`), et faire échouer le build sur toute couche politique indisponible.
 
 ---
 
-## 6. Roadmap phasée V3 (5 phases étanches, pilote avant déploiement ciblé)
+## 5. Chantier 3 · Validation mathématique (ACP & Boussole), Re-projection politique & Ergonomie V3
 
-| Phase | Objectif | Livrables principaux | Critère de sortie (« Done ») |
+### 5.1 Re-projection politique & vie du corpus 2027
+- Conservation intégrale des `mesures_phares` et URL HTTP 200 sur les fiches `2027` ; mise à jour incrémentale des 40 fiches non-2027 (`33 votes_declaratif`, `7 2024_legislatives`) au fil des publications officielles.
+- Séparation systématique dans le bilan de couverture (purement descriptif, sans cible forcée) entre : (a) thèmes doctrinalement comparables, (b) thèmes budgétairement transférables (`comparabilite_budgetaire`), (c) part des flux dont le financement est documenté, (d) comparaisons reposant sur $\ge 2$ thèmes communs, et (e) stabilité face à une perturbation raisonnable des poids.
+
+### 5.2 Diagnostics ACP 2D, lisibilité de la Boussole et du Panorama
+- **ACP 2D (`web/scripts/political_data.py`)** :
+  - Publier pour chaque périmètre (global + 4 pôles × `all`/`2027`) : variance expliquée, inertie par thème et par type d'observation (`P1`–`P4` vs acteurs), couverture et **diagnostic de stabilité** (rapport $\sigma_2/\sigma_3$).
+  - **Expérimentation obligatoire avant V3-4** : comparer l'ACP actuelle (où `P1`–`P4` portent 90 % de l'inertie) avec une **ACP calculée sur les acteurs avec `P1`–`P4` projetés en individus supplémentaires**, sur stabilité, distances préservées et lisibilité — sans normalisation automatique par nombre de variantes.
+  - Tester sur jeux synthétiques : cardinalités mixtes `{4, 5, 6}`, nouvelles variantes à 0 %, sommets purs, barycentres, sélections lacunaires et identité exacte Python/TypeScript.
+  - Ajouter un placement déterministe anti-collision des étiquettes et un zoom sur la zone dense centrale, en conservant coordonnées exactes et liste accessible équivalente.
+- **Boussole & Panorama (`web/src/political.ts`, `Panorama.tsx`)** :
+  - Conserver le recouvrement brut sans renormalisation, mais **afficher conjointement les masses couvertes et le nombre de paires/thèmes comparables** ;
+  - Signaler explicitement une catégorie **« comparaison fragile »** lorsque le dénominateur ou la masse couverte est trop faible (ex. Europe avec 3 paires sur 45), et renommer les tris du Panorama en **« Recouvrement faible / élevé »** (au lieu de « Plus clivants / consensuels »).
+
+---
+
+## 6. Roadmap phasée V3 (5 phases étanches, intégration par vagues verticales)
+
+Pour garantir un **build 100 % valide et publiable à chaque jalon**, aucune phase intermédiaire ne mélange manifestes V3 et synthèse V2 : toute ouverture de variante s'intègre **verticalement** (manifeste + registre `Dxxx` + matrice + ventilation + jury/empreintes).
+
+| Phase | Objectif | Livrables principaux | Porte de sortie (« Done ») |
 |---|---|---|---|
-| **Phase V3-0 · Contrats N-variantes, Qualification philosophique & Go/No-Go** | Lever les verrous `4`/`72`/`'ABCD'`, figer `D001..D105`, débloquer `chiffrage_interpole` sur `unique` 51–99 %, découpler les empreintes et exécuter les Étapes 1 à 4 à l'aveugle sur les 18 thèmes | Contrats & scripts V3-0 (§ 4.1 & § 4.3), `lr/06` & `rn/06` interpolées, `audit_hors_spectre_v3.py`, `optimize_v3_variants.py`, `synthese/v3/plan-extension-v3.json` (classement Niveau 0/1/2 + contre-audit d'impartialité F1–F3), **Go/No-Go humain** | Tous les validateurs Python, `pytest -q`, `npm test` & `npm run build` 100 % PASS + liste sobre des thèmes Niveau 1/2 approuvée |
-| **Phase V3-1 · Pilote Tri-Pôles (3 thèmes couvrant Niveau 0, Niveau 1 et Niveau 2)** | Tester en conditions réelles les 3 niveaux d'intervention sur 3 pôles distincts (ex. 1 thème Niveau 2 à 5–6 variantes comme `18-europe` ou `01-energie`, 1 thème Niveau 1, et 1 thème Niveau 0 re-projeté via `hybride_pondere` + filtres F1–F3) | Nouvelle(s) variante(s) pilote `SOLID` (conçue(s) hors partis), dépendances bidirectionnelles, ventilation, re-projection des 30 fiches politiques correspondantes, contre-audit de symétrie Gemini | Thèmes touchés `SOLID`, `D001..D105` & `P1`–`P4` intacts, validation humaine de la justesse des combinaisons `hybride_pondere` et de la neutralité des filtres F2/F3 |
-| **Phase V3-2 · Production ciblée des variantes manquantes (Niveau 1 & 2 uniquement)** | Rédiger uniquement les quelques nouvelles variantes (ou clarifications Niveau 1) retenues au Go/No-Go (+5 à +12 variantes max au total, vagues de 3 thèmes max) | Dossiers et manifestes enrichis `SOLID` + diff déterministe garantissant `variantes[:4]` intactes + contrôle HTTP des nouvelles sources | 100 % des thèmes Niveau 1/2 `SOLID`, `validate_manifests.py --strict-all --strict-urls` PASS |
-| **Phase V3-3 · Synthèse différentielle, Re-projection politique globale & 2027** | Consolider `synthese/`, appliquer la re-projection symétrique (combinaisons `hybride_pondere` + filtres F1–F3) sur les 18 thèmes, actualiser les fiches non-2027 disponibles et régénérer l'audit qualité | `matrice-dependances.json`, `ventilation-programmes.json`, `modele-macro.json`, `politique/alignements/*.json`, `empreintes-audit.json`, `audit-qualite.json` | `check_synthese.py`, `simulate_macro_trajectories.py`, `validate_politique.py --full --check-http` & `pytest -q` 100 % PASS + contre-audit neutralité inter-familles PASS |
-| **Phase V3-4 · Intégration UI 4–6 variantes, Carte 2D & Recette V3** | Adapter l'UI aux thèmes à 5–6 variantes (`A`–`F`), désengorger le centre de la Carte 2D et clôturer la V3 | UI `web/`, tests unitaires étendus, QA Playwright clair/sombre bureau/mobile/zoom 200 %, `sync-docs-phase` | `npm test`, `npm run build`, `npm run build:cf`, `npm run qa`, `qa-visuelle` PASS, `jury-editorial` SOLID, docs racine synchronisées |
+| **Phase V3-0 · Réconciliation de référence, Contrats & Protocole falsifiable** | Produire l'état de référence calculé automatiquement, arbitrer les 2 thèmes `A_RENFORCER` (`01`, `12`) et la synthèse macro, amender `AGENTS.md` §§ 4 & 6 et `DESIGN_SPEC.md`, livrer les contrats N-variantes, le registre `D001`–`D113`, `comparabilite_budgetaire` (avec `lr/06` & `rn/06` en contrôles négatifs), les 4 empreintes, le fail-fast Cloudflare et un pilote méthodologique restreint des Étapes 1–2 | État de référence versionné + `STATE.md`/`README.md` resynchronisés, registre `registre-dependances.json`, schémas & scripts V3-0 (§ 4.1–4.3), tests synthétiques `{4, 5, 6}`, `audit_hors_spectre_v3.py`, grille de qualification versionnée | Référence approuvée, zéro régression sur `pytest -q`, `npm test`, `npm run build` & `build:cf`, protocole F1–F3 falsifiable validé par **Go/No-Go humain** |
+| **Phase V3-1 · Pilote Tri-Pôles complet (jusqu'à l'UI et aux budgets)** | Éprouver bout en bout les 3 risques majeurs sur 3 pôles distincts — **pilote recommandé** : `18-europe-politique-etrangere` *(candidat Niveau 2, rupture UE/internationale)*, `01-energie-climat` *(candidat Niveau 1 ou 2, tarifaire/physique)* et `06-travail-retraites` *(candidat Niveau 0, contrôle négatif d'interpolation & financements absents)* — le niveau définitif résultant du diagnostic sans forcer de Niveau 1 artificiel | Intégration verticale complète sur les 3 thèmes (manifestes si Niveau 2, `guide-correspondances.json` si Niveau 1, matrice bidirectionnelle, ventilation, `jury` sectoriel + synthèse, re-projection des 30 fiches avec `comparabilite_budgetaire`, test externe sur cas réservés, UI & budgets) | Thèmes pilote `SOLID`, faisabilité 18-thèmes vérifiée, `P1`–`P4` intacts, contre-audit d'impartialité inter-familles PASS, **arbitrage humain** sur erreurs d'attribution, doctrine et utilité |
+| **Phase V3-2 · Qualification globale & Production par vagues verticales ($\le 3$ thèmes)** | Exécuter la qualification (Étapes 1–4) sur les 15 thèmes restants (en conservant les paquets versionnés pour ne jamais requalifier inutilement), valider le plan final (`0` à `9` ajouts max), puis produire les seuls thèmes Niveau 2 retenus par **vagues verticales de $\le 3$ thèmes** | `synthese/v3/plan-extension-v3.json` approuvé ; à chaque vague : dossiers/manifestes `SOLID`, test externe discriminant, registre `D114+`, matrice bidirectionnelle, ventilation, jurys & empreintes synchronisés | À chaque fin de vague : `validate_manifests.py --strict-all --strict-urls`, `check_synthese.py`, `passage_budgetaire.py`, `simulate_macro_trajectories.py`, `pytest -q` & `npm run build` 100 % PASS |
+| **Phase V3-3 · Consolidation différentielle, Re-projection globale & Millésime 2027** | Finaliser la synthèse transversale (`synthese/jury/synthese.json` inclus), projeter les fiches politiques restantes avec `comparabilite_budgetaire`, actualiser les fiches non-2027 disponibles et régénérer l'audit qualité complet | `matrice-dependances.json`, `ventilation-programmes.json`, `modele-macro.json`, `politique/alignements/*.json`, `politique/guide-correspondances.json`, `empreintes-audit.json`, `audit-qualite.json` | Contrôles de symétrie à précision documentaire comparable, cohérence juridique, transférabilité budgétaire, `validate_politique.py --full --check-http` & non-régression `P1`–`P4` 100 % PASS |
+| **Phase V3-4 · Stabilisation ergonomique, Contrôle ACP & Recette Cloudflare V3** | Finaliser l'UI 4–6 variantes (`positions.css` E/F, `reader.css`, `Reader.tsx`), trancher l'ACP (acteurs + `P1`–`P4` supplémentaires vs actuelle) et les labels Panorama/Boussole, exécuter la recette Playwright et Cloudflare, puis synchroniser la documentation racine | UI `web/` complète, diagnostics ACP publiés, tests unitaires & QA Playwright (1440×900, 390×844, clair/sombre, zoom 200 %), build Cloudflare vérifié (`wrangler.jsonc` / `build-cloudflare.sh`), `sync-docs-phase` | `npm test`, `npm run build`, `npm run build:cf`, `npm run qa`, `qa-visuelle` PASS, `jury-editorial` `SOLID`, publication complète vérifiée avec réserves résiduelles explicitement déclarées |
 
 ---
 
-## 7. Architecture multi-agents, routage des modèles & garde-fous tokens V3
+## 7. Architecture multi-agents, alignement `codex_routing.json` & maîtrise effective des coûts
 
-La V3 reconduit la stratégie **GPT-first (~85–90 %) + Gemini ciblé (~10–15 %)** dans le strict respect de [AGENTS.md](AGENTS.md) § 7 :
+Avant l'exécution de V3-1, synchroniser explicitement `config/codex_routing.json`, `.codex/agents/*.toml` et `.agents/agents/*.md` (`architecte-variantes.md` et `redacteur-schema.md` passés à 4–6 variantes ; ajout formel des profils `analyste-alignement` et `collecteur-programme` ; harmonisation de la politique d'escalade entre `escalate_after_validation_failures: 2` et le plafond de 1 passe corrective avant escalade explicite) :
 
-| Rôle / Phase V3 | Modèle & effort | Usage strict |
+| Rôle / Tâche V3 | Modèle & effort effectif (`codex_routing.json`) | Isolement & usage strict |
 |---|---|---|
-| **Orchestrateur / Qualification à l'aveugle & Arbitrages** | `gpt-6.3-astra` / **`high`** *(pas `xhigh` par défaut)* | Qualification philosophique anonymisée (Étapes 1–2), test de décomposabilité `hybride_pondere` (Étape 3), arbitrages macro ; escalade `xhigh` uniquement après échec documenté |
-| **Jury indépendant (`jury-editorial`)** | `gpt-6.3-astra` / **`xhigh`** (lecture seule, contexte isolé) | Validation `SOLID` des seuls thèmes Niveau 1/2 (sans lecture des anciens rapports jury) et relecture finale UI V3 |
-| **Conception de variantes (hors partis) & Re-projection** | `gpt-6.2-astra` / **`high`** | `architecte-variantes`, `avocat-du-diable`, `redacteur-schema` (D1), `analyste-alignement` (re-projection symétrique Étape 3 & V3-3) |
-| **Production code, scripts, collecte, JSON** | `gpt-6.2-sol` / **`medium`** | Scripts Python (`audit_hors_spectre_v3.py`, `optimize_v3_variants.py`, contrats N-variantes, `check_synthese.py`), `benchmark-voisins` (`--search`), `collecteur-programme`, `dev-frontend` (< 100 K contexte), D2 JSON |
-| **QA Visuelle Playwright (`qa-visuelle`)** | `gpt-6.1-terra` / **`medium`** | 2–4 captures ciblées par passe (1440×900 & 390×844, clair/sombre, carte 2D & thèmes à 5–6 variantes) |
-| **Contrôles mécaniques & Journal (`journal-phase`)** | `gpt-6-luna` / **`low`** | Anonymisation mécanique préalable, contrôle lexical, mise à jour `CURRENT_PHASE_DEV.md` et `HISTORIQUE.md` en fin de vague uniquement |
-| **Contre-audit d'impartialité inter-familles & Sync docs** | `Gemini Neon` (`Medium`/`High`) · `Gemini Helium` (`Medium` pour `sync-docs-phase`) | Contre-audit systématique d'impartialité sur l'application des filtres F1–F3 et des poids `hybride_pondere` entre les 10 acteurs (sur paquets JSON compacts) ; synchronisation documentaire finale |
+| **Orchestrateur / Arbitrages macro & Go/No-Go** | `gpt-6.3-astra` / **`high`** | Pilotage de phase, arbitrages interdépendances/macro ; **jamais utilisé comme évaluateur aveugle** dès qu'il a consulté des fiches nominatives |
+| **Évaluateurs aveugles (Étapes 1–2) & Critique (`avocat-du-diable`)** | `gpt-6.3-astra` / **`high`** (aligné sur `roles.critique`) | **Contexte neuf isolé sans identités partisanes** pour la qualification abstraite et F1–F3 ; crash-test contradictoire des variantes Niveau 2 |
+| **Jury indépendant (`jury-editorial`)** | `gpt-6.3-astra` / **`xhigh`** (lecture seule, contexte isolé) | Validation `SOLID` des thèmes Niveau 2, de `synthese/jury/synthese.json` et relecture finale UI V3 (sans lecture des anciens jurys) |
+| **Conception de variantes (`architecte-variantes`), Rédaction D1 & Re-projection (`analyste-alignement`)** | `gpt-6.2-astra` / **`high`** | Conception hors partis (Étape 3.3), rédaction D1, re-projection politique avec `comparabilite_budgetaire` |
+| **Code, scripts, collecte, D2 JSON & Frontend** | `gpt-6.2-sol` / **`medium`** | Scripts Python déterministes, `benchmark-voisins` (`--search`), `collecteur-programme`, D2 JSON, `dev-frontend` (sous-tâches < 100 K contexte) |
+| **QA Visuelle Playwright (`qa-visuelle`)** | `gpt-6.1-terra` / **`medium`** | 2–4 captures ciblées par passe (1440×900 & 390×844, clair/sombre) |
+| **Extraction / Contrôles mécaniques & Journal (`journal-phase`)** | `gpt-6-luna` / **`low`** | Contrôles de format/symétrie, journal en fin de vague uniquement |
+| **Contre-audit inter-familles & Sync docs** | `Gemini Neon` (`Medium`/`High`) · `Gemini Helium` (`Medium` pour `sync-docs-phase`) | Double évaluation indépendante de 100 % des F3, des désaccords et d'un échantillon stratifié (sur paquets JSON compacts) ; synchronisation documentaire finale |
 
-### Garde-fous tokens & intégrité éditoriale V3
-1. **Conception strictement décorrélée des fiches partisanes** : lorsqu'un thème est ouvert au Niveau 2, `architecte-variantes` reçoit **l'axe philosophique abstrait manquant** et les contraintes du thème, **jamais** les fiches JSON des partis, afin de préserver la rédaction par principes premiers.
-2. **Zéro chargement intégral de `dossier.md` hors rédaction/jury** : les Étapes 1–4 et la re-projection politique travaillent exclusivement sur des paquets JSON compacts générés en Python.
-3. **Diff déterministe d'invariance** : contrôle automatique que les 72 variantes V1/V2 conservent leurs identifiants, budgets et dépendances (et que les thèmes Niveau 0 restent intacts à l'octet près).
-4. **Vagues de 3 thèmes maximum** (`max_concurrent_threads_per_session = 6`), **1 session = 1 phase claire**, maximum **1 passe corrective ciblée** avant escalade.
-5. **Hygiène Git & Cloudflare** : travailler sur `feat/v3-extension-spectre` ; maintenir `npm run build` et `npm run build:cf` fonctionnels à chaque jalon.
+### Contrôles effectifs de coût et de parallélisme
+1. **Concurrence alignée sur le routeur** : respecter `max_concurrency: 2` dans `config/codex_routing.json` pour les workers lourds Codex (ne pas lancer 6 workers lourds simultanés).
+2. **Zéro requalification redondante** : les qualifications sont persistées dans des **paquets versionnés par mesure et par thème** dès V3-0/V3-2 ; une nouvelle passe n'est déclenchée qu'en cas de modification des preuves, du référentiel, des règles de qualification ou de désaccord documenté.
+3. **Comptabilité de coûts ventilée** : suivre séparément les tokens consommés en *extraction*, *qualification*, *arbitrage*, *rédaction*, *jury* et *reprises*.
+4. **Hygiène de publication** : vagues verticales de $\le 3$ thèmes maximum, **1 session = 1 phase ou vague claire**, `npm run build` et `npm run build:cf` vérifiés (avec fail-fast sur `political.json`) à chaque jalon.
