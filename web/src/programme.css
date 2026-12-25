@@ -79,10 +79,46 @@
 .programme .choice-row a { justify-self: start }
 .programme .choice-row select { border-color: var(--muted); text-overflow: ellipsis }
 .programme .choice-desc { font-size: 16px }
+.mix-tools { margin-top: 20px; padding-block: 12px; border-block: 1px solid var(--line) }
+.mix-row-actions { display: flex; flex-direction: column; align-items: flex-start }
+.mix-row-actions .plain { padding-inline: 0 }
+.mix-options { grid-column: 1 / -1; padding-block: 8px 16px }
+.mix-options h3, .mix-compass h3 { margin-block: 24px 12px }
+.mix-position, .compass-theme, .compass-result {
+  border-top: 1px solid var(--line);
+  padding-block: 12px;
+}
+.mix-position, .compass-theme {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px 24px;
+}
+.mix-position button { text-align: left; justify-self: start }
+.mix-position .distribution.is-compact { font-size: 15px }
+.choice-desc summary, .mix-compass summary { min-height: 44px; padding-block: 10px }
+.mix-compass { padding-block: 24px }
+.mix-compass label { display: grid; max-width: 32rem; gap: 6px }
+.mix-compass select { min-width: 0; width: 100%; text-overflow: ellipsis }
+.mix-compass p { max-width: 72ch }
+.compass-result summary > span:last-child { float: right; font-variant-numeric: tabular-nums }
+.compass-result summary::after { content: ''; display: block; clear: both }
+.compass-result > p, .compass-theme { font-size: 15px }
+.compass-theme > strong { grid-column: 1 / -1 }
+.programme-preview { overflow-wrap: anywhere }
+.programme-preview .distribution { margin-block: 8px }
+.programme-preview li > div { margin-block: 6px }
+.mix-potential { margin-top: 24px; border-top: 2px solid var(--ink) }
+.mix-exclusions li { padding-block: 4px }
+.mix-exclusions ul { padding-inline-start: 1.2em }
+.programme-panel .mix-exclusions summary { color: var(--accent) }
 @media (max-width: 850px) {
   .programme .choice-row { grid-template-columns: minmax(0, 1fr); gap: 8px }
   .programme .choice-desc { grid-column: 1; grid-row: 3 }
-  .programme .choice-row a { grid-row: 4 }
+  .mix-row-actions { display: flex; flex-direction: row; flex-wrap: wrap; gap: 4px 16px; grid-row: 4 }
+  .mix-position, .compass-theme { grid-template-columns: minmax(0, 1fr); gap: 8px }
+  .compass-result summary > span:last-child { float: none; display: block; margin-top: 4px }
+  .mix-position button { width: 100%; justify-content: flex-start }
   .programme-strip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, 1fr); padding-block: 6px }
   .programme-strip button { min-width: 0; padding: 2px 4px; font-size: 13px; line-height: 1.25 }
   .programme-strip small { font-size: 13px; line-height: 1.3 }

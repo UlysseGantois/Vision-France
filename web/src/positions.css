@@ -1,0 +1,43 @@
+.actor-name { color: var(--actor-day); font-weight: 600; overflow-wrap: anywhere }
+:root[data-mode="dark"] .actor-name { color: var(--actor-night) }
+.actor-name strong { font-weight: 750; letter-spacing: .035em }
+.theme-visibility, .position-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin: 12px 0 }
+.theme-visibility { color: var(--muted); font-size: 15px }
+.position-matches { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 12px; margin: 8px 0 16px }
+.position-matches > h3 { grid-column: 1 / -1 }
+.position-matches > div > button:first-child { width: 100%; text-align: left; display: grid; grid-template-columns: minmax(0,1fr); gap: 6px; justify-items: start; padding: 12px }
+.position-matches > div > button:first-child:hover { background: var(--blue-wash) }
+.distribution { display: block; min-width: 0; width: 100%; line-height: 1.45; color: var(--ink); font-size: 15px; font-weight: 400; overflow-wrap: anywhere; text-align: left }
+.distribution.is-compact { font-size: 13px; line-height: 1.35 }
+.distribution [data-part="A"] { --part-tone: var(--accent) }
+.distribution [data-part="B"] { --part-tone: var(--green) }
+.distribution [data-part="C"] { --part-tone: var(--orange) }
+.distribution [data-part="D"] { --part-tone: #744199 }
+:root[data-mode="dark"] .distribution [data-part="D"] { --part-tone: #dbb2fa }
+.share-track { display: flex; height: 14px; width: 100%; overflow: hidden; border-radius: 3px; margin: 4px 0 8px }
+.is-compact .share-track { height: 12px; margin: 2px 0 5px }
+.share-track > span { flex: none; background: var(--part-tone) }
+.share-track > .outside { background: repeating-linear-gradient(130deg,var(--muted) 0 2px,var(--paper) 2px 5px); box-shadow: inset 0 0 0 1px var(--muted) }
+.share-labels { display: grid; gap: 4px; margin-bottom: 4px }
+.share-labels b { color: var(--part-tone); font-size: .95em; border: 1px solid; display: inline-block; line-height: 1.3; min-width: 1.45em; text-align: center; border-radius: 3px }
+.is-compact .share-labels { display: flex; gap: 3px 8px; flex-wrap: wrap }
+.share-rest { display: block; width: 100% }
+.share-date, .share-mode { font-size: .94em; color: var(--muted); display: inline-block; margin-right: .4em }
+.vintage-wrap { display: inline-block; max-width: 100% }
+.vintage-wrap [role="tooltip"] { display: block; color: var(--ink); background: var(--blue-wash); border-left: 3px solid var(--accent); max-width: 48ch; font: 14px/1.5 'Segoe UI', sans-serif; padding: 10px 12px; text-align: left }
+.vintage-wrap [role="tooltip"][hidden] { display: none }
+.position-drawer .actor-name { font-size: 19px }
+.position-drawer .position-measure { border-top: 1px solid var(--line); padding: 14px 0 }
+.position-measure p { font-size: 15px }
+.position-actions { border-top: 1px solid var(--line); padding-top: 20px; justify-content: space-between }
+.position-actions a { display: inline-flex; min-height: 44px; align-items: center }
+.model-budget table { table-layout: fixed; width: 100%; border-collapse: collapse; font-size: 14px; text-align: right }
+.model-budget caption { text-align: left; color: var(--muted); padding-block: 8px }
+.model-budget th:first-child { text-align: left }
+.model-budget :is(th,td) { padding: 6px 2px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere }
+.model-budget details { margin-top: 12px }
+@media (max-width: 520px) {
+  .theme-visibility > span { width: 100% }
+  .position-actions button { width: 100% }
+  .comparison-tabs a { overflow-wrap: normal; flex-basis: 7em }
+}

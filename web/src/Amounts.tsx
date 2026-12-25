@@ -121,10 +121,10 @@ function Spending({ values }: { values?: Record<string, number> }) {
   </dl>
 }
 
-type DetailProps = { result: ReturnType<typeof calculate>; option?: never; allocation?: never }
-  | { option: Option; allocation?: Allocation; result?: never }
+type DetailProps = { result: ReturnType<typeof calculate>; option?: never; allocation?: never; onlyRaw?: boolean }
+  | { option: Option; allocation?: Allocation; result?: never; onlyRaw?: never }
 
-export function BudgetDetail({ result, option, allocation }: DetailProps) {
+export function BudgetDetail({ result, option, allocation, onlyRaw }: DetailProps) {
   const budget = result ? result.adjusted : budgetOf(option.budget)
   const selected = result && data.themes.flatMap(theme => theme.options
     .filter(v => result.ids.has(v.id)).map(v => ({ option: v, theme })))
@@ -138,7 +138,7 @@ export function BudgetDetail({ result, option, allocation }: DetailProps) {
       <Flows budget={result.raw} title="Avant corrections"/>
       <p>Ventilation des dépenses centrales avant corrections</p>
       <Spending values={result.rawSpending}/>
-      <h4>Corrections applicables ({result.corrections.length})</h4>
+      <h4>Corrections {onlyRaw ? 'établies sur les options entières' : 'applicables'} ({result.corrections.length})</h4>
       {result.corrections.map(c => <details key={c.id} onKeyDown={closeHelp}>
         <summary>{c.id} · {c.motif.replaceAll('_', ' ')}</summary>
         <p>Variantes requises · {c.variantes_requises.map(id => variantNames[id] ?? id).join(', ')}</p>
@@ -148,9 +148,11 @@ export function BudgetDetail({ result, option, allocation }: DetailProps) {
         <p>{autoGlossary(c.justification)}</p>
       </details>)}
     </>}
-    <Flows budget={budget} title={result ? 'Après corrections' : 'Effet de cette option'}/>
-    <p>Ventilation des dépenses centrales</p>
-    <Spending values={result ? result.adjustedSpending : allocation ?? option.allocation ?? undefined}/>
+    {!onlyRaw && <>
+      <Flows budget={budget} title={result ? 'Après corrections' : 'Effet de cette option'}/>
+      <p>Ventilation des dépenses centrales</p>
+      <Spending values={result ? result.adjustedSpending : allocation ?? option.allocation ?? undefined}/>
+    </>}
     {selected && selected.length > 0 && <details onKeyDown={closeHelp}>
       <summary>Vérifier les hypothèses et les sources des options</summary>
       <p>Chaque lien ouvre le dossier du thème. La rubrique « Vérifier le calcul et les hypothèses » présente la formule publiée.</p>
@@ -158,7 +160,7 @@ export function BudgetDetail({ result, option, allocation }: DetailProps) {
         <a href={'#theme/' + theme.id + '/' + option.id}>{option.name}</a> · {theme.title}
       </li>)}</ul>
     </details>}
-    <AmountHelp value={budget.solde_net.central}/>
+    {!onlyRaw && <AmountHelp value={budget.solde_net.central}/>}
   </div>
 }
 

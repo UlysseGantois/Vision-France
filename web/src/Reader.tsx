@@ -5,6 +5,9 @@ import { AmountHelp, Balance, BalanceRange, BudgetDetail, UnitSelector, autoGlos
 import type { Option, Relations, Theme, Topic, Variant } from './types'
 import { criteria, polarity } from './polarity'
 import { Markdown } from './Markdown'
+import { PoliticalStatus, usePolitics } from './PoliticsContext'
+import { Matches, ThemeVisibility } from './Positions'
+import { wholeSelection } from './political'
 import './reader.css'
 
 const confidence: Record<string, string> = {
@@ -177,12 +180,11 @@ function Evidence({ variant: v, option }: { variant: Variant; option: Option }) 
   </div>
 }
 
-type ReaderProps = {
-  theme: Theme; chosen?: string; choose: (vid: string | undefined) => void; optionId?: string
-}
+type ReaderProps = { theme: Theme; optionId?: string }
 
-function Options({ topic, theme, chosen, choose, optionId }: ReaderProps & { topic: Topic }) {
-  const [undo, setUndo] = useState<{ previous?: string; current: string }>()
+function Options({ topic, theme, optionId }: ReaderProps & { topic: Topic }) {
+  const { mix, update, undo, lastChange, visible, toggle, data: political } = usePolitics()
+  const chosen = wholeSelection(mix)[theme.id]
   const existing = theme.options.find(o => o.id === chosen)
   const confidences = theme.options.map(option => option.budget.niveau_confiance)
   const common = confidences.find(level => level && confidences.filter(item => item === level).length > confidences.length / 2)
@@ -197,6 +199,7 @@ function Options({ topic, theme, chosen, choose, optionId }: ReaderProps & { top
   }, [theme.id, optionId])
   return <section className="theme-options">
     <h2>Choix de société</h2>
+    {political ? <ThemeVisibility/> : <PoliticalStatus/>}
     <div className="option-actions">
       <label className="field">Lire une option
         <select value="" onChange={event => read(event.target.value)}>
@@ -236,20 +239,24 @@ function Options({ topic, theme, chosen, choose, optionId }: ReaderProps & { top
           </div>
           <div className="option-choice">
             <p role="status">{selected ? 'Cette option figure dans mon programme.' : existing && 'Choix actuel · ' + existing.name}</p>
-            <button className="primary" disabled={selected} onClick={() => {
-              setUndo({ previous: chosen, current: v.id })
-              choose(v.id)
-            }}>{selected ? 'Option retenue' : 'Retenir cette option'}</button>
-            {selected && undo?.current === v.id && <button className="plain"
-              onClick={() => { choose(undo.previous); setUndo(undefined) }}>Annuler le changement</button>}
+            <button className="primary" disabled={selected} onClick={() => update({ ...mix, [theme.id]: v.id })}>
+              {selected ? 'Option retenue' : 'Retenir cette option'}</button>
+            {selected && lastChange(theme.id) && <button className="plain" onClick={undo}>Annuler le changement</button>}
             {selected && <a href={'#programme/' + theme.id}>Voir mon programme</a>}
           </div>
           <div tabIndex={-1} id={'evidence-' + theme.id + '-' + v.id}>
+            {political && <div className="option-positions">
+              <button className="plain" aria-expanded={visible(v.id)} onClick={() => toggle(v.id)}>
+                {visible(v.id) ? 'Masquer les partis' : 'Voir les partis proches'}
+              </button>
+              {visible(v.id) && <Matches theme={theme} optionId={v.id}/>}
+            </div>}
             <Evidence variant={v} option={option}/>
           </div>
         </article>
       })}
     </div>
+    {political && visible(theme.id) && <Matches theme={theme}/>}
   </section>
 }
 
@@ -389,7 +396,9 @@ function Documents({ topic, theme }: { topic: Topic; theme: Theme }) {
 }
 
 export function Reader(props: ReaderProps) {
-  const { theme, chosen } = props
+  const { theme } = props
+  const { mix } = usePolitics()
+  const chosen = wholeSelection(mix)[theme.id]
   return <div className="reader" data-view="reader">
     <div className="theme-tools">
       <a href="#themes">← Tous les thèmes</a>
@@ -401,6 +410,7 @@ export function Reader(props: ReaderProps) {
       <div className="kicker">{theme.pole} · Thème {theme.id.slice(0, 2)}</div>
       <h1>{theme.title}</h1>
       {chosen && <p>Option retenue · <b>{variantNames[chosen]}</b> · <a href={'#programme/' + theme.id}>Voir mon programme</a></p>}
+      {!chosen && mix[theme.id] && <p>Position conservée dans <a href={'#programme/' + theme.id}>mon programme</a> · Aucune option reprise intégralement.</p>}
     </header>
     <Resource<Topic> file={theme.id}>{topic => <div key={theme.id}>
       <Diagnosis topic={topic} theme={theme}/>

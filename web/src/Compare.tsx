@@ -6,6 +6,8 @@ import { Markdown } from './Markdown'
 import { criteria, polarity } from './polarity'
 import type { Comparison, Option, Relations, Scenario } from './types'
 import { MacroComparison } from './MacroComparison'
+import { PoliticalStatus, usePolitics } from './PoliticsContext'
+import { Panorama } from './Panorama'
 import './compare.css'
 
 const trends = [
@@ -221,25 +223,36 @@ function Society({ comparison, load, open }: {
   </>
 }
 
-export function Compare({ comparison, load, section, scenario }: {
-  comparison: Comparison; load: (id: string) => void; section?: string; scenario?: string
+export function Compare({ load, section, scenario }: {
+  load: (id: string) => void; section?: string; scenario?: string
 }) {
+  const { data: political } = usePolitics()
+  const parties = section === 'partis'
+  const [visitedParties, setVisitedParties] = useState(parties)
+  if (parties && !visitedParties) setVisitedParties(true)
   const [documentName, open] = useState<DocumentName | null>(null)
   const stress = section === 'stress-test'
   const [visitedStress, setVisitedStress] = useState(stress)
   if (stress && !visitedStress) setVisitedStress(true)
   return <section data-view="compare" className="compare-page">
-    <Heading kicker="France 2027–2037">{stress ? 'Stress-test macro 2027–2032' : 'Comparer les visions'}</Heading>
-    <Draft/>
+    <Heading kicker="France 2027–2037">{parties ? 'Programmes des partis' : stress ? 'Stress-test macro 2027–2032' : 'Comparer les visions'}</Heading>
+    {!parties && <Draft/>}
     <nav className="comparison-tabs" aria-label="Vues de comparaison" onKeyDown={event => {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
       event.preventDefault()
       const links = Array.from(event.currentTarget.querySelectorAll('a'))
-      links.find(link => link !== event.target)?.focus()
+      const current = links.indexOf(event.target as HTMLAnchorElement)
+      links[(current + (event.key === 'ArrowRight' ? 1 : -1) + links.length) % links.length].focus()
     }}>
-      <a href="#comparaison" aria-current={!stress ? 'page' : undefined}>Choix de société</a>
+      <a href="#comparaison" aria-current={!section ? 'page' : undefined}>Choix de société</a>
       <a href="#comparaison/stress-test" aria-current={stress ? 'page' : undefined}>Stress-test macro 2027–2032</a>
+      <a href="#comparaison/partis" aria-current={parties ? 'page' : undefined}>Programmes des partis</a>
     </nav>
+    {visitedParties && <Activity mode={parties ? 'visible' : 'hidden'}>
+      {political ? <Panorama/> : <PoliticalStatus/>}
+    </Activity>}
+    <Activity mode={parties ? 'hidden' : 'visible'}>
+    <Resource<Comparison> file="comparison">{comparison => <>
     {!comparison.programs.length ? <p className="notice">Scénarios indisponibles. La comparaison nécessite la synthèse consolidée.</p> : <>
       <Activity mode={stress ? 'hidden' : 'visible'}><Society comparison={comparison} load={load} open={open}/></Activity>
       {visitedStress && <Activity mode={stress ? 'visible' : 'hidden'}><MacroComparison comparison={comparison} scenario={scenario}
@@ -249,5 +262,7 @@ export function Compare({ comparison, load, section, scenario }: {
       {documentName === 'note' ? <Markdown text={comparison.coherence} prefix="compare-coherence"/> :
         <Resource<{ markdown: string }> file={documentName}>{piece => <Markdown text={piece.markdown} prefix={'compare-' + documentName}/>}</Resource>}
     </Modal>}
+    </>}</Resource>
+    </Activity>
   </section>
 }

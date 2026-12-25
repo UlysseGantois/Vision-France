@@ -8,7 +8,9 @@ import { Reader } from './Reader'
 import { Configurator } from './Configurator'
 import { Compare } from './Compare'
 import { UnitProvider } from './Amounts'
-import type { Comparison, Relations, Selection } from './types'
+import type { Relations } from './types'
+import { PoliticsProvider } from './PoliticsContext'
+import { PositionDrawer } from './Positions'
 import { data, go, Resource, themeById } from './shared'
 
 const pages = {
@@ -31,6 +33,7 @@ function parse(path: string): Route {
     return { page, section, target }
   }
   if (page === 'programme' && !target && Object.hasOwn(themeById, section)) return { page, section }
+  if (page === 'comparaison' && section === 'partis' && !target) return { page, section }
   if (page === 'comparaison' && section === 'stress-test' &&
       (!target || data.programs.some(program => program.id === target))) return { page, section, target }
   if (page === 'methode' && ['audit', 'interdependances', 'calcul', 'profil', 'sources'].includes(section) &&
@@ -52,6 +55,7 @@ function title(route: Route) {
   if (route.page === 'introuvable') return 'Page introuvable'
   if (route.page === 'theme') return themeById[route.section!].title
   if (route.section === 'stress-test') return 'Stress-test macro 2027–2032'
+  if (route.section === 'partis') return 'Programmes des partis'
   return pages[route.page]
 }
 
@@ -170,9 +174,9 @@ function Home() {
           <span key={id}>{index > 0 && ', '}<a href={'#theme/' + id}>{label}</a></span>)}…</span>
       </div>
       <a href="#comparaison"><strong>Comparer les visions</strong><span className="direction" aria-hidden="true">→</span>
-        <span className="help">Découvrez ce que chaque scénario privilégie et ce qu’il sacrifie.</span></a>
+        <span className="help">Explorez les scénarios d’analyse et les programmes des partis.</span></a>
       <a href="#programme"><strong>Composer ou mixer mon programme</strong><span className="direction" aria-hidden="true">→</span>
-        <span className="help">Partez de zéro ou adaptez un scénario.</span></a>
+        <span className="help">Partez de zéro, d’un scénario ou d’un parti.</span></a>
     </nav>
     <div className="trust">
       <p>{themes.length ? themes.length + ' thèmes' : 'Nombre de thèmes indisponible'} · {' '}
@@ -198,7 +202,6 @@ function ReturnPath({ visit }: { visit: Visit }) {
 
 function App() {
   const { visit, views, main } = useNavigation()
-  const [selection, select] = useState<Selection>({})
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState(false)
   const [preview, setPreview] = useState<string>()
@@ -209,22 +212,14 @@ function App() {
       case 'themes': return <Themes query={query} setQuery={setQuery}/>
       case 'theme': {
         const theme = themeById[route.section!]
-        return <Reader theme={theme} chosen={selection[theme.id]} optionId={route.target}
-          choose={id => select(previous => {
-            const next = { ...previous }
-            if (id) next[theme.id] = id
-            else delete next[theme.id]
-            return next
-          })}/>
+        return <Reader theme={theme} optionId={route.target}/>
       }
       case 'programme': return <Resource<Relations> file="relations" fallbackTitle="Mon programme">{relations =>
-        <Configurator selection={selection} setSelection={select} relations={relations}
+        <Configurator relations={relations}
           previewId={preview} onPreviewClose={() => setPreview(undefined)} themeId={route.section}/>
       }</Resource>
-      case 'comparaison': return <Resource<Comparison> file="comparison" fallbackTitle="Comparer">{comparison =>
-        <Compare comparison={comparison} section={route.section} scenario={route.target}
-          load={id => { setPreview(id); go('programme') }}/>
-      }</Resource>
+      case 'comparaison': return <Compare section={route.section} scenario={route.target}
+        load={id => { setPreview(id); go('programme') }}/>
       case 'methode': return <Method section={route.section} theme={route.target} only={filter} filter={setFilter}/>
       case 'introuvable': return <section data-view="missing"><h1>Page introuvable</h1>
         <p>Cette adresse ne correspond à aucune page de cette édition.</p>
@@ -235,12 +230,15 @@ function App() {
   return <>
     <a className="skip" href="#main" onClick={e => { e.preventDefault(); main.current?.focus() }}>Aller au contenu</a>
     <Header page={visit.route.page}/>
+    <PoliticsProvider requested={['theme', 'programme'].includes(visit.route.page) || visit.route.section === 'partis'}>
     <main id="main" ref={main} tabIndex={-1} aria-label={title(visit.route)}>
       <ReturnPath visit={visit}/>
       {Array.from(views, ([key, route]) => <Activity key={key} mode={key === viewKey(visit.route) ? 'visible' : 'hidden'}>
         <div className="destination" data-active={key === viewKey(visit.route)}>{content(route)}</div>
       </Activity>)}
     </main>
+    <PositionDrawer/>
+    </PoliticsProvider>
     <footer><span>Vision France · 2027–2037</span>
       <a href="#methode">Méthode &amp; Audit</a>
       <button className="plain" onClick={() => { main.current?.focus(); window.scrollTo(0, 0) }}>Haut de page ↑</button>

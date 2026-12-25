@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { resolve } from 'node:path'
 import assert from 'node:assert/strict'
+import { inspectPolitics } from './qa-political.mjs'
 
 const directory = fileURLToPath(new URL('../dist/qa/', import.meta.url))
 const sizes = { desktop: { width: 1440, height: 900 }, mobile: { width: 390, height: 844 } }
@@ -29,7 +30,7 @@ export async function inspect(browser, url, prepare = null) {
       if (req.failure()?.errorText !== 'net::ERR_ABORTED') results.failedAssets.push([req.url(), req.failure()?.errorText])
     })
     page.on('response', r => {
-      if (r.status() >= 400 && !(fault && r.status() === 503 && r.url().endsWith('/relations.json')))
+      if (r.status() >= 400 && !(fault && r.status() === 503 && /\/(relations|political)\.json$/.test(r.url())))
         results.failedAssets.push([r.url(), r.status()])
     })
     const active = page.locator('[data-active=true]:visible')
@@ -52,7 +53,8 @@ export async function inspect(browser, url, prepare = null) {
         return bad
       })
       if (issues.length) results.overflow.push([size, label, issues])
-      assert.equal(await page.getByRole('heading', { level: 1 }).count(), 1, label)
+      if (await dialog.count()) assert.equal(await active.locator('h1:visible').count(), 1, label)
+      else assert.equal(await page.getByRole('heading', { level: 1 }).count(), 1, label)
     }
     const snapshot = async label => {
       await verify(label)
@@ -179,7 +181,7 @@ export async function inspect(browser, url, prepare = null) {
       await compare.locator('.compare-load').first().waitFor()
       const views = compare.locator('.comparison-tabs a')
       await views.first().press('ArrowRight')
-      assert(await views.last().evaluate(el => el === document.activeElement))
+      assert(await views.nth(1).evaluate(el => el === document.activeElement))
       await page.keyboard.press('ArrowLeft')
       assert(await views.first().evaluate(el => el === document.activeElement))
       assert.equal(await compare.locator('.macro-chart:visible').count(), 0)
@@ -361,7 +363,7 @@ export async function inspect(browser, url, prepare = null) {
         await view(path, selector)
         await verify(path + ' sombre')
         await page.setViewportSize({ width: Math.floor(viewport.width / 2), height: Math.floor(viewport.height / 2) })
-        await verify(path + ' sombre · zoom 200 %')
+        await verify(path + ' sombre · reflow 200 %')
         await page.setViewportSize(viewport)
       }
       await page.locator('.mode').click()
@@ -376,6 +378,11 @@ export async function inspect(browser, url, prepare = null) {
       await active.locator('[data-view=program]').waitFor()
       fault = false
       await view('theme', '[data-view=themes]')
+      await inspectPolitics({
+        page, active, mobile, viewport, themes, programs, view, navigate, verify, snapshot, settle,
+        edition: await json('../public/data/political.json'),
+        setFault: value => { fault = value },
+      })
     } catch (error) {
       console.error(JSON.stringify({ ...results, route: page.url(), size }, null, 2))
       throw error

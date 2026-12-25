@@ -1,6 +1,6 @@
 # Vision France · Architecture et fonctionnement du code
 
-Ce guide décrit le code présent au commit `89aa107`. Les évolutions proposées dans la [feuille de route V2](ROADMAP.md) restent à distinguer du fonctionnement actuel. Pour simplement ouvrir le site, voir le [guide de démarrage](README.md).
+Ce guide décrit le code de **Vision France V2** (Phases −1 à 3 closes sur la branche `feat/v2-recadrage-ux-politique`, corpus analytique de référence `7a1bfa9` inchangé). Les pistes V3 décrites dans la [feuille de route](ROADMAP.md) restent hors périmètre actuel. Pour simplement ouvrir le site, voir le [guide de démarrage](README.md).
 
 **Le site fonctionne en deux temps.** Avant publication, Python lit les dossiers, vérifie les calculs et prépare des fichiers JSON. Après publication, React charge ces fichiers et calcule les effets d’une sélection libre dans le navigateur. Les trajectoires nationales des quatre programmes, plus complexes, sont calculées à l’avance.
 
@@ -18,6 +18,7 @@ flowchart TD
     T --> B["web/scripts/build_data.py"]
     S --> B
     A --> B
+    POL["politique/ · 10 acteurs × 18 thèmes"] --> B
     E["app/engine.py · calcul Python"] --> B
     B --> C["Catalogue et fichiers JSON"]
     C --> V["Vite · compilation de React"]
@@ -68,6 +69,10 @@ Exemple de sélection partielle, valide pendant la composition d’un programme.
 | [audit-qualite.json](synthese/audit-qualite.json) | Quels documents ont été évalués, avec quelles notes, réserves et mesures réseau ? |
 
 Le dossier [instantane-audit/](synthese/instantane-audit/README.md) conserve la référence antérieure. Le [résumé de clôture](synthese/_resume.md) explique pourquoi le premier traitement automatisé est resté en échec et comment l’édition publiée a ensuite été consolidée.
+
+### La couche politique (`politique/`, isolée du corpus)
+
+`politique/acteurs.json` recense les 10 acteurs retenus (nom officiel, repère textuel, palettes clair/sombre vérifiées WCAG, sans étiquette idéologique). `politique/alignements/<acteur_id>.json` stocke 18 fiches thématiques par acteur (180 fiches, 551 mesures sourcées, 207 URL distinctes), validées contre [schemas/alignement_politique.schema.json](schemas/alignement_politique.schema.json) par [scripts/validate_politique.py](scripts/validate_politique.py) (`--full`, avec option `--check-http`). Cette couche ne modifie ni `themes/` ni `synthese/`.
 
 ## 3. Ce que font les scripts Python
 
@@ -162,6 +167,7 @@ Les commandes de [web/package.json](web/package.json) appellent `npm run data`, 
 2. Elle vérifie les empreintes des trois pièces de chaque thème et celles de la synthèse. Quand les empreintes de l’édition active sont disponibles, elle compare également l’audit enregistré à `aggregate_audit.assemble()`.
 3. Elle contrôle les trajectoires et transforme la ventilation en catégories utilisables par React. Par exemple, la clé Python `investissement` devient `investissement_productif` dans `allocations`.
 4. Elle recalcule chaque programme avec `Engine.calculate()`. Les 18 choix, l’absence de conflit bloquant, le budget ajusté et les corrections doivent correspondre à la publication.
+5. Via [web/scripts/political_data.py](web/scripts/political_data.py), elle joint les 10 acteurs et 180 fiches politiques au catalogue, précalcule les 10 cadres de projection ACP 2D déterministe (global + 4 pôles × `all` / `2027`, distance euclidienne, poids non renormalisés) et filtre les faux prérequis sur positions pondérées.
 
 | Sortie générée | Contenu et utilisation |
 |---|---|
@@ -169,6 +175,7 @@ Les commandes de [web/package.json](web/package.json) appellent `npm run data`, 
 | `web/public/data/<theme_id>.json` | Une fiche par thème avec diagnostic, variantes complètes, dossier, critique, notes par axe et sources. |
 | `relations.json` | 1 139 relations, 105 prérequis, sept corrections et les ventilations de l’édition actuelle. |
 | `comparison.json` | Programmes complets, trajectoires, hypothèses fiscales, références, avis global et texte de cohérence budgétaire. |
+| `political.json` | 10 acteurs, 180 fiches politiques validées et les 10 projections ACP 2D déterministes. |
 | `book.json` et `register.json` | Textes Markdown des scénarios et du registre, disponibles si les documents sources existent. |
 
 Tous les fichiers de ce tableau sauf le catalogue sont placés dans `web/public/data/`. Le catalogue distingue `ready`, qui indique la présence des pièces de synthèse requises, et `draft`, qui signale une source de travail ou une édition provisoire. Une synthèse disponible peut donc être provisoire.
@@ -200,11 +207,13 @@ sequenceDiagram
 
 | Adresse | Composant et responsabilité |
 |---|---|
-| `#cockpit` | [Cockpit.tsx](web/src/Cockpit.tsx) utilise le catalogue pour afficher et filtrer les thèmes. |
-| `#theme/05-logement-urbanisme` | [Reader.tsx](web/src/Reader.tsx) charge la fiche du logement, présente les variantes et transmet le choix au composant principal. |
-| `#programme` | [Configurator.tsx](web/src/Configurator.tsx) reçoit la sélection et les relations. Un scénario prédéfini remplit les 18 choix. Chaque modification relance le calcul local. |
-| `#comparaison` | [Compare.tsx](web/src/Compare.tsx) lit les programmes publiés, recalcule leurs budgets bruts sans correction et présente en regard leurs budgets ajustés publiés. Il charge les textes longs à la demande. |
-| `#carte` | [Graph.tsx](web/src/Graph.tsx) transforme les relations et prérequis en graphe SVG et en liste filtrable. La carte explore le corpus au-delà des seules alertes de la sélection. |
+| `#accueil` | Page de garde citoyenne et trois portes d’entrée (navigation V2 4+1, trois profondeurs de lecture, sélecteur d’unités `Md€/an` et glossaire inline). |
+| `#theme/05-logement-urbanisme` | [Reader.tsx](web/src/Reader.tsx) et [Positions.tsx](web/src/Positions.tsx) chargent la fiche du thème, présentent les 4 variantes et les rattachements partisans masqués par défaut (révélation locale ou globale). |
+| `#programme` | [Configurator.tsx](web/src/Configurator.tsx), [MixViews.tsx](web/src/MixViews.tsx), [mix.ts](web/src/mix.ts) et [political.ts](web/src/political.ts) gèrent la sélection et le mixage (zéro, P1–P4 ou acteur), l’annulation, le chargement strict `unique` à 100 %, l’interpolation hybride > 50 % et la Boussole sans renormalisation. |
+| `#comparaison` | [Compare.tsx](web/src/Compare.tsx), [Panorama.tsx](web/src/Panorama.tsx) et [ProximityMap.tsx](web/src/ProximityMap.tsx) confrontent les 4 scénarios (et leur stress-test macro 2027–2032 séparé) ainsi que le Panorama 18×10, le face-à-face mobile à 390 px et la Carte de proximité 2D (avec liste accessible équivalente). |
+| `#methode` / `#cockpit` / `#carte` | [Cockpit.tsx](web/src/Cockpit.tsx) et [Graph.tsx](web/src/Graph.tsx) regroupent l’entrée *Méthode & Audit* : qualité du corpus, liens HTTP et graphe complet des 1 139 interdépendances. |
+
+[PoliticsContext.tsx](web/src/PoliticsContext.tsx) et [programState.ts](web/src/programState.ts) gèrent l’état indépendant de révélation des partis par vue ainsi que l’historique d’annulation du mixage.
 
 **Pour suivre une courbe**, ouvrez [MacroComparison.tsx](web/src/MacroComparison.tsx) et [macro.ts](web/src/macro.ts). La fonction `macroYear()` retrouve une année dans `programme.simulation.chemins[shock]`. Les clés `central`, `plus50` et `plus100` désignent le scénario de référence et deux hausses de taux de 0,5 et 1 point. Dans la [simulation de P2](synthese/scenarios-globaux.json) pour 2032, `dette_pib_pct` vaut respectivement 131,67 %, 132,83 % et 134,01 % du PIB après arrondi. Changer de courbe sélectionne une série déjà calculée. Une sélection libre ne possède pas ces séries.
 
@@ -243,6 +252,7 @@ Vite actualise l’interface pendant les modifications de React et des styles. A
 
 ```powershell
 uv run --no-sync python scripts/validate_manifests.py --strict-all --strict-urls
+uv run --no-sync python scripts/validate_politique.py --full
 uv run --no-sync python scripts/check_synthese.py
 uv run --no-sync python scripts/passage_budgetaire.py
 uv run --no-sync python scripts/simulate_macro_trajectories.py
@@ -254,7 +264,7 @@ npm.cmd --prefix web run qa
 
 Les commandes de passage budgétaire et de simulation isolent deux contrôles déjà inclus dans la vérification globale de l’édition actuelle. Le simulateur accepte aussi `--export chemin/nouveau.json` pour écrire les calculs dans un fichier inexistant sans remplacer la publication.
 
-Les tests Python couvrent le moteur, Streamlit, les audits, l’édition et les trajectoires. Les tests Node comparent le moteur TypeScript aux données générées. La [recette Playwright](web/scripts/qa.mjs) ouvre ensuite le dernier site compilé sur le port 4173, parcourt les cinq vues sur ordinateur et mobile et écrit ses captures et son bilan dans `web/qa-screenshots/`. Elle utilise Edge sous Windows. Ailleurs, installez Chromium depuis `web/` avec `npx playwright install chromium`.
+Les tests Python (189 tests sur la suite complète, dont 95 pour les contrats et la couche politique) couvrent le moteur, Streamlit, les audits, la couche politique, l’édition et les trajectoires. Les 29 tests Node (`web/tests/*.test.mjs`) vérifient le moteur TypeScript, le mixage, l’état et `political.ts` face aux données générées. La [recette Playwright](web/scripts/qa.mjs) (complétée par [qa-political.mjs](web/scripts/qa-political.mjs)) ouvre le site compilé sur le port 4173, produit 20 captures bureau/mobile en clair/sombre avec contrôles clavier/focus et écrit son bilan dans `web/qa-screenshots/`. Elle utilise Edge sous Windows. Ailleurs, installez Chromium depuis `web/` avec `npx playwright install chromium`.
 
 ### Où chercher en cas d’écart ?
 

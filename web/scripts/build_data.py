@@ -16,6 +16,7 @@ import passage_budgetaire as bridge
 import simulate_macro_trajectories as simulator
 from macro_tables import REGISTER
 from check_synthese import MATRIX, MACRO, SCENARIOS, check_book
+from political_data import political_data
 
 # Pôles de navigation demandés pour cette édition, sans changer taxonomy.json.
 POLES = {
@@ -153,6 +154,12 @@ def compile_data():
             "gates": len(program["conditions_suspensives"]), "budget": program["budget"],
             "expectedAlerts": {KINDS_UI[k]: len(v) for k, v in result.alerts.items()},
         })
+    try:
+        political = political_data(ROOT, cards, programs)
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        print(f"Données indisponibles · {error}", file=sys.stderr)
+        political = {"unavailable": True}
+    emit(PUBLIC / "political.json", political)
     emit(GENERATED / "catalog.json", {
         "themes": cards, "poles": list(POLES), "programs": programs,
         "references": {k: {**v, "verified": "2026-12-24"} for k, v in REFERENCES.items()},

@@ -171,3 +171,8 @@ Volumes cumulés observés dans `~/.codex/sessions` (66 journaux, 3 fils princip
 - Sept pondérations ajustées sur les thèmes 02/06/08/11. Inventaires des vagues 1 à 3 synchronisés. Aucun changement d’URL ni nouvelle collecte.
 - `validate_politique.py --full` PASS (10 acteurs, 180 fiches, 207 URL distinctes, sans contrôle HTTP). `pytest -q` 189 PASS.
 - Brief Phase 3 V2 Intégration UI Politique, Panorama 18×10 & Mixage prêt. Implémentation non lancée, en attente du feu vert utilisateur.
+## Phase 3 V2 · Clôture · 25 décembre 2026
+- Livraison locale dans `web/Vision-France-V2-Phase-3.bundle`, dépôt Git protégé.
+- `--full` PASS : 10 acteurs, 180 fiches, 207 URL distinctes sans HTTP ; contrats + politique 95 PASS, `npm run data`, 29 tests, build et QA 20 captures PASS.
+- Interface validée à 1 440×900 et 390×844, clair/sombre, clavier/focus ; reflow automatisé et zoom Edge 200 % contrôlé séparément, PASS.
+- Panorama 18×10, face-à-face, ACP, mixage et Boussole sans renormalisation ; 138 faux prérequis supprimés. DLF drogues 17/83 et seuils 50/51 vérifiés. V2 close ; aucune V3 lancée.

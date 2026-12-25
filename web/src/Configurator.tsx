@@ -1,60 +1,43 @@
 import { useEffect, useRef, useState } from 'react'
 import { AmountHelp, BalanceRange, BudgetDetail, UnitSelector, useUnit } from './Amounts'
-import { calculate, kindNames } from './engine'
-import { data, Draft, Heading, Modal, PoleMark, themeById, themesIn } from './shared'
-import type { Edge, Kind, Preset, Relations, Selection, Theme } from './types'
+import { kindNames } from './engine'
+import { data, Draft, Heading, Modal, PoleMark, themeById, themesIn, variantNames } from './shared'
+import type { Edge, Kind, Preset, Relations } from './types'
+import { PoliticalStatus, usePolitics } from './PoliticsContext'
+import { ActorName, ModelBudget } from './Positions'
+import { Compass, MixRow, Preview, scenarioName } from './MixViews'
+import { documented, evaluateMix } from './mix'
+import { visibility, isShown, toggleVisible } from './programState'
+import { weights, type Actor, type Position } from './political'
 import './programme.css'
 
 type Props = {
   relations: Relations
-  selection: Selection
-  setSelection: (value: Selection) => void
   previewId?: string
   onPreviewClose?: () => void
   themeId?: string
 }
 
 type Panel = 'budget' | 'calcul' | Kind
-const selectedOption = (theme: Theme, selection: Selection) =>
-  theme.options.find(option => option.id === selection[theme.id])
-
 function focusChoice(id: string) {
   const field = document.getElementById('select-' + id)
   field?.scrollIntoView({ block: 'center' })
   field?.focus({ preventScroll: true })
 }
 
-function Preview({ preset, selection, cancel, apply }: {
-  preset: Preset
-  selection: Selection
-  cancel: () => void
-  apply: () => void
-}) {
-  const existing = data.themes.filter(theme => selectedOption(theme, selection))
-  const changed = existing.filter(t => selection[t.id] !== preset.selection[t.id])
-  const coverage = data.themes.filter(theme => selectedOption(theme, preset.selection)).length
-  return <Modal title="Aperçu du scénario" close={cancel}>
-    <h3>{preset.name}</h3>
-    <p>Ce scénario couvre {coverage} thèmes sur {data.themes.length}.</p>
-    {existing.length > 0 && <>
-      <p>{changed.length ? 'Choix qui seront remplacés ou retirés' : 'Tous vos choix actuels seront conservés.'}</p>
-      <ul className="programme-preview">{changed.map(t => <li key={t.id}>
-        <strong>{t.title}</strong>
-        <div>{selectedOption(t, selection)?.name} → {selectedOption(t, preset.selection)?.name ?? 'Choix retiré'}</div>
-      </li>)}</ul>
-    </>}
-    <div className="programme-actions">
-      <button onClick={cancel}>Annuler</button>
-      <button className="primary" onClick={apply}>{existing.length ? 'Remplacer mes choix' : 'Charger ce scénario'}</button>
-    </div>
-  </Modal>
-}
-
-function RelationsList({ groups, selection, kind }: {
+function RelationsList({ groups, kind, potential = false }: {
   groups: Map<string, Edge[]>
-  selection: Selection
   kind: Kind
+  potential?: boolean
 }) {
+  const { mix } = usePolitics()
+  function component(id: string, option: string) {
+    const parts = weights(mix[id])
+    if (!documented(mix[id])) return 'Choix manquant'
+    if (!Object.keys(parts).length) return 'Hors spectre'
+    return Object.entries(parts).filter(([key]) => !option || key === option)
+      .map(([key, weight]) => variantNames[key] + ' · ' + weight + ' %').join(', ')
+  }
   const [query, setQuery] = useState('')
   const visible = Array.from(groups).filter(([, edges]) => edges.some(edge =>
     [edge.origin, edge.detail, edge.resource, themeById[edge.left].title, themeById[edge.right].title]
@@ -64,7 +47,7 @@ function RelationsList({ groups, selection, kind }: {
     : 'Aucun lien de ce type parmi les choix évalués.'}</p>
   return <>
     <p>Les relations sont regroupées par paire de thèmes ou par ressource en concurrence.
-      {kind === 'conflit' && ' Un choix requis encore absent compte comme un conflit bloquant.'}</p>
+      {kind === 'conflit' && !potential && ' Un choix requis encore absent compte comme un conflit bloquant.'}</p>
     <div className="programme-actions">
       <label>Filtrer les motifs
         <input type="search" value={query} onChange={event => setQuery(event.target.value)}/>
@@ -78,7 +61,7 @@ function RelationsList({ groups, selection, kind }: {
       return <details key={key} open={index === 0} className="programme-relation">
         <summary>{title}</summary>
         {ids.map(id => <div key={id} className="programme-target">
-          <div><strong>{themeById[id].title}</strong> · {selectedOption(themeById[id], selection)?.name ?? 'Choix manquant'}</div>
+          <div><strong>{themeById[id].title}</strong> · {component(id, '')}</div>
           <div className="programme-actions">
             <button onClick={() => focusChoice(id)}>Revoir {themeById[id].title}</button>
             <a href={'#theme/' + id}>Lire le dossier de {themeById[id].title}</a>
@@ -86,6 +69,7 @@ function RelationsList({ groups, selection, kind }: {
         </div>)}
         {edges.map((edge, i) => <p key={i}>
           <strong>{edge.origin} · {themeById[edge.left].title} → {themeById[edge.right].title}</strong><br/>
+          {potential && <>{component(edge.left, edge.a)} → {component(edge.right, edge.b)}<br/></>}
           {edge.detail || 'Analyse indisponible'}
         </p>)}
       </details>
@@ -93,8 +77,14 @@ function RelationsList({ groups, selection, kind }: {
   </>
 }
 
-export function Configurator({ relations, selection, setSelection, previewId, onPreviewClose, themeId }: Props) {
-  const [undo, setUndo] = useState<{ before: Selection; after: Selection }>()
+export function Configurator({ relations, previewId, onPreviewClose, themeId }: Props) {
+  const { mix, origins, undo, update, canUndo, data: politics } = usePolitics()
+  const [labels, setLabels] = useState(visibility(false))
+  const [actorsOpen, setActorsOpen] = useState(false)
+  const [compass, setCompass] = useState(false)
+  const [actor, setActor] = useState<Actor>()
+  const anyVisible = data.themes.some(t => isShown(labels, t.id))
+  const allVisible = data.themes.every(t => isShown(labels, t.id))
   const [clearing, setClearing] = useState(false)
   const [showPresets, setShowPresets] = useState(false)
   const [preview, setPreview] = useState<Preset>()
@@ -103,24 +93,25 @@ export function Configurator({ relations, selection, setSelection, previewId, on
   const panelTitle = useRef<HTMLHeadingElement>(null)
   const strip = useRef<HTMLDivElement>(null)
   const focusedTheme = useRef<string | undefined>(undefined)
-  const previous = undo?.after === selection ? undo.before : undefined
   const { format, label } = useUnit()
-  const canAdjust = data.ready && Array.isArray(relations.corrections)
-  const result = calculate(data.themes, selection, canAdjust ? relations : { ...relations, corrections: [] })
-  const preset = data.programs.find(p => data.themes.every(t => p.selection[t.id] === selection[t.id]))
-  const isolated = result.count === 1
+  const { result, selection, partialRelations, potential, interpolated, unavailable, uncertain, exclusions }
+    = evaluateMix(data.themes, mix, relations, data.ready)
+  const preset = data.programs.find(p => data.themes.every(t => origins[t.id] === p.id && mix[t.id] === p.selection[t.id]))
+  const isolated = result.pricedCount === 1
   const net = isolated ? result.raw.solde_net : result.adjusted.solde_net
-  const unavailable = !isolated && !canAdjust
-  const missingReason = 'Solde ajusté indisponible · Corrections entre thèmes indisponibles.'
+  const missingReason = uncertain.length
+    ? 'Solde ajusté indisponible · Une correction implique des composantes pondérées. Son montant applicable est inconnu.'
+    : 'Solde ajusté indisponible · Corrections entre thèmes indisponibles.'
   const conflicts = result.alerts.conflit.size
-  const empty = !result.count
-  const partial = result.pricedCount < data.themes.length
-  const balanceLabel = isolated ? 'Effet de cette option' : 'Solde ajusté'
-  const firstMissing = data.themes.find(t => !selectedOption(t, selection))
-  const requirements = relations.required.filter(edge => selection[edge.left] === edge.a)
+  const empty = !Object.keys(mix).length
+  const partial = exclusions.size > 0
+  const balanceLabel = isolated ? 'Effet de ce choix' : 'Solde ajusté'
+  const firstMissing = data.themes.find(t => !documented(mix[t.id]))
+  const requirements = relations.required.filter(edge => weights(mix[edge.left])[edge.a])
+  const noBudget = !result.pricedCount
   const proposed = data.programs.find(p => p.id === previewId) ?? preview
   const evaluated = relations.edges.length > 0 || relations.required.length > 0
-  const reported = !empty && evaluated
+  const reported = !!result.count && evaluated
 
   useEffect(() => {
     if (themeId && focusedTheme.current !== themeId) focusChoice(themeId)
@@ -153,13 +144,8 @@ export function Configurator({ relations, selection, setSelection, previewId, on
     })
   }
 
-  function update(next: Selection) {
-    setUndo({ before: selection, after: next })
-    setSelection(next)
-    if (!Object.keys(next).length) setPanel(undefined)
-  }
-
   function closePreview() {
+    setActor(undefined)
     setPreview(undefined)
     onPreviewClose?.()
   }
@@ -168,27 +154,33 @@ export function Configurator({ relations, selection, setSelection, previewId, on
     <Heading kicker="France 2027–2037" description="Vos choix restent en mémoire pendant la navigation. Recharger la page les efface.">Mon programme</Heading>
     <Draft/>
     <div className="programme-start">
-      <h2>{empty ? 'Aucun thème choisi' : preset?.name ?? 'Sélection personnalisée'}</h2>
+      <h2>{empty ? 'Aucun thème choisi' : preset ? scenarioName(preset) : 'Sélection personnalisée'}</h2>
       <div className="programme-actions">
         {empty && <button className="primary" onClick={() => firstMissing && focusChoice(firstMissing.id)}>Commencer librement</button>}
         {data.programs.length ? <button aria-expanded={showPresets} aria-controls="programme-scenarios"
           onClick={() => setShowPresets(!showPresets)}>
           {empty ? 'Partir d’un scénario d’analyse' : 'Changer de scénario'}
         </button> : <span>Scénarios d’analyse indisponibles</span>}
-        {previous && <button className="plain" onClick={() => {
-          setSelection(previous)
-          setUndo(undefined)
-          if (!Object.keys(previous).length) setPanel(undefined)
-        }}>Annuler la modification</button>}
+        {politics ? <button data-actor-bases aria-expanded={actorsOpen} aria-controls="programme-actors"
+          onClick={() => setActorsOpen(!actorsOpen)}>Programmes des partis</button> : <PoliticalStatus/>}
+        {canUndo && <button className="plain" onClick={() => { undo(); setPanel(undefined) }}>Annuler la modification</button>}
         {!empty && <button className="plain" onClick={() => setClearing(true)}>Tout effacer</button>}
       </div>
     </div>
     <div id="programme-scenarios" hidden={!showPresets}>
       <div className="programme-scenarios">
         {data.programs.map(p => <button key={p.id} data-preset={p.id} aria-pressed={preset?.id === p.id}
-          onClick={() => setPreview(p)}>{p.name}</button>)}
+          onClick={() => setPreview(p)}>{scenarioName(p)}</button>)}
       </div>
     </div>
+    {actorsOpen && politics && <div id="programme-actors">
+      <h3>Programmes des partis</h3>
+      <div className="programme-scenarios">
+        {politics.actors.map(a => <button key={a.id} data-base={a.id} onClick={() => setActor(a)}>
+          <ActorName actor={a}/>
+        </button>)}
+      </div>
+    </div>}
     <div className="programme-toolbar"><UnitSelector/>
       <span>Effet annuel à cinq ans en euros constants 2026</span>
     </div>
@@ -200,30 +192,35 @@ export function Configurator({ relations, selection, setSelection, previewId, on
       </button>
       <button disabled={empty} aria-expanded={panel === 'budget'} onClick={() => toggle('budget')}>
         <span>{balanceLabel}{!empty && partial && (isolated ? ' · partiel' : ' partiel')}</span>
-        <strong data-balance={empty || unavailable || !Number.isFinite(net.central) ? undefined : net.central}>
-          {empty ? 'En attente' : unavailable ? 'Indisponible' : format(net.central, true)}
+        <strong data-balance={empty || noBudget || unavailable || !Number.isFinite(net.central) ? undefined : net.central}>
+          {empty ? 'En attente' : noBudget ? 'Solde indisponible' : unavailable ? 'Indisponible' : format(net.central, true)}
         </strong>
-        {!empty && !unavailable && Number.isFinite(net.central) && <small>{label}</small>}
+        {!empty && !noBudget && !unavailable && Number.isFinite(net.central) && <small>{label}</small>}
         {!empty && unavailable && <small>Corrections indisponibles</small>}
-        {!empty && !unavailable && Number.isFinite(net.central) && <small>{net.central < 0 ? 'Besoin de financement' : net.central > 0 ? 'Amélioration du solde' : 'Solde nul'}</small>}
+        {!empty && !noBudget && !unavailable && Number.isFinite(net.central) && <small>{net.central < 0 ? 'Besoin de financement' : net.central > 0 ? 'Amélioration du solde' : 'Solde nul'}</small>}
         {conflicts > 0 && <small className="programme-warning">Conflit à résoudre</small>}
       </button>
       <button disabled={!reported} data-kind="conflit" aria-expanded={panel === 'conflit'} onClick={() => toggle('conflit')}>
         <span>Conflits bloquants</span>
-        <b>{empty ? 'En attente' : evaluated ? conflicts : 'Non évalué'}</b>
-        {reported && <small>{conflicts ? 'Revoir les choix' : 'Sur les choix évalués'}</small>}
+        <b>{empty ? 'En attente' : !Object.keys(selection).length ? 'Non évalué' : evaluated ? conflicts : 'Non évalué'}</b>
+        {reported && potential.conflit.size > 0 && <small>{potential.conflit.size} potentiels</small>}
+        {reported && !!Object.keys(selection).length && <small>{conflicts ? 'Revoir les choix' : 'Sur les choix évalués'}</small>}
       </button>
     </div>
     <div role="status" className="programme-live">{empty ? 'Aucun thème choisi' : <>
-      {result.count} thèmes choisis. {unavailable ? missingReason : balanceLabel + (partial ? ' partiel ' : ' ') + format(net.central)}.
-      {reported ? conflicts + ' conflits bloquants.' : 'Relations non évaluées.'}
+      {result.count} thèmes choisis. {noBudget ? 'Solde indisponible' : unavailable ? missingReason : balanceLabel + (partial ? ' partiel ' : ' ') + format(net.central)}.
+      {reported && Object.keys(selection).length ? conflicts + ' conflits bloquants sur les options entières.' : 'Relations non évaluées.'}
+      {reported && potential.conflit.size > 0 && ' Incompatibilités potentielles · ' + potential.conflit.size + '.'}
     </>}</div>
     {!empty && <p className="meta">
-      {!isolated && canAdjust && (result.corrections.length
+      {result.pricedCount} thèmes chiffrés sur {result.count} choisis.{' '}
+      {!isolated && !noBudget && !unavailable && (result.corrections.length
         ? 'Le calcul tient compte des reclassements comptables et des doubles comptes signalés pour vos choix. '
-        : 'Aucune correction ne s’applique à cette combinaison. ')}
-      {partial && 'Le montant est partiel car certains thèmes restent à choisir ou à chiffrer. '}
-      {canAdjust && <button className="plain" onClick={() => toggle('budget')}>Comprendre le montant</button>}
+        : 'Aucune correction ne s’applique au périmètre chiffré. ')}
+      {partial && 'Couverture partielle. '}
+      {partialRelations && 'Les relations certaines et les corrections couvrent uniquement les options entières. '}
+      {interpolated.size > 0 && 'Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes. '}
+      <button className="plain" onClick={() => toggle('budget')}>{partial ? 'Voir le montant et les exclusions' : 'Comprendre le montant'}</button>
     </p>}
     {!empty && <div className="programme-actions programme-links">
       <button className="plain more-budget" aria-expanded={panel === 'calcul'} onClick={() => toggle('calcul')}>Voir le calcul et les prérequis · Expert</button>
@@ -241,23 +238,34 @@ export function Configurator({ relations, selection, setSelection, previewId, on
       </h2>
       <button className="plain" onClick={() => toggle()}>Fermer ×</button>
       {conflicts > 0 && (panel === 'budget' || panel === 'calcul') && <p className="programme-warning">Conflit à résoudre</p>}
-      {partial && <p>Couverture partielle · {result.pricedCount} thèmes chiffrés sur {data.themes.length}.
-        {result.pricedCount < result.count && ' Des choix restent sans chiffrage.'}</p>}
-      {(panel === 'budget' || panel === 'calcul') && unavailable && <p>{missingReason}</p>}
-      {panel === 'budget' ? !unavailable && <>
+      {partial && <details className="mix-exclusions">
+        <summary>Couverture partielle · {result.pricedCount} thèmes chiffrés sur {data.themes.length} · Voir les exclusions</summary>
+        <ul>{Array.from(exclusions, ([id, reason]) => <li key={id}>{themeById[id].title} · {reason}</li>)}</ul>
+      </details>}
+      {partialRelations && <p>Le moteur vérifie les relations certaines et les corrections sur les options entières.
+        Les composantes partielles peuvent créer des incompatibilités supplémentaires.</p>}
+      {(panel === 'budget' || panel === 'calcul') && (noBudget ? <p>Solde indisponible · Aucun choix chiffrable.</p>
+        : unavailable && <p>{missingReason} {uncertain.map(c => c.id).join(', ')}</p>)}
+      {panel === 'budget' ? <>
+        {!unavailable && !noBudget && <>
         <BalanceRange range={net}/>
         <p>Les recettes et les dépenses peuvent varier selon les hypothèses retenues.
-          Le solde correspond aux recettes moins les dépenses{!isolated && canAdjust && ', après les éventuelles corrections de périmètre et de double compte'}.</p>
+          Le solde correspond aux recettes moins les dépenses{!isolated && !unavailable && ', après les éventuelles corrections de périmètre et de double compte'}.</p>
         <AmountHelp value={net.central}/>
+        </>}
         <button className="plain" onClick={() => toggle('calcul')}>Voir le calcul et les prérequis · Expert</button>
       </> : panel === 'calcul' ? <>
-        {canAdjust && <BudgetDetail result={result}/>}
-        {!canAdjust && isolated && <p>Consultez la fiche de l’option pour connaître son calcul détaillé.</p>}
+        {!noBudget && <BudgetDetail result={result} onlyRaw={unavailable}/>}
+        {Array.from(interpolated.keys(), id => <details key={id}>
+          <summary>{themeById[id].title} · Contribution pondérée</summary>
+          <ModelBudget position={mix[id] as Position} theme={themeById[id]}/>
+        </details>)}
         <h3>Prérequis des options retenues</h3>
         <p>La présence d’un choix dans le thème demandé laisse ses conditions de mise en œuvre à vérifier.</p>
         {requirements.length ? requirements.map(edge => <details key={edge.origin}>
-          <summary>{themeById[edge.left].title} → {themeById[edge.right].title} · {selection[edge.right] ? 'À vérifier' : 'Choix manquant'}</summary>
-          <p>{edge.origin} · {edge.detail}</p>
+          <summary>{themeById[edge.left].title} → {themeById[edge.right].title} · {documented(mix[edge.right]) ? 'À vérifier' : 'Choix manquant'}</summary>
+          <p>{edge.origin.split(' · ')[0]} · {variantNames[edge.a]} · {weights(mix[edge.left])[edge.a]} %</p>
+          <p>{edge.detail}</p>
           <div className="programme-actions">
             <a href={'#theme/' + edge.left}>Lire {themeById[edge.left].title}</a>
             <button onClick={() => focusChoice(edge.right)}>Revoir {themeById[edge.right].title}</button>
@@ -270,31 +278,43 @@ export function Configurator({ relations, selection, setSelection, previewId, on
             {preset ? 'Simulation publiée du scénario ' + preset.name : 'Simulations des seuls scénarios publiés'}
           </a>}
         </div>
-      </> : <RelationsList key={panel} groups={result.alerts[panel]} selection={selection} kind={panel}/>}
+      </> : <>
+        {partialRelations && <h3>Relations certaines sur les options entières</h3>}
+        {Object.keys(selection).length > 0 && <RelationsList key={panel} groups={result.alerts[panel]} kind={panel}/>}
+        {partialRelations && <div className="mix-potential">
+          <h3>{panel === 'conflit' ? 'Incompatibilités potentielles' : kindNames[panel] + ' possibles'} · {potential[panel].size}</h3>
+          <p>Ces relations concernent au moins une composante pondérée. Leur application à la position complète reste à vérifier.</p>
+          {potential[panel].size > 0 && <RelationsList key={panel + '-potential'} groups={potential[panel]} potential kind={panel}/>}
+        </div>}
+      </>}
     </section>}
+    <div className="programme-actions mix-tools">
+      <button data-compass aria-expanded={compass} aria-controls="programme-compass"
+        onClick={() => setCompass(!compass)}>Boussole · À qui ressemble votre sélection ?</button>
+      {politics && <div className="programme-actions" data-toggle-actors>
+        <span className="meta">Partis par thème</span>
+        <button className="plain" disabled={allVisible} onClick={() => setLabels(visibility(true))}>Tout afficher</button>
+        <button className="plain" disabled={!anyVisible && !compass && !actorsOpen} onClick={() => {
+          setLabels(visibility(false))
+          setCompass(false)
+          setActorsOpen(false)
+        }}>Tout masquer</button>
+      </div>}
+    </div>
+    {compass && <section id="programme-compass" onKeyDown={event => {
+      if (event.key === 'Escape' && !event.defaultPrevented) {
+        setCompass(false)
+        document.querySelector<HTMLElement>('[data-compass]')?.focus()
+      }
+    }}><Compass/></section>}
     {data.poles.map(pole => <section key={pole} className="programme-group">
       <div className="pole-title"><PoleMark pole={pole}/><h2>{pole}</h2></div>
-      {themesIn(pole).map(t => {
-        const chosen = selectedOption(t, selection)
-        return <div key={t.id} id={'choix-' + t.id} className="choice-row">
-          <label htmlFor={'select-' + t.id}><span className="folio">{t.id.slice(0, 2)}</span>{t.title}</label>
-          <select id={'select-' + t.id} aria-describedby={chosen && 'option-' + t.id}
-            title={chosen?.name} value={chosen?.id ?? ''} onChange={event => {
-            const next = { ...selection }
-            if (event.target.value) next[t.id] = event.target.value
-            else delete next[t.id]
-            update(next)
-          }}>
-            <option value="">{chosen ? 'Retirer ce choix' : 'Choisir une option'}</option>
-            {t.options.map(o => <option key={o.id} value={o.id}>{o.name}</option>)}
-          </select>
-          <a href={'#theme/' + t.id} aria-label={'Comprendre les options de ' + t.title}>Comprendre les options</a>
-          {chosen && <div id={'option-' + t.id} className="choice-desc"><strong>{chosen.name}</strong> · {chosen.axis}</div>}
-        </div>
-      })}
+      {themesIn(pole).map(t => <MixRow theme={t} key={t.id} revealed={isShown(labels, t.id)}
+        toggle={() => setLabels(old => toggleVisible(old, t.id))}/>)}
     </section>)}
-    {proposed && <Preview preset={proposed} selection={selection} cancel={closePreview} apply={() => {
-      update(proposed.selection)
+    {(proposed || actor) && <Preview preset={proposed} actor={actor} cancel={closePreview} apply={next => {
+      update(next, proposed?.id)
+      setActorsOpen(false)
       closePreview()
       setShowPresets(false)
       setPanel(undefined)
@@ -306,6 +326,7 @@ export function Configurator({ relations, selection, setSelection, previewId, on
         <button onClick={() => setClearing(false)}>Annuler</button>
         <button className="primary" onClick={() => {
           update({})
+          setPanel(undefined)
           setClearing(false)
           requestAnimationFrame(() => strip.current?.querySelector('button')?.focus())
         }}>Confirmer la suppression</button>

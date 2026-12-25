@@ -1,0 +1,108 @@
+.panorama { min-width: 0; overflow-wrap: anywhere }
+.pano-nav, .pano-help, .pano-tools, .pano-step, .pano-symbols {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px;
+}
+.pano-nav { gap: 8px; margin-block: 20px }
+.pano-nav button[aria-pressed=true] {
+  color: var(--accent); background: var(--blue-wash); border-color: currentColor;
+  box-shadow: inset 0 -3px currentColor;
+}
+.pano-tools { align-items: end; padding-bottom: 12px }
+.pano-tools .field { flex: 1 1 200px; min-width: 0 }
+.pano-tools .check { font-size: 15px }
+.pano-parties fieldset {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0 16px; padding: 8px 0 14px; min-width: 0;
+}
+.panorama .check { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer }
+.panorama > [role=status] { padding-block: 12px 0 }
+.pano-guide { margin-bottom: 10px }
+.pano-guide p, .pano-map p { max-width: 75ch }
+.pano-help { justify-content: space-between; margin-block: 8px }
+.pano-scroll {
+  position: relative;
+  max-height: 76dvh; overflow: auto; overscroll-behavior-x: contain;
+  border-block: 1px solid var(--ink); scroll-padding: 132px 6px 6px 215px;
+}
+.pano-grid { border-collapse: separate; border-spacing: 0; table-layout: fixed }
+.pano-grid th, .pano-grid td {
+  width: 156px; padding: 8px; border-right: 1px solid var(--line); vertical-align: middle;
+}
+.pano-grid th:first-child { width: 206px; position: sticky; left: 0; z-index: 1 }
+.pano-grid th[scope=row] { background: var(--surface); color: var(--ink); line-height: 1.35; padding: 12px }
+.pano-grid th[scope=col] { position: sticky; top: 0; z-index: 2; background: var(--blue-wash); line-height: 1.35 }
+.pano-grid th[scope=col]:first-child { z-index: 3 }
+.pano-grid .pano-group th { color: var(--ink); padding: 0; width: auto; background: var(--paper); position: static }
+.pano-group span {
+  display: block; position: sticky; left: 0; width: min(65vw, 600px); padding: 10px 12px;
+  font: 600 18px/1.3 var(--serif);
+}
+.pano-grid td { padding: 4px }
+.pano-grid tr:focus-within td, .pano-grid tr:hover td { background: var(--blue-wash) }
+.pano-grid small, .pano-face small { display: block; font-size: 13px; margin-top: 5px }
+.pano-cell {
+  width: 100%; background: transparent; padding: 8px; border-color: transparent; min-height: 78px;
+  text-align: left; justify-content: flex-start; font-size: 14px;
+}
+.pano-cell[aria-disabled=true] { color: var(--muted); cursor: default }
+.pano-cell:focus-visible { outline-offset: -2px }
+.pano-legend { padding: 0; margin: 8px 0; list-style: none; font-size: 14px; font-weight: normal }
+.pano-legend li { display: flex; gap: 8px; align-items: baseline }
+.pano-legend b { color: var(--accent) }
+.pano-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-block: 16px }
+.pano-pair .pano-cell { border: 1px solid var(--muted); background: var(--surface); align-items: flex-start }
+.pano-pair select { padding-inline: 8px 16px }
+.pano-step { justify-content: space-between; margin: 12px 0 24px; gap: 6px }
+.pano-step button { padding-inline: 8px }
+.pano-face h3 { margin-top: 4px }
+.pano-atlas { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(310px, 1fr); gap: 28px; margin-top: 20px; container-type: inline-size }
+.pano-symbols { margin-bottom: 12px; color: var(--muted); font-size: 14px }
+.pano-plot {
+  background-color: var(--surface);
+  background-image: linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 10% 10%; background-position: -1px -1px;
+  position: relative; aspect-ratio: 1;
+  width: min(100%, max(400px, 72dvh)); margin-inline: auto; border: 1px solid var(--line);
+}
+@container (width < 260px) {
+  .pano-plot, .pano-symbols { display: none }
+}
+.pano-plot svg { position: absolute; inset: 0; overflow: visible }
+.pano-dot {
+  --actor-ink: var(--day);
+  position: absolute; transform: translate(-50%, -50%); width: 48px; min-height: 44px;
+  padding: 0; background: transparent; border: 0; font-size: 13px; font-weight: 700;
+  isolation: isolate;
+}
+:root[data-mode=dark] .pano-dot { --actor-ink: var(--night) }
+.pano-dot::before {
+  content: ''; width: 38px; height: 38px; position: absolute; z-index: -1;
+  border: 1.5px solid currentColor; background: var(--surface); border-radius: 50%;
+}
+.pano-dot.scenario::before { border-radius: 3px; border-width: 2px }
+.pano-dot.self::before { transform: rotate(45deg); border-radius: 4px; background: var(--blue-wash); width: 32px; height: 32px }
+.pano-dot:hover::before, .pano-dot:focus-visible::before { box-shadow: 0 0 0 3px var(--accent) }
+.pano-list button {
+  width: 100%; min-width: 0; justify-content: space-between; text-align: left; gap: 12px;
+  border: 0; border-radius: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 10px 4px;
+}
+.pano-list button:hover:not(:disabled) { background: var(--blue-wash) }
+.pano-list small { flex: none; max-width: 35% }
+.pano-list > small { display: block; max-width: none; text-align: right }
+.pano-difference { border-top: 1px solid var(--line); margin-block: 16px }
+.pano-difference > div { margin-block: 10px }
+.pano-difference strong { display: block }
+.pano-difference a { display: inline-flex; min-height: 44px; align-items: center }
+@media (max-width: 900px) {
+  .pano-atlas { grid-template-columns: minmax(0, 1fr) }
+}
+@media (max-width: 760px) {
+  .pano-nav { gap: 6px }
+  .pano-nav button { flex: 1 1 auto; padding: 8px }
+  .pano-tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px }
+  .pano-tools button.plain { justify-self: start }
+  .pano-symbols { gap: 6px 12px; font-size: 13px }
+  .pano-pair { gap: 10px }
+  .pano-list button { align-items: start }
+}

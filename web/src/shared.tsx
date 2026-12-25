@@ -52,14 +52,14 @@ export function Draft() {
   return data.draft ? <p className="notice">Provisoire · Les scénarios et leurs arbitrages peuvent évoluer.</p> : null
 }
 
-export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
+export function Modal({ title, children, close, className }: { title: string; children: ReactNode; close: () => void; className?: string }) {
   const ref = useRef<HTMLDialogElement>(null)
   useLayoutEffect(() => {
     const node = ref.current!
     node.showModal()
     return () => node.close()
   }, [])
-  return <dialog ref={ref} aria-label={title} onCancel={close}
+  return <dialog ref={ref} className={className} aria-label={title} onCancel={close}
     onClick={e => { if (e.target === e.currentTarget) close() }}>
     <div className="drawer-inner"><div className="drawer-title"><h2>{title}</h2>
       <button className="plain" aria-label="Fermer" onClick={close}>Fermer ×</button></div>{children}</div>

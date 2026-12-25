@@ -12,7 +12,7 @@
     "build": "npm run data && tsc --noEmit && vite build --configLoader runner",
     "preview": "vite preview --configLoader runner --host 127.0.0.1",
     "pretest": "npm run data",
-    "test": "node --experimental-strip-types --test tests/engine.test.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "qa": "node scripts/qa.mjs"
   },
   "dependencies": {

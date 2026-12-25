@@ -1,7 +1,7 @@
 # Vision France V2 · Roadmap, Objectifs & Architecture Multi-Agents
 
-> **Statut** : feuille de route V2 cadrée (aucune ligne de code modifiée).  
-> **Branche** : `feat/v2-ux-programmes-politiques` (issue de `main` / `a5777cc`).  
+> **Statut** : **V2 achevée et validée** (Phases −1, 0, 1, 2A, 2B et 3 closes ; aucune V3 engagée).  
+> **Branche** : `feat/v2-recadrage-ux-politique` (prête pour test humain et fusion sur `main`).  
 > **Point de départ** : un corpus solide (`18/18 SOLID`, 72 variantes, 4 méta-programmes, 1 139 interdépendances, simulation macro 2027–2032), mais souffrant d'une **dérive financière et technique à l'écran** (documentée dans [HISTORIQUE.md](HISTORIQUE.md) §5) et d'une **absence de passerelle vers l'offre politique réelle 2027**.
 
 ---
@@ -107,7 +107,7 @@ Forcer un lien `Parti X = Variante A` serait intellectuellement faux et politiqu
   - **Rassemblement National (Marine Le Pen)**
   - **Reconquête**
   - **Nouvelle Énergie**
-  - **Debout la France (Nicolas Dupont-Aignan)** — *inclus uniquement si l'audit pilote confirme des propositions distinctives apportant un réel écart programmatique ; sinon écarté pour éviter la redondance*.
+  - **Debout la France (Nicolas Dupont-Aignan)** — *retenu et maintenu après audit pilote 2A et clôture 2B*.
   - **Les Républicains (LR)**
   - **Renaissance**
   - **Horizons**
@@ -245,12 +245,12 @@ Tirant la leçon majeure de [HISTORIQUE.md](HISTORIQUE.md) (§6–§7 : 139,68 M
 
 | Phase | Objectif | Livrables | Critère de sortie (« Done ») |
 |---|---|---|---|
-| **Phase -1 · Recadrage éditorial** | Vérifier et corriger toute censure ou sur-pondération financière dans les 18 thèmes et la synthèse sans perdre la rigueur budgétaire | 18 verdicts JSON isolés + audit synthèse, plan de recadrage validé, retouches/refontes ciblées Étape 1 & Étape 2 différentielle | 18/18 `SOLID`, équilibre vision/finances rétabli, `validate_manifests.py` & `check_synthese.py` PASS |
-| **Phase 0 · Cadrage & Contrats** | Figer l'architecture d'information et les schémas de données | `web/DESIGN_SPEC.md` V2, inventaire N1/N2/N3 des indicateurs, `schemas/alignement_politique.schema.json`, `politique/acteurs.json` (9–10 partis + palettes accessibles) | Validation explicite avant toute implémentation |
-| **Phase 1 · Refonte UX & Indicateurs** *(sans données partisanes)* | Rendre le site immédiatement clair, ajouter la page de garde, dédoublonner les indicateurs | Page `#accueil`, navigation 4+1, 3 profondeurs, glossaire inline, sélecteur d'unité (défaut `Md€/an`), réorganisation Stress-test macro & Méthode/Audit | `npm test` + `npm run build` + QA visuelle desktop/mobile (clair & sombre) + test compréhension « lecteur naïf » |
-| **Phase 2 · Pipeline Politique (Pilote → Échelle)** | Produire la couche `politique/` fiable, sourcée et neutre (avec pondérations hybrides et fallback 2022) | **Jalon 2A (Pilote)** : 2 partis contrastés (+ évaluation DLF/Dupont-Aignan) × 3 thèmes validés de bout en bout. **Jalon 2B (Échelle)** : 9–10 partis × 18 thèmes | Validateur Python 100 % PASS, 0 lien mort/proxy, double audit Fidélité + Neutralité comparative inter-familles PASS |
-| **Phase 3 · Intégration UI Politique, Panorama & Mixage** | Brancher les partis dans le Lecteur, le Configurateur et le Panorama 18 × 9–10 | Étiquettes masquées/affichables + « Tout afficher », chargement & mixage de partis, Boussole de proximité, **Matrice interactive 18 × 9–10 + Carte de proximité 2D** | Tests unitaires `political.ts`, build propre, QA visuelle desktop/mobile + audit anti-biais final |
-| **Phase 4 · V3 & Vie du corpus 2027** *(horizon ultérieur)* | Suivre les vrais programmes 2027 et enrichir les variantes | Mise à jour incrémentale des millésimes 2022 → 2027 ; **V3** : création de nouvelles variantes pour les grandes propositions hors-spectre | Re-validation automatique + re-contrôle HTTP |
+| **Phase -1 · Recadrage éditorial** *(✅ close)* | Vérifier et corriger toute censure ou sur-pondération financière dans les 18 thèmes et la synthèse sans perdre la rigueur budgétaire | 18 verdicts JSON isolés + audit synthèse, plan de recadrage validé, retouches/refontes ciblées Étape 1 & Étape 2 différentielle | 18/18 `SOLID`, équilibre vision/finances rétabli, `validate_manifests.py` & `check_synthese.py` PASS |
+| **Phase 0 · Cadrage & Contrats** *(✅ close)* | Figer l'architecture d'information et les schémas de données | `web/DESIGN_SPEC.md` V2, inventaire N1/N2/N3 des indicateurs, `schemas/alignement_politique.schema.json`, `politique/acteurs.json` (10 partis + palettes accessibles) | Validation explicite avant toute implémentation |
+| **Phase 1 · Refonte UX & Indicateurs** *(✅ close)* | Rendre le site immédiatement clair, ajouter la page de garde, dédoublonner les indicateurs | Page `#accueil`, navigation 4+1, 3 profondeurs, glossaire inline, sélecteur d'unité (défaut `Md€/an`), réorganisation Stress-test macro & Méthode/Audit | `npm test` + `npm run build` + QA visuelle desktop/mobile (clair & sombre) + test compréhension « lecteur naïf » |
+| **Phase 2 · Pipeline Politique (Pilote → Échelle)** *(✅ close)* | Produire la couche `politique/` fiable, sourcée et neutre (avec pondérations hybrides et fallback 2022) | **Jalon 2A (Pilote)** : RN/LFI/DLF × 3 thèmes validés. **Jalon 2B (Échelle)** : 10 partis × 18 thèmes = 180 fiches, 551 mesures, 207 URL HTTP 200 | Validateur Python 100 % PASS, 0 lien mort/proxy, double audit Fidélité + Neutralité comparative inter-familles PASS |
+| **Phase 3 · Intégration UI Politique, Panorama & Mixage** *(✅ close)* | Brancher les partis dans le Lecteur, le Configurateur et le Panorama 18×10 | Étiquettes masquées/affichables + « Tout afficher », chargement & mixage de partis, Boussole de proximité sans renormalisation, **Matrice interactive 18×10 + Carte de proximité 2D** | 29 tests web PASS, build propre, QA visuelle 20 captures desktop/mobile + `jury-editorial` SOLID |
+| **Phase 4 · V3 & Vie du corpus 2027** *(planifiée, non engagée)* | Suivre les vrais programmes 2027 et enrichir les variantes | Mise à jour incrémentale des millésimes ; **V3** : création de nouvelles variantes pour les grandes propositions hors-spectre | Re-validation automatique + re-contrôle HTTP |
 
 > **Pourquoi cet ordre strict (-1 → 0 → 1 → 2 → 3) ?**  
 > 1) La **Phase -1** garantit que les 72 variantes et la synthèse reflètent de vraies visions de société avant de construire l'UX et le mapping politique dessus ; 2) la **Phase 1** assainit l'interface avant d'y injecter la couche partisane ; 3) chaque phase est testable indépendamment.
@@ -334,7 +334,7 @@ Règle d'or : **aucun agent ne s'auto-audite**, tout auditeur travaille en **lec
 
 ### Décisions actées pour la V2
 - **Phase -1 préalable** : audit indépendant thème par thème (reset de contexte, sur paquets compacts) + audit synthèse, puis porte de gouvernance du coordinateur vérifiant la cohérence des `thinking_effort` avant toute boucle Étape 1 / Étape 2 différentielle.
-- **Périmètre politique** : 9–10 partis (RN / Marine Le Pen, Reconquête, Nouvelle Énergie, DLF / Nicolas Dupont-Aignan sous réserve d'apport distinctif, LR, Renaissance, Horizons, PS, PCF, LFI) — **sans étiquette de camp idéologique**, avec **codes couleurs usuels** et **fallback 2022 explicitement mentionné** si 2027 absent.
+- **Périmètre politique** : 10 partis (RN / Marine Le Pen, Reconquête, Nouvelle Énergie, DLF / Nicolas Dupont-Aignan — retenu et maintenu, LR, Renaissance, Horizons, PS, PCF, LFI) — **sans étiquette de camp idéologique**, avec **codes couleurs usuels** et **fallback 2022 explicitement mentionné** si 2027 absent.
 - **Visibilité des étiquettes** : masquées et affichables dans *Mon programme* et *Thèmes* (avec bouton « Tout afficher ») ; visibles directement dans l'exploration des programmes des partis.
 - **Modélisation** : pas de nouvelles variantes en V2 ; support des **positionnements hybrides pondérés (`x % V_a + y % V_b`)** avec estimation budgétaire interpolée affichée telle quelle ; ajout d'une **vue Panorama 18 thèmes × 9–10 partis** (matrice interactive + carte de proximité 2D).
 - **UX & Unités** : progression systématique **du simple vers le compliqué** ; **sélecteur d'unité** (défaut `Md€/an`).

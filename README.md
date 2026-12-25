@@ -1,6 +1,6 @@
 # Vision France · Programme 2027–2037
 
-Que change un choix de politique publique pour les autres secteurs, qui en supporte le coût et quelles décisions restent à prendre ? Vision France propose **18 dossiers, 4 variantes par thème et 4 programmes** pour explorer ces questions. Vous pouvez aussi composer votre propre sélection.
+Que change un choix de politique publique pour les autres secteurs, qui en supporte le coût et quelles décisions restent à prendre ? Vision France V2 propose **18 dossiers, 4 variantes par thème, 4 scénarios analytiques et 180 fiches sourcées couvrant 10 acteurs politiques (551 mesures)** pour explorer ces questions, comparer les positions et composer ou mixer votre propre programme.
 
 L’horizon politique va jusqu’en 2037. **Les comptes annuels s’arrêtent en 2032.** Pour une première lecture sans installation, ouvrez la [synthèse courte](synthese/_resume.md) ou les [quatre scénarios détaillés](synthese/scenarios-globaux.md).
 
@@ -20,10 +20,10 @@ Sous macOS ou Linux, remplacez `npm.cmd` par `npm`. La première installation n�
 
 ## Essayer un arbitrage en cinq minutes
 
-1. Dans **Cockpit & Qualité**, ouvrez *Logement et urbanisme*. Le **Lecteur** présente le diagnostic, les quatre variantes, leurs critiques et les sources. Repérez qui bénéficie de chaque mesure et qui en paie le prix.
-2. Dans **Programme à la carte**, chargez le premier scénario. Changez uniquement la variante du logement. Ouvrez *Détail du budget* et les alertes pour voir ce que votre choix modifie.
-3. Dans **Interdépendances**, examinez les liens du logement avec les autres thèmes. Une condition suspensive exige une décision ou une preuve avant d’engager la mesure concernée.
-4. Dans **Comparaison**, retrouvez les quatre programmes publiés. Leurs courbes nationales ne s’appliquent pas à votre sélection personnalisée. Le site recalcule son budget sectoriel et ses alertes.
+1. Depuis **Accueil**, ouvrez **Thèmes** et choisissez *Logement et urbanisme*. Le lecteur présente d’abord l’essentiel (qui gagne, qui paie, ordre de grandeur), puis les mécanismes, critiques et sources à la demande. Les positions des partis sont masquées par défaut et affichables au choix.
+2. Dans **Mon programme**, démarrez de zéro, d’un scénario analytique (P1–P4) ou d’un acteur politique. Mixez les choix thème par thème, annulez librement et ouvrez la **Boussole** pour mesurer le recouvrement avec les scénarios et les partis, ainsi que les alertes et le budget recalculé.
+3. Dans **Comparer**, confrontez les quatre scénarios publiés (et leur *Stress-test macro 2027–2032* séparé) ou ouvrez **Programmes des partis** pour explorer le **Panorama 18×10** (ou le face-à-face à 2 acteurs sur mobile) et la **Carte de proximité 2D** (accompagnée d’une liste accessible équivalente).
+4. Dans **Méthode & Audit**, consultez la transparence des sources, le glossaire, les notes d’audit et le graphe complet des 1 139 interdépendances.
 
 ## Comparer les quatre programmes
 
@@ -43,6 +43,7 @@ Chaque programme retient une variante par thème. Les quatre passent les contrô
 - **Qui paie ?** Les simulations supposent des hausses de la contribution sociale généralisée (CSG) sur les revenus d’activité et de la TVA, ainsi qu’une moindre revalorisation des pensions. Ces décisions restent à voter. Le [registre de financement](synthese/registre-financement.md) détaille les calculs et les conditions.
 - **Que reste-t-il à emprunter ?** Le déficit public inclut aussi les comptes existants, les intérêts et les effets sur l’activité. Les quatre simulations dépassent 3 % du produit intérieur brut en 2029 et la dette augmente encore en 2032. Les courbes de taux montrent ce qui se passerait si l’État empruntait plus cher.
 - **Que vaut un verdict `SOLID` ?** Un jury d’agents d’IA a évalué la documentation selon [cinq critères](scripts/jury_editorial.md). Le verdict laisse ouvertes les décisions politiques et la vérification des hypothèses. Sur 72 chiffrages, 71 restent des ordres de grandeur et un repose sur une extrapolation. Un lien accessible ne garantit pas que la source démontre le propos.
+- **Comment lire la couche politique ?** Aucun parti ne reçoit de note ni d’étiquette idéologique. Les noms des partis restent masqués par défaut dans *Thèmes* et *Mon programme*. Les rattachements pondérés affichent toujours la part **hors spectre** ; la Boussole ne renormalise pas les poids et l’estimation budgétaire interpolée d’un hybride n’apparaît que si la couverture dépasse strictement 50 %.
 
 ## Pour aller plus loin
 

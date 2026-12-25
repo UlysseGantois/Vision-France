@@ -139,6 +139,13 @@
       "write_access": false,
       "search": false,
       "description": "Tâches légères de classification, vérification rapide ou formatage minimal."
+    },
+    "sync_docs": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "write_access": false,
+      "search": false,
+      "description": "Synchronisation chirurgicale des documents Markdown racine (hors AGENTS.md) en fin de phase validée."
     }
   },
   "agent_to_role": {
@@ -151,6 +158,7 @@
     "auditeur-interdependances": "synthese_macro",
     "economiste-macro": "synthese_macro",
     "assembleur-programmes": "synthese_macro",
-    "journal-phase": "micro_triage"
+    "journal-phase": "micro_triage",
+    "sync-docs-phase": "sync_docs"
   }
 }
