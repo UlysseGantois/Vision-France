@@ -1,4 +1,4 @@
-# Vision France V3 · Roadmap, Méthode d'Intégration Philosophique & Architecture Multi-Agents
+# Visions France V3 · Roadmap, Méthode d'Intégration Philosophique & Architecture Multi-Agents
 
 > **Statut** : feuille de route V3 consolidée après contre-audit contradictoire indépendant (aucune implémentation V3 démarrée ; **porte Go/No-Go V3-0 requise avant toute exécution**).  
 > **Branche V3** : `feat/v3-extension-spectre` (ouverte depuis `main`, hébergeant également `web/wrangler.jsonc` pour Cloudflare Workers Static Assets).  
@@ -8,9 +8,9 @@
 
 ## 0. Boussole philosophique de la V3 : indépendance des visions, parcimonie et probité budgétaire
 
-Vision France **n'est pas un comparateur ou un catalogue de programmes électoraux**. Par construction ([AGENTS.md](AGENTS.md) § 1), le corpus repose sur des **visions politico-philosophiques cohérentes** déduites par principes premiers (incitations économiques, démographie, physique/énergie, capacités administratives, droit). Les programmes des partis viennent ensuite se projeter dans cet espace — **jamais l'inverse**.
+Visions France **n'est pas un comparateur ou un catalogue de programmes électoraux**. Par construction ([AGENTS.md](AGENTS.md) § 1), le corpus repose sur des **visions politico-philosophiques cohérentes** déduites par principes premiers (incitations économiques, démographie, physique/énergie, capacités administratives, droit). Les programmes des partis viennent ensuite se projeter dans cet espace — **jamais l'inverse**.
 
-**Principe d'indépendance substantielle** : toute variante Vision France doit conserver sa pleine justification intellectuelle si l'ensemble des programmes partisans disparaît du corpus. Les fiches politiques servent uniquement à détecter des arbitrages absents et à éprouver le pouvoir discriminant des visions. **Le taux de couverture ne commande ni l'ouverture, ni la conservation, ni la suppression d'une variante.**
+**Principe d'indépendance substantielle** : toute variante Visions France doit conserver sa pleine justification intellectuelle si l'ensemble des programmes partisans disparaît du corpus. Les fiches politiques servent uniquement à détecter des arbitrages absents et à éprouver le pouvoir discriminant des visions. **Le taux de couverture ne commande ni l'ouverture, ni la conservation, ni la suppression d'une variante.**
 
 Quatre garde-fous non négociables gouvernent la V3 :
 1. **Parcimonie radicale (0 à 9 ajouts max, aucun quota minimal)** : la majorité stricte des 18 thèmes reste à **4 variantes**. Le plafond indicatif est fixé à **0 à 9 nouvelles variantes** sur l'ensemble du corpus (au plus 7 thèmes enrichis, dont au maximum 2 thèmes passant à 6 variantes ; la possibilité de n'ajouter aucune variante sur un thème est explicitement assumée).
@@ -86,7 +86,7 @@ Avant toute autorisation d'ajout de variante, amender explicitement :
 ## 3. Chantier 1 · Protocole V3 en 4 étapes : Qualification formelle, Exclusions falsifiables, Contrats de proximité séparés & Conception indépendante
 
 ### 3.1 Rejet de l'optimisation aveugle et rôle exact des outils déterministes
-Un *clustering* automatique ou une maximisation mécanique du taux de couverture fabriquerait des variantes composites incohérentes (« effet Frankenstein ») et détournerait Vision France de sa méthode par principes premiers. Les scripts déterministes en V3 servent exclusivement à : (1) extraire et versionner les paquets de mesures, (2) contrôler les incompatibilités non compensables et l'analyse de sensibilité, et (3) fournir un **outil d'aide au diagnostic** soumis à l'arbitrage humain — **jamais une boîte noire qui décide l'ouverture d'une variante**.
+Un *clustering* automatique ou une maximisation mécanique du taux de couverture fabriquerait des variantes composites incohérentes (« effet Frankenstein ») et détournerait Visions France de sa méthode par principes premiers. Les scripts déterministes en V3 servent exclusivement à : (1) extraire et versionner les paquets de mesures, (2) contrôler les incompatibilités non compensables et l'analyse de sensibilité, et (3) fournir un **outil d'aide au diagnostic** soumis à l'arbitrage humain — **jamais une boîte noire qui décide l'ouverture d'une variante**.
 
 ### 3.2 Le protocole opérationnel V3-0 (4 étapes auditables)
 

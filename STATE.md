@@ -1,4 +1,4 @@
-# Vision France · État du projet au 25 décembre 2026
+# Visions France · État du projet au 25 décembre 2026
 
 **L’application V2 permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** Le corpus analytique de référence (`7a1bfa9`) et ses comptes 2027–2032 restent intacts et reproductibles ; la couche politique (`politique/`) et l’interface V2 (Phases −1 à 3) sont achevées, validées (`b02167b`) et fusionnées sur `main`. Le cadrage V3 est consolidé dans [ROADMAP.md](ROADMAP.md) pour la branche `feat/v3-extension-spectre` (aucune implémentation V3 engagée).
 

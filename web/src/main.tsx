@@ -97,7 +97,7 @@ function useNavigation() {
     return () => window.removeEventListener('hashchange', navigate)
   }, [])
   useLayoutEffect(() => {
-    document.title = title(visit.route) + ' · Vision France'
+    document.title = title(visit.route) + ' · Visions France'
     if (visit.trigger?.getClientRects().length) visit.trigger.focus({ preventScroll: true })
     else main.current?.focus({ preventScroll: true })
     window.scrollTo(0, visit.position)
@@ -131,7 +131,7 @@ function Header({ page }: { page: Page }) {
     if (!e.currentTarget.contains(e.relatedTarget)) showMenu(false)
   }}>
     <div className="mast-inner">
-      <a className="brand" href="#accueil" onClick={() => showMenu(false)}><i aria-hidden="true"/>Vision France</a>
+      <a className="brand" href="#accueil" onClick={() => showMenu(false)}><i aria-hidden="true"/>Visions France</a>
       <button ref={button} className="menu plain" aria-controls="navigation" aria-expanded={menu}
         aria-label={(menu ? 'Fermer le menu' : 'Menu') + ' · ' + (active === 'introuvable' ? 'Page introuvable' : pages[active])}
         onClick={() => showMenu(!menu)}>
@@ -239,7 +239,7 @@ function App() {
     </main>
     <PositionDrawer/>
     </PoliticsProvider>
-    <footer><span>Vision France · 2027–2037</span>
+    <footer><span>Visions France · 2027–2037</span>
       <a href="#methode">Méthode &amp; Audit</a>
       <button className="plain" onClick={() => { main.current?.focus(); window.scrollTo(0, 0) }}>Haut de page ↑</button>
     </footer>

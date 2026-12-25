@@ -115,9 +115,9 @@ export function ModelBudget({ position, theme }: PositionProps) {
     : link.mode === 'hybride_pondere' ? 'Il faut une couverture supérieure à 50 % et une estimation publiée.'
     : 'Aucune option chiffrable pour cette position.'}</p>
   return <div className="model-budget">
-    {estimate && <p>{link.chiffrage_interpole?.mention}</p>}
+    {estimate && <p>{link.chiffrage_interpole?.mention.replace('Vision France', 'Visions France')}</p>}
     <table>
-      <caption>Vision France · Md€ constants 2026/an à 5 ans</caption>
+      <caption>Visions France · Md€ constants 2026/an à 5 ans</caption>
       <thead><tr><th scope="col">Flux</th>{levels.map(l => <th key={l} scope="col">{bounds[l]}</th>)}</tr></thead>
       <tbody>{flows.map(f => <tr key={f}><th scope="row">{flowNames[f]}</th>
         {levels.map(l => <td key={l}>{number(budget[f][l])}</td>)}</tr>)}</tbody>

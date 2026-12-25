@@ -219,7 +219,7 @@ export function Configurator({ relations, previewId, onPreviewClose, themeId }: 
         : 'Aucune correction ne s’applique au périmètre chiffré. ')}
       {partial && 'Couverture partielle. '}
       {partialRelations && 'Les relations certaines et les corrections couvrent uniquement les options entières. '}
-      {interpolated.size > 0 && 'Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes. '}
+      {interpolated.size > 0 && 'Estimation pondérée à partir des variantes Visions France, hors mesures non couvertes. '}
       <button className="plain" onClick={() => toggle('budget')}>{partial ? 'Voir le montant et les exclusions' : 'Comprendre le montant'}</button>
     </p>}
     {!empty && <div className="programme-actions programme-links">

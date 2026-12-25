@@ -1,4 +1,4 @@
-"""Point d'entrée de l'explorateur Vision France."""
+"""Point d'entrée de l'explorateur Visions France."""
 
 import sys
 from collections import Counter
@@ -371,7 +371,7 @@ def map_view(data, engine, programs):
     document(data, "rapport-interdependances.md", "Rapport sur les interdépendances")
 
 
-st.set_page_config(page_title="Vision France · Programme 2027–2037", page_icon=":material/hub:", layout="wide")
+st.set_page_config(page_title="Visions France · Programme 2027–2037", page_icon=":material/hub:", layout="wide")
 st.html("""
 <style>
 .st-key-identity {border-inline-start: .25rem solid #427ace; padding-inline-start: .85rem;}
@@ -386,7 +386,7 @@ try:
     programs = {p["id"]: p for p in data.programs}
     with st.sidebar:
         with st.container(key="identity", gap="xsmall"):
-            st.title("Vision France", anchor=False)
+            st.title("Visions France", anchor=False)
             st.caption("Programme présidentiel · 2027–2037")
         theme = st.selectbox("Explorer un thème", list(data.themes), format_func=data.labels.__getitem__,
                              key="theme", on_change=switch_to_explorer, required=True)

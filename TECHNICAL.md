@@ -1,6 +1,6 @@
-# Vision France · Architecture et fonctionnement du code
+# Visions France · Architecture et fonctionnement du code
 
-Ce guide décrit le code de **Vision France V2** (Phases −1 à 3 closes sur la branche `feat/v2-recadrage-ux-politique`, corpus analytique de référence `7a1bfa9` inchangé). Les pistes V3 décrites dans la [feuille de route](ROADMAP.md) restent hors périmètre actuel. Pour simplement ouvrir le site, voir le [guide de démarrage](README.md).
+Ce guide décrit le code de **Visions France V2** (Phases −1 à 3 closes sur la branche `feat/v2-recadrage-ux-politique`, corpus analytique de référence `7a1bfa9` inchangé). Les pistes V3 décrites dans la [feuille de route](ROADMAP.md) restent hors périmètre actuel. Pour simplement ouvrir le site, voir le [guide de démarrage](README.md).
 
 **Le site fonctionne en deux temps.** Avant publication, Python lit les dossiers, vérifie les calculs et prépare des fichiers JSON. Après publication, React charge ces fichiers et calcule les effets d’une sélection libre dans le navigateur. Les trajectoires nationales des quatre programmes, plus complexes, sont calculées à l’avance.
 

@@ -1,4 +1,4 @@
-# Vision France V2 · Spécification de lecture et de navigation
+# Visions France V2 · Spécification de lecture et de navigation
 
 **Phase 0 · Proposition soumise à validation avant implémentation.** La phase 1 organise les parcours et les indicateurs du corpus analytique. La phase 2 valide les sources et les rattachements politiques. Les fonctions marquées **phase 3** deviennent visibles après cette validation. En phase 1, omettre leurs commandes et leurs libellés, y compris à l’accueil. Aucun écran d’attente pour une fonction future.
 
@@ -8,7 +8,7 @@ Références de conception · [Feuille de route, §§ 2 à 5 et 7 à 8](../ROADM
 
 ## 1. S’orienter entre les cinq vues
 
-Quatre destinations principales dans cet ordre, puis un lien secondaire **Méthode & Audit** dans l’en-tête et le pied de page. La marque « Vision France » mène à l’accueil. La destination active est soulignée et porte `aria-current="page"` jusque dans ses sous-vues. Aucun onglet technique supplémentaire dans la navigation générale.
+Quatre destinations principales dans cet ordre, puis un lien secondaire **Méthode & Audit** dans l’en-tête et le pied de page. La marque « Visions France » mène à l’accueil. La destination active est soulignée et porte `aria-current="page"` jusque dans ses sous-vues. Aucun onglet technique supplémentaire dans la navigation générale.
 
 | Destination et adresse canonique | Première action | Passerelle et retour |
 |---|---|---|
@@ -173,7 +173,7 @@ Donner priorité à 2027, puis identifier précisément les textes récents, pro
 | `hors_spectre` | « Hors spectre » avec détail de la proposition | Conserver la position et signaler l’absence d’équivalent chiffrable dans le corpus. |
 | `non_documente` | « Non documenté », aucune mesure et `millesime_source` à `null` en l’absence de pièce | Laisser le thème à compléter, sans inférer une opposition, une position neutre ou un coût nul. |
 
-Les poids désignent des parts de rattachement, jamais une probabilité ni un jugement sur le parti. Afficher le reliquat `hors_spectre_pct` séparément, sans le redistribuer. Pour une position documentée, poids et reliquat totalisent 100 %. Pour `non_documente`, le reliquat `null` indique une part inconnue. Pour l’hybride éligible, montrer la formule de chaque montant, somme des montants des variantes multipliés par leurs poids divisés par 100. Ajouter **« Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes »**. Préserver séparément le chiffrage publié par l’acteur et celui du modèle.
+Les poids désignent des parts de rattachement, jamais une probabilité ni un jugement sur le parti. Afficher le reliquat `hors_spectre_pct` séparément, sans le redistribuer. Pour une position documentée, poids et reliquat totalisent 100 %. Pour `non_documente`, le reliquat `null` indique une part inconnue. Pour l’hybride éligible, montrer la formule de chaque montant, somme des montants des variantes multipliés par leurs poids divisés par 100. Ajouter **« Estimation pondérée à partir des variantes Visions France, hors mesures non couvertes »**. Préserver séparément le chiffrage publié par l’acteur et celui du modèle.
 
 **Contrat de lecture des fiches.** Le fichier d’un acteur regroupe les fiches par thème dans un tableau. Appliquer le [schéma](../schemas/alignement_politique.schema.json) à chaque fiche, avec contrôle des formats. Le pilote porte sur trois thèmes. En édition complète, vérifier une seule occurrence de chacun des 18 identifiants officiels et le même `acteur_id` dans tout le fichier. Un fichier incomplet ou invalide déclenche l’état « Données indisponibles ». Seule une fiche explicitement `non_documente` autorise le libellé « Non documenté ».
 

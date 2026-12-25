@@ -1,6 +1,6 @@
-# Vision France · Programme 2027–2037
+# Visions France · Programme 2027–2037
 
-Que change un choix de politique publique pour les autres secteurs, qui en supporte le coût et quelles décisions restent à prendre ? Vision France V2 propose **18 dossiers, 4 variantes par thème, 4 scénarios analytiques et 180 fiches sourcées couvrant 10 acteurs politiques (551 mesures)** pour explorer ces questions, comparer les positions et composer ou mixer votre propre programme.
+Que change un choix de politique publique pour les autres secteurs, qui en supporte le coût et quelles décisions restent à prendre ? Visions France V2 propose **18 dossiers, 4 variantes par thème, 4 scénarios analytiques et 180 fiches sourcées couvrant 10 acteurs politiques (551 mesures)** pour explorer ces questions, comparer les positions et composer ou mixer votre propre programme.
 
 L’horizon politique va jusqu’en 2037. **Les comptes annuels s’arrêtent en 2032.** Pour une première lecture sans installation, ouvrez la [synthèse courte](synthese/_resume.md) ou les [quatre scénarios détaillés](synthese/scenarios-globaux.md).
 
