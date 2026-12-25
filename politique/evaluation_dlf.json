@@ -1,0 +1,143 @@
+{
+  "acteur_id": "dlf",
+  "comparateur_id": "rn",
+  "statut_pilote": "retenu",
+  "date_consultation": "2026-12-24",
+  "perimetre": "Fiches DLF du cycle 2027 comparées aux textes parlementaires RN de 2024 et 2025 et au contre-budget pour 2026. Les contrôles complémentaires sur les législatives 2024 éclairent les convergences sans modifier les poids des fiches.",
+  "methode": "web/DESIGN_SPEC.md § 6. Pour chaque thème comparable, somme des minimums par identifiant de variante commun. Moyenne arithmétique à poids égaux, sans compter ni redistribuer les reliquats. Exclusion en cas de choix absent, de thème non documenté ou entièrement hors spectre pour au moins un acteur.",
+  "themes_comparables": 2,
+  "themes_exclus": 1,
+  "recouvrement_pct": 3.0,
+  "interpretation": "En fiscalité, la bascule production-consommation contribue pour min(6, 13) = 6 points. Aucun identifiant commun sur le travail et les retraites. La moyenne de 3 % décrit la part des variantes couverte en commun sur deux thèmes. Les reliquats élevés et les millésimes différents interdisent d’en déduire un taux global d’opposition.",
+  "mesures_distinctives": {
+    "nombre": 2,
+    "total_examine": 11,
+    "references": [
+      "06-travail-retraites/M2",
+      "12-fiscalite-finances-publiques/M3"
+    ],
+    "critere": "Convention prudente du pilote. Compter une mesure DLF une seule fois si aucune de ses familles d’instruments ne se retrouve dans les pièces RN examinées. Écarter du compte toute convergence même partielle, y compris si le champ, le bénéficiaire ou le paramètre diffère. Une absence dans ces textes ne démontre ni exclusivité nationale ni opposition du RN."
+  },
+  "themes": [
+    {
+      "theme_id": "01-energie-climat",
+      "poids_dlf_pct": {
+        "renouvellement-nucleaire-en-serie": 17
+      },
+      "poids_rn_pct": {},
+      "comparable": false,
+      "recouvrement_pct": null,
+      "mesures_dlf": [
+        {
+          "mesure_id": "M1",
+          "repere_rn": "RN M3 et législatives p. 4",
+          "distinctive": false,
+          "constat": "La sortie des règles européennes de prix figure dans les deux corpus. DLF ajoute le monopole d’EDF et un tarif national de 110 €/MWh dans le plan, contre 100 €/MWh dans le livret. La fiche RN privilégie la TVA."
+        },
+        {
+          "mesure_id": "M2",
+          "repere_rn": "RN M1 et législatives p. 8",
+          "distinctive": false,
+          "constat": "La fiche RN vise la puissance du parc existant. Le texte de 2024 prévoit aussi des EPR et des petits réacteurs, deux filières présentes chez DLF."
+        },
+        {
+          "mesure_id": "M3",
+          "repere_rn": "RN M2",
+          "distinctive": false,
+          "constat": "Les deux réduisent le soutien public aux renouvelables. DLF vise des aides à l’installation éolienne et solaire, le RN des tarifs de rachat."
+        }
+      ],
+      "motif_exclusion": "Les trois mesures de la fiche RN sont entièrement hors spectre. Les convergences documentaires restent examinées."
+    },
+    {
+      "theme_id": "06-travail-retraites",
+      "poids_dlf_pct": {
+        "vie-active-prolongee": 13
+      },
+      "poids_rn_pct": {
+        "retraite-soixante-deux-ans": 67
+      },
+      "comparable": true,
+      "recouvrement_pct": 0,
+      "mesures_dlf": [
+        {
+          "mesure_id": "M1",
+          "repere_rn": "Législatives p. 4 et contre-budget p. 7",
+          "distinctive": false,
+          "constat": "Le RN mentionne le cumul pour les médecins et infirmiers et l’indexation des retraites. Chez DLF, 62 à 67 ans désigne la plage de cumul. En déduire un âge légal de départ serait erroné."
+        },
+        {
+          "mesure_id": "M2",
+          "repere_rn": "RN M1 et M2",
+          "distinctive": true,
+          "constat": "DLF propose un fonds public de retraite complémentaire doté de 10 000 € par nouveau-né français. Le texte RN examiné modifie les paramètres de la répartition, avec 62 ans et 168 trimestres. La dotation à la naissance est sans équivalent identifié dans les pièces RN examinées."
+        },
+        {
+          "mesure_id": "M3",
+          "repere_rn": "RN M3 et législatives p. 8",
+          "distinctive": false,
+          "constat": "Les deux mobilisent les cotisations. DLF vise un SMIC net de 1 600 € par baisse dégressive des cotisations salariales. Le RN cible les apprentis et évoque ailleurs les cotisations patronales conditionnées aux hausses salariales."
+        },
+        {
+          "mesure_id": "M4",
+          "repere_rn": "RN M3",
+          "distinctive": false,
+          "constat": "L’exonération de cotisations salariales est commune. Les assiettes diffèrent, jusqu’à 300 heures supplémentaires chez DLF et rémunération des apprentis dans la fiche RN."
+        }
+      ]
+    },
+    {
+      "theme_id": "12-fiscalite-finances-publiques",
+      "poids_dlf_pct": {
+        "consolidation-structurelle-depense": 19,
+        "bascule-production-consommation": 6
+      },
+      "poids_rn_pct": {
+        "bascule-production-consommation": 13
+      },
+      "comparable": true,
+      "recouvrement_pct": 6,
+      "mesures_dlf": [
+        {
+          "mesure_id": "M1",
+          "repere_rn": "Législatives p. 11",
+          "distinctive": false,
+          "constat": "Les deux allègent les donations familiales. DLF associe à cette mesure une exonération successorale sur la résidence principale."
+        },
+        {
+          "mesure_id": "M2",
+          "repere_rn": "RN M2",
+          "distinctive": false,
+          "constat": "La baisse des impôts de production est commune. Le RN cite la CFE, la CVAE et la C3S. DLF y associe un crédit d’impôt au réinvestissement."
+        },
+        {
+          "mesure_id": "M3",
+          "repere_rn": "RN M3 et contre-budget p. 7",
+          "distinctive": true,
+          "constat": "DLF répartit le bénéfice consolidé des multinationales au prorata des ventes en France. Le RN taxe notamment les rachats d’actions. Aucune clé comparable de répartition du bénéfice mondial n’a été identifiée dans les pièces RN examinées."
+        },
+        {
+          "mesure_id": "M4",
+          "repere_rn": "RN M4 et contre-budget p. 7",
+          "distinctive": false,
+          "constat": "Les deux réduisent les moyens publics de certains organismes. DLF supprime des structures et des subventions. Le RN baisse des dotations et des financements d’agences."
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "fiches": [
+      "alignements/rn.json",
+      "alignements/dlf.json"
+    ],
+    "inventaire": "sources/pilote_2a_inventaire.json",
+    "renvois": "M1 à M4 suivent l’ordre des mesures du thème. Le plan économique DLF et le contre-budget RN sont référencés dans l’inventaire.",
+    "controle_complementaire": {
+      "titre": "Rassemblement national, élections législatives de juin 2024, p. 4, 8 et 11",
+      "url": "https://www.rassemblementnational.fr/documents/202406-programme.pdf",
+      "http": 200
+    }
+  },
+  "recommandation": "Proposer le maintien de DLF pour les deux instruments distinctifs documentés, sous réserve du contre-audit de neutralité et de la décision de l’utilisateur. Réexaminer la comparaison lorsqu’un programme RN 2027 daté sera disponible.",
+  "decision_utilisateur": "maintenu"
+}

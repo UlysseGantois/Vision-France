@@ -1,0 +1,346 @@
+{
+  "phase": "2A",
+  "date_consultation": "2026-12-24",
+  "perimetre": "Neuf fiches. M1 à M4 renvoient à l’ordre des mesures dans chaque fiche. Les localisations précises figurent dans mesures_phares[].source.",
+  "selection": {
+    "priorite": "Programme 2027 puis textes publics récents et, à défaut seulement, source de 2022 signalée. Aucun repli sur 2022 dans cet échantillon.",
+    "rn": "Aucun programme présidentiel 2027 daté identifié à la consultation. Propositions parlementaires et contre-budget 2026, sans présumer leur adoption ni leur reconduction en 2027.",
+    "lfi": "Livre-programme du 6 novembre 2026 et annexe budgétaire de campagne. La date des chapitres est celle du livre.",
+    "dlf": "Programme économique et plan de financement présentés en novembre 2026 pour la présidentielle de 2027.",
+    "chiffrage": "Montants et rendements annoncés par les auteurs. Un objectif quantitatif ou une seule étape chiffrée ne suffit pas à chiffrer une mesure entière. Les estimations Vision France restent séparées."
+  },
+  "methodologie_ponderation": {
+    "statut": "Convention de codage du pilote. La répartition dépend de la sélection et du regroupement des mesures. Elle ne décrit ni les priorités budgétaires ni l’intégralité des programmes.",
+    "base": "Poids égal par mesure dans chaque fiche. Si une mesure combine deux leviers distincts, chacun en reçoit la moitié. Une même famille d’instruments compte pour un levier.",
+    "correspondance": "Un levier direct conserve tout son poids. Un mécanisme partiel en conserve la moitié si le champ, le financement ou un paramètre essentiel diffère. Un simple objectif commun ou un instrument absent ne reçoit aucun poids. Tout reliquat reste hors spectre.",
+    "arrondi": "Addition des fractions par variante et du reliquat, puis attribution des points manquants aux plus grands restes. En cas d’égalité, ordre des variantes dans le manifeste puis reliquat.",
+    "degre": "Couverture après arrondi, forte dès 75 %, partielle de 25 à 74 %, éloignée de 1 à 24 %, hors spectre à 0 %. Une absence de texte est non documentée.",
+    "interpolation": "Hybride à couverture strictement supérieure à 50 % uniquement. Aucune des neuf fiches ne remplit cette condition."
+  },
+  "sources": [
+    {
+      "id": "rn-819",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/819",
+      "titre": "Assemblée nationale · groupe RN, sous-amendement 819 tombé",
+      "date_reference": "2025-06-17",
+      "http": 200
+    },
+    {
+      "id": "rn-284",
+      "url": "https://www.assemblee-nationale.fr/dyn/docs/PIONANR5L17B0284.raw",
+      "titre": "Assemblée nationale · groupe RN, proposition de loi 284 rejetée",
+      "date_reference": "2024-09-18",
+      "http": 200
+    },
+    {
+      "id": "rn-budget",
+      "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+      "titre": "Groupe RN · contre-budget pour 2026, date de la conférence en couverture",
+      "date_reference": "2025-10-23",
+      "http": 200
+    },
+    {
+      "id": "lfi-energie",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+      "titre": "La France insoumise · L’Avenir en commun 2027, partie 1, chapitre 3",
+      "date_reference": "2026-11-06",
+      "http": 200
+    },
+    {
+      "id": "lfi-travail",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+      "titre": "La France insoumise · L’Avenir en commun 2027, partie 3, chapitre 1",
+      "date_reference": "2026-11-06",
+      "http": 200
+    },
+    {
+      "id": "lfi-fiscalite",
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+      "titre": "La France insoumise · L’Avenir en commun 2027, partie 2, chapitre 2",
+      "date_reference": "2026-11-06",
+      "http": 200
+    },
+    {
+      "id": "lfi-budget",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/DOSSIER-DE-PRESSE-BUDGET_VF_ST.pdf",
+      "titre": "Jean-Luc Mélenchon · dossier de presse sur les comptes publics, p. 11 et 13–14. Le chemin du fichier indique le mois, le jour de publication de cette annexe reste indéterminé.",
+      "date_reference": "2026-11",
+      "http": 200
+    },
+    {
+      "id": "dlf-plan",
+      "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+      "titre": "Debout la France · programme économique 2027 et plan de financement. Date de présentation publique du projet, le PDF ne précise pas son jour de mise en ligne.",
+      "date_reference": "2026-11-12",
+      "http": 200
+    }
+  ],
+  "justificatifs_de_date": [
+    {
+      "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/restaurer_systeme_retraite_juste_annulation_dernieres_reformes",
+      "objet": "Assemblée nationale · mise en ligne de la proposition 284 et rejet",
+      "http": 200
+    },
+    {
+      "url": "https://melenchon2027.fr/comment-a-ete-concu-le-programme/",
+      "objet": "Campagne de Jean-Luc Mélenchon · parution du livre",
+      "http": 200
+    },
+    {
+      "url": "https://www.debout-la-france.fr/evenement/conference-de-presse-sur-le-projet-economique-le-12-11-2026/",
+      "objet": "Debout la France · conférence sur le projet économique",
+      "http": 200
+    },
+    {
+      "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+      "objet": "Debout la France · livret économique daté du 12 novembre 2026",
+      "http": 200
+    }
+  ],
+  "fiches": [
+    {
+      "acteur_id": "dlf",
+      "theme_id": "01-energie-climat",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "dlf-plan",
+          "verification": "Le plan de financement, p. 3, fixe le tarif à 11 centimes par kWh, soit 110 €/MWh. L’objectif annoncé est de diviser le prix par deux dès la première année. Le tarif ne chiffre pas le coût budgétaire.",
+          "divergence_de_source": "Le livret économique du 12 novembre 2026, p. 3, indique 10 centimes par kWh, soit 100 €/MWh. La fiche suit la pièce complète citée. La date de présentation ne permet pas de déduire laquelle des deux versions prévaut.",
+          "url_livret": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
+        },
+        {
+          "id": "M2",
+          "document": "dlf-plan",
+          "verification": "Le passage prévoit d’accélérer les deux filières sans préciser le nombre de réacteurs ni leur coût."
+        },
+        {
+          "id": "M3",
+          "document": "dlf-plan",
+          "verification": "Le parti inscrit 10 Md€ d’économies par an sur les cinq exercices du plan au titre des subventions éoliennes et solaires.",
+          "chiffrage": "dlf-plan"
+        }
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "06-travail-retraites",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "dlf-plan",
+          "verification": "La tranche de 62 à 67 ans concerne le cumul avec un emploi. Ce passage ne fixe ni âge légal général ni durée de cotisation."
+        },
+        {
+          "id": "M2",
+          "document": "dlf-plan",
+          "verification": "Le parti prévoit 6 Md€ par an pour cette dotation bloquée jusqu’à la retraite. Le rendement net de 4 % constitue une hypothèse.",
+          "chiffrage": "dlf-plan"
+        },
+        {
+          "id": "M3",
+          "document": "dlf-plan",
+          "verification": "Le parti inscrit 3 Md€ par an pour la baisse de cotisations et prévoit une dégressivité afin de limiter les effets de seuil.",
+          "chiffrage": "dlf-plan"
+        },
+        {
+          "id": "M4",
+          "document": "dlf-plan",
+          "verification": "Le texte vise les cotisations salariales. Le coût annoncé progresse de 0,1 à 0,5 Md€ entre les exercices 2027–28 et 2031–32.",
+          "chiffrage": "dlf-plan"
+        }
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "dlf-plan",
+          "verification": "Le parti regroupe successions sur la résidence principale et donations dans une ligne de 1 Md€ en 2027–28 puis 4 Md€ à terme.",
+          "chiffrage": "dlf-plan"
+        },
+        {
+          "id": "M2",
+          "document": "dlf-plan",
+          "verification": "Le plan distingue 5 Md€ annuels sur les impôts de production et 3 puis 4 Md€ pour le crédit lié au réinvestissement.",
+          "chiffrage": "dlf-plan"
+        },
+        {
+          "id": "M3",
+          "document": "dlf-plan",
+          "verification": "La répartition du bénéfice imposable dépend des ventes en France. Le parti prévoit 6 Md€ puis 10 Md€ de recettes annuelles.",
+          "chiffrage": "dlf-plan"
+        },
+        {
+          "id": "M4",
+          "document": "dlf-plan",
+          "verification": "Le parti attribue à terme 20 Md€ aux agences, 10 Md€ aux échelons et organismes territoriaux ou consultatifs et 10 Md€ aux subventions associatives.",
+          "chiffrage": "dlf-plan"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "01-energie-climat",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "lfi-energie",
+          "verification": "Le calendrier associe le déploiement des renouvelables à la sobriété et à l’efficacité énergétiques."
+        },
+        {
+          "id": "M2",
+          "document": "lfi-energie",
+          "verification": "La limite de 60 ans porte sur la durée de vie de chaque centrale. Le texte demande aussi l’arrêt du nouveau nucléaire."
+        },
+        {
+          "id": "M3",
+          "document": "lfi-energie",
+          "verification": "Le tarif vise les particuliers, les entreprises, les collectivités et les bailleurs sociaux. La gratuité figure parmi les objectifs sociaux."
+        },
+        {
+          "id": "M4",
+          "document": "lfi-energie",
+          "verification": "Le programme propose de revenir sur la libéralisation des deux marchés et de stopper la privatisation des barrages."
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "06-travail-retraites",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "lfi-travail",
+          "verification": "Le dossier budgétaire, p. 11, attribue 9 Md€ à la seule abrogation immédiate. Le retour à 60 ans et 40 annuités est un objectif de mandat dont le coût complet reste à préciser.",
+          "controle_budgetaire": "lfi-budget"
+        },
+        {
+          "id": "M2",
+          "document": "lfi-travail",
+          "verification": "Le texte prévoit la suppression de la pénalité liée à une durée de cotisation insuffisante."
+        },
+        {
+          "id": "M3",
+          "document": "lfi-travail",
+          "verification": "Ce plancher concerne les salariés, les indépendants et les agriculteurs ayant accompli une carrière complète."
+        },
+        {
+          "id": "M4",
+          "document": "lfi-travail",
+          "verification": "Le texte maintient une référence générale de 35 heures et prévoit la négociation collective pour généraliser les 32 heures."
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "lfi-fiscalite",
+          "verification": "Le dossier budgétaire, p. 14, situe la réforme dans le mandat sans lui attribuer de rendement propre.",
+          "controle_budgetaire": "lfi-budget"
+        },
+        {
+          "id": "M2",
+          "document": "lfi-fiscalite",
+          "verification": "Le programme module l’impôt selon l’emploi des bénéfices. Le dossier budgétaire, p. 14, estime à 3 Md€ les recettes de la réforme de l’impôt sur les sociétés.",
+          "chiffrage": "lfi-budget",
+          "controle_budgetaire": "lfi-budget"
+        },
+        {
+          "id": "M3",
+          "document": "lfi-fiscalite",
+          "verification": "Le dossier budgétaire, p. 13-14, précise le seuil patrimonial et avance 15 Md€ de recettes pour cette taxe.",
+          "chiffrage": "lfi-budget",
+          "controle_budgetaire": "lfi-budget"
+        },
+        {
+          "id": "M4",
+          "document": "lfi-fiscalite",
+          "verification": "Le dossier budgétaire, p. 13, attribue 9 Md€ de recettes à la suppression de la flat tax.",
+          "chiffrage": "lfi-budget",
+          "controle_budgetaire": "lfi-budget"
+        }
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "01-energie-climat",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "rn-819",
+          "verification": "Le dépôt du 17 juin 2025 porte sur une hausse de puissance des réacteurs existants. L’objectif physique de 3 GW ne chiffre pas le coût."
+        },
+        {
+          "id": "M2",
+          "document": "rn-budget",
+          "verification": "Le support de la conférence du 23 octobre 2025, daté en couverture, affiche 7,2 Md€ d’économies pour 2026 sur cette ligne.",
+          "chiffrage": "rn-budget"
+        },
+        {
+          "id": "M3",
+          "document": "rn-budget",
+          "verification": "Le même support du 23 octobre 2025 détaille les cinq énergies et inscrit 10,96 Md€ de baisse de recettes pour 2026.",
+          "chiffrage": "rn-budget"
+        }
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "06-travail-retraites",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "rn-284",
+          "verification": "La proposition mise en ligne le 18 septembre 2024 à 16 h 33 rétablit 62 ans pour les assurés nés à partir de 1955. Le dossier de l’Assemblée confirme la date et le rejet."
+        },
+        {
+          "id": "M2",
+          "document": "rn-284",
+          "verification": "La même proposition publiée le 18 septembre 2024 fixe 42 annuités pour les générations à partir de 1961. Le contre-budget chiffre globalement le lancement d’une réforme, sans isoler ce paramètre."
+        },
+        {
+          "id": "M3",
+          "document": "rn-budget",
+          "verification": "La présentation datée du 23 octobre 2025 évalue le maintien de cette exonération à 0,32 Md€ pour 2026 par rapport au projet gouvernemental.",
+          "chiffrage": "rn-budget"
+        }
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "mesures": [
+        {
+          "id": "M1",
+          "document": "rn-budget",
+          "verification": "Le document de conférence daté du 23 octobre 2025 chiffre la part entière du deuxième enfant à 2,86 Md€ pour 2026.",
+          "chiffrage": "rn-budget"
+        },
+        {
+          "id": "M2",
+          "document": "rn-budget",
+          "verification": "Le tableau du 23 octobre 2025 ventile les suppressions pour 2026 entre CFE (8,8 Md€), CVAE (2,6 Md€) et C3S (4,8 Md€).",
+          "chiffrage": "rn-budget"
+        },
+        {
+          "id": "M3",
+          "document": "rn-budget",
+          "verification": "Le tableau du 23 octobre 2025 inscrit une recette de 8,4 Md€ pour 2026 au titre des rachats d’actions.",
+          "chiffrage": "rn-budget"
+        },
+        {
+          "id": "M4",
+          "document": "rn-budget",
+          "verification": "Le tableau du 23 octobre 2025 attribue 5 Md€ d’économies à la baisse de dotation et désigne les régions et les EPCI.",
+          "chiffrage": "rn-budget"
+        }
+      ]
+    }
+  ]
+}

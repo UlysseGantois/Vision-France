@@ -1,0 +1,848 @@
+[
+  {
+    "acteur_id": "pcf",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Doubler la production d’électricité décarbonée en développant le nucléaire et les renouvelables",
+        "source": "PCF, Fabien Roussel, discours de l’université d’été 2026, passage sur le plan climat Empreinte 2050, avant la présentation du financement.",
+        "date_source": "2026-08-26",
+        "url_primaire": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Sortir du marché européen de l’électricité et créer un pôle public de l’énergie",
+        "source": "PCF, Fabien Roussel, discours de clôture du 40ᵉ congrès, passage sur les prix de l’électricité et du gaz, juste avant les carburants.",
+        "date_source": "2026-07-08",
+        "url_primaire": "https://www.pcf.fr/posts/3aRAPHhjDYkEorg2mlMutT/40e-congres-discours-de-cloture-de-fabien-roussel",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réduire de 30 % les tarifs de l’électricité et du gaz pour les ménages et les entreprises",
+        "source": "PCF, Fabien Roussel, discours de clôture du 40ᵉ congrès, engagement tarifaire dans le passage sur la vie chère.",
+        "date_source": "2026-07-08",
+        "url_primaire": "https://www.pcf.fr/posts/3aRAPHhjDYkEorg2mlMutT/40e-congres-discours-de-cloture-de-fabien-roussel",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "Chaque mesure pèse 1/3. M1 fixe une cible de production commune au nucléaire et aux renouvelables. Le passage ne prévoit ni commande d’une série de réacteurs ni contrat pour implanter des parcs, raccorder des installations ou rémunérer des réserves.",
+        "M2 associe la sortie du marché européen de l’électricité à la création d’un pôle public de l’énergie. Aucune variante ne modifie ainsi les règles du marché ou la propriété des opérateurs. M3 fixe une baisse des tarifs du gaz et de l’électricité pour les ménages et les entreprises. Le dividende climatique verse une somme aux habitants indépendamment de leur consommation future. Les trois tiers restent hors spectre (100 %)."
+      ],
+      "angles_morts": [
+        "Le passage annonçant la baisse de 30 % ne précise pas comment se répartirait son coût entre opérateurs et finances publiques."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Porter le Smic à 2 200 € bruts",
+        "source": "PCF, communiqué sur le budget 2027, deuxième proposition, salaires et pensions, début de la liste des revalorisations.",
+        "date_source": "2026-09-18",
+        "url_primaire": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Indexer les salaires sur l’inflation",
+        "source": "PCF, communiqué sur le budget 2027, deuxième proposition, clause d’indexation qui suit le relèvement du Smic.",
+        "date_source": "2026-09-18",
+        "url_primaire": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Fixer un plancher de pension au niveau du Smic",
+        "source": "PCF, Fabien Roussel, discours de l’université d’été 2026, paragraphe sur les retraités après le passage sur l’échelle mobile des salaires.",
+        "date_source": "2026-08-26",
+        "url_primaire": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir les droits à la retraite à 60 ans et tenir compte de la pénibilité",
+        "source": "PCF, communiqué sur les retraites du 18 novembre 2026, paragraphe qui énumère les propositions du parti avant l’appel à la mobilisation du 19 novembre.",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.pcf.fr/posts/6XZWZfCyYETLTk6KnEdJ4r/le-rn-veut-s-attaquer-a-nos-retraites",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "retraite-soixante-deux-ans",
+          "poids_pct": 6
+        }
+      ],
+      "hors_spectre_pct": 94,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/4. M4 propose à la fois un départ à 60 ans et la prise en compte de la pénibilité. L’âge d’ouverture est un paramètre commun avec la variante à 62 ans. L’écart de deux ans conduit à retenir la moitié du levier d’âge, soit 1/16 de la fiche (6 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 relève le SMIC brut et M2 indexe les salaires sur les prix. Ces deux règles ne modifient pas les allègements qui déterminent le coût d’une promotion. M3 fixe un plancher de pension au niveau du SMIC, sans agir sur l’âge ni sur la durée de cotisation. Ces trois mesures comptent pour 3/4 hors spectre. Dans M4, l’écart d’âge laisse 1/16 hors spectre et la référence à la pénibilité, sans dispositif de reclassement ou d’adaptation des postes dans le passage cité, ajoute 1/8. Le hors spectre atteint 15/16 (94 %)."
+      ],
+      "angles_morts": [
+        "Le communiqué du 18 novembre donne l’âge d’ouverture demandé. La durée de cotisation exigée pour toucher une pension à taux plein reste ouverte."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Engager un plan de 60 milliards d’euros pour l’emploi, la formation et le climat",
+        "source": "PCF, communiqué sur le budget 2027, troisième proposition sur l’investissement, après les salaires et les pensions.",
+        "date_source": "2026-09-18",
+        "url_primaire": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital"
+      },
+      {
+        "intitule": "Accroître la contribution des grandes fortunes, des dividendes et des revenus financiers",
+        "source": "PCF, communiqué sur le budget 2027, paragraphe de financement après les trois propositions, première source de financement.",
+        "date_source": "2026-09-18",
+        "url_primaire": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Conditionner l’octroi des aides publiques aux entreprises",
+        "source": "PCF, communiqué sur le budget 2027, paragraphe de financement après les trois propositions, passage sur les aides aux entreprises.",
+        "date_source": "2026-09-18",
+        "url_primaire": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Mobiliser les banques publiques pour accorder des prêts à taux zéro",
+        "source": "PCF, communiqué sur le budget 2027, fin du paragraphe de financement des trois propositions, passage sur le pôle public bancaire.",
+        "date_source": "2026-09-18",
+        "url_primaire": "https://www.pcf.fr/posts/4OZQ5dIGafhS3Ilbh4NdgA/budget-2027-lecornu-annonce-une-saignee-sociale-au-service-du-capital",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "investissement-public-regle-or",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des quatre mesures pèse 1/4. M1 prévoit une enveloppe d’investissement couvrant notamment l’industrie, les services publics et la rénovation thermique. La part consacrée aux actifs publics et le calendrier des projets restent à préciser. Le plan correspond ainsi partiellement à la programmation quinquennale d’investissements publics, soit 1/8 du total (13 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 nomme des assiettes de financement sans définir de complément d’impôt sur la fortune ou les revenus. M3 subordonne les aides aux entreprises à des critères, sans identifier d’intervention à éteindre. M4 prévoit des prêts bancaires publics à taux zéro, instrument distinct de l’emprunt temporaire de l’État destiné à ses investissements. Ces trois mesures et l’autre moitié de M1 représentent 7/8 hors spectre (87 %)."
+      ],
+      "angles_morts": [
+        "Le communiqué indique le volume d’aides aux entreprises examiné, sans préciser l’économie attendue de l’application des critères."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Orienter 60 % de la commande publique vers des produits fabriqués en France",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu du salon du Made in France · dernier paragraphe, achats publics",
+        "date_source": "2026-11-19",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/1gVyJY9v3zfQB7TbXJS8To/fabien-roussel-a-defendu-la-reindustrialisation-du-pays-au-salon-du-made-in-france",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire produire la nouvelle 2 CV à Poissy dans le cadre d’une planification industrielle",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu du salon du Made in France · premier paragraphe, site automobile de Poissy",
+        "date_source": "2026-11-19",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/1gVyJY9v3zfQB7TbXJS8To/fabien-roussel-a-defendu-la-reindustrialisation-du-pays-au-salon-du-made-in-france",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "planification-nationale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. La cible de 60 % réserve une part de la commande publique à une fabrication sur le territoire français. Le lieu de production, y compris si le fabricant est étranger, rapproche ce levier des achats civils de la variante nationale. La moitié du poids de la mesure lui revient, soit 1/4 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 1/4 hors spectre. L’objectif de 60 % porte sur l’origine des produits achetés, alors que la variante rémunère une capacité critique dont la disponibilité fait l’objet d’une vérification. M2 représente la moitié restante. Le compte rendu désigne une usine, Poissy, et un modèle à produire, la nouvelle 2 CV. Il ne précise pas quel achat public, financement ou droit sur le site donnerait effet au choix de localisation. L’annonce seule ne correspond à aucun mécanisme des variantes."
+      ],
+      "angles_morts": [
+        "Le passage consacré à Poissy laisse ouverte la répartition des investissements de démarrage entre le constructeur et les pouvoirs publics."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Confier la gestion des autoroutes à une entreprise publique à l’expiration des concessions",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu de l’entretien sur BFMTV, « Sur BFMTV, Fabien Roussel veut reconstruire la France du travail » · deuxième paragraphe, gestion des autoroutes",
+        "date_source": "2026-12-16",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/6zESk8akawz0YxDtFEvDlp/sur-bfmtv-fabien-roussel-veut-reconstruire-la-france-du-travail",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Baisser les péages à la fin des concessions autoroutières",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu de l’entretien sur BFMTV, « Sur BFMTV, Fabien Roussel veut reconstruire la France du travail » · deuxième paragraphe, tarifs autoroutiers",
+        "date_source": "2026-12-16",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/6zESk8akawz0YxDtFEvDlp/sur-bfmtv-fabien-roussel-veut-reconstruire-la-france-du-travail",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Proposer une 2 CV électrique produite à Poissy à moins de 10 000 euros",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu de l’entretien sur BFMTV, « Sur BFMTV, Fabien Roussel veut reconstruire la France du travail » · deuxième paragraphe, prix de la voiture électrique",
+        "date_source": "2026-12-16",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/6zESk8akawz0YxDtFEvDlp/sur-bfmtv-fabien-roussel-veut-reconstruire-la-france-du-travail",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Confier le réseau autoroutier à une entreprise publique à l’échéance des concessions change son gestionnaire. La variante routière porte sur la facturation des trajets et ne prévoit aucune reprise des concessions. Ce tiers reste hors spectre.",
+        "M2. La baisse des péages lors de la reprise du réseau joue sur les tarifs autoroutiers. La variante routière instaure un prix sur les kilomètres des poids lourds et les franchissements urbains aux heures saturées. Elle ne comporte aucune baisse générale des péages à l’échéance des contrats. Ce tiers reste hors spectre.",
+        "M3. Le projet de 2 CV électrique fixe un lieu de fabrication et un prix de vente visé. La variante automobile mobilise une aide plafonnée au ménage pour financer son équipement. Le passage sur le modèle de Poissy n’identifie aucune aide à l’acquéreur. Ce dernier tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les autoroutes annonce une baisse des péages sans donner le barème que l’entreprise publique appliquerait."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Construire deux millions de logements en cinq ans, dont un million de logements sociaux",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu du Grand Oral de la FNAIM · premier paragraphe, volumes de construction",
+        "date_source": "2026-12-09",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ajouter 5 milliards d’euros par an aux crédits de rénovation des logements",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu du Grand Oral de la FNAIM · premier paragraphe, financement de la rénovation",
+        "date_source": "2026-12-09",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans"
+      },
+      {
+        "intitule": "Encadrer les loyers en zone tendue",
+        "source": "Fabien Roussel, candidat du PCF, site de campagne 2027, compte rendu du Grand Oral de la FNAIM · second paragraphe, locataires",
+        "date_source": "2026-12-09",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "subsidiarite-incitative",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 prévoit un supplément annuel de crédits de rénovation. Cette répétition du financement rejoint la programmation de la rénovation de la variante de subsidiarité. Le passage ne précise pas la durée de l’engagement. Un sixième de la fiche revient à cette variante et un sixième reste hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 répartit un objectif national de construction entre le parc privé et le parc social. La part sociale n’impose aucune proportion de logements abordables à l’échelle de chaque grande opération publique. Ce tiers reste hors spectre.",
+        "M3 encadre les loyers en zone tendue. Les mécanismes de surloyer du thème concernent le parc social et les variantes du thème ne décrivent aucun plafonnement des loyers privés en zone tendue. Ce tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les crédits de rénovation ne donne pas leur répartition entre le parc privé et le parc social."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Recruter 90 000 enseignants pour réduire les effectifs par classe et assurer les remplacements",
+        "source": "Fabien Roussel, présidentielle 2027, Nos propositions · Recrutement de 90 000 enseignantes et enseignants",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir 300 000 places supplémentaires dans l’enseignement supérieur public",
+        "source": "Fabien Roussel, présidentielle 2027, Nos propositions · Création de 300 000 places dans l’enseignement supérieur",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "garantie-territoriale-parcours",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 recourt à un même levier de recrutement pour alléger les classes, assurer les remplacements et soutenir les élèves en difficulté. Affecter des enseignants aux remplacements rejoint le volet personnel de la garantie territoriale. La proposition ne précise ni équipe mobile commune à plusieurs établissements ni organisation par bassin. La correspondance partielle vaut un quart de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "Le quart de M1 qui reste hors spectre traduit le champ plus large de ces recrutements. La réduction des effectifs et le soutien mentionné ne définissent pas de séances de tutorat intensif. M2 augmente la capacité d’accueil du supérieur public. Ouvrir des places dans les formations choisies n’organise ni passerelle scientifique ni semestre partagé entre établissements. La moitié de la fiche correspondant à M2 reste hors spectre."
+      ],
+      "angles_morts": [
+        "Dans la proposition de recrutement, la part des postes qui serait consacrée aux remplacements reste indéterminée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Créer 100 000 emplois à l’hôpital public",
+        "source": "Fabien Roussel, présidentielle 2027, Nos propositions · Recrutement de 100 000 personnels de santé",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire rembourser intégralement les soins prescrits par la Sécurité sociale",
+        "source": "Fabien Roussel, présidentielle 2027, Nos propositions · Remboursement des soins à 100 %",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "grande-securite-sociale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 confie à la Sécurité sociale le remboursement intégral des soins prescrits. La prise en charge par une caisse publique rejoint la Grande Sécurité sociale. Le texte définit la couverture par la prescription, tandis que la variante délimite un panier national au tarif garanti. Cette différence de périmètre conduit à retenir la moitié de M2, soit 1/4 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 ouvre des emplois à l’hôpital public. La création de postes ne précise aucune affectation à des équipes de garde par qualification et ne finance pas spécifiquement les permanences. Toute la mesure reste hors spectre (1/2). Le quart restant de M2 correspond à l’écart entre les deux règles de couverture."
+      ],
+      "angles_morts": [
+        "Le passage sur les recrutements ne ventile pas les postes entre métiers ou horaires de travail."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Renforcer les effectifs d’enquêteurs et de magistrats pour lutter contre le narcotrafic",
+        "source": "Fabien Roussel, campagne présidentielle 2027, À Échirolles, compte rendu publié le 19 décembre 2026 · Réponse sur le narcotrafic, enquête et justice",
+        "date_source": "2026-12-19",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Augmenter les effectifs des douanes pour lutter contre le narcotrafic",
+        "source": "Fabien Roussel, campagne présidentielle 2027, À Échirolles, compte rendu publié le 19 décembre 2026 · Réponse sur le narcotrafic, douanes",
+        "date_source": "2026-12-19",
+        "url_primaire": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "dissuasion-patrimoniale-ciblee",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 renforce les douanes pour lutter contre le narcotrafic. La « Dissuasion patrimoniale ciblée » concentre des moyens sur les contrôles portuaires, tandis que M2 ne désigne aucun point d’entrée. La variante reçoit la moitié du poids de M2, soit 1/4."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 augmente les effectifs d’enquêteurs et de magistrats pour l’ensemble du narcotrafic. Le passage ne prévoit ni enquête patrimoniale spécialisée ni réaffectation des moyens vers les autres trafics après régulation du cannabis. M1 reste entièrement hors spectre (1/2). Le champ plus large du renfort des douanes de M2 ajoute 1/4, soit 3/4 au total (75 %)."
+      ],
+      "angles_morts": [
+        "Le compte rendu d’Échirolles ne fixe pas le nombre de postes à ouvrir pour chacune des professions citées."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Geler les budgets militaires",
+        "source": "Fabien Roussel, Nos propositions (campagne 2027, version 2026) · « Gel des budgets militaires », § 1",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire sortir la France de l’OTAN",
+        "source": "Fabien Roussel, Nos propositions (campagne 2027, version 2026) · « Sortie de l’OTAN et arrêt de l’alignement sur les États-Unis », § 3",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Le gel proposé suspend la hausse des budgets militaires. Les variantes prévoient chacune des décisions sur des capacités précises, qu’il s’agisse de financer un soutien commun ou d’adapter les engagements extérieurs. Le gel ne précise pas quelles dépenses seraient maintenues ou réduites à l’intérieur de l’enveloppe. La cible budgétaire ne donne donc pas la part qui reviendrait, par exemple, à la réserve ou aux transports mutualisés. M1 compte donc pour une moitié de la fiche hors spectre.",
+        "M2. Quitter l’OTAN modifie l’appartenance de la France à une alliance. L’autonomie nationale de Vision France s’appuie sur des moyens de soutien et des engagements soumis au Parlement. La sortie de l’Alliance ne mobilise en elle-même aucun de ces instruments. La seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur le gel laisse ouvertes l’année de référence des crédits et la durée de la mesure. Ces deux éléments seraient nécessaires pour mesurer l’écart avec la trajectoire initiale."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Sécuriser les abords des prisons et appliquer le plan de protection des domaines pénitentiaires",
+        "source": "Parti communiste français, Soutien aux personnels pénitentiaires ! (17 avril 2025) · liste des revendications, 2e point",
+        "date_source": "2025-04-17",
+        "url_primaire": "https://www.pcf.fr/soutien_aux_personnels_penitentiaires",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire prendre en charge par l’administration, immédiatement et sans condition, les dégâts causés par les attaques contre les agents",
+        "source": "Parti communiste français, Soutien aux personnels pénitentiaires ! (17 avril 2025) · liste des revendications, 3e point",
+        "date_source": "2025-04-17",
+        "url_primaire": "https://www.pcf.fr/soutien_aux_personnels_penitentiaires",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Revaloriser les salaires des personnels pénitentiaires",
+        "source": "Parti communiste français, Soutien aux personnels pénitentiaires ! (17 avril 2025) · paragraphe suivant les revendications",
+        "date_source": "2025-04-17",
+        "url_primaire": "https://www.pcf.fr/soutien_aux_personnels_penitentiaires",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 (1/3) demande l’application du plan de protection des domaines pénitentiaires aux abords des prisons. La sécurisation du périmètre des établissements existants ne correspond à aucun mécanisme d’extension des capacités. M2 (1/3) met à la charge de l’administration les dommages subis par les agents après les attaques. Les permanences d’accueil des victimes prévues dans la variante de continuité éducative ne financent pas une indemnisation des agents. M3 (1/3) porte sur les salaires des personnels pénitentiaires, y compris en début de carrière. Le financement d’équipes pour des places nouvelles ne prévoit aucune mesure générale de revalorisation. Les trois tiers restent hors spectre."
+      ],
+      "angles_morts": [
+        "Le communiqué précise qui prendrait en charge les dommages causés par les attaques, sans fournir d’estimation de la dépense correspondante."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir la police de proximité sous une direction dédiée",
+        "source": "Fabien Roussel, Nos propositions (campagne 2027, version 2026) · « Rétablissement de la police de proximité », dernier paragraphe",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Recruter des policiers, gendarmes et douaniers de proximité en équilibrant les équipes entre débutants et agents expérimentés",
+        "source": "Fabien Roussel, Nos propositions (campagne 2027, version 2026) · « Rétablissement de la police de proximité », dernier paragraphe",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "presence-nationale-ciblee",
+          "poids_pct": 50
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 crée une direction dédiée pour réimplanter la police de proximité. Cette affectation territoriale des agents rejoint « Présence nationale ciblée » sans reprendre sa règle de priorité entre secteurs. M2 prévoit de recruter spécifiquement pour le service de proximité. L’affectation des recrues correspond en partie au renfort des équipes assurant la présence sur le terrain. Chacune des deux mesures conserve 1/4 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "Les deux quarts restants sont hors spectre. Dans M1, la direction dédiée organise une police de proximité de portée générale. Dans M2, la composition des équipes repose sur l’expérience professionnelle et inclut les douaniers. Le passage ne réserve pas ces recrutements à la relève de vacations protégées."
+      ],
+      "angles_morts": [
+        "Les passages cités décrivent les corps concernés et la composition des équipes sans donner le nombre de nouveaux postes par corps."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Fixer des prix planchers qui couvrent les coûts de production des agriculteurs",
+        "source": "PCF, « Agriculture », communiqué du 22 juillet 2026 sur la loi d’urgence agricole, paragraphe sur le revenu et les prix planchers.",
+        "date_source": "2026-07-22",
+        "url_primaire": "https://www.pcf.fr/posts/3v1jicCg3A14YMw6IKBXbN/agriculture-une-loi-qui-ne-repond-ni-a-l-urgence-du-revenu-ni-a-celle-de-la-souverainete-alimentaire",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Encadrer les marges en rétablissant un coefficient multiplicateur entre prix d’achat et prix de vente",
+        "source": "PCF, « Agriculture », communiqué du 22 juillet 2026 sur la loi d’urgence agricole, paragraphe sur le revenu et les marges.",
+        "date_source": "2026-07-22",
+        "url_primaire": "https://www.pcf.fr/posts/3v1jicCg3A14YMw6IKBXbN/agriculture-une-loi-qui-ne-repond-ni-a-l-urgence-du-revenu-ni-a-celle-de-la-souverainete-alimentaire",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Fixer publiquement les priorités d’accès à l’eau dans chaque territoire en favorisant l’installation des jeunes agriculteurs et le maintien des exploitations",
+        "source": "PCF, « Agriculture », communiqué du 22 juillet 2026 sur la loi d’urgence agricole, paragraphes sur la gestion de l’eau.",
+        "date_source": "2026-07-22",
+        "url_primaire": "https://www.pcf.fr/posts/3v1jicCg3A14YMw6IKBXbN/agriculture-une-loi-qui-ne-repond-ni-a-l-urgence-du-revenu-ni-a-celle-de-la-souverainete-alimentaire",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "plafonds-ecologiques-par-bassin",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3 pèse un tiers. Le PCF propose de fixer publiquement, territoire par territoire, les priorités d’accès à l’eau. La variante Bassins attribue aussi la ressource entre usages concurrents. Ce point commun couvre un sixième de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 et M2 restent hors spectre pour un tiers chacune. Le plancher couvre les coûts de production. Le coefficient multiplicateur encadre le rapport entre prix d’achat et de vente. Aucun des deux ne crée le contrat sur le prix, les volumes et la collecte prévu par la variante Transmission.",
+        "L’autre sixième de M3 reste hors spectre. Le PCF prend en compte l’installation et le maintien des exploitations sans fixer de limite saisonnière de prélèvement par sous-bassin."
+      ],
+      "angles_morts": [
+        "Le communiqué cite les besoins des exploitations, des habitants et des entreprises sans préciser comment arbitrer leurs demandes concurrentes."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Créer un pôle public couvrant les semi-conducteurs, les réseaux, l’hébergement et les plateformes de services numériques et d’IA",
+        "source": "PCF, « Sécurité numérique », communiqué du 2 septembre 2026, passage consacré au service public intégré du numérique.",
+        "date_source": "2026-09-02",
+        "url_primaire": "https://www.pcf.fr/posts/3QBY9J70VO8ibiIT9vzxND/securite-numerique-le-pcf-exige-un-sursaut-pas-une-communication-de-crise",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Recenser, évaluer et sécuriser les infrastructures informatiques publiques et réintégrer les compétences stratégiques au sein de l’État",
+        "source": "PCF, « Sécurité numérique », communiqué du 2 septembre 2026, deuxième demande du plan d’urgence.",
+        "date_source": "2026-09-02",
+        "url_primaire": "https://www.pcf.fr/posts/3QBY9J70VO8ibiIT9vzxND/securite-numerique-le-pcf-exige-un-sursaut-pas-une-communication-de-crise",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer un centre public de cybersécurité pour les petites entreprises et les associations dépourvues de moyens propres",
+        "source": "PCF, « Sécurité numérique », communiqué du 2 septembre 2026, troisième demande du plan d’urgence.",
+        "date_source": "2026-09-02",
+        "url_primaire": "https://www.pcf.fr/posts/3QBY9J70VO8ibiIT9vzxND/securite-numerique-le-pcf-exige-un-sursaut-pas-une-communication-de-crise",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 rassemble fabricants, opérateurs et hébergeurs dans un pôle public. Ce mode d’organisation ne prévoit ni achat de calcul par tranches ni réservation de moyens de secours (1/3 hors spectre). M2 combine la sécurisation des infrastructures et la réintégration de compétences dans l’État. Ni le recensement et l’évaluation des infrastructures à sécuriser (1/6), ni la réduction de la sous-traitance (1/6) ne conditionnent un marché à un essai de reprise. M3 mutualise la protection informatique de petites structures. Le centre annoncé propose de la cybersécurité, sans engagement de reprendre les activités interrompues (1/3)."
+      ],
+      "angles_morts": [
+        "Le passage sur le centre public ne précise pas si une petite structure pourrait lui confier la restauration de ses services après un incident."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Augmenter et garantir dans la durée le financement de France Télévisions et de Radio France",
+        "source": "PCF et Fabien Roussel, Nos propositions, présidentielle 2027, « Défendre l’audiovisuel public », dernier paragraphe.",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réduire la place de la publicité à la télévision et à la radio publiques",
+        "source": "PCF et Fabien Roussel, Nos propositions, présidentielle 2027, « Défendre l’audiovisuel public », deuxième paragraphe.",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Le PCF propose d’augmenter les moyens de France Télévisions et de Radio France et de leur donner de la visibilité au-delà des arbitrages annuels. Ce financement porte sur les entreprises. Le passage ne réserve pas de crédits à la préparation d’une œuvre et ne conditionne pas leur versement à un engagement de diffusion. Cette moitié reste hors spectre.",
+        "M2. La réduction de la publicité à la télévision et à la radio publiques modifie la place des annonces à l’antenne. Aucun des instruments du thème ne règle le volume publicitaire des diffuseurs. La seconde moitié de la fiche reste hors spectre."
+      ],
+      "angles_morts": [
+        "Les deux passages proposent à la fois de garantir les ressources des entreprises et de réduire la publicité. Ils ne précisent pas comment serait compensée la baisse éventuelle des recettes publicitaires."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Confier au Parlement la maîtrise de son ordre du jour et renforcer ses pouvoirs de contrôle et d’initiative",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.2 sur les institutions, p. 17 du PDF, pouvoirs parlementaires.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Répartir les sièges au Parlement à la proportionnelle des voix obtenues par chaque courant politique",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.2 sur les institutions, p. 17 du PDF, mode de scrutin.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Instaurer un référendum d’initiative citoyenne",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.2 sur les institutions, p. 17 du PDF, participation entre les élections.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire débattre au Parlement un projet de loi à l’issue d’une convention citoyenne",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.2 sur les institutions, p. 17 du PDF, convention citoyenne.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "parlement-de-coalition",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 reprend la répartition des sièges selon les voix des formations politiques. Dans « Parlement de coalition », des sièges de compensation corrigent le résultat obtenu dans les circonscriptions. Le texte du PCF ne précise pas ce mode de calcul. La correspondance porte sur la moitié de M2, soit un huitième de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 porte sur l’ordre du jour, le contrôle et l’initiative du Parlement, sans prévoir d’investiture ni de vote de censure constructive. M3 confie aux citoyens l’initiative du référendum. M4 prévoit l’examen parlementaire d’un projet après une convention citoyenne. Aucun de ces deux dispositifs ne prévoit qu’une collectivité saisisse ses électeurs d’un acte local. Les quarts de M1, M3 et M4 et le huitième restant de M2 sont hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage consacré au référendum d’initiative citoyenne prévoit son encadrement sans fixer le nombre de signatures requis."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Régulariser les travailleurs sans titre de séjour et les familles dont les enfants sont scolarisés en France",
+        "source": "PCF, CommunisteS n° 1113, « Prolétaires de tous les pays, unissons-nous ! », décembre 2026, extrait des quatre piliers de la politique migratoire, section 2.2.3.4.",
+        "date_source": "2026-12-16",
+        "url_primaire": "https://www.pcf.fr/posts/4zIT1EWWCtm1zozXOk1p1l/proletaires-de-tous-les-pays-unissons-nous",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir aux ressortissants de pays extérieurs à l’Union européenne le droit de vote et d’éligibilité aux élections locales",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.3.4 sur la politique migratoire, p. 21 du PDF, droits électoraux.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Mettre à l’abri les mineurs migrants non accompagnés",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.3.4 sur la politique migratoire, p. 21 du PDF, protection des mineurs.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Demander une enquête de l’Union européenne sur le financement et les missions de Frontex",
+        "source": "Parti communiste français, Un communisme de conquêtes, texte adopté au 40e congrès, juillet 2026, section 2.2.3.4 sur la politique migratoire, p. 21 du PDF, contrôle de Frontex.",
+        "date_source": "2026-07-15",
+        "url_primaire": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/07/Base-commune-1.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "protection-europeenne-et-accueil-en-france",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "sortie-du-travail-irregulier",
+          "poids_pct": 12
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 propose la régularisation de deux catégories de personnes. Le travail recoupe la variante de sortie du travail irrégulier. La scolarisation des enfants ouvre un autre motif. Ce champ élargi laisse 1/8 couvert et 1/8 hors spectre.",
+        "M3 prévoit la mise à l’abri des mineurs non accompagnés. Cet hébergement recoupe l’accueil de la variante de protection européenne, pour un public particulier et sans engagement sur la création de places. M3 vaut 1/8 couvert et 1/8 hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 ouvre le vote et l’éligibilité au niveau local. Aucune variante du thème ne modifie les droits électoraux. Ce quart reste hors spectre.",
+        "M4 demande à l’Union européenne une enquête sur Frontex. La coopération opérationnelle aux frontières ne comporte pas cette enquête. Ce quart reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur la mise à l’abri ne précise pas qui assurera l’hébergement des mineurs."
+      ]
+    }
+  },
+  {
+    "acteur_id": "pcf",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Retirer la France de l’OTAN",
+        "source": "PCF et Fabien Roussel, Nos propositions, présidentielle 2027, rubrique sur la sortie de l’OTAN, troisième paragraphe.",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Organiser la sécurité européenne indépendamment de l’OTAN par la coopération et la sécurité collective",
+        "source": "PCF et Fabien Roussel, Nos propositions, présidentielle 2027, rubrique sur la sortie de l’OTAN, dernier paragraphe.",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Geler les budgets militaires français",
+        "source": "PCF et Fabien Roussel, Nos propositions, présidentielle 2027, « Gel des budgets militaires », premier paragraphe.",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 et M2 portent chacune sur 1/3 de la fiche. Le retrait français de l’OTAN prévu en M1 ne correspond à aucun mécanisme des variantes. M2 énonce une orientation de sécurité collective entre pays européens. Le passage ne propose ni convention fixant les engagements des participants, ni coalition réunie sur un dossier diplomatique identifié. Ces deux tiers restent hors spectre.",
+        "M3 vise le montant des crédits militaires français. Les variantes portent notamment sur le financement de capacités civiles communes ou sur la capacité nationale de protection civile. Aucune ne prévoit de geler le budget des armées. Le tiers de M3 reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur la sécurité européenne ne précise pas qui déciderait d’une action collective en cas de désaccord entre les pays participants."
+      ]
+    }
+  }
+]

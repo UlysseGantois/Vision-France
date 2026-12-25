@@ -1,0 +1,524 @@
+{
+  "phase": "2B",
+  "vague": 3,
+  "date_consultation": "2026-12-24",
+  "perimetre": "Dix acteurs sur les thèmes 07, 08 et 11. Les fiches 01, 02, 04, 05, 06 et 12 ont été conservées intégralement.",
+  "lecture": "Chaque fiche renvoie à alignements/<acteur_id>.json, où figurent les URL, auteurs et dates. Les preuves et fractions suivent l’ordre des mesures M1 à M4. Chaque fraction représente une part du total de la fiche avant arrondi. Le complément à 1/n de chaque mesure reste hors spectre. Un objet vide signifie que toute cette mesure est hors spectre. Une liste vide de fractions indique une fiche non documentée.",
+  "methodologie_ponderation": {
+    "statut": "Convention de codage du pilote. La répartition dépend de la sélection et du regroupement des mesures. Elle ne décrit ni les priorités budgétaires ni l’intégralité des programmes.",
+    "base": "Poids égal par mesure dans chaque fiche. Si une mesure combine deux leviers distincts, chacun en reçoit la moitié. Une même famille d’instruments compte pour un levier.",
+    "correspondance": "Un levier direct conserve tout son poids. Un mécanisme partiel en conserve la moitié si le champ, le financement ou un paramètre essentiel diffère. Un simple objectif commun ou un instrument absent ne reçoit aucun poids. Tout reliquat reste hors spectre.",
+    "arrondi": "Addition des fractions par variante et du reliquat, puis attribution des points manquants aux plus grands restes. En cas d’égalité, ordre des variantes dans le manifeste puis reliquat.",
+    "degre": "Couverture après arrondi, forte dès 75 %, partielle de 25 à 74 %, éloignée de 1 à 24 %, hors spectre à 0 %. Une absence de texte est non documentée.",
+    "interpolation": "Estimation réservée aux hybrides dont la couverture arrondie dépasse strictement 50 %."
+  },
+  "fiches": [
+    {
+      "acteur_id": "rn",
+      "theme_id": "07-education-recherche",
+      "recherche": "Les quatre mesures proviennent du programme législatif présenté le 24 juin 2024 et diffusé en PDF créé le 25 juin. La date de présentation est confirmée par LCP (https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme). La conférence du RN (https://rassemblementnational.fr/videos/conference-de-presse-de-jordan-bardella-24-06-2024) et le discours du 1er mai 2026 sur les fondamentaux (https://rassemblementnational.fr/post/fete-de-la-nation-discours-de-jordan-bardella) font l’objet d’une protection automatique. Ces liens servent de repères chronologiques. La source primaire des quatre mesures est le PDF accessible directement.",
+      "preuves": [
+        "Le 24 juin 2024, le RN présente ces trois disciplines comme prioritaires sans préciser les horaires à leur consacrer.",
+        "Le programme présenté le 24 juin 2024 couvre la période du recrutement à la fin de carrière. Il laisse les modalités et les montants ouverts.",
+        "Le 24 juin 2024, le RN propose une aide aux jeunes et aux employeurs qui recourent à l’apprentissage ou à l’alternance, sans fixer de barème.",
+        "Le 24 juin 2024, le RN propose de faire évoluer l’offre de formation en fonction des besoins des branches, sans préciser comment elles participeraient aux décisions."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Le groupe RN a présenté le 23 octobre 2025 ses propositions budgétaires pour 2026. Les montants correspondent aux lignes de son tableau pour cet exercice.",
+      "preuves": [
+        "Le 23 octobre 2025, le groupe estime à 550 millions d’euros l’économie pour 2026 liée à la dispensation à l’unité.",
+        "Le 23 octobre 2025, le groupe estime que la vérification des critères d’admission en ALD économiserait 450 millions d’euros en 2026.",
+        "Le 23 octobre 2025, le groupe inscrit une économie de 1,3 milliard d’euros pour 2026 au titre du remplacement de l’AME par l’AMU. Le tableau ne détaille pas le panier de soins.",
+        "Le 23 octobre 2025, le groupe prévoit une dépense de 460 millions d’euros pour les agents de la fonction publique hospitalière en 2026."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Dans les comptes rendus, les deux députés indiquent expressément la position du RN sur le trafic de drogue. Leurs déclarations complètent les discours de 2026 à Nîmes et à Menton, où le sujet est évoqué en termes généraux.",
+      "preuves": [
+        "Le 24 mars 2025, Julien Gabarron soutient au nom du groupe RN une circonstance aggravante visant l’exploitation de personnes vulnérables ou contraintes dans le trafic de stupéfiants.",
+        "Le 3 avril 2025, Pascale Bordes cite explicitement le trafic parmi les infractions pour lesquelles le RN souhaite un seuil minimal de peine. Elle ne précise pas ce seuil dans ce passage."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "07-education-recherche",
+      "recherche": "La page https://www.ericzemmour.fr/priorites présente les priorités de 2027 sans date. Le message du 24 novembre précise les engagements après la candidature annoncée le 10 novembre sur https://t.me/s/EricZemmourOfficiel/7979. Texte et horodatage vérifiés dans la publication officielle.",
+      "preuves": [
+        "Le 24 novembre 2026, Éric Zemmour réserve l’accès à la sixième aux élèves qui réussissent le certificat de fin de primaire.",
+        "Le 24 novembre 2026, le candidat associe ces pratiques à la mémorisation par cœur.",
+        "Le 24 novembre 2026, le candidat réaffirme son opposition au collège unique. Le message laisse ouverte l’organisation des filières."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "La rubrique santé de https://www.ericzemmour.fr/priorites ne porte pas de date. Deux déclarations datées documentent la formation médicale et la gouvernance, dont seule la première suit l’annonce de candidature. Texte et date contrôlés sur le canal officiel.",
+      "preuves": [
+        "Le 16 novembre 2026, Éric Zemmour propose de sélectionner les étudiants par examen afin d’accroître les effectifs formés, sans fixer de cible.",
+        "Le 19 mars 2024, Éric Zemmour demande la suppression des ARS sans détailler la répartition future de leurs missions."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Réponse du candidat pendant la campagne présidentielle 2027, après l’annonce du 10 novembre sur https://t.me/s/EricZemmourOfficiel/7979. Publication du 2 décembre vérifiée dans le message horodaté. Seuls les points qui visent expressément la drogue sont retenus.",
+      "preuves": [
+        "Le 2 décembre 2026, le candidat inclut explicitement le trafic parmi les infractions visées dès la première condamnation, sans fixer ici la durée minimale.",
+        "Le 2 décembre 2026, le candidat associe un montant par infraction à davantage de dépistages, sans indiquer leur fréquence.",
+        "Le 2 décembre 2026, le candidat inclut explicitement les guetteurs dans le champ de cette sanction. Le montant correspond à un minimum par infraction."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "07-education-recherche",
+      "recherche": "Programme présidentiel de David Lisnard présenté par son mouvement. Publication initiale le 3 août 2026 selon datePublished, version citée mise à jour le 11 décembre 2026.",
+      "preuves": [
+        "Le 11 décembre 2026, le parti prévoit un accompagnement spécifique pour les élèves qui ne maîtrisent pas encore les savoirs requis.",
+        "Le 11 décembre 2026, le parti propose de financer progressivement à hauteur équivalente la scolarité dans le public et le privé selon le choix familial.",
+        "Le 11 décembre 2026, le parti associe l’autonomie pédagogique et budgétaire à une évaluation publique des résultats.",
+        "Le 11 décembre 2026, le parti conditionne cette hausse à une présence accrue, à la formation continue obligatoire et à des évaluations régulières. Le taux annoncé ne donne pas le coût total."
+      ],
+      "fractions": [
+        {},
+        {
+          "choix-regule-contrats-locaux": "1/16"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Programme présidentiel de David Lisnard et carnet Santé présentés par le parti. Publication initiale le 3 octobre 2026 selon datePublished, version citée mise à jour le 27 novembre 2026.",
+      "preuves": [
+        "Le 27 novembre 2026, le mouvement propose de différencier le remboursement de la Sécurité sociale selon la densité de l’offre locale.",
+        "Le 27 novembre 2026, le mouvement retient le canton pour organiser le regroupement des soignants.",
+        "Le 27 novembre 2026, le parti propose que les patients puissent consulter ces professionnels directement pour alléger la charge des généralistes.",
+        "Le 27 novembre 2026, le mouvement associe cet objectif à l’exercice supervisé dès la cinquième année et à la diversification des stages hors CHU. La base du doublement reste à préciser."
+      ],
+      "fractions": [
+        {},
+        {
+          "responsabilite-territoriale": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Programme présidentiel présenté par Nouvelle Énergie. Publication initiale le 3 août 2026 selon datePublished, version citée mise à jour le 27 novembre 2026. Le passage vise la lutte contre les réseaux de trafic.",
+      "preuves": [
+        "Le 27 novembre 2026, le parti confie aux préfets la direction de cellules spécialisées dans la lutte contre le trafic de drogue.",
+        "Le 27 novembre 2026, le parti demande de rendre les confiscations visibles sans préciser les catégories de biens visées.",
+        "Le 27 novembre 2026, le parti inscrit l’infiltration en ligne dans les moyens d’enquête contre les trafics de stupéfiants.",
+        "Le 27 novembre 2026, le parti prévoit des équipes dédiées dans les territoires ultramarins, sans en préciser les effectifs."
+      ],
+      "fractions": [
+        {},
+        {
+          "dissuasion-patrimoniale-ciblee": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "07-education-recherche",
+      "recherche": "Le candidat a présenté le projet le 12 novembre 2026. Le tableau donne ses propres montants annuels en Md€ de 2027–28 à 2031–32. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
+      "preuves": [
+        "2026-11-12 · Le candidat chiffre les deux volets ensemble à 8 Md€ par an. Le second dépend du soutien apporté aux élèves en difficulté.",
+        "2026-11-12 · Le candidat prévoit 0,1 Md€ en 2027–28 puis 0,5 Md€ en 2031–32, sans préciser le nombre de nouveaux boursiers.",
+        "2026-11-12 · La dotation pour reprendre des études ou se former passe de 0,1 à 0,4 Md€ par an selon le candidat."
+      ],
+      "fractions": [
+        {
+          "socle-primaire-garanti": "1/12"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Le candidat a présenté le projet le 12 novembre 2026. Le tableau donne ses propres montants annuels en Md€ de 2027–28 à 2031–32. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/",
+      "preuves": [
+        "2026-11-12 · Le candidat prévoit 0,6 Md€ par an pour cette bourse, en contrepartie d’un engagement à exercer en zone sous-dotée les cinq premières années.",
+        "2026-11-12 · Le candidat inscrit 2 Md€ par an pour le fonctionnement des établissements.",
+        "2026-11-12 · Le candidat prévoit 0,5 Md€ la première année puis 1,5 Md€ par an dès la troisième année.",
+        "2026-11-12 · Le candidat évalue la baisse de recettes à 0,2 Md€ la première année et à 0,5 Md€ par an dès la troisième."
+      ],
+      "fractions": [
+        {
+          "responsabilite-territoriale": "1/8"
+        },
+        {},
+        {},
+        {
+          "autonomie-choisie": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "La rubrique présidentielle du parti date cette fiche du 1er novembre 2025. https://www.debout-la-france.fr/project-category/2027/ Le Cahier rouge du 12 novembre 2026, p. 11, ajoute une sensibilisation aux risques des drogues dans une enveloppe globale de prévention de 0,8 Md€ par an. https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+      "preuves": [
+        "2025-11-01 · Le parti confie au service plusieurs missions, dont le renseignement sur les filières de drogue de grande ampleur.",
+        "2025-11-01 · Le parti inclut explicitement le transport lié au trafic de drogue dans le champ des saisies.",
+        "2025-11-01 · Le même établissement accueillerait les dirigeants des réseaux de drogue et des personnes impliquées dans le terrorisme."
+      ],
+      "fractions": [
+        {},
+        {
+          "dissuasion-patrimoniale-ciblee": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "07-education-recherche",
+      "recherche": "Programme 2027 de Bruno Retailleau. Les trois fiches indiquent une mise à jour le 24 septembre 2026. Leur titre et leur numéro identifient la mesure malgré les anciens libellés des URL. La comparaison salariale porte sur le traitement selon le stade de carrière. Le candidat propose aussi, dans la fiche de M2, des contrats de cinq ans mieux rémunérés sur les postes difficiles, hors de la sélection.",
+      "preuves": [
+        "Le 24 septembre 2026, Retailleau prévoit un recrutement et une pédagogie autonomes, une évaluation triennale et un financement à enveloppe constante sans dotation supplémentaire.",
+        "Le 24 septembre 2026, le candidat estime que la baisse des effectifs scolaires libérera plus de 3 Md€ par an en fin de mandat, à taux d’encadrement constant. Il affecte cette enveloppe aux rémunérations et aux conditions de travail sans isoler le coût des hausses de traitement.",
+        "Le 24 septembre 2026, Retailleau confie l’affectation à l’autorité académique, y compris en cas de refus des parents, avec scolarité complète et encadrement renforcé."
+      ],
+      "fractions": [
+        {
+          "choix-regule-contrats-locaux": "1/6"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "La FAQ 2027 évoque l’installation médicale et les maisons de santé sans date de publication vérifiable (https://www.avecretailleau.fr/projet/faq, question 9). Le dossier LR daté du 12 octobre 2026 en couverture documente séparément les arrêts maladie. Ses économies de 4 Md€ en 2032 reposent sur une trajectoire de référence de 17 Md€ ramenée à 13 Md€.",
+      "preuves": [
+        "Le 12 octobre 2026, LR prévoit une orientation vers la reprise adaptée, la reconversion ou l’invalidité et estime l’économie à 1,7 Md€ en 2032.",
+        "Le dossier du 12 octobre 2026 pérennise le contrôle progressif des prescriptions et lui attribue 1 Md€ d’économies en 2032.",
+        "Le 12 octobre 2026, LR limite aussi à trois jours les arrêts prescrits en téléconsultation, sans renouvellement. Il estime les économies liées aux plafonds à 0,7 Md€ en 2032.",
+        "Le 12 octobre 2026, LR exclut la compensation par l’employeur ou la complémentaire et prévoit 0,6 Md€ d’économies en 2032."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "La rubrique Sécurité du projet 2027 était annoncée à venir sur https://www.avecretailleau.fr/projet. Le texte du 19 juin 2025 expose les dispositions que LR soutient dans la loi contre le narcotrafic. Il décrit un texte issu de travaux parlementaires transpartisans. Le volet sur la lutte contre le blanchiment et la confiscation judiciaire des avoirs ne fait pas partie des trois mesures retenues. Le pourcentage hors spectre porte uniquement sur cette sélection.",
+      "preuves": [
+        "Le 19 juin 2025, LR soutient le blocage de l’accès aux offres de stupéfiants sur internet dans son commentaire de la loi.",
+        "Le 19 juin 2025, le parti défend une interdiction de paraître ciblée autour des points de vente.",
+        "Le 19 juin 2025, LR soutient un régime d’isolement pour les chefs des réseaux et évoque deux prisons pour 200 personnes, sans coût dans cet article."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "07-education-recherche",
+      "recherche": "Programme 2027. Les dates retenues sont celles de publication. Les montants de M1 correspondent à des hausses individuelles et ne chiffrent pas le coût total.",
+      "preuves": [
+        "Le 1er septembre 2026, Attal annonce une hausse mensuelle financée en partie par des économies sur les dépenses sociales, sans montant budgétaire global.",
+        "Le 9 septembre 2026, Attal prévoit un principe national et confie la mise en œuvre aux établissements.",
+        "Le 25 août 2026, Attal vise les voies générale, technologique et professionnelle et propose une préparation au lycée en cas d’échec."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Les trois fiches du programme 2027 portent la date de publication du 24 novembre 2026.",
+      "preuves": [
+        "Le 24 novembre 2026, Attal vise les filles et les garçons de 11 à 14 ans et privilégie le collège pour les vacciner.",
+        "Le 24 novembre 2026, le candidat propose des règles pluriannuelles pour les établissements et un financement de la prévention, sans montant global dans la fiche.",
+        "Le 24 novembre 2026, Attal propose une orientation selon le lieu de vie et mobilise plus de 20 000 assistants médicaux et 3 000 docteurs juniors. Le délai vise la réponse à la demande."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Programme 2027. Les fiches de campagne du 2 décembre 2026 visent directement les circuits d’approvisionnement et les trafiquants. Les deux premières figurent aussi aux points 8 et 9 de la rubrique Sécurité et ordre public sur https://attalpresident.fr/programme.",
+      "preuves": [
+        "Le 2 décembre 2026, Attal propose des contrôles inopinés associant douane, police et gendarmerie pour intercepter les cargaisons de stupéfiants.",
+        "Le 2 décembre 2026, le candidat cible les arrivées maritimes de drogue sans fixer le nombre de douaniers supplémentaires.",
+        "La fiche du 2 décembre 2026 vise les trafiquants locataires du parc social sans préciser le délai de procédure."
+      ],
+      "fractions": [
+        {
+          "dissuasion-patrimoniale-ciblee": "1/6"
+        },
+        {
+          "dissuasion-patrimoniale-ciblee": "1/3"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "07-education-recherche",
+      "recherche": "Programme 2027, version de la fiche École datée du 18 novembre 2026. La hausse salariale exprime une moyenne sur le mandat.",
+      "preuves": [
+        "Le 18 novembre 2026, Philippe fixe une hausse moyenne sur cinq ans sans donner le coût budgétaire total.",
+        "Le 18 novembre 2026, le statut autonome permet aussi de réorganiser les classes et d’avancer la rentrée pour certains élèves.",
+        "La version du 18 novembre 2026 vise les deux niveaux sans indiquer de plafond d’élèves."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Programme 2027, version de la fiche Santé datée du 30 novembre 2026. Les objectifs de formation et de recrutement portent sur des périodes distinctes.",
+      "preuves": [
+        "Dans la fiche du 30 novembre 2026, le candidat accorde un an aux négociations locales. En cas d’échec, un départ devient nécessaire pour toute nouvelle installation en territoire déjà bien pourvu.",
+        "La version du 30 novembre 2026 prévoit une obligation transitoire près du lieu d’exercice, pour les généralistes et spécialistes, hospitaliers et libéraux.",
+        "Le 30 novembre 2026, le candidat indique un rythme annuel pour la formation des médecins et des volumes de recrutement sur cinq ans, sans coût global.",
+        "La fiche du 30 novembre 2026 distingue les publics visés selon le vaccin, avec une obligation contre les papillomavirus pour les filles et les garçons."
+      ],
+      "fractions": [
+        {
+          "responsabilite-territoriale": "1/8"
+        },
+        {
+          "reseau-hospitalier-etat": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Programme 2027, fiche Sécurité du 18 novembre 2026. Les dispositions retenues visent expressément les trafics et les usages de stupéfiants. La même page propose aussi de saisir les biens et les avoirs des trafiquants. Ce volet patrimonial ne fait pas partie des trois mesures pondérées.",
+      "preuves": [
+        "Le 18 novembre 2026, Philippe propose des interpellations nocturnes à domicile et des gardes à vue prolongées dans les zones visées pour une durée limitée.",
+        "Le texte du 18 novembre 2026 attribue à la Marine une mission d’interception en mer sans préciser les effectifs.",
+        "Le 18 novembre 2026, le candidat associe hausse des amendes et prélèvement éventuel sur les prestations sans fixer de nouveau montant."
+      ],
+      "fractions": [
+        {},
+        {
+          "dissuasion-patrimoniale-ciblee": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "07-education-recherche",
+      "recherche": "Programme propre au PS pour 2027, annoncé avec son site dédié le 2 juillet 2026. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/",
+      "preuves": [
+        "2026-07-02 · Le PS compte maintenir le nombre d’enseignants et présente cette baisse comme réalisable sans dépense supplémentaire.",
+        "2026-07-02 · Le parti propose une révision concertée des secteurs de recrutement.",
+        "2026-07-02 · Le PS demande de publier les attendus et les règles d’examen des candidatures et de renforcer l’accompagnement humain."
+      ],
+      "fractions": [
+        {},
+        {
+          "choix-regule-contrats-locaux": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Programme propre au PS pour 2027, annoncé avec son site dédié le 2 juillet 2026. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/",
+      "preuves": [
+        "2026-07-02 · Le PS prévoit une exception pour remplacer les médecins partant à la retraite et oriente les installations vers les territoires sous-dotés.",
+        "2026-07-02 · La Sécurité sociale regrouperait sur ce panier les remboursements obligatoires et complémentaires.",
+        "2026-07-02 · Le PS réserve la tarification à l’acte aux soins prévisibles et standardisés et propose des budgets pluriannuels."
+      ],
+      "fractions": [
+        {
+          "responsabilite-territoriale": "1/6"
+        },
+        {
+          "grande-securite-sociale": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Programme propre au PS pour 2027, annoncé avec son site dédié le 2 juillet 2026. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/",
+      "preuves": [
+        "2026-07-02 · Le PS cible notamment les supports destinés aux enfants et aux jeunes adultes.",
+        "2026-07-02 · Le projet associe au déploiement des salles une information du public sur leur fonctionnement.",
+        "2026-07-02 · Le plan mobiliserait les établissements scolaires et les structures de soins."
+      ],
+      "fractions": [
+        {},
+        {
+          "depenalisation-sanitaire-integrale": "1/6"
+        },
+        {
+          "depenalisation-sanitaire-integrale": "1/12"
+        }
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "07-education-recherche",
+      "recherche": "Les fiches de campagne 2027 sont regroupées dans « Nos propositions ». La date correspond à la version publiée en ligne (dateModified du site), la première mise en ligne n’est pas précisée.",
+      "preuves": [
+        "2026-11-30 · Le candidat affecte aussi ces recrutements au soutien des élèves en difficulté.",
+        "2026-11-30 · Le candidat veut permettre à chaque bachelier d’accéder aux études de son choix."
+      ],
+      "fractions": [
+        {
+          "garantie-territoriale-parcours": "1/4"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "Les fiches de campagne 2027 sont regroupées dans « Nos propositions ». La date correspond à la version publiée en ligne (dateModified du site), la première mise en ligne n’est pas précisée.",
+      "preuves": [
+        "2026-11-30 · Le candidat inscrit ces ouvertures de postes dans un plan de développement de l’hôpital public.",
+        "2026-11-30 · Le candidat propose de financer cette couverture universelle par les cotisations et de confier sa gestion aux assurés sociaux."
+      ],
+      "fractions": [
+        {},
+        {
+          "grande-securite-sociale": "1/4"
+        }
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "Le compte rendu de campagne répond explicitement à une question sur le narcotrafic. Les mesures portent sur les effectifs et ne précisent ni volume de recrutements ni budget.",
+      "preuves": [
+        "2026-12-19 · À Échirolles, le candidat relie la hausse des moyens d’enquête et de justice à la lutte contre les réseaux de drogue.",
+        "2026-12-19 · Le candidat demande également davantage de douaniers, sans préciser les lieux d’affectation."
+      ],
+      "fractions": [
+        {},
+        {
+          "dissuasion-patrimoniale-ciblee": "1/4"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "07-education-recherche",
+      "recherche": "La campagne date la cinquième édition du 6 novembre 2026. La date retenue est celle du livre repris en ligne. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Le dossier budgétaire de campagne, p. 9 et 10, évalue une partie de chaque mesure. https://melenchon2027.fr/wp-content/uploads/2026/11/DOSSIER-DE-PRESSE-BUDGET_VF_ST.pdf",
+      "preuves": [
+        "2026-11-06 · La gratuité comprend aussi les manuels et les activités périscolaires. La campagne chiffre la seule cantine à 3,6 Md€.",
+        "Le programme du 6 novembre 2026 vise moins de 19 élèves en moyenne, avec une priorité à la maternelle et à l’éducation prioritaire. Le budget de première année donne la priorité au secondaire public et prévoit 0,5 Md€ pour 10 000 postes, sans ventilation par niveau ni coût total de la réduction des effectifs par classe.",
+        "2026-11-06 · Le candidat prévoit aussi de rétablir le droit de poursuivre ses études en master. Le dossier prévoit 3,5 Md€ pour 250 000 places, sans chiffrage global de la réforme de l’admission."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "08-sante-autonomie",
+      "recherche": "La campagne date la cinquième édition du 6 novembre 2026. La date retenue est celle du livre repris en ligne. https://melenchon2027.fr/comment-a-ete-concu-le-programme/",
+      "preuves": [
+        "2026-11-06 · Le candidat propose notamment des dotations forfaitaires ou liées à la population et un prix de journée.",
+        "2026-11-06 · Le réseau comprendrait également des maisons de santé pluriprofessionnelles.",
+        "2026-11-06 · Le texte prévoit une permanence organisée dans chaque département avec les autres soignants de premier recours."
+      ],
+      "fractions": [
+        {},
+        {
+          "responsabilite-territoriale": "1/3"
+        },
+        {
+          "reseau-hospitalier-etat": "1/12",
+          "responsabilite-territoriale": "1/12"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "11-drogues-addictions",
+      "recherche": "La campagne date la cinquième édition du 6 novembre 2026. La date retenue est celle du livre repris en ligne. https://melenchon2027.fr/comment-a-ete-concu-le-programme/",
+      "preuves": [
+        "2026-11-06 · Le monopole encadrerait la production, la vente et la consommation.",
+        "2026-11-06 · Le texte cite la prévention scolaire, la réduction des risques et l’aide au sevrage.",
+        "2026-11-06 · Le ministère de l’Intérieur se concentrerait sur le crime organisé."
+      ],
+      "fractions": [
+        {
+          "monopole-public-cannabis-regule": "1/6"
+        },
+        {
+          "monopole-public-cannabis-regule": "1/6"
+        },
+        {}
+      ]
+    }
+  ]
+}

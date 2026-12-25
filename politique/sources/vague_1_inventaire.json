@@ -1,0 +1,395 @@
+{
+  "phase": "2B",
+  "vague": 1,
+  "date_consultation": "2026-12-24",
+  "perimetre": "Sept acteurs supplémentaires sur les trois thèmes du pilote. Le maintien de DLF porte le périmètre à dix acteurs. Le registre conserve le statut historique demandé par les tests de Phase 0.",
+  "lecture": "Chaque fiche renvoie à alignements/<acteur_id>.json, où figurent les URL, auteurs et dates. Les preuves et fractions suivent l’ordre des mesures M1 à M4. Chaque fraction représente une part du total de la fiche avant arrondi. Le complément à 1/n de chaque mesure reste hors spectre. Un objet vide signifie que toute cette mesure est hors spectre.",
+  "methodologie_ponderation": {
+    "statut": "Convention de codage du pilote. La répartition dépend de la sélection et du regroupement des mesures. Elle ne décrit ni les priorités budgétaires ni l’intégralité des programmes.",
+    "base": "Poids égal par mesure dans chaque fiche. Si une mesure combine deux leviers distincts, chacun en reçoit la moitié. Une même famille d’instruments compte pour un levier.",
+    "correspondance": "Un levier direct conserve tout son poids. Un mécanisme partiel en conserve la moitié si le champ, le financement ou un paramètre essentiel diffère. Un simple objectif commun ou un instrument absent ne reçoit aucun poids. Tout reliquat reste hors spectre.",
+    "arrondi": "Addition des fractions par variante et du reliquat, puis attribution des points manquants aux plus grands restes. En cas d’égalité, ordre des variantes dans le manifeste puis reliquat.",
+    "degre": "Couverture après arrondi, forte dès 75 %, partielle de 25 à 74 %, éloignée de 1 à 24 %, hors spectre à 0 %. Une absence de texte est non documentée.",
+    "interpolation": "Estimation réservée aux hybrides dont la couverture arrondie dépasse strictement 50 %."
+  },
+  "fiches": [
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "01-energie-climat",
+      "recherche": "Campagne 2027 pour les accises. La prise de position du 12 février 2026 complète les engagements fiscaux de novembre et décembre sur le volet électrique. Le site de campagne https://www.ericzemmour.fr/priorites renvoie vers https://t.me/EricZemmourOfficiel, canal certifié du candidat. Les dates proviennent des horodatages des messages publics.",
+      "preuves": [
+        "Le 29 novembre 2026, le candidat vise l’accise sur l’électricité. Il rattache les baisses de prélèvements à une réduction globale des dépenses de 280 Md€ sans en isoler la part affectée à cette mesure.",
+        "Le 22 décembre 2026, le candidat annonce cette baisse par litre. Le 29 novembre, il évoquait une réduction d’un tiers de l’accise. Les deux formulations concernent les mêmes carburants et ne se cumulent pas.",
+        "Le 12 février 2026, Éric Zemmour vise notamment l’éolien et le photovoltaïque. Il ne précise pas le traitement des contrats de soutien en cours.",
+        "Le 12 février 2026, Éric Zemmour propose de modifier les règles du marché européen. Le message laisse ouvert le mécanisme de fixation des prix qui prendrait le relais."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Campagne 2027. Reconquête annonce la candidature le 10 novembre 2026 sur https://fede44.parti-reconquete.fr/article/eric-zemmour-notre-candidat-pour-un-avenir-francais. Le site de campagne https://www.ericzemmour.fr/priorites renvoie vers https://t.me/EricZemmourOfficiel, canal certifié du candidat. Les dates proviennent des horodatages des messages publics.",
+      "preuves": [
+        "Le 15 novembre 2026, le candidat annonce un changement de régime. Le message ne précise ni la durée de la transition, ni les cotisations, ni le financement des droits acquis.",
+        "Le 22 décembre 2026, le candidat prévoit une hausse de 10 à 12 % des revenus des travailleurs. Le message ne chiffre pas la perte de recettes ni le financement des prestations concernées."
+      ],
+      "fractions": [
+        {
+          "vie-active-prolongee": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Campagne 2027. Les annonces datées du candidat précisent le périmètre des priorités fiscales publiées sur le site de campagne. Le site de campagne https://www.ericzemmour.fr/priorites renvoie vers https://t.me/EricZemmourOfficiel, canal certifié du candidat. Les dates proviennent des horodatages des messages publics.",
+      "preuves": [
+        "Le 22 décembre 2026, le candidat propose une suppression des impôts de production sans en dresser la liste ni détailler le financement.",
+        "Le 10 novembre 2026, Éric Zemmour précise le lien de parenté dans son annonce. La page des priorités de campagne donne une formulation plus large.",
+        "Le 10 novembre 2026, le candidat désigne expressément l’IFI. Le message ne chiffre pas la perte de recettes."
+      ],
+      "fractions": [
+        {
+          "bascule-production-consommation": "1/6"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "01-energie-climat",
+      "recherche": "Programme 2027. La fiche nucléaire indique une publication le 18 août 2026 dans ses métadonnées datePublished et une mise à jour le 27 novembre. Le compte rendu du 4 décembre précise les contrats proposés le 2 décembre.",
+      "preuves": [
+        "La fiche publiée le 18 août et actualisée le 27 novembre 2026 fixe une durée cible. Elle ne chiffre ni les travaux ni le nombre de réacteurs concernés.",
+        "La fiche du 18 août 2026, actualisée le 27 novembre, associe les deux technologies. Le nombre de six EPR provient d’une tribune antérieure et ne figure pas dans ce passage du programme.",
+        "Le 4 décembre 2026, le mouvement rapporte que Lisnard souhaite aussi soustraire la tarification du nucléaire aux contraintes européennes qu’il vise. Les prix contractuels restent à définir."
+      ],
+      "fractions": [
+        {},
+        {
+          "renouvellement-nucleaire-en-serie": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Projet présidentiel 2027. Le compte rendu publié le 23 novembre suit l’entretien du 22. La fiche sur les retraites a été publiée le 3 octobre 2026 selon datePublished et actualisée le 17 décembre. Le mouvement distingue le schéma de transition du régime cible.",
+      "preuves": [
+        "Le compte rendu du 23 novembre 2026 prévoit une progression des droits des salariés sans en donner le calendrier.",
+        "Le 23 novembre 2026, le mouvement présente ces deux paramètres comme les orientations de la réforme de David Lisnard.",
+        "La fiche du 3 octobre 2026, actualisée le 17 décembre, évalue à 116 Md€ la part capitalisée à terme, soit environ 40 % des retraites. Cette cible de capitalisation ne chiffre pas le coût de transition."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "vie-active-prolongee": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Projet 2027 présenté par le président de Nouvelle Énergie. Le mouvement publie le 23 novembre le compte rendu du 22 novembre et le 4 décembre celui du 2 décembre. Les taux et objectifs d’effectifs décrivent les mesures, sans évaluation individuelle du solde public.",
+      "preuves": [
+        "Le 4 décembre 2026, le mouvement présente cet alignement sur le taux de certains retraités parmi ses premières mesures. Il évoque une réforme des dépenses sans détailler la compensation de cette baisse.",
+        "Le compte rendu du 4 décembre 2026 désigne explicitement la C3S. Il ne chiffre pas la perte de recettes correspondante.",
+        "Le 23 novembre 2026, le mouvement distingue environ 720 000 postes retirés des fonctions administratives et de support et environ 300 000 agents réaffectés sur le terrain. L’objectif net tient compte de ces redéploiements."
+      ],
+      "fractions": [
+        {},
+        {
+          "bascule-production-consommation": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "01-energie-climat",
+      "recherche": "Campagne présidentielle de Bruno Retailleau, éditée par Les Républicains selon https://www.avecretailleau.fr/mentions-legales. Date de la version publiée indiquée sous chaque mesure par « Mis à jour le ».",
+      "preuves": [
+        "2026-09-22 · Le candidat conditionne la prolongation à l’expertise de sûreté au-delà de 60 ans. Les 6 milliards d’euros annuels cités concernent la modernisation existante. Il attribue un coût additionnel nul à la prolongation.",
+        "2026-09-22 · Les opérateurs actuels devraient ouvrir aux enchères au moins 40 % des capacités sous forme de droits de production virtuels. La fiche ne chiffre pas la réforme des autorisations.",
+        "2026-09-22 · Le candidat lie la reprise des appels d’offres à une hausse de la demande. Il préserve les engagements acquis et les aides spécifiques aux outre-mer. Il estime les charges annuelles supplémentaires de la programmation qu’il conteste à 15 à 20 milliards d’euros en 2035. Cette estimation ne permet pas de chiffrer isolément la suspension et le retrait des avantages proposés."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Campagne présidentielle de Bruno Retailleau, éditée par Les Républicains selon https://www.avecretailleau.fr/mentions-legales. Date de la version publiée indiquée sous chaque mesure par « Mis à jour le ».",
+      "preuves": [
+        "2026-09-11 · La CSG et la CRDS resteraient dues. Le candidat suppose que les seize heures additionnelles par rapport à son seuil de référence financent intégralement l’exonération.",
+        "2026-10-15 · Les deux âges suivraient ensuite l’espérance de vie. Le montant resterait proportionnel à la durée cotisée. Le candidat estime le gain à près de 9 milliards d’euros à l’horizon 2032.",
+        "2026-10-15 · Le candidat estime la collecte à 6 milliards d’euros à l’horizon 2032, à parts égales entre salarié et employeur. La somme alimente les comptes individuels en complément de la répartition.",
+        "2026-10-15 · Le candidat réaffecte l’enveloppe des carrières longues aux partenaires sociaux pour négocier temps partiel, reconversion ou rachat de décote. Il maintient des départs anticipés pour invalidité et handicap."
+      ],
+      "fractions": [
+        {},
+        {
+          "vie-active-prolongee": "1/4"
+        },
+        {
+          "vie-active-prolongee": "1/4"
+        },
+        {
+          "vie-active-prolongee": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Campagne présidentielle de Bruno Retailleau, éditée par Les Républicains selon https://www.avecretailleau.fr/mentions-legales. Date de la version publiée indiquée sous chaque mesure par « Mis à jour le ».",
+      "preuves": [
+        "2026-10-15 · Le candidat vise 197 milliards d’euros d’économies en 2032, dont 51 milliards à redistribuer. Il prévoit un déficit de 2,2 % du PIB en 2032.",
+        "2026-11-12 · Le candidat attribue 25 milliards d’euros d’économies aux départs non remplacés, sur les 56 milliards du volet relatif au fonctionnement de l’État.",
+        "2026-10-15 · Le candidat prévoit une révision constitutionnelle dans les cent jours. Les lois-cadres fixeraient chaque année un plafond de dépenses et un minimum de nouvelles mesures en recettes."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "consolidation-structurelle-depense": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "01-energie-climat",
+      "recherche": "Programme présidentiel de Gabriel Attal publié par Renaissance. Chaque fiche porte sa propre date en tête de page. Éditeur et campagne confirmés par https://attalpresident.fr/mentions-legales (22 décembre 2026).",
+      "preuves": [
+        "2026-05-30 · Le candidat mobilise le nucléaire et les renouvelables. La fiche ne précise pas l’année de référence des émissions.",
+        "2026-06-25 · Le candidat propose de redéployer des crédits sous-utilisés, notamment ceux de la biomasse. Les 160 millions correspondent à l’enveloppe totale visée.",
+        "2026-06-17 · Le candidat cite les besoins des industriels et des centres de calcul. Il ne précise ni le prix de référence ni le mécanisme de garantie."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Programme présidentiel de Gabriel Attal publié par Renaissance. Chaque fiche porte sa propre date en tête de page. Éditeur et campagne confirmés par https://attalpresident.fr/mentions-legales (22 décembre 2026).",
+      "preuves": [
+        "2026-08-27 · Le système proposé permet de choisir son départ avec décote ou surcote. La fiche ne donne pas les coefficients applicables.",
+        "2026-06-18 · Le candidat veut élargir les dispositifs existants à tous les métiers et niveaux de salaire, en complément de la répartition.",
+        "2026-06-17 · Le salarié conserve immédiatement l’autre moitié. Les 50 % indiquent une règle d’affectation de l’épargne."
+      ],
+      "fractions": [
+        {},
+        {
+          "vie-active-prolongee": "1/6"
+        },
+        {
+          "vie-active-prolongee": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Programme présidentiel de Gabriel Attal publié par Renaissance. Chaque fiche porte sa propre date en tête de page. Éditeur et campagne confirmés par https://attalpresident.fr/mentions-legales (22 décembre 2026).",
+      "preuves": [
+        "2026-07-03 · Le candidat estime l’effort nécessaire à 150 milliards d’euros, dont deux tiers sur les dépenses sociales. Il prévoit 20 milliards d’économies dès 2027.",
+        "2026-07-03 · La double règle prendrait effet en 2037. La fiche ne définit pas la situation de crise.",
+        "2026-07-03 · Le candidat prévoit une prime de départ et exclut du dispositif l’Éducation nationale, les Armées, la Justice et l’Intérieur. La fiche ne chiffre pas l’économie nette."
+      ],
+      "fractions": [
+        {},
+        {
+          "consolidation-structurelle-depense": "1/12"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "01-energie-climat",
+      "recherche": "Programme présidentiel d’Édouard Philippe, candidat d’Horizons. Date de la version publiée indiquée par « Dernière mise à jour » dans la fiche thématique. Lancement de campagne confirmé par https://horizonsleparti.fr/evenement/grand-meeting-dedouard-philippe-a-ladidas-arena/",
+      "preuves": [
+        "2026-11-18 · Le candidat vise quatorze nouveaux réacteurs au total. Il ne chiffre pas ici le coût des huit supplémentaires.",
+        "2026-11-18 · Le plan associe les acteurs locaux à ces deux filières sans préciser les volumes ni les crédits.",
+        "2026-11-18 · La proposition concerne les mécanismes européens existants. La fiche ne précise pas le prix cible."
+      ],
+      "fractions": [
+        {
+          "renouvellement-nucleaire-en-serie": "1/6"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Programme présidentiel d’Édouard Philippe, candidat d’Horizons. Date de la version publiée indiquée par « Dernière mise à jour » dans la fiche thématique. Lancement de campagne confirmé par https://horizonsleparti.fr/evenement/grand-meeting-dedouard-philippe-a-ladidas-arena/",
+      "preuves": [
+        "2026-11-18 · Le candidat prévoit une transition de moins de dix ans et maintient les départs anticipés pour carrières longues ou raisons de santé.",
+        "2026-11-18 · Le candidat propose une épargne gérée collectivement qui complète la pension. La fiche ne chiffre pas le financement d’ensemble.",
+        "2026-11-18 · Les 500 € correspondent à un versement initial par personne. La fiche ne donne pas le coût budgétaire total."
+      ],
+      "fractions": [
+        {},
+        {
+          "vie-active-prolongee": "1/3"
+        },
+        {
+          "vie-active-prolongee": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Programme présidentiel d’Édouard Philippe, candidat d’Horizons. Date de la version publiée indiquée par « Dernière mise à jour » dans la fiche thématique. Lancement de campagne confirmé par https://horizonsleparti.fr/evenement/grand-meeting-dedouard-philippe-a-ladidas-arena/",
+      "preuves": [
+        "2026-11-18 · Le candidat associe à cette cible près de 150 milliards d’euros d’économies. Il attend un quart de l’effort de la croissance et de l’emploi. La fiche ne détaille pas la base de calcul.",
+        "2026-11-18 · Le candidat prévoit ce scrutin en début de mandat afin de rendre la trajectoire budgétaire contraignante.",
+        "2026-11-18 · Le candidat propose de laisser vacant un départ à la retraite sur trois dans les fonctions de bureau. Il suppose des gains de productivité liés à l’IA et ne chiffre pas ici l’économie propre à cette mesure.",
+        "2026-11-18 · L’engagement vise la création d’impôts durant le mandat. Il ne précise pas l’évolution de chaque taux existant."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "01-energie-climat",
+      "recherche": "Le communiqué national du PS sur la programmation énergétique précise sa position propre sur le nucléaire et les renouvelables. Le compte rendu de campagne du 7 décembre 2026 évoque les usages de l’énergie sans préciser le parc de production. https://parti-socialiste.fr/actualites/revivez-le-grand-meeting-de-raphael-glucksmann-%F0%9F%9A%80/",
+      "preuves": [
+        "Le 28 janvier 2026, le PS approuve les six EPR2 au titre du renouvellement du parc. Il demande un débat puis une décision après la présidentielle sur les huit unités suivantes.",
+        "Le 28 janvier 2026, le PS retient la cible solaire haute et juge nécessaire de créer des parcs éoliens terrestres en complément du renouvellement des installations existantes.",
+        "Le 28 janvier 2026, le PS demande de lancer immédiatement les appels d’offres pour atteindre une capacité totale de 15 GW en mer. Le texte laisse le coût ouvert.",
+        "Le 28 janvier 2026, le PS propose d’inscrire ces conditions dans chaque appel d’offres. Il laisse ouverts les niveaux de prix et la part de contenu européen."
+      ],
+      "fractions": [
+        {
+          "renouvellement-nucleaire-en-serie": "1/8"
+        },
+        {
+          "contrats-flexibilite": "1/16"
+        },
+        {
+          "contrats-flexibilite": "1/4"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Le communiqué national de novembre 2026 détaille les instruments salariaux du PS. L’amendement AS116 déposé en novembre 2025 précise la position du groupe Socialistes et apparentés sur l’âge et la durée de cotisation. Le compte rendu socialiste du 7 décembre 2026 attribue à Raphaël Glucksmann une annonce distincte sur le salaire net financé par les héritages. https://parti-socialiste.fr/actualites/revivez-le-grand-meeting-de-raphael-glucksmann-%F0%9F%9A%80/",
+      "preuves": [
+        "Le 9 novembre 2026, le PS propose un Smic de 1 700 € nets et réserve l’aide aux petites entreprises qui en auraient besoin. Il laisse son coût ouvert.",
+        "Le 9 novembre 2026, le PS lie les aides aux engagements salariaux des employeurs, sans fixer de hausse minimale.",
+        "Le 9 novembre 2026, le PS propose une règle légale de partage. Les salariés pourraient recevoir le montant en rémunération supplémentaire, participation ou intéressement.",
+        "Le 27 novembre 2025, les députés socialistes proposent d’abroger le passage de 62 à 64 ans et l’accélération du calendrier de hausse de la durée de cotisation. L’amendement est tombé en commission le 29 novembre."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {
+          "retraite-soixante-deux-ans": "3/16"
+        }
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Les priorités pour le budget 2027 publiées en septembre 2026 émanent des députés socialistes et apparentés. Le PS précise la progressivité de la CSG en novembre. Le compte rendu du 7 décembre attribue au candidat une contribution sur les très gros héritages destinée aux salaires. https://parti-socialiste.fr/actualites/revivez-le-grand-meeting-de-raphael-glucksmann-%F0%9F%9A%80/",
+      "preuves": [
+        "Le 9 novembre 2026, le PS propose la progressivité de la CSG pour augmenter le revenu net des salariés modestes. Le communiqué laisse le barème ouvert. La synthèse, p. 4, inclut aussi les indépendants et illustre la baisse de taux pour plusieurs profils.",
+        "Le 24 septembre 2026, les députés socialistes citent la taxe Zucman pour financer leurs priorités. La page de présentation ne ventile pas le rendement par impôt.",
+        "Le 24 septembre 2026, le groupe propose de taxer davantage les héritages les plus élevés. La page de présentation laisse le seuil et le taux ouverts. La synthèse, p. 4, précise que le prélèvement prendrait la forme d’une CSG sur les héritages très élevés.",
+        "Le 24 septembre 2026, le groupe inclut les grandes entreprises du numérique parmi les contributeurs au budget. La page de présentation ne précise pas le taux. La synthèse, p. 5, retient comme assiette le trafic de données vers les usagers. Les 10 Md€ correspondent aux dépenses de transition à financer. La p. 11 agrège les recettes sans isoler le rendement de cette taxe."
+      ],
+      "fractions": [
+        {},
+        {
+          "justice-fiscale-capital-transmissions": "1/4"
+        },
+        {},
+        {}
+      ],
+      "synthese_budgetaire": {
+        "titre": "Députés socialistes et apparentés, Les 7 priorités des Socialistes pour le budget 2027, p. 4–5 et 11",
+        "url": "https://parti-socialiste.fr/wp-content/uploads/2026/10/7-priorites-budgetaires_SYNTHESE-V3.pdf",
+        "date_consultation": "2026-12-24"
+      }
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "01-energie-climat",
+      "recherche": "Déclarations propres au PCF publiées avant la désignation de Fabien Roussel le 6 septembre 2026. Le discours du congrès évoque la campagne à venir. Le choix du nucléaire figure dans le discours d’août. Désignation confirmée par le PCF le 6 septembre 2026 https://www.pcf.fr/posts/19gskMQVqll6s0S1iDfMvy/election-presidentielle-fabien-roussel-designe-candidat-a-72-par-les-communistes",
+      "preuves": [
+        "Le 26 août 2026, Roussel associe nucléaire et renouvelables pour doubler la production électrique décarbonée. Il ne ventile pas le coût du pacte entre ces filières.",
+        "Le 8 juillet 2026, Roussel présente la sortie du marché européen de l’électricité et le pôle public comme les moyens de maîtriser les coûts. Le discours ne détaille pas le régime de remplacement.",
+        "Le 8 juillet 2026, Roussel vise une baisse de 30 % pour les deux énergies et les deux catégories de clients. Le coût de la baisse reste à préciser."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "06-travail-retraites",
+      "recherche": "Le PCF associe explicitement son candidat au débat sur le budget 2027 en septembre 2026. Le communiqué de novembre précise l’âge de départ et modifie la référence d’indexation des pensions par rapport à septembre. Le discours d’août précise le minimum de pension.",
+      "preuves": [
+        "Le 18 septembre 2026, le PCF exprime sa proposition de Smic en brut. Le communiqué ne chiffre pas le coût pour les employeurs.",
+        "Le 18 septembre 2026, le PCF propose d’indexer les salaires et les pensions sur les prix. Le 18 novembre, il retient les salaires comme référence pour les pensions.",
+        "Le 26 août 2026, Roussel demande de relever les pensions jusqu’au Smic et évoque une vie entière de travail. Le traitement des carrières incomplètes reste à préciser.",
+        "Le 18 novembre 2026, le PCF défend le départ à 60 ans et la prise en compte de la pénibilité. Le communiqué laisse ouverte la durée de cotisation pour le taux plein."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {
+          "retraite-soixante-deux-ans": "1/16"
+        }
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "12-fiscalite-finances-publiques",
+      "recherche": "Le texte national du 18 septembre 2026 expose les mesures immédiates du PCF pour le débat budgétaire 2027 et cite sa candidature présidentielle. Il porte sur le budget en discussion et précise plusieurs leviers de financement.",
+      "preuves": [
+        "Le 18 septembre 2026, le PCF annonce une enveloppe de 60 Md€ couvrant notamment les services publics, l’industrie et la rénovation thermique. Le calendrier de décaissement et la part budgétaire restent ouverts.",
+        "Le 18 septembre 2026, le PCF cite ces trois assiettes pour financer ses priorités, sans barème ni rendement distinct.",
+        "Le 18 septembre 2026, le PCF demande de mettre fin aux aides sans critères. Les 211 Md€ évoqués représentent le volume d’aides avancé par le parti. L’économie attendue reste indéterminée.",
+        "Le 18 septembre 2026, le PCF propose que les banques publiques existantes financent à taux zéro les projets que le parti juge utiles. Le communiqué ne chiffre pas la bonification."
+      ],
+      "fractions": [
+        {
+          "investissement-public-regle-or": "1/8"
+        },
+        {},
+        {},
+        {}
+      ]
+    }
+  ]
+}

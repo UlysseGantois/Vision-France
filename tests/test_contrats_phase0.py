@@ -59,8 +59,7 @@ def test_referentiels():
     assert len({a["repere_texte"] for a in acteurs if a["repere_texte"].strip()}) == 10
     assert {a["id"] for a in acteurs} == set(SCHEMA["properties"]["acteur_id"]["enum"])
     for acteur in acteurs:
-        statut = "a_evaluer" if acteur["id"] == "dlf" else "retenu"
-        assert acteur["statut_pilote"] == statut
+        assert acteur["statut_pilote"] == "retenu"
     assert not re.search(r"droite|gauche|centre|extrême|idéolog|bloc", json.dumps(acteurs, ensure_ascii=False), re.I)
 
 

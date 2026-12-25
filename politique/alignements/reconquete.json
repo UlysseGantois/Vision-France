@@ -1,0 +1,758 @@
+[
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer l’accise sur l’électricité",
+        "source": "Éric Zemmour, canal officiel, message 8158 sur le pouvoir d’achat, point 2",
+        "date_source": "2026-11-29",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8158",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réduire de 40 centimes par litre les taxes sur les carburants",
+        "source": "Éric Zemmour, canal officiel, message 8265 sur le travail et les revenus, paragraphe sur les revenus du travail, dernière phrase",
+        "date_source": "2026-12-22",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8265",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Mettre fin aux aides publiques aux énergies intermittentes",
+        "source": "Éric Zemmour, canal officiel, message 7447 sur la programmation énergétique, conclusion, première proposition",
+        "date_source": "2026-02-12",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7447",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la règle de l’ordre de mérite sur le marché européen de l’électricité",
+        "source": "Éric Zemmour, canal officiel, message 7447 sur la programmation énergétique, conclusion, seconde proposition",
+        "date_source": "2026-02-12",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7447",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "Les quatre mesures pèsent chacune 1/4. M1 supprime l’accise sur l’électricité. La variante nucléaire majore l’accise sur le gaz pour financer le renouvellement du parc. M2 réduit les taxes sur les carburants d’un montant fixe par litre. Le dividende climatique lie le prélèvement aux émissions et restitue son produit aux habitants.",
+        "M3 supprime les aides aux énergies intermittentes. La variante à majorité renouvelable ouvre les adjudications et finance les ouvrages sous conditions. M4 supprime l’ordre de mérite sur le marché européen de l’électricité. Aucune variante ne modifie ainsi la formation du prix de gros. Les quatre quarts restent hors spectre (100 %)."
+      ],
+      "angles_morts": [
+        "Le passage consacré à l’ordre de mérite ne précise pas la règle qui fixerait le prix de l’électricité après sa suppression."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Faire passer les retraites de la répartition à la capitalisation",
+        "source": "Éric Zemmour, canal officiel, message 8042 sur la réforme des retraites, première phrase du texte accompagnant la une du JDD",
+        "date_source": "2026-11-15",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8042",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la CSG sur les revenus d’activité",
+        "source": "Éric Zemmour, canal officiel, message 8265 sur le travail et les revenus, paragraphe sur les revenus du travail, première phrase",
+        "date_source": "2026-12-22",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8265",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "vie-active-prolongee",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/2. M1 se partage entre la fin de la répartition et le financement des pensions par capitalisation. Ce second levier pèse 1/4. La variante de vie active prolongée limite la capitalisation à une épargne professionnelle complémentaire. La moitié de ce quart rejoint la variante, soit 1/8 de la fiche (13 % après arrondi)."
+      ],
+      "divergences_et_hors_spectre": [
+        "La fin de la répartition prévue par M1 reste entièrement hors spectre (1/4), car la variante maintient ce régime. Le champ plus large de la capitalisation ajoute 1/8. M2 supprime la CSG sur les revenus d’activité, sans modifier le barème des allègements qui détermine le coût d’une promotion près du SMIC. Cette mesure ajoute 1/2 au hors spectre, soit 7/8 au total (87 % après arrondi)."
+      ],
+      "angles_morts": [
+        "Le message du 15 novembre laisse ouvert le financement des pensions déjà acquises pendant la constitution de l’épargne des actifs."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer les impôts de production",
+        "source": "Éric Zemmour, canal officiel, message 8265 sur le travail et les revenus, paragraphe sur les revenus du travail, deuxième phrase",
+        "date_source": "2026-12-22",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8265",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer les droits de succession en ligne directe",
+        "source": "Éric Zemmour, canal officiel, message 7987 sur les prélèvements fiscaux, deuxième paragraphe, énumération fiscale",
+        "date_source": "2026-11-10",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7987",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer l’impôt sur la fortune immobilière (IFI)",
+        "source": "Éric Zemmour, canal officiel, message 7987 sur les prélèvements fiscaux, deuxième paragraphe, énumération fiscale",
+        "date_source": "2026-11-10",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7987",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "bascule-production-consommation",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des trois mesures pèse 1/3. M1 supprime les impôts de production. Cet allègement reprend un volet de la bascule vers la consommation. L’annonce ne prévoit pas la hausse de TVA qui financerait la réforme dans la variante. La moitié de M1 est donc retenue, soit 1/6 du total (17 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’autre moitié de M1 reste hors spectre. M2 supprime les droits de succession en ligne directe. La variante de justice fiscale calcule les droits à partir des transmissions cumulées par un bénéficiaire. M3 supprime l’impôt sur la fortune immobilière, tandis que la variante prévoit un complément d’impôt sur les patrimoines. M2 et M3 restent entièrement hors spectre, portant cette part à 5/6 (83 %)."
+      ],
+      "angles_morts": [
+        "Le message du 22 décembre ne donne pas la liste des impôts de production visés par M1."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer les impôts de production",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8265, passage consacré aux prélèvements des entreprises",
+        "date_source": "2026-12-22",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8265",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Relever les droits de douane sur les importations chinoises dans le secteur automobile",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 7863, passage sur la concurrence chinoise dans l’automobile",
+        "date_source": "2026-10-14",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7863",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "comp-horizontale",
+          "poids_pct": 25
+        },
+        {
+          "variante_id": "souverainete-ue",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Supprimer les impôts de production mobilise la même famille de prélèvements que la variante de compétitivité, qui éteint progressivement la C3S. La moitié du poids de la mesure, soit 1/4 de la fiche, revient à cette variante. M2 relève les droits à l’importation pour protéger l’industrie automobile face à la concurrence chinoise. L’instrument douanier rejoint la défense commerciale européenne pour 1/4."
+      ],
+      "divergences_et_hors_spectre": [
+        "Pour M1, la suppression porte sur l’ensemble des impôts de production et le message ne désigne aucune taxe en particulier. Ce champ plus large laisse 1/4 hors spectre. Pour M2, le message cible les importations chinoises du secteur automobile pour maintenir les usines en France. La variante applique des instruments de défense commerciale européens sur un champ plus large. Ce ciblage laisse le dernier 1/4 hors spectre."
+      ],
+      "angles_morts": [
+        "Le message consacré à l’automobile laisse ouvert le taux du droit de douane qui s’appliquerait aux produits visés."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Réduire d’un tiers l’accise sur l’essence et supprimer les certificats d’économies d’énergie",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8143, passage sur le prix du litre d’essence",
+        "date_source": "2026-11-26",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8143",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Lever l’interdiction de vendre des voitures thermiques neuves prévue pour 2035",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 7863, dernière phrase sur la vente de voitures thermiques neuves",
+        "date_source": "2026-10-14",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7863",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Deux instruments agissent sur le prix du litre. La baisse de l’accise réduit un prélèvement fiscal, et la suppression des certificats d’économies d’énergie lève une obligation imposée aux fournisseurs. Chacun représente un quart de la fiche. Les variantes prévoient un paiement pour l’usage d’axes saturés et des aides aux déplacements contraints. Elles ne modifient ni l’accise ni les obligations des fournisseurs de carburant. Les deux quarts restent hors spectre.",
+        "M2. Lever l’interdiction de vente de voitures thermiques neuves à l’horizon 2035 modifierait la règle applicable aux constructeurs. La variante électrique finance l’équipement des ménages et la recharge. Aucun de ses instruments ne détermine quelles motorisations peuvent être mises en vente. Cette moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "La déclaration sur l’essence indique la baisse de prix attendue des deux instruments réunis. Elle ne répartit pas cet effet entre l’accise et les certificats."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Donner la priorité aux Français pour l’attribution des logements sociaux",
+        "source": "Éric Zemmour, canal officiel Telegram, message 7777 du 14 septembre 2026, passage final sur la préférence nationale. Le point 2 des priorités de campagne, non daté, réserve le logement social aux Français (https://www.ericzemmour.fr/priorites).",
+        "date_source": "2026-09-14",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7777",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Abroger la loi relative à la solidarité et au renouvellement urbains (SRU)",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 5843, dernière phrase sur la loi SRU et les HLM",
+        "date_source": "2024-04-04",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/5843",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "Le message de M1 donne priorité aux Français. La page de campagne leur réserve le logement social. Le service public foncier retient le besoin des ménages et des conditions de ressources pour attribuer ses logements. La mesure introduit un autre critère d’admission, absent des quatre variantes. La moitié de la fiche reste hors spectre.",
+        "M2 propose d’abroger la loi SRU. La subsidiarité laisse aux communes le choix de construire et finance une partie des équipements associés. Les variantes du thème ne prévoient pas d’abroger les obligations de logement social. La part de logements abordables du service public foncier s’applique aux grandes opérations publiques. Aucun de ces mécanismes ne correspond à l’abrogation proposée. La seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le message cité sur la loi SRU ne précise pas quelles dispositions régiraient ensuite les obligations communales de logement social."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir le certificat d’études pour entrer en sixième",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8104 sur l’école, passage sur le certificat d’études et l’entrée en sixième",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8104",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réintroduire la dictée, le calcul mental et la méthode syllabique",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8104 sur l’école, passage sur les apprentissages",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8104",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer le collège unique",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8104 sur l’école, dernière phrase",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8104",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 fait du certificat d’études une condition d’entrée en sixième. La variante du socle primaire organise des séances de rattrapage en lecture et en calcul. Le certificat règle le passage d’un niveau au suivant. Son tiers reste hors spectre.",
+        "M2 prescrit des exercices et une méthode d’apprentissage pour la classe. La mention des fondamentaux ne définit ni des créneaux de tutorat ni les élèves qui y auraient accès. M3 supprime le collège unique. Cette décision sur l’organisation du secondaire ne prévoit ni ateliers scientifiques avancés ni passerelles de formation à l’échelle d’un bassin. Ces deux mesures restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "Le message qui annonce la suppression du collège unique laisse ouvertes les modalités d’orientation des élèves vers les futures filières."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Remplacer le concours de médecine par un examen",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8053 sur les études de médecine, dernière phrase",
+        "date_source": "2026-11-16",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8053",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer les agences régionales de santé",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 5778, intervention aux 4 Vérités, phrase sur l’hôpital",
+        "date_source": "2024-03-19",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/5778",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 remplace le concours de médecine par un examen afin d’accroître les effectifs formés. Cette règle d’admission porte sur l’entrée dans le cursus. Le réseau hospitalier et la responsabilité territoriale interviennent sur la disponibilité des médecins en exercice, au moyen des contrats de garde ou des conditions d’installation. La sélection des étudiants reste entièrement hors spectre (1/2).",
+        "M2 supprime les agences régionales de santé. La suppression d’un échelon administratif ne précise ni à qui reviennent ses moyens ni qui assurera ses missions. Elle ne suffit donc à établir ni la planification nationale des permanences ni la délégation d’un budget au bassin de vie (1/2 hors spectre)."
+      ],
+      "angles_morts": [
+        "La déclaration sur les études de médecine ne fixe pas le nombre de médecins que le nouvel examen permettrait de former."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Appliquer une peine plancher dès la première condamnation pour trafic de stupéfiants",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8175, réponse à Bordeaux sur le narcotrafic, point 1",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8175",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Porter l’amende pour usage de drogue à 5 000 euros et augmenter les dépistages",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8175, réponse à Bordeaux sur le narcotrafic, point 4",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8175",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Fixer une amende minimale de 100 000 euros pour toute participation au trafic",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8175, réponse à Bordeaux sur le narcotrafic, point 5",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8175",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 impose une peine plancher dès la première condamnation pour trafic. La proposition fixe un minimum de peine en fonction de l’infraction, là où la variante de dissuasion prévoit une réponse graduée selon la situation. Le tiers de M1 reste hors spectre.",
+        "M2 associe une amende de 5 000 euros pour l’usage à des dépistages plus fréquents. Les variantes ne retiennent ni ce tarif ni l’augmentation des contrôles de consommation. Les deux leviers représentent chacun un sixième hors spectre.",
+        "M3 impose une amende minimale de 100 000 euros à toute personne participant au trafic, guetteurs compris. Le montant dépend de l’infraction et non des avoirs criminels identifiés par une enquête patrimoniale. Ce dernier tiers reste hors spectre, soit 100 % au total."
+      ],
+      "angles_morts": [
+        "Dans la réponse de Bordeaux, le candidat ne fixe pas la durée minimale d’emprisonnement envisagée au titre de M1."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "S’opposer à la création d’une armée européenne",
+        "source": "Reconquête, Marion Maréchal avec Éric Zemmour, programme des européennes 2024, p. 9, dernier point de la section 2.A",
+        "date_source": "2024-05-13",
+        "url_primaire": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réserver à la France le contrôle de sa dissuasion nucléaire",
+        "source": "Reconquête, Marion Maréchal avec Éric Zemmour, programme des européennes 2024, p. 9, dernier point de la section 2.A",
+        "date_source": "2024-05-13",
+        "url_primaire": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Dans son programme européen, la liste refuse la création d’une armée commune. La spécialisation européenne de Vision France repose sur des accords entre armées nationales pour partager certains moyens. Un refus de fusion institutionnelle ne renseigne donc pas sur les accords que la liste accepterait. La moitié de la fiche reste hors spectre.",
+        "M2. La liste entend réserver à la France la décision sur la dissuasion nucléaire. Plusieurs variantes maintiennent cette prérogative tout en organisant différemment les forces conventionnelles. La décision nucléaire reste ainsi nationale jusque dans la variante qui mutualise le transport lourd. La mesure ne désigne aucun instrument permettant d’attribuer sa moitié à l’une d’elles. Elle reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le point consacré à la défense dans le programme européen ne précise pas si les partenaires pourraient mettre en commun des moyens de transport militaire."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Appliquer des peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants",
+        "source": "Éric Zemmour, campagne présidentielle 2027, canal Telegram officiel, message n° 8175, réponse à Bordeaux, point 1",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8175",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer le juge de l’application des peines",
+        "source": "Éric Zemmour, campagne présidentielle 2027, canal Telegram officiel, message n° 8175, réponse à Bordeaux, point 2",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8175",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Construire 100 000 places de prison en deux ans",
+        "source": "Éric Zemmour, campagne présidentielle 2027, canal Telegram officiel, message n° 8175, réponse à Bordeaux, point 3",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8175",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir le cumul des peines",
+        "source": "Éric Zemmour, campagne présidentielle 2027, canal Telegram officiel, message n° 8102, message sur les condamnations à quinze ans, passage sur le cumul des peines",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8102",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "execution-penale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3 engage la construction de 100 000 places en deux ans. Ce levier d’augmentation de la capacité pénitentiaire correspond aux extensions nettes de la variante d’exécution pénale. M3 compte pour 1/4 de la fiche. Le rapprochement porte sur la construction et ne chiffre pas le volume annoncé."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 (1/4) fixe des peines planchers dès la première condamnation pour trois catégories d’infractions. M2 (1/4) supprime le juge de l’application des peines. Le renforcement des bureaux d’exécution prévu dans la variante ne modifie ni le minimum que peut prononcer le tribunal ni les compétences de ce juge. M4 (1/4) rétablit le cumul des peines, modalité de calcul absente des quatre variantes. Ces trois quarts restent hors spectre."
+      ],
+      "angles_morts": [
+        "Le message du 2 décembre fixe un nombre de places et un délai de livraison, sans coût unitaire permettant d’estimer l’enveloppe de construction."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Faire lever les blocages de lycées par la police, au besoin par la force",
+        "source": "Éric Zemmour, campagne présidentielle 2027, canal Telegram officiel, message n° 8222, plan de Colmar, point 1",
+        "date_source": "2026-12-12",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8222",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir la loi dite « anticasseurs » pour engager la responsabilité des personnes qui restent après l’ordre d’évacuation",
+        "source": "Éric Zemmour, campagne présidentielle 2027, canal Telegram officiel, message n° 8222, plan de Colmar, point 2",
+        "date_source": "2026-12-12",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8222",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 charge la police de lever les blocages de lycées. Le plan prescrit une intervention dans une situation définie. La présence nationale ciblée répartit à l’avance les heures de service entre secteurs selon leurs besoins. Le recours à la police dans M1 ne suffit donc pas à établir une correspondance avec cet instrument. M2 entend faire du maintien sur place après un ordre d’évacuation un critère de responsabilité. Les instruments de recours du thème traitent les contestations portant sur la conduite des agents. Ils ne fixent pas les conditions de mise en cause des personnes restées sur place. M1 et M2 représentent chacune la moitié de la fiche, intégralement hors spectre."
+      ],
+      "angles_morts": [
+        "Le point du plan consacré à la loi dite « anticasseurs » indique le critère de présence après l’ordre d’évacuation, sans préciser quelle sanction y serait attachée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer en une loi les exigences françaises ajoutées lors de la transposition des directives européennes, notamment en agriculture",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8225, passage sur les normes agricoles",
+        "date_source": "2026-12-13",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8225",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la CSG sur les revenus d’activité des agriculteurs comme des autres actifs",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8092, première et deuxième phrases",
+        "date_source": "2026-11-22",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8092",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 représente une moitié de la fiche. Éric Zemmour cite l’agriculture parmi les secteurs où il supprimerait en une loi les exigences françaises ajoutées lors de la transposition de directives européennes. Cette modification des normes ne reprend aucun des dispositifs des variantes sur les usages de l’eau, les paiements agricoles ou les pressions phytosanitaires.",
+        "M2 représente l’autre moitié. Supprimer la CSG sur les revenus d’activité toucherait les agriculteurs au même titre que les autres actifs. Cette exonération porte sur le revenu de la personne. La variante de fiscalité environnementale prélève sur les pratiques de production et prévoit une aide transitoire indépendante des achats. La déclaration ne conditionne pas l’exonération à une transition agricole. Les deux mesures restent entièrement hors spectre."
+      ],
+      "angles_morts": [
+        "Les déclarations de novembre et décembre citées ne ventilent pas entre agriculteurs et autres actifs le montant de CSG qui serait supprimé."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Réserver 50 % de la commande publique numérique aux entreprises françaises",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8178, plan numérique, point 1",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8178",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Imposer le recours à des entreprises françaises pour héberger les données sensibles de l’État, des collectivités et des hôpitaux",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8178, plan numérique, point 2",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8178",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Exclure les équipementiers chinois des réseaux mobiles, des câbles sous-marins et des centres de données français",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8178, plan numérique, point 3",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8178",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Demander la suspension du règlement européen sur l’intelligence artificielle",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8178, plan numérique, point 4",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8178",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 réserve une part des marchés aux entreprises françaises. Ce quota de fournisseurs n’organise aucun achat groupé entre États (1/4 hors spectre). M2 prescrit la nationalité de l’hébergeur sans prévoir de capacité commune de reprise pour les hôpitaux ou les administrations (1/4). M3 exclut certains équipementiers selon leur origine. Le plan ne lie pas cette exclusion à un achat de calcul ou à un test de continuité (1/4). M4 demande la suspension d’un règlement sur l’IA. Cette demande ne crée ni audit des recommandations des plateformes ni recours de leurs utilisateurs (1/4)."
+      ],
+      "angles_morts": [
+        "Le passage sur les données sensibles ne désigne pas de service de secours auquel un hôpital pourrait recourir si son hébergeur devenait indisponible."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Privatiser l’audiovisuel public",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 8209, dernière phrase",
+        "date_source": "2026-12-08",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8209",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Concentrer les moyens de la politique culturelle sur les beaux-arts et le patrimoine",
+        "source": "Éric Zemmour, canal officiel Telegram, message n° 7519, dernière phrase",
+        "date_source": "2026-04-16",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/7519",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Éric Zemmour annonce en décembre 2026 la privatisation de l’audiovisuel public. La mesure porte sur la propriété des sociétés. Les variantes interviennent sur la préparation et la diffusion des œuvres sans prévoir la cession des diffuseurs. Cette moitié de la fiche reste hors spectre.",
+        "M2. En avril, Éric Zemmour désigne les beaux-arts et le patrimoine comme priorités de la politique culturelle. La déclaration ne précise ni procédure de financement des œuvres ni programme de restauration de lieux ouverts au public. Cette orientation ne permet pas de retenir l’un de ces leviers. La seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le montant cité en avril concerne la dotation existante de l’audiovisuel. Les deux déclarations ne précisent pas la somme qui serait consacrée aux beaux-arts ou au patrimoine après une privatisation."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Après la censure d’une loi que le président juge « essentielle », la soumettre à référendum ou à un vote du Parlement à la majorité des deux tiers",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8188, dernier paragraphe, voies référendaire et parlementaire",
+        "date_source": "2026-12-03",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8188",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Soumettre à référendum les mesures proposées sur l’immigration",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8101, dernier paragraphe",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8101",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 propose un référendum ou un vote parlementaire à la majorité des deux tiers après la censure d’une loi. Le référendum porterait sur une loi nationale, hors du champ des pactes locaux. La majorité qualifiée sert ici à trancher le sort d’un texte après une décision du Conseil constitutionnel. « Parlement de coalition » organise le vote d’investiture et la censure du gouvernement. Aucun de ces votes ne permet de réadopter une loi censurée. M1 reste hors spectre pour la moitié de la fiche.",
+        "M2 concerne la décision du corps électoral national sur des mesures d’immigration. Les pactes territoriaux portent sur un acte local facultatif qu’une collectivité choisit de soumettre à ses habitants. Ni le décideur ni l’objet soumis au vote ne correspondent. L’autre moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur l’immigration ne précise pas si les électeurs se prononceraient séparément sur chacune des mesures."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Viser chaque année davantage de départs que d’arrivées en France",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8170, première priorité",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8170",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Recourir à des centres de retour dans un pays tiers lorsque le pays d’origine refuse de réadmettre ses ressortissants",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8062, paragraphes sur le centre de retour au Rwanda",
+        "date_source": "2026-11-17",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8062",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 définit un solde migratoire annuel visé. Ce solde dépend à la fois des arrivées et des départs. La variante de maîtrise nationale plafonne des admissions professionnelles par métier. Le résultat annuel annoncé ne précise pas comment seraient comptés ou contingentés ces recrutements. Cette moitié reste hors spectre.",
+        "M2 prévoit un transfert dans un pays tiers lorsque le pays d’origine refuse la réadmission. La variante de maîtrise nationale prévoit une coopération consulaire pour obtenir les documents de retour. Elle ne prévoit pas l’accueil en centre par un État tiers en cas de refus. Cette moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "La publication qui cite le Rwanda ne précise pas la durée de prise en charge dans le pays tiers ni les conditions dans lesquelles la personne pourrait en sortir."
+      ]
+    }
+  },
+  {
+    "acteur_id": "reconquete",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Pour les pays qui refusent de reprendre leurs ressortissants, bloquer les visas, y compris ceux des dirigeants, et les envois de fonds de leurs ressortissants depuis la France vers ces pays",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8142, point 1 sur les pays de retour",
+        "date_source": "2026-11-26",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8142",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Demander la suspension du règlement européen sur l’intelligence artificielle",
+        "source": "Éric Zemmour, canal officiel Telegram, publication n° 8178, plan numérique, point 4",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://t.me/s/EricZemmourOfficiel/8178",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 associe les restrictions de visa au blocage des envois de fonds des ressortissants depuis la France vers leur pays d’origine. Aucune variante ne prévoit ces deux leviers pour obtenir la réadmission des ressortissants. En particulier, les conventions entre États volontaires d’Europe des nations définissent les services que chacun s’engage à fournir. La moitié attribuée à M1 reste hors spectre.",
+        "M2 demande de suspendre un règlement sectoriel à l’échelle de l’Union. Les variantes ne prévoient pas de suspendre le règlement sur l’intelligence artificielle. Le texte ne propose pas non plus de modifier la règle de vote européenne pour décider de cette suspension. La moitié attribuée à M2 reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur le règlement européen ne précise pas pour quelle durée la suspension serait demandée."
+      ]
+    }
+  }
+]

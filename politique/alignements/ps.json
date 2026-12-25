@@ -1,0 +1,958 @@
+[
+  {
+    "acteur_id": "ps",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Soutenir six EPR2 et reporter la décision sur huit réacteurs supplémentaires après la présidentielle",
+        "source": "Parti socialiste, communiqué sur la programmation pluriannuelle de l’énergie, deux paragraphes sur le nucléaire avant le passage sur les réseaux.",
+        "date_source": "2026-01-28",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/programmation-pluriannuelle-de-lenergie-un-point-de-depart-pas-un-point-darrivee/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Viser 80 GW de solaire et planifier de nouveaux parcs pour atteindre 35 à 40 GW d’éolien terrestre",
+        "source": "Parti socialiste, communiqué sur la programmation pluriannuelle de l’énergie, paragraphes successifs sur le solaire et l’éolien terrestre.",
+        "date_source": "2026-01-28",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/programmation-pluriannuelle-de-lenergie-un-point-de-depart-pas-un-point-darrivee/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Lancer les appels d’offres pour atteindre 15 GW d’éolien en mer",
+        "source": "Parti socialiste, communiqué sur la programmation pluriannuelle de l’énergie, paragraphe sur l’éolien en mer et première demande de la liste finale.",
+        "date_source": "2026-01-28",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/programmation-pluriannuelle-de-lenergie-un-point-de-depart-pas-un-point-darrivee/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Prévoir des prix planchers et des critères de contenu européen dans les appels d’offres pour les renouvelables",
+        "source": "Parti socialiste, communiqué sur la programmation pluriannuelle de l’énergie, paragraphe sur les conditions des appels d’offres qui précède le nucléaire.",
+        "date_source": "2026-01-28",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/programmation-pluriannuelle-de-lenergie-un-point-de-depart-pas-un-point-darrivee/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "renouvellement-nucleaire-en-serie",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "contrats-flexibilite",
+          "poids_pct": 31
+        }
+      ],
+      "hors_spectre_pct": 56,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/4. Les six EPR2 de renouvellement comptent pour la moitié de M1, soit 1/8 (13 %). Dans M2, la planification éolienne occupe une moitié. Faute de rôle précisé pour les territoires et de calendrier de raccordement, elle compte pour 1/16. M3 lance les appels d’offres en mer et rejoint directement les adjudications de la variante à majorité renouvelable (1/4). M2 et M3 lui attribuent 5/16 (31 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "Le report de la décision sur huit réacteurs après la présidentielle (1/8) diffère d’une revue industrielle. La cible solaire et la part non couverte de la planification éolienne laissent hors spectre 3/16 de la fiche. M4 fixe un prix plancher et un critère de contenu européen, deux conditions absentes des variantes (1/4). Le reliquat atteint 9/16 (56 %)."
+      ],
+      "angles_morts": [
+        "Le paragraphe sur les conditions des appels d’offres ne fixe pas le niveau du prix plancher."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Porter le Smic à 1 700 € nets avec une aide ciblée aux petites entreprises",
+        "source": "Parti socialiste, communiqué sur les salaires après la conférence sociale du 9 novembre 2026, première des quatre propositions.",
+        "date_source": "2026-11-09",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/salaires-le-compte-ny-est-pas/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Subordonner les aides publiques aux entreprises à des engagements de hausse salariale",
+        "source": "Parti socialiste, communiqué sur les salaires après la conférence sociale du 9 novembre 2026, deuxième des quatre propositions.",
+        "date_source": "2026-11-09",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/salaires-le-compte-ny-est-pas/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Attribuer aux salariés au moins un euro supplémentaire par euro de dividendes versé",
+        "source": "Parti socialiste, communiqué sur les salaires après la conférence sociale du 9 novembre 2026, troisième proposition sur le partage de la valeur.",
+        "date_source": "2026-11-09",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/salaires-le-compte-ny-est-pas/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir l’âge légal de départ à la retraite à 62 ans et annuler l’accélération de l’allongement de la durée de cotisation",
+        "source": "Boris Vallaud et cosignataires du groupe Socialistes et apparentés, Assemblée nationale, amendement AS116 au PLFSS 2026, nouvelle lecture en commission des affaires sociales, premier paragraphe de l’exposé sommaire. Amendement tombé le 29 novembre 2025.",
+        "date_source": "2025-11-27",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/17/amendements/2141/CION-SOC/AS116",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "retraite-soixante-deux-ans",
+          "poids_pct": 19
+        }
+      ],
+      "hors_spectre_pct": 81,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/4. M4 partage son poids entre âge et durée. Le retour à 62 ans correspond directement à l’âge d’ouverture de la variante (1/8). Abroger l’accélération de l’allongement de la durée réduit les trimestres requis pour les générations touchées par le calendrier. Cette correspondance partielle ajoute 1/16, soit 3/16 au total (19 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 relève le SMIC avec une aide aux petites entreprises. M2 conditionne les aides publiques aux hausses salariales. Ces leviers laissent intact le barème des allègements sur les promotions. M3 lie les gains des salariés aux dividendes, quand la variante des 32 heures mobilise les distributions pour financer du temps libéré. M1 à M3 comptent pour 3/4 hors spectre. Dans M4, la durée cible à terme reste inchangée. Cet écart ajoute 1/16, soit 13/16 hors spectre (81 %)."
+      ],
+      "angles_morts": [
+        "Le communiqué du 9 novembre réserve l’aide liée au SMIC aux petites entreprises qui en auraient besoin, sans préciser le montant versé par entreprise."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Rendre la contribution sociale généralisée progressive sur les salaires",
+        "source": "Parti socialiste, communiqué sur les salaires après la conférence sociale du 9 novembre 2026, quatrième proposition sur la CSG.",
+        "date_source": "2026-11-09",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/salaires-le-compte-ny-est-pas/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Instaurer la taxe Zucman sur les grandes fortunes",
+        "source": "Députés Socialistes et apparentés, Les 7 priorités des Socialistes pour le budget 2027, publié par le PS, paragraphe sur le financement, première recette citée.",
+        "date_source": "2026-09-24",
+        "url_primaire": "https://parti-socialiste.fr/vie-parlementaire/les-7-priorites-des-socialistes-pour-le-budget-2027/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Augmenter la fiscalité sur les héritages les plus élevés",
+        "source": "Députés Socialistes et apparentés, Les 7 priorités des Socialistes pour le budget 2027, publié par le PS, paragraphe sur le financement, deuxième recette citée.",
+        "date_source": "2026-09-24",
+        "url_primaire": "https://parti-socialiste.fr/vie-parlementaire/les-7-priorites-des-socialistes-pour-le-budget-2027/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Taxer les grandes entreprises du numérique pour financer les priorités budgétaires",
+        "source": "Députés Socialistes et apparentés, Les 7 priorités des Socialistes pour le budget 2027, publié par le PS, paragraphe sur le financement, troisième recette citée.",
+        "date_source": "2026-09-24",
+        "url_primaire": "https://parti-socialiste.fr/vie-parlementaire/les-7-priorites-des-socialistes-pour-le-budget-2027/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "justice-fiscale-capital-transmissions",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des quatre mesures pèse 1/4. En désignant la taxe Zucman, M2 retient un minimum d’imposition sur les grandes fortunes. Ce mécanisme complète l’impôt acquitté en dessous d’un plancher patrimonial. Il correspond directement au complément d’imposition du patrimoine, soit 1/4 du total (25 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 modifie le barème de CSG applicable aux salaires. M3 vise une hausse de fiscalité sur les héritages les plus élevés, sans prévoir de cumul des transmissions reçues par une personne. M4 désigne les grandes entreprises du numérique comme contribuables, sans asseoir explicitement la taxe sur leurs bénéfices. Aucun de ces passages n’établit l’usage d’un autre instrument de la variante. Ces trois mesures représentent 3/4 hors spectre (75 %)."
+      ],
+      "angles_morts": [
+        "Le texte budgétaire de septembre ne précise pas le seuil à partir duquel augmenterait l’imposition des héritages."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Réguler les importations d’acier au niveau européen et appliquer un ajustement carbone aux frontières",
+        "source": "Parti socialiste, Olivier Faure, Arthur Delaporte et Thiébaut Weber, communiqué « ArcelorMittal : l’abandon n’est pas une réponse à la crise » · avant-dernier paragraphe, volet européen sur les importations",
+        "date_source": "2025-04-24",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/arcelormittal-labandon-nest-pas-une-reponse-a-la-crise/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Soutenir les investissements de décarbonation et planifier des relocalisations dans la sidérurgie européenne",
+        "source": "Parti socialiste, Olivier Faure, Arthur Delaporte et Thiébaut Weber, communiqué « ArcelorMittal : l’abandon n’est pas une réponse à la crise » · avant-dernier paragraphe, investissement et relocalisation",
+        "date_source": "2025-04-24",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/arcelormittal-labandon-nest-pas-une-reponse-a-la-crise/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "souverainete-ue",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Le communiqué demande à la Commission et aux États membres d’agir sur les importations d’acier. Il nomme un instrument précis, l’ajustement carbone aux frontières. La variante de souveraineté européenne mobilise cette même famille de mesures commerciales. Le passage porte sur la sidérurgie, ce qui ramène la correspondance à 1/4 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 1/4 hors spectre pour ce périmètre sectoriel plus étroit. M2, soit 1/2 de la fiche, appelle à soutenir les investissements de décarbonation et à planifier les relocalisations stratégiques. Le passage ne précise ni la forme de l’aide à l’investissement ni le moyen de financer ou de piloter une relocalisation. Ces deux demandes ne permettent donc de retenir ni le crédit d’impôt pour de nouvelles lignes vertes ni une prise de participation dans des actifs critiques."
+      ],
+      "angles_morts": [
+        "Le communiqué laisse ouverte la répartition du financement des investissements entre industriels, États membres et Union européenne."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Proposer le train à un euro par jour aux moins de 25 ans",
+        "source": "Parti socialiste, compte rendu du meeting de lancement de la campagne présidentielle de Raphaël Glucksmann à La Villette · rubrique sur la transition écologique et la réindustrialisation, tarif ferroviaire",
+        "date_source": "2026-12-07",
+        "url_primaire": "https://parti-socialiste.fr/actualites/revivez-le-grand-meeting-de-raphael-glucksmann-%F0%9F%9A%80/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Proposer la location sociale de voitures électriques",
+        "source": "Parti socialiste, compte rendu du meeting de lancement de la campagne présidentielle de Raphaël Glucksmann à La Villette · rubrique sur la transition écologique et la réindustrialisation, automobile",
+        "date_source": "2026-12-07",
+        "url_primaire": "https://parti-socialiste.fr/actualites/revivez-le-grand-meeting-de-raphael-glucksmann-%F0%9F%9A%80/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "acces-garanti",
+          "poids_pct": 25
+        },
+        {
+          "variante_id": "kilometres-electrifies",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Le tarif d’un euro par jour pour les moins de 25 ans utilise une réduction ciblée du prix du transport, comme le complément de tarification sociale de la variante d’accès aux services. Le passage fixe l’âge et vise le train. La variante inscrit son tarif dans une garantie de desserte par bassin de vie. Le recoupement couvre un quart de la fiche.",
+        "M2. La location sociale de voitures électriques réduit le coût d’équipement des ménages. Cette aide rejoint la variante automobile, qui réserve la priorité aux ménages modestes effectuant de longs trajets contraints. Le passage sur la location sociale ne donne aucun critère de distance parcourue. Le rapprochement couvre un autre quart."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. La différence de public et de service laisse un quart hors spectre. M2. L’absence de condition explicite sur les trajets laisse également un quart hors spectre."
+      ],
+      "angles_morts": [
+        "Le compte rendu du meeting indique le tarif quotidien proposé pour les jeunes sans préciser sur quelles lignes ferroviaires il serait utilisable."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Prolonger l’expérimentation de l’encadrement des loyers privés dans les collectivités volontaires",
+        "source": "Parti socialiste, Audrey Linkenheld et Iñaki Echaniz, communiqué « Logement : mettre fin à l’encadrement des loyers serait une erreur majeure » · paragraphe sur les libertés locales et la prolongation de l’expérimentation",
+        "date_source": "2026-06-04",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/logement-mettre-fin-a-lencadrement-des-loyers-serait-une-erreur-majeure/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renforcer les moyens des préfectures pour contrôler les loyers et sanctionner les dépassements",
+        "source": "Parti socialiste, Audrey Linkenheld et Iñaki Echaniz, communiqué « Logement : mettre fin à l’encadrement des loyers serait une erreur majeure » · paragraphe sur l’application de l’encadrement",
+        "date_source": "2026-06-04",
+        "url_primaire": "https://parti-socialiste.fr/communiques-de-presse/logement-mettre-fin-a-lencadrement-des-loyers-serait-une-erreur-majeure/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 prolonge la possibilité, pour une collectivité volontaire, d’encadrer les loyers privés. La variante de subsidiarité donne aux communes un choix sur la construction et prévoit une dotation pour les équipements. Le volontariat local ne suffit pas à lui rattacher un plafond de loyer. Cette moitié de la fiche reste hors spectre.",
+        "M2 renforce les moyens des préfectures pour informer les parties, vérifier les loyers pratiqués et sanctionner les dépassements. Le contrôle du surloyer, présent dans le thème, porte sur un supplément de loyer dans le parc social. Aucune variante ne prévoit le renforcement des contrôles préfectoraux du loyer privé décrit ici. Cette moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le communiqué cité ne précise pas les effectifs supplémentaires que les préfectures consacreraient aux contrôles."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Viser un maximum de 19 élèves par classe",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 11 · Effectifs par classe",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/sepanouir-a-egalite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Intégrer la mixité sociale à la carte scolaire, y compris dans le privé sous contrat",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 11 · Mixité sociale, carte scolaire",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/sepanouir-a-egalite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Remplacer Parcoursup par une procédure nationale publique aux critères publiés",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 11 · Accès à l’enseignement supérieur",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/sepanouir-a-egalite/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "choix-regule-contrats-locaux",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 agit sur l’affectation des élèves en intégrant un critère de mixité à la révision des secteurs de recrutement. Elle rejoint en partie l’affectation régulée. Le PS inclut le privé sous contrat dans la carte scolaire, tandis que la variante passe par des places conventionnées volontaires. Un sixième de la fiche est retenu et l’autre sixième de M2 reste hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 fixe un plafond d’effectif pour la classe entière. Le tutorat intensif organise des séances réservées aux élèves en difficulté. M3 réforme l’admission dans le supérieur et la publication des critères d’examen des candidatures. L’accompagnement des candidats ne crée pas de semestre partagé entre établissements ni de recours sur l’affectation scolaire. M1 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "Le passage sur la carte scolaire ne précise pas comment le critère de mixité serait appliqué à deux collèges voisins dont les capacités d’accueil diffèrent."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Limiter les installations de médecins libéraux dans les zones déjà bien dotées",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 6 · Se faire soigner, déserts médicaux",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer une mutuelle publique pour rembourser intégralement un panier de soins essentiels",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 6 · Se faire soigner, accès aux soins et reste à charge",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Financer les hôpitaux par dotation globale hors soins standardisés et prévisibles",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 6 · Se faire soigner, hôpital et urgences",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "grande-securite-sociale",
+          "poids_pct": 17
+        },
+        {
+          "variante_id": "responsabilite-territoriale",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 66,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 limite les installations de médecins libéraux dans les zones bien dotées. Ce ciblage géographique rejoint en partie le conventionnement sélectif de la « Responsabilité territoriale de l’accès aux soins » (1/6). M2 confie à la Sécurité sociale les remboursements obligatoires et complémentaires d’un panier essentiel. Ce regroupement rejoint en partie le payeur public unique de la « Grande Sécurité sociale » (1/6)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 encadre directement les installations, avec une exception pour les départs à la retraite. La variante expérimente le conventionnement sélectif si les écarts territoriaux persistent. M2 vise les soins essentiels, dont le périmètre reste à définir, quand la variante couvre un large panier national. Ces écarts laissent 1/6 hors spectre pour chaque mesure. M3 finance les hôpitaux par dotation globale hors soins standardisés et prévisibles. La dotation territoriale concerne le premier recours. M3 ajoute donc 1/3 hors spectre, soit 2/3 au total (66 % après arrondi)."
+      ],
+      "angles_morts": [
+        "Le passage sur la mutuelle publique ne détaille pas les prestations qui entreraient dans le panier essentiel."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Interdire le lobbying et le marketing du tabac et restreindre ceux de l’alcool et du vapotage",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 6 · Prévenir plutôt que guérir, lutte contre les addictions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir davantage de salles de consommation à moindre risque avec suivi médical",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 6 · Prévenir plutôt que guérir, salles de consommation",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Prévenir et traiter les nouvelles addictions des jeunes, notamment au protoxyde d’azote",
+        "source": "Parti socialiste, Le Projet socialiste, chapitre 6 · Prévenir plutôt que guérir, plan national d’urgence",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "depenalisation-sanitaire-integrale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 ouvre des salles de consommation avec suivi médical. La « Dépénalisation sanitaire intégrale » prévoit des soins spécialisés sur un parcours plus large. La moitié du tiers de M2 est couverte, soit 1/6.",
+        "M3 mobilise l’école et les structures de soins contre les nouvelles addictions des jeunes. Le volet scolaire rejoint la prévention de la même variante sur un champ limité aux usages émergents. Il apporte la moitié de son sixième, soit 1/12. La couverture totale atteint 25 %."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 encadre le lobbying et le marketing du tabac, de l’alcool et du vapotage. L’encadrement des promotions prévu par la variante de dissuasion concerne les jeux. À ce tiers hors spectre s’ajoutent 1/6 pour la consommation supervisée de M2 et 1/4 pour M3, qui ne précise pas le traitement offert. Le total atteint 75 %."
+      ],
+      "angles_morts": [
+        "Le passage sur les salles de consommation ne fixe pas le nombre de sites à ouvrir."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Renforcer le pilier européen de l’OTAN et préparer l’intégration des armées européennes et de leur commandement",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Vivre libres, « Construire la défense de demain, pour l’Europe et ses nations » · Défense européenne autonome, § 1",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Mutualiser entre partenaires européens le transport stratégique maritime et aérien et le soutien logistique",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Vivre libres, « Construire la défense de demain, pour l’Europe et ses nations » · Défense européenne autonome, § 3",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir un dialogue européen sur la dissuasion nucléaire française en maintenant la décision au niveau national",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Vivre libres, « Construire la défense de demain, pour l’Europe et ses nations » · Stratégie de défense nationale, § 2",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "specialisation-europeenne",
+          "poids_pct": 33
+        }
+      ],
+      "hors_spectre_pct": 67,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2. Le partage du transport stratégique et des prestations logistiques correspond directement à la mutualisation des actifs et des services de soutien dans la variante européenne. Les partenaires partageraient l’usage de capacités identifiées. M2 apporte son tiers entier à cette variante."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. Le pilier européen de l’OTAN et le projet d’intégration du commandement concernent l’organisation politique et militaire. Ils ne définissent pas d’accord garantissant la disponibilité d’un moyen déterminé. Leur tiers reste hors spectre.",
+        "M3. Le dialogue sur la dissuasion porte sur la doctrine et les alertes, sous décision française. Cette consultation ne constitue aucun des mécanismes de partage de moyens de la variante européenne. Le dernier tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le paragraphe sur le transport ne précise pas comment les partenaires départageraient des demandes simultanées."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Recruter des magistrats et des greffiers pour pourvoir les postes vacants",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · « Réparer la Justice », § 2 des propositions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réviser le droit des peines pour développer les sanctions en milieu ouvert",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · « Réparer la Justice », § 5 des propositions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rénover toutes les prisons et construire des places supplémentaires",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · « Réparer la Justice », § 5 des propositions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Exiger l’avis conforme du Conseil supérieur de la magistrature pour nommer tous les magistrats du parquet",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · « Réparer la Justice », dernière proposition",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "execution-penale",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3 prévoit deux interventions sur le parc pénitentiaire. La construction de places supplémentaires correspond aux extensions nettes de la variante d’exécution pénale et couvre la moitié de M3, soit 1/8 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’autre huitième de M3 vise la rénovation de toutes les prisons. M1 (1/4) pourvoit les postes vacants de magistrats et de greffiers sans affectation à des équipes d’audience pénale ou à des stocks anciens sélectionnés. M2 (1/4) révise le droit des peines pour développer le milieu ouvert, sans prévoir l’enquête de faisabilité, le tutorat ou la permanence de probation de la variante correspondante. M4 (1/4) impose l’avis conforme du Conseil supérieur de la magistrature pour nommer les magistrats du parquet. Ces leviers restent hors spectre."
+      ],
+      "angles_morts": [
+        "Le paragraphe sur les prisons distingue rénovation et construction, sans fixer le nombre de places à ajouter."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir une police de proximité et régionaliser les orientations stratégiques du ministère de l’Intérieur",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · proposition sur la reconstruction de la police de proximité",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "En manifestation, privilégier la désescalade et le recueil de preuves sur les interpellations",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · section sur la confiance dans la police, § 1 des propositions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer une autorité de contrôle externe de la police et de la gendarmerie en conservant les inspections internes",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · section sur la confiance dans la police, § 3 des propositions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Remettre un récépissé aux personnes qui font l’objet d’un contrôle d’identité",
+        "source": "Parti socialiste, Le Projet socialiste (2026), Être en sécurité(s), chap. 9 · section sur la confiance dans la police, § 3 des propositions",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/etre-en-securites/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "presence-nationale-ciblee",
+          "poids_pct": 6
+        },
+        {
+          "variante_id": "recours-et-controle-independant",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 69,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 rétablit une présence policière régulière sans indiquer de secteurs prioritaires. La moitié du volet de proximité revient à « Présence nationale ciblée », soit 1/16. M3 attribue le contrôle des forces à une autorité extérieure, levier direct de contrôle indépendant (1/4). Le maintien d’inspections internes est compatible avec ce contrôle."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 3/16 hors spectre, entre le reste du volet de proximité et la régionalisation des orientations du ministère. M2 porte sur la doctrine en manifestation et le recueil de preuves lors des opérations. M4 crée une trace écrite remise à la personne contrôlée. Ni le recueil sur place ni le récépissé n’organisent la conservation de pièces à la demande d’une personne contestant l’intervention. M2 et M4 restent chacune hors spectre pour 1/4."
+      ],
+      "angles_morts": [
+        "Le passage sur l’autorité externe ne détaille pas la répartition des dossiers individuels avec les inspections internes."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Garantir des prix minimums fondés sur les coûts de production et encadrer les marges de l’agro-industrie et de la grande distribution",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 14, « Un revenu digne pour tous les paysans », proposition 2.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-avec-la-nature/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Plafonner à 100 000 euros les aides à la surface de la politique agricole commune et les rendre dégressives pour favoriser l’emploi agricole",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 14, « Un revenu digne pour tous les paysans », proposition 1.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-avec-la-nature/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir les aides au maintien en agriculture biologique pour atteindre 25 % de surfaces bio en France",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 14, « Une agriculture durable », paiements pour services environnementaux.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-avec-la-nature/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "transmission-producteurs-autonomes",
+          "poids_pct": 33
+        }
+      ],
+      "hors_spectre_pct": 67,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 couvre un tiers. Le plafond de 100 000 euros et la dégressivité des aides à la surface forment un même barème. Le PS l’orienterait vers l’emploi agricole, comme la redistribution des paiements vers les actifs de la variante Transmission."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 reste hors spectre pour un tiers. Le prix minimum adossé aux coûts règle le montant payé au producteur. L’encadrement des marges porte sur les entreprises d’aval. Aucun des deux n’engage l’acheteur par contrat sur le prix, les volumes et la collecte.",
+        "M3, le dernier tiers, reste hors spectre. L’aide au maintien en bio dépend du mode de production. Elle ne finance ni le matériel collectif de substitution de la variante fiscale ni une reconversion liée aux limites d’eau d’un bassin."
+      ],
+      "angles_morts": [
+        "Le passage sur l’aide au maintien en bio fixe une cible de surface nationale sans donner le montant par hectare."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Créer autour de l’Inria un pôle public de l’intelligence artificielle associant recherche, universités et entreprises",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 5, « Mettre l’intelligence artificielle au service du bien commun », première proposition.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Privilégier les outils d’IA à code ouvert et qualifiés de « souverains » par le PS dans les services publics et les entreprises stratégiques, en abandonnant progressivement les IA génératives fermées",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 5, « Mettre l’intelligence artificielle au service du bien commun », passage sur les outils open source.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Taxer à 0,10 euro par gigaoctet les flux de données distribués en France pour financer les réseaux utilisés par les plateformes",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 5, « Échapper aux nouvelles servitudes numériques », taxation des flux.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 réunit recherche et entreprises autour de l’Inria pour conduire une stratégie nationale. Le passage ne donne pas au pôle la mission d’accompagner l’intégration métier dans les PME que remplissent les centres sectoriels (1/3 hors spectre). M2 combine ouverture du code et préférence du PS pour les outils qu’il qualifie de « souverains » sans exiger d’essai de migration entre prestataires (1/3). M3 taxe le trafic au gigaoctet pour financer les réseaux. La contribution de la variante plateformes porte sur la vente de publicité par des intermédiaires. Le volume de données distribuées constitue ici une autre assiette et le financement vise un autre service (1/3)."
+      ],
+      "angles_morts": [
+        "Le passage sur les outils à code ouvert ne précise pas qui assurerait leur maintenance après le retrait progressif des outils fermés."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Renforcer la part collective du pass Culture et supprimer sa part individuelle",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 16, « Gagner la bataille culturelle, nous réunir par la culture », première proposition.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire contribuer les plateformes de streaming au financement du régime des intermittents du spectacle",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 16, « Gagner la bataille culturelle, nous réunir par la culture », proposition sur l’intermittence.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Pérenniser et élargir les programmes Action Cœur de Ville et Petites Villes de Demain pour réhabiliter des logements et financer des projets culturels locaux",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, chapitre 16, « Lutter contre la ghettoïsation territoriale et urbaine », proposition sur la revitalisation des villes.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "garantie-nationale-acces",
+          "poids_pct": 17
+        },
+        {
+          "variante_id": "creation-travail-diffusion",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 66,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Le pass collectif finance des sorties en groupe, sans préciser les conditions d’une visite de retour autonome. Un sixième rejoint la variante accès. M2. La contribution du streaming rejoint celle sur la vidéo. Le produit financerait l’intermittence, là où la variante finance des œuvres. Un sixième rejoint la création."
+      ],
+      "divergences_et_hors_spectre": [
+        "Ces écarts laissent un sixième hors spectre en M1 et en M2. M3. Les programmes de revitalisation financeraient la réhabilitation de logements et des projets culturels locaux. Le passage ne conditionne ces concours ni à l’usage annuel des logements ni à des travaux sur des lieux culturels identifiés. Ce tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur l’intermittence désigne les plateformes comme contributeurs sans préciser sur quels revenus ni à quel taux elles contribueraient."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Combiner l’élection de députés en circonscription et la répartition des sièges à la proportionnelle nationale",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 18, « Rendre le pouvoir aux citoyens », scrutin législatif.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Abaisser à un million de signatures le seuil du référendum d’initiative partagée et créer un référendum d’initiative citoyenne",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 18, « Rendre le pouvoir aux citoyens », référendums.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réserver le recours à l’article 49, alinéa 3 aux lois de finances et de financement de la Sécurité sociale",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 18, propositions sur le Parlement, recours aux ordonnances et au vote bloqué.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer une contribution territoriale universelle au profit des collectivités",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 18, « Achever la décentralisation », autonomie fiscale.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "parlement-de-coalition",
+          "poids_pct": 38
+        }
+      ],
+      "hors_spectre_pct": 62,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 complète les mandats de circonscription par des sièges de compensation selon le résultat national. Ce levier apporte un quart à « Parlement de coalition ». M3 écarte le 49.3 hors des textes financiers mais maintient son usage pour ces textes, que la variante inclut dans sa suppression. La moitié de M3, soit un huitième, est retenue."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 concerne l’initiative de référendums nationaux. M4 crée une contribution territoriale des habitants et entreprises. Les pactes portent sur des actes locaux et prévoient une modulation foncière avec péréquation. Ni M2 ni M4 ne reprend ces instruments. Leurs deux quarts et le huitième restant de M3 sont hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur la contribution territoriale ne précise pas l’assiette sur laquelle les entreprises seraient imposées."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Permettre à tout étranger disposant d’un contrat de travail depuis au moins six mois d’obtenir un titre de séjour",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 17, politique migratoire et intégration, accès au séjour par le travail.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renouveler automatiquement les titres de séjour de longue durée",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 17, politique migratoire et intégration, renouvellement des titres.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Négocier des accords bilatéraux sur la délivrance des laissez-passer consulaires pour exécuter les obligations de quitter le territoire français",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 17, politique migratoire et intégration, accords avec les pays d’origine.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir les cours de français et l’enseignement moral et civique dès le dépôt de la demande de titre de séjour",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Refaire société, chapitre 17, politique migratoire et intégration, formation linguistique et civique.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/refaire-societe/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "maitrise-nationale-des-admissions-et-des-sejours",
+          "poids_pct": 25
+        },
+        {
+          "variante_id": "sortie-du-travail-irregulier",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "priorite-aux-competences-des-residents",
+          "poids_pct": 12
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 ouvre le séjour par le travail. Six mois de contrat restreignent le champ de l’activité vérifiable admise dans la variante de sortie du travail irrégulier. M1 compte pour 1/8 couvert et 1/8 hors spectre.",
+        "M3 mobilise des accords consulaires pour obtenir les documents de retour. Ce levier de la maîtrise nationale vaut 1/4.",
+        "M4 ouvre aux demandeurs de titre un dispositif d’enseignement linguistique et civique. Le français recoupe la formation des résidents, pour un public défini par la demande de titre. M4 vaut 1/8 couvert et 1/8 hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 renouvelle automatiquement les titres de longue durée. Aucune variante ne prévoit cette automaticité. Ce quart reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur l’ouverture des cours ne précise pas le nombre de places à financer."
+      ]
+    }
+  },
+  {
+    "acteur_id": "ps",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Remplacer progressivement le veto par le vote à la majorité qualifiée dans les domaines stratégiques de l’Union européenne",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Vivre libres, chapitre 4, règles de décision de l’Union.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer un service public européen de lutte contre l’évasion fiscale et un cadastre financier européen",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Vivre libres, chapitre 4, moyens de l’Europe, évasion fiscale.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/vivre-libres/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Élargir la composition permanente du Conseil de sécurité de l’ONU pour accroître la représentation des continents que le PS juge sous-représentés",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Pacifier le monde, chapitre 19, réforme des institutions internationales, composition du Conseil de sécurité.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/pacifier-le-monde/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Suspendre le veto au Conseil de sécurité de l’ONU en cas de vote sur des crimes de guerre, des crimes contre l’humanité ou des génocides",
+        "source": "Parti socialiste, Le Projet socialiste, 2026, Pacifier le monde, chapitre 19, réforme des institutions internationales, champ du veto.",
+        "date_source": "2026-07-02",
+        "url_primaire": "https://projet-socialiste.fr/projet/pacifier-le-monde/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "europe-puissance",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 reprend le vote européen à la majorité qualifiée dans des domaines délimités, mécanisme de décision d’Europe puissance. La suppression progressive du veto conserve le quart de la fiche attribué à M1."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 prévoit une administration antifraude et un registre financier. Ces outils de contrôle fiscal n’affectent pas par eux-mêmes une recette à l’Union. M3 modifie les sièges permanents au Conseil de sécurité. M4 suspendrait le veto pour des votes sur certaines catégories de crimes. La révision des règles de décision de l’ONU sort du champ des quatre variantes européennes. M2, M3 et M4 restent chacune hors spectre pour 1/4."
+      ],
+      "angles_morts": [
+        "Le chapitre sur les décisions européennes ne donne pas la liste complète des domaines dans lesquels un État pourrait être mis en minorité."
+      ]
+    }
+  }
+]

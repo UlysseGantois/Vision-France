@@ -1,0 +1,1334 @@
+{
+  "01-energie-climat": [
+    {
+      "id": "renouvellement-nucleaire-en-serie",
+      "nom": "Renouvellement nucléaire en série",
+      "axe_strategique": "Commande industrielle nationale et financement public de long terme",
+      "vision_directrice": "Engager une série de six EPR2 pour préserver les compétences de construction et préparer le remplacement du parc après 2037. D’ici là, la cible de 380 TWh nucléaires en 2037 dépend entièrement des réacteurs existants, Flamanville 3 compris, de leur maintenance et des décisions de sûreté. L’État accepte une exposition financière avant la première livraison.",
+      "mecanismes": [
+        "Revue indépendante de chaque paire de réacteurs",
+        "Formation, essais et financement de la série",
+        "Conditions de poursuite des commandes",
+        "Majoration différentielle de l’accise sur le gaz",
+        "Partage contractuel des risques de chantier"
+      ],
+      "solde_net": {
+        "min": -1.12,
+        "central": -0.8,
+        "max": -0.48
+      }
+    },
+    {
+      "id": "dividende-climatique",
+      "nom": "Dividende climatique",
+      "axe_strategique": "Tarification nationale des émissions et redistribution individuelle",
+      "vision_directrice": "Donner aux ménages et aux entreprises une trajectoire de prix du carbone qui leur permette de choisir quand remplacer leurs équipements. Redistribuer aux habitants le produit national après remboursements sectoriels, indépendamment de leur consommation future. Conserver les réacteurs aptes au service et conditionner les commandes après la série engagée aux besoins observés.",
+      "mecanismes": [
+        "Barème carbone par produit et par usage",
+        "Acomptes et régularisation du dividende",
+        "Comptage et pilotage des bâtiments publics",
+        "Effacement volontaire et offre prévisible",
+        "Coordination avec les marchés européens du carbone"
+      ],
+      "solde_net": {
+        "min": -2.72,
+        "central": -1.4,
+        "max": -0.08
+      }
+    },
+    {
+      "id": "contrats-flexibilite",
+      "nom": "Majorité renouvelable et contrats de flexibilité",
+      "axe_strategique": "Non-renouvellement nucléaire progressif et planification territoriale des réseaux et réserves",
+      "vision_directrice": "Renégocier les six EPR2 conditionnellement engagés et organiser le non-renouvellement progressif du parc nucléaire. Viser en 2037 une production renouvelable théorique de 362 TWh sur 628 TWh, soit 57,6 %. Donner aux territoires un pouvoir sur les implantations et conditionner chaque retrait programmé à la disponibilité vérifiée de son remplacement.",
+      "mecanismes": [
+        "Règle de retrait et renégociation des EPR2",
+        "Calendrier territorial des parcs et des lignes",
+        "Réseaux, stockage et réserves de longue durée",
+        "Financement des ouvrages sans double rémunération",
+        "Contrats longs et ouverture des adjudications"
+      ],
+      "solde_net": {
+        "min": -3.572,
+        "central": -2.91,
+        "max": -2.248
+      }
+    },
+    {
+      "id": "chaleur-collective-et-eau",
+      "nom": "Chaleur collective et partage de l’eau",
+      "axe_strategique": "Infrastructures thermiques locales et arbitrage saisonnier de l’eau par bassin",
+      "vision_directrice": "Confier aux intercommunalités la livraison de chaleur collective et aux instances de bassin le partage saisonnier de l’eau. Concentrer les travaux sur les quartiers disposant d’abonnés engagés et de sources durables. Conserver le nucléaire existant sous conditions de sûreté et de ressource, puis examiner les nouveaux projets site par site après la série engagée.",
+      "mecanismes": [
+        "Plans intercommunaux de chaleur et bilans de bassin",
+        "Conditions de raccordement et priorités d’étiage",
+        "Aides liées aux livraisons et ouvrages hydriques",
+        "Tarification saisonnière de la consommation nette d’eau",
+        "Coordination des bassins transfrontaliers"
+      ],
+      "solde_net": {
+        "min": -2.16,
+        "central": -1.6,
+        "max": -1.04
+      }
+    }
+  ],
+  "02-industrie-souverainete": [
+    {
+      "id": "comp-horizontale",
+      "nom": "Compétitivité horizontale et capital productif",
+      "axe_strategique": "Allègement général des coûts de production et choix d’investissement décentralisés",
+      "vision_directrice": "Les entreprises choisissent les équipements, les procédés et les implantations selon le rendement attendu. L’État réduit la taxation en cascade et facilite l’accès des PME aux machines et aux fonds propres. Ce choix accepte qu’une activité peu rentable disparaisse malgré un délai de reconstruction potentiellement long en cas de crise.",
+      "mecanismes": [
+        "Extinction progressive de la contribution sociale de solidarité des sociétés",
+        "Crédit temporaire de robotisation des PME",
+        "PEA-Industrie consacré aux émissions nouvelles",
+        "Décompte automatisé des seuils d’effectif",
+        "Révision du crédit d’impôt recherche et des exonérations salariales"
+      ],
+      "solde_net": {
+        "min": -5.3,
+        "central": -3.93,
+        "max": -2.0
+      }
+    },
+    {
+      "id": "clusters-facteurs",
+      "nom": "Pôles industriels, transfert et compétences",
+      "axe_strategique": "Concentration territoriale des équipements collectifs et décision partagée avec les collectivités",
+      "vision_directrice": "L’État et les collectivités réunissent dans dix bassins au maximum les terrains raccordés, les ateliers, la recherche appliquée et les enseignants nécessaires à plusieurs entreprises. Ils financent des actifs collectifs durables et acceptent que les territoires écartés perdent des projets et des compétences.",
+      "mecanismes": [
+        "Contrats d’investissement dans dix bassins au maximum",
+        "Réhabilitation des friches et instruction des projets",
+        "Consortiums de recherche appliquée Carnot–COMET",
+        "Cursus techniques en alternance",
+        "Baux concurrentiels sur les parcelles publiques"
+      ],
+      "solde_net": {
+        "min": -8.368,
+        "central": -5.728,
+        "max": -3.45
+      }
+    },
+    {
+      "id": "souverainete-ue",
+      "nom": "Souveraineté industrielle européenne",
+      "axe_strategique": "Sélection de capacités critiques et mutualisation européenne des solutions de secours",
+      "vision_directrice": "La France accepte qu’une capacité essentielle se situe chez un partenaire européen si une source indépendante peut livrer avant épuisement des stocks. Les acheteurs publics paient pour la continuité, les banques conservent une part du risque et les entreprises partagent les résultats des démonstrateurs. Les emplois et les savoir-faire peuvent se développer ailleurs dans l’Union.",
+      "mecanismes": [
+        "Commande publique civile de résilience",
+        "Garanties de prêts conditionnées aux résultats industriels",
+        "Crédit d’impôt pour les nouvelles lignes de l’industrie verte",
+        "Ajustement carbone et défense commerciale européenne",
+        "Lignes pilotes publiques et licences partagées"
+      ],
+      "solde_net": {
+        "min": -6.015,
+        "central": -3.495,
+        "max": -1.675
+      }
+    },
+    {
+      "id": "planification-nationale",
+      "nom": "Maîtrise nationale des capacités essentielles",
+      "axe_strategique": "Contrôle public d’actifs critiques et rémunération de leur disponibilité physique en France",
+      "vision_directrice": "L’État acquiert des droits sur les lignes et les savoir-faire indispensables lorsque les stocks et les fournisseurs européens de secours couvrent mal le risque de rupture. Il accepte de maintenir en France des équipes et des équipements sous-utilisés et de supporter des pertes récurrentes pour garantir un service essentiel mesurable.",
+      "mecanismes": [
+        "Fonds souverain de résilience industrielle",
+        "Financement de la continuité après acquisition",
+        "Disponibilité vérifiée dans les achats civils",
+        "Garanties électriques et contrats carbone symétriques",
+        "Financement salarial et restitution proportionnée des aides"
+      ],
+      "solde_net": {
+        "min": -8.295,
+        "central": -3.5,
+        "max": 0.215
+      }
+    }
+  ],
+  "03-defense-armee": [
+    {
+      "id": "autonomie-haute-intensite",
+      "nom": "Autonomie nationale en haute intensité",
+      "axe_strategique": "Soutenir un engagement conventionnel majeur en Europe sous décision française",
+      "vision_directrice": "La France privilégie la capacité de maintenir une division professionnelle et de la relever avec des soutiens nationaux distincts, même si un allié retire son concours. Elle conserve les deux composantes de la dissuasion et le secours indispensable outre-mer. Elle accepte de suspendre une présence extérieure secondaire et de prolonger les rotations des professionnels.",
+      "mecanismes": [
+        "Contrat opérationnel soumis au Parlement",
+        "Réparation, communications et stocks",
+        "Réception indépendante des équipements",
+        "Priorités de soutien réciproque",
+        "Contribution sur l’impôt sur le revenu"
+      ],
+      "solde_net": {
+        "min": -10.65,
+        "central": -6.6,
+        "max": -2.55
+      }
+    },
+    {
+      "id": "specialisation-europeenne",
+      "nom": "Spécialisation européenne et soutien réciproque",
+      "axe_strategique": "Concentrer la contribution française à une coalition et mutualiser certains soutiens",
+      "vision_directrice": "La France garantit une brigade lourde et une capacité de commandement sous réserve de soutiens alliés éprouvés. Elle préserve sa décision nucléaire et les moyens d’une urgence ultramarine. Au renouvellement des équipements, elle accepte de dépendre de partenaires pour une partie du transport lourd et du soutien médical d’une seconde projection simultanée.",
+      "mecanismes": [
+        "Accords de disponibilité par fonction",
+        "Exercice de demandes concurrentes",
+        "Conditions de sortie industrielle",
+        "Actifs et prestations mutualisés",
+        "Contribution et économies constatées"
+      ],
+      "solde_net": {
+        "min": -2.4,
+        "central": -1.3,
+        "max": -0.2
+      }
+    },
+    {
+      "id": "projection-reserve-volontaire",
+      "nom": "Projection limitée et réserve volontaire",
+      "axe_strategique": "Donner la priorité aux outre-mer et aux secours en préservant le volontariat",
+      "vision_directrice": "La France réserve aux professionnels la projection d’une brigade, les évacuations et la protection de ses ressortissants. Des réservistes volontaires préaffectés assurent des fonctions territoriales. Si la crise continentale se prolonge, Paris réduit sa contribution pour maintenir le secours ultramarin et renonce à garantir la relève nationale d’une division en Europe.",
+      "mecanismes": [
+        "Affectation et fidélisation par spécialité",
+        "Conventions de disponibilité civile",
+        "Logement et continuité ultramarine",
+        "Durée annoncée des engagements extérieurs",
+        "Contribution et indemnisation des remplacements"
+      ],
+      "solde_net": {
+        "min": -1.1,
+        "central": -0.525,
+        "max": 0.05
+      }
+    },
+    {
+      "id": "mobilisation-territoriale-obligatoire",
+      "nom": "Mobilisation territoriale obligatoire et sélective",
+      "axe_strategique": "Constituer des unités territoriales par appel légal et réduire le format professionnel projetable",
+      "vision_directrice": "Une fraction de chaque génération, femmes et hommes, accomplit dix mois de service territorial, dont trois de formation et sept en unité. Les professionnels assurent la dissuasion, les interventions extérieures et l’encadrement. La France accepte de réduire la projection professionnelle et d’imposer une interruption de parcours aux personnes sélectionnées.",
+      "mecanismes": [
+        "Loi d’appel sélectif et garanties individuelles",
+        "Unités territoriales et suivi des promotions",
+        "Capacités d’accueil avant incorporation",
+        "Révision des engagements extérieurs",
+        "Contribution et aide de transition"
+      ],
+      "solde_net": {
+        "min": -2.42,
+        "central": -1.44,
+        "max": -0.46
+      }
+    }
+  ],
+  "04-transports-mobilites": [
+    {
+      "id": "rail-fiable",
+      "nom": "Fiabiliser le rail existant avant d’étendre le réseau",
+      "axe_strategique": "Concentrer l’investissement public sur la régularité des corridors existants",
+      "vision_directrice": "Donner la priorité aux voyageurs réguliers et aux chargeurs qui dépendent d’une correspondance ou d’un créneau de fret. Différer les lignes nouvelles pour renouveler les voies et traiter les goulets. Mesurer la réussite par la part des trains programmés arrivant à l’heure, à réseau et seuil constants, en comptant les suppressions dans le dénominateur.",
+      "mecanismes": [
+        "Renouvellement prioritaire des voies",
+        "Traitement des goulets ferroviaires",
+        "Raccordement des terminaux de fret",
+        "Trains conventionnés et cars de substitution",
+        "Coordination des horaires et des chantiers"
+      ],
+      "solde_net": {
+        "min": -2.13,
+        "central": -1.47,
+        "max": -1.07
+      }
+    },
+    {
+      "id": "route-tarifee",
+      "nom": "Tarifer la route aux lieux et heures de saturation",
+      "axe_strategique": "Faire payer l’usage des axes encombrés après déploiement des bus express",
+      "vision_directrice": "Réduire les heures perdues aux pointes en faisant payer les kilomètres des poids lourds sur les axes retenus et les franchissements urbains aux heures saturées. Ouvrir les bus express avant la perception et compenser une partie des déplacements contraints. Mesurer les pertes de temps sur les axes tarifés et les voies de contournement.",
+      "mecanismes": [
+        "Taxe kilométrique sur les poids lourds",
+        "Droit urbain de congestion",
+        "Compensation forfaitaire des usagers captifs",
+        "Bus express avant perception",
+        "Collecte réversible et facturation à blanc"
+      ],
+      "solde_net": {
+        "min": -0.2219,
+        "central": 0.1091,
+        "max": 0.4585
+      }
+    },
+    {
+      "id": "acces-garanti",
+      "nom": "Garantir un aller-retour vers les services essentiels",
+      "axe_strategique": "Assurer une desserte par bassin de vie malgré le coût unitaire en faible densité",
+      "vision_directrice": "Garantir aux habitants sans voiture la possibilité de rejoindre un emploi, un soin ou une formation et de rentrer aux horaires nécessaires. Accepter un coût par voyageur élevé en zone peu dense. Mesurer la part des habitants disposant d’un aller-retour réalisable par destination et plage horaire, ainsi que les demandes refusées.",
+      "mecanismes": [
+        "Contrats territoriaux de cars réguliers",
+        "Transport à la demande et retours de secours",
+        "Pôles de correspondance accessibles",
+        "Complément de tarification sociale",
+        "Réservation téléphonique et numérique"
+      ],
+      "solde_net": {
+        "min": -1.55,
+        "central": -1.255,
+        "max": -1.013
+      }
+    },
+    {
+      "id": "kilometres-electrifies",
+      "nom": "Électrifier les kilomètres automobiles contraints",
+      "axe_strategique": "Cibler les aides sur les gros rouleurs modestes et les artisans dépendants de la route",
+      "vision_directrice": "Préserver l’autonomie des ménages modestes et des artisans qui doivent conduire en finançant des véhicules électriques et une recharge accessible. Accepter la persistance de la congestion et de l’occupation de la voirie. Mesurer les kilomètres thermiques remplacés grâce à l’aide, après déduction des conversions spontanées et de l’usage résiduel d’un véhicule thermique.",
+      "mecanismes": [
+        "Aide plafonnée aux ménages",
+        "Recharge résidentielle en copropriété et en location",
+        "Conversion des utilitaires légers",
+        "Bornes publiques dans les zones insuffisamment desservies",
+        "Révision du malus sous condition de microsimulation"
+      ],
+      "solde_net": {
+        "min": -0.9448,
+        "central": -0.6299,
+        "max": -0.3149
+      }
+    }
+  ],
+  "05-logement-urbanisme": [
+    {
+      "id": "choc-offre-georgiste",
+      "nom": "Choc d’offre autour des gares et fiscalité du sol",
+      "axe_strategique": "Droits nationaux de construire et taxation progressive de la rente foncière",
+      "vision_directrice": "Donner la priorité aux nouveaux entrants en ouvrant des droits de construire près des emplois et des gares équipées. Faire contribuer les propriétaires de terrains constructibles à la mobilisation du sol. Le choix assume une moindre maîtrise municipale de la densité et une exposition accrue de certains locataires aux hausses de loyer.",
+      "mecanismes": [
+        "Droit de construire autour des gares",
+        "Taxation progressive du sol constructible",
+        "Transition locative et protection des ménages mobiles",
+        "Rénovation ciblée sur la précarité énergétique",
+        "Équipements des quartiers de gare et logement accompagné"
+      ],
+      "solde_net": {
+        "min": -0.87,
+        "central": -0.14,
+        "max": 0.59
+      }
+    },
+    {
+      "id": "service-public-foncier",
+      "nom": "Service public foncier et coopératif",
+      "axe_strategique": "Propriété collective du sol et production sociale sous conditions de ressources",
+      "vision_directrice": "Conserver durablement une partie de la terre urbaine dans des offices métropolitains et louer le sol aux bailleurs sociaux et aux coopératives. La collectivité accepte d’immobiliser des fonds et de sélectionner les attributaires pour maintenir des loyers accessibles sur plusieurs générations.",
+      "mecanismes": [
+        "Offices fonciers métropolitains",
+        "Moitié de logements abordables dans les grandes opérations publiques",
+        "Fin de la réduction de loyer de solidarité contre production vérifiée",
+        "Mandat social et accès aux coopératives",
+        "Attribution au besoin et captation des gains fonciers"
+      ],
+      "solde_net": {
+        "min": -4.757,
+        "central": -3.489,
+        "max": -2.221
+      }
+    },
+    {
+      "id": "subsidiarite-incitative",
+      "nom": "Subsidiarité incitative et stabilité des aides",
+      "axe_strategique": "Décision communale volontaire et remboursement des coûts d’accueil additionnels",
+      "vision_directrice": "Laisser les communes choisir leur rythme de construction et rembourser les équipements que les nouveaux habitants rendent nécessaires. Stabiliser les engagements de rénovation et d’investissement locatif. Ce choix accepte que certaines communes très demandées refusent de construire et que les ménages cherchent ailleurs.",
+      "mecanismes": [
+        "Dotation aux communes bâtisseuses",
+        "Prolongation ciblée de Jeanbrun",
+        "Programmation pluriannuelle de la rénovation",
+        "TVA ciblée sur les embellissements",
+        "Intermédiation associative et contrôle du surloyer"
+      ],
+      "solde_net": {
+        "min": -1.748,
+        "central": -0.691,
+        "max": 0.246
+      }
+    },
+    {
+      "id": "sobriete-reallocation",
+      "nom": "Sobriété foncière et réallocation du parc existant",
+      "axe_strategique": "Priorité au réemploi du bâti et à la mobilité résidentielle volontaire",
+      "vision_directrice": "Préserver les sols en concentrant les moyens sur les copropriétés en péril, les bureaux transformables et les logements proches des services. Faciliter les déménagements choisis pour mieux adapter la taille et l’accessibilité des logements aux ménages. Cette orientation restreint l’offre de maisons neuves en extension et accepte un risque de hausse des prix locaux.",
+      "mecanismes": [
+        "Sobriété foncière et conversion des bureaux",
+        "Fiscalité des résidences secondaires et contrôle de la vacance",
+        "Mobilité des propriétaires et déménagements adaptés",
+        "Surloyer progressif et maintien dans les lieux",
+        "Sauvetage des copropriétés et relogement durable"
+      ],
+      "solde_net": {
+        "min": -2.56,
+        "central": -1.475,
+        "max": -0.389
+      }
+    }
+  ],
+  "06-travail-retraites": [
+    {
+      "id": "semaine-trente-deux-heures",
+      "nom": "Semaine de 32 heures et maîtrise des horaires",
+      "axe_strategique": "Réduire la durée collective du travail et financer les relèves nécessaires à la continuité des services",
+      "vision_directrice": "Donner aux salariés davantage de temps disponible pendant les années où se cumulent emploi, enfants et aide aux proches. La priorité va aux heures réellement libérées et à la prévisibilité des horaires. Les cotisants, les actionnaires et les employeurs financent une partie du changement, avec un besoin public durable pour les services continus.",
+      "mecanismes": [
+        "Passage progressif aux 32 heures",
+        "Contrôle des plannings et de la charge",
+        "Financement par la paie et les distributions",
+        "Relèves et équipements publics",
+        "Aide unique aux entreprises réorganisées"
+      ],
+      "solde_net": {
+        "min": -11.7,
+        "central": -9.25,
+        "max": -3.1
+      }
+    },
+    {
+      "id": "retraite-soixante-deux-ans",
+      "nom": "Retraite à 62 ans financée par la répartition",
+      "axe_strategique": "Avancer la liquidation et mutualiser son coût entre salariés, employeurs et titulaires de revenus élevés",
+      "vision_directrice": "Accorder davantage d’années de retraite en bonne santé, notamment aux personnes qui ont déjà perdu leur emploi et aux aidants. Le droit combine un âge d’ouverture plus bas, une durée réduite pour le taux plein et des droits pour soins. Son financement sollicite aussi les actifs modestes et peut accélérer les départs dans des métiers rares.",
+      "mecanismes": [
+        "Ouverture à 62 ans et durée réduite",
+        "Cotisation partagée et contribution sur les hauts revenus",
+        "Droits résiduels pour les aidants",
+        "Simulation individuelle avant liquidation",
+        "Carrières européennes"
+      ],
+      "solde_net": {
+        "min": -6.8804,
+        "central": 2.4905,
+        "max": 7.8374
+      }
+    },
+    {
+      "id": "vie-active-prolongee",
+      "nom": "Vie active prolongée et retraite professionnelle",
+      "axe_strategique": "Lier progressivement l’âge de départ à la longévité et ajouter une épargne professionnelle obligatoire",
+      "vision_directrice": "Affecter une partie des gains de longévité au travail rémunéré et diversifier les pensions futures. La collectivité finance l’adaptation des postes et protège les salariés exposés. Les actifs et les employeurs assument une contribution supplémentaire, tandis que les affiliés supportent le risque de marché sur leur épargne.",
+      "mecanismes": [
+        "Règle démographique avec préavis",
+        "Exposition, reclassement et recours",
+        "Adaptation des postes",
+        "Cotisation additionnelle et crédit remboursable",
+        "Portabilité et maîtrise des frais"
+      ],
+      "solde_net": {
+        "min": -2.9,
+        "central": -2.05,
+        "max": -1.2
+      }
+    },
+    {
+      "id": "continuite-emploi-salaire",
+      "nom": "Continuité de revenu entre deux emplois et progression salariale",
+      "axe_strategique": "Garantir un revenu de reconversion et modifier le coût des promotions et des ruptures répétées",
+      "vision_directrice": "Donner au salarié les moyens de quitter un emploi sans perspective et de préparer une qualification reconnue. La collectivité garantit une partie du revenu pendant la transition. Les employeurs qui multiplient les ruptures supportent une contribution accrue et les secteurs qui perdent des allègements financent une partie de la progression salariale près du SMIC.",
+      "mecanismes": [
+        "Révision des allègements et contribution mutualisée",
+        "Bonus-malus et emplois mutualisés",
+        "Garantie mensuelle de transition",
+        "Formation continue et suivi des parcours",
+        "Reconnaissance des parcours frontaliers"
+      ],
+      "solde_net": {
+        "min": -9.9,
+        "central": -3.4,
+        "max": 2.0
+      }
+    }
+  ],
+  "07-education-recherche": [
+    {
+      "id": "socle-primaire-garanti",
+      "nom": "Un socle garanti dès le primaire",
+      "axe_strategique": "Allocation nationale et garantie prioritaire des apprentissages fondamentaux",
+      "vision_directrice": "Donner la priorité aux élèves qui éprouvent des difficultés en lecture et en calcul dès le primaire, indépendamment du classement de leur établissement en éducation prioritaire. L’État ouvre le tutorat intensif dans la limite des créneaux attestés, stabilise les enseignants sur les postes difficiles et améliore les conditions matérielles du rattrapage. Dans le supérieur et la recherche, la priorité va aux passerelles et aux unités sous-équipées. Cette variante assume de différer la concentration supplémentaire des moyens scientifiques sur les grands pôles d'excellence.",
+      "mecanismes": [
+        "A1 — Tutorat intensif ciblé",
+        "A2 — Fidélisation des enseignants sur les postes difficiles",
+        "A3 — Aménagement de salles pédagogiques",
+        "A4 — Passerelles scientifiques dans le supérieur",
+        "A5 — Équipement des petites unités de recherche"
+      ],
+      "solde_net": {
+        "min": -1.641,
+        "central": -1.0132,
+        "max": -0.55
+      }
+    },
+    {
+      "id": "filieres-scientifiques-nationales",
+      "nom": "Des filières scientifiques nationales",
+      "axe_strategique": "Allocation nationale et concentration sélective des capacités scientifiques",
+      "vision_directrice": "Constituer des filières scientifiques de niveau international, reliant les lycées, les formations supérieures, les infrastructures instrumentales et les laboratoires publics autour d'un nombre limité de pôles. La masse critique scientifique et la maturation technologique priment sur l'homogénéité géographique des moyens. Les bourses de mobilité et les secondes voies d'entrée doivent limiter l'exclusion des étudiants modestes, tandis que les équipes scientifiques conservent leur indépendance dans les décisions académiques. La variante assume le risque d'une polarisation accrue des ressources.",
+      "mecanismes": [
+        "B1 — Ateliers scientifiques avancés",
+        "B2 — Bourse de mobilité étudiante",
+        "B3 — Plateformes instrumentales partagées",
+        "B4 — Consortiums scientifiques quinquennaux",
+        "B5 — Preuves de concept scientifiques et technologiques"
+      ],
+      "solde_net": {
+        "min": -1.549,
+        "central": -1.1085,
+        "max": -0.668
+      }
+    },
+    {
+      "id": "garantie-territoriale-parcours",
+      "nom": "Une garantie territoriale de parcours",
+      "axe_strategique": "Allocation par bassin territorial et continuité effective des parcours éducatifs",
+      "vision_directrice": "Garantir à chaque jeune la possibilité concrète d'achever sa formation malgré son éloignement géographique, une absence prolongée d'enseignant ou une rupture d'apprentissage. Les bassins territoriaux coordonnent les personnels mobiles, les dessertes de transport, les passerelles professionnelles et les équipements mutualisés. Cette variante privilégie la continuité du service et l'accessibilité géographique, y compris pour les jeunes sans difficulté scolaire. Elle assume les coûts fixes de desserte et les contraintes de déplacement nécessaires au maintien d'une offre territoriale diversifiée.",
+      "mecanismes": [
+        "C1 — Conventions de bassin éducatif",
+        "C2 — Équipes mobiles et enseignements spécialisés",
+        "C3 — Dessertes contractuelles de transport",
+        "C4 — Filet pratique après rupture d'apprentissage",
+        "C5 — Ateliers publics mutualisés"
+      ],
+      "solde_net": {
+        "min": -1.0257,
+        "central": -0.6744,
+        "max": -0.3375
+      }
+    },
+    {
+      "id": "choix-regule-contrats-locaux",
+      "nom": "Un choix régulé et des contrats locaux",
+      "axe_strategique": "Allocation territoriale, liberté de choix encadrée et autonomie sur projet",
+      "vision_directrice": "Élargir les possibilités de choix des familles et la capacité des équipes éducatives à construire des projets différenciés, tout en attribuant davantage de ressources aux établissements accueillant les publics les plus fragiles. L'affectation publique reste garantie et les établissements privés ne participent qu'au moyen de places conventionnées volontaires. Les contrats locaux de redressement et les financements scientifiques exploratoires privilégient les initiatives évaluées. La variante assume une différenciation accrue des établissements et un risque résiduel de sélection sociale, qui conditionne la poursuite de son déploiement.",
+      "mecanismes": [
+        "D1 — Affectation régulée et recours humain",
+        "D2 — Financement pondéré et mobilité",
+        "D3 — Contrats locaux de redressement",
+        "D4 — Semestres partagés dans le supérieur",
+        "D5 — Recherche exploratoire locale"
+      ],
+      "solde_net": {
+        "min": -0.63,
+        "central": -0.42,
+        "max": -0.21
+      }
+    }
+  ],
+  "08-sante-autonomie": [
+    {
+      "id": "reseau-hospitalier-etat",
+      "nom": "Réseau hospitalier d’État",
+      "axe_strategique": "Planification nationale des permanences et concentration conditionnelle des actes complexes",
+      "vision_directrice": "L’État garantit à chaque bassin une équipe capable de traiter les urgences à toute heure. Il peut concentrer les actes complexes et assume les pertes locales de proximité. En 2032, le délai entre l’appel et le traitement définitif doit avoir diminué au 90e percentile dans les bassins éloignés, y compris la nuit.",
+      "mecanismes": [
+        "Contrat de garde par qualification",
+        "Épreuve nocturne avant conversion",
+        "Équipement des sites de recours et de proximité",
+        "Contribution affectée aux permanences",
+        "Approvisionnement européen de secours"
+      ],
+      "solde_net": {
+        "min": -3.3,
+        "central": -1.7,
+        "max": -0.1
+      }
+    },
+    {
+      "id": "grande-securite-sociale",
+      "nom": "Grande Sécurité sociale",
+      "axe_strategique": "Assurance publique unifiée et panier national opposable au tarif couvert",
+      "vision_directrice": "Le Parlement définit un large socle de soins commun aux actifs, retraités et personnes sans complémentaire. L’Assurance maladie garantit le tiers payant et les recours. Les complémentaires se recentrent sur les garanties supplémentaires. Le choix collectif engage une redistribution entre ménages et employeurs, avec une exigence de rendez-vous disponibles au tarif couvert.",
+      "mecanismes": [
+        "Panier de soins opposable",
+        "Caisse publique responsable du paiement",
+        "Conversion progressive des primes",
+        "Migration réversible des remboursements",
+        "Exercice des droits transfrontaliers"
+      ],
+      "solde_net": {
+        "min": -18.45,
+        "central": -8.2,
+        "max": 1.55
+      }
+    },
+    {
+      "id": "responsabilite-territoriale",
+      "nom": "Responsabilité territoriale de l’accès aux soins",
+      "axe_strategique": "Délégation au bassin de vie des moyens de premier recours, de prévention et de santé mentale",
+      "vision_directrice": "Chaque bassin de vie reçoit une enveloppe ajustée aux besoins et répond publiquement des demandes sans solution. Les habitants participent aux arbitrages entre équipes, prévention et santé mentale. La priorité va aux heures nettes gagnées dans les zones sous-dotées, à la continuité des maladies chroniques et au deuxième rendez-vous des jeunes en souffrance.",
+      "mecanismes": [
+        "Dotation territoriale réallouable",
+        "Paiement mixte et installation sous conditions",
+        "Centres salariés et suivi psychologique",
+        "Solidarité nationale entre bassins",
+        "Parcours frontaliers réciproques"
+      ],
+      "solde_net": {
+        "min": -2.8,
+        "central": -1.2,
+        "max": 0.4
+      }
+    },
+    {
+      "id": "autonomie-choisie",
+      "nom": "Autonomie choisie",
+      "axe_strategique": "Droit individuel au choix du lieu de vie et responsabilité départementale de l’aide effectivement délivrée",
+      "vision_directrice": "La personne choisit entre domicile, accueil temporaire et établissement et peut réviser sa décision. La solidarité nationale finance un socle commun et le département répond de son exécution jusqu’à la visite ou l’admission. Le droit tient compte du consentement des proches, du coût des tournées rurales et de la disponibilité d’une relève.",
+      "mecanismes": [
+        "Droit révisable et consentement des aidants",
+        "Responsabilité départementale de la relève",
+        "Répit, accueil permanent et logement adapté",
+        "Contribution nationale pour l’autonomie",
+        "Continuité transfrontalière de l’aide"
+      ],
+      "solde_net": {
+        "min": -4.96,
+        "central": -2.22,
+        "max": 0.52
+      }
+    }
+  ],
+  "09-justice-prisons": [
+    {
+      "id": "execution-penale",
+      "nom": "Exécuter les décisions pénales et garantir des places utilisables",
+      "axe_strategique": "Programmation nationale des capacités judiciaires et pénitentiaires",
+      "vision_directrice": "Donner la priorité à l'exécution effective et rapide des décisions pénales, dans la modalité déterminée par le juge. Financer des équipes complètes, renforcer les notifications différées, réduire l'attente des prévenus avant jugement et ouvrir des places pénitentiaires réellement dotées en personnel. La variante privilégie la protection immédiate, la lisibilité des sanctions et la dignité matérielle, au prix d'une mobilisation importante des ressources publiques et d'une priorité moindre accordée aux stocks civils.",
+      "mecanismes": [
+        "Équipes d'audience et dossiers en détention provisoire",
+        "Renforcement des bureaux d'exécution des peines",
+        "Extensions pénitentiaires nettes",
+        "Financement de l'exploitation des places supplémentaires",
+        "Formation qualifiante en détention avec relais extérieur"
+      ],
+      "solde_net": {
+        "min": -0.608,
+        "central": -0.411,
+        "max": -0.244
+      }
+    },
+    {
+      "id": "courtes-peines-milieu-ouvert",
+      "nom": "Présenter au juge une sanction immédiatement réalisable",
+      "axe_strategique": "Programmation nationale d'alternatives opérationnelles aux courtes incarcérations",
+      "vision_directrice": "Rendre disponibles au moment du jugement des sanctions en milieu ouvert effectivement exécutables, notamment pour les personnes dont le logement ou les horaires constituent un obstacle. Investir dans l'enquête préalable, la probation publique, le tutorat, la surveillance électronique et l'hébergement sécurisé. Cette variante privilégie la préservation des attaches professionnelles et familiales lorsque la détention peut être évitée, tout en assumant le risque résiduel pour la sécurité des tiers et en préservant la décision individualisée du juge.",
+      "mecanismes": [
+        "Enquête contradictoire de faisabilité",
+        "Référent public et permanence SPIP",
+        "Achat de capacité de tutorat TIG",
+        "Location des dispositifs de surveillance électronique",
+        "Hébergement temporaire compatible avec la sanction"
+      ],
+      "solde_net": {
+        "min": -0.145,
+        "central": -0.108,
+        "max": -0.071
+      }
+    },
+    {
+      "id": "stocks-anciens-acces-local",
+      "nom": "Traiter les affaires anciennes en préservant le recours de proximité",
+      "axe_strategique": "Spécialisation territorialisée des capacités de jugement et garantie matérielle d'accès au droit",
+      "vision_directrice": "Concentrer les moyens supplémentaires sur les stocks civils et administratifs anciens dont l'attente compromet des droits ou des décisions économiques. Confier aux ressorts la sélection des matières et des équipes spécialisées tout en préservant les compétences et budgets de chacun des deux ordres. Garantir l'accès physique, l'assistance procédurale et la prise en charge des déplacements imposés par la spécialisation. La variante privilégie un service judiciaire accessible et prévisible, au prix d'une absence de réponse carcérale additionnelle spécifique.",
+      "mecanismes": [
+        "Équipes spécialisées sur des stocks sélectionnés",
+        "Guichets physiques de proximité",
+        "Audiences judiciaires foraines et permanences administratives",
+        "Aide au déplacement sous condition de ressources",
+        "Mesure territoriale de l'accès et comparaison des résultats"
+      ],
+      "solde_net": {
+        "min": -0.072,
+        "central": -0.054,
+        "max": -0.036
+      }
+    },
+    {
+      "id": "continuite-educative-sortie",
+      "nom": "Assurer la continuité éducative et le relais après la détention",
+      "axe_strategique": "Responsabilité territoriale des parcours individualisés et prévention des ruptures",
+      "vision_directrice": "Concentrer les moyens sur les transitions où la responsabilité institutionnelle change et où les personnes risquent de perdre leur accès à l'éducation, à l'emploi, aux soins ou au logement. Acheter des prestations effectivement réalisées pour des cohortes ciblées de mineurs et d'adultes sortant de détention. Maintenir un référent public durant le mandat et organiser un relais volontaire à son extinction. Cette variante privilégie la continuité des parcours et la prévention durable, avec une montée en charge territoriale différenciée et des effets causaux à établir.",
+      "mecanismes": [
+        "Référents publics de continuité",
+        "Accueil éducatif intensif individualisé",
+        "Qualification commencée en détention et poursuivie après libération",
+        "Aide individuelle complémentaire de transition",
+        "Permanences indépendantes d'accueil des victimes"
+      ],
+      "solde_net": {
+        "min": -0.128,
+        "central": -0.084,
+        "max": -0.05
+      }
+    }
+  ],
+  "10-securite-maintien-ordre": [
+    {
+      "id": "presence-nationale-ciblee",
+      "nom": "Présence nationale ciblée",
+      "axe_strategique": "Allocation nationale des moyens en amont des incidents, concentration territoriale fondée sur l'exposition aux atteintes et l'accessibilité du service",
+      "vision_directrice": "Garantir une présence policière et gendarmique effective dans les secteurs les plus exposés, indépendamment de la richesse des collectivités. La progression recherchée porte sur les heures de service réellement assurées, la protection des victimes et la disponibilité opérationnelle. Le commandement territorial accepte une réduction de sa liberté de réaffectation des équipes, tandis que les habitants des zones prioritaires bénéficient de garanties contre les contrôles irréguliers et excessivement répétés. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes": [
+        "Allocation territoriale fondée sur les besoins",
+        "Substitution civile des tâches transférables",
+        "Relève permanente des vacations protégées",
+        "Renforcement du parc mobile",
+        "Évaluation extérieure et protection de la qualité du service"
+      ],
+      "solde_net": {
+        "min": -0.342,
+        "central": -0.228,
+        "max": -0.114
+      }
+    },
+    {
+      "id": "prevention-par-bassin",
+      "nom": "Prévention par bassin de vie",
+      "axe_strategique": "Autonomie territoriale et résolution préventive des problèmes locaux, soutenues par la péréquation nationale",
+      "vision_directrice": "Permettre aux communes volontaires, aux habitants et aux gestionnaires d'espaces publics de résoudre les problèmes récurrents à l'échelle de leur bassin de vie. L'État conserve la responsabilité nationale de l'urgence et garantit une solidarité financière suffisante pour permettre la participation des territoires pauvres. Les différences de priorités entre bassins sont assumées, avec une mesure indépendante des résultats, des déplacements de nuisances et des conséquences pour les usagers les moins représentés. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes": [
+        "Conventions de responsabilité territoriale",
+        "Péréquation des ressources et recrutement net",
+        "Aménagement préventif des espaces publics",
+        "Médiation locale et orientation des usagers",
+        "Évaluation indépendante et compte rendu territorial"
+      ],
+      "solde_net": {
+        "min": -0.189,
+        "central": -0.126,
+        "max": -0.063
+      }
+    },
+    {
+      "id": "enquetes-patrimoniales-nationales",
+      "nom": "Enquêtes patrimoniales nationales",
+      "axe_strategique": "Concentration nationale de l'expertise d'investigation après signalement, ciblant les fonctions économiques de la criminalité organisée",
+      "vision_directrice": "Consacrer les moyens supplémentaires aux affaires graves dont les dimensions comptables, financières, documentaires ou internationales dépassent la capacité d'un ressort ordinaire. Le programme vise à réduire durablement les capacités économiques des réseaux criminels en conduisant des affaires jusqu'à leur issue judiciaire, tout en garantissant les droits de la défense, les restitutions et la protection des tiers. Le choix accepte des résultats tardifs et une faible progression de la présence visible. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes": [
+        "Vivier national de spécialistes",
+        "Liaisons opérationnelles territoriales",
+        "Entraide judiciaire et expertise transfrontière",
+        "Espaces documentaires sécurisés par affaire",
+        "Suivi des issues judiciaires, des restitutions et des tiers"
+      ],
+      "solde_net": {
+        "min": -0.207,
+        "central": -0.138,
+        "max": -0.069
+      }
+    },
+    {
+      "id": "recours-et-controle-independant",
+      "nom": "Recours de proximité et contrôle indépendant",
+      "axe_strategique": "Accessibilité territoriale du recours après intervention, sous garantie nationale d'instruction indépendante et de correction des pratiques",
+      "vision_directrice": "Garantir à toute personne qui conteste une intervention des forces de sécurité un accès effectif à un interlocuteur extérieur, une transmission rapide des demandes relatives aux preuves et une réponse motivée. Les agents mis en cause bénéficient également d'une instruction experte, contradictoire et suffisamment rapide. L'accueil est organisé localement, tandis que la décision sur les affaires individuelles demeure indépendante des élus et du service examiné. Le programme réserve des moyens à l'exécution et à l'évaluation des corrections professionnelles. Cette variante constitue une alternative exclusive aux trois autres allocations principales des moyens supplémentaires.",
+      "mecanismes": [
+        "Permanences indépendantes de proximité",
+        "Renforcement de l'instruction indépendante",
+        "Préservation juridiquement encadrée des pièces",
+        "Retours d'expérience sous présidence extérieure",
+        "Formation corrective et observation en service"
+      ],
+      "solde_net": {
+        "min": -0.1116,
+        "central": -0.0744,
+        "max": -0.0372
+      }
+    }
+  ],
+  "11-drogues-addictions": [
+    {
+      "id": "dissuasion-patrimoniale-ciblee",
+      "nom": "Dissuasion patrimoniale ciblée",
+      "axe_strategique": "Maintenir l’interdit pénal, individualiser la sanction et cibler les profits des réseaux violents.",
+      "vision_directrice": "L’État conserve la sanction de l’usage et concentre les nouveaux moyens sur les patrimoines criminels et les ports. La réussite se juge à la baisse durable des violences dans les bassins ciblés et voisins, rapprochée du prix, de la teneur et de la disponibilité des produits.",
+      "mecanismes": [
+        "Enquêtes patrimoniales et contrôles portuaires",
+        "Réponse judiciaire graduée",
+        "Coopération transfrontalière et traçabilité du tabac",
+        "Encadrement des promotions de jeux",
+        "Prévention scolaire et continuité des traitements"
+      ],
+      "solde_net": {
+        "min": -0.774,
+        "central": -0.588,
+        "max": -0.402
+      }
+    },
+    {
+      "id": "depenalisation-sanitaire-integrale",
+      "nom": "Dépénalisation sanitaire intégrale",
+      "axe_strategique": "Dépénaliser tous les usages après ouverture des soins et du logement, maintenir l’interdit commercial et relever les accises.",
+      "vision_directrice": "La priorité va aux personnes exposées aux dommages les plus graves. Une date nationale commune de dépénalisation dépend de l’accès effectif aux soins et au logement dans tous les bassins. Le programme assume une hausse du prix des vins ordinaires et mesure les consultations honorées sous trente jours puis la continuité du suivi à six mois.",
+      "mecanismes": [
+        "Commissions départementales et bascule nationale",
+        "Soins spécialisés et logement accompagné",
+        "Accises sur les boissons et reconversion",
+        "Prélèvements sur les jeux et le tabac",
+        "Prévention scolaire et accès aux médicaments"
+      ],
+      "solde_net": {
+        "min": -1.177,
+        "central": 0.103,
+        "max": 1.513
+      }
+    },
+    {
+      "id": "monopole-public-cannabis-regule",
+      "nom": "Monopole public du cannabis régulé",
+      "axe_strategique": "Préparer une distribution publique sous mandat sanitaire, conditionnée par les accords internationaux et un nouveau vote.",
+      "vision_directrice": "La puissance publique chercherait à remplacer les achats clandestins par des lots contrôlés tout en limitant les incitations à vendre davantage. De 2027 à 2031, elle finance la recherche, les soins et les enquêtes spécialisées. L’ouverture commerciale exige une solution juridique opposable et une nouvelle décision parlementaire.",
+      "mecanismes": [
+        "Préparation juridique et recherche autorisée",
+        "Distribution publique sous conditions",
+        "Prix et accise liés à la teneur",
+        "Renforcement des enquêtes sur les autres trafics",
+        "Soins, prévention et clause de révision"
+      ],
+      "solde_net": {
+        "min": -0.602,
+        "central": -0.429,
+        "max": -0.256
+      }
+    },
+    {
+      "id": "voie-associative-subsidiarite",
+      "nom": "Autoculture et associations à but non lucratif",
+      "axe_strategique": "Autoriser sous conditions la production personnelle et associative, avec contrôle national et prévention territoriale.",
+      "vision_directrice": "Les adultes pourraient produire pour leur propre usage ou adhérer à une association sans but lucratif si le droit le permet. Les communes organiseraient les soins de proximité et les implantations dans un cadre national. Le succès dépendrait de la couverture réelle des besoins, y compris pour les adultes sans espace de culture ou sans accès à un club.",
+      "mecanismes": [
+        "Usage personnel et autoculture",
+        "Expérimentation associative nationale",
+        "Contrôle des associations et des lots",
+        "Accises modérées et contribution sur les jeux",
+        "Contrats territoriaux de prévention et de soins"
+      ],
+      "solde_net": {
+        "min": -0.16,
+        "central": 0.206,
+        "max": 0.554
+      }
+    }
+  ],
+  "12-fiscalite-finances-publiques": [
+    {
+      "id": "consolidation-structurelle-depense",
+      "nom": "Consolidation structurelle de la dépense",
+      "axe_strategique": "Réduction des engagements publics présents pour préserver les capacités futures de financement",
+      "vision_directrice": "Donner la priorité à la soutenabilité budgétaire en réduisant explicitement certaines interventions publiques. L'effort porte sur les achats, les missions administratives, les conventions économiques et les prestations révisables hors paramètres des retraites et de l'assurance chômage. Le choix normatif accepte une moindre couverture de certaines prestations et des restructurations administratives pour réduire durablement les besoins de financement futurs. Le scénario central repose principalement sur les transferts, dont la réduction représente 26 Md€ sur les 38 Md€ d'économies brutes recherchées.",
+      "mecanismes": [
+        "Plafond triennal de dépenses et réserve conjoncturelle",
+        "Revue des missions et extinction des interventions",
+        "Modernisation des achats et du suivi patrimonial",
+        "Contrôle des substitutions fiscales",
+        "Coordination des trajectoires nationales et européennes"
+      ],
+      "solde_net": {
+        "min": 20,
+        "central": 35,
+        "max": 50
+      }
+    },
+    {
+      "id": "bascule-production-consommation",
+      "nom": "Bascule fiscale de la production vers la consommation",
+      "axe_strategique": "Allègement des coûts fixes des établissements financé par une fiscalité accrue de la consommation finale",
+      "vision_directrice": "Réduire les prélèvements pesant sur les établissements indépendamment de leurs bénéfices en déplaçant une partie de la contribution collective vers la consommation finale. Le choix normatif privilégie les capacités productives et l'emploi tout en acceptant une augmentation immédiate de certains prix. Une compensation monétaire dégressive protège une partie des ménages exposés, avec reconnaissance explicite des pertes résiduelles. L'efficacité de la réforme dépend de la destination réelle des allègements entre investissements, salaires, marges et loyers.",
+      "mecanismes": [
+        "Hausse du taux normal de TVA et allègement des impôts de production",
+        "Compensation ciblée des ménages",
+        "Garantie de financement des collectivités",
+        "Adaptation des systèmes fiscaux et sociaux",
+        "Sécurisation européenne de la réforme"
+      ],
+      "solde_net": {
+        "min": -13.78,
+        "central": 0.248,
+        "max": 10.27
+      }
+    },
+    {
+      "id": "investissement-public-regle-or",
+      "nom": "Investissement public et règle d'or temporaire",
+      "axe_strategique": "Endettement productif temporaire associé à une programmation d'actifs et à un financement explicite de sortie",
+      "vision_directrice": "Accepter un endettement temporaire pour transmettre des infrastructures utilisables et accroître durablement les capacités de production. Les projets sont sélectionnés selon leur urgence physique, leur maturité, le service rendu et les conséquences de leur report. Le choix normatif privilégie la qualité des actifs transmis aux générations futures, lesquelles assumeront toutefois une partie de leur financement. La variante prévoit cinq tranches d'investissement de 2028 à 2032, suivies d'un financement explicite des intérêts, de l'entretien et de l'amortissement à partir de 2033.",
+      "mecanismes": [
+        "Programmation quinquennale d'investissements publics",
+        "Enveloppe temporaire d'emprunt productif",
+        "Responsabilisation des maîtres d'ouvrage",
+        "Contribution fiscale de sortie",
+        "Articulation avec la trajectoire budgétaire européenne"
+      ],
+      "solde_net": {
+        "min": -43.48,
+        "central": -29.54,
+        "max": -17.31
+      }
+    },
+    {
+      "id": "justice-fiscale-capital-transmissions",
+      "nom": "Justice fiscale du capital et des transmissions",
+      "axe_strategique": "Redressement budgétaire par élargissement ciblé des bases contributives et rapprochement de l'impôt des ressources disponibles sur la vie",
+      "vision_directrice": "Consolider les finances publiques en augmentant la contribution des sociétés bénéficiaires et des personnes disposant de revenus réalisés, de patrimoines nets ou de transmissions importantes. La réforme cherche à rapprocher la fiscalité de situations économiques comparables au cours de la vie, tout en tenant compte des contraintes de liquidité et des impôts déjà acquittés. Le choix normatif privilégie l'équité contributive et le maintien des services publics de référence. Atteindre 20 Md€ nets au centre suppose un effort dépassant les seuls patrimoines de l'extrême sommet et incluant des bénéficiaires de niches fiscales identifiées.",
+      "mecanismes": [
+        "Compléments d'imposition des sociétés, revenus personnels et patrimoines",
+        "Révision ciblée des dépenses fiscales et sociales",
+        "Fiscalité prospective des transmissions cumulées",
+        "Registre fiscal sécurisé et procédures de valorisation",
+        "Coordination fiscale européenne"
+      ],
+      "solde_net": {
+        "min": 10,
+        "central": 20,
+        "max": 35
+      }
+    }
+  ],
+  "13-agriculture-alimentation": [
+    {
+      "id": "fiscalite-environnementale-agricole",
+      "nom": "Faire payer les dommages et laisser le choix des techniques",
+      "axe_strategique": "Fiscalité des pressions environnementales et liberté de choix technique",
+      "vision_directrice": "Donner aux producteurs un prix prévisible des dommages phytosanitaires et climatiques pour qu’ils choisissent eux-mêmes leurs techniques. Financer séparément la transition afin que chaque réduction de pression reste avantageuse. Ce choix accepte le recul de certaines productions et un risque de concentration au profit des exploitations capables d’investir rapidement.",
+      "mecanismes": [
+        "Majoration phytosanitaire et contribution animale",
+        "Campagne de déclaration à blanc",
+        "Matériel collectif de substitution",
+        "Transfert transitoire indépendant des achats",
+        "Mesure commune des pressions et des substitutions"
+      ],
+      "solde_net": {
+        "min": -1.25,
+        "central": -0.67,
+        "max": -0.11
+      }
+    },
+    {
+      "id": "transmission-producteurs-autonomes",
+      "nom": "Transmettre des fermes de producteurs autonomes",
+      "axe_strategique": "Redistribution des droits fonciers, du pouvoir contractuel et des aides vers les actifs agricoles",
+      "vision_directrice": "Permettre à un entrant sans patrimoine familial de louer durablement une ferme, de décider de son travail et de changer d’acheteur. La priorité donnée aux installations viables réduit certaines possibilités d’agrandissement et redistribue les paiements agricoles. La réussite se mesure au revenu après annuités, au contrôle effectif de la ferme et au maintien à cinq ans.",
+      "mecanismes": [
+        "Contrats couvrant prix, volumes et collecte",
+        "Mandat des producteurs et remplacement des repreneurs",
+        "Redistribution des paiements agricoles européens",
+        "Contribution sur les acquisitions concentrant les terres",
+        "Baux durables et ateliers de protéines accessibles"
+      ],
+      "solde_net": {
+        "min": -1.09368,
+        "central": -0.6724,
+        "max": -0.31912
+      }
+    },
+    {
+      "id": "plafonds-ecologiques-par-bassin",
+      "nom": "Rendre opposables les limites physiques de chaque bassin",
+      "axe_strategique": "Attribution publique de volumes saisonniers selon les ressources disponibles et les usages prioritaires",
+      "vision_directrice": "Réserver l’eau nécessaire aux milieux et aux usages prioritaires, puis attribuer les volumes saisonniers disponibles sous une limite opposable. La collectivité accepte la réduction de droits historiques et la perte de valeur de certains équipements pour protéger les débits d’été. Elle finance les reconversions admissibles et assume les effets sur la collecte et l’emploi local.",
+      "mecanismes": [
+        "Autorisations saisonnières par sous-bassin",
+        "Bilan hydrologique et contrôle indépendant",
+        "Contribution sur les volumes effectivement prélevés",
+        "Comptage et restauration des milieux",
+        "Contrats de reconversion et services écologiques"
+      ],
+      "solde_net": {
+        "min": -1.18,
+        "central": -0.74,
+        "max": -0.31
+      }
+    },
+    {
+      "id": "service-public-territorial-des-repas",
+      "nom": "Garantir un accès effectif à un repas sain",
+      "axe_strategique": "Organisation territoriale de la préparation, de la distribution et de la tarification sociale des repas",
+      "vision_directrice": "Engager les collectivités conventionnées sur un lieu, un horaire, un tarif, une capacité et une solution de livraison pour les personnes empêchées. Mesurer les repas effectivement pris par les personnes jusque-là privées de solution. Ce choix engage durablement les finances publiques et limite le choix des usagers aux menus et aux créneaux proposés.",
+      "mecanismes": [
+        "Desserte conventionnée par secteur et créneau",
+        "Investissements ciblés sur les capacités saturées",
+        "Qualité nutritionnelle et marchés accessibles",
+        "Tarification sociale et péréquation nationale",
+        "Sécurisation des marchés et des mandats de service public"
+      ],
+      "solde_net": {
+        "min": -1.47,
+        "central": -0.705,
+        "max": 0.01
+      }
+    }
+  ],
+  "14-numerique-ia": [
+    {
+      "id": "souverainete-industrielle-numerique",
+      "nom": "Souveraineté industrielle numérique européenne",
+      "axe_strategique": "Investir dans le calcul européen, la réversibilité des services et la continuité territoriale",
+      "vision_directrice": "La France accepte d’immobiliser du capital et de payer une capacité de secours rarement sollicitée pour que laboratoires, entreprises et services essentiels puissent poursuivre leur activité après la défaillance d’un fournisseur. La réussite industrielle se juge aux ventes à des clients libres de leur choix, à la capacité de maintenir les logiciels et aux migrations réellement achevées.",
+      "mecanismes": [
+        "Acheter du calcul par tranches et financer la maintenance",
+        "Mutualiser la continuité des services essentiels",
+        "Conditionner la réception des marchés à une reprise démontrée",
+        "Coordonner les commandes européennes",
+        "Contribution additionnelle sur l’impôt sur les sociétés"
+      ],
+      "solde_net": {
+        "min": -1.95,
+        "central": -1.16,
+        "max": -0.37
+      }
+    },
+    {
+      "id": "diffusion-productive-ia",
+      "nom": "Diffusion productive de l’IA dans les PME",
+      "axe_strategique": "Soutenir les usages métiers et négocier les conditions de travail et le partage des gains",
+      "vision_directrice": "La priorité va aux entreprises qui peuvent améliorer une production concrète et aux salariés qui en contrôlent la qualité. La France accepte de financer l’intégration de solutions étrangères réversibles. L’employeur consacre du temps rémunéré à la vérification et discute avec les salariés des cadences, de l’apprentissage et de l’usage du temps gagné.",
+      "mecanismes": [
+        "Centres techniques sectoriels",
+        "Crédit d’intégration intégralement payable",
+        "Démonstrateurs et formation rémunérée",
+        "Protocole social préalable à l’aide",
+        "Essais européens de changement de prestataire"
+      ],
+      "solde_net": {
+        "min": -0.58,
+        "central": -0.4,
+        "max": -0.22
+      }
+    },
+    {
+      "id": "acces-effectif-aux-droits",
+      "nom": "Accès effectif aux droits et réparation des erreurs",
+      "axe_strategique": "Responsabiliser l’administration jusqu’à la décision, au paiement et à la correction",
+      "vision_directrice": "Une personne doit pouvoir déposer sa demande, changer de canal et obtenir la correction d’une donnée erronée sans perdre sa date de dépôt. La collectivité accepte de financer durablement un accueil qualifié, même peu fréquenté, et de verser les prestations dues lorsque le non-recours recule. Chaque organisme partage une partie de son pouvoir d’organisation avec le responsable du parcours.",
+      "mecanismes": [
+        "Responsable de parcours habilité",
+        "Accueil multicanal et réexamen",
+        "Réparer les applications métiers",
+        "Financer la gratuité du dépôt",
+        "Continuité des démarches transfrontalières"
+      ],
+      "solde_net": {
+        "min": -0.47,
+        "central": -0.18,
+        "max": -0.064
+      }
+    },
+    {
+      "id": "regulation-democratique-des-plateformes",
+      "nom": "Régulation démocratique des plateformes et libertés numériques",
+      "axe_strategique": "Permettre un contrôle indépendant des recommandations, de la modération et des conditions de sortie",
+      "vision_directrice": "Les utilisateurs doivent pouvoir choisir leur mode de recommandation et obtenir réparation lorsqu’une restriction injustifiée leur fait perdre une audience ou un revenu. La France finance des audits indépendants et des recours accessibles, tout en limitant la collecte de données d’âge et le pouvoir éditorial du régulateur. Elle accepte des coûts de conformité privés et le risque d’une répercussion sur les petites entreprises.",
+      "mecanismes": [
+        "Contrôler le choix du fil et la protection des mineurs",
+        "Accès indépendant des chercheurs aux données",
+        "Accompagner les recours jusqu’à réparation",
+        "Tester la portabilité et saisir les autorités européennes",
+        "Contribution sur l’intermédiation publicitaire numérique"
+      ],
+      "solde_net": {
+        "min": -0.105,
+        "central": -0.055,
+        "max": -0.005
+      }
+    }
+  ],
+  "15-culture-tourisme-amenagement": [
+    {
+      "id": "garantie-nationale-acces",
+      "nom": "Garantir un accès effectif aux œuvres et aux services",
+      "axe_strategique": "Péréquation nationale et accès autonome dans les territoires éloignés",
+      "vision_directrice": "L’État accepte un coût supérieur par personne dans les bassins peu denses pour permettre aux habitants de revenir seuls dans un lieu culturel et de résoudre une démarche en un déplacement. La priorité va aux trajets de retour, aux horaires praticables et à la réutilisation des équipements existants. Les personnes qui renoncent dès l’invitation comptent dans l’évaluation.",
+      "mecanismes": [
+        "Créneaux de découverte et de retour",
+        "Sorties avec trajet retour et permanences France services",
+        "Adaptation et sauvegarde des lieux publics",
+        "Licences collectives accessibles",
+        "Supplément progressif sur la cotisation d’impôt sur le revenu"
+      ],
+      "solde_net": {
+        "min": -0.12984,
+        "central": -0.0016,
+        "max": 0.12664
+      }
+    },
+    {
+      "id": "creation-travail-diffusion",
+      "nom": "Financer la création et le travail jusqu’à la diffusion",
+      "axe_strategique": "Mutualisation nationale du risque artistique et rémunération du travail créatif",
+      "vision_directrice": "La puissance publique accepte le risque d’une audience restreinte pour rémunérer la préparation des œuvres et leur assurer une première diffusion effective. Le jury examine la proposition artistique avant d’exiger un engagement commercial afin de donner une chance aux équipes moins introduites. La sélection finale tient compte des aides déjà reçues et du coût restant à financer.",
+      "mecanismes": [
+        "Préparation rémunérée et diffusion vérifiable",
+        "Ateliers publics partagés",
+        "Registre des concours par œuvre",
+        "Accords de diffusion réciproque",
+        "Contributions additionnelles sur les billets et la vidéo"
+      ],
+      "solde_net": {
+        "min": -0.0124,
+        "central": 0.0,
+        "max": 0.0124
+      }
+    },
+    {
+      "id": "priorite-usages-residents",
+      "nom": "Protéger le logement permanent et les usages quotidiens",
+      "axe_strategique": "Régulation locale de la fréquentation et des usages commerciaux du logement",
+      "vision_directrice": "Les autorités locales peuvent accepter une baisse de recettes touristiques lorsque la saturation empêche les résidents de se loger, de travailler ou d’accéder aux sites. Chaque restriction répond à un dommage mesuré au bon endroit et au bon moment. La décision de la prolonger dépend du retour de baux annuels, de l’accès quotidien et des reports observés dans les communes voisines.",
+      "mecanismes": [
+        "Autorisations ciblées et réservations en pointe",
+        "Travaux sur les points de saturation",
+        "Instruction mutualisée et comptes distincts",
+        "Suivi des reports entre destinations",
+        "Contribution saisonnière facultative"
+      ],
+      "solde_net": {
+        "min": -0.044,
+        "central": -0.006,
+        "max": 0.032
+      }
+    },
+    {
+      "id": "destinations-emploi-annuel",
+      "nom": "Prolonger le travail à l’année dans les destinations",
+      "axe_strategique": "Coordination économique locale et diversification hors saison sous contrainte de ressources",
+      "vision_directrice": "La région et les intercommunalités aident les entreprises, les producteurs et les acteurs culturels à ouvrir ensemble au-delà de la haute saison. Le contrat privilégie les débouchés signés et le revenu annuel du travail qui subsiste après extinction des aides. Une enveloppe de solidarité permet de soutenir des bassins moins fréquentés. La disponibilité en eau et les dessertes bornent la durée d’exploitation.",
+      "mecanismes": [
+        "Contrats de destination à durée limitée",
+        "Conditions commerciales, sociales et hydriques",
+        "Réemploi des bâtiments et solidarité territoriale",
+        "Itinéraires transfrontaliers",
+        "Contribution de destination en saison établie"
+      ],
+      "solde_net": {
+        "min": -0.045,
+        "central": -0.01,
+        "max": 0.025
+      }
+    }
+  ],
+  "16-institutions-decentralisation": [
+    {
+      "id": "garantie-nationale-de-service",
+      "nom": "Garantie nationale de service",
+      "axe_strategique": "Égalité d’accès sous responsabilité ministérielle et contrôle du parcours jusqu’à la décision",
+      "vision_directrice": "Chaque usager doit pouvoir retrouver son dossier, obtenir une décision intelligible et exercer ses recours. Un ministre répond de l’ensemble du parcours et finance la reprise des cas difficiles. L’autorité sectorielle conserve la signature. Ce choix donne la priorité aux démarches garanties et réduit la liberté des opérateurs de répartir leurs moyens.",
+      "mecanismes": [
+        "Dotation d’accueil fondée sur l’éloignement",
+        "Garantie de reprise du dossier",
+        "Accès partagé aux dossiers",
+        "Responsable ministériel et instructeurs joignables",
+        "Deux démarches transfrontalières pilotes"
+      ],
+      "solde_net": {
+        "min": -0.3975,
+        "central": -0.24625,
+        "max": -0.11375
+      }
+    },
+    {
+      "id": "parlement-de-coalition",
+      "nom": "Parlement de coalition",
+      "axe_strategique": "Représentation proportionnelle, investiture parlementaire et responsabilité publique du compromis budgétaire",
+      "vision_directrice": "Les électeurs choisissent un candidat territorial et une formation politique. L’Assemblée désigne le Premier ministre et les groupes qui le soutiennent publient les concessions nécessaires au financement de leur accord. La présidence cède une part de son pouvoir de nomination. Les électeurs acceptent qu’une victoire locale puisse rester sans siège et qu’un cabinet minoritaire puisse durer malgré un rejet budgétaire.",
+      "mecanismes": [
+        "Deux voix et compensation proportionnelle",
+        "Investiture et censure constructive",
+        "Continuité financière après suppression du 49.3",
+        "Accord de coalition chiffré et contrôlable",
+        "Contrôle des engagements européens"
+      ],
+      "solde_net": {
+        "min": -0.066,
+        "central": -0.049,
+        "max": -0.032
+      }
+    },
+    {
+      "id": "bassins-de-vie-responsables",
+      "nom": "Bassins de vie responsables",
+      "axe_strategique": "Mutualisation volontaire de l’expertise et délégation explicite de la signature en urbanisme",
+      "vision_directrice": "La mairie conserve le dépôt et le débat de proximité. Un groupement volontaire réunit les spécialistes et son président répond des décisions qu’il signe par délégation. Chaque habitant peut identifier l’autorité compétente et la voie de recours. Les communes acceptent de céder une attribution visible et de financer une expertise dont les gains de qualité peuvent dépasser les économies réalisées.",
+      "mecanismes": [
+        "Évaluation des charges et vote fiscal distinct",
+        "Délégation volontaire de signature",
+        "Dossier partagé avec les mairies",
+        "Convention de reprise des services",
+        "Concertation des bassins frontaliers"
+      ],
+      "solde_net": {
+        "min": -0.168,
+        "central": -0.108,
+        "max": -0.052
+      }
+    },
+    {
+      "id": "pactes-territoriaux-soumis-au-vote",
+      "nom": "Pactes territoriaux soumis au vote",
+      "axe_strategique": "Consentement des électeurs aux actes locaux facultatifs et solidarité nationale pour les droits garantis",
+      "vision_directrice": "La collectivité volontaire demande à exercer une compétence ouverte par la loi et décide de saisir ses électeurs d’un acte local recevable. Les habitants connaissent le coût complet et peuvent refuser le projet. L’État garantit les droits obligatoires. Ce choix accepte des calendriers différents entre territoires et le risque qu’une majorité mobilisée bloque un équipement important pour une minorité.",
+      "mecanismes": [
+        "Habilitation nationale et pacte réversible",
+        "Dossier public et décision de saisine",
+        "Modulation foncière et péréquation",
+        "Accès assisté et continuité ultramarine",
+        "Autorisation européenne des aides"
+      ],
+      "solde_net": {
+        "min": -0.037,
+        "central": -0.0225,
+        "max": -0.01125
+      }
+    }
+  ],
+  "17-immigration-integration": [
+    {
+      "id": "maitrise-nationale-des-admissions-et-des-sejours",
+      "nom": "Maîtrise nationale des admissions et des séjours",
+      "axe_strategique": "Contingenter les entrées professionnelles pilotables et suivre les décisions individuelles jusqu’à leur issue",
+      "vision_directrice": "L’État choisit de limiter les recrutements depuis l’étranger dans les catégories professionnelles qu’il peut juridiquement contingenter. Il assume des postes durablement vacants et des contrôles familiaux susceptibles de prolonger les séparations. Il répond publiquement des refus confirmés, des retours attestés et de la continuité des droits des personnes admises.",
+      "mecanismes": [
+        "Contingent professionnel par métier",
+        "Suivi préfectoral de chaque décision",
+        "Guichets et frontières extérieures",
+        "Coopération consulaire et solidarité européenne",
+        "Contribution des employeurs recruteurs"
+      ],
+      "solde_net": {
+        "min": -0.83,
+        "central": -0.55,
+        "max": -0.27
+      }
+    },
+    {
+      "id": "protection-europeenne-et-accueil-en-france",
+      "nom": "Protection européenne et accueil en France",
+      "axe_strategique": "Privilégier les relocalisations européennes et les admissions humanitaires avec des capacités locales garanties",
+      "vision_directrice": "La France accepte de partager davantage la responsabilité de la protection et de financer des capacités locales avant les arrivées. Elle renonce à une partie de son autonomie de calendrier. L’engagement se mesure aux personnes effectivement mises à l’abri, puis durablement logées, scolarisées et soignées, ainsi qu’au temps d’attente des autres ménages du territoire.",
+      "mecanismes": [
+        "Engagement européen et voies humanitaires",
+        "Garanties individuelles dès l’accueil",
+        "Création de places et logements de sortie",
+        "Conventions territoriales avant transfert",
+        "Mobilisation de logements privés supplémentaires"
+      ],
+      "solde_net": {
+        "min": -0.78,
+        "central": -0.52,
+        "max": -0.26
+      }
+    },
+    {
+      "id": "sortie-du-travail-irregulier",
+      "nom": "Sortie du travail irrégulier",
+      "axe_strategique": "Ouvrir une voie individuelle de séjour par le travail et contrôler les employeurs qui organisent la dissimulation",
+      "vision_directrice": "La France permet à un travailleur déjà présent de faire valoir une activité vérifiable et de quitter un employeur abusif. Elle accepte de stabiliser des séjours antérieurement irréguliers et d’ouvrir les droits correspondants. Elle concentre les contrôles supplémentaires sur les entreprises et donneurs d’ordre qui tirent avantage de la dissimulation.",
+      "mecanismes": [
+        "Demande autonome de titre par le travail",
+        "Accueil confidentiel et inspection des entreprises",
+        "Guichets et protection des dossiers",
+        "Coopération entre inspections européennes",
+        "Prélèvements sur les salaires nouvellement déclarés"
+      ],
+      "solde_net": {
+        "min": -0.12,
+        "central": 0.08,
+        "max": 0.28
+      }
+    },
+    {
+      "id": "priorite-aux-competences-des-residents",
+      "nom": "Priorité aux compétences des résidents",
+      "axe_strategique": "Financer la langue, la reconnaissance professionnelle et l’accès effectif à la formation des résidents",
+      "vision_directrice": "La puissance publique donne priorité aux compétences inutilisées des personnes installées dans le bassin de vie. Elle finance l’apprentissage du français, la reconnaissance des qualifications et les conditions matérielles de participation. Elle accepte de différer certains recrutements et valorise l’autonomie acquise même lorsque les gains d’emploi tardent à apparaître.",
+      "mecanismes": [
+        "Diagnostic et évaluation indépendante",
+        "Responsabilité territoriale de l’offre",
+        "Centres de formation accessibles",
+        "Reconnaissance des qualifications étrangères",
+        "Tutorat additionnel en entreprise"
+      ],
+      "solde_net": {
+        "min": -1.06,
+        "central": -0.68,
+        "max": -0.3
+      }
+    }
+  ],
+  "18-europe-politique-etrangere": [
+    {
+      "id": "europe-ouverte",
+      "nom": "Europe ouverte — Ouvrir le marché et préparer l'élargissement",
+      "axe_strategique": "Intégration économique par le marché, mobilité professionnelle effective et élargissement conditionné à la préparation des candidats.",
+      "vision_directrice": "La France privilégie l'accès effectif à un grand marché européen et l'extension progressive de ses débouchés. Elle soutient l'adhésion des candidats satisfaisant aux conditions négociées, même en l'absence d'une extension générale préalable des compétences politiques de l'Union. Elle défend ses intérêts commerciaux dans les institutions compétentes et accepte les décisions régulièrement adoptées malgré une éventuelle opposition française. Cette doctrine assume une redistribution des fonds européens et des pertes économiques territorialisées, compensées partiellement par un accompagnement national ciblé. Le critère principal de réussite est l'exercice effectif des droits économiques, associé au maintien du revenu et de l'emploi des populations exposées.",
+      "mecanismes": [
+        "Accès progressif au marché européen",
+        "Reconnaissance effective des qualifications",
+        "Équipes d'instruction transfrontalières",
+        "Investissements transfrontaliers ciblés",
+        "Contribution de solidarité et reconversion"
+      ],
+      "solde_net": {
+        "min": -3.831,
+        "central": -1.903,
+        "max": 0.026
+      }
+    },
+    {
+      "id": "europe-puissance",
+      "nom": "Europe puissance — Partager la décision, les ressources et les capacités",
+      "axe_strategique": "Intégration politique européenne, financement commun durable et délégation de capacités opérationnelles sous contrôle démocratique.",
+      "vision_directrice": "La France accepte de partager une partie de son pouvoir de décision diplomatique et de financer des actifs européens dont elle ne contrôle pas seule l'utilisation. Une majorité européenne peut engager la France dans un domaine transféré malgré une opposition française. L'Union dispose de ressources identifiées et d'une capacité d'emprunt encadrée pour des investissements durables. Les secours civils communs sont affectés selon la gravité des besoins, avec un socle national résiduel. Un élargissement majeur est conditionné à un accord préalable sur la gouvernance, la PAC, la cohésion et le service de la dette. Cette doctrine privilégie la capacité collective de décision et accepte les sacrifices de veto, de priorité nationale et de liberté budgétaire qui en résultent.",
+      "mecanismes": [
+        "Mandat diplomatique européen délimité",
+        "Extension juridiquement encadrée des décisions majoritaires",
+        "Ressource européenne directe et emprunt d'investissement",
+        "Patrimoine européen et réserve civile commune",
+        "Contrôle des engagements et disponibilité des équipements"
+      ],
+      "solde_net": {
+        "min": -6.154,
+        "central": -4.102,
+        "max": -2.051
+      }
+    },
+    {
+      "id": "autonomie-strategique-multipolaire",
+      "nom": "Autonomie stratégique multipolaire — Préserver la liberté diplomatique française et celle des partenaires",
+      "axe_strategique": "Autonomie nationale par la diversification des coalitions, la substitution industrielle vérifiée et des partenariats réciproques.",
+      "vision_directrice": "La France conserve sa liberté d'appréciation dans les compétences nationales et construit des coalitions selon les dossiers, en Europe comme auprès des États africains, méditerranéens et d'autres partenaires. Elle assume la possibilité d'un désaccord avec un allié lorsque ses obligations juridiques et ses capacités matérielles le permettent. Cette liberté suppose de financer des solutions industrielles alternatives effectivement disponibles et d'accepter des fournisseurs étrangers dont l'indépendance technique et juridique est démontrée. La France reconnaît à ses partenaires le droit de définir leurs projets, de choisir leurs fournisseurs et de conserver leur autonomie diplomatique. Elle accepte un coût économique de diversification et le risque de rétorsions commerciales pour préserver cette capacité de décision.",
+      "mecanismes": [
+        "Coalitions diplomatiques thématiques",
+        "Renforcement ciblé de l'expertise diplomatique",
+        "Obligation de démonstration de la substitution industrielle",
+        "Plateformes de qualification et réservation industrielle",
+        "Contribution sur les bénéfices et partenariats locaux"
+      ],
+      "solde_net": {
+        "min": -4.921,
+        "central": -2.403,
+        "max": 0.116
+      }
+    },
+    {
+      "id": "europe-des-nations",
+      "nom": "Europe des nations — Garantir le consentement national et coopérer par contrat",
+      "axe_strategique": "Subsidiarité, consentement national aux obligations nouvelles et capacité opérationnelle propre complétée par des coopérations volontaires.",
+      "vision_directrice": "La France veut garantir devant son Parlement un service minimal assuré par des moyens placés sous autorité nationale. Elle maintient le consentement des États pour les nouvelles obligations durables et développe des conventions de coopération volontaires précisant les services promis, les responsabilités et les coûts. Elle demande une plus grande latitude nationale et régionale dans la gestion des fonds territoriaux de cohésion, dans le respect des compétences européennes existantes ou après leur révision négociée. Cette doctrine accepte le coût de capacités redondantes et reconnaît aux partenaires le même droit de refuser un engagement nouveau. La préservation du consentement national prévaut lorsque les intérêts français et européens divergent sur l'attribution de moyens ou la création de responsabilités permanentes.",
+      "mecanismes": [
+        "Latitude nationale et régionale dans les fonds de cohésion",
+        "Conventions de coopération entre États volontaires",
+        "Socle national de protection civile",
+        "Contrôle parlementaire et exercices autonomes",
+        "Contribution nationale et crédit payable de qualification"
+      ],
+      "solde_net": {
+        "min": -2.461,
+        "central": -1.401,
+        "max": -0.342
+      }
+    }
+  ]
+}

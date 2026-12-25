@@ -1,0 +1,887 @@
+[
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Diviser par deux les émissions de gaz à effet de serre en dix ans",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Réduire de moitié les émissions de GES en dix ans », paragraphe sur les investissements",
+        "date_source": "2026-05-30",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Doubler les subventions à la géoénergie pour atteindre 160 millions d’euros par an dès 2027",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Doubler les subventions à la géoénergie », section sur l’enveloppe annuelle",
+        "date_source": "2026-06-25",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie"
+      },
+      {
+        "intitule": "Garantir aux entreprises des prix de l’électricité stables pendant cinq ans",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Garantir la stabilité des prix de l'électricité sur cinq ans », passage sur les investissements des entreprises",
+        "date_source": "2026-06-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "Chaque mesure pèse 1/3. M1 fixe une cible de réduction des émissions en mobilisant le nucléaire et les renouvelables. Le passage ne désigne ni commande de réacteurs ni adjudication de capacités renouvelables.",
+        "M2 redéploie des crédits vers la géoénergie. La variante de chaleur collective lie l’aide aux livraisons des réseaux locaux. La fiche de M2 ne précise ni usage collectif ni condition de livraison. M3 garantit un prix de fourniture aux entreprises pendant cinq ans. Les contrats longs de la variante à majorité renouvelable financent les capacités électriques. Les trois tiers restent hors spectre (100 %)."
+      ],
+      "angles_morts": [
+        "La fiche sur les prix aux entreprises ne précise pas qui prendrait en charge l’écart entre le prix garanti et le prix de marché."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer l’âge légal de départ et fonder le calcul de la pension sur la durée de cotisation",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Retraites : supprimer l'âge légal au profit de la durée de cotisation », section sur le système universel",
+        "date_source": "2026-08-27",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Généraliser un complément de retraite par capitalisation pour financer l’innovation française",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Retraite : une part de capitalisation fléchée vers l'innovation », sections sur la capitalisation et l’innovation",
+        "date_source": "2026-06-18",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Affecter obligatoirement la moitié de l’intéressement et de la participation à des plans d’épargne retraite",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Flécher la moitié de l'intéressement vers l'épargne retraite », paragraphe sur la répartition des sommes",
+        "date_source": "2026-06-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "vie-active-prolongee",
+          "poids_pct": 33
+        }
+      ],
+      "hors_spectre_pct": 67,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/3. M2 combine la généralisation d’un complément professionnel par capitalisation et le fléchage des placements vers l’innovation française. Le premier levier correspond directement à la retraite professionnelle de la variante (1/6). M3 impose une affectation à l’épargne retraite, avec une assiette différente de la cotisation sur salaire. La moitié de M3 ajoute 1/6, soit 1/3 de la fiche (33 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 supprime l’âge légal au profit d’un libre choix avec décote ou surcote selon la durée cotisée. Aucune variante ne supprime cette borne (1/3 hors spectre). La destination sectorielle des placements de M2 (1/6) et le prélèvement de M3 sur l’intéressement et la participation, réservés à leurs bénéficiaires (1/6), portent le hors spectre à 2/3 (67 %)."
+      ],
+      "angles_morts": [
+        "La fiche du 27 août ne donne pas les coefficients de décote et de surcote applicables à une durée de cotisation donnée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Ramener le déficit public sous 3 % du PIB avant 2032",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Ramener le déficit sous 3% avant 2032 », passage sur les économies à réaliser",
+        "date_source": "2026-07-03",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent"
+      },
+      {
+        "intitule": "Soumettre à référendum l’interdiction constitutionnelle des déficits hors crise et le plafonnement des dépenses de fonctionnement au niveau des investissements, avec effet en 2037",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Inscrire une règle d'or budgétaire dans la Constitution », section sur la double règle constitutionnelle",
+        "date_source": "2026-07-03",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/regle-d-or-constitution",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer 100 000 postes dans l’État et les collectivités par départs volontaires et non-remplacement",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Cent mille postes en moins dans l'État et les collectivités », paragraphes sur les départs et les ministères exemptés",
+        "date_source": "2026-07-03",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "consolidation-structurelle-depense",
+          "poids_pct": 8
+        }
+      ],
+      "hors_spectre_pct": 92,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des trois mesures pèse 1/3. Dans M2, le plafond de fonctionnement reçoit la moitié du poids de la double règle constitutionnelle. Il ne couvre qu’une catégorie de dépenses et dépend du niveau d’investissement. Cette correspondance partielle avec le plafond triennal vaut la moitié de ce levier, soit 1/12 du total (8 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’interdiction du déficit hors crise, second levier de M2, diffère de la réserve conjoncturelle associée au plafond de dépenses. M1 fixe une cible de déficit et situe une partie des économies dans les dépenses sociales, sans identifier dans ce passage l’intervention à éteindre. M3 agit par départs volontaires et non-remplacement. Les exemptions ministérielles délimitent les effectifs concernés sans désigner de mission supprimée. Le reliquat de M2 et les deux autres mesures représentent 11/12 hors spectre (92 %)."
+      ],
+      "angles_morts": [
+        "La fiche consacrée à M2 ne définit pas la situation de crise qui autoriserait un déficit."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Favoriser les achats publics français et européens et couvrir 30 % des besoins en matières premières par la réutilisation et le recyclage",
+        "source": "Gabriel Attal, présidentielle 2027 · « Relocaliser nos productions critiques », paragraphes sur les approvisionnements et les achats publics",
+        "date_source": "2026-09-29",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Taxer à l’importation les produits chinois vendus à perte",
+        "source": "Gabriel Attal, présidentielle 2027 · « Taxer les produits chinois vendus à perte », paragraphe précédant les effets attendus",
+        "date_source": "2026-09-29",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/taxer-produits-chinois-vendus-a-perte",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "souverainete-ue",
+          "poids_pct": 38
+        }
+      ],
+      "hors_spectre_pct": 62,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Pour sécuriser des approvisionnements critiques, la fiche prévoit une préférence française et européenne dans les achats publics ainsi que le recours aux matières recyclées. La préférence admet un fournisseur d’un autre État membre, ce qui rejoint partiellement la commande européenne de résilience pour 1/8 de la fiche. M2 vise les importations vendues à perte par un droit à l’entrée. Cet instrument de défense commerciale apporte 1/4 à la même variante."
+      ],
+      "divergences_et_hors_spectre": [
+        "Dans M1, le critère d’origine diffère du test de continuité d’approvisionnement, soit 1/8 hors spectre. L’objectif de couvrir des besoins par la réutilisation et le recyclage représente un autre 1/4 hors spectre. Dans M2, le droit proposé vise spécifiquement les produits chinois vendus à perte. La variante prévoit une défense commerciale à l’échelle de l’Union, de portée géographique plus large. Cet écart laisse 1/4 hors spectre."
+      ],
+      "angles_morts": [
+        "La fiche sur les ventes à perte laisse ouvert le taux du droit qu’acquitterait l’importateur."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Étendre le leasing social et le bonus aux voitures électriques d’occasion",
+        "source": "Gabriel Attal, présidentielle 2027 · « Étendre le leasing social aux voitures électriques d’occasion », paragraphe sur les deux aides et les bornes",
+        "date_source": "2026-10-10",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire prendre en charge par l’État la moitié de l’installation d’un boîtier E85",
+        "source": "Gabriel Attal, présidentielle 2027 · « Financer la moitié des boîtiers E85 pour voiture », paragraphe sur les aides ciblées",
+        "date_source": "2026-09-23",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/boitiers-e85",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "kilometres-electrifies",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Le leasing social et le bonus appliqués à l’occasion forment une même famille d’aides aux ménages pour se procurer une voiture électrique. La variante cible les gros rouleurs modestes dépendants de la route. Le passage privilégie l’ouverture du marché de l’occasion et mentionne les travailleurs de première ligne sans reprendre ce critère de kilométrage. La correspondance partielle couvre un quart de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. L’écart de ciblage laisse un quart hors spectre. L’achat et la location ne sont pas comptés deux fois.",
+        "M2. Prendre en charge la moitié de l’installation d’un boîtier E85 abaisse le coût de conversion d’un véhicule thermique au bioéthanol. Le volet automobile du thème finance le passage à la propulsion électrique, y compris pour les utilitaires. Les deux conversions emploient des équipements différents. Cette moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les boîtiers donne la part du coût à la charge de l’État. Il ne chiffre pas le nombre d’installations qui pourraient bénéficier de cette prise en charge."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Programmer la politique du logement sur cinq ans par une loi",
+        "source": "Gabriel Attal, présidentielle 2027 · « Une loi de programmation pour le logement sur cinq ans », paragraphe sur la construction et la rénovation",
+        "date_source": "2026-09-28",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/loi-programmation-logement",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer un droit à la climatisation et à la rénovation des logements",
+        "source": "Gabriel Attal, présidentielle 2027 · « Créer un droit à la climatisation et à la rénovation », section sur les copropriétés et les contraintes patrimoniales",
+        "date_source": "2026-06-25",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "subsidiarite-incitative",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 inscrit la rénovation dans une loi de programmation sur cinq ans. La subsidiarité prévoit le même outil de programmation pluriannuelle pour la rénovation. Le champ de la loi s’étend aussi à la construction et à la formation des artisans. Cet écart laisse un quart de la fiche rattaché à la variante et un quart hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 facilite la climatisation et certains travaux en logement ancien en limitant les refus des copropriétés et en allégeant les contraintes patrimoniales. La programmation de crédits de rénovation ne modifie ni les droits de décision des copropriétaires ni les autorisations relatives au patrimoine. Le sauvetage des copropriétés vise les immeubles en péril. Cette seconde mesure reste intégralement hors spectre, soit la moitié de la fiche."
+      ],
+      "angles_morts": [
+        "Le passage cité sur la loi quinquennale ne précise pas le montant des crédits qui seraient engagés sur les cinq ans."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Relever le salaire des enseignants de 200 € nets par mois à la rentrée 2027 et jusqu’à 500 € en milieu de carrière",
+        "source": "Gabriel Attal, programme présidentiel 2027, « 200 à 500 euros nets de plus par mois pour les enseignants », paragraphe sur le financement",
+        "date_source": "2026-09-01",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir en 2027 les groupes de niveau en français et mathématiques au collège",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Rétablir les groupes de niveau au collège », section sur leur généralisation",
+        "date_source": "2026-09-09",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Conditionner l’entrée en seconde à l’obtention du brevet et prévoir une année de consolidation en cas d’échec",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Le brevet obligatoire pour entrer au lycée », sections sur l’examen et l’année de consolidation",
+        "date_source": "2026-08-25",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/brevet-obligatoire-entree-lycee",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 relève la rémunération selon le stade de carrière. Aucun avantage annoncé dans le passage cité ne dépend de la durée passée sur un poste difficile. Ce tiers reste hors spectre.",
+        "M2 répartit les collégiens entre groupes de niveau pour les cours de français et de mathématiques. Le tutorat du socle primaire suppose des séances supplémentaires ciblées. M3 conditionne l’entrée au lycée à l’obtention du brevet et propose une année de consolidation après un échec. Les passerelles scientifiques du supérieur comme le filet pratique après rupture d’apprentissage interviennent à d’autres étapes, avec d’autres modalités d’accès. M2 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "La fiche sur les groupes de niveau confie leur mise en œuvre aux établissements sans fixer dans le passage cité la fréquence à laquelle un élève pourrait changer de groupe."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Rendre obligatoire la vaccination contre les papillomavirus au collège », section « Une vaccination obligatoire »",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/vaccination-papillomavirus-obligatoire",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Programmer par la loi le financement des soins et de la prévention sur cinq ans",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Fixer pour cinq ans les règles de financement de la santé », paragraphe sur la loi de programmation",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confier à une équipe de premier recours la réponse aux demandes de soins non urgents sous 48 heures",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Une réponse médicale en 48 heures pour chaque Français », paragraphes sur le premier recours et les assistants médicaux",
+        "date_source": "2026-11-24",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/reponse-medicale-48-heures",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 impose une vaccination à une tranche d’âge, instrument absent des variantes (1/3 hors spectre). M2 fixe par la loi un horizon de cinq ans pour le financement des établissements et de la prévention. Cette programmation nationale ne délègue pas au bassin de vie une dotation qu’il peut réaffecter (1/3 hors spectre).",
+        "M3 assigne les demandes non urgentes à une équipe de premier recours selon le lieu de vie et fixe un délai de réponse. La garantie de délai ne précise ni un paiement mixte à l’équipe ni son organisation en centre salarié. L’équipe chargée de répondre au patient n’exerce pas de ce seul fait les pouvoirs budgétaires du bassin. M3 reste hors spectre (1/3)."
+      ],
+      "angles_morts": [
+        "Dans le passage sur M3, le délai de 48 heures concerne la réponse à la demande. Le délai jusqu’à la consultation n’y est pas indiqué."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Multiplier les opérations conjointes contre le trafic de drogue aux frontières, dans les ports et les aéroports",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Des opérations coup de poing aux frontières, dans les ports et les aéroports », section sur les contrôles à l’entrée du territoire",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/operations-coup-de-poing-frontieres-ports-aeroports",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Affecter davantage de douaniers dans les grands ports de commerce et les ports de plaisance exposés au trafic de drogue",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Plus de douaniers dans les grands ports et les ports de plaisance à risque », section « Des douaniers là où arrive la drogue »",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/plus-de-douaniers-grands-ports-et-ports-de-plaisance",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accélérer la procédure d’expulsion des trafiquants de drogue de leur logement social",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Expulser rapidement les trafiquants des logements sociaux », section « Une procédure rapide »",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/expulser-trafiquants-logements-sociaux",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "dissuasion-patrimoniale-ciblee",
+          "poids_pct": 50
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 prévoit des contrôles inopinés de cargaisons menés conjointement par la douane, la police et la gendarmerie. La « Dissuasion patrimoniale ciblée » contrôle les ports. M1 couvre aussi les frontières terrestres et les aéroports, d’où une correspondance de moitié, soit 1/6 de la fiche.",
+        "M2 affecte davantage de douaniers aux ports de commerce et de plaisance exposés au trafic. Le renfort porte directement sur les contrôles des arrivées maritimes visés par la même variante. Le tiers de M2 lui revient en entier, pour une couverture totale de 50 %."
+      ],
+      "divergences_et_hors_spectre": [
+        "M3 accélère l’expulsion des trafiquants locataires du parc social. Aucune variante ne prévoit de résiliation du bail pour lutter contre le trafic. Le tiers de M3 s’ajoute au sixième non couvert de M1, soit 50 % hors spectre."
+      ],
+      "angles_morts": [
+        "La fiche sur les renforts portuaires ne précise pas le nombre de douaniers qui seraient affectés aux ports concernés."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Porter le budget de la défense à 3 % du PIB en 2032 puis à 3,5 % en 2035",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Porter l’effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035 », « Une trajectoire claire »",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Augmenter la part des achats militaires français en Europe dès le premier budget et prévoir des commandes pluriannuelles",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Une préférence européenne dans la commande publique de défense », paragraphe sur le premier budget",
+        "date_source": "2026-09-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/preference-europeenne-defense",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer avec les pays européens volontaires un bouclier contre les missiles et les drones",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Créer un dôme de fer européen contre les missiles et les drones », paragraphe sur la coalition",
+        "date_source": "2026-06-16",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Étendre la dissuasion nucléaire française à la protection de l’Europe sous décision française",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Étendre le parapluie nucléaire français pour protéger l’Europe », paragraphe sur le périmètre de la dissuasion",
+        "date_source": "2026-06-16",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "specialisation-europeenne",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3. Le bouclier créé en commun rejoint le partage de moyens de la variante européenne. Il vise la protection contre missiles et drones, alors que la variante mutualise le soutien. Cet écart laisse 1/8 de la fiche à la variante et 1/8 hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. Les cibles en part de PIB fixent un budget global, sans en déterminer l’emploi. Ce quart reste hors spectre.",
+        "M2. La préférence européenne et les commandes pluriannuelles règlent le choix du fournisseur et la durée du contrat. Elles ne prévoient aucun partage du matériel. Ce quart reste hors spectre.",
+        "M4. L’extension de la protection nucléaire sous décision française définit le périmètre de la dissuasion. Aucune variante ne prévoit cette extension. Le dernier quart reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur le bouclier ne répartit pas les coûts entre pays participants."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Ouvrir la comparution immédiate aux mineurs",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Instaurer la comparution immédiate pour les mineurs », section « Une sanction qui suit l’acte »",
+        "date_source": "2026-06-10",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Recruter 3 000 magistrats et greffiers en priorité pour les plaintes en attente, les procédures impliquant des mineurs et les juridictions les plus chargées",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Recruter 3 000 magistrats et greffiers », paragraphe sur les affectations",
+        "date_source": "2026-06-12",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer le juge de l’application des peines et exclure les multirécidivistes des aménagements de peine",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Supprimer le juge de l’application des peines », sections sur la décision du tribunal et les affectations",
+        "date_source": "2026-08-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/suppression-juge-application-peines",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "stocks-anciens-acces-local",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 associe le recrutement de magistrats et de greffiers au ciblage de juridictions chargées et de dossiers en attente. Constituer des équipes mixtes rejoint le traitement des stocks anciens. Le candidat inclut aussi les procédures concernant des mineurs, sans retenir de seuil d’ancienneté ni cibler le contentieux civil et administratif. La moitié du tiers de M2 est retenue (1/6)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 ouvre la comparution immédiate aux mineurs. M3 supprime le juge de l’application des peines et exclut les multirécidivistes des aménagements. Les 450 postes réaffectés suivent les mêmes priorités que M2, mais concernent les seuls magistrats, sans renfort de greffe associé. M1 et M3 restent chacune hors spectre pour 1/3, auquel s’ajoute 1/6 pour M2."
+      ],
+      "angles_morts": [
+        "La fiche du 12 juin donne un total de 3 000 recrutements supplémentaires sans répartir ces postes entre magistrats et greffiers."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Interconnecter les fichiers de la police, de la gendarmerie, de la justice et de l’Éducation nationale",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Interconnecter les fichiers police, justice et Éducation », paragraphe sur le partage entre administrations",
+        "date_source": "2026-06-12",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/interconnecter-fichiers",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Affecter en été des policiers et gendarmes supplémentaires aux zones de grand passage des gens du voyage",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Renforcer police et gendarmerie dans les zones de grands passages de gens du voyage », paragraphe sur les affectations",
+        "date_source": "2026-08-04",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/renforts-zones-grand-passage",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Contrôler les financements étrangers des lieux de culte à partir de 1 000 euros",
+        "source": "Gabriel Attal, programme présidentiel 2027, « Contrôler les financements étrangers des lieux de culte », section « Un seuil divisé par dix »",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/controle-financements-etrangers-lieux-de-culte",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "presence-nationale-ciblee",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 affecte des renforts nationaux à des lieux déterminés. Cette répartition territoriale rejoint « Présence nationale ciblée ». Le critère tient aux grands passages estivaux et aux occupations de terrains, quand la variante retient l’exposition aux atteintes et l’accès au service. La moitié de M2 est couverte, soit 1/6 de la fiche, et l’autre 1/6 reste hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 relie des fichiers administratifs pour rapprocher les signalements. Le mécanisme diffère de l’espace documentaire ouvert pour une affaire patrimoniale déterminée. M3 fixe un seuil de contrôle pour les financements étrangers des lieux de culte. Ce contrôle réglementaire diffère des enquêtes sur le patrimoine de réseaux criminels. M1 et M3 restent chacune hors spectre pour 1/3."
+      ],
+      "angles_morts": [
+        "Le passage sur M2 indique la saison et les zones concernées sans préciser le nombre d’agents supplémentaires."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Indexer les prix planchers du lait, de la viande et des céréales sur les coûts de production",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Des prix planchers indexés sur les coûts de production », passage sur les trois filières",
+        "date_source": "2026-06-04",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Imposer à la grande distribution des contrats de trois à cinq ans avec les producteurs",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Des prix planchers indexés sur les coûts de production », section « Le revenu agricole devient une condition »",
+        "date_source": "2026-06-04",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réserver les aides de la politique agricole commune aux personnes qui exploitent effectivement les terres",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Renforcer la PAC », passage sur les critères d’attribution des aides",
+        "date_source": "2026-09-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/pac-moyens-renforces",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accélérer la réalisation de petites retenues d’eau partagées entre plusieurs usages",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Planifier et accélérer les petites retenues d’eau », présentation du plan pour l’eau",
+        "date_source": "2026-08-10",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "transmission-producteurs-autonomes",
+          "poids_pct": 38
+        }
+      ],
+      "hors_spectre_pct": 62,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 couvre un huitième de la fiche. Gabriel Attal imposerait des contrats de trois à cinq ans entre distributeurs et producteurs, reprenant le levier contractuel de la variante Transmission. M3 lui correspond pour un quart en réservant les aides de la PAC aux exploitants actifs."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 reste hors spectre pour un quart. Le plancher indexé sur les coûts fixe un seuil de prix par filière sans créer d’engagement contractuel. L’autre huitième de M2 reste hors spectre car la durée du contrat ne précise ni les volumes ni les obligations de collecte.",
+        "M4, le dernier quart, accélère la construction de retenues partagées. Cette mesure ne fixe pas de limite saisonnière aux prélèvements comme le prévoit la variante Bassins. Elle reste hors spectre."
+      ],
+      "angles_morts": [
+        "La fiche sur la PAC ne précise pas quels justificatifs établiraient l’activité effective de l’exploitant."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Financer une politique européenne commune de l’IA par le budget de l’Union et un emprunt commun",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Mener une politique européenne commune de l’intelligence artificielle », section « Une PIAC sur le modèle de la PAC »",
+        "date_source": "2026-06-19",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Porter à 20 % la part européenne de la puissance de calcul mondiale en stabilisant sur cinq ans le prix de l’électricité des centres de calcul",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche sur la puissance de calcul européenne, passage sur les deux conditions de réalisation",
+        "date_source": "2026-06-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rendre la formation à l’IA obligatoire pour tous, de l’école primaire à la reconversion professionnelle",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Former tous les Français à l’intelligence artificielle », présentation de la formation",
+        "date_source": "2026-09-29",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/former-tous-francais-ia",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "diffusion-productive-ia",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3 étend la formation à l’IA à la vie professionnelle, y compris à la reconversion. Ce volet rejoint la formation aux usages de l’IA dans les métiers de la variante de diffusion (1/6 de la fiche)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 associe le budget européen et un emprunt commun, sans prévoir d’achats groupés ni la contribution additionnelle sur l’impôt sur les sociétés de la variante industrielle (1/3 hors spectre). M2 stabilise le prix de l’électricité des centres pour accroître leur puissance de calcul. Le levier est tarifaire et ne commande aucune tranche de capacité (1/3). M3 s’étend aux élèves et ne fixe pas de temps d’apprentissage rémunéré dans les entreprises (1/6)."
+      ],
+      "angles_morts": [
+        "La fiche sur la puissance de calcul ne précise pas qui supporterait l’écart entre le tarif stabilisé et le coût de l’électricité."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Créer avec des fondations un organisme inspiré du National Trust britannique pour restaurer des monuments privés et les ouvrir au public",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, fiche « Un National Trust à la française pour le patrimoine », section « S’inspirer du modèle britannique »",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/national-trust-a-la-francaise-patrimoine",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir en été les internats des collèges et lycées proches des destinations touristiques pour loger les saisonniers",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, Grand Oral du tourisme, section « Des salaires et des vacances », paragraphe sur les saisonniers",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confier aux maires la régulation des meublés de tourisme",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, Grand Oral du tourisme, section « Des salaires et des vacances », passage sur les meublés",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Regrouper les données publiques et privées du tourisme pour suivre la fréquentation en temps réel et orienter la promotion des destinations",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance, Grand Oral du tourisme, section « Les données et la simplification »",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "garantie-nationale-acces",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "priorite-usages-residents",
+          "poids_pct": 25
+        },
+        {
+          "variante_id": "destinations-emploi-annuel",
+          "poids_pct": 12
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. La restauration rejoint la sauvegarde des lieux, sur des biens privés avec des fondations. M2. Les internats relèvent du réemploi des bâtiments, mais en haute saison. Un huitième rejoint l’accès en M1, un huitième les destinations en M2.",
+        "M3. La régulation municipale des meublés rejoint les autorisations locales, sans critères précis. M4. L’observation des flux sert la promotion, là où la variante suit les reports entre sites. Chacune apporte un huitième à la variante résidents."
+      ],
+      "divergences_et_hors_spectre": [
+        "Ces quatre écarts laissent chacun un huitième hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les internats ne précise pas qui paierait leur ouverture estivale."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Organiser chaque année à date fixe un référendum national sur plusieurs questions préparées avec les citoyens, les partis et les partenaires sociaux",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur la journée référendaire annuelle, deuxième paragraphe",
+        "date_source": "2026-08-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Abaisser les seuils et simplifier les procédures du référendum local",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur les référendums locaux, deuxième paragraphe",
+        "date_source": "2026-08-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/referendums-locaux-facilites",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "pactes-territoriaux-soumis-au-vote",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 porte sur la procédure qui permet de soumettre une question aux électeurs d’une collectivité. Cet instrument figure dans « Pactes territoriaux soumis au vote ». L’abaissement des seuils proposé par Gabriel Attal s’applique au référendum local en général. La variante réserve sa procédure aux actes locaux facultatifs relevant d’une compétence habilitée. La moitié du poids de M2, soit un quart de la fiche, revient aux pactes."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 fixe une journée annuelle au cours de laquelle l’ensemble des électeurs répondrait à plusieurs questions nationales. La préparation avec les citoyens et les partenaires sociaux ne confie pas la saisine à une collectivité. La moitié de la fiche portée par M1 et le quart de M2 lié à la différence de champ restent hors spectre."
+      ],
+      "angles_morts": [
+        "La fiche sur le référendum local annonce une baisse des seuils sans en donner les nouvelles valeurs."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Associer un barème à points fondé sur l’emploi, le logement, le français et ce que Gabriel Attal appelle « nos valeurs » à des quotas de travail par métier, origine géographique et nationalité",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur le système à points, deuxième paragraphe, et fiche du 6 septembre 2026 sur les quotas migratoires, rubrique sur le plafond parlementaire",
+        "date_source": "2026-05-30",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer 3 000 places supplémentaires en centre de rétention administrative d’ici 2030",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur la rétention administrative, paragraphe sur les créations de places à horizon 2030",
+        "date_source": "2026-12-02",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "maitrise-nationale-des-admissions-et-des-sejours",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 associe deux instruments de sélection, chacun pour un quart de la fiche. Les quotas de travail soumis au Parlement tous les deux ans reprennent le contingent par métier de la variante de maîtrise nationale. Cette ventilation est explicite dans la fiche du 6 septembre, ce qui conserve le quart entier."
+      ],
+      "divergences_et_hors_spectre": [
+        "Le barème individuel de M1 compte pour un quart hors spectre. Aucune variante ne classe les candidats selon cette combinaison de critères. La ventilation complémentaire des quotas par origine géographique et nationalité ne constitue pas un second contingent.",
+        "M2 ouvre des places en rétention. Ni le suivi des décisions préfectorales ni les places d’hébergement de la variante de protection européenne ne prévoient une telle capacité de rétention. Cette moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "La fiche sur les places supplémentaires en rétention n’indique pas de coût par place."
+      ]
+    }
+  },
+  {
+    "acteur_id": "renaissance",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Instaurer entre pays européens volontaires un droit du travail commun et un droit des affaires unique et rapprocher leurs principaux impôts",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur les États-Unis d’Europe, section « Une économie unique », premier paragraphe",
+        "date_source": "2026-09-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Doter les pays participants d’un budget commun et d’un Trésor européen pouvant emprunter pour financer de grands projets",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur les États-Unis d’Europe, section « Une économie unique », deuxième paragraphe",
+        "date_source": "2026-09-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire élire au suffrage universel un président commun aux pays participants et réunir leurs députés européens en Parlement",
+        "source": "Gabriel Attal, programme présidentiel 2027 publié par Renaissance (2026), fiche sur les États-Unis d’Europe, section sur les institutions démocratiques, dernier paragraphe",
+        "date_source": "2026-09-17",
+        "url_primaire": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "europe-puissance",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 réunit budget commun et emprunt d’investissement par un Trésor européen. Ce financement des grands projets rejoint Europe puissance. Le Trésor proposé couvrirait les seuls pays participants. La moitié du tiers de M2 est retenue, soit 1/6 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 harmonise les droits du travail et des affaires ainsi que les impôts entre États volontaires. Les variantes ne prévoient pas cette harmonisation. M3 porte sur l’élection du président et la composition du Parlement des pays participants. Europe puissance prévoit des règles de décision majoritaire sans instituer cette présidence élue. M1 et M3 restent chacune hors spectre pour 1/3, auquel s’ajoute le 1/6 non couvert de M2."
+      ],
+      "angles_morts": [
+        "Le passage consacré au Trésor des pays participants ne fixe pas le plafond de ses emprunts pour les grands projets."
+      ]
+    }
+  }
+]

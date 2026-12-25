@@ -1,0 +1,915 @@
+[
+  {
+    "acteur_id": "horizons",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Lancer huit EPR en complément des six déjà prévus",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Énergie », question sur le nombre de réacteurs à construire",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/energie",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Développer la géothermie et le biométhane avec les collectivités et les agriculteurs",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Énergie », propositions phares, plan sur les énergies de la Terre",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/energie",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renforcer la tarification du carbone aux frontières européennes",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Énergie », question sur la taxe carbone aux frontières",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/energie",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "renouvellement-nucleaire-en-serie",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/3. M1 engage une série d’EPR, comme la variante de renouvellement nucléaire. Les huit réacteurs proposés s’ajoutent aux six déjà prévus, alors que la variante organise la commande des six premiers. La différence de périmètre ramène le poids retenu à 1/6 de la fiche (17 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "La moitié de M1 reste hors spectre. M2 associe collectivités et agriculteurs au développement de la géothermie et du biométhane. Le passage cité n’engage ni réseau de chaleur intercommunal ni aide liée aux livraisons.",
+        "M3 renforce la tarification du carbone aux frontières de l’Union. Le dividende climatique prélève sur les usages nationaux et redistribue aux habitants. Aucune variante ne renforce le prélèvement aux frontières. Avec M2 et M3, le reliquat atteint 5/6 (83 %)."
+      ],
+      "angles_morts": [
+        "La proposition portant sur les huit EPR supplémentaires ne précise pas leur coût ni la part que l’État prendrait à sa charge."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Retraites », questions sur la réforme et les départs avant 65 ans",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/retraites",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Étendre la capitalisation collective à tous les salariés en complément de la répartition",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Retraites », questions sur la capitalisation collective et le maintien de la répartition",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/retraites",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir un plan d’épargne retraite à chaque Français avec 500 € versés par l’État au premier emploi",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Retraites », question sur les 500 € pour la retraite",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/retraites",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "vie-active-prolongee",
+          "poids_pct": 50
+        }
+      ],
+      "hors_spectre_pct": 50,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/3. M2 étend à tous les salariés une épargne gérée collectivement qui complète la pension par répartition. Cette retraite professionnelle correspond directement au mécanisme de la variante de vie active prolongée (1/3). M3 constitue aussi un capital pour la retraite, mais avec une dotation publique individuelle au premier emploi. La correspondance partielle sur M3 ajoute 1/6, soit 1/2 au total (50 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 fixe deux cibles, 65 ans pour le départ et 45 ans pour la durée de cotisation, avec une montée en charge de moins de dix ans. Ce calendrier n’indexe aucun des deux paramètres sur la longévité (1/3 hors spectre). Dans M3, le versement unique de 500 € par l’État diffère des cotisations versées sur la carrière. Le reliquat de M3 (1/6) porte le hors spectre à 1/2 (50 %)."
+      ],
+      "angles_morts": [
+        "La fiche du 18 novembre indique la dotation par personne de M3, sans préciser combien de premiers emplois ouvriraient un plan chaque année."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Viser un déficit inférieur à 2,5 % de la richesse nationale en fin de quinquennat",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Finances publiques », propositions phares et question sur la répartition des économies",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      {
+        "intitule": "Soumettre à référendum une règle constitutionnelle de redressement des comptes publics",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Finances publiques », question sur la règle d’or",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réduire de 250 000 le nombre de postes de fonctionnaires en cinq ans",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Finances publiques », question sur les suppressions de postes de fonctionnaires",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Écarter la création de nouveaux impôts pendant cinq ans",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Finances publiques », propositions phares, engagement sur les impôts",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "Chacune des quatre mesures pèse 1/4. M1 fixe une cible de déficit en fin de mandat, à laquelle le candidat associe des économies et des gains attendus de la croissance. M2 prévoit de rendre cette trajectoire contraignante par référendum. Le passage cité n’indique pas de plafond triennal de dépenses assorti d’une réserve. M3 laisse vacant un départ à la retraite sur trois dans les fonctions de bureau, sans définir d’intervention à éteindre lors d’une revue des missions. M4 écarte tout nouvel impôt pendant cinq ans. Cet engagement général ne prévoit ni transfert vers la TVA ni révision ciblée des dépenses fiscales. Les quatre mesures restent entièrement hors spectre (100 %)."
+      ],
+      "angles_morts": [
+        "La fiche attribue un quart de l’effort au surcroît de croissance et d’emploi sans préciser la base de calcul de cette contribution."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Réduire de 50 milliards d’euros les impôts de production et d’autant les aides publiques aux entreprises",
+        "source": "Édouard Philippe, présidentielle 2027 · « Entreprises et industrie », propositions phares et réponse sur les impôts des entreprises",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/entreprises",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      {
+        "intitule": "Imposer des coentreprises, des transferts de technologie et des quotas de production aux entreprises chinoises dans les secteurs stratégiques",
+        "source": "Édouard Philippe, présidentielle 2027 · « Entreprises et industrie », réponses sur la Chine et la taxation des produits chinois",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/entreprises",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Appliquer un prix du carbone aux frontières européennes aux produits importés",
+        "source": "Édouard Philippe, présidentielle 2027 · « Entreprises et industrie », réponse sur la taxation des produits chinois",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/entreprises",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "comp-horizontale",
+          "poids_pct": 9
+        },
+        {
+          "variante_id": "souverainete-ue",
+          "poids_pct": 33
+        }
+      ],
+      "hors_spectre_pct": 58,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. La baisse des impôts de production rejoint l’extinction ciblée de la C3S. Sur les deux volets de M1, ce levier fiscal compte pour 1/12 de la fiche. M3 fait payer les émissions associées aux importations. L’ajustement carbone à la frontière européenne correspond directement à la variante de souveraineté européenne, soit 1/3."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 1/12 hors spectre pour le champ élargi de la baisse des impôts et 1/6 pour la réduction à due concurrence d’aides dont la liste reste ouverte. M2, soit 1/3, impose aux entreprises chinoises des coentreprises, des transferts de technologie et des quotas de production. Ces conditions d’accès au marché diffèrent des droits commerciaux et des licences partagées sur des lignes pilotes publiques."
+      ],
+      "angles_morts": [
+        "Dans le passage sur la Chine, le candidat laisse ouvert le niveau de production qui satisferait le quota dans chaque secteur."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Porter la part du rail dans le transport de marchandises à 20 % à la fin du quinquennat",
+        "source": "Édouard Philippe, présidentielle 2027 · « Énergie », propositions phares, plan de fret ferroviaire",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/energie",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accorder la même aide à l’achat d’une voiture électrique neuve ou d’occasion",
+        "source": "Édouard Philippe, présidentielle 2027 · « Énergie », réponse sur l’aide à l’achat d’une voiture électrique",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/energie",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "kilometres-electrifies",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2. Verser une aide à l’achat d’une voiture électrique rejoint le soutien aux ménages prévu par la variante automobile. Le candidat égalise l’aide entre neuf et occasion. La variante détermine en priorité ses bénéficiaires selon leurs ressources et les kilomètres qu’ils doivent parcourir. Ces critères ne figurent pas dans le passage sur l’achat. Ce rapprochement partiel couvre un quart de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. La cible de 20 % de marchandises transportées par rail fixe un résultat à atteindre. Le passage ne désigne ni voies à renouveler, ni goulets à traiter, ni terminaux à raccorder. Sans instrument commun identifié, cette moitié reste hors spectre.",
+        "M2. L’alignement des aides entre les deux marchés ne suffit pas à établir le ciblage de la variante. Le quart restant de cette mesure demeure hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les voitures électriques ne précise pas le montant unitaire qui s’appliquerait à l’achat dans le neuf comme dans l’occasion."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Affecter aux communes la TVA sur les logements neufs construits sur leur territoire",
+        "source": "Édouard Philippe, présidentielle 2027 · « Logement », réponse sur l’affectation de la TVA aux maires",
+        "date_source": "2026-11-20",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/logement",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Suspendre les prochains paliers de la RE2020 et les interdictions de location liées à la performance énergétique pendant le quinquennat",
+        "source": "Édouard Philippe, présidentielle 2027 · « Logement », réponse sur la RE2020 et la location des logements énergivores",
+        "date_source": "2026-11-20",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/logement",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confier aux maires l’encadrement des loyers et les attributions de logements sociaux",
+        "source": "Édouard Philippe, présidentielle 2027 · « Logement », réponse sur les pouvoirs confiés aux maires",
+        "date_source": "2026-11-20",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/logement",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Regrouper les bailleurs sociaux en foncières d’intérêt général de 100 000 logements",
+        "source": "Édouard Philippe, présidentielle 2027 · « Logement », réponse sur la production de logements abordables",
+        "date_source": "2026-11-20",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/logement",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "subsidiarite-incitative",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 donne aux communes une recette liée aux logements neufs, comme la dotation aux communes bâtisseuses. Le transfert de TVA dépend des ventes et la dotation des coûts d’accueil additionnels. Cet écart de calcul rattache un huitième de la fiche à la subsidiarité et laisse un huitième hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 suspend deux séries de normes sur la construction et la location. Aucune variante ne prévoit ces moratoires. Le quart de la fiche reste hors spectre.",
+        "M3 transfère aux maires la décision sur les loyers et les attributions sociales. Aucun des deux pouvoirs ne figure dans la dotation communale. M4 regroupe des bailleurs dans de grandes foncières. Le regroupement de parcs ne prévoit ni acquisition collective du sol ni bail foncier. Ces deux quarts restent hors spectre."
+      ],
+      "angles_morts": [
+        "La réponse citée sur la TVA ne précise pas le montant global qui reviendrait aux communes."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Augmenter de 20 % en moyenne le salaire des enseignants sur le quinquennat",
+        "source": "Édouard Philippe, programme présidentiel 2027, « École », « Nos propositions phares », point 1",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/ecole",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Permettre aux écoles publiques volontaires de choisir leurs horaires et leurs méthodes",
+        "source": "Édouard Philippe, programme présidentiel 2027, « École », « Nos propositions phares », point 2",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/ecole",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réduire les effectifs par classe en maternelle et en primaire",
+        "source": "Édouard Philippe, programme présidentiel 2027, « École », « Nos propositions phares », point 4",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/ecole",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 fixe une augmentation moyenne sur le quinquennat. La fidélisation du socle primaire lie la rémunération au maintien de l’enseignant sur un poste difficile. Le passage cité ne prévoit pas cette condition. Un tiers reste hors spectre.",
+        "M2 permet aux écoles qui le souhaitent de choisir leurs horaires et leurs méthodes. Le statut volontaire confère ces compétences sans les lier à un contrat local de redressement. M3 réduit la taille des classes en maternelle et en primaire. Cette mesure change les conditions ordinaires d’enseignement de toute la classe. Le tutorat du socle primaire réserve des séances aux élèves en difficulté. M2 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "Le passage sur la réduction des effectifs ne fixe pas le nombre maximal d’élèves qu’une classe de maternelle ou de primaire pourrait accueillir."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Si un an de négociations échoue, conditionner toute installation en zone bien dotée au départ d’un médecin",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Santé », « Nos propositions phares », point 2 et « Édouard Philippe va-t-il réguler l’installation des médecins ? »",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/sante",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Imposer aux médecins au moins une semaine annuelle de consultations ou de gardes en zone sous-dotée",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Santé », « Nos propositions phares », point 3 et « Qu’est-ce que l’obligation de solidarité des médecins ? »",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/sante",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Former 14 000 médecins par an et recruter 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée sur le mandat",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Santé », « Nos propositions phares », point 5",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/sante",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rendre obligatoires la vaccination antigrippale des soignants et résidents d’Ehpad et la vaccination contre les papillomavirus pour les deux sexes",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Santé », « Nos propositions phares », point 6",
+        "date_source": "2026-11-30",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/sante",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "reseau-hospitalier-etat",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "responsabilite-territoriale",
+          "poids_pct": 12
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 rejoint la règle territoriale d’installation sous conditions. L’exigence d’un départ préalable ne s’appliquerait qu’en cas d’échec des négociations locales. Ce déclenchement éventuel limite la correspondance à la moitié du quart de M1 (1/8). M2 impose aux médecins une semaine de présence en zone sous-dotée. Les gardes peuvent remplir cette obligation, ce qui rejoint partiellement la permanence ciblée du réseau hospitalier (1/8)."
+      ],
+      "divergences_et_hors_spectre": [
+        "La moitié de M1 et de M2 reste hors spectre. Dans M2, des consultations ordinaires suffisent aussi et la présence exigée ne dépend pas de la qualification de garde. M3 fixe des effectifs à former ou recruter sans les affecter à des gardes. M4 rend des vaccinations obligatoires pour certains publics. Ces deux mesures sont entièrement hors spectre (1/4 chacune)."
+      ],
+      "angles_morts": [
+        "La fiche ne précise pas selon quel seuil la concertation de M1 serait déclarée infructueuse."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Créer un état d’urgence temporaire dans les zones les plus touchées par le narcotrafic",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Sécurité », questions-réponses, « Que propose Édouard Philippe contre le trafic de drogue ? »",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renforcer la présence de la Marine aux Antilles pour intercepter les cargaisons de drogue",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Sécurité », questions-réponses, passage sur la Marine aux Antilles",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renforcer les amendes pour usage de stupéfiants et les recouvrer au besoin sur les prestations sociales",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Sécurité », « Nos propositions phares », point 3 et « Édouard Philippe veut-il punir les consommateurs de drogue ? »",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "dissuasion-patrimoniale-ciblee",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 confie à la Marine l’interception de cargaisons aux Antilles. Les contrôles portuaires de la « Dissuasion patrimoniale ciblée » portent eux aussi sur les arrivages maritimes. L’intervention proposée se déroule en mer et mobilise la Marine. Cette différence de périmètre laisse la moitié du tiers de M2 à la variante, soit 1/6."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 autorise temporairement des interpellations nocturnes et des gardes à vue prolongées dans les zones touchées. Ces pouvoirs de procédure ne figurent dans aucune variante. M3 relève les amendes pour usage et prévoit leur recouvrement sur les prestations sociales. La variante de dissuasion individualise la sanction sans introduire ces modalités de recouvrement. M1 et M3 restent chacune entièrement hors spectre. Avec le sixième restant de M2, le total atteint 83 % après arrondi."
+      ],
+      "angles_morts": [
+        "La fiche Sécurité ne précise pas quels moyens supplémentaires seraient affectés aux interceptions aux Antilles."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Porter la réserve à 250 000 personnes par une nouvelle loi de programmation militaire",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Défense », FAQ sur l’armée française et le nombre de réservistes",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/defense",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir un service national obligatoire avec un choix entre missions civiles et militaires",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Défense », FAQ sur le caractère militaire du service national",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/defense",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Consacrer au moins 1 % de la richesse nationale des pays de l’Union à des armements fabriqués en Europe",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Défense », « Nos propositions phares », point 3",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/defense",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "mobilisation-territoriale-obligatoire",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2. Le service national repose sur une obligation légale, comme l’appel territorial de Vision France. Le candidat l’étend à chaque jeune et ouvre des missions civiles. La variante sélectionne une fraction de la génération pour un service militaire territorial. Ces différences limitent le rapprochement à 1/6 de la fiche, laissant 1/6 hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. La loi de programmation fixerait une cible de réservistes. Ce nombre ne précise ni affectation par spécialité ni convention de disponibilité avec les employeurs. M1 compte donc pour un tiers de la fiche hors spectre.",
+        "M3. Le seuil d’achat fixe une part de richesse nationale et un critère d’origine. Des achats auprès d’entreprises européennes peuvent être effectués séparément par chaque État. M3 compte donc pour un tiers de la fiche hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur la réserve ne précise pas le nombre de jours de disponibilité attendu par personne."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir des peines minimales pour les violences qu’Édouard Philippe qualifie de « graves », notamment contre les policiers et les enseignants",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Justice », FAQ sur les peines planchers",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/justice",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer le juge de l’application des peines",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Justice », « Nos propositions phares », point 3 et FAQ sur l’exécution des peines",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/justice",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Construire 30 000 places de prison pour les peines courtes par une loi d’accélération",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Justice », « Nos propositions phares », point 4",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/justice",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confier à un comité la refonte du code de procédure pénale en cent jours",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Justice », FAQ sur la simplification de la procédure pénale",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/justice",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "execution-penale",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3 prévoit une loi d’accélération pour construire 30 000 places. Elle rejoint les extensions pénitentiaires de la variante d’exécution pénale. Édouard Philippe réserve les places aux courtes peines. Ce ciblage limite la correspondance à la moitié de M3, soit 1/8 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’autre huitième de M3 reste hors spectre. La variante consacrée aux courtes peines finance leur exécution en milieu ouvert. M1 (1/4) fixe un minimum de peine pour certaines violences, M2 (1/4) supprime le juge de l’application des peines et M4 (1/4) confie la réécriture du code de procédure pénale à un comité pour cent jours. Aucun de ces trois leviers juridiques ne figure dans les variantes."
+      ],
+      "angles_morts": [
+        "Le passage sur la construction donne le nombre de places et leur destination sans indiquer les effectifs nécessaires à leur ouverture."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Permettre aux maires d’infliger des amendes pour les dégradations de l’espace public",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Sécurité », FAQ sur les pouvoirs des maires",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Autoriser temporairement la reconnaissance faciale dans les seules zones les plus touchées en cas d’émeutes ou d’« état d’urgence narco »",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Sécurité », FAQ sur la reconnaissance faciale",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Prélever les amendes impayées sur les prestations sociales",
+        "source": "Édouard Philippe, programme présidentiel 2027, « Sécurité », « Nos propositions phares », point 5 et FAQ sur le prélèvement des amendes",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 donne au maire un pouvoir de sanction après une dégradation. La prévention par bassin repose sur des conventions, la médiation et l’aménagement des lieux. Le recours à la commune est leur seul point commun. M2 autorise une technique d’identification dans des zones et pour une durée définies. Ce dispositif diffère de la conservation des pièces demandées après une intervention contestée. M3 porte sur le recouvrement des amendes auprès des allocataires. Aucune variante ne prévoit de modifier les règles de prélèvement sur les prestations sociales. Chacune des trois mesures compte pour 1/3 de la fiche, entièrement hors spectre."
+      ],
+      "angles_morts": [
+        "Pour les amendes municipales de M1, le passage cité ne précise pas comment le montant varierait selon la dégradation constatée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Ne plus ajouter d’exigences nationales aux règles agricoles de l’Union européenne",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Adaptation climatique », question sur les normes ajoutées aux agriculteurs",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Défiscaliser la transmission des exploitations agricoles pour faciliter leur reprise par de jeunes agriculteurs",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Adaptation climatique », question sur la reprise d’une ferme par les jeunes",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accélérer la création de réserves pour stocker en hiver l’eau destinée aux exploitations",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Adaptation climatique », question sur les réserves d’eau agricoles",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Inscrire le développement agricole dans la Charte de l’environnement",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Adaptation climatique », question sur le choix entre écologie et agriculture",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 et M4 restent hors spectre pour un quart chacune. L’engagement de ne plus ajouter de règles nationales et l’inscription du développement agricole dans la Charte de l’environnement ne fixent ni prélèvement sur les intrants ni droits d’eau par bassin.",
+        "M2 pèse un quart. Édouard Philippe propose une exonération fiscale lors des transmissions. La variante Transmission ouvre l’accès aux terres par des baux et taxe les acquisitions qui les concentrent. L’exonération reste hors spectre.",
+        "M3, le dernier quart, porte sur le stockage hivernal. Les réserves accroissent la capacité de stockage. Elles ne fixent pas les volumes de prélèvement autorisés par saison et par sous-bassin. M3 reste hors spectre."
+      ],
+      "angles_morts": [
+        "La réponse sur les transmissions annonce leur défiscalisation sans en préciser le coût pour les finances publiques."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Accorder une préférence européenne aux achats technologiques et grouper les commandes entre États membres",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Intelligence artificielle », question sur les géants américains et chinois du numérique",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer des zones où les infrastructures d’IA bénéficieraient de permis accélérés et de raccordements facilités",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Intelligence artificielle », question sur la simplification des règles européennes sur l’IA",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir un droit à la reconversion aux salariés dont l’IA menace le métier",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Intelligence artificielle », question sur les emplois menacés par l’IA",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Investir dans des centres de cybersécurité pour les administrations publiques",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Intelligence artificielle », question sur le « Bouclier Cyber »",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "souverainete-industrielle-numerique",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "diffusion-productive-ia",
+          "poids_pct": 12
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 groupe les commandes entre États membres, comme la variante industrielle (1/8). M3 ouvre une reconversion aux salariés exposés à l’IA. Ce volet de formation professionnelle rejoint en partie la formation aux usages métiers en entreprise (1/8)."
+      ],
+      "divergences_et_hors_spectre": [
+        "Dans M1, la préférence européenne règle le choix des fournisseurs et reste hors spectre (1/8). M2 facilite les permis et raccordements, sans acheter de capacité de calcul (1/4). M3 vise le changement de métier sans prévoir de temps rémunéré pour apprendre sur le poste (1/8). M4 finance la cybersécurité des administrations sans organiser une capacité commune de reprise (1/4)."
+      ],
+      "angles_morts": [
+        "La réponse sur la reconversion ne précise pas qui prendrait en charge le revenu du salarié pendant son parcours."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Simplifier les normes de construction et alléger la fiscalité dans les zones où la croissance du tourisme nécessite de nombreux saisonniers",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Logement », question sur les « zones d’accélération du logement »",
+        "date_source": "2026-11-20",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/logement",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire établir par les collectivités et les personnes handicapées un plan d’accessibilité des centres-villes et centres-bourgs dans chaque bassin de vie",
+        "source": "Édouard Philippe, Avec Édouard 2027, « Handicap », question sur l’accessibilité des centres-villes et des centres-bourgs",
+        "date_source": "2026-11-20",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/handicap",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Le zonage proposé simplifierait les règles de construction et allégerait la fiscalité dans les destinations où la forte croissance du tourisme nécessite de nombreux saisonniers. Aucun de ces leviers ne correspond aux autorisations sur les meublés de tourisme ou au réemploi d’un bâtiment existant. Cette moitié de la fiche reste hors spectre.",
+        "M2. Le plan proposé ferait inventorier les obstacles sur les trajets vers les commerces, les transports et les services publics avec les personnes handicapées. Le passage décrit le repérage, sans engager de travaux sur un lieu public ni en fixer l’ordre de réalisation. Cette seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "La réponse sur ces zones ne précise pas si les saisonniers auraient une priorité d’accès aux logements construits."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Soumettre à référendum dès le début du quinquennat une règle constitutionnelle imposant une trajectoire de rétablissement des comptes publics",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Finances publiques », FAQ sur la « règle d’or »",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer le Conseil économique, social et environnemental",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Finances publiques », FAQ sur les suppressions d’agences de l’État",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Permettre aux maires d’infliger des amendes pour les dégradations de l’espace public",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Sécurité », FAQ sur les pouvoirs des maires",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/securite",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 soumet une trajectoire nationale de finances publiques au référendum. Dans « Parlement de coalition », les groupes qui soutiennent le gouvernement chiffrent leur accord. Le vote populaire d’une règle constitutionnelle et la négociation de cet accord relèvent de procédures distinctes. M1 reste hors spectre pour un tiers.",
+        "M2 supprime le Conseil économique, social et environnemental. Les variantes conservent hors de leur champ la composition des organes consultatifs nationaux. M3 attribue aux maires un pouvoir de sanction pour les dégradations. La délégation de signature des bassins de vie concerne des décisions d’urbanisme prises pour les communes. M2 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "La réponse sur les pouvoirs de sanction des maires ne fixe pas le barème des amendes envisagées."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Suspendre le regroupement familial pendant le quinquennat",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Immigration », FAQ sur la suppression du regroupement familial",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/immigration",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Instaurer des quotas d’immigration de travail et laisser à la France le choix des profils recherchés",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Immigration », FAQ sur les quotas d’immigration et réponse sur le programme général",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/immigration",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Soumettre les régularisations au-delà d’un seuil commun à l’accord préalable des partenaires européens",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Immigration », FAQ sur la régularisation des sans-papiers",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/immigration",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire voter chaque année par le Parlement la liste des pays considérés comme sûrs pour l’examen des demandes d’asile",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Immigration », FAQ sur le droit d’asile",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/immigration",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "maitrise-nationale-des-admissions-et-des-sejours",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 prévoit des quotas professionnels et le choix des profils. La réponse ne précise pas si chaque métier aurait son plafond comme le prévoit la variante de maîtrise nationale. Cette correspondance partielle vaut la moitié du quart de M2, soit 1/8 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 suspendrait le regroupement familial pendant le mandat. Les contrôles prévus dans la variante de maîtrise nationale ne suspendent pas cette voie d’admission. Ce quart reste hors spectre.",
+        "Le huitième restant de M2 est hors spectre faute de répartition explicite par métier.",
+        "M3 subordonne certaines régularisations à l’accord des partenaires européens. La demande individuelle par le travail ne comporte pas cet accord. Ce quart reste hors spectre.",
+        "M4 confie au Parlement la révision de la liste des pays considérés comme sûrs. Aucune variante ne prévoit cette procédure. Ce quart reste hors spectre."
+      ],
+      "angles_morts": [
+        "La réponse sur les quotas ne fixe pas le nombre total de personnes admises au titre du travail."
+      ]
+    }
+  },
+  {
+    "acteur_id": "horizons",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Soutenir l’adhésion de l’Ukraine à l’OTAN",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Défense », réponse sur l’entrée de l’Ukraine dans l’OTAN",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/defense",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire participer la France au soutien financier et opérationnel à l’Ukraine",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Défense », réponse sur l’entrée de l’Ukraine dans l’OTAN",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/defense",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Proposer des sanctions européennes contre les passeurs, avec gel des avoirs et interdiction de territoire",
+        "source": "Édouard Philippe, programme présidentiel 2027 (2026), « Immigration », FAQ sur l’expulsion des étrangers ayant commis un délit",
+        "date_source": "2026-11-18",
+        "url_primaire": "https://www.edouardphilippe.fr/programme/immigration",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1, M2 et M3 restent chacune hors spectre pour 1/3. M1 soutient l’entrée de l’Ukraine dans l’OTAN. La procédure d’élargissement envisagée par Europe ouverte concerne l’adhésion à l’Union européenne. M2 associe une aide financière et un soutien opérationnel français. Ces deux formes d’aide ne comportent dans le passage cité ni emprunt européen d’investissement, ni convention entre États précisant les moyens promis.",
+        "M3 réunit deux sanctions individuelles contre les passeurs dans un même dispositif européen. Demander le gel des avoirs et l’interdiction de territoire laisse ouverte la règle de vote pour leur adoption. La mesure ne confie pas de mandat diplomatique à l’Union."
+      ],
+      "angles_morts": [
+        "La réponse sur le soutien opérationnel de la France à l’Ukraine ne précise pas les moyens que la France engagerait."
+      ]
+    }
+  }
+]

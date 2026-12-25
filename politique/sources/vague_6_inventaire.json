@@ -1,0 +1,513 @@
+{
+  "phase": "2B",
+  "vague": 6,
+  "date_consultation": "2026-12-25",
+  "perimetre": "Dix acteurs sur les thèmes 16, 17 et 18. Les fiches des thèmes 01 à 15 ont été conservées intégralement.",
+  "lecture": "Chaque fiche renvoie à alignements/<acteur_id>.json, où figurent les URL, auteurs et dates. Les preuves et fractions suivent l’ordre des mesures M1 à M4. Chaque fraction représente une part du total de la fiche avant arrondi. Le complément à 1/n de chaque mesure reste hors spectre. Un objet vide signifie que toute cette mesure est hors spectre. Une liste vide de fractions indique une fiche non documentée.",
+  "methodologie_ponderation": {
+    "statut": "Convention de codage du pilote. La répartition dépend de la sélection et du regroupement des mesures. Elle ne décrit ni les priorités budgétaires ni l’intégralité des programmes.",
+    "base": "Poids égal par mesure dans chaque fiche. Si une mesure combine deux leviers distincts, chacun en reçoit la moitié. Une même famille d’instruments compte pour un levier.",
+    "correspondance": "Un levier direct conserve tout son poids. Un mécanisme partiel en conserve la moitié si le champ, le financement ou un paramètre essentiel diffère. Un simple objectif commun ou un instrument absent ne reçoit aucun poids. Tout reliquat reste hors spectre.",
+    "arrondi": "Addition des fractions par variante et du reliquat, puis attribution des points manquants aux plus grands restes. En cas d’égalité, ordre des variantes dans le manifeste puis reliquat.",
+    "degre": "Couverture après arrondi, forte dès 75 %, partielle de 25 à 74 %, éloignée de 1 à 24 %, hors spectre à 0 %. Une absence de texte est non documentée.",
+    "interpolation": "Estimation réservée aux hybrides dont la couverture arrondie dépasse strictement 50 %."
+  },
+  "fiches": [
+    {
+      "acteur_id": "rn",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Le programme législatif détaille deux procédures référendaires. La date retenue est celle de la présentation publique par Jordan Bardella, le 24 juin 2024. https://www.publicsenat.fr/actualites/politique/legislatives-2024-le-rn-peut-il-interdire-les-emplois-sensibles-aux-francais-binationaux",
+      "preuves": [
+        "Le RN propose une initiative citoyenne portant sur les lois. Le programme laisse le seuil de signatures ouvert.",
+        "Le RN réserve aux électeurs la décision de modifier la Constitution."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "17-immigration-integration",
+      "recherche": "Le programme législatif présenté le 24 juin 2024 précise les conditions de dépôt des demandes d’asile et la portée de la négociation Schengen. Le texte ne détaille pas les modalités de mise en œuvre consulaire.",
+      "preuves": [
+        "Le programme prévoit des négociations avec les partenaires européens sur les bénéficiaires de la libre circulation.",
+        "Le RN rendrait ce mode de dépôt obligatoire. Le passage ne précise pas le lieu d’instruction des demandes.",
+        "Le RN vise les employeurs de « travailleurs clandestins » sans fixer le montant des sanctions."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "Le programme législatif présenté le 24 juin 2024 traite des compétences de l’Union, des achats militaires et du mandat de la Banque centrale européenne. Il ne chiffre pas la préférence d’achat.",
+      "preuves": [
+        "Le RN cite la défense et la diplomatie parmi les domaines où il refuse tout transfert de compétences.",
+        "Le même passage propose une préférence européenne pour les achats militaires des États européens.",
+        "Le RN demande que la négociation porte aussi sur le financement de projets qu’il qualifie de « stratégiques »."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Les publications suivent l’annonce de candidature du 10 novembre 2026. Le candidat précise le mode de décision après une censure, sans détailler la révision constitutionnelle nécessaire. https://t.me/s/EricZemmourOfficiel/7979",
+      "preuves": [
+        "Éric Zemmour propose un référendum ou un vote du Parlement après une censure du Conseil constitutionnel. Le seuil des deux tiers concerne la voie parlementaire.",
+        "Le candidat annonce explicitement une consultation populaire sur ses mesures migratoires."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "17-immigration-integration",
+      "recherche": "Les déclarations de campagne de novembre et décembre 2026 précisent l’objectif annuel et les modalités d’éloignement. Les chiffres de sondage cités ailleurs par le candidat ne sont pas repris comme propositions.",
+      "preuves": [
+        "Zemmour définit ce qu’il appelle « immigration négative » par le signe du solde annuel.",
+        "Le candidat cite le Rwanda et reprend à son compte le principe du centre de retour dans un pays tiers."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "Deux engagements de campagne concernent les relations avec les États d’origine et la réglementation de l’Union européenne. Les messages ne détaillent pas le calendrier des négociations.",
+      "preuves": [
+        "Le candidat vise les visas et les sommes envoyées de France par les ressortissants des pays concernés vers leur pays d’origine.",
+        "La quatrième proposition porte sur une demande de suspension du règlement à l’échelle de l’Union."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "La fiche présidentielle mise à jour le 27 novembre 2026 précise le schéma territorial et le pouvoir réglementaire. Le nombre de provinces dépendrait de la concertation.",
+      "preuves": [
+        "Le projet prévoit trois niveaux, État, province et bloc communal. Il évoque quarante à cinquante provinces.",
+        "Le transfert exclut les fonctions régaliennes de l’État et son rôle de garant des libertés publiques. Lisnard y associe le pouvoir réglementaire local."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "17-immigration-integration",
+      "recherche": "La fiche du 27 novembre 2026 résume le programme présidentiel. Elle ne précise ni la période de référence de la réduction des titres ni le niveau des quotas.",
+      "preuves": [
+        "La réduction porte sur les titres délivrés. Les quotas concernent la main-d’œuvre qualifiée.",
+        "Le programme associe les deux conditions sans indiquer de seuil de ressources dans la fiche.",
+        "La fiche indique une durée de 24 mois sans préciser le nombre de centres à ouvrir."
+      ],
+      "fractions": [
+        {
+          "maitrise-nationale-des-admissions-et-des-sejours": "1/6"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "L’entretien de campagne publié le 18 décembre 2026 précise les positions du candidat sur les règles européennes et les alliances. La dérogation en matière d’asile est un objectif de négociation.",
+      "preuves": [
+        "Lisnard confirme sa demande de dérogation en se référant au Danemark.",
+        "Le candidat défend la participation de la France aux décisions au sein du commandement intégré.",
+        "Lisnard propose de s’appuyer sur le marché européen pour demander la réciprocité. Les transferts et les usines illustrent des demandes passées de la Chine."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Les pages de 2022 figurent dans les archives 2027. https://www.debout-la-france.fr/project-category/2027/ La page des institutions révisée le 14 décembre 2026 renvoie au livret de décembre. La date retenue est celle de la mise à jour de la page, indiquée par son champ dateModified. https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/ Le candidat a présenté le plan de financement le 12 novembre 2026. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/ Le tableau de novembre, p. 9 du PDF, attribue 10 Md€ annuels à terme à la suppression groupée de la région, du CESE et de certaines intercommunalités. La part propre à la région reste inconnue. https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+      "preuves": [
+        "Le scrutin suivrait une période de débat de six mois.",
+        "La révocation passerait par un vote organisé à mi-mandat.",
+        "Le pourcentage vise les indemnités. Le livret ne chiffre pas l’économie annuelle correspondante.",
+        "Le préfet de région coordonnerait les grands projets avec les présidents et les préfets de département."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "17-immigration-integration",
+      "recherche": "Les pages de 2022 figurent dans les archives 2027. https://www.debout-la-france.fr/project-category/2027/ La page révisée le 15 décembre 2026 renvoie au livret de décembre. La date retenue est celle de la mise à jour de la page, indiquée par son champ dateModified. https://www.debout-la-france.fr/projet/immigration-et-assimilation/ Le fichier porte une date de création au 10 décembre. Le plan de novembre regroupe prestations, aide médicale et contrôle de la minorité dans une même ligne, sans montant propre aux mesures retenues. https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+      "preuves": [
+        "Le livret ne précise pas la durée de la peine.",
+        "DLF associe ces conditions à une interdiction des régularisations pour vie privée et familiale.",
+        "Le livret prévoit aussi un examen au point d’embarquement après un secours en mer, p. 5.",
+        "Le texte distingue le référendum sur le droit du sol des nouvelles conditions de naturalisation."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "Les pages de 2022 figurent dans les archives 2027. https://www.debout-la-france.fr/project-category/2027/ La page européenne a été mise à jour le 25 novembre 2026. La date retenue est celle de la mise à jour de la page, indiquée par son champ dateModified. https://www.debout-la-france.fr/projet/affaires-europeennes/ Le livret institutionnel du 14 décembre précise le calendrier de consultation. https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/ Le candidat a présenté le plan de financement le 12 novembre 2026. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/ Le plan chiffre la contribution à terme à 15 Md€ annuels, la page européenne indique 10 Md€ nets. Les périmètres et les hypothèses du parti ne permettent pas de rapprocher ces deux montants.",
+      "preuves": [
+        "Le parti propose de négocier le traité avec les États volontaires pendant le moratoire.",
+        "Le parti lie le rétablissement des frontières au retrait de Schengen.",
+        "La mesure porte sur la hiérarchie des normes.",
+        "DLF prévoit une économie de 12 Md€ en 2027-2028 puis de 15 Md€ par an de 2028-2029 à 2031-2032. Le livret institutionnel situe cet arrêt dès les négociations."
+      ],
+      "fractions": [
+        {
+          "europe-des-nations": "1/16"
+        },
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Les dates proviennent du champ datePublished des fiches du projet 2027. Le thème « Pour le peuple et par le peuple » et la FAQ (https://www.avecretailleau.fr/projet/faq) présentent la révision constitutionnelle. Les mesures retenues précisent le champ et les conditions du référendum.",
+      "preuves": [
+        "Le candidat distingue le vote sur une loi et la procédure de révision de la Constitution.",
+        "La proposition vise toute juridiction et tout texte invoqué contre la loi.",
+        "Retailleau évalue à environ 2,5 millions le nombre de signatures pour cette étape."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "17-immigration-integration",
+      "recherche": "Les dates proviennent du champ datePublished des fiches du projet 2027. Le chapitre « Immigration » du 12 novembre 2026 précise la nationalité et le séjour professionnel. La fiche 120 propose aussi de porter à 1 000 euros la taxe de naturalisation sans indiquer la recette globale. La mesure 09 du 11 septembre 2026 propose aussi des quotas de visas et de titres selon la capacité d’intégration appréciée par les autorités et la coopération des États d’origine. Ces quotas généraux sont distincts du barème de travail de M3 et ne fixent pas de plafond par métier. https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
+      "preuves": [
+        "Le candidat oppose les acquisitions par naissance sur le territoire à la transmission par filiation.",
+        "Retailleau demande dix ans de vie en France, un casier vierge, une autonomie financière et une preuve de ce qu’il appelle « assimilation ».",
+        "Retailleau cite notamment l’âge, les diplômes, le français et l’expérience professionnelle. Il prévoit des titres temporaires et évoque une « immigration circulaire » pour les autres salariés."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "Les dates proviennent du champ datePublished des fiches du projet 2027. Les mesures constitutionnelles exposent les rapports entre droit interne et engagements européens ou internationaux. La mesure 129 traite des relations avec les États de départ. Le candidat ne détaille pas le calendrier des négociations européennes.",
+      "preuves": [
+        "Retailleau cite le Parlement, les juridictions et les administrations et confie au Conseil constitutionnel le contrôle des compétences de l’Union.",
+        "Le candidat prévoit un contrôle de constitutionnalité pour la voie parlementaire.",
+        "Retailleau vise les États qui refusent ou retardent l’identification de leurs ressortissants. Le volume des transferts privés cité dans la fiche ne chiffre pas la suspension des aides."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Les fiches de campagne 2027 du 2 août 2026 détaillent les consultations nationales et locales. La fiche locale laisse les seuils ouverts.",
+      "preuves": [
+        "Le candidat prévoit plusieurs questions à choix multiples le même jour.",
+        "Attal inclut cette modification dans la réforme institutionnelle soumise aux électeurs."
+      ],
+      "fractions": [
+        {},
+        {
+          "pactes-territoriaux-soumis-au-vote": "1/4"
+        }
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "17-immigration-integration",
+      "recherche": "La fiche du 30 mai associe les points aux quotas. Celle du 6 septembre 2026 en précise les critères et le vote parlementaire tous les deux ans. https://attalpresident.fr/programme/mesures/quotas-migratoires-revises La fiche sur la rétention décrit séparément les places prévues.",
+      "preuves": [
+        "Gabriel Attal associe la sélection individuelle aux quotas de travail. La fiche de septembre précise les trois critères de répartition, dont le métier.",
+        "Les 3 000 places désignent une capacité supplémentaire. Le passage ne donne aucun coût unitaire."
+      ],
+      "fractions": [
+        {
+          "maitrise-nationale-des-admissions-et-des-sejours": "1/4"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "La fiche du 17 septembre 2026 présente le projet européen du candidat pour 2027. Les dispositions visent les pays volontaires, dont la liste reste ouverte.",
+      "preuves": [
+        "Le candidat prévoit de commencer avec quelques États et de conserver les compétences régaliennes au niveau national.",
+        "Le texte confie la capacité d’emprunt au Trésor européen et laisse le volume du budget ouvert.",
+        "Le candidat prévoit un scrutin commun et reprend les députés européens des pays participants."
+      ],
+      "fractions": [
+        {},
+        {
+          "europe-puissance": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Le candidat a présenté son programme le 18 novembre 2026 (https://www.edouardphilippe.fr/actualites/edouard-philippe-presente-son-programme-et-devoile-les-voix-de-la-campagne). Les FAQ « Finances publiques » et « Sécurité » de cette date traitent du référendum constitutionnel, du CESE et des pouvoirs des maires.",
+      "preuves": [
+        "Philippe associe la règle à un objectif de déficit inférieur à 2,5 % de la richesse nationale en fin de quinquennat.",
+        "La réponse cite explicitement le CESE parmi les suppressions envisagées.",
+        "Le candidat donne les dégradations en exemple. La réponse ne fixe aucun barème."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "17-immigration-integration",
+      "recherche": "Le candidat a présenté son programme le 18 novembre 2026 (https://www.edouardphilippe.fr/actualites/edouard-philippe-presente-son-programme-et-devoile-les-voix-de-la-campagne). La FAQ « Immigration » du même jour distingue la durée de la suspension familiale, les critères de travail et les procédures européennes. Les volumes par catégorie restent ouverts.",
+      "preuves": [
+        "Philippe donne à la suspension la durée du mandat.",
+        "Philippe annonce des quotas d’immigration de travail et le choix des profils par la France, sans ventilation explicite par métier.",
+        "Philippe désigne ce mécanisme par « verrou Schengen ». Les États fixeraient ensemble le seuil.",
+        "La réponse attribue au Parlement la révision annuelle de la liste."
+      ],
+      "fractions": [
+        {},
+        {
+          "maitrise-nationale-des-admissions-et-des-sejours": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "Le candidat a présenté son programme le 18 novembre 2026 (https://www.edouardphilippe.fr/actualites/edouard-philippe-presente-son-programme-et-devoile-les-voix-de-la-campagne). Les FAQ du même jour abordent la politique étrangère par la défense et les sanctions européennes. La réponse sur l’Ukraine laisse ouverts le calendrier d’adhésion et le montant de l’aide.",
+      "preuves": [
+        "Philippe estime que l’Ukraine a vocation à intégrer l’OTAN.",
+        "Le candidat distingue deux formes de soutien français sans en fixer le montant.",
+        "Le candidat cite deux sanctions qui viseraient les passeurs à l’échelle européenne."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "Le PS a adopté son projet le 25 juin 2026 et publié le lien vers le texte le 2 juillet. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Il inscrit ce projet dans la préparation de la présidentielle de 2027. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/ Les chapitres ne détaillent pas le coût de chaque proposition.",
+      "preuves": [
+        "Le PS prévoit des sièges de compensation pour tenir compte des résultats nationaux des partis.",
+        "Le seuil annoncé concerne le premier dispositif.",
+        "Le texte conserve ces deux exceptions budgétaires.",
+        "Le projet associe les habitants et les entreprises au financement de leur territoire."
+      ],
+      "fractions": [
+        {
+          "parlement-de-coalition": "1/4"
+        },
+        {},
+        {
+          "parlement-de-coalition": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "17-immigration-integration",
+      "recherche": "Le PS a adopté son projet le 25 juin 2026 et publié le lien vers le texte le 2 juillet. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Il inscrit ce projet dans la préparation de la présidentielle de 2027. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/ Les chapitres ne détaillent pas le coût de chaque proposition.",
+      "preuves": [
+        "Le critère porte sur la durée du contrat de travail déjà écoulée.",
+        "Le PS vise les titres de longue durée.",
+        "Le projet cible les pays qui retardent ou refusent la délivrance du document.",
+        "Le PS prévoit de renforcer les moyens de l’Office français de l’immigration et de l’intégration."
+      ],
+      "fractions": [
+        {
+          "sortie-du-travail-irregulier": "1/8"
+        },
+        {},
+        {
+          "maitrise-nationale-des-admissions-et-des-sejours": "1/4"
+        },
+        {
+          "priorite-aux-competences-des-residents": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "Le PS a adopté son projet le 25 juin 2026 et publié le lien vers le texte le 2 juillet. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Il inscrit ce projet dans la préparation de la présidentielle de 2027. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/ Les chapitres ne détaillent pas le coût de chaque proposition.",
+      "preuves": [
+        "Le projet ne donne pas de liste exhaustive des domaines concernés.",
+        "Le projet associe une administration commune et un registre financier.",
+        "Le texte ne nomme pas les États susceptibles de devenir membres permanents.",
+        "Les trois catégories de crimes figurent dans la même proposition."
+      ],
+      "fractions": [
+        {
+          "europe-puissance": "1/4"
+        },
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "La liste de campagne ne développe pas ce thème. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions La fédération des Pyrénées-Orientales a publié le 15 juillet 2026 la version adoptée au congrès de Lille. https://po.pcf.fr/40e-congres/40e-congres-du-pcf-lille-les-3-4-5-juillet-2026-texte-de-la-base-commune/ La fiche reprend des positions du parti. Le texte ne donne pas les paramètres du scrutin proportionnel ni le seuil du référendum.",
+      "preuves": [
+        "Le PCF inclut aussi l’évaluation des politiques publiques parmi les fonctions du Parlement.",
+        "Le texte demande que la représentation reflète les résultats électoraux de chaque courant.",
+        "Le PCF demande un encadrement du référendum et prévoit aussi un droit de pétition.",
+        "La séquence proposée comporte une délibération citoyenne puis un examen parlementaire."
+      ],
+      "fractions": [
+        {},
+        {
+          "parlement-de-coalition": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "17-immigration-integration",
+      "recherche": "La liste de campagne ne développe pas ce thème. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions La fédération des Pyrénées-Orientales a publié le 15 juillet 2026 la version adoptée au congrès de Lille. https://po.pcf.fr/40e-congres/40e-congres-du-pcf-lille-les-3-4-5-juillet-2026-texte-de-la-base-commune/ Le bulletin de décembre reprend les propositions de régularisation du congrès et mentionne aussi le vote des étrangers aux élections européennes. Le texte de juillet détaille le droit de se présenter aux élections locales.",
+      "preuves": [
+        "Le bulletin du PCF cite ces deux catégories dans le passage consacré à la régularisation.",
+        "Le congrès vise à la fois le droit de voter et celui de se présenter.",
+        "Le PCF demande la mise à l’abri des mineurs arrivés sans accompagnant.",
+        "Le texte désigne le niveau européen pour conduire l’enquête."
+      ],
+      "fractions": [
+        {
+          "sortie-du-travail-irregulier": "1/8"
+        },
+        {},
+        {
+          "protection-europeenne-et-accueil-en-france": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "La page de la campagne présidentielle 2027 indique le 30 novembre 2026 dans son champ dateModified. La date de première publication reste inconnue. Le chapitre sur la sécurité européenne énonce une orientation sans préciser le traité qui organiserait la coopération.",
+      "preuves": [
+        "La proposition vise l’appartenance de la France à l’Alliance.",
+        "Fabien Roussel distingue le retrait français de sa proposition de coopération entre pays européens.",
+        "Le candidat propose de geler les crédits face à la trajectoire de dépenses de défense. Il ne chiffre pas ici l’écart budgétaire."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "16-institutions-decentralisation",
+      "recherche": "La cinquième édition du livre de campagne est datée du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les mesures sont celles du livre en ligne. Les chapitres consultés ne précisent pas leur coût individuel.",
+      "preuves": [
+        "Le premier scrutin définirait aussi la composition de la Constituante.",
+        "Le déclenchement suppose de réunir des signatures. La mesure ne fixe pas de seuil.",
+        "Le programme prévoit de modifier le mode de scrutin de l’Assemblée nationale par la loi.",
+        "LFI confie cette réforme à la Constituante."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "parlement-de-coalition": "1/8"
+        },
+        {
+          "parlement-de-coalition": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "17-immigration-integration",
+      "recherche": "La cinquième édition du livre de campagne est datée du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les mesures sont celles du livre en ligne. Les chapitres consultés ne précisent pas leur coût individuel.",
+      "preuves": [
+        "Le texte associe ce choix à un accès facilité aux visas.",
+        "Le programme énumère ces trois catégories sans préciser de durée de résidence.",
+        "La proposition prévoit de fermer les centres.",
+        "Le livre vise explicitement l’application du pacte en France."
+      ],
+      "fractions": [
+        {},
+        {
+          "sortie-du-travail-irregulier": "1/8"
+        },
+        {
+          "protection-europeenne-et-accueil-en-france": "1/16"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "18-europe-politique-etrangere",
+      "recherche": "La cinquième édition du livre de campagne est datée du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les mesures sont celles du livre en ligne. Les chapitres consultés ne précisent pas leur coût individuel.",
+      "preuves": [
+        "LFI réserve cette procédure aux règles dont la suspension conditionne la mise en œuvre du programme majoritaire.",
+        "Le texte distingue les deux étapes et leur calendrier.",
+        "La proposition associe cette condition au rétablissement de l’autorité du Comité d’état-major de l’ONU."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    }
+  ]
+}

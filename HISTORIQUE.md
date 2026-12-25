@@ -118,3 +118,56 @@ Volumes cumulés observés dans `~/.codex/sessions` (66 journaux, 3 fils princip
 - La spécification V2 fixe la navigation 4+1, trois profondeurs et huit arbitrages. Le schéma JSON Schema 2020-12 couvre les 18 thèmes.
 - Les 28 tests de contrat passent pour 10 acteurs, dont DLF à évaluer. Le minimum des 40 contrastes mesurés est de 5,53:1.
 - La collecte politique et le développement React restent en attente. Le démarrage de la Phase 1 dépend de la validation explicite du cadrage.
+
+## Phase 1 V2 · Validation technique du 24 décembre 2026
+- Jalon bundle cumulatif `ad4ce9a`, dépôt Git réel en lecture seule et HEAD local `9f49df3` inchangé.
+- Accueil 4+1, trois profondeurs, huit arbitrages, glossaire, quatre unités, 18 thèmes/72 options et quatre scénarios. « Solde ajusté partiel » clarifié. Formule de proximité du § 6 validée telle quelle pour la Phase 3.
+- npm test 16, build, pytest 28, QA clavier, clair/sombre et deux formats + largeur divisée par deux, zéro erreur ou débordement.
+- Relectures natives indépendantes du calcul et simulation novice sur textes seuls, aucune mesure humaine chronométrée. Synthèse provisoire, contrôles de paiement P2 indisponibles, validation utilisateur attendue avant pilote 2A, aucune collecte lancée.
+
+## Phase 2A · Pilote politique · 24 décembre 2026
+- Jalon bundle cumulatif `64bb330`, pilote RN/LFI/DLF sur les thèmes 01, 06 et 12, sans repli sur 2022.
+- 9 fiches, 33 mesures et 72 variantes exportées. Validateur politique et 48 tests PASS. Huit URL de fiches répondent HTTP 200, zéro bloquée ou morte.
+- Écart de fidélité corrigé en une passe (DLF, plan 110 €/MWh et livret 100). Recouvrement RN/DLF de 3 % sur 2 thèmes comparables, énergie exclue car RN entièrement hors spectre, 2 mesures distinctives sur 11 au critère prudent.
+- Maintien de DLF proposé avec statut `a_evaluer`. Contre-audit Gemini Neon, décision utilisateur sur DLF et feu vert 2B attendus.
+
+## Phase 2B · Vague 1 · 24 décembre 2026
+- Jalon bundle cumulatif `8fdc9ef`. Dix acteurs obligatoires, 21 nouvelles fiches et 70 mesures, sans repli sur 2022.
+- Avec le pilote, 30 fiches des 10 acteurs sur 01/06/12. La vague comprend 15 fiches de millésime 2027 et 6 `votes_declaratif`.
+- Validateur politique avec contrôle HTTP PASS après passe ciblée sur LR énergie M3 non chiffrée. 47 URL HTTP 200, aucune bloquée ou morte, pytest politique + contrats 53 PASS.
+- Contre-audit Gemini pilote 2A PASS communiqué par l’utilisateur, maintien de DLF acté. Registre `a_evaluer` conservé selon le contrat. Prochaine étape, contre-audit comparé Gemini Neon sur 3 thèmes × 10 acteurs.
+
+## Phase 2B · Vague 2 · 24 décembre 2026
+- Jalon bundle cumulatif `4125664`. 75 mesures sur 30 nouvelles fiches pour 02/04/05, dont 21 fiches du cycle 2027, 8 `votes_declaratif` et 1 `2024_legislatives`, sans repli sur 2022 ni `non_documente`.
+- Avec 30 anciennes fiches intactes, cumul de 60 fiches pour 10 acteurs. Validateur `--wave2 --check-http` PASS, poids inchangés, 79 URL HTTP 200, aucune bloquée ou morte, pytest politique + contrats 61 PASS.
+- Contre-audit Gemini Neon Vague 1 PASS communiqué par l’utilisateur. Prochaine étape, contre-audit comparé de neutralité sur la Vague 2 avant Vague 3.
+
+## Phase 2B · Vague 3 · 24 décembre 2026
+- Jalon bundle `9f1a1b8`. 30 nouvelles fiches sur 07/08/11, 93 mesures, 24 millésimes 2027, 5 `votes_declaratif` et 1 `2024_legislatives`, sans `non_documente` ni repli 2022.
+- 60 anciennes fiches intactes, cumul de 90 fiches et 10 acteurs. Audit indépendant et passe ciblée (Horizons santé, dates de révision Renaissance, angle LR éducation), poids inchangés.
+- `validate_politique.py --wave3 --check-http` PASS, 114 URL HTTP 200, zéro 403 ou morte, pytest politique + contrats 69 PASS. Deux liens de contexte RN de l’inventaire seuls sous défi 307 hors validateur, PDF source accessible.
+- Contre-audit comparé Gemini Neon Vague 3 attendu avant la Vague 4. Aucun autre thème lancé.
+
+## Phase 2B · Vague 4 · 25 décembre 2026
+- Jalon bundle `00d4d03` (commit dans dépôt temporaire de bundle, `.git` réel protégé). 30 nouvelles fiches sur 03/09/10, 92 mesures, 25 millésimes 2027, 3 `votes_declaratif` et 2 `2024_legislatives`, sans `non_documente` ni repli 2022.
+- 90 anciennes fiches intactes, cumul de 120 fiches et 10 acteurs. Audit indépendant et passe ciblée, pondérations rectifiées (RN justice, LFI défense, DLF sécurité).
+- `validate_politique.py --wave4 --check-http` PASS, 140 URL HTTP 200, zéro 403 ou morte, pytest politique + contrats 78 PASS.
+- Contre-audit comparé Gemini Neon Vague 3 PASS communiqué par l’utilisateur. Vague 4 en attente du contre-audit comparé avant Vague 5. Aucun autre thème lancé.
+
+## Phase 2B · Vague 5 · 25 décembre 2026
+- Jalon bundle `271ae55` (commit dans dépôt temporaire de bundle, `.git` réel protégé). 30 nouvelles fiches sur 13/14/15, 94 mesures, 24 millésimes 2027 et 6 `votes_declaratif`, sans `non_documente` ni repli 2022.
+- 120 anciennes fiches intactes, cumul de 150 fiches et 10 acteurs. Audit indépendant et passe ciblée, pondérations rectifiées (LFI culture, cotisation des diffuseurs hors spectre).
+- `validate_politique.py --wave5 --check-http` PASS, 177 URL HTTP 200, zéro 403 ou morte, pytest politique + contrats 86 PASS.
+- Contre-audit comparé Gemini Neon Vague 4 PASS communiqué par l’utilisateur. Attente du contre-audit comparé Gemini Neon Vague 5 avant Vague 6. Aucun autre thème lancé.
+
+## Phase 2B · Clôture (180/180) · 25 décembre 2026
+- Le jalon `b06d1af` du dépôt temporaire de bundle (`.git` local protégé) couvre 30 nouvelles fiches thèmes 16/17/18, 94 mesures, 25 millésimes 2027, 3 `2024_legislatives` et 2 `votes_declaratif` de 2026.
+- Une seule passe de corrections de fidélité et symétrie a été faite, dont les quotas de travail du thème 17 pour Renaissance et Horizons. Les 150 anciennes fiches sont intactes. Le cumul atteint 551 mesures pour 10 acteurs × 18 thèmes, sans `non_documente` ni repli 2022. DLF est retenu et la décision est maintenue.
+- `validate_politique.py --full --check-http` passe avec 207 URL HTTP 200 et zéro 403 ou morte. `pytest -q` passe avec 189 tests. Le contre-audit Gemini Neon de la Vague 5 est PASS, communiqué par l’utilisateur.
+- La Phase 2B est close. Le brief Phase 3 « Intégration UI Politique, Panorama & Mixage » attend le contre-audit final Gemini Neon et le feu vert utilisateur. Aucune Phase 3 n’est lancée.
+
+## Phase 2B · Passe corrective finale · 25 décembre 2026
+- Jalon bundle `573efd5` (`.git` local protégé). Le contre-audit inter-familles Gemini Carbon/Helium a conduit à 8 corrections bloquantes et 4 retouches de présentation sur 16 fiches. Les 164 autres restent inchangées.
+- Sept pondérations ajustées sur les thèmes 02/06/08/11. Inventaires des vagues 1 à 3 synchronisés. Aucun changement d’URL ni nouvelle collecte.
+- `validate_politique.py --full` PASS (10 acteurs, 180 fiches, 207 URL distinctes, sans contrôle HTTP). `pytest -q` 189 PASS.
+- Brief Phase 3 V2 Intégration UI Politique, Panorama 18×10 & Mixage prêt. Implémentation non lancée, en attente du feu vert utilisateur.

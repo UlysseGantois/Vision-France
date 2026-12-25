@@ -1,0 +1,515 @@
+{
+  "phase": "2B",
+  "vague": 4,
+  "date_consultation": "2026-12-24",
+  "perimetre": "Dix acteurs sur les thèmes 03, 09 et 10. Les fiches 01, 02, 04, 05, 06, 07, 08, 11 et 12 ont été conservées intégralement.",
+  "lecture": "Chaque fiche renvoie à alignements/<acteur_id>.json, où figurent les URL, auteurs et dates. Les preuves et fractions suivent l’ordre des mesures M1 à M4. Chaque fraction représente une part du total de la fiche avant arrondi. Le complément à 1/n de chaque mesure reste hors spectre. Un objet vide signifie que toute cette mesure est hors spectre. Une liste vide de fractions indique une fiche non documentée.",
+  "methodologie_ponderation": {
+    "statut": "Convention de codage du pilote. La répartition dépend de la sélection et du regroupement des mesures. Elle ne décrit ni les priorités budgétaires ni l’intégralité des programmes.",
+    "base": "Poids égal par mesure dans chaque fiche. Si une mesure combine deux leviers distincts, chacun en reçoit la moitié. Une même famille d’instruments compte pour un levier.",
+    "correspondance": "Un levier direct conserve tout son poids. Un mécanisme partiel en conserve la moitié si le champ, le financement ou un paramètre essentiel diffère. Un simple objectif commun ou un instrument absent ne reçoit aucun poids. Tout reliquat reste hors spectre.",
+    "arrondi": "Addition des fractions par variante et du reliquat, puis attribution des points manquants aux plus grands restes. En cas d’égalité, ordre des variantes dans le manifeste puis reliquat.",
+    "degre": "Couverture après arrondi, forte dès 75 %, partielle de 25 à 74 %, éloignée de 1 à 24 %, hors spectre à 0 %. Une absence de texte est non documentée.",
+    "interpolation": "Estimation réservée aux hybrides dont la couverture arrondie dépasse strictement 50 %."
+  },
+  "fiches": [
+    {
+      "acteur_id": "rn",
+      "theme_id": "03-defense-armee",
+      "recherche": "Le porte-parole du groupe expose ses priorités avant le vote sur la programmation militaire et renvoie la présentation de sa propre programmation à 2027. Les mesures retenues portent sur les achats et les moyens des armées.",
+      "preuves": [
+        "Le 19 mai 2026, Giletti revendique cet ordre de préférence dans les achats de matériel.",
+        "Le 19 mai 2026, le groupe cite ces deux postes sans en isoler le montant.",
+        "Le 19 mai 2026, Giletti précise la condition de participation continue aux missions de dissuasion."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Le programme législatif du RN détaille les mesures nationales. LCP date sa présentation du 24 juin 2024 (https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme). Les propositions couvrent la détention, l’exécution des peines et la justice des mineurs. Le texte ne fixe pas de capacité pour les sites reconvertis.",
+      "preuves": [
+        "Programme présenté le 24 juin 2024. Le RN propose d’abord un inventaire des sites reconvertibles.",
+        "Le deuxième point du programme présenté le 24 juin 2024 prévoit de construire des places sans indiquer leur nombre. Les mineurs et les courtes peines sont mentionnés au premier point sur les sites reconvertibles.",
+        "Programme présenté le 24 juin 2024. Le texte cible en priorité les atteintes aux personnes.",
+        "Programme présenté le 24 juin 2024. Le texte associe les deux changements sans détailler les conditions de comparution."
+      ],
+      "fractions": [
+        {},
+        {
+          "execution-penale": "1/4"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Le programme législatif du RN détaille les mesures nationales. LCP date sa présentation du 24 juin 2024 (https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme). Le discours de Menton en 2026 concerne une candidature municipale. Le projet législatif précise le seuil national et le régime de légitime défense.",
+      "preuves": [
+        "Programme présenté le 24 juin 2024. L’obligation proposée vise les communes au-dessus du seuil de 10 000 habitants.",
+        "Programme présenté le 24 juin 2024. Le texte vise les forces de l’ordre sans détailler les conditions de la présomption."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "03-defense-armee",
+      "recherche": "Le programme européen de Reconquête, présenté le 13 mai 2024 (https://www.bfmtv.com/politique/elections/europeennes/triple-frontiere-suppression-de-la-commission-reconquete-devoile-son-programme-pour-les-europeennes_AD-202405130922.html), porte sur les compétences militaires européennes. La campagne présidentielle de 2027 consultée ne fournit pas de programmation militaire nationale détaillée.",
+      "preuves": [
+        "Le 13 mai 2024, la liste refuse une armée commune à l’échelle de l’Union.",
+        "Le 13 mai 2024, la même proposition écarte tout partage de la dissuasion française."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Éric Zemmour annonce sa candidature le 10 novembre 2026 (https://t.me/s/EricZemmourOfficiel/7979). Les deux publications de campagne précisent les peines, leur exécution et la capacité carcérale. Les mesures de dépistage et les amendes liées aux drogues relèvent du thème 11.",
+      "preuves": [
+        "Le 2 décembre 2026, le candidat précise les trois cas dès la première condamnation.",
+        "Le 2 décembre 2026, Zemmour propose de supprimer cette fonction pour faire exécuter la peine prononcée.",
+        "Le 2 décembre 2026, il indique un délai de 24 mois sans coût unitaire.",
+        "Le 24 novembre 2026, le candidat annonce le cumul sans préciser de plafond."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "execution-penale": "1/4"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Éric Zemmour annonce sa candidature le 10 novembre 2026 (https://t.me/s/EricZemmourOfficiel/7979). Le plan annoncé à Colmar vise les blocages et violences dans les lycées. Le champ retenu se limite au maintien de l’ordre dans ce contexte.",
+      "preuves": [
+        "Le 12 décembre 2026, le candidat prévoit une intervention policière pour lever les blocages.",
+        "Le 12 décembre 2026, Zemmour retient comme critère le maintien sur place après l’ordre d’évacuation."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "03-defense-armee",
+      "recherche": "La fiche présidentielle reprend les déclarations de David Lisnard en 2026. Elle ne détaille ni trajectoire de crédits ni calendrier industriel.",
+      "preuves": [
+        "Fiche mise à jour le 27 novembre 2026. Lisnard demande une hausse. Le manque de crédits évoqué ailleurs concerne le budget précédent.",
+        "Fiche mise à jour le 27 novembre 2026. Lisnard demande de financer un système national de combat aérien."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Deux fiches présidentielles du parti précisent les effectifs judiciaires, les sanctions et le mode de construction des prisons. La contribution par détenu reste à définir.",
+      "preuves": [
+        "Fiche mise à jour le 27 novembre 2026. Le doublement vise les juridictions correctionnelles.",
+        "Fiche mise à jour le 27 novembre 2026. Le programme précise le critère de récidive.",
+        "Fiche mise à jour le 27 novembre 2026. Lisnard mentionne les 20 000 places et les deux modalités dans la même intervention."
+      ],
+      "fractions": [
+        {
+          "execution-penale": "1/6"
+        },
+        {},
+        {
+          "execution-penale": "1/12"
+        }
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "La fiche présidentielle regroupe les mesures nationales et municipales. Le parti ne précise pas le mode de calcul du temps de présence sur le terrain.",
+      "preuves": [
+        "Fiche mise à jour le 27 novembre 2026. Le parti fixe un plancher de présence sur le terrain.",
+        "Fiche mise à jour le 27 novembre 2026. Le programme prévoit des marges de décision locales sur les moyens.",
+        "Fiche mise à jour le 27 novembre 2026. Le parti laisse le choix aux communes sans énumérer les fichiers concernés.",
+        "Fiche mise à jour le 27 novembre 2026. Le parti prévoit un audit public annuel de la « performance sécuritaire »."
+      ],
+      "fractions": [
+        {
+          "presence-nationale-ciblee": "1/8"
+        },
+        {},
+        {},
+        {
+          "presence-nationale-ciblee": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "03-defense-armee",
+      "recherche": "Le candidat présente le financement de son programme 2027 le 12 novembre 2026. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/ La fiche Défense de l’archive 2027 porte une date de 2022. Le tableau de novembre 2026 précise les dépenses annuelles de 2027–28 à 2031–32. https://www.debout-la-france.fr/project-category/2027/",
+      "preuves": [
+        "Le candidat prévoit 3,4 puis 5, 6, 7 et 7 Md€ de dépenses supplémentaires. Les équipements et le service national entrent dans cette enveloppe.",
+        "Le candidat chiffre ces trois postes ensemble à 0,8 Md€ en 2027–28 puis 1 Md€ par an.",
+        "Le candidat prévoit pour l’ensemble 1,3 puis 2,5, 3,5, 4,5 et 4,5 Md€. Cette ligne détaille une partie de l’enveloppe de défense."
+      ],
+      "fractions": [
+        {},
+        {
+          "projection-reserve-volontaire": "1/12"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Le candidat présente le financement de son programme 2027 le 12 novembre 2026. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/ Le tableau de 2026 documente les moyens judiciaires et pénitentiaires du quinquennat. La fiche Sécurité explicite le régime des peines. L’archive 2027 la date du 1er novembre 2025. https://www.debout-la-france.fr/project-category/2027/",
+      "preuves": [
+        "Le candidat prévoit 2, 3, 4, 5 puis 6 Md€ supplémentaires par exercice de 2027–28 à 2031–32.",
+        "Le candidat inscrit 1,2 puis 3,4, 3,9, 1,95 et 1,8 Md€ sur les cinq exercices successifs.",
+        "La proposition maintient les remises pour bonne conduite une fois les trois quarts de la peine accomplis."
+      ],
+      "fractions": [
+        {},
+        {
+          "execution-penale": "1/3"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Le candidat présente le financement de son programme 2027 le 12 novembre 2026. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/ Le tableau économique définit le périmètre des recrutements et du matériel. La fiche Sécurité du 1er novembre 2025 précise la doctrine d’emploi des armes. https://www.debout-la-france.fr/project-category/2027/",
+      "preuves": [
+        "La campagne chiffre les deux catégories ensemble à 0,8 puis 1,3, 1,6, 1,9 et 2,2 Md€ de 2027–28 à 2031–32.",
+        "La campagne inscrit 0,7 Md€ en 2027–28 puis 1 Md€ par an jusqu’en 2031–32.",
+        "La proposition inverse la charge de la preuve pour l’usage de l’arme par un policier."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "03-defense-armee",
+      "recherche": "Acteurs publics date la présentation du livret sur l’IA du 7 juillet 2026 à la Station F (https://acteurspublics.fr/articles/presidentielle-bruno-retailleau-souhaite-redeployer-125-000-fonctionnaires-sur-le-terrain-grace-a-lia/). Les propositions documentées portent sur les technologies de défense. Le chiffrage du livret couvre la proposition 10 dans son ensemble. Le montant est rattaché une seule fois à M2, qui fixe la cible de moyens. Le livret ne chiffre pas séparément la priorité d’achat de M1.",
+      "preuves": [
+        "Le 7 juillet 2026, le projet prévoit une priorité de commande pour les drones, la robotique et l’analyse du renseignement, entre autres.",
+        "Le 7 juillet 2026, Bruno Retailleau vise 650 M€ par an contre 130 M€ en 2024. Sur cinq ans, il chiffre l’effort cumulé à 2,5 Md€, dont 2 Md€ déjà programmés et 500 M€ d’investissement nouveau (p. 48 et 51)."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Le projet 2027 et sa FAQ annoncent les rubriques Justice et Sécurité à venir (https://www.avecretailleau.fr/projet et https://www.avecretailleau.fr/projet/faq). La fiche 01.07 du volet institutionnel, datée du 24 septembre 2026, détaille les suites envisagées de la révision constitutionnelle. Bruno Retailleau conditionne ces propositions à la reconnaissance constitutionnelle du droit à la sécurité. La fiche laisse ouverte la liste précise des infractions concernées par les peines minimales.",
+      "preuves": [
+        "Le 24 septembre 2026, Bruno Retailleau présente la peine minimale comme obligatoire pour ces infractions.",
+        "Le 24 septembre 2026, le candidat indique quinze ans comme seuil de majorité pénale après la révision.",
+        "Le 24 septembre 2026, la proposition concerne la période qui suit la peine des personnes condamnées pour terrorisme."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Le projet 2027 et sa FAQ annoncent les rubriques Justice et Sécurité à venir (https://www.avecretailleau.fr/projet et https://www.avecretailleau.fr/projet/faq). La fiche 01.07 du volet institutionnel, datée du 24 septembre 2026, détaille les suites envisagées de la révision constitutionnelle. Acteurs publics date la présentation du livret sur l’IA du 7 juillet 2026 à la Station F (https://acteurspublics.fr/articles/presidentielle-bruno-retailleau-souhaite-redeployer-125-000-fonctionnaires-sur-le-terrain-grace-a-lia/). Les garanties sur la vidéo visent notamment la surveillance de masse dans l’espace public.",
+      "preuves": [
+        "Le 24 septembre 2026, le candidat propose que le juge mette ce droit en balance avec les autres principes constitutionnels.",
+        "Le 7 juillet 2026, le projet prévoit un contrôle parlementaire, un avis indépendant et une durée limitée de conservation. Il exclut la reconnaissance faciale en temps réel à des fins de surveillance de masse dans l’espace public.",
+        "Le 7 juillet 2026, le livret associe la transcription et l’aide à la rédaction à un objectif de temps supplémentaire pour les enquêtes et les patrouilles."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "03-defense-armee",
+      "recherche": "Programme présidentiel 2027 de Gabriel Attal. Les dates proviennent de l’en-tête de chaque fiche de mesure. La trajectoire en part de PIB indique un objectif de budget total de défense. Elle ne donne pas le coût supplémentaire par rapport à une trajectoire de référence.",
+      "preuves": [
+        "Le 2 décembre 2026, Gabriel Attal fixe ces deux cibles pour l’ensemble du budget des armées.",
+        "Le 17 septembre 2026, le candidat propose aussi de conditionner les financements communs européens à cette préférence.",
+        "Le 16 juin 2026, la fiche cite notamment l’Italie, l’Espagne, la Pologne et le Royaume-Uni comme partenaires possibles.",
+        "Le 16 juin 2026, le candidat réserve à la France la décision sur le périmètre de la protection."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "specialisation-europeenne": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Programme présidentiel 2027 de Gabriel Attal. Les dates proviennent de l’en-tête de chaque fiche de mesure. Les 3 000 recrutements et les 450 postes à réaffecter relèvent de deux opérations distinctes. Les fiches ne donnent pas leur coût.",
+      "preuves": [
+        "Le 10 juin 2026, Gabriel Attal envisage une révision constitutionnelle si elle est nécessaire pour ouvrir cette procédure.",
+        "Le 12 juin 2026, le candidat vise 3 000 recrutements pour les deux métiers. Les trois priorités d’affectation sont communes à ces recrutements et aux 450 postes de magistrat à réaffecter dans M3.",
+        "Le 2 août 2026, Gabriel Attal estime pouvoir réaffecter 450 postes de magistrat aux plaintes, aux affaires de mineurs et aux juridictions engorgées."
+      ],
+      "fractions": [
+        {},
+        {
+          "stocks-anciens-acces-local": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Programme présidentiel 2027 de Gabriel Attal. Les dates proviennent de l’en-tête de chaque fiche de mesure. Les trois mesures figurent dans la rubrique « Sécurité et ordre public » (https://attalpresident.fr/programme/thematiques/securite-et-ordre-public). Les dispositions sur le narcotrafic sont traitées au thème 11.",
+      "preuves": [
+        "Le 12 juin 2026, la fiche prévoit le partage des signalements entre administrations pour relier notamment les affaires impliquant des enfants dans plusieurs départements.",
+        "Le 4 août 2026, Gabriel Attal prévoit ces renforts saisonniers pour contrôler les occupations de terrains et procéder aux évacuations.",
+        "Le 2 décembre 2026, le candidat fixe à 1 000 euros le seuil proposé de contrôle des versements étrangers."
+      ],
+      "fractions": [
+        {},
+        {
+          "presence-nationale-ciblee": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "03-defense-armee",
+      "recherche": "Programme présidentiel 2027 d’Édouard Philippe. La fiche « Défense » porte la date de version du 18 novembre 2026. Le seuil de 1 % concerne les achats européens d’armement. La fiche ne précise pas le supplément de dépenses pour la France.",
+      "preuves": [
+        "Le 18 novembre 2026, la fiche fixe une cible de 250 000 réservistes mobilisables en cas de crise.",
+        "Le 18 novembre 2026, le candidat prévoit une option militaire et plusieurs options civiles pour chaque jeune Français.",
+        "Le 18 novembre 2026, Édouard Philippe lie cet objectif d’achat à une préférence européenne en matière d’armement."
+      ],
+      "fractions": [
+        {},
+        {
+          "mobilisation-territoriale-obligatoire": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Programme présidentiel 2027 d’Édouard Philippe. La fiche « Justice » porte la date de version du 18 novembre 2026. Les 30 000 places visent les peines courtes. La fiche ne chiffre pas le coût de leur construction.",
+      "preuves": [
+        "Le 18 novembre 2026, la FAQ vise entre autres les agressions violentes contre les policiers, les gendarmes et les professeurs.",
+        "Le 18 novembre 2026, le candidat propose de retirer à un second juge la possibilité de modifier la peine prononcée.",
+        "Le 18 novembre 2026, le programme réserve ces places aux courtes peines et propose l’emprisonnement dès le premier délit.",
+        "Le 18 novembre 2026, la FAQ assigne au comité un délai de cent jours pour réécrire le code."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "execution-penale": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Programme présidentiel 2027 d’Édouard Philippe. La fiche « Sécurité » porte la date de version du 18 novembre 2026. La FAQ précise les conditions d’emploi de la reconnaissance faciale. Les propositions sur les stupéfiants figurent aussi au thème 11.",
+      "preuves": [
+        "Le 18 novembre 2026, la fiche prévoit un pouvoir municipal de sanction directe pour les incivilités.",
+        "Le 18 novembre 2026, le candidat limite le recours à cet outil dans le temps et aux secteurs les plus touchés.",
+        "Le 18 novembre 2026, la FAQ prévoit le recouvrement forcé des amendes sur les prestations sociales."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "03-defense-armee",
+      "recherche": "Le PS renvoie le 2 juillet 2026 au site du projet adopté le 25 juin. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Le chapitre distingue les moyens européens de la décision nationale en matière nucléaire. Le PS situe ce projet dans la préparation de la présidentielle de 2027, avant la négociation d’un programme commun. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/",
+      "preuves": [
+        "Le PS propose de revoir la répartition des décisions entre les gouvernements, la Commission et l’OTAN.",
+        "La coopération comprend aussi l’harmonisation des normes d’intervention.",
+        "Les discussions portent sur les doctrines, les alertes et les scénarios de crise."
+      ],
+      "fractions": [
+        {},
+        {
+          "specialisation-europeenne": "1/3"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Le PS renvoie le 2 juillet 2026 au site du projet adopté le 25 juin. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Les propositions de la section « Réparer la Justice » couvrent les juridictions, les peines et le parc pénitentiaire. Le PS situe ce projet dans la préparation de la présidentielle de 2027, avant la négociation d’un programme commun. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/",
+      "preuves": [
+        "Le plan vise les vacances de postes dans ces deux métiers.",
+        "Le PS inscrit les alternatives à la détention dans sa politique de réinsertion.",
+        "Le texte prévoit les deux opérations sans préciser le nombre de places à créer.",
+        "Le PS donne ainsi au Conseil le pouvoir de bloquer une nomination."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "execution-penale": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Le PS renvoie le 2 juillet 2026 au site du projet adopté le 25 juin. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Les mesures concernent la présence locale, la gestion des manifestations et le contrôle des agents. Le PS situe ce projet dans la préparation de la présidentielle de 2027, avant la négociation d’un programme commun. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/",
+      "preuves": [
+        "La réorganisation prévoit une présence régulière des agents et une formation adaptée.",
+        "La doctrine proposée vise à réduire les confrontations entre policiers et manifestants.",
+        "L’IGPN et l’IGGN garderaient leur fonction interne.",
+        "Le PS prévoit une trace écrite du contrôle."
+      ],
+      "fractions": [
+        {
+          "presence-nationale-ciblee": "1/16"
+        },
+        {},
+        {
+          "recours-et-controle-independant": "1/4"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "03-defense-armee",
+      "recherche": "Les fiches de campagne datent du 30 novembre 2026 selon le champ dateModified de « Nos propositions ». La date initiale de publication reste inconnue. La campagne précise la portée du retrait de l’Alliance et laisse ouverte la durée du gel.",
+      "preuves": [
+        "Le candidat propose de suspendre la hausse des crédits sans indiquer le niveau de référence ni les économies annuelles.",
+        "La proposition vise l’appartenance à l’Alliance dans son ensemble."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "09-justice-prisons",
+      "recherche": "Les vingt propositions de campagne ne détaillent pas la politique pénitentiaire. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions Le communiqué du PCF répond aux attaques contre les personnels et traite uniquement de leurs conditions de travail et de leur protection.",
+      "preuves": [
+        "Le PCF soutient la mise en œuvre du plan autour des établissements.",
+        "Le communiqué demande que l’administration assume directement les dommages liés aux agressions.",
+        "Le parti évoque en particulier la rémunération en début de carrière sans fixer de hausse."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "Les fiches de campagne datent du 30 novembre 2026 selon le champ dateModified de « Nos propositions ». La date initiale de publication reste inconnue. La fiche sur la police précise l’organisation des équipes sans fixer de volumes de recrutement.",
+      "preuves": [
+        "Le candidat prévoit une direction propre à la police de proximité.",
+        "Le programme associe les trois corps au dispositif et précise la composition des équipes."
+      ],
+      "fractions": [
+        {
+          "presence-nationale-ciblee": "1/4"
+        },
+        {
+          "presence-nationale-ciblee": "1/4"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "03-defense-armee",
+      "recherche": "La campagne présidentielle de 2027 date la cinquième édition du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Le texte traite du calendrier de sortie de l’Alliance, du contrôle industriel et des conditions de déploiement.",
+      "preuves": [
+        "Le candidat distingue les deux étapes et laisse ouverte la date de sortie complète.",
+        "Le projet prévoit le retour dans le secteur public des entreprises nécessaires aux besoins industriels et technologiques des armées.",
+        "Le mandat des Nations unies conditionne l’emploi de la capacité de projection.",
+        "Le chapitre du 6 novembre 2026 privilégie la production en France de moyens techniques de soutien et cite ces quatre fonctions. La mesure clé en fait une priorité d’investissement."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {
+          "autonomie-haute-intensite": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "09-justice-prisons",
+      "recherche": "La campagne présidentielle de 2027 date la cinquième édition du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les deux sections judiciaires du chapitre couvrent la politique pénale, les conditions de détention, les recrutements et le rôle des jurés.",
+      "preuves": [
+        "Le candidat prévoit un débat annuel suivi d’un vote sur un texte.",
+        "Le chapitre ne fixe ni seuil d’occupation ni règle de sortie.",
+        "Le programme prévoit des recrutements dans ces trois métiers sans préciser les volumes dans ce passage.",
+        "Le candidat distingue le rétablissement des jurés au criminel et l’expérimentation en matière correctionnelle."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "10-securite-maintien-ordre",
+      "recherche": "La campagne présidentielle de 2027 date la cinquième édition du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les propositions portent sur le contrôle disciplinaire, les équipements de maintien de l’ordre et la réorganisation territoriale des unités.",
+      "preuves": [
+        "Des magistrats, des universitaires et des citoyens participeraient à l’autorité chargée de prononcer les sanctions.",
+        "Le texte délimite les missions pour lesquelles les trois catégories d’armes seraient interdites.",
+        "La mesure clé vise les deux types de brigades. L’alinéa suivant prévoit de répartir les effectifs de proximité selon les besoins des communes."
+      ],
+      "fractions": [
+        {
+          "recours-et-controle-independant": "1/3"
+        },
+        {},
+        {
+          "presence-nationale-ciblee": "1/12"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+[
+  {
+    "acteur_id": "rn",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Augmenter d’au moins 3 GW la puissance du parc nucléaire existant d’ici 2035, sous condition de sûreté",
+        "source": "Maxime Amblard et groupe RN, sous-amendement n° 819 à l’amendement gouvernemental n° 642 sur la programmation énergétique, article 3, 5° septies proposé, et exposé sommaire. Sous-amendement tombé.",
+        "date_source": "2025-06-17",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/819",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer les tarifs préférentiels de rachat de l’électricité issue des énergies intermittentes",
+        "source": "Groupe RN, Contre-budget 2026, p. 7, tableau sur la base du PLF 2026, ligne relative aux tarifs préférentiels de rachat.",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Baisser la TVA sur le gaz, l’électricité, les carburants, le bois et le fioul",
+        "source": "Groupe RN, Contre-budget 2026, p. 4, rubrique « Pouvoir d’achat », et p. 7, ligne « Baisse TVA énergies ».",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "Les trois mesures pèsent chacune 1/3 et restent intégralement hors spectre (100 %). M1 augmente la puissance des réacteurs en service. La variante de renouvellement finance la construction de nouveaux EPR2 et prévoit la maintenance du parc existant.",
+        "M2 supprime les tarifs préférentiels de rachat. La variante à majorité renouvelable organise des adjudications et des contrats de long terme. M3 baisse la TVA sur plusieurs énergies. Le dividende climatique repose sur un barème carbone et un versement aux habitants."
+      ],
+      "angles_morts": [
+        "Le sous-amendement ne chiffre pas les travaux nécessaires aux 3 GW supplémentaires. Le contre-budget chiffre M2 et M3 pour 2026, sans trajectoire pluriannuelle dans les lignes citées."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir l’âge légal de départ à la retraite à 62 ans dès la génération 1955",
+        "source": "Thomas Ménagé, Marine Le Pen et groupe RN, proposition de loi n° 284 sur l’âge de départ et les annuités, exposé des motifs et article 1er, I, 1°, a). Texte rejeté.",
+        "date_source": "2024-09-18",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/docs/PIONANR5L17B0284.raw",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Fixer à 168 trimestres la durée d’assurance requise pour le taux plein dès la génération 1961",
+        "source": "Thomas Ménagé, Marine Le Pen et groupe RN, proposition de loi n° 284 sur l’âge de départ et les annuités, exposé des motifs et article 2, I, 1° et 2°. Texte rejeté.",
+        "date_source": "2024-09-18",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/docs/PIONANR5L17B0284.raw",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Maintenir l’exonération de cotisations salariales des apprentis dans le budget 2026",
+        "source": "Groupe RN, Contre-budget 2026, p. 4, rubrique « Coût du travail », et p. 7, ligne sur les cotisations salariales des apprentis.",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "retraite-soixante-deux-ans",
+          "poids_pct": 67
+        }
+      ],
+      "hors_spectre_pct": 33,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Les trois mesures pèsent chacune 1/3. M1 ouvre le droit à 62 ans. M2 réduit à 168 trimestres la durée requise pour le taux plein. Ces deux changements de paramètres correspondent directement aux deux leviers de la variante de retraite à 62 ans, soit 2/3 (67 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M3 maintient une exonération de cotisations salariales réservée aux apprentis. La variante de continuité de revenu révise les allègements pour modifier le coût des promotions près du SMIC. Le maintien de cette exonération catégorielle représente 1/3 hors spectre (33 %)."
+      ],
+      "angles_morts": [
+        "La proposition de loi et les lignes du contre-budget citées n’isolent pas le coût annuel de chacun des deux paramètres de retraite."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Accorder une part fiscale entière dès le deuxième enfant",
+        "source": "Groupe RN, Contre-budget 2026, p. 4, rubrique « Pouvoir d’achat », et p. 7, ligne sur la part fiscale du deuxième enfant.",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Supprimer la CFE, la CVAE et la contribution sociale de solidarité des sociétés",
+        "source": "Groupe RN, Contre-budget 2026, p. 4, rubrique « Compétitivité », et p. 7, trois lignes relatives aux impôts de production.",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Taxer les rachats d’actions",
+        "source": "Groupe RN, Contre-budget 2026, p. 7, tableau sur la base du PLF 2026, ligne relative aux rachats d’actions.",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Réduire la dotation globale de fonctionnement des régions et des intercommunalités",
+        "source": "Groupe RN, Contre-budget 2026, p. 7, ligne « Collectivités » sur la DGF des régions et des EPCI.",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "bascule-production-consommation",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des quatre mesures pèse 1/4. M2 supprime trois impôts de production. Elle reprend la moitié du mécanisme de bascule vers la consommation, soit 1/8 du total (13 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 ne prévoit pas la hausse de TVA associée à la bascule. M1 modifie le quotient familial et M3 taxe une opération de rachat d’actions, une assiette distincte des bénéfices ou du patrimoine net. M4 réduit un transfert de l’État aux collectivités, tandis que la consolidation prévoit l’extinction d’interventions publiques. Ces écarts représentent 7/8 hors spectre (87 %)."
+      ],
+      "angles_morts": [
+        "Le tableau de 2026 chiffre la baisse de dotation pour l’État. La ligne citée ne précise pas comment les collectivités ajusteraient leurs dépenses ou leurs recettes."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer trois impôts de production, la CFE, la CVAE et la C3S",
+        "source": "Groupe Rassemblement national, Contre-budget 2026, conférence de presse du 23 octobre 2025, p. 7, lignes relatives aux impôts de production",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Soutenir les relocalisations industrielles et favoriser les fournisseurs locaux dans la commande publique",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 13, § 6, empreinte carbone et relocalisations",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "comp-horizontale",
+          "poids_pct": 25
+        },
+        {
+          "variante_id": "souverainete-ue",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 62,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. La suppression de la C3S figure dans la variante de compétitivité. La CFE et la CVAE élargissent le champ de cette baisse des impôts de production. Cette famille fiscale représente 1/4 de la fiche dans la variante.",
+        "M2 se partage entre le soutien aux relocalisations et la préférence française et européenne dans les achats publics. L’ouverture aux fournisseurs des autres États membres rejoint partiellement la commande européenne de résilience. La moitié du quart consacré aux achats représente 1/8 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 1/4 hors spectre pour le périmètre fiscal élargi. Dans M2, le soutien aux relocalisations reste un objectif sans instrument distinct (1/4). Le critère d’origine du fournisseur ne vérifie pas sa capacité à livrer en cas de rupture (1/8). Ces écarts représentent 5/8 hors spectre (62 % après arrondi)."
+      ],
+      "angles_morts": [
+        "Le passage de 2024 sur les marchés publics laisse ouvert le poids de la préférence géographique dans le choix d’une offre."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Accorder aux transporteurs routiers un crédit d’impôt au titre des péages",
+        "source": "Groupe Rassemblement national, Contre-budget 2026, conférence de presse du 23 octobre 2025, p. 7, crédit d’impôt pour les transporteurs routiers",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Supprimer les zones à faibles émissions",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 13, § 6, zones à faibles émissions",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renoncer à interdire la vente de voitures à moteur thermique en 2035",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 13, § 6, voitures à moteur thermique",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Le crédit d’impôt restituerait aux transporteurs routiers une partie de leurs frais de péage. La variante sur les axes saturés prévoit une taxe kilométrique pour les poids lourds et un forfait pour les usagers captifs. Un avantage fiscal assis sur les péages des entreprises ne reprend aucun de ces deux instruments. Ce tiers reste hors spectre.",
+        "M2. L’abrogation des zones à faibles émissions retire une restriction de circulation fondée sur le véhicule. Le droit urbain de congestion fait payer le franchissement aux heures de pointe. Aucun mécanisme du thème ne supprime les zones à faibles émissions. Ce tiers reste hors spectre.",
+        "M3. Le maintien de la vente de voitures thermiques après 2035 relève des règles de mise sur le marché. La variante automobile intervient par des aides aux ménages et des équipements de recharge. Le dernier tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le contre-budget indique une enveloppe pour le crédit d’impôt sur les péages sans préciser la fraction de la facture qu’une entreprise pourrait déduire."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Abroger les obligations et interdictions liées au diagnostic de performance énergétique",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 13, § 6, rénovation des logements",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Donner la priorité aux travailleurs des secteurs jugés prioritaires pour accéder au logement social",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 13, § 6, logement social",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 abroge les obligations et interdictions liées au diagnostic de performance énergétique, notamment pour la location. Le programme évoque aussi un accompagnement des rénovations avec les professionnels. Le passage ne rattache cet accompagnement ni à une aide ciblée sur la précarité énergétique ni à une programmation pluriannuelle. L’abrogation reste hors spectre pour la moitié de la fiche.",
+        "M2 donne la priorité aux travailleurs de certains secteurs dans l’attribution des logements sociaux. Le service public foncier retient le besoin des ménages et les conditions de ressources. La priorité professionnelle introduit une règle d’attribution distincte qui ne figure dans aucune variante. La seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage cité sur l’accès au logement social ne donne pas la liste des secteurs dont les travailleurs seraient prioritaires."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Recentrer les enseignements sur le français, les sciences et l’histoire",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 10 du PDF (pp. 18-19 imprimées), § 2, premier point, savoirs fondamentaux",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Revaloriser le métier d’enseignant sur l’ensemble de la carrière",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 10 du PDF (pp. 18-19 imprimées), § 2, deuxième point, enseignants",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Soutenir financièrement les jeunes et les entreprises qui choisissent l’alternance",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 10 du PDF (pp. 18-19 imprimées), § 2, quatrième point, apprentissage et alternance",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Adapter la formation initiale et continue aux besoins des branches professionnelles",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 10 du PDF (pp. 18-19 imprimées), § 2, cinquième point, offre de formation",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 change la priorité accordée aux disciplines dans les programmes. Le tutorat du socle primaire consiste à réserver des séances supplémentaires aux élèves en difficulté. M2 porte sur le métier enseignant du recrutement à la fin de carrière. Le passage ne prévoit pas d’avantage lié au maintien sur un poste difficile. Chaque mesure reste hors spectre pour un quart de la fiche.",
+        "M3 aide les jeunes et les entreprises à choisir l’alternance. Le filet territorial intervient après la rupture d’un contrat pour permettre de poursuivre la pratique. M4 adapte les formations aux besoins des branches, sans prévoir de convention de bassin ni de mise en commun des ateliers. M3 et M4 restent chacune hors spectre pour un quart."
+      ],
+      "angles_morts": [
+        "Le passage sur l’alternance laisse ouverte la répartition de l’aide entre le jeune et l’employeur."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Délivrer les médicaments à l’unité",
+        "source": "Groupe Rassemblement national, Contre-budget 2026, conférence de presse du 23 octobre 2025, tableau « Contre-budget 2026 (base PLF 2026) », p. 7, ligne sur la délivrance à l’unité",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Contrôler systématiquement l’accès au régime des affections de longue durée",
+        "source": "Groupe Rassemblement national, Contre-budget 2026, conférence de presse du 23 octobre 2025, tableau « Contre-budget 2026 (base PLF 2026) », p. 7, ligne sur le contrôle de l’éligibilité à l’ALD",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Remplacer l’aide médicale de l’État par une aide médicale d’urgence",
+        "source": "Groupe Rassemblement national, Contre-budget 2026, conférence de presse du 23 octobre 2025, tableau « Contre-budget 2026 (base PLF 2026) », p. 7, ligne sur le remplacement de l’AME par l’AMU",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      },
+      {
+        "intitule": "Mettre en place dès 2026 la protection sociale complémentaire des agents hospitaliers publics",
+        "source": "Groupe Rassemblement national, Contre-budget 2026, conférence de presse du 23 octobre 2025, tableau « Contre-budget 2026 (base PLF 2026) », p. 7, ligne sur les agents de la fonction publique hospitalière",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://retablirlordre.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 prévoit une dispensation à l’unité, distincte de l’approvisionnement européen de secours. M2 vérifie les critères d’admission en affection de longue durée sans définir de panier commun de soins. Chaque mesure reste hors spectre (1/4).",
+        "M3 remplace l’aide médicale de l’État par une aide médicale d’urgence. La ligne budgétaire concerne la prise en charge des frais médicaux, sans prévoir d’équipe de permanence. M4 met en place une complémentaire pour les agents hospitaliers publics. L’organisme complémentaire couvre ici une catégorie professionnelle, tandis que la caisse publique de la Grande Sécurité sociale paie un panier commun. M3 et M4 sont hors spectre (1/4 chacune)."
+      ],
+      "angles_morts": [
+        "La ligne budgétaire relative à l’aide médicale d’urgence donne une économie attendue sans détailler les soins que cette aide couvrirait."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Aggraver les peines lorsque le trafic implique des personnes vulnérables ou contraintes",
+        "source": "Assemblée nationale, compte rendu de la première séance du 24 mars 2025, article 11 bis du texte sur le narcotrafic, intervention de Julien Gabarron",
+        "date_source": "2025-03-24",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/premiere-seance-du-lundi-24-mars-2025",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Fixer des peines minimales pour le trafic de stupéfiants",
+        "source": "Assemblée nationale, compte rendu de la troisième séance du 3 avril 2025, Pascale Bordes, intervention sur les peines socles",
+        "date_source": "2025-04-03",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/troisieme-seance-du-jeudi-03-avril-2025",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 compte pour la moitié de la fiche. Le groupe propose d’alourdir la peine encourue lorsqu’un réseau exploite une personne vulnérable ou contrainte. Cette circonstance aggravante porte sur la qualification des faits. La « Dissuasion patrimoniale ciblée » individualise la réponse judiciaire et enquête sur les avoirs des réseaux. Aucun de ces deux instruments ne figure dans M1. Sa moitié reste hors spectre.",
+        "M2 fixe un minimum de peine pour trafic. Les variantes ne prévoient pas de seuil de peine imposé au juge. La proposition porte sur la peine prononcée après condamnation, sans modifier la conduite des enquêtes sur les réseaux. Cette seconde moitié porte la part hors spectre à 100 %."
+      ],
+      "angles_morts": [
+        "L’intervention sur les peines minimales ne précise pas le seuil que le groupe retiendrait pour une condamnation pour trafic."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Appliquer une priorité nationale puis, à défaut, européenne aux achats de matériel militaire",
+        "source": "Frank Giletti pour le groupe RN, Assemblée nationale, première séance du 19 mai 2026, explication de vote sur l’actualisation de la programmation militaire, dernier paragraphe sur les amendements",
+        "date_source": "2026-05-19",
+        "url_primaire": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mardi-19-mai-2026",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renforcer les crédits des infrastructures militaires et du petit équipement des militaires",
+        "source": "Frank Giletti pour le groupe RN, Assemblée nationale, première séance du 19 mai 2026, explication de vote sur l’actualisation de la programmation militaire, fin de la liste des amendements revendiqués",
+        "date_source": "2026-05-19",
+        "url_primaire": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mardi-19-mai-2026",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Attribuer rétroactivement la carte du combattant aux personnels ayant participé en continu aux missions de dissuasion nucléaire",
+        "source": "Frank Giletti pour le groupe RN, Assemblée nationale, première séance du 19 mai 2026, explication de vote sur l’actualisation de la programmation militaire, passage consacré à la carte du combattant",
+        "date_source": "2026-05-19",
+        "url_primaire": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mardi-19-mai-2026",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Le groupe défend une priorité nationale puis européenne pour les achats militaires, sans préciser comment déterminer l’origine d’un achat. Cette règle de commande ne porte ni sur la réception technique des équipements ni sur le partage de leur usage. M1 reste hors spectre pour un tiers de la fiche.",
+        "M2. Les crédits d’infrastructure et de petit équipement constituent des postes de dépense. Leur augmentation ne précise ni un usage pour les réservistes ni une affectation au logement outre-mer. M2 reste hors spectre pour un tiers.",
+        "M3. L’attribution rétroactive de la carte du combattant ouvre une reconnaissance individuelle liée à des services antérieurs. Aucun des quatre dispositifs ne modifie les conditions d’attribution de cette carte. Le dernier tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les infrastructures ne précise pas quels bâtiments ou quels sites bénéficieraient des crédits."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Recenser les sites à convertir en lieux de détention de « basse sécurité » pour les mineurs ou les courtes peines",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 6 du PDF, p. 11 imprimée, § 3, premier point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Lancer la construction de places de prison",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 6 du PDF, p. 11 imprimée, § 3, deuxième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Limiter les aménagements et les réductions de peine, en particulier pour les atteintes aux personnes",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 6 du PDF, p. 11 imprimée, § 3, troisième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Abaisser la majorité pénale à 16 ans et ouvrir la comparution immédiate aux mineurs",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 6 du PDF, p. 11 imprimée, § 3, quatrième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "execution-penale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 engage la construction de places de prison. Cette augmentation de capacité correspond directement aux extensions pénitentiaires de la variante d’exécution pénale. Le quart de la fiche attribué à M2 est retenu en entier."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 recense les sites susceptibles d’accueillir des mineurs ou des personnes condamnées à de courtes peines. Ce repérage ne crée pas à lui seul de places. M3 restreint les aménagements et réductions de peine, surtout pour les atteintes aux personnes. M4 abaisse la majorité pénale à seize ans et ouvre la comparution immédiate aux mineurs. Les variantes ne modifient ni les conditions d’aménagement, ni le seuil d’âge, ni la procédure de jugement. M1, M3 et M4 restent chacune hors spectre pour 1/4, soit 75 % au total."
+      ],
+      "angles_morts": [
+        "Les deux passages sur la capacité pénitentiaire ne précisent pas le nombre de places à ouvrir par construction ou par conversion."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Imposer une police municipale aux communes de plus de 10 000 habitants",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 6 du PDF, p. 11 imprimée, § 3, point sur la police municipale",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Instituer une présomption de légitime défense pour les forces de l’ordre",
+        "source": "Rassemblement national, Un projet, une méthode, législatives 2024, p. 6 du PDF, p. 11 imprimée, § 3, point sur la légitime défense",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 impose la création d’une police municipale au-dessus d’un seuil de population. La prévention par bassin organise une convention entre collectivités volontaires, avec péréquation et recrutement net. Le seuil démographique et l’obligation d’équiper chaque commune concernée de son propre service ne mettent en place aucun de ces instruments. La mesure compte pour 1/2 de la fiche hors spectre. M2 modifie la règle de preuve applicable à la légitime défense des agents. Les variantes relatives au contrôle des pratiques organisent l’instruction des réclamations et la préservation des pièces. Elles ne prévoient pas de présomption attachée à la qualité de l’agent. M2 laisse également 1/2 de la fiche hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage cité fixe le seuil de population pour M1 sans indiquer comment les communes concernées financeraient la création du service."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Inclure les salaires et le travail non salarié de l’exploitant et de sa famille dans les indicateurs de coûts de production agricole",
+        "source": "Patrice Martin (RN), Assemblée nationale, rapport n° 2765 sur le projet de loi d’urgence agricole, commission des affaires économiques, défense de l’amendement CE252",
+        "date_source": "2026-05-07",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B2765.raw",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Permettre à un tiers indépendant de vérifier la répartition des produits que l’acheteur invoque pour fixer le prix payé au producteur",
+        "source": "Patrice Martin (RN), Assemblée nationale, rapport n° 2765 sur le projet de loi d’urgence agricole, commission des affaires économiques, défense de l’amendement CE262",
+        "date_source": "2026-05-07",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B2765.raw",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Généraliser l’étiquetage de l’origine et de la qualité des produits alimentaires",
+        "source": "RN, Un projet, une méthode, législatives 2024, p. 17, agriculture, proposition 3",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Imposer aux cantines une part de 80 % de produits agricoles français à l’horizon 2027",
+        "source": "RN, Un projet, une méthode, législatives 2024, p. 17, plan « Manger français »",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "transmission-producteurs-autonomes",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 et M2 couvrent chacune un huitième. Le député RN Patrice Martin propose d’inclure le travail salarié et familial dans les coûts de négociation (M1) et de faire vérifier par un tiers le calcul de l’acheteur (M2). Chaque amendement porte sur le prix dans le contrat de la variante Transmission."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’autre huitième de chacune reste hors spectre. Les amendements de Patrice Martin n’engagent pas l’acheteur sur les volumes ni la collecte.",
+        "M3 et M4 du programme législatif du RN, un quart chacune, restent hors spectre. L’étiquette informe l’acheteur. Le quota d’origine française régit les achats des cantines. Le quota ne précise ni la qualité nutritionnelle attendue ni les modalités d’accès des fournisseurs à la commande publique."
+      ],
+      "angles_morts": [
+        "Le programme législatif ne dit pas si le quota en cantine se mesure en valeur ou en volume."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Étendre aux collectivités les obligations de sécurité de l’État pour les données particulièrement sensibles hébergées dans le nuage et abaisser ou supprimer le seuil de 30 000 habitants pour les communes",
+        "source": "Monique Griseti, oratrice du groupe RN, Assemblée nationale, rapport n° 2522, interventions des groupes sur la sécurité des données des collectivités",
+        "date_source": "2026-02-25",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B2522.raw",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Taxer les grandes entreprises du numérique pour leur utilisation du réseau",
+        "source": "Groupe RN, Contre-budget 2026, tableau « Contre-budget 2026 (base PLF 2026) », page 7 du PDF, ligne sur l’utilisation du réseau par les grandes entreprises numériques",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 étend aux collectivités les règles de sécurité applicables à l’hébergement de données et demande d’élargir le périmètre des communes concernées. Le seuil délimite la même obligation. Celle-ci ne crée ni capacité de secours partagée entre collectivités ni essai de reprise conditionnant la réception d’un marché (1/2 hors spectre). M2 fait contribuer les grandes entreprises numériques à raison de leur utilisation du réseau. La variante plateformes taxe l’intermédiation publicitaire numérique. Facturer l’usage d’une infrastructure mobilise une autre assiette et la ligne budgétaire citée ne vise pas la publicité (1/2)."
+      ],
+      "angles_morts": [
+        "Le contre-budget estime le produit de la taxe sur l’utilisation du réseau sans préciser, dans la ligne citée, comment répartir la contribution entre les entreprises."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "votes_declaratif",
+    "mesures_phares": [
+      {
+        "intitule": "Créer un plan national pour aider les communes à entretenir et rénover leurs édifices religieux",
+        "source": "Julien Odoul (RN), Assemblée nationale, PLF 2025, amendement II-3909, mission Culture, tableau et exposé sommaire",
+        "date_source": "2024-11-12",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/17/amendements/0324C/AN/3909",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.assemblee-nationale.fr/dyn/17/amendements/0324C/AN/3909"
+      },
+      {
+        "intitule": "Supprimer la société qui gère le pass Culture et réduire les crédits correspondants",
+        "source": "M. Renault et groupe RN, Assemblée nationale, PLF 2026, amendement II-CF731, mission Culture, exposé sommaire, dernier paragraphe",
+        "date_source": "2025-10-30",
+        "url_primaire": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/CION_FIN/CF731.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/CION_FIN/CF731.pdf"
+      },
+      {
+        "intitule": "Réduire la dotation à l’audiovisuel public",
+        "source": "Groupe RN, Contre-budget 2026, tableau « Contre-budget 2026 (base PLF 2026) », page 7 du PDF, ligne « Baisse de la dotation à l’audiovisuel public »",
+        "date_source": "2025-10-23",
+        "url_primaire": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "garantie-nationale-acces",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Dans un amendement déposé à titre individuel, Julien Odoul propose 75 M€ pour entretenir et rénover des édifices religieux communaux. Ces travaux rejoignent la sauvegarde des lieux publics sur un champ plus restreint, avec un financement pris sur la création et la transmission des savoirs. Un sixième est couvert et un sixième reste hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2. L’amendement du groupe RN, retiré avant discussion, propose de supprimer la société gestionnaire du pass Culture et de réduire les crédits correspondants. M3. Le contre-budget réduit la dotation à l’audiovisuel public. Les variantes ne prévoient ni suppression du gestionnaire ni baisse de la dotation d’un diffuseur. M2 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "Le passage du contre-budget chiffre une baisse globale de la dotation. Il ne précise pas quels organismes ni quelles activités de l’audiovisuel public en supporteraient la charge."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Inscrire dans la Constitution un référendum d’initiative citoyenne en matière législative",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 15, « RIC législatif »",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rendre le référendum obligatoire pour toute modification de la Constitution",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 15, dernière proposition sur la révision constitutionnelle",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 porte sur l’initiative d’une loi. Le RN confierait aux citoyens le déclenchement du référendum législatif. Dans « Pactes territoriaux soumis au vote », la collectivité décide de saisir ses électeurs d’un acte relevant de sa compétence. L’auteur de la saisine et la portée du vote diffèrent. La moitié de la fiche attribuée à M1 reste hors spectre.",
+        "M2 ferait du référendum une étape obligatoire de toute révision de la Constitution. Les pactes prévoient un choix de la collectivité pour un acte local facultatif. « Parlement de coalition » organise l’élection des députés et l’investiture du gouvernement, sans fixer de procédure de révision constitutionnelle. M2 reste hors spectre pour l’autre moitié."
+      ],
+      "angles_morts": [
+        "Le passage sur l’initiative citoyenne laisse ouvert le nombre de signatures nécessaires pour déclencher un référendum en matière législative."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Négocier avec les partenaires européens pour réserver la libre circulation dans l’espace Schengen aux ressortissants européens",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 10, volet 2, premier point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Obliger les demandeurs d’asile à déposer leur dossier dans une ambassade ou un consulat",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 10, volet 2, troisième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Renforcer les sanctions contre les employeurs de personnes que le RN désigne comme des « travailleurs clandestins »",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 10, volet 2, deuxième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 modifierait par négociation le droit de circuler à l’intérieur de Schengen selon la nationalité. La coopération aux frontières extérieures prévue par la variante de maîtrise nationale porte sur un autre droit. Ce tiers reste hors spectre.",
+        "M2 imposerait un dépôt de la demande d’asile en ambassade ou au consulat. Les voies humanitaires envisagées par la variante de protection européenne ne comportent pas cette obligation. Ce tiers reste hors spectre.",
+        "M3 renforcerait les sanctions applicables aux employeurs. La variante de sortie du travail irrégulier prévoit des inspections en entreprise. Modifier la peine encourue et organiser des contrôles constituent deux instruments distincts. Ce tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les sanctions ne précise ni leur nature ni leur montant."
+      ]
+    }
+  },
+  {
+    "acteur_id": "rn",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2024_legislatives",
+    "mesures_phares": [
+      {
+        "intitule": "Refuser de transférer à l’Union européenne des compétences en matière de défense et de diplomatie",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 10, volet 1, deuxième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Favoriser les fournisseurs européens dans les achats militaires des États européens",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, p. 10, volet 1, deuxième point",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Négocier une révision du mandat de la Banque centrale européenne pour y intégrer l’emploi, la productivité et le financement de projets de long terme que le RN qualifie de « stratégiques »",
+        "source": "Rassemblement national, Bardella Premier ministre, un projet, une méthode, pp. 14-15, proposition sur le mandat de la BCE",
+        "date_source": "2024-06-24",
+        "url_primaire": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 refuse deux transferts de compétence. Ce refus ne définit ni un accord de coopération entre États ni une procédure de contrôle parlementaire des engagements, mécanismes d’Europe des nations. M2 introduit un critère d’origine européenne pour les achats militaires. Autonomie stratégique multipolaire prévoit une vérification de la capacité de substitution industrielle, qui repose sur la disponibilité d’une solution de remplacement.",
+        "M3 propose de réviser les objectifs assignés à la BCE. Modifier le mandat de la banque centrale pour y inscrire le financement de projets diffère de l’emprunt d’investissement que l’Union émettrait dans Europe puissance. Chaque mesure reste hors spectre pour son tiers."
+      ],
+      "angles_morts": [
+        "Le passage sur la préférence européenne ne précise pas comment établir l’origine d’un équipement dont les composants proviennent de plusieurs pays."
+      ]
+    }
+  }
+]

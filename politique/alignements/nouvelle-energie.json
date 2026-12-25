@@ -1,0 +1,893 @@
+[
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Prolonger l’exploitation des réacteurs nucléaires jusqu’à 60 ans",
+        "source": "Nouvelle Énergie, fiche présidentielle 2027 sur les nouveaux réacteurs nucléaires, rubrique sur le programme nucléaire, deuxième paragraphe",
+        "date_source": "2026-08-18",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Construire des EPR de nouvelle génération et déployer de petits réacteurs",
+        "source": "Nouvelle Énergie, fiche présidentielle 2027 sur les nouveaux réacteurs nucléaires, rubrique sur le programme nucléaire, deuxième paragraphe",
+        "date_source": "2026-08-18",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Proposer aux entreprises des contrats énergétiques de trois à cinq ans",
+        "source": "Nouvelle Énergie, propositions de David Lisnard devant France Industrie, rubrique sur l’énergie, paragraphe sur la tarification du nucléaire",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "renouvellement-nucleaire-en-serie",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/3. M2 engage la construction de deux types de réacteurs. La moitié attribuée aux EPR de nouvelle génération rejoint directement la construction de la série EPR2, soit 1/6 de la fiche (17 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’autre moitié de M2 concerne de petits réacteurs, absents de la commande de grands réacteurs en série. M1 fixe une durée d’exploitation pour les installations existantes. La maintenance du parc prévue par la variante nucléaire n’instaure pas une prolongation générale jusqu’à 60 ans.",
+        "M3 propose des contrats de fourniture de trois à cinq ans aux entreprises. Les contrats longs de la variante à majorité renouvelable portent sur le financement des capacités électriques. M1, M3 et la moitié de M2 représentent 5/6 hors spectre (83 %)."
+      ],
+      "angles_morts": [
+        "Le passage qui associe les deux filières ne précise pas combien de grands et de petits réacteurs la commande comprendrait."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Remplacer les CDI et les CDD par un contrat de travail unique à droits progressifs",
+        "source": "Nouvelle Énergie, David Lisnard au Grand Oral BFMTV–Le Figaro, rubrique sur la simplification du droit, paragraphe sur le contrat unique",
+        "date_source": "2026-11-23",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Porter l’âge légal de départ à 65 ans et la durée de cotisation à 43 ans et demi",
+        "source": "Nouvelle Énergie, David Lisnard au Grand Oral BFMTV–Le Figaro, rubrique sur les retraites, deuxième paragraphe",
+        "date_source": "2026-11-23",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Conserver une pension minimale par répartition dès 65 ans et introduire une capitalisation obligatoire",
+        "source": "Nouvelle Énergie, fiche présidentielle 2027 sur le système de retraites, rubrique « Que prévoit le programme de Nouvelle Énergie ? », paragraphes 2 et 3",
+        "date_source": "2026-10-03",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-sauver-le-systeme-de-retraites/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "vie-active-prolongee",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/3. M3 se partage entre une pension minimale par répartition et une capitalisation obligatoire. Ce second levier correspond directement à l’épargne obligatoire de la variante de vie active prolongée. Il représente 1/6 de la fiche (17 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 fait progresser les droits dans un contrat unique. La garantie de transition de la variante intervient entre deux emplois. M2 fixe l’âge à 65 ans et la durée à 43 ans et demi, sans règle liant leurs évolutions à la longévité. M3 maintient un minimum dès 65 ans, quand la variante conserve la pension par répartition et y ajoute une cotisation professionnelle. M1, M2 et le volet répartition de M3 représentent 5/6 hors spectre (83 %)."
+      ],
+      "angles_morts": [
+        "La fiche source actualisée le 17 décembre 2026 vise 116 Md€ de capitalisation à terme, sans chiffrer le financement de la transition."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Ramener le taux de CSG des actifs de 9,2 % à 6,6 %",
+        "source": "Nouvelle Énergie, propositions de David Lisnard devant France Industrie, rubrique sur la compétitivité du capital et du travail, dernier paragraphe",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la contribution sociale de solidarité des sociétés (C3S)",
+        "source": "Nouvelle Énergie, propositions de David Lisnard devant France Industrie, rubrique sur la compétitivité du capital et du travail, première puce",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réduire les effectifs publics de 400 000 à 450 000 postes nets sur cinq ans",
+        "source": "Nouvelle Énergie, David Lisnard au Grand Oral BFMTV–Le Figaro, rubrique sur la réforme de l’État, paragraphes 2 et 3",
+        "date_source": "2026-11-23",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "bascule-production-consommation",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des trois mesures pèse 1/3. En supprimant la C3S, M2 actionne le volet de la bascule qui allège les impôts de production. Le compte rendu ne lui associe aucune hausse de TVA. La moitié de M2 revient ainsi à la bascule, soit 1/6 du total (17 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 baisse la CSG sur les revenus d’activité, une assiette distincte des impôts de production. M3 prévoit des suppressions de postes administratifs et des réaffectations vers le terrain. Ces mouvements d’effectifs ne désignent aucune intervention publique à éteindre au titre de la revue des missions. M1, M3 et la moitié de M2 représentent donc 5/6 hors spectre (83 %)."
+      ],
+      "angles_morts": [
+        "Le compte rendu du 4 décembre évoque une réforme des dépenses sans préciser quelle économie compenserait la baisse de CSG sur les revenus d’activité."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer la contribution sociale de solidarité des sociétés (C3S)",
+        "source": "Nouvelle Énergie, David Lisnard devant France Industrie, rubrique sur la compétitivité du capital et du travail, premier point",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accélérer l’amortissement des investissements et envisager un amortissement immédiat pour la robotique",
+        "source": "Nouvelle Énergie, David Lisnard devant France Industrie, rubrique sur la compétitivité du capital et du travail, dernier point et passage consacré à la robotique",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ramener à moins d’un an les délais d’autorisation des implantations industrielles",
+        "source": "Nouvelle Énergie, David Lisnard devant France Industrie, passage sur le rescrit administratif et les autorisations préalables",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "comp-horizontale",
+          "poids_pct": 50
+        },
+        {
+          "variante_id": "clusters-facteurs",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 33,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": {
+        "mention": "Estimation pondérée à partir des variantes Vision France, hors mesures non couvertes",
+        "unite": "Md€ constants 2026/an à 5 ans",
+        "depenses": {
+          "min": 3.4715,
+          "central": 4.07476,
+          "max": 4.74806
+        },
+        "recettes": {
+          "min": 0.6755,
+          "central": 1.136,
+          "max": 1.885
+        },
+        "solde_net": {
+          "min": -4.07256,
+          "central": -2.93876,
+          "max": -1.5865
+        }
+      },
+      "convergences": [
+        "M1. La suppression de la C3S reprend l’impôt et le sens de la réforme de compétitivité. Elle compte pour 1/3 de la fiche. M2 accorde aussi un avantage fiscal à l’achat de robots, pour 1/6 dans cette même variante.",
+        "M3. Raccourcir l’instruction des implantations rejoint le volet des pôles industriels consacré aux autorisations de projet. La moitié du poids de la mesure, soit 1/6 de la fiche, revient à cette variante."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 utilise l’amortissement accéléré et vise un ensemble d’investissements plus large que le crédit temporaire réservé aux PME qui se robotisent. M3 fixe un délai général et développe le contrôle après implantation, alors que la variante organise l’instruction dans les bassins retenus. Chacun de ces écarts laisse 1/6 hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur la robotique ne précise pas les conditions d’accès à l’amortissement immédiat envisagé."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer par la loi les zones à faibles émissions",
+        "source": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les zones à faibles émissions (ZFE) ? », engagement du 21 mai",
+        "date_source": "2026-10-03",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Suspendre pendant six mois les obligations de certificats d’économies d’énergie sur les carburants",
+        "source": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut faire baisser le prix du carburant ? », interventions des 21 avril et 22 septembre",
+        "date_source": "2026-10-03",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Un texte législatif supprimerait les zones à faibles émissions et lèverait les restrictions d’accès associées aux caractéristiques du véhicule. La variante de tarification routière introduit un droit de franchissement sur des axes encombrés à certaines heures. L’effet sur l’accès à la ville dépend ainsi de règles différentes. L’abrogation des zones reste entièrement hors spectre, soit la moitié de la fiche.",
+        "M2. La suspension de six mois dispense temporairement les fournisseurs de leurs obligations de certificats d’économies d’énergie sur les carburants pour en diminuer le prix. Les variantes agissent sur le coût payé par certains usagers au moyen d’un forfait ou d’une aide à l’équipement. Aucune ne suspend les obligations des fournisseurs. La seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "La fiche sur les carburants avance une baisse du prix au litre sans préciser comment la répercussion de l’allégement à la pompe serait vérifiée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Alléger la fiscalité des loyers des logements loués à titre de résidence principale",
+        "source": "David Lisnard, entretien au Figaro repris par Nouvelle Énergie, « David Lisnard face à la crise du logement », réponse sur les décisions dès 2027",
+        "date_source": "2025-12-05",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accorder un bonus à la densification et appliquer un malus à l’étalement urbain",
+        "source": "David Lisnard, entretien au Figaro repris par Nouvelle Énergie, « David Lisnard face à la crise du logement », réponse sur les décisions dès 2027",
+        "date_source": "2025-12-05",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer le diagnostic de performance énergétique des logements",
+        "source": "David Lisnard, entretien au Figaro repris par Nouvelle Énergie, « David Lisnard face à la crise du logement », réponse sur les décisions dès 2027",
+        "date_source": "2025-12-05",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Mettre à disposition des terrains publics pour construire des logements",
+        "source": "David Lisnard, entretien au Figaro repris par Nouvelle Énergie, « David Lisnard face à la crise du logement », réponse sur les décisions dès 2027",
+        "date_source": "2025-12-05",
+        "url_primaire": "https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 allège l’impôt sur les loyers des résidences principales. Le passage ne lie cet allègement ni à un investissement ni à la prolongation de Jeanbrun. M2 module les incitations à construire selon la consommation d’espace. Les variantes du thème prévoient une taxation du sol constructible et la conversion de bureaux, sans bonus-malus de densité. Chaque mesure reste hors spectre pour un quart.",
+        "M3 supprime le diagnostic de performance énergétique. Les variantes agissent sur les travaux ou leurs aides et ne retirent pas le diagnostic. M4 met des terrains publics à disposition des constructeurs. Le service public foncier suppose de conserver le sol et de le louer durablement à des bailleurs ou à des coopératives. La proposition ne précise pas ce régime. Ces deux quarts restent hors spectre."
+      ],
+      "angles_morts": [
+        "L’entretien cité ne précise pas le barème du bonus et du malus applicable aux opérations de construction."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Conditionner l’entrée au collège à un certificat de fin de primaire",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard pour l’école ? », rubrique sur les fondamentaux",
+        "date_source": "2026-12-11",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-pour-l-ecole/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la carte scolaire et instaurer un crédit scolarité",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard pour l’école ? », rubrique sur le choix de l’école, premier paragraphe",
+        "date_source": "2026-12-11",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-pour-l-ecole/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confier aux chefs d’établissement le recrutement et le budget",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard pour l’école ? », rubrique sur le choix de l’école, second paragraphe",
+        "date_source": "2026-12-11",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-pour-l-ecole/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Augmenter de 20 % en cinq ans la rémunération des enseignants sous conditions",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard pour l’école ? », rubrique sur les enseignants",
+        "date_source": "2026-12-11",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-pour-l-ecole/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "choix-regule-contrats-locaux",
+          "poids_pct": 6
+        }
+      ],
+      "hors_spectre_pct": 94,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 répartit son quart entre suppression de la carte scolaire et crédit scolarité. Le financement suit le choix familial, comme dans la variante du choix régulé. Le passage ne prévoit pas de modulation selon la fragilité du public accueilli. La moitié du poids du crédit est retenue, soit 1/16 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "Les 3/16 restants de M2 couvrent cet écart et la suppression de la sectorisation, qui ne précise aucune règle de priorité entre demandes. M1 institue un certificat, avec un accompagnement dont la forme reste ouverte. M3 délègue le budget et le recrutement aux établissements, sans contrat de redressement. M4 conditionne la hausse salariale à la présence, à la formation et à l’évaluation, indépendamment du poste occupé. M1, M3 et M4 restent chacune hors spectre pour un quart."
+      ],
+      "angles_morts": [
+        "Le passage sur le crédit scolarité ne précise pas qui départagerait les demandes lorsque les familles choisissent un établissement déjà complet."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Mieux rembourser les actes en zone sous-dotée",
+        "source": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut améliorer l’accès aux soins hors des grandes villes ? », rubrique sur les incitations à l’installation, premier paragraphe",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-ameliorer-l-acces-aux-soins-hors-des-grandes-villes/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Déployer des maisons de santé pluridisciplinaires dans chaque canton",
+        "source": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut améliorer l’accès aux soins hors des grandes villes ? », rubrique sur les incitations à l’installation, second paragraphe",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-ameliorer-l-acces-aux-soins-hors-des-grandes-villes/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ouvrir l’accès direct aux infirmiers, kinésithérapeutes et pharmaciens",
+        "source": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut améliorer l’accès aux soins hors des grandes villes ? », rubrique sur les incitations à l’installation, second paragraphe",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-ameliorer-l-acces-aux-soins-hors-des-grandes-villes/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Doubler le nombre d’étudiants formés en médecine d’ici 2030",
+        "source": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut améliorer l’accès aux soins hors des grandes villes ? », rubrique « Former plus de médecins, et comment ? »",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-ameliorer-l-acces-aux-soins-hors-des-grandes-villes/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "responsabilite-territoriale",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 organise le regroupement des soignants dans une maison de santé à l’échelle du canton. Le recours à une structure de proximité rejoint les centres territoriaux, mais le statut salarié des praticiens n’est pas précisé (1/8)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 module le remboursement des actes selon leur lieu de réalisation. Ce levier porte sur la prise en charge du soin, distincte du paiement mixte aux équipes et de l’encadrement des installations (1/4 hors spectre). M2 laisse 1/8 hors spectre. M3 ouvre l’accès direct à des professions de santé sans modifier l’organisation territoriale des équipes. M4 accroît les flux de formation médicale. Ni la règle d’accès ni le volume d’étudiants ne figurent parmi les instruments des variantes (1/4 chacun)."
+      ],
+      "angles_morts": [
+        "Le passage consacré à M4 ne donne pas l’effectif de référence qui permettrait de vérifier le doublement annoncé."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Placer des cellules locales de lutte contre les stupéfiants sous l’autorité du préfet",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard sur la sécurité ? », rubrique sur le narcotrafic et l’islamisme, premier paragraphe, organisation locale",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-sur-la-securite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confisquer de façon ciblée et visible les biens liés au narcotrafic",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard sur la sécurité ? », rubrique sur le narcotrafic et l’islamisme, premier paragraphe, confiscations",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-sur-la-securite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Infiltrer les réseaux sociaux pour lutter contre le narcotrafic",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard sur la sécurité ? », rubrique sur le narcotrafic et l’islamisme, premier paragraphe, infiltration numérique",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-sur-la-securite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer des équipes spécialisées contre le narcotrafic outre-mer",
+        "source": "Nouvelle Énergie, « Quelles sont les propositions de David Lisnard sur la sécurité ? », rubrique sur le narcotrafic et l’islamisme, premier paragraphe, outre-mer",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-sur-la-securite/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "dissuasion-patrimoniale-ciblee",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 cible les biens liés au trafic. La « Dissuasion patrimoniale ciblée » agit aussi sur ces avoirs. Le passage décrit leur confiscation et sa publicité, sans préciser l’enquête sur leur origine. La moitié du quart de M2 revient à cette variante, soit 1/8."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 place les cellules locales sous autorité préfectorale et M4 crée des équipes outre-mer, sans leur attribuer de mission précise d’enquête financière ou de contrôle portuaire. M3 prévoit l’infiltration des réseaux sociaux pour tous les stupéfiants, sans prévoir de redéploiement vers les autres trafics après régulation du cannabis. Ces trois mesures et le 1/8 restant de M2 représentent 7/8 hors spectre (87 % après arrondi)."
+      ],
+      "angles_morts": [
+        "Le passage sur les équipes ultramarines ne donne ni leur effectif ni sa répartition entre territoires."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Augmenter le budget de la défense",
+        "source": "Nouvelle Énergie, présidentielle 2027, « Quel candidat à la présidentielle 2027 veut renforcer l’armée ? », intervention sur RMC du 21 avril 2026",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Financer un système de combat aérien propre à la France",
+        "source": "Nouvelle Énergie, présidentielle 2027, « Quel candidat à la présidentielle 2027 veut renforcer l’armée ? », citation de la publication du 9 juin 2026",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. La hausse demandée concerne le budget de la défense dans son ensemble. Les variantes affectent leurs ressources à des organisations différentes des forces et à des moyens identifiés. La déclaration ne répartit pas les crédits supplémentaires entre ces usages. Elle laisse notamment ouverte la part destinée aux personnels et celle qui financerait les équipements. Sa moitié reste hors spectre.",
+        "M2. Le financement d’un système de combat aérien national désigne un programme d’équipement. L’autonomie en haute intensité de Vision France porte notamment sur la capacité à entretenir les matériels et à en contrôler la réception. Le choix d’un programme national ne précise aucune de ces modalités. M2 compte donc pour une moitié de la fiche hors spectre."
+      ],
+      "angles_morts": [
+        "La déclaration citée en juin ne précise pas comment seraient financées les différentes étapes du programme aérien."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Doubler les effectifs des juridictions correctionnelles",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur la rapidité de la justice, premier paragraphe après la date de mise à jour",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-une-justice-plus-rapide/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir les peines planchers pour les récidivistes",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur la rapidité de la justice, premier paragraphe après la date de mise à jour",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-une-justice-plus-rapide/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Construire 20 000 places de prison par délégation de service public et demander une contribution aux détenus",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur la construction de places de prison, meeting de Saint-Raphaël du 3 juillet 2026",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "execution-penale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 double les effectifs des juridictions correctionnelles. Le renfort rejoint les équipes d’audience pénale, sans priorité aux dossiers de prévenus détenus. La moitié de M1 est couverte (1/6 de la fiche). M3 associe deux leviers. La construction de 20 000 places rejoint les extensions nettes, avec un montage en délégation de service public. La moitié du volet construction est couverte (1/12 de la fiche)."
+      ],
+      "divergences_et_hors_spectre": [
+        "Restent hors spectre le ciblage plus large de M1 (1/6), les peines planchers pour les récidivistes de M2 (1/3) et, pour M3, l’écart de montage de la construction (1/12) et la contribution demandée aux détenus (1/6). La variante prévoit des crédits d’exploitation pour les places supplémentaires sans instaurer cette contribution."
+      ],
+      "angles_morts": [
+        "La fiche sur la construction ne fixe ni le montant de la contribution par détenu ni son assiette."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Fixer à 50 % au minimum la présence des forces de sécurité sur le terrain",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur les moyens des forces de l’ordre, paragraphe sur le chapitre Sécurité",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-redonner-des-moyens-aux-forces-de-l-ordre/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Donner aux préfets davantage de latitude pour répartir les effectifs et les équipements",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur les moyens des forces de l’ordre, paragraphe sur le chapitre Sécurité",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-redonner-des-moyens-aux-forces-de-l-ordre/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Permettre aux communes volontaires d’armer leur police municipale et de lui donner accès aux fichiers",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur les moyens des forces de l’ordre, rubrique sur les polices municipales",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-redonner-des-moyens-aux-forces-de-l-ordre/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Publier chaque année un audit des résultats des forces de sécurité",
+        "source": "Nouvelle Énergie, présidentielle 2027, fiche sur les moyens des forces de l’ordre, paragraphe sur le chapitre Sécurité",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-redonner-des-moyens-aux-forces-de-l-ordre/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "presence-nationale-ciblee",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 fixe un plancher de présence sur le terrain. Comme les vacations protégées, ce plancher réserve du temps au service opérationnel. La garantie porte toutefois sur un taux global. M4 prévoit un audit public annuel des résultats, qui rejoint l’évaluation du service sans préciser si elle est extérieure. Chacune conserve 1/8 de la fiche dans « Présence nationale ciblée » et laisse 1/8 hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 accroît la latitude des préfets pour déplacer les moyens, alors que la variante encadre ces réaffectations selon les besoins des secteurs. M3 élargit les moyens d’action de la police municipale par l’armement et l’accès aux fichiers. Ces deux possibilités figurent hors des instruments du thème. M2 et M3 laissent chacune 1/4 hors spectre."
+      ],
+      "angles_morts": [
+        "Pour le plancher de M1, le passage cité ne précise pas si le taux doit être atteint dans chaque territoire ou à l’échelle nationale."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Aligner les normes agricoles françaises sur les règles européennes et imposer des clauses miroirs aux importations",
+        "source": "Nouvelle Énergie, Quel candidat à la présidentielle 2027 défend les agriculteurs ?, « Quelles mesures sont proposées pour produire et gagner sa vie ? », al. 1",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Transférer une partie des charges des exploitations vers la valeur ajoutée",
+        "source": "Nouvelle Énergie, Quel candidat à la présidentielle 2027 défend les agriculteurs ?, « Quelles mesures sont proposées pour produire et gagner sa vie ? », al. 2",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer un cadre juridique commun pour les activités de chaque exploitation et un guichet numérique unique",
+        "source": "Nouvelle Énergie, Quel candidat à la présidentielle 2027 défend les agriculteurs ?, « Quelles mesures sont proposées pour produire et gagner sa vie ? », al. 2",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 représente un tiers. Nouvelle Énergie propose d’aligner les normes françaises sur celles de l’Union européenne et d’appliquer des clauses miroirs aux importations. Ni l’alignement intérieur ni la réciprocité aux frontières ne figurent parmi les instruments des variantes.",
+        "M2, un tiers, transfère des charges vers la valeur ajoutée. La variante de fiscalité environnementale calcule ses prélèvements sur les pressions phytosanitaires et l’élevage. La valeur ajoutée mesure une autre assiette.",
+        "M3 représente le dernier tiers. Le statut commun des activités d’une ferme et le guichet numérique regroupent les démarches. Ils ne modifient ni les droits de location des terres ni les engagements des acheteurs. Les trois mesures restent hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les charges ne chiffre pas la fraction qui serait transférée à la valeur ajoutée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Confier à l’IA générative l’instruction des dossiers administratifs, la vérification des pièces et la rédaction des actes",
+        "source": "Nouvelle Énergie, Quel candidat à la présidentielle 2027 a une vision sur l’intelligence artificielle ?, « Comment l’État doit-il s’en servir ? »",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Donner la priorité à l’analyse critique des contenus sur l’apprentissage du code informatique à l’école",
+        "source": "Nouvelle Énergie, Quel candidat à la présidentielle 2027 a une vision sur l’intelligence artificielle ?, « Que doit changer l’école ? » et citation du meeting de Benfeld",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 applique l’IA générative à trois opérations d’instruction d’un dossier. Ces opérations relèvent d’un même choix d’automatisation et pèsent ensemble la moitié de la fiche. La variante d’accès aux droits confie à un responsable la faculté de faire corriger une erreur et permet un réexamen. Le passage sur la rédaction des actes ne prévoit aucun de ces leviers (1/2 hors spectre). M2 porte sur les contenus enseignés à l’école. La variante de diffusion forme des salariés aux usages de l’IA dans leur métier. La variante plateformes organise le contrôle des recommandations et de la modération. Le choix du programme scolaire reste hors de ces instruments (1/2)."
+      ],
+      "angles_morts": [
+        "Dans le passage sur l’instruction des dossiers, le candidat ne désigne pas le service que l’usager pourrait saisir pour faire rectifier une pièce mal interprétée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Réserver la taxe de séjour aux équipements, aux investissements touristiques et à la promotion des destinations",
+        "source": "Nouvelle Énergie, Grand Oral du tourisme de David Lisnard, « Préserver la taxe de séjour au bénéfice du tourisme »",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Organiser la promotion touristique autour de marques de destination pouvant couvrir plusieurs territoires administratifs",
+        "source": "Nouvelle Énergie, Grand Oral du tourisme de David Lisnard, « Préserver la taxe de séjour au bénéfice du tourisme »",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rattacher le tourisme au ministère de l’Économie et réunir chaque année les professionnels sous l’autorité du Premier ministre",
+        "source": "Nouvelle Énergie, Grand Oral du tourisme de David Lisnard, « Un État performant plutôt qu’un ministère supplémentaire »",
+        "date_source": "2026-12-04",
+        "url_primaire": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "destinations-emploi-annuel",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Lisnard affecterait une taxe sur les nuitées aux dépenses touristiques locales. Il retient la taxe de séjour existante et englobe la promotion, au-delà de la diversification hors saison. Un sixième est couvert et un sixième reste hors spectre."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2. Une marque commune assure la promotion de plusieurs territoires, sans contrat d’ouverture hors saison. M3. Le rattachement du tourisme au ministère de l’Économie et le rendez-vous annuel avec les professionnels portent sur le pilotage national. Ces leviers sont absents des variantes. M2 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "Les passages sur la taxe et les marques ne précisent pas quelle part des recettes irait aux équipements, ni comment des territoires partageant une marque en répartiraient le coût."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Soumettre à référendum le remplacement des régions et départements par des provinces aux périmètres validés par les citoyens",
+        "source": "Nouvelle Énergie, Que propose David Lisnard pour décentraliser la France ?, rubrique sur l’organisation territoriale",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-pour-decentraliser-la-france/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Confier aux collectivités les décrets et arrêtés d’application des lois, en réservant à l’État ses fonctions régaliennes et la garantie des libertés publiques",
+        "source": "Nouvelle Énergie, Que propose David Lisnard pour décentraliser la France ?, rubrique sur les compétences et le pouvoir de l’État",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-pour-decentraliser-la-france/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 associe le référendum sur le remplacement des régions et départements à la validation citoyenne des limites des provinces. La consultation porte sur l’organisation des collectivités. Le pacte territorial permet à une collectivité volontaire de soumettre un acte à ses électeurs dans une compétence ouverte par la loi. Aucune procédure de ce type n’est décrite pour les futures provinces. M1 reste hors spectre pour la moitié de la fiche.",
+        "M2 attribuerait aux collectivités le pouvoir de prendre les textes d’application des lois dans le champ transféré. Dans « Bassins de vie responsables », une commune délègue sa signature en urbanisme à un groupement volontaire. Le transfert proposé concerne le pouvoir réglementaire lui-même. Cette seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les décrets et arrêtés ne répartit pas le pouvoir réglementaire entre les provinces et le bloc communal."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Diviser par huit le nombre de titres de séjour délivrés et fixer des quotas pour les travailleurs qualifiés",
+        "source": "Nouvelle Énergie, Que propose David Lisnard sur l’immigration ?, présentation des quatre volets du programme, premier volet",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Soumettre le regroupement familial à des critères de ressources et à des tests d’intégration",
+        "source": "Nouvelle Énergie, Que propose David Lisnard sur l’immigration ?, présentation des quatre volets du programme, premier volet",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Porter la durée de rétention administrative à 24 mois et augmenter le nombre de centres",
+        "source": "Nouvelle Énergie, Que propose David Lisnard sur l’immigration ?, présentation des quatre volets du programme, deuxième volet",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "maitrise-nationale-des-admissions-et-des-sejours",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 associe une cible de réduction des titres à un seul instrument, le quota de main-d’œuvre qualifiée. Celui-ci rejoint le contingent professionnel sans préciser de répartition par métier. Cette différence de champ laisse la moitié du tiers de M1 à la maîtrise nationale, soit 1/6 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "Le sixième restant de M1 est hors spectre. La cible de réduction des titres ne compte pas comme un levier distinct.",
+        "M2 subordonne le regroupement familial à des ressources et à des tests. La variante de maîtrise nationale prévoit des contrôles familiaux sans reprendre ces critères d’admission. Ce tiers reste hors spectre.",
+        "M3 allonge la rétention et prévoit davantage de centres. Le suivi préfectoral d’une décision ne fixe ni durée de rétention ni capacité en centre. Ce tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les quotas ne donne pas le nombre de travailleurs qualifiés qui pourraient être admis."
+      ]
+    }
+  },
+  {
+    "acteur_id": "nouvelle-energie",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Négocier pour la France une dérogation aux règles communes de l’Union européenne en matière d’asile et d’immigration",
+        "source": "David Lisnard, entretien à L’Express repris par Nouvelle Énergie, Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère, question sur le discours de Bayeux",
+        "date_source": "2026-12-18",
+        "url_primaire": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Maintenir la participation française au commandement intégré de l’OTAN",
+        "source": "David Lisnard, entretien à L’Express repris par Nouvelle Énergie, Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère, question sur la place de la France dans l’Otan",
+        "date_source": "2026-12-18",
+        "url_primaire": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Demander à la Chine, à l’échelle européenne, une réciprocité technologique et industrielle",
+        "source": "David Lisnard, entretien à L’Express repris par Nouvelle Énergie, Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère, réponse à « Et la Chine, dans quelle catégorie la rangez-vous ? »",
+        "date_source": "2026-12-18",
+        "url_primaire": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 propose une dérogation négociée pour deux politiques européennes. Son objet est de dispenser la France de règles communes. Les conventions d’Europe des nations organisent des services que les États s’engagent à fournir ensemble. M2 maintient la France dans un commandement militaire existant. Autonomie stratégique multipolaire prévoit la constitution de coalitions diplomatiques par dossier.",
+        "M3 demande à la Chine une réciprocité technologique et industrielle à l’échelle européenne. La proposition ne prévoit ni essai de qualification ni démonstration de la disponibilité d’un fournisseur de substitution. M1, M2 et M3 restent chacune hors spectre pour 1/3."
+      ],
+      "angles_morts": [
+        "Le passage sur la Chine ne précise pas comment vérifier la réciprocité technologique et industrielle demandée."
+      ]
+    }
+  }
+]

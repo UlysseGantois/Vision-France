@@ -1,0 +1,939 @@
+[
+  {
+    "acteur_id": "dlf",
+    "theme_id": "01-energie-climat",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Sortir du mécanisme européen de fixation des prix, rétablir le monopole de production et de distribution d’EDF et garantir un tarif national de 110 €/MWh",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 3 du PDF, coût de l’énergie, a).",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accélérer la construction des EPR2 et le déploiement de petits réacteurs modulaires français pour remplacer les centrales en fin de vie",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 5 du PDF, planification énergétique, premier point.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Annuler le décret de la troisième programmation pluriannuelle de l’énergie pour supprimer les aides de l’État à l’installation d’éoliennes et de panneaux solaires",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 5 du PDF, aides à l’installation, et p. 9, tableau des économies, ligne des subventions éoliennes et solaires.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "renouvellement-nucleaire-en-serie",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des trois mesures pèse 1/3. M2 se partage à égalité entre deux filières. La construction de nouveaux EPR2 pour remplacer le parc correspond directement à la commande de la série, soit 1/6 du total (17 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "L’autre moitié de M2 porte sur de petits réacteurs modulaires, absents de la série EPR2. M1 associe monopole public et tarif national en dehors du mécanisme européen de prix. M3 supprime les aides à l’installation éolienne et solaire. Aucun de ces leviers ne figure dans les variantes du thème, soit 5/6 hors spectre (83 %)."
+      ],
+      "angles_morts": [
+        "Le passage sur la construction ne précise ni le nombre de nouveaux réacteurs de chaque filière, ni leur coût, ni la répartition des risques de chantier."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "06-travail-retraites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir le cumul emploi-retraite entre 62 et 67 ans et réindexer les pensions sur l’inflation",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 4 du PDF, paragraphe sur la réindexation des pensions.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Doter chaque nouveau-né français de 10 000 € dans un fonds public de retraite par capitalisation complémentaire à la répartition",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 4 et 13 du PDF, dotation à la naissance et tableau du pouvoir d’achat.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Porter le SMIC net à 1 600 € par mois en réduisant les cotisations salariales de façon dégressive",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 4 et 13 du PDF, hausse du SMIC et tableau du pouvoir d’achat.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Exonérer de cotisations salariales jusqu’à 300 heures supplémentaires par an au-delà de 1 607 heures pour un temps plein",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 4 et 13 du PDF, heures supplémentaires et tableau du pouvoir d’achat.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "vie-active-prolongee",
+          "poids_pct": 13
+        }
+      ],
+      "hors_spectre_pct": 87,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chacune des quatre mesures pèse 1/4. M2 constitue un capital pour compléter la retraite par répartition. Cette capitalisation correspond pour moitié à la retraite professionnelle de la variante de vie active prolongée, soit 1/8 du total (13 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M2 dote un fonds public dès la naissance, là où la variante prévoit des cotisations sur la vie professionnelle. M1 associe cumul emploi-retraite et indexation des pensions. M3 réduit les cotisations salariales pour relever le SMIC net et M4 exonère des heures supplémentaires. Ces dispositifs diffèrent du réglage de l’âge et des allègements sur le coût des promotions, soit 7/8 hors spectre (87 %)."
+      ],
+      "angles_morts": [
+        "La tranche de 62 à 67 ans citée pour le cumul ne précise pas l’âge légal général. La projection de M2 dépend de l’hypothèse de rendement du fonds."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "12-fiscalite-finances-publiques",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer les droits de succession sur la résidence principale, doubler les plafonds d’exonération des donations et diviser par deux les délais associés",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 13 du PDF, tableau du pouvoir d’achat, ligne « Patrimoine ».",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Réduire les impôts de production et accorder un crédit d’impôt aux entreprises qui réinvestissent leurs bénéfices en France",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 3 et 12 du PDF, lignes des impôts de production et du crédit d’impôt production.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Imposer le bénéfice consolidé des multinationales au prorata de leur chiffre d’affaires réalisé en France",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 5 et 10 du PDF, tableau des recettes fiscales, bénéfice consolidé.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Supprimer des agences d’État, l’échelon régional, certaines intercommunalités, le Conseil économique, social et environnemental et les subventions aux associations qualifiées de « clientélistes » par le parti",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme présidentiel 2027 et plan de financement, p. 5 et 9 du PDF, tableau des économies, ligne « Rationaliser le millefeuille administratif ».",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "consolidation-structurelle-depense",
+          "poids_pct": 19
+        },
+        {
+          "variante_id": "bascule-production-consommation",
+          "poids_pct": 6
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "Chaque mesure pèse 1/4. Dans M2, la baisse des impôts de production compte pour moitié et reprend la moitié de la bascule avec TVA, soit 1/16 (6 %). M4 partage son poids entre suppressions d’organismes, partiellement couvertes par la revue des missions, et suppressions de subventions, directement couvertes par l’extinction d’interventions, soit 3/16 (19 %)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 allège les successions et donations. M2 ajoute un crédit au réinvestissement. M3 répartit le bénéfice mondial selon les ventes en France. Ces instruments, la hausse de TVA absente de M2 et l’écart entre supprimer un organisme et éteindre ses missions dans M4 représentent 3/4 hors spectre (75 %)."
+      ],
+      "angles_morts": [
+        "Les montants cités pour M4 ne précisent pas quelles missions seraient transférées après suppression des organismes."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "02-industrie-souverainete",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Créer un fonds de relocalisation doté de 4 milliards d’euros par an",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, projet présidentiel · PDF p. 3, fonds d’investissement et de relocalisation, et p. 12, tableau sur la production en France",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Accorder un crédit d’impôt aux entreprises qui réinvestissent leurs bénéfices en France",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, projet présidentiel · PDF p. 3, crédit d’impôt production, et p. 12, tableau des allégements",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "planification-nationale",
+          "poids_pct": 25
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1. Le fonds de relocalisation géré par la Caisse des dépôts mobilise du capital public pour des investissements industriels en France. Il rejoint le fonds souverain de la variante nationale pour la moitié de la mesure, soit 1/4 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 1/4 hors spectre. Ses interventions incluent la robotisation et la recherche en zone rurale ou périphérique, alors que le fonds souverain de la variante acquiert des droits sur des capacités critiques. M2 représente l’autre moitié de la fiche. Son crédit d’impôt est déclenché par le réinvestissement des bénéfices en France. Les crédits des variantes prennent pour assiette des équipements robotiques ou de nouvelles lignes industrielles vertes. Le passage sur les bénéfices réinvestis ne reprend aucun de ces deux critères."
+      ],
+      "angles_morts": [
+        "Le projet prévoit que les profits des investissements financeront à terme le fonds. Il ne précise pas à quelle échéance ils couvriraient la dotation annuelle."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "04-transports-mobilites",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Supprimer les zones à faibles émissions",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, prix des carburants et normes administratives · PDF p. 3, allégement des normes",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la TVA sur la part du prix des carburants correspondant à l’accise",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, prix des carburants et normes administratives · PDF p. 3, point b, et p. 13, tableau sur le pouvoir d’achat, ligne TICPE",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Plafonner les marges des raffineurs pour réduire le prix des carburants",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, prix des carburants et normes administratives · PDF p. 3, point b, marges de raffinage",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. Supprimer les zones à faibles émissions lèverait une restriction de circulation liée au véhicule. Les quatre variantes ne comportent aucune abrogation de ces zones. Le droit de congestion dépend du lieu et de l’heure de passage. Ce tiers reste hors spectre.",
+        "M2. Retirer l’accise de l’assiette de la TVA modifierait la fiscalité de chaque litre de carburant. La compensation des déplacements contraints prévue dans la variante routière prend la forme d’un forfait ciblé. Aucune variante ne redéfinit l’assiette de la TVA sur les carburants. Ce tiers reste hors spectre.",
+        "M3. Le plafond de marge s’appliquerait en raffinerie et viserait une baisse à la pompe. Les mécanismes de tarification routière portent sur les trajets et la variante automobile finance l’équipement. Aucun de ces leviers ne réglemente la marge de raffinage. Le dernier tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur les raffineurs donne une baisse attendue au litre sans préciser comment vérifier que la réduction de marge atteint le consommateur."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "05-logement-urbanisme",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Retirer le seuil de performance énergétique exigé pour louer un logement",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, projet présidentiel · PDF p. 3, normes applicables à la location",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer les droits de mutation pour les primo-accédants",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Économie et finances, programme et plan de financement, projet présidentiel · PDF p. 13, tableau sur le pouvoir d’achat, ligne consacrée aux primo-accédants",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Suspendre les dispositions sur l’objectif de zéro artificialisation nette pour élargir les possibilités de construction des communes",
+        "source": "Debout la France, Nicolas Dupont-Aignan, Équilibre du territoire, mesure 10 sur les zones constructibles dans les PLU et PLUi",
+        "date_source": "2026-11-27",
+        "url_primaire": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 retire une condition pour mettre un logement en location. Les mécanismes de rénovation de Vision France concernent les travaux et leur financement. La levée du seuil énergétique reste hors spectre pour un tiers de la fiche.",
+        "M2 exonère l’acheteur des droits de mutation lors de sa première acquisition. La variante sur la mobilité des propriétaires évoque le déménagement et l’adaptation du logement. Les variantes du thème ne mentionnent aucune exonération pour un premier achat. Ce tiers reste hors spectre.",
+        "M3 suspend l’objectif de zéro artificialisation nette pour étendre les possibilités de construire. La subsidiarité finance les équipements des communes qui accueillent des habitants. Le moratoire ne déclenche aucun versement et reste hors spectre pour le dernier tiers."
+      ],
+      "angles_morts": [
+        "Le passage cité sur le moratoire ne précise pas les surfaces que les communes pourraient ouvrir à la construction."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "07-education-recherche",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Augmenter de 20 % le salaire de tous les professeurs et proposer 20 % de plus contre des heures de soutien",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 11, salaires des professeurs",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Accroître le nombre d’étudiants français boursiers",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 10, formation et bien-être des jeunes, bourses",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Ouvrir un crédit de formation aux jeunes sortis précocement du système scolaire",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 10, formation et bien-être des jeunes, crédit d’études",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "socle-primaire-garanti",
+          "poids_pct": 8
+        }
+      ],
+      "hors_spectre_pct": 92,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 associe une hausse de salaire pour tous les professeurs et un supplément pour des heures de soutien aux élèves en difficulté. Chaque volet pèse un sixième. Le soutien rejoint le tutorat du socle primaire, mais le dispositif cité ne fixe ni le niveau scolaire ni l’intensité des séances. La moitié de ce volet est retenue, soit 1/12 de la fiche."
+      ],
+      "divergences_et_hors_spectre": [
+        "Le quart hors spectre de M1 comprend le reste du soutien et la hausse générale, indépendante du maintien sur un poste difficile. M2 élargit l’accès aux bourses étudiantes sans les réserver à un déplacement pour suivre une filière scientifique. M3 ouvre un crédit individuel de formation après une sortie précoce de l’école. La garantie territoriale organise une poursuite de la formation pratique après rupture d’apprentissage. M2 et M3 restent chacune hors spectre pour un tiers."
+      ],
+      "angles_morts": [
+        "Le tableau chiffre ensemble les deux volets salariaux de M1. Il ne permet pas d’isoler le budget des heures de soutien."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "08-sante-autonomie",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Accorder une bourse de médecine contre cinq ans d’exercice en zone sous-dotée",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 11, déserts médicaux",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Accroître les moyens de fonctionnement des Ehpad",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 11, dépendance, fonctionnement des Ehpad",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Créer 30 000 postes d’aides-soignants et d’assistants pour accompagner la perte d’autonomie",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 11, dépendance, emplois",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Baisser la TVA sur les travaux d’adaptation du logement des personnes âgées",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge, Créer et relocaliser deux millions d’emplois · p. 11, dépendance, maintien à domicile",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hybride_pondere",
+      "ponderation_variantes": [
+        {
+          "variante_id": "responsabilite-territoriale",
+          "poids_pct": 13
+        },
+        {
+          "variante_id": "autonomie-choisie",
+          "poids_pct": 12
+        }
+      ],
+      "hors_spectre_pct": 75,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 conditionne une bourse à cinq ans d’exercice en zone sous-dotée. Cet engagement géographique rejoint l’installation sous conditions, mais porte sur les seuls boursiers (1/8 de la fiche). M4 soutient l’adaptation du logement par une TVA réduite, sans ouvrir de droit individuel à des travaux (1/8 pour Autonomie choisie)."
+      ],
+      "divergences_et_hors_spectre": [
+        "Sur M1 et M4, un huitième chacune reste hors spectre du fait du public ou du mode de financement. M2 augmente le budget courant des Ehpad sans réserver de places de répit ou d’accueil. M3 crée des postes pour la perte d’autonomie sans les affecter à un dispositif de relève. M2 et M3 restent chacune entièrement hors spectre (1/4)."
+      ],
+      "angles_morts": [
+        "Le tableau chiffre les emplois de M3 sans préciser combien seraient affectés aux interventions à domicile."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "11-drogues-addictions",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Recréer les Renseignements généraux pour identifier les grands réseaux de stupéfiants",
+        "source": "Debout la France, projet présidentiel 2027, Sécurité · Proposition 5, renseignement de terrain",
+        "date_source": "2025-11-01",
+        "url_primaire": "https://www.debout-la-france.fr/projet/securite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Saisir systématiquement les véhicules utilisés pour le trafic de stupéfiants",
+        "source": "Debout la France, projet présidentiel 2027, Sécurité · Proposition 12, saisie des véhicules",
+        "date_source": "2025-11-01",
+        "url_primaire": "https://www.debout-la-france.fr/projet/securite/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Créer en Guyane une prison de haute sécurité pour les dirigeants du narcotrafic et les terroristes",
+        "source": "Debout la France, projet présidentiel 2027, Sécurité · Proposition 27, établissement en Guyane",
+        "date_source": "2025-11-01",
+        "url_primaire": "https://www.debout-la-france.fr/projet/securite/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "dissuasion-patrimoniale-ciblee",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 organise la saisie des véhicules utilisés pour le trafic. L’action sur les biens rejoint la « Dissuasion patrimoniale ciblée » avec un critère différent. La saisie dépend ici de l’usage du véhicule, alors que la variante recherche les profits du réseau. Elle reçoit 1/6."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 confie aux Renseignements généraux l’identification des grands réseaux de stupéfiants. Ce travail de renseignement ne prévoit ni régulation du cannabis ni réaffectation des enquêteurs aux autres trafics. M3 crée en Guyane une prison de haute sécurité pour les chefs de réseau. Les variantes ne prévoient pas cet établissement. M1 et M3 comptent chacune pour 1/3 hors spectre. Avec le 1/6 restant de M2, le total atteint 5/6 (83 %)."
+      ],
+      "angles_morts": [
+        "La proposition relative à la prison en Guyane ne précise pas la capacité réservée aux dirigeants des réseaux de stupéfiants."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "03-defense-armee",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Porter le budget de la défense à 2,3 % du PIB et le maintenir à ce niveau",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne « Augmenter et sanctuariser le budget de la Défense »",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Améliorer la formation, la solde et l’hébergement des militaires",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne sur la fidélisation des militaires",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Construire un deuxième porte-avions en cinq ans et moderniser les équipements des armées",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne sur le deuxième porte-avions et les équipements",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "projection-reserve-volontaire",
+          "poids_pct": 8
+        }
+      ],
+      "hors_spectre_pct": 92,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2. L’hébergement représente l’un des deux leviers retenus avec les conditions de carrière. Il rejoint le logement de la variante de projection limitée. La mesure vise l’ensemble des militaires, quand la variante cible la continuité outre-mer. La moitié de ce levier, soit 1/12 de la fiche, est retenue."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1. La cible de 2,3 % du PIB porte sur le budget total. Elle ne répartit pas les forces entre les missions des variantes. Son tiers reste hors spectre.",
+        "M2. La formation et la solde ne prévoient pas d’affectation des réservistes par spécialité. Ce levier et l’écart de périmètre sur l’hébergement laissent 1/4 de la fiche hors spectre.",
+        "M3. Le deuxième porte-avions et la modernisation du matériel relèvent d’un programme d’acquisition. Ils ne précisent ni partage du soutien ni procédure de réception. Son tiers reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le tableau chiffre ensemble formation, solde et hébergement sans isoler les crédits du logement."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "09-justice-prisons",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Doubler la dépense moyenne de justice par habitant",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne sur les moyens du ministère de la Justice",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Créer 40 000 places de prison en cinq ans",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne sur les places de prison",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Supprimer les aménagements de peine pour les multirécidivistes",
+        "source": "Debout la France, Sécurité (projet 2027, 2025), « Reconstruire le système pénitentiaire », mesure 26",
+        "date_source": "2025-11-01",
+        "url_primaire": "https://www.debout-la-france.fr/projet/securite/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "execution-penale",
+          "poids_pct": 33
+        }
+      ],
+      "hors_spectre_pct": 67,
+      "degre_proximite": "partiel",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M2 consacre une ligne du Cahier rouge à la création de 40 000 places en cinq ans. L’augmentation de capacité correspond au mécanisme d’extensions pénitentiaires nettes de la variante « Exécuter les décisions pénales et garantir des places utilisables ». Elle couvre le tiers de la fiche attribué à M2."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 (1/3) prévoit de doubler la dépense de justice par habitant. Cette enveloppe ministérielle ne désigne ni les équipes d’audience ni les bureaux d’exécution auxquels la variante affecte ses crédits. M3 (1/3) supprime les aménagements pour les multirécidivistes, avec une possibilité de remise pour bonne conduite après les trois quarts de la peine. Les variantes ne modifient pas ces conditions légales. Ces deux tiers restent hors spectre."
+      ],
+      "angles_morts": [
+        "Le tableau présente cinq montants annuels pour les places à créer sans isoler le coût récurrent du personnel qui les fera fonctionner."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "10-securite-maintien-ordre",
+    "date_consultation": "2026-12-24",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Recruter 30 000 membres des forces de l’ordre et 10 000 agents administratifs",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne sur les recrutements des forces de l’ordre",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Renforcer et moderniser les équipements de la police et de la gendarmerie",
+        "source": "Nicolas Dupont-Aignan, projet économique 2027, Cahier rouge (2026), p. 9 · ligne sur les moyens matériels des policiers et gendarmes",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf"
+      },
+      {
+        "intitule": "Présumer qu’un policier qui utilise son arme agit en état de légitime défense jusqu’à preuve du contraire",
+        "source": "Debout la France, Sécurité (projet 2027, 2025), mesure 8",
+        "date_source": "2025-11-01",
+        "url_primaire": "https://www.debout-la-france.fr/projet/securite/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 prévoit deux catégories de recrutements. Le renfort des forces de l’ordre ne cible ni les secteurs prioritaires ni la relève des équipes. Pour les agents administratifs, le tableau ne prévoit pas de transfert précis de tâches exercées par des policiers ou des gendarmes. Chaque volet laisse 1/6 de la fiche hors spectre.",
+        "M2 finance des équipements sans isoler de dotation destinée au parc mobile. M3 instaure une présomption de légitime défense pour les policiers qui utilisent leur arme. Aucune variante ne modifie ainsi la règle de preuve. M2 et M3 restent chacune hors spectre pour 1/3, soit 100 % hors spectre avec M1."
+      ],
+      "angles_morts": [
+        "La ligne budgétaire de M1 réunit les deux catégories de personnel. Elle ne permet pas de connaître la dépense prévue pour les seuls recrutements administratifs."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "13-agriculture-alimentation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Sortir de la politique agricole commune et confier au ministère de l’Agriculture la distribution des aides en France",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Agriculture, version de décembre 2026, mesure 3.",
+        "date_source": "2026-12-17",
+        "url_primaire": "https://www.debout-la-france.fr/projet/agriculture/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Garantir les prix du lait, de la viande et des céréales par une prime compensatrice assortie de quotas de production",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Agriculture, version de décembre 2026, mesure 4.",
+        "date_source": "2026-12-17",
+        "url_primaire": "https://www.debout-la-france.fr/projet/agriculture/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire garantir par l’État la moitié des prêts bancaires à l’installation des jeunes agriculteurs",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Agriculture, version de décembre 2026, mesure 7.",
+        "date_source": "2026-12-17",
+        "url_primaire": "https://www.debout-la-france.fr/projet/agriculture/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Réserver aux producteurs français 50 % puis 80 % des commandes alimentaires publiques, notamment dans les cantines",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Agriculture, version de décembre 2026, mesure 9.",
+        "date_source": "2026-12-17",
+        "url_primaire": "https://www.debout-la-france.fr/projet/agriculture/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 pèse un quart. DLF confierait les aides au ministère après la sortie de la PAC. La variante Transmission redistribue les paiements européens entre exploitations selon l’activité.",
+        "M2 pèse un quart. Une prime compenserait l’écart entre le prix mondial et le prix garanti, avec des quotas de production. Aucun des deux leviers (1/8 chacun) ne crée de contrat entre acheteur et producteur sur le prix, les volumes et la collecte.",
+        "M3 et M4 pèsent chacune un quart. La garantie du prêt réduit le risque de la banque à l’installation. Le quota d’achats français sélectionne les produits selon leur origine. Les variantes ouvrent l’accès au foncier par le bail et aux marchés de restauration par leurs conditions de passation. Les quatre mesures restent hors spectre."
+      ],
+      "angles_morts": [
+        "La mesure 9 du livret donne deux seuils de commande publique sans préciser comment comptabiliser les achats."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "14-numerique-ia",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Déployer une infrastructure d’informatique en nuage indépendante des fournisseurs étrangers, des équipements aux logiciels",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Intelligence artificielle, 2025, mesure 2.",
+        "date_source": "2025-06-13",
+        "url_primaire": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Accorder la priorité dans les marchés publics aux entreprises labellisées françaises en IA, cloud, cybersécurité et robotique",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Intelligence artificielle, 2025, mesure 8.",
+        "date_source": "2025-06-13",
+        "url_primaire": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Exiger des prestataires numériques étrangers la restitution immédiate et gratuite des données françaises hébergées sur des serveurs que le parti juge « non souverains »",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Intelligence artificielle, 2025, mesure 9.",
+        "date_source": "2025-06-13",
+        "url_primaire": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "souverainete-industrielle-numerique",
+          "poids_pct": 17
+        }
+      ],
+      "hors_spectre_pct": 83,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M3 exige une restitution immédiate et gratuite des données, même en dehors d’une relation contractuelle. Cette clause de réversibilité rejoint en partie la condition de reprise des marchés de la variante industrielle (1/6 de la fiche)."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 déploie un nuage indépendant, sans achat de calcul par tranches ni capacité de secours commune (1/3 hors spectre). M2 donne priorité aux fournisseurs français sans grouper les commandes entre États (1/3). M3 réserve la clause aux prestataires étrangers et exige la remise des données, sans test de reprise du service. L’autre 1/6 reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur la restitution ne précise pas qui vérifierait que les données rendues peuvent être réutilisées chez un nouvel hébergeur."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "15-culture-tourisme-amenagement",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Consacrer 1 % du budget à la culture",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Économie et finances, programme et plan de financement, novembre 2026, p. 14 du PDF, ligne consacrée au patrimoine et dernière proposition sur la culture.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      },
+      {
+        "intitule": "Renforcer la francophonie à hauteur d’un milliard d’euros par an à terme",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Économie et finances, programme et plan de financement, novembre 2026, p. 14 du PDF, ligne consacrée à la francophonie et à la diplomatie et dernière proposition.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1. DLF propose de consacrer 1 % du budget à la culture. Le tableau chiffre une enveloppe commune au patrimoine et à la culture, de 0,2 milliard d’euros en 2027–28 à 1 milliard par an à partir de 2029–30. Il n’isole ni le surcoût du seuil de 1 % ni les crédits consacrés à des travaux dans les lieux publics ou à la préparation des œuvres. Cette moitié de la fiche reste hors spectre.",
+        "M2. Le milliard d’euros annuel annoncé à terme pour la francophonie figure sur une ligne commune avec la diplomatie. Le passage ne prévoit pas d’accord de diffusion entre partenaires qui préciserait les œuvres concernées ou le partage des frais de traduction. La seconde moitié reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le tableau donne la progression annuelle des crédits. Il ne précise pas comment seraient choisis les territoires ou les établissements bénéficiaires de l’enveloppe culturelle."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "16-institutions-decentralisation",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Permettre à un million d’électeurs de soumettre une modification législative ou constitutionnelle à référendum",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Refonder et moraliser notre démocratie, décembre 2026, p. 3 du PDF, proposition 1.",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Refonder-et-moraliser-notre-democratie-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Rétablir un mandat présidentiel de sept ans avec un référendum révocatoire à mi-mandat à l’initiative des citoyens",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Refonder et moraliser notre démocratie, décembre 2026, p. 3 du PDF, septennat.",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Refonder-et-moraliser-notre-democratie-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Ramener le nombre de députés à 500 et celui des sénateurs à 300 et réduire de 25 % les indemnités parlementaires",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Refonder et moraliser notre démocratie, décembre 2026, p. 4 du PDF, nombre et indemnités des parlementaires.",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Refonder-et-moraliser-notre-democratie-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer les régions et organiser les collectivités autour des communes et des départements",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Refonder et moraliser notre démocratie, décembre 2026, p. 4 du PDF, organisation territoriale.",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Refonder-et-moraliser-notre-democratie-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 ouvre l’initiative d’un scrutin national sur la loi ou la Constitution. M2 porte sur la durée du mandat du président et sa révocation par les électeurs. Les pactes territoriaux soumettent un acte local au vote. Aucun de ces deux quarts ne relève de cette procédure.",
+        "M3 modifie les effectifs et les indemnités des deux chambres. « Parlement de coalition » règle l’attribution des sièges entre formations politiques. M4 supprime un échelon de collectivités, tandis que les bassins de vie reposent sur une délégation volontaire de signature entre communes et groupement. Ces deux quarts restent aussi hors spectre."
+      ],
+      "angles_morts": [
+        "Le livret indique la baisse des indemnités en pourcentage, sans donner l’économie annuelle propre à cette baisse."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "17-immigration-integration",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Rétablir le délit de séjour irrégulier et prévoir une peine de prison ferme",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Immigration et assimilation, décembre 2026, p. 4 du PDF, séjour irrégulier.",
+        "date_source": "2026-12-15",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Immigration-et-assimilation-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Conditionner le regroupement des conjoints aux revenus, au logement, à la maîtrise de la langue et à ce que DLF appelle l’« assimilation des principes républicains »",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Immigration et assimilation, décembre 2026, p. 4 du PDF, rapprochement familial.",
+        "date_source": "2026-12-15",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Immigration-et-assimilation-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Exiger le dépôt des demandes d’asile à la frontière et assigner les demandeurs à résidence",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Immigration et assimilation, décembre 2026, p. 4 du PDF, droit d’asile.",
+        "date_source": "2026-12-15",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Immigration-et-assimilation-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Soumettre à référendum la suppression du droit du sol et fixer à dix ans la résidence minimale pour la naturalisation",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Immigration et assimilation, décembre 2026, p. 5 du PDF, nationalité française et naturalisation.",
+        "date_source": "2026-12-15",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Immigration-et-assimilation-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "hors_spectre",
+      "ponderation_variantes": [],
+      "hors_spectre_pct": 100,
+      "degre_proximite": "hors_spectre",
+      "chiffrage_interpole": null,
+      "convergences": [],
+      "divergences_et_hors_spectre": [
+        "M1 rétablirait le délit de séjour irrégulier avec une peine de prison ferme. Le suivi préfectoral des décisions de séjour ne prévoit pas cette peine. Ce quart reste hors spectre.",
+        "M2 modifie les conditions d’admission du conjoint. Les contrôles familiaux de la variante de maîtrise nationale ne fixent pas ces critères de recevabilité. Ce quart reste hors spectre.",
+        "M3 impose le dépôt à la frontière et l’assignation à résidence. Aucun des deux instruments ne figure dans les procédures de guichet ou de suivi des décisions de la variante. Ce quart reste hors spectre.",
+        "M4 modifie le droit du sol et le délai avant naturalisation. Aucune variante ne traite de l’accès à la nationalité. Ce quart reste hors spectre."
+      ],
+      "angles_morts": [
+        "Le passage sur le délit de séjour irrégulier ne précise pas la durée de la peine de prison proposée."
+      ]
+    }
+  },
+  {
+    "acteur_id": "dlf",
+    "theme_id": "18-europe-politique-etrangere",
+    "date_consultation": "2026-12-25",
+    "millesime_source": "2027",
+    "mesures_phares": [
+      {
+        "intitule": "Soumettre à référendum la sortie de l’Union européenne et un nouveau traité de coopération après un moratoire d’un an",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Refonder et moraliser notre démocratie, décembre 2026, p. 3 du PDF, négociations avec les partenaires européens.",
+        "date_source": "2026-12-14",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Refonder-et-moraliser-notre-democratie-2026_12-10_Livret.pdf",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Quitter l’espace Schengen et rétablir les contrôles aux frontières nationales",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Affaires européennes, novembre 2026, mesure 2.",
+        "date_source": "2026-11-25",
+        "url_primaire": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Faire primer le droit national sur le droit européen",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Affaires européennes, novembre 2026, mesure 5.",
+        "date_source": "2026-11-25",
+        "url_primaire": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "statut_chiffrage": "non_chiffre"
+      },
+      {
+        "intitule": "Supprimer la contribution nette de la France au budget de l’Union européenne",
+        "source": "Debout la France et Nicolas Dupont-Aignan, programme présidentiel 2027, Économie et finances, Programme et plan de financement économique, novembre 2026, p. 9 du PDF, tableau des économies annuelles et commentaire sur le solde versé à l’Union.",
+        "date_source": "2026-11-12",
+        "url_primaire": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+        "statut_chiffrage": "chiffre_par_le_parti",
+        "url_chiffrage": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+      }
+    ],
+    "rattachement_vision_france": {
+      "mode": "unique",
+      "ponderation_variantes": [
+        {
+          "variante_id": "europe-des-nations",
+          "poids_pct": 6
+        }
+      ],
+      "hors_spectre_pct": 94,
+      "degre_proximite": "eloigne",
+      "chiffrage_interpole": null,
+      "convergences": [
+        "M1 vaut un quart de la fiche. La négociation d’un traité avec les États volontaires en représente la moitié. Elle rejoint les conventions d’Europe des nations, mais vise à remplacer le cadre de l’Union. Ce changement de périmètre ramène le poids retenu à 1/16."
+      ],
+      "divergences_et_hors_spectre": [
+        "M1 laisse 3/16 hors spectre, dont 1/8 pour le référendum de sortie. M2, M3 et M4 y comptent chacune pour 1/4. Les variantes ne prévoient ni le retrait de Schengen avec rétablissement des contrôles, ni la primauté générale du droit national, ni la suppression du solde net versé à l’Union. La latitude accordée sur les fonds de cohésion concerne leur gestion."
+      ],
+      "angles_morts": [
+        "Le passage sur le nouveau traité indique quand le négocier. Il ne répartit pas entre les signataires les coûts des services qui feraient l’objet d’une coopération."
+      ]
+    }
+  }
+]

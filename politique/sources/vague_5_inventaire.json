@@ -1,0 +1,519 @@
+{
+  "phase": "2B",
+  "vague": 5,
+  "date_consultation": "2026-12-25",
+  "perimetre": "Dix acteurs sur les thèmes 13, 14 et 15. Les fiches des thèmes 01 à 12 ont été conservées intégralement.",
+  "lecture": "Chaque fiche renvoie à alignements/<acteur_id>.json, où figurent les URL, auteurs et dates. Les preuves et fractions suivent l’ordre des mesures M1 à M4. Chaque fraction représente une part du total de la fiche avant arrondi. Le complément à 1/n de chaque mesure reste hors spectre. Un objet vide signifie que toute cette mesure est hors spectre. Une liste vide de fractions indique une fiche non documentée.",
+  "methodologie_ponderation": {
+    "statut": "Convention de codage du pilote. La répartition dépend de la sélection et du regroupement des mesures. Elle ne décrit ni les priorités budgétaires ni l’intégralité des programmes.",
+    "base": "Poids égal par mesure dans chaque fiche. Si une mesure combine deux leviers distincts, chacun en reçoit la moitié. Une même famille d’instruments compte pour un levier.",
+    "correspondance": "Un levier direct conserve tout son poids. Un mécanisme partiel en conserve la moitié si le champ, le financement ou un paramètre essentiel diffère. Un simple objectif commun ou un instrument absent ne reçoit aucun poids. Tout reliquat reste hors spectre.",
+    "arrondi": "Addition des fractions par variante et du reliquat, puis attribution des points manquants aux plus grands restes. En cas d’égalité, ordre des variantes dans le manifeste puis reliquat.",
+    "degre": "Couverture après arrondi, forte dès 75 %, partielle de 25 à 74 %, éloignée de 1 à 24 %, hors spectre à 0 %. Une absence de texte est non documentée.",
+    "interpolation": "Estimation réservée aux hybrides dont la couverture arrondie dépasse strictement 50 %."
+  },
+  "fiches": [
+    {
+      "acteur_id": "rn",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "Le rapport parlementaire du 7 mai 2026 consigne les propositions du député RN Patrice Martin sur les contrats agricoles. Le programme des législatives de 2024 complète ces interventions avec deux mesures sur les produits alimentaires.",
+      "preuves": [
+        "Dans le rapport du 7 mai 2026, Martin demande que les indicateurs utilisés pour négocier les prix intègrent les deux formes de travail.",
+        "Le rapport du 7 mai 2026 décrit le contrôle indépendant de la répartition des produits que l’acheteur utilise pour calculer son offre.",
+        "Le programme du 24 juin 2024 mentionne les deux informations à faire figurer sur les produits alimentaires.",
+        "Le 24 juin 2024, le programme fixe le pourcentage et l’échéance. Le parti laisse ouverte la méthode de calcul de cette part."
+      ],
+      "fractions": [
+        {
+          "transmission-producteurs-autonomes": "1/8"
+        },
+        {
+          "transmission-producteurs-autonomes": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "14-numerique-ia",
+      "recherche": "Le groupe RN a précisé sa position sur les données des collectivités en février 2026. Son contre-budget présenté en octobre 2025 fournit le volet fiscal sur les réseaux.",
+      "preuves": [
+        "Le rapport du 25 février 2026 consigne le soutien du groupe au texte et sa demande d’élargir le nombre de communes protégées.",
+        "Le 23 octobre 2025, le groupe inscrit une recette de 0,550 Md€ dans son contre-budget pour 2026."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "rn",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Les textes budgétaires éclairent les arbitrages du RN sur le patrimoine communal, le pass Culture et l’audiovisuel. Julien Odoul a déposé seul la proposition sur les édifices religieux. Le groupe a retiré son amendement sur le pass avant discussion.",
+      "preuves": [
+        "Le 12 novembre 2024, Odoul propose 75 M€ pour 2025, prélevés sur la création (70 M€) et la transmission des savoirs (5 M€).",
+        "Le texte du 30 octobre 2025, retiré avant discussion, chiffre la réduction de crédits à 127,5 M€ pour 2026 au titre de la suppression de la SAS.",
+        "Le 23 octobre 2025, le groupe chiffre la baisse proposée pour 2026 à 0,154 Md€."
+      ],
+      "fractions": [
+        {
+          "garantie-nationale-acces": "1/6"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "Éric Zemmour annonce sa candidature le 10 novembre 2026 (https://t.me/s/EricZemmourOfficiel/7979). Ses déclarations agricoles de novembre et décembre détaillent la réglementation et les prélèvements. La mesure sur la CSG vise tous les actifs, agriculteurs compris.",
+      "preuves": [
+        "Le 13 décembre 2026, Zemmour prend l’agriculture comme exemple pour proposer la suppression de toutes les surtranspositions françaises.",
+        "Le 22 novembre 2026, il nomme les agriculteurs parmi les bénéficiaires. Il réitère la mesure sur les revenus d’activité le 13 décembre, message n° 8225."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "14-numerique-ia",
+      "recherche": "Éric Zemmour annonce sa candidature le 10 novembre 2026 (https://t.me/s/EricZemmourOfficiel/7979). Son plan numérique du 2 décembre couvre les achats, les données, les réseaux et la régulation européenne de l’IA.",
+      "preuves": [
+        "Le 2 décembre 2026, le candidat fixe une part des achats publics numériques. Ce quota porte sur les fournisseurs.",
+        "Le 2 décembre 2026, le message précise les trois catégories de donneurs d’ordre et la nationalité des hébergeurs.",
+        "Le 2 décembre 2026, Zemmour cite les trois infrastructures visées par l’exclusion.",
+        "Le 2 décembre 2026, le candidat propose de demander la suspension à l’échelle européenne."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "reconquete",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Éric Zemmour annonce sa candidature le 10 novembre 2026 (https://t.me/s/EricZemmourOfficiel/7979). Le 8 décembre il s’engage sur la propriété de l’audiovisuel. Le choix des priorités culturelles provient d’une déclaration antérieure du 16 avril, ce qui conduit à retenir deux prises de position datées.",
+      "preuves": [
+        "Le 8 décembre 2026, Zemmour annonce la privatisation de l’ensemble de l’audiovisuel public.",
+        "Le 16 avril 2026, Zemmour désigne ces deux priorités. Le montant qu’il cite concerne la dotation existante de l’audiovisuel."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "La fiche présidentielle du 27 novembre 2026 reprend le volet agricole du programme. Elle précise les règles commerciales, les charges et les démarches des exploitations. Le programme agricole détaille les activités qui pourraient être regroupées dans la même entité en M3. https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+      "preuves": [
+        "Le 27 novembre 2026, le parti associe la fin des exigences françaises supplémentaires à la réciprocité des règles de production.",
+        "Le 27 novembre 2026, la fiche prévoit ce changement d’assiette et laisse la fraction à transférer ouverte.",
+        "Le 27 novembre 2026, le parti associe le statut unique au regroupement des démarches en ligne."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "14-numerique-ia",
+      "recherche": "La fiche de campagne du 27 novembre 2026 reprend les interventions de Saint-Raphaël et de Benfeld. Elle détaille les usages administratifs et scolaires de l’IA.",
+      "preuves": [
+        "Le 27 novembre 2026, la fiche reprend les trois tâches citées par Lisnard à Saint-Raphaël le 3 juillet.",
+        "Le 27 novembre 2026, la fiche reprend le choix pédagogique défendu à Benfeld le 25 septembre face au développement de l’IA."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "nouvelle-energie",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Nouvelle Énergie publie le 4 décembre 2026 les propositions présentées le 1er décembre au Grand Oral du tourisme pour la présidentielle. Les engagements retenus concernent la gouvernance et les recettes des destinations.",
+      "preuves": [
+        "Le 4 décembre 2026, le compte rendu précise que Lisnard réserve le produit de la taxe aux usages touristiques.",
+        "Le 4 décembre 2026, le parti cite la Côte d’Azur comme exemple de coopération au-delà des limites administratives.",
+        "Le 4 décembre 2026, le parti prévoit un bilan annuel avec la profession pour définir les objectifs de l’année suivante."
+      ],
+      "fractions": [
+        {
+          "destinations-emploi-annuel": "1/6"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "La page initiale de 2022 figure dans l’archive 2027. Sa révision du 17 décembre 2026 correspond à la création du nouveau livret agricole et à sa mise en ligne. https://www.debout-la-france.fr/wp-content/uploads/2026/12/Agriculture-2026_12-10_Livret.pdf Le tableau de novembre (p. 12) répartit le milliard annuel pour l’agriculture de proximité entre deux postes de 0,5 Md€ chacun. Le premier regroupe désendettement, installation et incitations fiscales sans isoler la garantie de prêt de M3. Le second allège les cotisations sociales agricoles. https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf La mesure 13 du même projet prévoit aussi de rémunérer des services écologiques en zone à handicap naturel, notamment l’entretien des haies. Elle ne fait pas partie des quatre mesures comparées.",
+      "preuves": [
+        "Le parti propose une politique nationale avec versement direct des aides par le ministère.",
+        "La prime couvrirait la différence entre le prix mondial et le prix garanti. Le ministère et les syndicats réexamineraient les prix chaque année en conférence agricole.",
+        "La garantie porte sur 50 % des prêts d’installation.",
+        "DLF vise les cantines scolaires et la restauration collective avec deux paliers successifs."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "14-numerique-ia",
+      "recherche": "La rubrique 2027 date le texte sur l’intelligence artificielle du 13 juin 2025. https://www.debout-la-france.fr/project-category/2027/ Le parti évoque plusieurs milliards pour son fonds d’investissement commun à l’État, à Bpifrance et aux investisseurs privés sans isoler la contribution publique.",
+      "preuves": [
+        "DLF étend le critère d’indépendance aux logiciels et aux infrastructures.",
+        "La préférence nationale s’appliquerait aux quatre secteurs énumérés.",
+        "La mesure 9 impose une clause de réversibilité pour les données stockées sur des serveurs que le parti qualifie de « non souverains ». Le texte inclut les usages sans contrat."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "souverainete-industrielle-numerique": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "dlf",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Le candidat présente le plan de financement de sa campagne le 12 novembre 2026. https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/ Deux lignes distinctes couvrent la culture et la francophonie. Le plan de campagne ne ventile pas ces crédits par territoire.",
+      "preuves": [
+        "Le tableau regroupe patrimoine et culture, avec 0,2 milliard d’euros en 2027–28, 0,5 en 2028–29 puis 1 milliard par an de 2029–30 à 2031–32.",
+        "Le candidat affecte à la francophonie un milliard d’euros par an à terme. La ligne commune avec la diplomatie passe de 0,2 à 0,6 puis 1 milliard par an."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "Les mesures agricoles du projet 2027 portent la date de publication du 1er septembre 2026 dans le champ datePublished des fiches. Le forfait de la politique agricole commune fixe un montant par bénéficiaire. La fiche laisse ouvert son coût global. La fiche de M1 propose aussi une planification opposable par bassin. Celle de M2 décrit un portage du foncier rémunéré par le fermage. Ces deux instruments distincts des autorisations de stockage et du report fiscal ne sont pas inclus dans les quatre mesures pondérées.",
+      "preuves": [
+        "Le 1er septembre 2026, la fiche prévoit une décision implicite favorable en cas de silence à l’issue du délai fixé sous l’autorité du préfet.",
+        "Le 1er septembre 2026, Bruno Retailleau propose une option à côté du régime Dutreil. Les droits seraient calculés lors de la transmission et payés ultérieurement.",
+        "Le 1er septembre 2026, l’allotissement vise l’accès direct des exploitants et des entreprises de taille petite ou intermédiaire aux appels d’offres.",
+        "Le 1er septembre 2026, le candidat propose de relever le forfait individuel de 1 250 à 3 000 euros. La même fiche évoque aussi une modification distincte du seuil de dégressivité, hors des quatre mesures comparées."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "service-public-territorial-des-repas": "1/4"
+        },
+        {
+          "transmission-producteurs-autonomes": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "14-numerique-ia",
+      "recherche": "Acteurs publics date la présentation du livret présidentiel 2027 du 7 juillet 2026 à la Station F (https://acteurspublics.fr/articles/presidentielle-bruno-retailleau-souhaite-redeployer-125-000-fonctionnaires-sur-le-terrain-grace-a-lia/). Le tableau des pages 46 à 48 et les commentaires des pages 49 à 51 portent sur le quinquennat. Les montants retenus concernent chacun un poste distinct au sein des propositions 1, 2, 8 et 9. Le livret prévoit également une aide à l’intégration de l’IA dans les entreprises (« Starter Pack IA », p. 47), hors des quatre mesures comparées.",
+      "preuves": [
+        "Le 7 juillet 2026, le livret évalue à environ 400 M€ sur le quinquennat le surcoût de migration des usages sensibles vers SecNumCloud (p. 46 et 50).",
+        "Le 7 juillet 2026, le livret affecte environ 1 Md€ sur le quinquennat à l’abondement ciblé du CPF. Il prévoit de le financer par les économies de la réforme de la formation professionnelle (p. 12, 46 et 50).",
+        "Le 7 juillet 2026, le tableau attribue environ 1 Md€ sur le quinquennat à l’assistant relié à FranceConnect et France Identité, dans un plan administratif de 5 Md€ (p. 47 et 51).",
+        "Le 7 juillet 2026, le candidat chiffre à environ 200 M€ sur le quinquennat l’interface de recherche et de préparation des candidatures aux marchés européens (p. 48)."
+      ],
+      "fractions": [
+        {},
+        {
+          "diffusion-productive-ia": "1/8"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lr",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Le projet et sa FAQ annoncent les rubriques Culture et Tourisme à venir (https://www.avecretailleau.fr/projet et https://www.avecretailleau.fr/projet/faq). Les deux mesures du programme présidentiel 2027 concernent la planification foncière et l’urbanisme communal. Les dates proviennent du champ datePublished des fiches « Logement ». La fiche 58 présente le changement de contrôle comme réalisable à moyens constants, sans montant budgétaire isolé.",
+      "preuves": [
+        "La fiche publiée le 11 septembre 2026 prévoit d’abroger le dispositif national et de négocier les objectifs de consommation foncière selon les besoins de chaque intercommunalité.",
+        "La fiche publiée le 1er septembre 2026 prévoit un document communal plus court qui fixe la forme de la ville et laisse au maire davantage de décisions sur les projets."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "Les fiches présidentielles 2027 couvrent le prix payé au producteur, la durée de la relation avec la distribution, les aides européennes et la gestion de l’eau. Les dates correspondent à la publication de chaque mesure. Le candidat ne précise pas le supplément de crédits européens.",
+      "preuves": [
+        "Le 4 juin 2026, le candidat propose que le prix versé aux agriculteurs couvre au minimum leurs coûts réels de production dans ces filières.",
+        "Le 4 juin 2026, la fiche précise la durée obligatoire des contrats qui accompagneraient les prix planchers.",
+        "Le 17 septembre 2026, le candidat demande de conditionner l’accès aux aides à l’activité effective de l’exploitant.",
+        "Le 10 août 2026, Gabriel Attal préconise des ouvrages de petite taille intégrés au paysage et un stockage partagé."
+      ],
+      "fractions": [
+        {},
+        {
+          "transmission-producteurs-autonomes": "1/8"
+        },
+        {
+          "transmission-producteurs-autonomes": "1/4"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "14-numerique-ia",
+      "recherche": "Les fiches du programme présidentiel 2027 portent une date de publication propre. La part de calcul visée est un objectif technique européen. Les sources décrivent un financement commun sans donner le montant à engager.",
+      "preuves": [
+        "Le 19 juin 2026, Gabriel Attal associe crédits européens et dette commune pour financer cette politique.",
+        "Le 17 juin 2026, la fiche relie l’objectif de capacité de calcul à un prix de l’électricité stable pendant cinq ans pour les centres.",
+        "Le 29 septembre 2026, le candidat prévoit une formation universelle et obligatoire aux différentes étapes de la scolarité et de la vie professionnelle."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "diffusion-productive-ia": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "renaissance",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "La fiche Culture de la présidentielle 2027 couvre le patrimoine privé. Le site de campagne complète ce volet par le compte rendu du Grand Oral du tourisme du 1er décembre, publié le 14 décembre 2026. La sélection porte sur le patrimoine, le travail saisonnier, la régulation locale et l’observation des flux.",
+      "preuves": [
+        "Le 2 décembre 2026, Gabriel Attal propose d’adosser le dispositif à des fondations telles que la Fondation du patrimoine.",
+        "Le compte rendu du 14 décembre 2026 cible les internats proches des lieux de travail saisonnier pendant les congés d’été.",
+        "Le 14 décembre 2026, la campagne attribue cette compétence aux maires sans détailler les limites locales de location.",
+        "Dans la publication du 14 décembre 2026, Gabriel Attal propose de transposer en France le regroupement des données de fréquentation qu’il attribue à l’Espagne."
+      ],
+      "fractions": [
+        {
+          "garantie-nationale-acces": "1/8"
+        },
+        {
+          "destinations-emploi-annuel": "1/8"
+        },
+        {
+          "priorite-usages-residents": "1/8"
+        },
+        {
+          "priorite-usages-residents": "1/8"
+        }
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "Le programme présidentiel 2027 traite de l’agriculture dans la FAQ « Adaptation climatique », version du 18 novembre 2026. Le fonds général d’adaptation couvre plusieurs secteurs, sans part agricole isolée.",
+      "preuves": [
+        "Dans la réponse du 18 novembre 2026, Édouard Philippe s’engage à ne plus ajouter de normes françaises aux règles agricoles européennes. Il ne précise pas le sort des dispositions existantes.",
+        "Le 18 novembre 2026, la réponse prévoit un dispositif fiscal propre aux transmissions agricoles, sans montant de dépense fiscale.",
+        "Le 18 novembre 2026, le candidat défend le stockage hivernal pour les besoins de production en période sèche.",
+        "Le 18 novembre 2026, la FAQ précise le texte que le candidat souhaite modifier pour y inscrire le développement agricole."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "14-numerique-ia",
+      "recherche": "La FAQ présidentielle 2027 « Intelligence artificielle » du 18 novembre 2026 distingue les achats européens, l’implantation en France, la reconversion et la sécurité des administrations. Elle ne répartit aucun budget entre ces instruments. La réponse sur le plan Horizon 2050 évoque également la construction de centres de calcul pour les louer aux opérateurs. Ce financement est distinct des procédures d’autorisation retenues en M2.",
+      "preuves": [
+        "Le 18 novembre 2026, la fiche associe une priorité d’achat européenne aux commandes groupées des États membres.",
+        "Le 18 novembre 2026, le candidat situe ces « zones d’accélération de l’IA » en France.",
+        "Le 18 novembre 2026, la FAQ cible les salariés exposés à une transformation de leur métier par l’IA.",
+        "Le 18 novembre 2026, le candidat prévoit de financer des centres de protection des administrations, sans enveloppe dédiée publiée dans la fiche."
+      ],
+      "fractions": [
+        {
+          "souverainete-industrielle-numerique": "1/8"
+        },
+        {},
+        {
+          "diffusion-productive-ia": "1/8"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "horizons",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Le programme présidentiel 2027 aborde les besoins des stations touristiques dans la FAQ « Logement » et l’aménagement des centres dans la FAQ « Handicap », toutes deux datées du 20 novembre 2026. Les rubriques consultées couvrent peu la création et le patrimoine.",
+      "preuves": [
+        "Le 20 novembre 2026, la FAQ inclut les destinations où le tourisme entraîne un besoin important de saisonniers dans le zonage proposé pour accélérer la construction.",
+        "Le 20 novembre 2026, la FAQ prévoit un repérage partagé des obstacles sur les parcours vers les commerces, les transports et les services publics."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "Le PS a adopté son projet le 25 juin 2026 et publié le lien vers le texte le 2 juillet. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Il inscrit ce projet dans la préparation de la présidentielle de 2027. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/",
+      "preuves": [
+        "Le texte lie les minimums garantis aux coûts réels de production et vise les deux maillons en aval.",
+        "Le PS cible les aides calculées à la surface et cite notamment les petites exploitations et les jeunes agriculteurs.",
+        "Le PS associe cet objectif national de surface au retour des aides au maintien."
+      ],
+      "fractions": [
+        {},
+        {
+          "transmission-producteurs-autonomes": "1/3"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "14-numerique-ia",
+      "recherche": "Le PS a adopté son projet le 25 juin 2026 et publié le lien vers le texte le 2 juillet. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Il inscrit ce projet dans la préparation de la présidentielle de 2027. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/",
+      "preuves": [
+        "Le pôle piloterait la mise en œuvre de la stratégie nationale en matière d’IA.",
+        "Le PS associe expressément les deux critères et prévoit une sortie progressive des IA génératives fermées dans ces deux catégories d’organisations.",
+        "Le projet fixe un tarif par gigaoctet et précise l’affectation des recettes."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "ps",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Le PS a adopté son projet le 25 juin 2026 et publié le lien vers le texte le 2 juillet. https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/ Il inscrit ce projet dans la préparation de la présidentielle de 2027. https://parti-socialiste.fr/actualites/les-militantes-socialistes-ont-adopte-leur-strategie-presidentielle-pour-2027/",
+      "preuves": [
+        "Les professionnels de la culture participeraient aussi à la définition de l’offre.",
+        "Le PS propose de maintenir le régime et d’en modifier le financement.",
+        "Le texte mentionne aussi la vacance commerciale et les loisirs de proximité."
+      ],
+      "fractions": [
+        {
+          "garantie-nationale-acces": "1/6"
+        },
+        {
+          "creation-travail-diffusion": "1/6"
+        },
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "La page des propositions présidentielles de Fabien Roussel ne présente pas de volet agricole. https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions Le communiqué du PCF de juillet 2026 précise les outils de régulation des prix et de gestion de l’eau.",
+      "preuves": [
+        "Le PCF retient les coûts de production comme seuil de référence.",
+        "Le PCF demande le retour du coefficient multiplicateur dans son dispositif de régulation des marges.",
+        "Le parti propose une gestion publique par territoire qui tienne aussi compte des besoins des habitants et des entreprises."
+      ],
+      "fractions": [
+        {},
+        {},
+        {
+          "plafonds-ecologiques-par-bassin": "1/6"
+        }
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "14-numerique-ia",
+      "recherche": "Le PCF précise ses propositions numériques dans son communiqué publié le 2 septembre 2026 et signé le 1er septembre. La tribune de Fabien Roussel de juin 2026 défend aussi un pôle public du numérique. https://numeriques.pcf.fr/fabien-roussel-lia-sera-avec-nous-si-elle-est-a-nous/",
+      "preuves": [
+        "Le communiqué inclut les fabricants de puces, les opérateurs et les hébergeurs dans la chaîne que le pôle doit maîtriser.",
+        "Le PCF propose de réduire la sous-traitance dans les systèmes d’information publics.",
+        "Les bénéficiaires visés sont les petites structures incapables d’assurer elles-mêmes cette protection."
+      ],
+      "fractions": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "pcf",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "Les propositions de campagne pour 2027 portent ici sur l’audiovisuel public. La page indique le 30 novembre 2026 comme date de modification dans son champ dateModified. La date de publication initiale reste inconnue.",
+      "preuves": [
+        "Fabien Roussel veut soustraire la fixation des moyens de ces deux entreprises aux arbitrages annuels.",
+        "Le candidat défend une offre de programmes accessibles à tous avec moins de publicité."
+      ],
+      "fractions": [
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "13-agriculture-alimentation",
+      "recherche": "La campagne date la cinquième édition du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les mesures proviennent du livre de campagne en ligne.",
+      "preuves": [
+        "Le programme relie directement le plancher au prix que perçoivent les producteurs.",
+        "Le programme cite l’intensité en main-d’œuvre et le développement des protéines végétales.",
+        "La préemption doit favoriser la création d’exploitations.",
+        "Le texte vise les prix de vente des aliments et les marges des deux secteurs."
+      ],
+      "fractions": [
+        {},
+        {
+          "transmission-producteurs-autonomes": "1/4"
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "14-numerique-ia",
+      "recherche": "La campagne date la cinquième édition du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les mesures proviennent du livre de campagne en ligne.",
+      "preuves": [
+        "Le programme rattache ce droit à la protection contre les interceptions et la surveillance.",
+        "Le projet précise que les centres de données seraient publics et interconnectés.",
+        "Le texte désigne explicitement ces deux secteurs.",
+        "L’autorité vérifierait la conformité et les risques des systèmes avant leur commercialisation."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "acteur_id": "lfi",
+      "theme_id": "15-culture-tourisme-amenagement",
+      "recherche": "La campagne date la cinquième édition du 6 novembre 2026. https://melenchon2027.fr/comment-a-ete-concu-le-programme/ Les mesures proviennent du livre de campagne en ligne. Dans le même chapitre, la proposition sur l’éducation artistique réoriente aussi les moyens du pass Culture vers des projets collectifs scolaires. Ce volet, proche de la mesure du PS sur la part collective du pass, est extérieur aux quatre mesures comparées ici.",
+      "preuves": [
+        "LFI fixe une cible de dépense publique totale de 1 % du PIB par an sans isoler le coût budgétaire supplémentaire.",
+        "La gratuité vise ces deux catégories d’établissements.",
+        "LFI vise l’ensemble des avantages fiscaux associés au mécénat culturel.",
+        "Le texte identifie les diffuseurs comme financeurs du dispositif."
+      ],
+      "fractions": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  ]
+}
