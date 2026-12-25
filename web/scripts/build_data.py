@@ -29,6 +29,32 @@ KINDS_UI = dict(zip(KINDS, ("conflit", "tension", "synergie")))
 PUBLIC = WEB / "public" / "data"
 GENERATED = WEB / "src" / "generated"
 
+# Références fixes de l’édition, DESIGN_SPEC § 4. Aucun accès réseau à la compilation.
+REFERENCES = {
+    "households": {
+        "value": 31_274_741, "unit": "ménages", "year": 2023,
+        "scope": "France entière, recensement 2023, géographie 2026",
+        "source": "Insee, FAM T1, Ensemble",
+        "url": "https://www.insee.fr/fr/statistiques/2011101?geo=FE-1",
+        "limit": "Répartition théorique à parts égales. La charge réelle dépend des mesures et des ménages.",
+    },
+    "budget": {
+        "value": 458.859, "unit": "Md€", "year": 2026,
+        "scope": "Charges nettes du budget général voté",
+        "source": "Direction du Budget, loi de finances initiale 2026, 27 février 2026",
+        "url": "https://www.budget.gouv.fr/reperes/loi_de_finances/articles/chiffres-cles-budget-etat-2026",
+        "limit": "Le périmètre des réformes peut être plus large que celui du budget général.",
+    },
+    "gdp": {
+        "value": 3_051, "unit": "Md€", "year": 2026,
+        "scope": "Prévision de PIB nominal 2026",
+        "source": ("Gouvernement, Rapport économique, social et financier annexé au PLF 2027, "
+                   "publié en 2026, tableaux prévisionnels détaillés 1, tableau 1, p. 189"),
+        "url": "https://www.budget.gouv.fr/documentation/file-download/34372#page=189",
+        "limit": "La prévision peut être révisée. Ce rapport mesure la taille des mesures dans l’économie.",
+    },
+}
+
 
 def emit(path, value):
     data = encode_json(value)
@@ -80,6 +106,7 @@ def compile_data():
     detail = allocations(source, model, scenarios) if ready else {}
     engine = Engine(manifests, matrix, model)
     cards = []
+    variant_ids = set()
     for theme in taxonomy:
         tid = theme["id"]
         grade = grades[tid]
@@ -89,12 +116,19 @@ def compile_data():
         manifest = manifests[tid]
         options = []
         for v in manifest["variantes"]:
+            if not v["id"] or v["id"] in variant_ids:
+                raise ValueError(f"Identifiant de variante absent ou répété dans {tid}.")
+            variant_ids.add(v["id"])
             amounts = v[IMPACT]
             options.append({
                 "id": v["id"], "name": v["nom"], "axis": v["axe_strategique"],
+                "allocation": detail.get("allocations", {}).get("variants", {}).get(v["id"]),
                 "budget": {k: val for k, val in amounts.items() if k != "hypothese_chiffrage"},
                 "macro": {k: val["tendance"] for k, val in v["impacts_macro"].items()},
+                "macroReasons": {k: val["explication"] for k, val in v["impacts_macro"].items()},
             })
+        if len(options) != 4:
+            raise ValueError(f"Quatre variantes attendues dans {tid}.")
         cards.append({
             "id": tid, "title": theme["titre"], "pole": POLE[int(tid[:2])],
             "options": options, "audit": {k: grade[k] for k in (
@@ -121,6 +155,7 @@ def compile_data():
         })
     emit(GENERATED / "catalog.json", {
         "themes": cards, "poles": list(POLES), "programs": programs,
+        "references": {k: {**v, "verified": "2026-12-24"} for k, v in REFERENCES.items()},
         "draft": source != ROOT / "synthese" or audit["synthese"]["provisoire"],
         "date": audit["date_utc"], "http": audit["http"], "ready": ready,
         "httpGlobal": audit.get("http_global"),
@@ -149,6 +184,7 @@ def compile_data():
         "httpGlobal": audit.get("http_global"),
         "httpSynthesis": audit.get("http_synthese"),
         "schedules": model.get("simulation", {}).get("baremes", {}),
+        "bases": model.get("simulation", {}).get("assiettes", []),
         "sources": model.get("sources", []),
         "oat": model.get("charge_oat_et_spread", ""),
         "coherence": (source / "coherence-budgetaire.md").read_text(encoding="utf-8-sig")

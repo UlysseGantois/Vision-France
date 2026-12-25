@@ -1,0 +1,96 @@
+.programme { overflow-wrap: anywhere }
+.programme-start, .programme-actions, .programme-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.programme-start, .programme-toolbar { justify-content: space-between }
+.programme-start h2 { font-size: clamp(22px, 2vw, 28px) }
+.programme-actions a, .choice-row a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+}
+.programme-scenarios {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  margin-block: 16px;
+}
+.programme-scenarios button { text-align: left; justify-content: flex-start }
+.programme-scenarios button[aria-pressed=true] {
+  background: var(--blue-wash);
+  border-color: var(--accent);
+  box-shadow: inset 4px 0 var(--accent);
+}
+.programme-preview { padding-left: 1.2rem }
+.programme-preview li { border-bottom: 1px solid var(--line); padding-block: 8px }
+.programme-toolbar { margin-block: 20px 12px; color: var(--muted); font-size: 14px }
+.programme-strip {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 1fr 1.55fr 1fr;
+  padding-block: 12px;
+  background: var(--surface);
+  border-block: 2px solid var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.programme-strip button {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: none;
+  border-radius: 0;
+  padding: 2px 12px;
+  gap: 3px;
+  font-size: 15px;
+}
+.programme-strip button + button { border-left: 1px solid var(--line) }
+.programme-strip button:is(:hover, [aria-expanded=true]):enabled { background: var(--blue-wash); color: var(--accent) }
+.programme-strip button:disabled { opacity: 1; color: var(--muted) }
+.programme-strip button:focus-visible { outline-offset: -2px }
+.programme-strip strong, .programme-strip b { font: bold clamp(19px, 2.2vw, 30px)/1.15 var(--serif) }
+.programme-warning { color: var(--red); font-weight: 700 }
+.programme-live { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+.programme-links { margin-block: 8px 16px }
+.programme :is(button, a, select, summary, input, [tabindex], .choice-row) {
+  scroll-margin-block: var(--programme-offset, 160px) 28px;
+}
+.programme-panel {
+  background: var(--surface);
+  padding: clamp(16px, 3vw, 32px);
+  margin-block: 16px 32px;
+  border-block: 1px solid var(--line);
+}
+.programme-panel > h2 { display: inline-block; margin-right: 20px }
+.programme-panel h3 { margin-top: 24px }
+.programme-panel p { max-width: 72ch }
+.programme-panel label { display: grid; gap: 4px }
+.programme-panel input[type=search] { width: min(100%, 28rem); min-width: 0; cursor: text }
+.programme-panel summary { min-height: 44px; padding-block: 12px }
+.programme-target { padding-block: 14px; border-bottom: 1px solid var(--line) }
+.programme-target .programme-actions { margin-top: 8px }
+.programme-group { margin-top: 32px }
+.programme .choice-row { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) auto; gap: 8px 24px }
+.programme .choice-row a { justify-self: start }
+.programme .choice-row select { border-color: var(--muted); text-overflow: ellipsis }
+.programme .choice-desc { font-size: 16px }
+@media (max-width: 850px) {
+  .programme .choice-row { grid-template-columns: minmax(0, 1fr); gap: 8px }
+  .programme .choice-desc { grid-column: 1; grid-row: 3 }
+  .programme .choice-row a { grid-row: 4 }
+  .programme-strip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, 1fr); padding-block: 6px }
+  .programme-strip button { min-width: 0; padding: 2px 4px; font-size: 13px; line-height: 1.25 }
+  .programme-strip small { font-size: 13px; line-height: 1.3 }
+  .programme-strip strong, .programme-strip b { font: 700 15px/1.2 'Segoe UI', sans-serif }
+  .programme-actions { gap: 4px 16px }
+  .programme-links { justify-content: space-between }
+}
+@media (max-height: 570px), (max-width: 350px) {
+  .programme-strip { position: static }
+  .programme { --programme-offset: 16px !important }
+}

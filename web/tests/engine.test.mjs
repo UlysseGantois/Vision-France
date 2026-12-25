@@ -2,13 +2,83 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { calculate, kinds, budgetOf } from '../src/engine.ts'
+import { convert, formatAmount, labels, usable } from '../src/units.ts'
+import { polarity } from '../src/polarity.ts'
 import { documentHtml } from '../src/document.ts'
 import { axisTicks, macroYear, resourceAmount, shocks, sourceFor, years } from '../src/macro.ts'
 
 const read = path => JSON.parse(readFileSync(new URL('../' + path, import.meta.url), 'utf8'))
-const { themes, programs, poles, ready } = read('src/generated/catalog.json')
+const { themes, programs, poles, ready, references } = read('src/generated/catalog.json')
 const relations = read('public/data/relations.json')
 const reference = read('public/data/comparison.json')
+
+test('équivalents signés en euros constants, valeurs absentes et aller-retour sans cumul', () => {
+  const expected = { native: '1,00', households: '31,97', budget: '0,22', gdp: '0,03' }
+  const start = formatAmount(-1, 'native', references)
+  for (const [unit, magnitude] of Object.entries(expected)) {
+    assert(usable(unit, references))
+    for (const sign of [-1, 1]) {
+      assert.equal(formatAmount(sign, unit, references), (sign < 0 ? '−' : '+') + magnitude + ' ' + labels[unit])
+    }
+    assert.equal(formatAmount(0, unit, references), '0,00 ' + labels[unit])
+    for (const missing of [null, undefined, NaN, Infinity]) {
+      assert.equal(convert(missing, unit, references), undefined)
+      assert.equal(formatAmount(missing, unit, references), 'Non chiffré')
+    }
+    assert.notEqual(formatAmount(-.0000001, unit, references), formatAmount(0, unit, references))
+    for (const { budget } of programs) {
+      const { min, central, max } = budget.solde_net
+      const values = [min, central, max].map(value => convert(value, unit, references))
+      assert(values[0] <= values[1] && values[1] <= values[2])
+    }
+  }
+  assert.equal(formatAmount(-1, 'native', references), start)
+  assert.equal(formatAmount(1.0000001, 'native'), '+1,0000001 Md€/an')
+  assert.equal(convert(-1, 'households', references), -1e9 / 31274741)
+  assert.equal(convert(-1, 'budget', references), -100 / 458.859)
+  assert.equal(convert(-1, 'gdp', references), -100 / 3051)
+})
+
+test('une référence invalide désactive son seul équivalent avec retour au montant natif', () => {
+  for (const key of Object.keys(references)) {
+    for (const value of [null, undefined, 0, -1, Infinity, NaN, '3']) {
+      const incomplete = { ...references, [key]: value == null ? value : { ...references[key], value } }
+      assert(!usable(key, incomplete))
+      assert.equal(formatAmount(-1, key, incomplete), '−1,00 Md€/an')
+      for (const other of Object.keys(labels).filter(other => key !== other)) {
+        assert(usable(other, incomplete))
+        assert.equal(convert(1, other, incomplete), convert(1, other, references))
+      }
+    }
+  }
+})
+
+test('une borne absente conserve le central et un choix sans chiffrage reste signalé', () => {
+  const theme = themes[0], option = theme.options[0]
+  const incomplete = { ...option.budget, depenses_max: null }
+  const budget = budgetOf(incomplete)
+  assert.equal(budget.solde_net.central, option.budget.solde_net_central)
+  assert(Number.isNaN(budget.solde_net.min))
+  assert(Number.isFinite(budget.solde_net.max))
+  const result = calculate([{ ...theme, options: [{ ...option, budget: undefined }] }],
+    { [theme.id]: option.id }, relations)
+  assert.equal(result.count, 1)
+  assert.equal(result.pricedCount, 0)
+  assert(Number.isNaN(result.adjusted.solde_net.central))
+})
+
+test('le profil repose sur le sens documenté des effets et garde les cas indéterminés', () => {
+  const options = themes.flatMap(t => t.options)
+  const industry = options.find(o => o.id === 'souverainete-industrielle-numerique')
+  assert.equal(polarity(industry, 'emissions_ges'), 'unfavorable')
+  assert.equal(polarity(industry, 'inegalites'), 'favorable')
+  assert.equal(polarity(options.find(o => o.id === 'comp-horizontale'), 'inegalites'), 'unfavorable')
+  const school = options.find(o => o.id === 'continuite-educative-sortie')
+  assert.equal(polarity(school, 'inegalites'), 'unknown')
+  assert.equal(polarity(school, 'inflation'), 'mixed')
+  assert.equal(polarity(industry, 'inflation'), 'mixed')
+  assert.equal(polarity({ ...school, macroReasons: {} }, 'croissance_pib'), 'unknown')
+})
 
 test('les séparateurs ne transforment pas les paragraphes des 18 dossiers en titres', () => {
   for (const theme of themes) {
@@ -51,6 +121,7 @@ test('les trajectoires nationales et leurs ressources reproduisent la synthèse'
   if (!scenarios.some(p => p.simulation)) return
   assert.deepEqual(reference.sources, model.sources)
   assert.deepEqual(reference.schedules, model.simulation.baremes)
+  assert.deepEqual(reference.bases, model.simulation.assiettes)
   const metrics = ['dette_pib_pct', 'deficit_pib_pct']
   for (const program of reference.programs) {
     const expected = scenarios.find(p => p.id === program.id)
@@ -88,16 +159,27 @@ test('les montants sous le million et les zéros restent distincts des données 
 })
 
 test('18 dossiers complets, 72 options, 4 pôles', () => {
+  const taxonomy = read('../themes/taxonomy.json').themes
+  assert.deepEqual(themes.map(t => t.id), taxonomy.map(t => t.id))
   assert.equal(themes.length, 18)
   assert.equal(poles.length, 4)
   assert.equal(new Set(themes.flatMap(t => t.options.map(o => o.id))).size, 72)
   for (const t of themes) {
+    assert.equal(t.options.length, 4)
     assert(poles.includes(t.pole))
     const topic = read('public/data/' + t.id + '.json')
     assert(topic.dossier && topic.critique)
     assert.equal(Object.keys(topic.axes).length, 5)
     assert.deepEqual(t.options.map(v => v.id), topic.variants.map(v => v.id))
-    for (const v of t.options) assert.equal(budgetOf(v.budget).solde_net.central, v.budget.solde_net_central)
+    for (const v of t.options) {
+      assert.equal(budgetOf(v.budget).solde_net.central, v.budget.solde_net_central)
+      const source = topic.variants.find(item => item.id === v.id)
+      assert.deepEqual(v.allocation, relations.allocations?.variants[v.id] ?? null)
+      for (const [criterion, impact] of Object.entries(source.impacts_macro)) {
+        assert.equal(v.macro[criterion], impact.tendance)
+        assert.equal(v.macroReasons[criterion], impact.explication)
+      }
+    }
   }
   assert.equal(programs.length, ready ? 4 : 0)
 })
@@ -158,7 +240,7 @@ test('ventilation des montants bruts et ajustés sur les 72 variantes', () => {
   }
 })
 
-test('couverture de chaque année, paiements conditionnels de P2 et cotation critique', () => {
+test('couverture de chaque année, assiettes sectorielles et cotation critique', () => {
   const conditions = new Set()
   for (const program of reference.programs) {
     const simulation = program.simulation
@@ -175,14 +257,17 @@ test('couverture de chaque année, paiements conditionnels de P2 et cotation cri
       const gains = simulation.ressources.slice(0, 3).reduce((sum, item) => sum + item.net[i], 0)
       assert(Math.abs(point.financement - gains) < 1e-6)
     }
-    if (simulation.code === 'P2') {
-      const rows = simulation.controles_p2.net
-      assert.equal(rows[0].cfe, 0)
-      assert.equal(rows[0].baisse_electrique, 0)
-      assert.equal(rows.at(-1).admissions.relais_haut.places, 73391)
+    const bases = reference.bases.filter(line => line.cle.startsWith(simulation.code + '-'))
+    assert.equal(bases.length, simulation.ressources.length - 3)
+    for (const base of bases) {
+      const row = simulation.ressources.find(line => line.cle === base.cle && line.nom === base.nom)
+      assert(row && row.condition === base.condition && row.calcul === base.calcul)
+      assert.equal(base.profil.length, years.length - 1)
+      base.profil.forEach((value, i) => assert(Math.abs(base.manifeste * value - row.statique[i]) < 1e-6))
     }
   }
-  assert.equal(conditions.size, 105)
+  const source = read('../synthese/scenarios-globaux.json').programmes
+  assert.equal(conditions.size, source.flatMap(p => p.conditions_suspensives).length)
   assert(reference.hasRegister)
   assert.equal(read('public/data/register.json').markdown,
     readFileSync(new URL('../../synthese/registre-financement.md', import.meta.url), 'utf8').replaceAll('\r\n', '\n'))

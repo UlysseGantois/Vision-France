@@ -1,0 +1,40 @@
+.annual-unit { max-width: 100%; min-width: 0 }
+.annual-unit label { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; color: var(--muted); font: 600 14px/1.35 system-ui, sans-serif }
+.annual-unit select { width: auto; max-width: 100%; border-color: var(--muted) }
+.annual-value { font-variant-numeric: tabular-nums; overflow-wrap: anywhere }
+.annual-balance .annual-value { font-weight: 700 }
+.annual-balance > span:last-child:not(.annual-value) { display: block; font-size: .9rem; color: var(--muted) }
+.annual-range { padding: .8rem 0; min-width: 0 }
+.annual-scale { position: relative; margin: .25rem .4rem .8rem; height: 2px; background: var(--muted) }
+.annual-scale::before, .annual-scale::after, .annual-scale span {
+  content: ''; position: absolute; top: 50%; width: 2px; height: 10px;
+  background: var(--muted); transform: translate(-50%, -50%)
+}
+.annual-scale::after { left: 100% }
+.annual-scale span { width: 12px; height: 12px; background: var(--accent); border-radius: 50% }
+.annual-bounds { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: space-between; font-size: .9rem }
+.annual-bounds > span { flex: 1 1 7rem; min-width: 0 }
+.annual-bounds .annual-value { display: block; font-weight: 600 }
+.annual-help, .annual-detail { overflow-wrap: anywhere; min-width: 0 }
+.annual-detail summary, .annual-help summary { color: var(--accent); cursor: pointer; min-height: 44px; padding-block: .65rem }
+.annual-split { margin-block: .5rem 1rem }
+.annual-split > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .65rem; padding: .35rem 0; border-bottom: 1px solid var(--line) }
+.annual-split dd { margin: 0 0 0 auto; text-align: right }
+.annual-table { overflow-x: auto; max-width: 100%; margin-block: 1rem }
+.annual-table table { width: 100%; font-size: .93rem; border-collapse: collapse }
+.annual-table caption { color: var(--ink); text-align: left; font-weight: 700; padding-block: .35rem }
+.annual-table :is(th,td) { text-align: right; padding: .45rem .6rem; font-variant-numeric: tabular-nums; border-bottom: 1px solid var(--line); white-space: nowrap }
+.annual-table th:first-child { text-align: left; padding-left: 0 }
+.annual-table td:nth-child(3) { font-weight: 700 }
+.annual-table td small { display: block; font-size: .82rem; font-weight: 400 }
+.annual-table thead th { white-space: normal; min-width: 7rem }
+.inline-glossary button[aria-controls] {
+  display: inline; border: 0; background: transparent; padding: 0; min-height: 0;
+  color: var(--accent); font: inherit; text-decoration: underline dotted; text-underline-offset: .2em
+}
+.inline-glossary > span:not([hidden]) {
+  display: inline; margin-inline-start: .45em;
+  background: var(--blue-wash); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif
+}
+.inline-glossary > span::before { content: '(' }
+.inline-glossary > span::after { content: ')' }

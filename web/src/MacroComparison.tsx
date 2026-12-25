@@ -1,228 +1,251 @@
-import { useRef, useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { axisTicks, macroYear, resourceAmount, shocks, sourceFor, years } from './macro'
-import { num, Reference } from './shared'
-import type { Comparison, MacroMetric, ResourceLine, Scenario, Shock } from './types'
+import { num, Reference, variantNames, data } from './shared'
+import { Glossary, UnitSelector } from './Amounts'
+import { Markdown } from './Markdown'
+import type { Comparison, MacroMetric, ResourceBase, ResourceLine, Scenario, Shock } from './types'
 import './macro.css'
 
-const seriesColors = ['var(--accent)', 'var(--green)', 'var(--orange)', 'var(--red)']
-const seriesDashes = ['', '8 4', '2 4', '11 4 2 4']
-const metrics: { key: MacroMetric; label: string }[] = [
-  { key: 'dette_pib_pct', label: 'Dette publique / PIB' },
-  { key: 'deficit_pib_pct', label: 'Déficit public / PIB' },
-]
-const percent = (value?: number) => value == null ? 'Indisponible' : num(value, 2) + ' %'
-const code = (p: Scenario) => p.simulation?.code ?? p.nom
-
-function Swatch({ index }: { index: number }) {
-  return <svg className="macro-swatch" viewBox="0 0 32 12" aria-hidden="true">
-    <line x1="1" x2="31" y1="6" y2="6" strokeWidth="3" stroke={seriesColors[index]} strokeDasharray={seriesDashes[index]}/>
-  </svg>
+const metrics = {
+  dette_pib_pct: 'Dette publique / PIB',
+  deficit_pib_pct: 'Déficit public / PIB',
 }
+const percent = (value?: number) => value == null ? 'Indisponible' : num(value, 2) + ' %'
+const shockLabels = { central: 'Central', plus50: '+50 points de base', plus100: '+100 points de base' }
+const priorities = { critique_an1: 'Critique · an 1', structurelle_an2_3: 'Structurelle · ans 2 et 3', accompagnement: 'Accompagnement', unknown: 'Priorité non précisée' }
 
-function Trajectory({ programs, metric, label, shock, year, selectYear, highlight }: {
-  highlight: string | null
-  programs: Scenario[]; metric: MacroMetric; label: string; shock: Shock; year: number; selectYear: (year: number) => void
+function Trajectory({ program, metric, shock, year, selectYear }: {
+  program: Scenario; metric: MacroMetric; shock: Shock; year: number; selectYear: (year: number) => void
 }) {
-  const ticks = axisTicks(programs, metric)
-  const layers = programs.map((p, index) => ({ p, index }))
-    .sort((a, b) => Number(a.p.id === highlight) - Number(b.p.id === highlight))
+  const ticks = axisTicks([program], metric)
+  const points = years.map(n => macroYear(program, shock, n)?.[metric])
+  if (!ticks.length || !points.some(Number.isFinite)) return <p className="notice" role="status">Série indisponible pour cette hypothèse.</p>
   const left = 53, right = 376, top = 14, bottom = 180
   const x = (n: number) => left + (n - years[0]) * (right - left) / (years.length - 1)
   const y = (value: number) => bottom - (value - ticks[0]) / (ticks[ticks.length - 1] - ticks[0]) * (bottom - top)
-  return <figure className="macro-figure" data-metric={metric}>
-    <figcaption><h3>{label}</h3><span className="meta">% du PIB</span></figcaption>
-    {!ticks.length ? <p className="notice">Trajectoire indisponible.</p> :
-      <svg className="macro-chart" viewBox="0 0 400 225" role="img"
-        aria-label={label + ' de 2027 à 2032 · ' + shocks.find(s => s.key === shock)?.label}>
+  const path = points.map((value, i) => value == null ? '' :
+    (i > 0 && points[i - 1] != null ? 'L' : 'M') + x(years[i]) + ',' + y(value)).join(' ')
+  const label = metrics[metric] + ' · ' + program.nom + ' · ' + shockLabels[shock]
+  return <div className="macro-trajectory">
+    <figure data-metric={metric} className="macro-figure">
+      <figcaption>{label} · en % du PIB</figcaption>
+      <svg className="macro-chart" viewBox="0 0 400 225" role="img" aria-label={label + ' de 2027 à 2032. Voir le tableau associé.'}>
         {ticks.map(tick => <g key={tick}>
           <line className="macro-grid-line" x1={left} x2={right} y1={y(tick)} y2={y(tick)} />
           <text x={left - 7} y={y(tick)} textAnchor="end" dominantBaseline="middle">{num(tick, 1)}</text>
         </g>)}
         <line x1={x(year)} x2={x(year)} y1={top} y2={bottom} className="macro-year-line"/>
-        {years.map(n => <text key={n} x={x(n)} y={bottom + 34} textAnchor="middle"
-          className={n === year ? 'macro-active-year' : ''}>{n}</text>)}
-        {layers.map(({ p, index }) => {
-          const points = years.map(n => macroYear(p, shock, n)?.[metric])
-          const path = points.map((value, i) => value == null ? '' :
-            (i > 0 && points[i - 1] != null ? 'L' : 'M') + x(years[i]) + ',' + y(value)).join(' ')
-          const current = macroYear(p, shock, year)?.[metric]
-          return <g key={p.id} stroke={seriesColors[index]} opacity={!highlight || p.id === highlight ? 1 : .16}>
-            {path && <path data-line={p.id} fill="none" strokeWidth={highlight === p.id ? 3.6 : 2.6} strokeDasharray={seriesDashes[index]} d={path}
-              strokeLinecap="round" strokeLinejoin="round" />}
-            {current != null && <circle cx={x(year)} cy={y(current)} r="4" className="macro-marker" strokeWidth="2.4"/>}
-          </g>
-        })}
-        {years.map((n, i) => {
-          const step = (right - left) / (years.length - 1)
-          return <rect key={n} data-hover-year={n} x={i === 0 ? 0 : x(n) - step / 2}
-            y={0} width={i === 0 ? x(n) + step / 2 : i === years.length - 1 ? 400 - x(n) + step / 2 : step}
-            height={225} fill="transparent" onPointerEnter={event => {
-              if (event.pointerType === 'mouse') selectYear(n)
-            }} onClick={() => selectYear(n)}/>
-        })}
-      </svg>}
-    <dl className="macro-point-values" aria-label={'Valeurs en ' + year}>
-      {programs.map((p, index) => <div key={p.id}>
-        <dt><Swatch index={index}/>{code(p)}</dt>
-        <dd data-point={p.id}>{percent(macroYear(p, shock, year)?.[metric])}</dd>
-      </div>)}
-    </dl>
-  </figure>
-}
-
-function TrajectoryTable({ programs, shock }: { programs: Scenario[]; shock: Shock }) {
-  return <details className="macro-data">
-    <summary>Consulter toutes les valeurs des courbes</summary>
-    {metrics.map(({ key, label }) => <div key={key} className="table-scroll macro-data-scroll" role="region" tabIndex={0} aria-label={label}>
+        <path data-line={program.id} fill="none" stroke="var(--accent)" strokeWidth="2.6" d={path} strokeLinejoin="round"/>
+        {years.map((n, i) => <g key={n}>
+          <text x={x(n)} y={bottom + 30} textAnchor="middle" className={n === year ? 'macro-active-year' : ''}>{n}</text>
+          {points[i] != null && <circle cx={x(n)} cy={y(points[i]!)} r={n === year ? 5 : 3}
+            className="macro-marker" fill={n === year ? 'var(--accent)' : 'var(--surface)'}/>}
+          <rect x={x(n) - 24} y={0} width={48} height={225} fill="transparent" onClick={() => selectYear(n)}/>
+        </g>)}
+      </svg>
+    </figure>
+    <div className="macro-data">
       <table>
-        <caption>{label} · {shocks.find(s => s.key === shock)?.label} · %</caption>
-        <thead><tr><th scope="col">Année</th>{programs.map(p => <th key={p.id} scope="col" title={p.nom}>{code(p)}</th>)}</tr></thead>
-        <tbody>{years.map(year => <tr key={year}><th scope="row">{year}</th>
-          {programs.map(p => <td key={p.id}>{percent(macroYear(p, shock, year)?.[key])}</td>)}
+        <caption>{metrics[metric]} · {program.simulation?.code} · {shockLabels[shock]}</caption>
+        <thead><tr><th scope="col">Année</th><th scope="col">En % du PIB</th></tr></thead>
+        <tbody>{years.map((n, i) => <tr key={n} aria-current={n === year ? 'true' : undefined}>
+          <th scope="row"><button className="plain" aria-pressed={year === n} onClick={() => selectYear(n)}>{n}</button></th>
+          <td>{percent(points[i])}</td>
         </tr>)}</tbody>
       </table>
-    </div>)}
-  </details>
-}
-
-export function MacroTrajectories({ programs, shock, setShock }: {
-  programs: Scenario[]; shock: Shock; setShock: (shock: Shock) => void
-}) {
-  const [year, setYear] = useState(2032)
-  const [highlight, setHighlight] = useState<string | null>(null)
-  if (!programs.some(p => p.simulation)) return <section className="macro-section">
-    <h2>Trajectoires nationales 2027–2032</h2>
-    <p className="notice">Simulation nationale indisponible.</p>
-  </section>
-  return <section className="macro-section" aria-labelledby="macro-heading">
-    <div className="macro-title"><div><h2 id="macro-heading">Trajectoires nationales 2027–2032</h2>
-      <p className="meta">Les déficits sont comptés positivement. Les quatre trajectoires dépassent 3 % en 2029 et supposent une négociation européenne.</p></div>
-      <label className="field macro-year-select">Année de lecture
-        <select value={year} onChange={event => setYear(Number(event.target.value))}>
-          {years.map(n => <option key={n} value={n}>{n}</option>)}
-        </select>
-      </label>
     </div>
-    <fieldset className="macro-shocks" aria-label="Choc de taux OAT">
-      <legend>Choc de taux OAT</legend>
-      {shocks.map(({key, label}) => <label key={key}>
-        <input type="radio" name="macro-shock" value={key} checked={shock === key} onChange={() => setShock(key)}/>
-        {label}
-      </label>)}
-    </fieldset>
-    <ul className="macro-legend" aria-label="Mettre un scénario en évidence sur les deux courbes">
-      {programs.map((p, index) => <li key={p.id}><button type="button" aria-pressed={p.id === highlight}
-        onClick={() => setHighlight(current => current === p.id ? null : p.id)}>
-        <Swatch index={index}/><span><b>{code(p)}</b> · {p.nom}</span>
-      </button></li>)}
-    </ul>
-    <div className="macro-charts" aria-live="polite">
-      {metrics.map(({key, label}) => <Trajectory key={key} programs={programs} metric={key} label={label}
-        shock={shock} year={year} selectYear={setYear} highlight={highlight}/>)}
-    </div>
-    <p className="meta macro-note">Le choc augmente le taux des nouveaux emprunts et du stock refinancé à partir de 2028. L’échelle de chaque graphique reste stable entre les trois hypothèses. Sélectionnez un scénario dans la légende pour suivre son tracé, puis sélectionnez-le de nouveau pour comparer les quatre.</p>
-    <TrajectoryTable programs={programs} shock={shock}/>
-  </section>
+  </div>
 }
 
 const resourceNames = { recette: 'Recettes', perte: 'Pertes de recettes', economie: 'Économies' }
 
-function ResourceRow({ line, index, sources }: { line: ResourceLine; index: number; sources: NonNullable<Comparison['sources']> }) {
-  return <article className="macro-resource" data-nature={line.nature}>
-    <div className="macro-resource-title"><span className="meta">{line.cle} · {resourceNames[line.nature]}</span><h3>{line.nom}</h3></div>
-    <dl className="macro-resource-amounts">
-      <div><dt>Statique</dt><dd>{resourceAmount(line.statique[index])}</dd></div>
-      <div><dt>Net dynamique</dt><dd>{resourceAmount(line.net[index])}</dd></div>
-      <div><dt>Fourchette min. / max.</dt><dd>{resourceAmount(line.min[index])} / {resourceAmount(line.max[index])}</dd></div>
+function ResourceRow({ line, index, sources, base }: {
+  line: ResourceLine; index: number; sources: NonNullable<Comparison['sources']>; base?: ResourceBase
+}) {
+  return <details className="macro-resource" data-nature={line.nature}>
+    <summary>{line.cle} · {line.nom} · {resourceAmount(line.net[index])} Md€</summary>
+    <dl className="macro-summary">
+      <div><dt>Avant réaction à la mesure</dt><dd>{resourceAmount(line.statique[index])}</dd></div>
+      <div><dt>Après réaction à la mesure</dt><dd>{resourceAmount(line.net[index])}</dd></div>
+      <div><dt>Minimum</dt><dd>{resourceAmount(line.min[index])}</dd></div>
+      <div><dt>Maximum</dt><dd>{resourceAmount(line.max[index])}</dd></div>
     </dl>
-    <details><summary>Assiette, conditions et sources</summary>
-      <p><b>Calcul.</b> {line.calcul}</p>
-      <p><b>Justification.</b> {line.justification}</p>
-      <p><b>Condition.</b> {line.condition}</p>
-      <ul>{line.sources.map(id => {
-        const source = sourceFor(sources, id)
-        return <li key={id}>{source
-          ? <Reference source={{ source: source.institution + ' (' + source.annee + ')', url: source.url }} />
-          : <span>{id} · Référence indisponible</span>}</li>
-      })}</ul>
-    </details>
-  </article>
+    {base && <p>Assiette publiée · {base.bornes.join(' / ')} {base.unite}. Profil annuel de 2028 à 2032 · {base.profil.join(' / ')}.</p>}
+    <p><b>Calcul</b> · {line.calcul}</p>
+    <p><b>Justification</b> · {line.justification}</p>
+    <p><b>Condition</b> · {line.condition}</p>
+    <ul>{line.sources.map(id => {
+      const source = sourceFor(sources, id)
+      return <li key={id}>{source
+        ? <Reference source={{ source: source.institution + ' (' + source.annee + ')', url: source.url }} />
+        : <span>{id} · Référence indisponible</span>}</li>
+    })}</ul>
+  </details>
 }
 
-export function MacroResources({ comparison }: { comparison: Comparison }) {
-  const [programIndex, selectProgram] = useState(0)
-  const [year, selectYear] = useState(2032)
+function Resources({ comparison, program, year }: { comparison: Comparison; program: Scenario; year: number }) {
   const [nature, selectNature] = useState<ResourceLine['nature'] | ''>('')
-  const resourcesHeading = useRef<HTMLHeadingElement>(null)
-  const gateHeading = useRef<HTMLHeadingElement>(null)
-  const program = comparison.programs[programIndex]
-  const simulation = program?.simulation
+  const simulation = program.simulation
   const lines = simulation?.ressources?.filter(l => !nature || l.nature === nature)
-  const schedule = comparison.schedules?.[program?.id]
-  const account = program && macroYear(program, 'central', year)
+  const schedule = comparison.schedules?.[program.id]
   const controls = simulation?.controles_p2?.net?.find(row => row.annee === year)
-  const classified = program?.conditions_suspensives.some(g => g.criticite != null)
-  const gates = program?.conditions_suspensives.filter(g => g.criticite === 'critique_an1') ?? []
-  return <section className="macro-section macro-resources" aria-labelledby="resources-heading">
-    <h2 id="resources-heading" tabIndex={-1}>Financement et conditions de réussite</h2>
-    <p>Les montants sont en Md€ constants de 2026 par an. Le rendement net tient compte des réactions à chaque mesure, avant l’effet général de l’activité sur les prélèvements. Les pertes portent un signe négatif.</p>
-    <div className="macro-resource-controls">
-      <label className="field">Scénario
-        <select value={programIndex} onChange={event => selectProgram(Number(event.target.value))}>
-          {comparison.programs.map((p, index) => <option key={p.id} value={index}>{p.simulation?.code ? p.simulation.code + ' · ' : ''}{p.nom}</option>)}
-        </select>
-      </label>
-      <label className="field">Année budgétaire
-        <select value={year} onChange={event => selectYear(Number(event.target.value))}>
-          {years.slice(1).map(n => <option key={n} value={n}>{n}</option>)}
-        </select>
-      </label>
-      <label className="field">Nature du levier
-        <select value={nature} onChange={event => selectNature(event.target.value as ResourceLine['nature'] | '')}>
-          <option value="">Tous les leviers</option>
-          {Object.entries(resourceNames).map(([key, name]) => <option key={key} value={key}>{name}</option>)}
-        </select>
-      </label>
-    </div>
-    {simulation?.arbitrage && <p className="macro-arbitrage">{simulation.arbitrage}</p>}
-    {schedule && <p className="macro-rates"><strong>Barèmes proposés en {year}, en points</strong>
-      <span>CSG d’activité +{num(schedule.activite_points[year - 2028])}</span>
-      <span>TVA au taux normal +{num(schedule.tva_points[year - 2028])}</span>
-      <span>Revalorisation annuelle des pensions de base −{num(schedule.sous_indexation_points[year - 2028])}</span>
-    </p>}
-    {account && <dl className="macro-summary" aria-label={'Financement de ' + code(program) + ' en ' + year}>
-      <div><dt>Besoin sectoriel</dt><dd>{num(account.besoin_sectoriel, 2)}</dd></div>
-      <div><dt>Financement national</dt><dd>{num(account.financement, 2)}</dd></div>
-      <div><dt>Marge directe</dt><dd>{resourceAmount(account.marge_directe)}</dd></div>
-      <div><dt>Effet de l’activité sur les recettes</dt><dd>{resourceAmount(account.retour_po)}</dd></div>
-    </dl>}
-    {account && <p className="meta">La marge directe retranche le besoin sectoriel du financement national. Elle précède le retour de l’activité et la charge d’intérêts.</p>}
+  const index = year - 2028
+  if (index < 0) return <p>2027 est l’année de référence. Les barèmes et les assiettes commencent en 2028.</p>
+  return <>
+    <p>Montants annuels en Md€ constants de 2026. Le rendement net tient compte des réactions à chaque mesure, avant l’effet général de l’activité sur les prélèvements. Les pertes portent un signe négatif.</p>
+    {schedule ? <dl className="macro-summary">
+      <div><dt><Glossary term="CSG"/> d’activité</dt><dd>{resourceAmount(schedule.activite_points[index])} points</dd></div>
+      <div><dt>TVA au taux normal</dt><dd>{resourceAmount(schedule.tva_points[index])} points</dd></div>
+      <div><dt>Sous-indexation des pensions de base</dt><dd>{resourceAmount(schedule.sous_indexation_points[index])} points</dd></div>
+    </dl> : <p>Barèmes indisponibles.</p>}
     {controls && <details className="macro-liquidation">
       <summary>Trois plafonds de paiement pour P2 en {year}</summary>
       <p><b>D003 · Accise électrique.</b> Baisse limitée à {num(controls.baisse_electrique * 1000, 3)} M€. Le besoin de couverture préalable atteint {num(controls.manque * 1000, 3)} M€, portage réservé compris.</p>
-      <p><b>D034 · Reconversions.</b> Le crédit de parcours de {num(controls.parcours * 1000, 2)} M€ permet au plus {num(controls.admissions.relais_haut.places, 0)} admissions à 4 600 € hors engagements antérieurs.</p>
+      <p><b>D034 · Reconversions.</b> Le crédit de parcours de {num(controls.parcours * 1000, 2)} M€ permet au plus {num(controls.admissions.relais_haut.places, 0)} admissions hors engagements antérieurs.</p>
       <p><b>D066 · Cotisation foncière des entreprises.</b> Dégrèvement limité à {num(controls.cfe * 1000, 3)} M€ sur le supplément net de TVA lié à l’hébergement.</p>
     </details>}
-    {classified && <button className="plain macro-jump" onClick={() => gateHeading.current?.focus()}>Accéder aux {gates.length} verrous critiques ↓</button>}
-    <div className="macro-financing-grid"><div>
-      <h3 ref={resourcesHeading} tabIndex={-1}>Assiettes fiscales et économies · {year}</h3>
-      <p className="meta" role="status">{lines ? lines.length + (lines.length === 1 ? ' mesure affichée' : ' mesures affichées') : 'Ventilation indisponible.'}</p>
-      {lines?.length ? <div className="macro-resource-list">
-        {lines.map(line => <ResourceRow key={line.cle + '/' + line.nom} line={line} index={year - 2028} sources={comparison.sources ?? []}/>)}
-      </div> : lines && <p>Aucun levier pour ce filtre.</p>}
-    </div><div className="macro-critical">
-      <h3 ref={gateHeading} tabIndex={-1}>Verrous critiques en An 1 (2028)</h3>
-      <button className="plain macro-jump" onClick={() => resourcesHeading.current?.focus()}>Revenir aux assiettes ↑</button>
-      {!classified ? <p className="notice">Hiérarchisation des conditions indisponible.</p> :
-        <p className="meta" role="status">{gates.length} verrous critiques · {program.nom}</p>}
-      {gates.map(gate => <article key={gate.id} className="macro-gate" data-gate={gate.id}>
-        <h4>{gate.id}{gate.intitule ? ' · ' + gate.intitule : ''}</h4>
-        {gate.motif_priorite && <p>{gate.motif_priorite}</p>}
-        <p><b>Repli.</b> {gate.si_echec}</p>
-        <details><summary>Condition et contrôle avant engagement</summary>
-          <p>{gate.condition}</p><p>{gate.avant_execution}</p>
-        </details>
-      </article>)}
-    </div></div>
+    {program.simulation?.code === 'P2' && !controls && <p className="notice">Contrôles de paiement P2 indisponibles pour cette année.</p>}
+    <label className="field">Nature du levier
+      <select value={nature} onChange={event => selectNature(event.target.value as ResourceLine['nature'] | '')}>
+        <option value="">Tous les leviers</option>
+        {Object.entries(resourceNames).map(([key, name]) => <option key={key} value={key}>{name}</option>)}
+      </select>
+    </label>
+    <p className="meta" role="status">{lines ? lines.length + (lines.length === 1 ? ' mesure affichée' : ' mesures affichées') : 'Ventilation indisponible.'}</p>
+    {lines?.map(line => <ResourceRow key={line.cle + '/' + line.nom} line={line} index={index} sources={comparison.sources ?? []}
+      base={comparison.bases?.find(base => base.cle === line.cle && base.nom === line.nom)}/>)}
+    {lines?.length === 0 && <button onClick={() => selectNature('')}>Effacer le filtre</button>}
+  </>
+}
+
+function VariantLink({ id }: { id: string }) {
+  const theme = data.themes.find(t => t.options.some(o => o.id === id))
+  return theme ? <a href={'#theme/' + theme.id + '/' + id}>{variantNames[id]}</a> : <span>{id || 'Option non précisée'}</span>
+}
+
+function Conditions({ program }: { program: Scenario }) {
+  const [filter, setFilter] = useState('')
+  const gates = program.conditions_suspensives?.filter(gate => !filter || (gate.criticite ?? 'unknown') === filter)
+  return <section className="macro-section macro-gates">
+    <h2>Conditions de mise en œuvre</h2>
+    <p>Chaque <Glossary term="Condition suspensive">condition suspensive</Glossary> précise les contrôles à effectuer avant l’exécution.</p>
+    <label className="field">Priorité
+      <select value={filter} onChange={e => setFilter(e.target.value)}>
+        <option value="">Toutes les conditions</option>
+        {Object.entries(priorities).map(([value, name]) => <option key={value} value={value}>{name}</option>)}
+      </select>
+    </label>
+    <p role="status" className="meta">{gates ? gates.length + ' conditions affichées · ' + program.nom : 'Conditions indisponibles.'}</p>
+    {gates?.length === 0 && <button onClick={() => setFilter('')}>Afficher toutes les conditions</button>}
+    {gates?.map(gate => <details className="macro-gate" key={gate.id} data-gate={gate.id}>
+      <summary>{gate.id} · {priorities[gate.criticite ?? 'unknown']} · {gate.intitule || gate.condition}</summary>
+      <p><b>Condition</b> · {gate.condition}</p>
+      <p><b>Motif de la priorité</b> · {gate.motif_priorite || 'Non précisé'}</p>
+      <p><b>Avant exécution</b> · {gate.avant_execution}</p>
+      <p><b>En cas d’échec</b> · {gate.si_echec}</p>
+      <VariantLink id={gate.variante}/> → <VariantLink id={gate.variante_cible}/>
+    </details>)}
   </section>
+}
+
+type StressProps = {
+  comparison: Comparison; scenario?: string; budget: (program: Scenario) => ReactNode
+  open: (document: 'book' | 'register' | 'note') => void
+}
+
+export function MacroComparison({ comparison, scenario, budget, open }: StressProps) {
+  const [lastScenario, remember] = useState(scenario)
+  const [selected, select] = useState(scenario)
+  if (scenario !== lastScenario) {
+    remember(scenario)
+    if (scenario) select(scenario)
+  }
+  const [metric, setMetric] = useState<MacroMetric>('dette_pib_pct')
+  const [shock, setShock] = useState<Shock>('central')
+  const [year, setYear] = useState(2032)
+  const program = comparison.programs.find(p => p.id === selected) ?? comparison.programs[0]
+  const account = macroYear(program, shock, year)
+  const interest = comparison.schedules?.[program.id]?.interets_inclus_2032
+  return <div className="macro-section">
+    <h2>Dette et déficit publics</h2>
+    <p>Les projections dépendent du financement voté et du coût des emprunts. Le déficit est compté positivement. Les taux s’appliquent aux nouveaux emprunts et aux titres refinancés dès 2028.</p>
+    <div className="macro-controls">
+      <label className="field">Scénario
+        <select value={program.id} onChange={e => select(e.target.value)}>
+          {comparison.programs.map(p => <option key={p.id} value={p.id}>{p.simulation?.code} · {p.nom}</option>)}
+        </select>
+      </label>
+      <label className="field">Mesure
+        <select value={metric} onChange={e => setMetric(e.target.value as MacroMetric)}>
+          {Object.entries(metrics).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+        </select>
+      </label>
+      <div className="field"><span>Taux <Glossary term="OAT"/></span>
+        <select aria-label="Hypothèse de taux OAT" value={shock} onChange={e => setShock(e.target.value as Shock)}>
+          {shocks.map(({key}) => <option key={key} value={key}>{shockLabels[key]}</option>)}
+        </select>
+      </div>
+      <label className="field">Année de lecture
+        <select value={year} onChange={e => setYear(Number(e.target.value))}>
+          {years.map(n => <option key={n} value={n}>{n}</option>)}
+        </select>
+      </label>
+    </div>
+    <p className="meta">Un <Glossary term="Point de base">point de base</Glossary> vaut un centième de point de pourcentage.</p>
+    <p role="status" className="sr-only">{program.nom} · {metrics[metric]} · {shockLabels[shock]} · {year}</p>
+    {program.simulation ? <Trajectory program={program} metric={metric} shock={shock} year={year} selectYear={setYear}/> :
+      <p className="notice">Simulation nationale indisponible pour ce scénario.</p>}
+    <section className="macro-section">
+      <h2>Comptes nationaux · {year}</h2>
+      <p className="meta">Montants en Md€ courants pour l’ensemble des administrations publiques.</p>
+      {account ? <dl className="macro-summary">
+        <div><dt>Recettes</dt><dd>{resourceAmount(account.recettes)}</dd></div>
+        <div><dt>Dépenses</dt><dd>{resourceAmount(account.depenses)}</dd></div>
+        <div><dt>Dont intérêts</dt><dd>{resourceAmount(account.interets)}</dd></div>
+        <div><dt>Besoin brut à long terme</dt><dd>{resourceAmount(account.besoin_brut_long)}</dd></div>
+        <div><dt>PIB nominal</dt><dd>{resourceAmount(account.pib_nominal)}</dd></div>
+        <div><dt>Taux marginal</dt><dd>{account.taux_marginal_pct == null ? 'Indisponible' : num(account.taux_marginal_pct, 3) + ' %'}</dd></div>
+      </dl> : <p>Comptes indisponibles pour cette année.</p>}
+      <details><summary>Voir les hypothèses de taux et les intérêts</summary>
+        {comparison.oat ? <Markdown text={comparison.oat} prefix="compare-oat"/> : <p>Analyse OAT indisponible.</p>}
+      </details>
+      <details><summary>Comprendre le passage aux comptes nationaux et à la trésorerie</summary>
+        <p>Le <Glossary term="SEC 2010"/> fixe les règles comptables communes.</p>
+        {program.passage_sec_tresorerie ? <Markdown text={program.passage_sec_tresorerie} prefix={'accounts-' + program.id}/> : <p>Passage indisponible.</p>}
+      </details>
+    </section>
+    <section className="macro-section">
+      <h2>Besoin de financement et ressources · {year}</h2>
+      <p>{program.simulation?.arbitrage}</p>
+      {account && <dl className="macro-summary">
+        <div><dt>Besoin sectoriel (+) ou marge (−)</dt><dd>{resourceAmount(account.besoin_sectoriel)}</dd></div>
+        <div><dt>Financement national</dt><dd>{resourceAmount(account.financement)}</dd></div>
+        <div><dt>Marge directe (− si le besoin reste à couvrir)</dt><dd>{resourceAmount(account.marge_directe)}</dd></div>
+        <div><dt>Effet de l’activité sur les prélèvements obligatoires</dt><dd>{resourceAmount(account.retour_po)}</dd></div>
+      </dl>}
+      <p className="meta">Ces flux annuels sont en Md€ constants de 2026. La simulation adapte le calendrier et le périmètre des mesures. Elle retire les intérêts sectoriels déjà comptés dans la charge nationale. La marge directe retranche le besoin sectoriel du financement national avant les effets de l’activité et les intérêts.</p>
+      {year === 2032 && interest != null && interest > 0 && <p>Pour {program.simulation?.code}, les intérêts déjà intégrés aux mesures atteignent {num(interest, 3)} Md€ constants de 2026. La simulation les retire du besoin primaire.</p>}
+      <details><summary>Qui finance et à quelles conditions ?</summary>
+        {program.financement ? <Markdown text={program.financement} prefix={'finance-' + program.id}/> : <p>Financement indisponible.</p>}
+      </details>
+      <details><summary>Lire les barèmes, les assiettes et leurs preuves</summary>
+        <Resources comparison={comparison} program={program} year={year}/>
+      </details>
+      <div className="compare-actions">
+        {comparison.hasRegister ? <button className="compare-register-link" onClick={() => open('register')}>Registre et preuves</button> : <p>Registre indisponible.</p>}
+        {comparison.hasBook && <button className="compare-book-link" onClick={() => open('book')}>Consulter l’ouvrage</button>}
+      </div>
+    </section>
+    <section className="macro-section">
+      <h2>Calcul sectoriel à cinq ans</h2>
+      <details><summary>Vérifier les dépenses, les recettes et les corrections</summary>
+        <UnitSelector/>
+        {budget(program)}
+      </details>
+      {comparison.coherence ? <button className="compare-note-link" onClick={() => open('note')}>Lire la note de cohérence budgétaire</button> : <p>Note de cohérence indisponible.</p>}
+    </section>
+    <Conditions program={program}/>
+    <div className="compare-actions"><a href="#comparaison">Revenir aux choix de société</a>
+      <a href="#methode/calcul">Vérifier la méthode de calcul</a></div>
+  </div>
 }

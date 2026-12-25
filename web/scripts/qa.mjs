@@ -3,353 +3,381 @@ import { fileURLToPath } from 'node:url'
 import { resolve } from 'node:path'
 import assert from 'node:assert/strict'
 
-const directory = fileURLToPath(new URL('../qa-screenshots/', import.meta.url))
+const directory = fileURLToPath(new URL('../dist/qa/', import.meta.url))
 const sizes = { desktop: { width: 1440, height: 900 }, mobile: { width: 390, height: 844 } }
+const json = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'))
+const percent = n => n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' %'
+const normalize = text => text.replace(/\s+/g, ' ').replaceAll('−', '-').trim()
 
 export async function inspect(browser, url, prepare = null) {
   await mkdir(directory, { recursive: true })
-  const { programs, http, themes } = JSON.parse(await readFile(new URL('../src/generated/catalog.json', import.meta.url), 'utf8'))
-  const comparison = JSON.parse(await readFile(new URL('../public/data/comparison.json', import.meta.url), 'utf8'))
-  const rate = value => value.taux == null ? 'Non mesuré' :
-    (100 * value.taux).toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %'
+  const { programs, themes, references } = await json('../src/generated/catalog.json')
+  const comparison = await json('../public/data/comparison.json')
   assert.equal(programs.length, 4)
   const results = { preview: prepare ? 'local hors Vite' : 'vite preview', consoleErrors: [], pageErrors: [], failedAssets: [], overflow: [], captures: [] }
-  for (const [size, viewport] of Object.entries(sizes)) {
-    const page = await browser.newPage({ viewport, locale: 'fr-FR', reducedMotion: 'reduce' })
+  for (const [size, viewport] of Object.entries(sizes).toReversed()) {
+    const mobile = size === 'mobile'
+    const page = await browser.newPage({ viewport, locale: 'fr-FR', reducedMotion: 'reduce', hasTouch: mobile })
     page.setDefaultTimeout(10000)
     if (prepare) await prepare(page)
-    page.on('console', msg => { if (msg.type() === 'error') results.consoleErrors.push(msg.text()) })
+    let fault = false
+    page.on('console', msg => {
+      if (msg.type() === 'error' && !(fault && msg.text().includes('503'))) results.consoleErrors.push(msg.text())
+    })
     page.on('pageerror', err => results.pageErrors.push(err.message))
-    page.on('requestfailed', req => results.failedAssets.push([req.url(), req.failure()?.errorText]))
-    page.on('response', r => { if (r.status() >= 400) results.failedAssets.push([r.url(), r.status()]) })
-    const snapshot = async (label, top = true) => {
-      if (top) await page.evaluate(() => window.scrollTo(0, 0))
-      await page.evaluate(async () => { await document.fonts.ready; await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))) })
-      const bad = await page.evaluate(() => {
-        const issues = []
-        if (document.documentElement.scrollWidth > innerWidth + 1) issues.push('page')
-        for (const table of document.querySelectorAll('.budget-table, .compare-table, .table-scroll:has(.matrix)')) {
-          if (table.clientWidth && table.scrollWidth > table.clientWidth + 1) issues.push(table.getAttribute('aria-label'))
+    page.on('requestfailed', req => {
+      if (req.failure()?.errorText !== 'net::ERR_ABORTED') results.failedAssets.push([req.url(), req.failure()?.errorText])
+    })
+    page.on('response', r => {
+      if (r.status() >= 400 && !(fault && r.status() === 503 && r.url().endsWith('/relations.json')))
+        results.failedAssets.push([r.url(), r.status()])
+    })
+    const active = page.locator('[data-active=true]:visible')
+    const nav = page.locator('#navigation')
+    const button = name => active.getByRole('button', { name }).first()
+    const dialog = page.locator('dialog[open]')
+    const settle = () => page.evaluate(async () => {
+      await document.fonts.ready
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+    })
+    const verify = async label => {
+      await settle()
+      const issues = await page.evaluate(() => {
+        const bad = []
+        if (document.documentElement.scrollWidth > innerWidth + 1) bad.push('page')
+        for (const el of document.querySelectorAll('h1,h2,h3,button,.badge,.topic-row,.theme-facts strong')) {
+          if (el.clientWidth && el.scrollWidth > el.clientWidth + 2 && !el.closest('.table-scroll,.sr-only'))
+            bad.push(el.textContent.trim().slice(0, 70))
         }
-        for (const el of document.querySelectorAll('h1,h2,h3,button,.badge,.topic-row,.fact-grid strong')) {
-          if (el.clientWidth && el.scrollWidth > el.clientWidth + 2 && !el.closest('.table-scroll')) issues.push(el.textContent.trim().slice(0, 70))
-        }
-        return issues
+        return bad
       })
+      if (issues.length) results.overflow.push([size, label, issues])
+      assert.equal(await page.getByRole('heading', { level: 1 }).count(), 1, label)
+    }
+    const snapshot = async label => {
+      await verify(label)
       const filename = size + '-' + label + '.png'
-      if (bad.length) results.overflow.push([filename, bad])
       await page.screenshot({ path: resolve(directory, filename), animations: 'disabled' })
       results.captures.push(filename)
     }
-    const view = async (route, key) => {
+    const view = async (route, selector) => {
       await page.goto(url + '#' + route)
-      await page.locator('[data-view="' + key + '"]').waitFor()
+      await active.locator(selector).first().waitFor()
     }
-    const scrollPanel = async () => {
-      const panel = page.locator('dialog[open], aside.critique').first()
-      await panel.evaluate(el => { el.scrollTop = el.scrollHeight })
-      assert(await panel.locator('.drawer-title button').evaluate(el => {
-        const rect = el.getBoundingClientRect()
-        return rect.top >= 0 && rect.bottom < innerHeight
-      }), 'La commande de fermeture doit rester visible')
+    const navigate = async id => {
+      if (mobile) await page.locator('.menu').click()
+      await nav.locator('a[href="#' + id + '"]').click()
+    }
+    const confirmPreset = async preset => {
+      await dialog.locator('button.primary').click()
+      await dialog.waitFor({ state: 'hidden' })
+      assert.equal(Number(await active.locator('[data-balance]').getAttribute('data-balance')), preset.budget.solde_net.central)
+      for (const [kind, expected] of Object.entries(preset.expectedAlerts)) {
+        const control = active.locator('[data-kind="' + kind + '"]')
+        if (kind !== 'conflit') await control.click()
+        assert.equal(await control.locator('b').textContent(), String(expected))
+        if (kind !== 'conflit') await control.click()
+      }
     }
     try {
-      await view('cockpit', 'cockpit')
-      assert.equal(await page.locator('.topic-row').count(), 18)
-      assert.equal(await page.locator('.stats strong').nth(2).textContent(), rate(http))
-      for (const theme of themes) {
-        const row = page.locator('.topic-row[href="#theme/' + theme.id + '"]')
-        assert((await row.locator('.meta').textContent()).endsWith(rate(theme.audit.http)), theme.id)
-      }
+      await page.goto(url)
+      await active.locator('.cover').waitFor()
+      assert.equal(new URL(page.url()).hash, '#accueil')
       if (!prepare) {
         const script = await page.locator('script[type="module"][src]').first().getAttribute('src')
         assert.match(script, /assets\/[^/]+\.js$/, 'Le script doit appartenir au bundle Vite')
         results.bundle = script
       }
-      await snapshot('01-cockpit')
-      const filter = page.locator('.check input')
-      await filter.check()
-      assert.equal(await page.locator('.topic-row .SOLID').count(), 0)
-      assert.equal(await page.locator('.topic-row').count(), themes.filter(t => t.audit.verdict !== 'SOLID').length)
-      if (themes.every(t => t.audit.verdict === 'SOLID')) {
-        await page.getByText('Aucun thème à retravailler.', { exact: false }).first().waitFor()
-        await snapshot('01-filtre')
-        await page.getByRole('button', { name: 'Voir tous les thèmes' }).click()
-        await page.locator('.topic-row').first().waitFor()
-        assert.equal(await filter.isChecked(), false)
-        assert.equal(await page.locator('.topic-row').count(), themes.length)
-      } else {
-        await filter.uncheck()
+      assert.equal(await nav.locator('a').count(), 5)
+      assert.equal(await nav.locator('[aria-current=page]').getAttribute('href'), '#accueil')
+      assert.equal(await active.locator('.doors strong').count(), 3)
+      assert((await active.locator('.trust').innerText()).includes(themes.length + ' thèmes'))
+      assert((await active.locator('.trust').innerText()).includes(themes.flatMap(t => t.options).length + ' options'))
+      assert.equal(await active.locator('svg,canvas,table,.badge').count(), 0)
+      for (const link of await active.locator('.doors strong').all()) {
+        const box = await link.boundingBox()
+        assert(box && box.y + box.height <= viewport.height, 'Portes visibles dès l’arrivée')
       }
-      await page.locator('.topic-row').first().click()
-      await page.locator('[data-view="reader"]').waitFor()
-      await snapshot('02-lecteur')
-      const optionButtons = page.locator('.mobile-options button, .matrix button')
-      assert.equal(await optionButtons.count(), 4)
-      await optionButtons.nth(1).click()
-      assert.equal(await page.locator('.option-view select').inputValue(), '1')
-      await page.locator('.detail details summary').nth(1).click()
-      await page.locator('.detail table').waitFor()
-      await page.locator('.option-view .primary').click()
-      assert(await page.locator('.option-view .primary').isDisabled())
-      await page.locator('#tab1').click()
-      await page.locator('.prose h2').first().waitFor()
-      const headings = await page.locator('.toc option:not([disabled])').allTextContents()
-      assert(headings.length > 0 && !headings.some(t => t.startsWith('Aides et concurrence.')))
-      await page.evaluate(() => document.querySelector('.panel-tools').scrollIntoView())
-      await snapshot('02-dossier', false)
-      await page.locator('.panel-tools').scrollIntoViewIfNeeded()
-      await page.locator('.panel-tools button').last().click()
-      await page.locator('.critique h3,.critique-content h3').first().waitFor()
-      await page.evaluate(() => document.querySelector('.panel-tools').scrollIntoView())
-      await snapshot('02-audit', false)
-      await scrollPanel()
-      await page.keyboard.press('Escape')
-      await page.locator('.panel-tools button').first().click()
-      await page.locator('.critique .prose, .critique-content .prose').waitFor()
-      await snapshot('02-critique', false)
-      const critique = page.locator('dialog[open], aside.critique').first()
-      const closeCritique = critique.getByRole('button', { name: /^Fermer/ }).first()
-      assert(await closeCritique.isVisible())
-      await scrollPanel()
-      await closeCritique.click()
-      await critique.waitFor({ state: 'hidden' })
-      await page.locator('.panel-tools button').first().click()
-      await critique.waitFor()
-      await page.keyboard.press('Escape')
-      await critique.waitFor({ state: 'hidden' })
-      await page.locator('#tab2').click()
-      await page.locator('.link-row').first().waitFor()
-      const sourceFilter = page.locator('.detail label select')
-      const allLinks = await page.locator('.link-row').count()
-      assert(await page.locator('.link-row a').evaluateAll(anchors => anchors.every(a => {
-        const [label, icon] = a.children
-        return Math.abs(label.getBoundingClientRect().top - icon.getBoundingClientRect().top) < 1
-      })), 'La flèche d’une source doit rester alignée avec sa première ligne')
-      await page.locator('.detail h2').last().evaluate(el => el.scrollIntoView())
-      await snapshot('02-sources', false)
-      let filtered = 0
-      for (const value of await sourceFilter.locator('option').evaluateAll(options => options.map(o => o.value).filter(Boolean))) {
-        await sourceFilter.selectOption(value)
-        const n = await page.locator('.link-row').count()
-        assert(n > 0)
-        filtered += n
-      }
-      assert.equal(filtered, allLinks)
-      await view('programme', 'program')
-      assert.equal(await page.locator('.choice-row select').count(), 18)
-      const presets = page.locator('[data-preset]')
-      assert.equal(await presets.count(), 4)
-      for (let i = 3; i >= 0; i--) {
-        await presets.nth(i).click()
-        await page.locator('[data-preset="' + programs[i].id + '"][aria-pressed=true]').waitFor()
-        assert.equal(Number(await page.locator('[data-balance]').getAttribute('data-balance')), programs[i].budget.solde_net.central)
-        for (const [kind, expected] of Object.entries(programs[i].expectedAlerts))
-          assert.equal(await page.locator('[data-kind="' + kind + '"] b').textContent(), String(expected))
-        assert.equal(programs[i].expectedAlerts.conflit, 0)
-      }
-      await snapshot('03-programme')
-      await page.locator('.more-budget').click()
-      await page.locator('dialog[open]').waitFor()
-      assert.equal(await page.locator('dialog table').count(), 2)
-      const allocation = await page.locator('dialog [data-allocation]').evaluateAll(nodes =>
-        nodes.map(n => Number(n.getAttribute('data-allocation'))))
-      assert.equal(allocation.length, 3)
-      assert(Math.abs(allocation.reduce((a, b) => a + b, 0) - programs[0].budget.depenses.central) < 1e-8)
-      await snapshot('03-budget', false)
-      await scrollPanel()
-      await page.keyboard.press('Escape')
-      await page.locator('[data-kind="tension"]').click()
-      await page.locator('dialog[open]').waitFor()
-      await page.keyboard.press('Escape')
-      await page.locator('.choice-row select').first().selectOption({ index: 0 })
-      assert.equal(await page.locator('[data-preset][aria-pressed=true]').count(), 0)
-      assert(Number(await page.locator('[data-kind="conflit"] b').textContent()) > 0)
-      await page.locator('[data-kind="conflit"]').click()
-      await page.locator('dialog[open] details[open]').first().waitFor()
-      await snapshot('03-conflits', false)
-      await page.keyboard.press('Escape')
-      await view('comparaison', 'compare')
-      await snapshot('04-comparaison')
-      if (comparison.httpGlobal) assert.equal(await page.locator('[data-http-global]').textContent(), rate(comparison.httpGlobal))
-      if (comparison.programs.some(program => program.simulation)) {
-        assert(comparison.programs.every(program => program.simulation))
-        const chart = page.locator('.macro-chart')
-        assert.equal(await chart.count(), 2)
-        const legible = await chart.evaluateAll(charts => charts.every(svg => {
-          const bounds = svg.getBoundingClientRect()
-          const labels = Array.from(svg.querySelectorAll('text'))
-          return labels.length >= 6 && labels.every((el, i) => {
-            const r = el.getBoundingClientRect()
-            const pixels = parseFloat(getComputedStyle(el).fontSize) * el.getScreenCTM().a
-            return pixels >= 13 && r.left >= bounds.left - 1 && r.right <= bounds.right + 1 &&
-              labels.slice(0, i).every(other => {
-                const b = other.getBoundingClientRect()
-                return b.right < r.left || b.left > r.right || b.bottom < r.top || b.top > r.bottom
-              })
-          })
-        }))
-        assert(legible, 'Les graduations doivent rester lisibles et séparées')
-        const paths = page.locator('.macro-chart path[data-line]')
-        assert.equal(await paths.count(), 8)
-        const dates = page.getByLabel('Année de lecture')
-        const assertPoints = async (shock, year) => {
-          for (const program of comparison.programs) {
-            const point = program.simulation.chemins[shock].find(row => row.annee === year)
-            for (const metric of ['dette_pib_pct', 'deficit_pib_pct']) {
-              const label = point[metric].toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' %'
-              assert.equal(await page.locator('[data-metric="' + metric + '"] [data-point="' + program.id + '"]').textContent(), label)
-            }
-          }
-        }
-        await assertPoints('central', 2032)
-        const emphasis = page.locator('.macro-legend button').nth(2)
-        await emphasis.click()
-        assert.equal(await emphasis.getAttribute('aria-pressed'), 'true')
-        assert.equal(await page.locator('.macro-chart g[opacity="0.16"]').count(), 6)
-        await emphasis.click()
-        assert.equal(await page.locator('.macro-chart g[opacity="0.16"]').count(), 0)
-        let previous = await paths.evaluateAll(nodes => nodes.map(node => node.getAttribute('d')))
-        const radio = page.getByRole('radio', { name: 'Central', exact: true })
-        await radio.focus()
-        await page.keyboard.press('ArrowRight')
-        assert(await page.getByRole('radio', { name: '+50 bps', exact: true }).isChecked())
-        await assertPoints('plus50', 2032)
-        let updated = await paths.evaluateAll(nodes => nodes.map(node => node.getAttribute('d')))
-        assert.notDeepEqual(updated.slice(0, 4), previous.slice(0, 4))
-        assert.notDeepEqual(updated.slice(4), previous.slice(4))
-        previous = updated
-        await page.getByRole('radio', { name: '+100 bps', exact: true }).check()
-        await assertPoints('plus100', 2032)
-        updated = await paths.evaluateAll(nodes => nodes.map(node => node.getAttribute('d')))
-        assert.notDeepEqual(updated.slice(0, 4), previous.slice(0, 4))
-        assert.notDeepEqual(updated.slice(4), previous.slice(4))
-        await dates.selectOption('2028')
-        await assertPoints('plus100', 2028)
-        const hit = chart.first().locator('[data-hover-year="2030"]')
-        if (size === 'mobile') await hit.click()
-        else await hit.hover()
-        assert.equal(await dates.inputValue(), '2030')
-        await assertPoints('plus100', 2030)
-        await page.locator('.macro-charts').evaluate(el => el.scrollIntoView({ block: 'start' }))
-        await snapshot('04-courbes-choc', false)
-        if (size === 'mobile') {
-          await page.locator('.macro-figure').last().evaluate(el => el.scrollIntoView({ block: 'start' }))
-          await snapshot('04-deficit-choc', false)
-        }
-        await page.locator('.macro-data summary').click()
-        assert.equal(await page.locator('.macro-data tbody tr').count(), 12)
-        await page.locator('.macro-data summary').click()
-        await page.locator('.macro-shortcuts button').first().click()
-        assert.equal(await page.evaluate(() => document.activeElement?.id), 'resources-heading')
-        if (comparison.hasRegister) {
-          await page.locator('.compare-register-link').click()
-          await page.locator('dialog[open] .prose table').first().waitFor()
-          assert((await page.locator('dialog[open] .prose').textContent()).includes('D066'))
-          await page.keyboard.press('Escape')
-        }
-        const resourceControls = page.locator('.macro-resource-controls')
-        const resources = page.locator('.macro-resource')
-        const gates = page.locator('.macro-gate')
-        for (const [index, program] of comparison.programs.entries()) {
-          await resourceControls.getByLabel('Scénario').selectOption(String(index))
-          assert.equal(await resources.count(), program.simulation.ressources.length)
-          assert.deepEqual(await resources.locator('h3').allTextContents(), program.simulation.ressources.map(line => line.nom))
-          const rates = comparison.schedules[program.id]
-          for (const [k, field] of ['activite_points', 'tva_points', 'sous_indexation_points'].entries()) {
-            const value = rates[field].at(-1).toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
-            assert((await page.locator('.macro-rates span').nth(k).textContent()).endsWith(value))
-          }
-          const final = program.simulation.chemins.central.at(-1)
-          assert.equal(await page.locator('.macro-summary dd').first().textContent(),
-            final.besoin_sectoriel.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }))
-          if (program.simulation.code === 'P2') {
-            await page.locator('.macro-liquidation summary').click()
-            assert((await page.locator('.macro-liquidation').textContent()).includes('D034'))
-            await resourceControls.getByLabel('Année budgétaire').selectOption('2028')
-            assert((await page.locator('.macro-liquidation').textContent()).includes('0,000 M€'))
-            await page.locator('.macro-resources').evaluate(el => el.scrollIntoView({ block: 'start' }))
-            await snapshot('04-financement-p2', false)
-            await resourceControls.getByLabel('Année budgétaire').selectOption('2032')
-            await page.locator('.macro-liquidation summary').click()
-          }
-          assert.equal(await gates.count(), program.conditions_suspensives.filter(gate => gate.criticite === 'critique_an1').length)
-          assert((await gates.first().textContent()).includes(program.conditions_suspensives.find(gate => gate.criticite === 'critique_an1').si_echec))
-        }
-        await resourceControls.getByLabel('Scénario').selectOption('0')
-        const selected = comparison.programs[0].simulation.ressources
-        for (const nature of ['recette', 'perte', 'economie']) {
-          await resourceControls.getByLabel('Nature du levier').selectOption(nature)
-          assert.equal(await resources.count(), selected.filter(line => line.nature === nature).length)
-          assert.deepEqual(await resources.locator('h3').allTextContents(),
-            selected.filter(line => line.nature === nature).map(line => line.nom))
-          assert.equal(await page.locator('.macro-resource[data-nature="' + nature + '"]').count(), await resources.count())
-        }
-        await resourceControls.getByLabel('Nature du levier').selectOption('')
-        await resourceControls.getByLabel('Année budgétaire').selectOption('2028')
-        const first = selected[0]
-        const money = n => n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: Math.abs(n) < .01 ? 9 : 2, signDisplay: 'exceptZero' })
-        assert.equal(await resources.first().locator('dd').nth(0).textContent(), money(first.statique[0]))
-        assert.equal(await resources.first().locator('dd').nth(1).textContent(), money(first.net[0]))
-        await resources.first().locator('summary').click()
-        assert.equal(await resources.first().locator('a').count(), first.sources.length)
-        await resources.first().evaluate(el => el.scrollIntoView({ block: 'start' }))
-        await snapshot('04-assiettes', false)
-        await gates.first().locator('summary').click()
-        await page.locator('.macro-critical').evaluate(el => el.scrollIntoView({ block: 'start' }))
-        await snapshot('04-verrous', false)
-      }
-      if (size === 'mobile') {
-        await page.locator('.compare-mobile-nav button').last().click()
-        assert.equal(await page.locator('#compare-mobile-program').inputValue(), '1')
-      }
-      await page.locator('.compare-note-link').first().click()
-      await page.locator('dialog[open] .prose').waitFor()
-      await page.keyboard.press('Escape')
-      if (await page.locator('.compare-book-link').count()) {
-        await page.locator('.compare-book-link').click()
-        await page.locator('dialog[open] .prose table').first().waitFor()
-        await scrollPanel()
-        await page.keyboard.press('Escape')
-      }
-      await page.locator('.compare-load').first().click()
-      await page.locator('[data-preset][aria-pressed=true]').waitFor()
-      await view('carte', 'graph')
-      await snapshot('05-carte')
-      await page.locator('.graph-map').evaluate(el => el.scrollIntoView({ block: 'center' }))
-      await snapshot('05-reseau', false)
-      const covered = await page.locator('svg [data-edge]').evaluateAll(nodes => nodes.filter(node => {
-        const { x, y, width, height } = node.getBoundingClientRect()
-        return document.elementFromPoint(x + width / 2, y + height / 2) !== node
-      }).map(node => node.getAttribute('aria-label')))
-      assert.deepEqual(covered, [], 'Les boutons du réseau initial doivent être accessibles au pointeur')
-      await page.locator('svg [data-edge]').first().click()
-      await page.locator('dialog[open]').waitFor()
-      await snapshot('05-detail', false)
-      await page.keyboard.press('Escape')
-      if (size === 'mobile') {
-        await page.locator('.graph-zoom').click()
-        assert(await page.locator('.graph-svg-scroll.zoomed').evaluate(el => el.scrollWidth > el.clientWidth))
-        await page.locator('svg [data-edge]').first().click()
-        await page.locator('dialog[open]').waitFor()
-        await page.keyboard.press('Escape')
-        await page.locator('.graph-zoom').click()
-      }
-      await page.locator('select[aria-label="Nature"]').selectOption('synergie')
-      await page.locator('button[data-edge]').first().waitFor()
-      await page.locator('select[aria-label="Pôle"]').selectOption({ index: 1 })
-      await page.locator('select[aria-label="Thème"]').selectOption({ index: 1 })
-      await page.locator('.graph-reset').click()
-      await page.locator('.mode').click()
-      if (comparison.programs.some(program => program.simulation)) {
-        await view('comparaison', 'compare')
-        await page.locator('.macro-charts').evaluate(el => el.scrollIntoView({ block: 'start' }))
-        await snapshot('04-courbes-sombre', false)
-      }
-      await view('cockpit', 'cockpit')
+      await snapshot('01-accueil')
+      await page.locator('.mode').focus()
+      await page.keyboard.press('Space')
+      assert.equal(await page.locator('html').getAttribute('data-mode'), 'dark')
       await snapshot('01-sombre')
+      await page.reload()
+      await active.locator('.cover').waitFor()
+      assert.equal(await page.locator('html').getAttribute('data-mode'), 'dark')
+      await page.locator('.mode').click()
+      if (mobile) {
+        await page.locator('.menu').focus()
+        await page.keyboard.press('Enter')
+        await page.keyboard.press('Tab')
+        assert(await nav.locator('a').first().evaluate(el => el === document.activeElement))
+        await page.keyboard.press('Escape')
+        assert(await page.locator('.menu').evaluate(el => el === document.activeElement))
+        assert.equal(await page.locator('.menu').getAttribute('aria-expanded'), 'false')
+      }
+      const door = active.locator('.doors a[href="#themes"]')
+      await door.focus()
+      await page.keyboard.press('Enter')
+      await active.locator('.theme-index').waitFor()
+      await page.goBack()
+      await door.waitFor()
+      assert(await door.evaluate(el => el === document.activeElement), 'Retour à la porte utilisée')
+      await page.goForward()
+      const search = active.getByRole('searchbox')
+      await search.waitFor()
+      assert.equal(await active.locator('.theme-index a[href^="#theme/"]').count(), themes.length)
+      await search.fill('xxyyzz')
+      assert.equal(await active.locator('.theme-index a[href^="#theme/"]').count(), 0)
+      await button(/Effacer les filtres/).click()
+      await search.fill('Se loger')
+      const housing = themes.find(t => t.id.startsWith('05-'))
+      const row = active.locator('.theme-index a[href="#theme/' + housing.id + '"]')
+      await row.click()
+      await active.locator('.reader-option').first().waitFor()
+      await snapshot('02-fiche')
+      const options = active.locator('.reader-option')
+      assert.equal(await options.count(), housing.options.length)
+      assert.equal(await active.locator('.theme-facts > div:visible').count(), 3)
+      const critique = active.locator('.document-actions button').first()
+      await critique.focus()
+      await page.keyboard.press('Enter')
+      await active.locator(mobile ? 'dialog[open] .prose' : '.reader-critique .prose').first().waitFor()
+      await page.keyboard.press('Escape')
+      await active.locator('.reader-critique,dialog[open]').first().waitFor({ state: 'hidden' })
+      await settle()
+      assert(await critique.evaluate(el => el === document.activeElement))
+      await active.locator('.document-actions button').nth(1).click()
+      await active.locator('.full-dossier .prose').first().waitFor()
+      await active.locator('.document-actions button').last().click()
+      await active.locator('.theme-source').first().waitFor()
+      const audit = active.locator('.reader-audit')
+      await audit.click()
+      await active.locator('.audit-links').waitFor()
+      await page.locator('.return-path button').click()
+      await audit.waitFor()
+      assert(await audit.evaluate(el => el === document.activeElement))
+      assert(await active.locator('.sources-toggle').evaluate(el => el.parentElement.open))
+      assert(await active.locator('.full-dossier').evaluate(el => el.open))
+      await page.goBack()
+      await row.waitFor()
+      assert.equal(await search.inputValue(), 'Se loger')
+      assert(await row.evaluate(el => document.activeElement === el))
+      await row.click()
+      const choose = options.locator('.option-choice .primary')
+      await choose.first().click()
+      await choose.nth(1).click()
+      await options.nth(1).getByRole('button', { name: /Annuler/ }).click()
+      assert(await choose.first().isDisabled())
+      await active.locator('.option-choice a').first().click()
+      await active.locator('[data-view=program]').waitFor()
+      const choice = id => active.locator('[id="select-' + id + '"]')
+      assert.equal(await choice(housing.id).inputValue(), housing.options[0].id)
+      assert.equal(await active.locator('.choice-row select').count(), themes.length)
+      await navigate('comparaison')
+      const compare = active.locator('[data-view=compare]')
+      await compare.locator('.compare-load').first().waitFor()
+      const views = compare.locator('.comparison-tabs a')
+      await views.first().press('ArrowRight')
+      assert(await views.last().evaluate(el => el === document.activeElement))
+      await page.keyboard.press('ArrowLeft')
+      assert(await views.first().evaluate(el => el === document.activeElement))
+      assert.equal(await compare.locator('.macro-chart:visible').count(), 0)
+      assert.equal(await compare.locator('.compare-load').count(), programs.length)
+      await compare.locator('.compare-filter summary').click()
+      const checks = compare.locator('.compare-filter input')
+      await checks.last().uncheck()
+      assert.equal(await compare.locator('.compare-load').count(), programs.length - 1)
+      await checks.last().check()
+      await compare.locator('.compare-filter summary').click()
+      await snapshot('03-comparaison')
+      await compare.locator('.compare-choices').first().click()
+      await dialog.locator('a[href^="#theme/"]').first().waitFor()
+      assert.equal(await dialog.locator('a[href^="#theme/"]').count(), themes.length)
+      await page.keyboard.press('Escape')
+      await dialog.waitFor({ state: 'hidden' })
+      await compare.locator('.compare-load').first().click()
+      await dialog.waitFor()
+      await dialog.getByRole('button', { name: 'Annuler' }).click()
+      assert.equal(await choice(housing.id).inputValue(), housing.options[0].id)
+      const presets = active.locator('[data-preset]')
+      for (const preset of programs.toReversed()) {
+        const card = presets.filter({ hasText: preset.name })
+        await button(/Changer de scénario/).click()
+        await card.click()
+        await confirmPreset(preset)
+      }
+      await snapshot('04-programme')
+      const balance = active.locator('[data-balance]')
+      const base = programs[0].budget.solde_net.central
+      const unit = active.locator('.annual-unit select').first()
+      const initial = await balance.innerText()
+      for (const [id, factor] of Object.entries({ households: 1e9, budget: 100, gdp: 100 })) {
+        await unit.selectOption(id)
+        const amount = base * factor / references[id].value
+        const signed = amount.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: 'exceptZero' })
+        assert(normalize(await balance.innerText()).includes(normalize(signed)), id)
+        assert.equal(await balance.getAttribute('data-balance'), String(base))
+        assert.equal(await choice(housing.id).inputValue(), programs[0].selection[housing.id])
+      }
+      await navigate('comparaison')
+      assert.equal(await active.locator('.annual-unit select:visible').first().inputValue(), 'gdp')
+      await navigate('programme')
+      await unit.selectOption('native')
+      assert.equal(await balance.innerText(), initial)
+      await balance.click()
+      await active.locator('.annual-range').waitFor()
+      await active.locator('.more-budget').click()
+      const panel = active.locator('.programme-panel')
+      const allocations = panel.locator('.annual-split').first().locator('[data-allocation]')
+      assert.equal(await allocations.count(), 3)
+      const calculation = panel.locator('a[href="#methode/calcul"]')
+      await calculation.click()
+      await active.locator('.method-page').waitFor()
+      await page.locator('.return-path button').click()
+      await calculation.waitFor()
+      assert(await calculation.evaluate(el => document.activeElement === el))
+      await active.locator('.choice-row select').first().selectOption({ index: 0 })
+      const blocking = active.locator('[data-kind=conflit]')
+      assert(Number(await blocking.locator('b').textContent()) > 0)
+      await blocking.click()
+      await panel.locator('details[open]').first().waitFor()
+      await panel.locator('h2').scrollIntoViewIfNeeded()
+      await snapshot('04-conflits')
+      const dossier = panel.locator('details[open] a[href^="#theme/"]').first()
+      await dossier.click()
+      await active.locator('[data-view=reader]').waitFor()
+      await page.locator('.return-path button').click()
+      await dossier.waitFor()
+      assert(await dossier.evaluate(el => document.activeElement === el))
+      await button(/Annuler la modification/).click()
+      assert.equal(await balance.innerText(), initial)
+      assert.equal(await blocking.locator('b').textContent(), '0')
+      await button(/Tout effacer/).click()
+      await dialog.locator('button.primary').click()
+      assert.equal(await active.locator('[data-balance]').count(), 0)
+      await button(/Commencer librement/).click()
+      assert(await page.evaluate(() => document.activeElement?.matches('.choice-row select')))
+      await button(/Partir d’un scénario/).click()
+      await presets.first().click()
+      await confirmPreset(programs[0])
+      await page.reload()
+      await active.locator('[data-view=program]').waitFor()
+      assert.equal(await active.locator('[data-balance]').count(), 0)
+      assert.equal(await unit.inputValue(), 'native')
+      assert.equal(await page.evaluate(() => Object.keys(localStorage).length), 1)
+      await view('comparaison/stress-test', '.macro-controls')
+      await snapshot('05-stress-test')
+      const controls = active.locator('.macro-controls select')
+      assert.equal(await controls.count(), 4)
+      const rows = active.locator('.macro-data tbody tr')
+      for (const program of comparison.programs) {
+        await controls.nth(0).selectOption(program.id)
+        assert.equal(await active.locator('.macro-chart path[data-line]').getAttribute('data-line'), program.id)
+        for (const metric of ['dette_pib_pct', 'deficit_pib_pct']) {
+          await controls.nth(1).selectOption(metric)
+          for (const [shock, years] of Object.entries(program.simulation.chemins)) {
+            await controls.nth(2).selectOption(shock)
+            assert.deepEqual((await rows.locator('td').allTextContents()).map(normalize),
+              years.map(row => normalize(percent(row[metric]))), [program.id, metric, shock].join(' · '))
+          }
+        }
+        await controls.nth(3).selectOption('2028')
+        assert.equal(await rows.locator('[aria-pressed=true]').innerText(), '2028')
+        await rows.last().locator('button').click()
+        assert.equal(await controls.nth(3).inputValue(), '2032')
+        assert.equal(await active.locator('.macro-resource').count(), program.simulation.ressources.length)
+        assert.equal(await active.locator('.macro-gate').count(), program.conditions_suspensives.length)
+      }
+      const term = active.locator('.inline-glossary button:visible').first()
+      await term.focus()
+      await page.keyboard.press('Space')
+      assert.equal(await term.getAttribute('aria-expanded'), 'true')
+      await page.keyboard.press('Escape')
+      assert.equal(await term.getAttribute('aria-expanded'), 'false')
+      assert(await term.evaluate(el => el === document.activeElement))
+      for (const action of await active.locator('.compare-actions button:visible,.compare-note-link:visible').all()) {
+        await action.click()
+        await dialog.locator('.prose').first().waitFor()
+        await page.keyboard.press('Escape')
+        await dialog.waitFor({ state: 'hidden' })
+      }
+      await view('cockpit', '[data-view=cockpit]')
+      assert.equal(new URL(page.url()).hash, '#methode/audit')
+      const topics = active.locator('.topic-row')
+      assert.equal(await topics.count(), themes.length)
+      for (const theme of themes) {
+        const report = theme.audit.http
+        const row = active.locator('.topic-row[href="#methode/audit/' + theme.id + '"]')
+        assert((await row.innerText()).includes(report.accessibles + ' sur ' + report.total), theme.id)
+      }
+      const filter = active.locator('.check input')
+      await filter.check()
+      const incomplete = themes.filter(t => ['A_RENFORCER', 'A_REFAIRE'].includes(t.audit.verdict))
+      assert.equal(await topics.count(), incomplete.length)
+      if (!incomplete.length) await active.getByText('Aucun dossier à retravailler', { exact: false }).waitFor()
+      await filter.uncheck()
+      await view('carte', '[data-view=graph]')
+      assert.equal(new URL(page.url()).hash, '#methode/interdependances')
+      await snapshot('06-carte')
+      const graph = active.locator('[data-view=graph]')
+      await graph.locator('.graph-link-row').first().click()
+      await dialog.waitFor()
+      assert.equal(await dialog.locator('a[href^="#theme/"]').count(), 2)
+      await page.keyboard.press('Escape')
+      await graph.locator('select').first().selectOption({ index: 1 })
+      await graph.locator('select').last().selectOption({ index: 1 })
+      await graph.locator('.graph-reset').click()
+      await graph.locator('.graph-link-row').first().waitFor()
+      if (mobile) {
+        await graph.locator('.graph-zoom').click()
+        assert(await graph.locator('.graph-svg-scroll.zoomed').evaluate(el => el.scrollWidth > el.clientWidth))
+        await graph.locator('.graph-zoom').click()
+      }
+      await view('theme', '[data-view=themes]')
+      await view('theme/' + housing.id, '.reader-option')
+      await view('theme/' + housing.id + '/' + housing.options[1].id, '.reader-option')
+      await settle()
+      assert.equal(await page.evaluate(() => document.activeElement?.getAttribute('data-option')), housing.options[1].id)
+      await active.locator('.reader-audit').click()
+      await active.locator('.audit-links').waitFor()
+      await page.goBack()
+      await active.locator('.reader-audit').waitFor()
+      await settle()
+      assert(await active.locator('.reader-audit').evaluate(el => el === document.activeElement))
+      await view('theme', '[data-view=reader]')
+      assert.equal(new URL(page.url()).hash, '#theme/' + housing.id)
+      await view('theme/inconnu', '[data-view=missing]')
+      assert.equal(await active.locator('a').count(), 2)
+      await view('theme/' + housing.id + '/inconnue', '[data-view=missing]')
+      await view('accueil', '.cover')
+      await page.locator('.mode').click()
+      for (const [path, selector] of [
+        ['themes', '.theme-index'], ['theme/' + housing.id, '.reader-option'],
+        ['programme', '.choice-row'], ['comparaison', '.compare-titles'],
+        ['comparaison/stress-test', '.macro-chart'], ['methode/interdependances', '[data-view=graph]'],
+        ['methode/audit', '.check input'], ['accueil', '.doors'],
+      ]) {
+        await view(path, selector)
+        await verify(path + ' sombre')
+        await page.setViewportSize({ width: Math.floor(viewport.width / 2), height: Math.floor(viewport.height / 2) })
+        await verify(path + ' sombre · zoom 200 %')
+        await page.setViewportSize(viewport)
+      }
+      await page.locator('.mode').click()
+      await page.reload()
+      await active.locator('.cover').waitFor()
+      fault = true
+      await page.route('**/data/relations.json', route => route.fulfill({ status: 503 }), { times: 1 })
+      await navigate('programme')
+      await active.getByRole('alert').waitFor()
+      assert((await active.getByRole('alert').innerText()).includes('relations.json'))
+      await button('Réessayer').click()
+      await active.locator('[data-view=program]').waitFor()
+      fault = false
+      await view('theme', '[data-view=themes]')
     } catch (error) {
-      console.error(JSON.stringify(results, null, 2))
+      console.error(JSON.stringify({ ...results, route: page.url(), size }, null, 2))
       throw error
     } finally {
       await page.close()

@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState, type KeyboardEvent } from 'react'
-import { Heading, Modal, PoleMark, ThemeLink, ThemeSelect, data, themeById, themesIn, useNarrow, variantNames } from './shared'
+import { Modal, PoleMark, ThemeLink, ThemeSelect, data, themeById, themesIn, useNarrow, variantNames } from './shared'
 import { kinds, kindNames } from './engine'
 import type { Edge, Kind, Relations } from './types'
 import './graph.css'
@@ -210,11 +210,19 @@ export function Graph({ relations }: { relations: Relations }) {
     requestAnimationFrame(() => opener.current?.focus())
   }
   const selected = chosen?.links[chosen.index]
+  const list = <>
+    {available && filtered.length > 0 && <section className="graph-relation-list" aria-labelledby="graph-list-title">
+      <h2 id="graph-list-title">Liste des relations</h2>
+      <LinkList links={filtered} page={page} setPage={setPage} open={open} name="Relations entre thèmes" />
+    </section>}
+    {filteredRequired.length > 0 && <details className="graph-prerequisites">
+      <summary>Prérequis de sélection ({number(filteredRequired.length)})</summary>
+      <p>Ces conditions se déclenchent si le thème cible n’a pas de variante retenue. Elles sont distinctes des conflits entre variantes.</p>
+      <LinkList links={filteredRequired} page={requiredPage} setPage={setRequiredPage} open={open} name="Prérequis de sélection" />
+    </details>}
+  </>
   return <section data-view="graph" className="vf-graph">
-    <Heading kicker="Analyse transversale">
-      Carte des interdépendances
-    </Heading>
-    {data.ready ? data.draft && <p className="notice">Synthèse de travail · Relations provisoires.</p>
+    {data.ready ? data.draft && <p className="notice">Provisoire · Les relations peuvent évoluer.</p>
       : <p className="notice">Matrice consolidée indisponible. Les liens extraits des manifestes restent consultables lorsqu’ils sont disponibles.</p>}
     <div className="graph-overview" aria-label="Relations disponibles du corpus">
       <div className="graph-overview-total">
@@ -248,10 +256,11 @@ export function Graph({ relations }: { relations: Relations }) {
     </section>
     <div className="graph-result-line" role="status">
       <strong>{available ? `${number(filtered.length)} relation${filtered.length === 1 ? '' : 's'}` : 'Analyse indisponible'}</strong>
-      {available && <span> · {number(activeThemes.size)} thème{activeThemes.size === 1 ? '' : 's'} concerné{activeThemes.size === 1 ? '' : 's'}</span>}
+      {available && <span> · {number(activeThemes.size)} thème{activeThemes.size === 1 ? '' : 's'} concerné{activeThemes.size === 1 ? '' : 's'} · {filteredRequired.length} prérequis</span>}
     </div>
     {!available && <p className="notice">Les données relationnelles du corpus sont indisponibles.</p>}
-    {available && filtered.length === 0 && <p className="graph-empty">Aucun lien pour ces filtres. {hasFilters && <button className="plain" onClick={reset}>Voir toutes les relations</button>}</p>}
+    {available && filtered.length === 0 && filteredRequired.length === 0 && <p className="graph-empty">Aucun lien pour ces filtres. {hasFilters && <button className="plain" onClick={reset}>Voir toutes les relations</button>}</p>}
+    {mobile && list}
     {available && filtered.length > 0 && <div className={`graph-map ${allBundles && bundles.length > 30 ? 'is-dense' : ''}`}>
       <div className="graph-map-heading">
         <div>
@@ -336,15 +345,7 @@ export function Graph({ relations }: { relations: Relations }) {
         </aside>
       </div>
     </div>}
-    {available && filtered.length > 0 && <section className="graph-relation-list" aria-labelledby="graph-list-title">
-      <h2 id="graph-list-title">Liste des relations</h2>
-      <LinkList links={filtered} page={page} setPage={setPage} open={open} name="Relations entre thèmes" />
-    </section>}
-    {filteredRequired.length > 0 && <details className="graph-prerequisites">
-      <summary>Prérequis de sélection ({number(filteredRequired.length)})</summary>
-      <p>Ces conditions se déclenchent si le thème cible n’a pas de variante retenue. Elles sont distinctes des conflits entre variantes.</p>
-      <LinkList links={filteredRequired} page={requiredPage} setPage={setRequiredPage} open={open} name="Prérequis de sélection" />
-    </details>}
+    {!mobile && list}
     {selected && <Modal title="Détail de la relation" close={close}>
         <Nature kind={selected.edge.kind} prerequisite={selected.prerequisite} />
         <div className="graph-detail-pair">

@@ -1,0 +1,129 @@
+.theme-search, .theme-tools, .option-actions, .document-actions, .dossier-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: end;
+}
+.theme-search { margin: 28px 0 8px }
+.theme-search .field { width: min(100%, 560px) }
+.theme-index [role="status"] { color: var(--muted); margin: 0 0 28px }
+.theme-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 64px }
+.theme-groups h2 { display: flex; align-items: center; gap: 14px; margin-bottom: 12px }
+.theme-groups .pole-mark { width: 30px; height: 30px; flex: none; color: var(--accent) }
+.theme-groups a {
+  display: grid; grid-template-columns: 2em minmax(0,1fr) 1.5em; gap: 8px; align-items: baseline;
+  padding: 14px 0; border-top: 1px solid var(--line); font-size: 17px; font-weight: 600; color: var(--ink);
+}
+.theme-groups a span:first-child { font-size: 14px; color: var(--muted); font-weight: 400 }
+.theme-groups a span:last-child { text-align: right; color: var(--accent) }
+.theme-groups a:hover { color: var(--accent) }
+.reader, .theme-index, .reader :is(.field, button, select, div, section) { min-width: 0; overflow-wrap: anywhere }
+.reader :is(button, select, .field), .theme-index input { max-width: 100% }
+.reader button, .theme-index button { min-height: 44px }
+.reader summary small { margin-left: 8px; font-size: 13px }
+.theme-tools { justify-content: space-between; align-items: center; margin-bottom: 24px }
+.theme-tools a, .reader-audit { display: inline-flex; align-items: center; min-height: 44px }
+.theme-tools .field { width: min(100%, 390px) }
+.reader > header { margin-bottom: 32px }
+.reader > header .kicker { margin-bottom: 8px }
+.theme-statement { max-width: 75ch; font: 19px/1.65 var(--serif); margin: 12px 0 24px }
+.theme-facts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); column-gap: 24px; margin: 12px 0 }
+.theme-facts > div {
+  padding: 16px 0; display: flex; flex-direction: column; border-top: 2px solid var(--accent);
+  gap: 8px; font-size: 15px; color: var(--muted);
+}
+.theme-facts strong { font: 600 25px/1.25 var(--serif); color: var(--ink) }
+.theme-facts .long-fact { font-size: 19px; line-height: 1.45 }
+.theme-facts small { margin-top: auto }
+.theme-facts small a, .theme-source a { text-decoration: underline }
+.reader h2:not(.prose h2) { margin-top: 36px }
+.document-actions { margin: 16px 0; gap: 12px }
+.theme-sources select { width: min(100%, 300px) }
+.theme-source { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; border-bottom: 1px solid var(--line); padding-block: 12px }
+.theme-source a { flex: 1 1 40ch }
+.theme-sources { padding-bottom: 24px }
+.option-actions { margin-top: 18px; justify-content: space-between }
+.option-actions .field { width: min(100%, 460px) }
+.option-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 24px; margin-top: 24px }
+.reader-option { display: grid; grid-template-rows: subgrid; grid-row: span 12; border-top: 2px solid var(--accent); min-width: 0; scroll-margin-top: 24px }
+.reader-option.retained { border-top: 4px solid var(--accent) }
+.option-title { display: grid; grid-template-rows: auto 1fr auto; justify-items: start; padding: 16px 0 4px; gap: 8px }
+.option-title h3 { font-size: 24px }
+.option-vision { padding-bottom: 16px }
+.option-vision p { margin-bottom: 0 }
+.option-profiles { display: grid; grid-template-rows: subgrid; grid-row: span 6; margin: 0 }
+.option-profiles dt, .option-risk b, .option-price b { border-top: 1px solid var(--line); padding-top: 14px; font-weight: 650; display: block }
+.option-profiles dd { margin: 6px 0 16px }
+.option-profiles dd p { margin-top: 0 }
+.option-risk p, .option-price p { margin: 6px 0 16px }
+.option-price .annual-balance { display: block; margin-block: 8px 18px }
+.option-risk { color: var(--ink) }
+.option-choice { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 20px }
+.option-choice p { color: var(--muted); margin: 0; font-size: 14px }
+.option-choice p:empty { display: none }
+.option-choice a { padding-block: 10px }
+.option-evidence { margin-block: 8px 36px; font-size: 15px }
+.option-evidence h4 { font-size: 22px; margin-bottom: 12px }
+.option-evidence h5 { font: 600 18px/1.3 var(--serif); margin: 18px 0 8px }
+.option-evidence ul { padding-inline-start: 20px }
+.option-evidence li { margin-bottom: 10px }
+.option-evidence details[open] { padding-bottom: 12px }
+.option-evidence summary { min-height: 48px; color: var(--accent) }
+.reader-option [tabindex="-1"] { scroll-margin-top: 24px }
+.reading, .document-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 26%); gap: 32px; align-items: start }
+.document-split { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) }
+.dossier-tools, .reader-critique > header {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky;
+  top: 0; z-index: 3; background: var(--paper); padding-block: 12px; border-bottom: 1px solid var(--line);
+}
+.reader-critique > header { background: var(--surface) }
+.reader-critique > header h2:not(.prose h2) { font-size: 24px; margin-top: 0 }
+.reader-critique { background: var(--surface); padding: 0 20px 24px; max-height: calc(100dvh - 106px); overflow: auto; overscroll-behavior: contain }
+.reader-documents > .reader-critique { margin: 20px 0 }
+.document-split > .reader-critique, .reading > .toc { position: sticky; top: 88px }
+.toc { max-height: calc(100dvh - 108px); overflow: auto; padding: 8px 8px 8px 4px }
+.toc .kicker { margin-bottom: 10px }
+.toc button.plain { text-align: left; color: var(--muted); font-size: 14px; display: block; width: 100%; overflow-wrap: anywhere }
+.toc button.depth-3 { padding-left: 12px; font-size: 13px; font-weight: 400 }
+.toc button[aria-current] { color: var(--accent); font-weight: 700 }
+.toc select { display: none }
+.prose { font: 18px/1.7 var(--serif); max-width: min(70ch,100%); min-width: 0; overflow-wrap: anywhere }
+.prose > *, .prose [id] { scroll-margin-top: 100px }
+.prose h2, .prose h3, .prose h4 { margin: 1.3em 0 .5em }
+.prose h4 { font-size: 19px }
+.prose ol, .prose ul { padding-inline-start: 1.4em }
+.prose blockquote { color: var(--muted); margin-inline: 0; border-left: 3px solid var(--accent); padding-inline-start: 18px }
+.prose .critique-status { color: var(--muted); font: 14px/1.5 'Segoe UI', sans-serif }
+.prose pre { white-space: pre-wrap }
+.prose code { font-size: .82em }
+.prose a { text-decoration: underline }
+.prose td, .prose th { min-width: 125px; overflow-wrap: anywhere }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 30px 0 }
+
+@media (max-width: 1160px) {
+  .option-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px }
+}
+@media (max-width: 1000px) {
+  .reading { display: flex; flex-direction: column; gap: 12px }
+  .reading > .toc { position: static; order: -1; width: 100%; padding: 4px; max-height: none }
+  .toc div { display: none }
+  .toc select { display: block; width: 100% }
+}
+@media (max-width: 740px) {
+  .theme-groups, .theme-facts, .option-grid { grid-template-columns: minmax(0, 1fr); gap: 0 }
+  .theme-groups section { margin-bottom: 28px }
+  .theme-search, .option-actions, .theme-tools { gap: 8px }
+  .theme-tools .field, .option-actions .field, .document-actions button { width: 100% }
+  .theme-facts > div { gap: 4px; padding: 12px 0; border-top-width: 1px }
+  .theme-facts strong { font-size: 21px }
+  .theme-facts .long-fact { font-size: 18px }
+  .theme-statement, .prose { width: 100%; font-size: 17px }
+  .reader-option, .option-profiles { display: block }
+  .reader-option { margin-bottom: 20px }
+  .dossier-tools { flex-direction: column; align-items: start; position: static }
+  .document-actions { gap: 8px }
+  .theme-source { display: grid; grid-template-columns: minmax(0, 1fr) }
+}
+@media (max-height: 520px) {
+  .dossier-tools, .document-split > .reader-critique, .reading > .toc { position: static; max-height: none }
+}

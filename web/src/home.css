@@ -1,0 +1,72 @@
+.mast-inner .mode { min-width: 44px }
+.mast-inner nav .method-link { font-weight: 400; font-size: 14px }
+.menu .current-view { font-weight: 400; color: var(--muted) }
+.menu-icon { font-size: 20px; line-height: 1 }
+footer { flex-wrap: wrap; column-gap: 24px }
+footer a, .trust a { display: inline-flex; min-height: 44px; align-items: center }
+footer a { margin-left: auto }
+.return-path { margin-bottom: 20px }
+.return-path button.plain { text-align: left; font-size: 15px }
+.cover { padding-top: clamp(24px, 6vh, 68px) }
+.promise h1 { font-size: clamp(36px, 3.8vw, 52px); line-height: 1.12; text-wrap: balance }
+.promise p {
+  color: var(--muted); font: 400 clamp(23px, 2.4vw, 32px)/1.4 var(--serif);
+  letter-spacing: -.018em; margin: 18px 0 0;
+}
+.promise p span { display: block }
+.doors {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px;
+  margin: clamp(44px, 7vh, 72px) 0 36px;
+}
+.doors > a, .subject-door {
+  display: grid; grid-template-columns: minmax(0,1fr) auto; align-content: start; gap: 12px;
+  border-top: 2px solid currentColor; padding-block: 22px; color: var(--ink);
+}
+.subject-door > a {
+  display: flex; justify-content: space-between; gap: 12px; color: inherit; grid-column: 1/-1;
+}
+.doors > a:hover, .doors > a:focus-visible, .subject-door > a:hover, .subject-door > a:focus-visible {
+  color: var(--accent); text-decoration: none;
+}
+.subject-door .help a { text-decoration: underline; text-decoration-color: var(--line) }
+.subject-door .help a:hover { text-decoration-color: currentColor }
+.doors strong { font: bold clamp(24px, 2vw, 30px)/1.15 var(--serif); letter-spacing: -.025em }
+.doors .direction { color: var(--accent); font: 26px/1.1 var(--serif) }
+.doors .help { grid-column: 1/-1; color: var(--muted); max-width: 37ch }
+.trust {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0 32px; border-top: 1px solid var(--line);
+  padding-top: 12px; color: var(--muted); font-size: 15px;
+}
+.trust p { margin: 0 }
+.trust a { text-decoration: underline }
+@media (max-width: 980px) {
+  .mast-inner { flex-wrap: wrap; gap: 0 12px }
+  .menu.plain { min-width: 44px; flex-wrap: wrap; max-width: 100% }
+  .mast-inner nav.opened { max-height: calc(100dvh - 112px); overflow-y: auto }
+  .mast-inner nav .method-link { font-size: 16px }
+  .doors { gap: 20px }
+}
+@media (max-width: 760px) {
+  .cover { padding-top: 6px }
+  .promise h1 { font-size: clamp(32px, 8.5vw, 36px) }
+  .promise p { font-size: 19px; line-height: 1.4; margin-top: 12px }
+  .promise p span + span { margin-top: 6px }
+  .doors { grid-template-columns: minmax(0, 1fr); gap: 0; margin: 28px 0 12px }
+  .doors > a, .subject-door { padding-block: 16px 20px; gap: 6px 12px; border-top-width: 1px }
+  .doors .help { font-size: 15px; line-height: 1.45; max-width: none }
+  .trust { font-size: 14px }
+  footer a { margin-left: 0 }
+  .mast-inner .menu.plain { font-size: 14px; gap: 6px }
+  .menu .current-view { max-width: 9em; text-align: left }
+  .mast-inner .brand { min-height: 44px }
+}
+@media (max-width: 450px) {
+  .mast-inner { gap: 0 8px }
+  .mast-inner .brand { font-size: 22px }
+  .menu .current-view { max-width: 6.5em }
+}
+@media (max-width: 360px) {
+  .mast-inner .brand { font-size: 20px }
+  .mast-inner .menu.plain { font-size: 13px }
+  .menu .current-view { max-width: 5.2em; overflow-wrap: anywhere }
+}

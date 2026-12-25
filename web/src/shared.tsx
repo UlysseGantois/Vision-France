@@ -1,15 +1,12 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import catalog from './generated/catalog.json'
-import type { Budget, Catalog, Coverage, Source, Theme, Verdict } from './types'
-import { flowNames, levels } from './engine'
+import type { Catalog, Coverage, Source, Theme, Verdict } from './types'
 
 export const data = catalog as Catalog
 export const themeById = Object.fromEntries(data.themes.map(t => [t.id, t]))
 export const variantNames = Object.fromEntries(data.themes.flatMap(t => t.options.map(o => [o.id, o.name])))
 export const themesIn = (pole: string) => data.themes.filter(t => t.pole === pole)
 export const num = (x: number, precision = 2) => x.toLocaleString('fr-FR', { minimumFractionDigits: precision, maximumFractionDigits: precision })
-export const amount = (x: number) => x.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 9, signDisplay: 'exceptZero' })
-export const roundedAmount = (x: number) => x.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: 'exceptZero' })
 export const rate = (http: Coverage) => http.taux == null ? 'Non mesuré' : num(100 * http.taux, 1) + ' %'
 export const clean = (key: string) => key.replaceAll('_', ' ')
 export const verdicts = { SOLID: 'Solide', A_RENFORCER: 'À renforcer', A_REFAIRE: 'À refaire' }
@@ -50,31 +47,14 @@ export function Reference({ source }: { source: Source }) {
     : <span>{source.source}</span>
 }
 
-export function BudgetTable({ value }: { value: Budget }) {
-  const keys = Object.keys(flowNames) as (keyof Budget)[]
-  const precise = keys.some(k => levels.some(l => amount(value[k][l]) !== roundedAmount(value[k][l])))
-  return <div className="budget-table" role="region" aria-label="Budget en milliards d’euros">
-    <table><thead><tr><th>Md€ / an</th><th>Min.</th><th>Central</th><th>Max.</th></tr></thead>
-      <tbody>{keys.map(k =>
-        <tr key={k}><th scope="row">{flowNames[k]}</th>{levels.map(l =>
-          <td key={l} title={amount(value[k][l])} className={l === 'central' ? 'strong' : ''}>{roundedAmount(value[k][l])}</td>)}</tr>)}</tbody>
-    </table>
-    {precise && <details><summary>Montants sans arrondi</summary>
-      {keys.map(k => <p key={k}><b>{flowNames[k]}</b><br/>
-        Min. {amount(value[k].min)} · Central {amount(value[k].central)} · Max. {amount(value[k].max)}
-      </p>)}
-    </details>}
-  </div>
-}
-
 export function Draft() {
   if (!data.ready) return <p className="notice">Synthèse indisponible. Les corrections et les scénarios requièrent les fichiers consolidés.</p>
-  return data.draft ? <p className="notice">Synthèse de travail · Les scénarios et les arbitrages restent provisoires.</p> : null
+  return data.draft ? <p className="notice">Provisoire · Les scénarios et leurs arbitrages peuvent évoluer.</p> : null
 }
 
 export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const node = ref.current!
     node.showModal()
     return () => node.close()
@@ -96,7 +76,13 @@ export function ThemeSelect({ value, onChange, global = false }: { value: string
 }
 
 const cache = new Map<string, unknown>()
-export function Resource<T>({ file, children }: { file: string; children: (value: T) => ReactNode }) {
+const resources: Record<string, string> = {
+  comparison: 'Comparaison des scénarios', relations: 'Relations entre les options',
+  register: 'Registre de financement', book: 'Texte des scénarios',
+}
+export function Resource<T>({ file, children, fallbackTitle }: {
+  file: string; children: (value: T) => ReactNode; fallbackTitle?: string
+}) {
   const [version, retry] = useState(0)
   const [failed, setFailed] = useState('')
   const [ready, setReady] = useState('')
@@ -115,10 +101,13 @@ export function Resource<T>({ file, children }: { file: string; children: (value
     return () => controller.abort()
   }, [file, version])
   if (cache.has(file) || ready === file) return <>{children(cache.get(file) as T)}</>
-  if (failed === file) return <div role="alert">Lecture impossible de {file}.json. <button onClick={() => {
+  const heading = fallbackTitle && <h1>{fallbackTitle}</h1>
+  if (failed === file) return <>{heading}<div role="alert">
+    <p>{themeById[file]?.title ?? resources[file] ?? 'Document'} · Chargement impossible.</p>
+    <button onClick={() => {
     setFailed(''); retry(v => v + 1)
-  }}>Réessayer</button></div>
-  return <p role="status">Chargement…</p>
+  }}>Réessayer</button> <small>Fichier concerné · {file}.json</small></div></>
+  return <>{heading}<p role="status">Chargement…</p></>
 }
 
 export function ThemeLink({ theme }: { theme: Theme }) {
