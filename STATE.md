@@ -1,6 +1,6 @@
 # Vision France · État du projet au 25 décembre 2026
 
-**L’application V2 permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** Le corpus analytique de référence (`7a1bfa9`) et ses comptes 2027–2032 restent intacts et reproductibles ; la couche politique (`politique/`) et l’interface V2 (Phases −1 à 3) sont achevées et commitées (`b02167b`) sur la branche `feat/v2-recadrage-ux-politique`, en attente de test humain avant fusion sur `main`. Le cadrage V3 est préparé dans [ROADMAP.md](ROADMAP.md) (aucune implémentation V3 engagée).
+**L’application V2 permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** Le corpus analytique de référence (`7a1bfa9`) et ses comptes 2027–2032 restent intacts et reproductibles ; la couche politique (`politique/`) et l’interface V2 (Phases −1 à 3) sont achevées, validées (`b02167b`) et fusionnées sur `main`. Le cadrage V3 est consolidé dans [ROADMAP.md](ROADMAP.md) pour la branche `feat/v3-extension-spectre` (aucune implémentation V3 engagée).
 
 [Guide de lecture](README.md) · [Reproduire les contrôles](TECHNICAL.md) · [Comprendre les versions](HISTORIQUE.md)
 
@@ -65,6 +65,6 @@ Les **61 incidents** regroupent les deux dernières lignes. Aucun lien n’a ét
 
 ## Priorités proposées
 
-1. **Valider la V2 en test humain et fusionner sur `main`.** Vérifier les parcours citoyens (masquage par défaut, Panorama 18×10, mixage, Boussole, carte 2D et liste accessible) avant d’engager toute V3.
+1. **Surveiller la publication V2 sur `main`.** Vérifier en production les parcours citoyens (masquage par défaut, Panorama 18×10, mixage, Boussole, carte 2D et liste accessible).
 2. **Tester les hypothèses qui changent une décision.** Commencer par les 32 conditions prioritaires du [registre](synthese/registre-financement.md). Pour chacune, identifier le responsable, la pièce attendue, l’échéance et la mesure de repli. Faire vérifier les recettes les plus sensibles et la charge par catégorie de ménage.
 3. **Préparer la V3 (hors périmètre V2).** Intégrer les grandes propositions hors-spectre dans de nouvelles variantes sectorielles (et actualiser la matrice d’interdépendances), suivre l’actualisation des programmes 2027, et distinguer les règles d’organisation des hypothèses de calcul dans les empreintes.

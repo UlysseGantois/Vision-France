@@ -7,9 +7,10 @@
   "scripts": {
     "launch": "npm install --no-fund --no-audit && npm run dev",
     "launch:production": "npm install --no-audit --no-fund && npm run build && npm run preview -- --open",
-    "data": "uv run --no-sync python scripts/build_data.py",
+    "data": "node scripts/run-data.mjs",
     "dev": "npm run data && vite --configLoader runner --host 127.0.0.1 --open",
     "build": "npm run data && tsc --noEmit && vite build --configLoader runner",
+    "build:cf": "bash scripts/build-cloudflare.sh",
     "preview": "vite preview --configLoader runner --host 127.0.0.1",
     "pretest": "npm run data",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
