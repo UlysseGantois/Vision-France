@@ -1,0 +1,391 @@
+{
+  "P05a0fa53dc": {
+    "r1": "non_transferable",
+    "motif_r1": "Le déploiement de petits réacteurs étend le périmètre industriel au-delà des six EPR2 financés en série. Les contrats aux entreprises ajoutent un engagement commercial distinct.",
+    "niveau2": false,
+    "motif_n2": "La prolongation et le renouvellement prolongent la logique de continuité du parc. Ni la taille des unités ni la durée des contrats ne définissent un nouvel arbitrage entre filières.",
+    "mesures": [
+      {
+        "id": "P05a0fa53dc-1",
+        "finalite": "Maintenir la production nucléaire existante",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Réacteurs nucléaires en exploitation",
+        "regle_decision": "Prolonger le fonctionnement jusqu’à 60 ans",
+        "echelle": "Nationale, par réacteur",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La revue par paire concerne les nouveaux chantiers. La maintenance et le maintien des unités aptes ne fixent aucun âge cible de prolongation du parc existant.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P05a0fa53dc-2",
+        "finalite": "Renouveler et diversifier le parc nucléaire",
+        "instrument": "investissement_public",
+        "cible_ou_assiette": "EPR de nouvelle génération et petits réacteurs",
+        "regle_decision": "Construire les EPR et déployer aussi de petites unités",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "La construction de nouveaux EPR correspond à la série industrielle et à son financement. Le déploiement de petites unités constitue un second programme absent des commandes par paires. Chaque filière reçoit deux quarts.",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 2,
+          "HS_etabli": 2
+        }
+      },
+      {
+        "id": "P05a0fa53dc-3",
+        "finalite": "Donner de la visibilité aux entreprises sur leur approvisionnement",
+        "instrument": "incitation_marche",
+        "cible_ou_assiette": "Contrats de fourniture énergétique aux entreprises",
+        "regle_decision": "Offrir une durée de trois à cinq ans",
+        "echelle": "Entreprises, périmètre géographique inconnu",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "L’offre vise les entreprises sur une durée déterminée. Les engagements industriels conditionnent la réservation de capacités et les adjudications longues répartissent les risques de production. Aucun ne règle ainsi la durée des offres de fourniture.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "P6854b3ed6a": {
+    "r1": "non_transferable",
+    "motif_r1": "La tranche gratuite, la reprise du capital d’Engie et la borne de fermeture par âge modifient les charges et les engagements par rapport à la sortie négociée sous condition de remplacement.",
+    "niveau2": true,
+    "motif_n2": "Le pôle public et coopératif permet d’instruire une règle de fourniture où les besoins essentiels ouvrent un droit gratuit et les coûts déterminent le tarif. Combiner retraits, dividende, réseaux et chaleur ne crée ni ce droit en volume ni cette règle tarifaire.",
+    "mesures": [
+      {
+        "id": "P6854b3ed6a-1",
+        "finalite": "Éliminer les fossiles et généraliser les renouvelables",
+        "instrument": "inconnu",
+        "cible_ou_assiette": "Ensemble des énergies fossiles et renouvelables",
+        "regle_decision": "Sortie des fossiles avant 2050 et intégralité renouvelable au plus tard en 2060",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "etiquette": "F2",
+        "motif": "Les dates et la part visée ne permettent pas de départager une interdiction, des contrats de remplacement ou un prix carbone. Le bilan horaire de retrait des centrales ne se déduit pas de ces objectifs.",
+        "parts": {
+          "F2": 4
+        },
+        "champ_manquant": "instrument",
+        "citation": "Sortir des énergies fossiles avant 2050 et atteindre 100 % d’énergies renouvelables au plus tard en 2060"
+      },
+      {
+        "id": "P6854b3ed6a-2",
+        "finalite": "Organiser la sortie du nucléaire",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Programme EPR2 et centrales existantes",
+        "regle_decision": "Arrêter le programme et fermer progressivement chaque centrale au plus tard à 60 ans",
+        "echelle": "Nationale, par centrale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "L’arrêt du nouveau programme rejoint la sortie des engagements EPR2 à négocier. Pour les centrales en service, la limite d’âge impose une échéance que le test de remplacement raccordé ne prévoit pas. Deux quarts par décision.",
+        "parts": {
+          "contrats-flexibilite": 2,
+          "HS_etabli": 2
+        }
+      },
+      {
+        "id": "P6854b3ed6a-3",
+        "finalite": "Garantir les besoins essentiels et tarifer selon les coûts",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Première quantité d’énergie et consommation au-delà",
+        "regle_decision": "Gratuité initiale puis tarif réglementé fondé sur les coûts de production",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire",
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "L’offre prévisible aux usagers captifs ne fixe ni prix de production réglementé ni volume gratuit. Le dividende versé par personne est indépendant des quantités consommées.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P6854b3ed6a-4",
+        "finalite": "Organiser la maîtrise publique et coopérative de l’énergie",
+        "instrument": "organisation_etat",
+        "cible_ou_assiette": "EDF, coopératives locales et capital d’Engie",
+        "regle_decision": "Former un pôle public et reprendre le contrôle public d’Engie",
+        "echelle": "Nationale et locale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La planification des réseaux avec les collectivités et la gestion intercommunale de la chaleur ne regroupent pas ces opérateurs et ne changent pas la propriété d’Engie.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "P7a510b2295": {
+    "r1": "non_transferable",
+    "motif_r1": "Le remplacement des concessions par des droits de 70 ans modifie les conditions d’exploitation hydraulique. La suspension d’adjudications modifie aussi les engagements de soutien aux filières.",
+    "niveau2": false,
+    "motif_n2": "Une priorité aux installations existantes est plausible. Les trois décisions fixent séparément une durée, des droits et des suspensions, sans critère commun établi pour arbitrer le remplacement des capacités.",
+    "mesures": [
+      {
+        "id": "P7a510b2295-1",
+        "finalite": "Prolonger le service des centrales nucléaires",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Centrales nucléaires en service",
+        "regle_decision": "Viser 80 ans avec un contrôle tous les dix ans",
+        "echelle": "Nationale, par centrale",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La revue indépendante des paires en construction ne porte pas sur les centrales en service. L’objectif d’âge couplé à une périodicité de contrôle dépasse le simple maintien sous condition de sûreté.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P7a510b2295-2",
+        "finalite": "Pérenniser les droits des exploitants hydrauliques",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Concessions hydroélectriques des titulaires actuels",
+        "regle_decision": "Substituer des autorisations de 70 ans au bénéfice des exploitants en place",
+        "echelle": "Nationale, par installation",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire",
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La coordination des bassins concerne l’eau disponible. Les adjudications portent sur des services et des contrats. Aucune variante n’attribue aux titulaires en place un droit d’exploitation de cette durée.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P7a510b2295-3",
+        "finalite": "Freiner le soutien aux nouvelles capacités solaires et éoliennes en mer",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Appels d’offres photovoltaïques et éoliens en mer, avantages des nouvelles installations solaires",
+        "regle_decision": "Suspendre ces appels et retirer les avantages du nouveau solaire",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "reglementaire",
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "L’ouverture des adjudications et la coordination des parcs avec les lignes organisent leur réalisation. La suspension par technologie et le retrait d’avantages solaires appliquent une sélection distincte.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "P84ddd13a29": {
+    "r1": "non_transferable",
+    "motif_r1": "Huit EPR supplémentaires étendent explicitement l’assiette des engagements par rapport à la série de six. La tarification des importations diffère aussi du barème carbone national.",
+    "niveau2": false,
+    "motif_n2": "Des commandes supplémentaires et des sources locales peuvent prolonger la combinaison du nucléaire en série et de la chaleur territoriale. La mesure aux frontières n’établit pas de nouvelle règle commune de choix des investissements.",
+    "mesures": [
+      {
+        "id": "P84ddd13a29-1",
+        "finalite": "Accroître la capacité nucléaire future",
+        "instrument": "investissement_public",
+        "cible_ou_assiette": "Huit EPR en supplément des six prévus",
+        "regle_decision": "Engager dès cette décision une série additionnelle de huit unités",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "Le lancement groupé de nouveaux EPR reprend la commande industrielle en série. Le nombre d’unités et le périmètre de financement changent, sans autre instrument de construction indiqué.",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 4
+        }
+      },
+      {
+        "id": "P84ddd13a29-2",
+        "finalite": "Développer les ressources énergétiques locales",
+        "instrument": "inconnu",
+        "cible_ou_assiette": "Géothermie et biométhane avec collectivités et agriculteurs",
+        "regle_decision": "inconnu",
+        "echelle": "Locale",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "etiquette": "F2",
+        "motif": "La désignation des partenaires ne précise ni aide sur livraisons de chaleur, ni cofinancement d’ouvrages, ni contrat d’achat de gaz. Ces mécanismes ont des assiettes distinctes.",
+        "parts": {
+          "F2": 4
+        },
+        "champ_manquant": "instrument",
+        "citation": "Développer la géothermie et le biométhane avec les collectivités et les agriculteurs"
+      },
+      {
+        "id": "P84ddd13a29-3",
+        "finalite": "Accroître le signal carbone sur les importations",
+        "instrument": "diplomatie_ue",
+        "cible_ou_assiette": "Carbone des produits entrant aux frontières européennes",
+        "regle_decision": "Renforcer la tarification à l’entrée dans le marché européen",
+        "echelle": "Union européenne",
+        "contraintes_juridiques_r5": [
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le supplément national par produit et usage tient compte des quotas. Son articulation avec les marchés européens n’instaure pas de renforcement du prélèvement à la frontière sur les importations.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "P8f1945a6f8": {
+    "r1": "non_transferable",
+    "motif_r1": "La garantie nationale de prix et le monopole d’EDF déplacent le risque de fourniture. S’y ajoutent les petites unités et la suppression de soutiens aux installations renouvelables.",
+    "niveau2": true,
+    "motif_n2": "Le fournisseur public exclusif garantirait un prix national soustrait à la fixation européenne. Cette règle détermine qui fournit et qui porte le risque de prix. Aucune combinaison de contrats, de fiscalité carbone et de choix techniques ne confère cette exclusivité.",
+    "mesures": [
+      {
+        "id": "P8f1945a6f8-1",
+        "finalite": "Maîtriser nationalement le prix et la fourniture d’électricité",
+        "instrument": "monopole_public",
+        "cible_ou_assiette": "Production et distribution d’EDF, prix national de l’électricité",
+        "regle_decision": "Quitter la fixation européenne des prix, réserver production et distribution à EDF et garantir 110 €/MWh",
+        "echelle": "Nationale et européenne",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire",
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Les contrats longs organisent des adjudications ouvertes et le partage des risques. Aucune offre prévisible ne réserve toute la production et la distribution à EDF ni ne garantit ce prix national hors du mécanisme européen.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P8f1945a6f8-2",
+        "finalite": "Remplacer les centrales arrivant en fin de vie",
+        "instrument": "investissement_public",
+        "cible_ou_assiette": "EPR2 et petits réacteurs modulaires français",
+        "regle_decision": "Accélérer conjointement les deux filières de remplacement",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "La construction en série des EPR2 prépare le remplacement du parc, même si le calendrier d’accélération reste inconnu. Le déploiement de modules français requiert une autre filière. Deux quarts pour chacun des programmes.",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 2,
+          "HS_etabli": 2
+        }
+      },
+      {
+        "id": "P8f1945a6f8-3",
+        "finalite": "Retirer les soutiens à l’éolien et au solaire",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Décret de troisième programmation et aides d’État à l’installation d’éoliennes et de panneaux solaires",
+        "regle_decision": "Annuler le décret pour supprimer les aides concernées",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La déduction des subventions dans les tarifs évite de payer deux fois un ouvrage. Elle ne retire pas les aides à l’installation par annulation de la programmation.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "Peda1e0a9cb": {
+    "r1": "non_transferable",
+    "motif_r1": "La suppression de l’accise électrique et la réduction forfaitaire des taxes sur les carburants changent les recettes par rapport au supplément carbone par produit et usage. Les aides aux productions intermittentes disparaissent.",
+    "niveau2": false,
+    "motif_n2": "La suppression de la règle de marché laisse le mode de fixation suivant inconnu. Les baisses de taxes et retraits d’aides ne suffisent pas à établir une règle autonome d’allocation de l’électricité ou de formation des prix.",
+    "mesures": [
+      {
+        "id": "Peda1e0a9cb-1",
+        "finalite": "Alléger la fiscalité électrique",
+        "instrument": "fiscalite",
+        "cible_ou_assiette": "Accise sur l’électricité",
+        "regle_decision": "Ramener l’accise à zéro",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "couvert",
+        "motif": "La baisse distincte de l’accise électrique mobilise le même prélèvement sur la même énergie. La suppression porte cette baisse à son maximum et change le coût budgétaire.",
+        "parts": {
+          "dividende-climatique": 4
+        }
+      },
+      {
+        "id": "Peda1e0a9cb-2",
+        "finalite": "Réduire le prélèvement par litre de carburant",
+        "instrument": "fiscalite",
+        "cible_ou_assiette": "Taxes sur les carburants",
+        "regle_decision": "Abaisser les taxes de 40 centimes par litre",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La réduction uniforme par litre se distingue du supplément calculé selon produit, usage et quotas. La baisse d’accise prévue pour l’électricité repose sur une autre assiette.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Peda1e0a9cb-3",
+        "finalite": "Supprimer les soutiens aux productions intermittentes",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Aides publiques aux énergies intermittentes",
+        "regle_decision": "Mettre fin à toutes les aides sur critère d’intermittence",
+        "echelle": "Nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Les contrats de flexibilité achètent la disponibilité et corrigent les doubles rémunérations. Ils ne suppriment pas les soutiens sur le seul critère d’intermittence.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Peda1e0a9cb-4",
+        "finalite": "Modifier la formation européenne du prix de l’électricité",
+        "instrument": "diplomatie_ue",
+        "cible_ou_assiette": "Ordre de mérite du marché électrique européen",
+        "regle_decision": "Supprimer cette règle de classement, remplacement inconnu",
+        "echelle": "Union européenne",
+        "contraintes_juridiques_r5": [
+          "acte_ue_art_288_tfue"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La suppression cible une règle de marché identifiable. L’accès transfrontalier aux adjudications et le traitement contractuel des prix négatifs laissent ce classement intact.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  }
+}

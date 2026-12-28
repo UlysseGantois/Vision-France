@@ -1,0 +1,23 @@
+# Contrôles de la préparation V3-0.4
+
+## Examen documentaire
+
+Deux contextes isolés `quality-gate` de Codex ont vérifié séparément les neuf cas de chemins mixtes et les trois compressions, en lecture seule. Les recherches ont porté sur la pièce de chaque occurrence, le raisonnement qui lui est attaché et les extraits historiques pertinents. Le [registre](examen.json) restitue les objections avec leurs contre-exemples. Aucun avis ne vaut nouvelle notation ou réouverture d’une décision antérieure. Les onze réserves restent ouvertes.
+
+## Essai à blanc sur un atelier imaginaire
+
+L’[exercice](essais/fiction.json) comporte cinq situations construites pour provoquer des erreurs. Aucune mesure politique réelle n’a été transmise à un service externe dans cette préparation.
+
+1. **Avant révision.** [Gemini Neon High](essais/gemini.json) a appliqué le [guide d’essai](essais/guide-essai.md) aux cinq situations. [Claude Sonnet 5.5 High](essais/claude.md) a reçu les mêmes deux pièces pour une critique libre. Les deux lectures ont reconnu la condition commune de Z-5 tout en attribuant à l’acte générique un fondement précis. La réponse JSON satisfaisait pourtant les contrôles de citations. Claude a également demandé de distinguer calendrier et mode d’adoption, de préciser le traitement d’une liste de biens, des pronoms ambigus, de la compression et de l’instrument inconnu à égalité.
+2. **Après examen du [jury](jury.md).** La [version préparatoire](../../../../politique/v3/preparation04/aveugle/guide.md) conserve chaque option et la condition résiduelle qui empêche de la considérer comme acquise. [Codex](essais/codex.json) et [Gemini Neon High](essais/neon.json) l’ont appliquée en contextes neufs. Les deux réponses sont recevables en forme. En Z-5, chacune conserve deux branches, une loi commune et la condition non classée dans la seconde branche. Le refus de la loi bloque tout. Le refus de la première option laisse la seconde ouverte.
+3. **Limites observées.** En Z-1, l’ouverture obligatoire de discussions est décrite comme organisation de l’État par un lecteur et réglementation par l’autre. En Z-2, l’un conserve la prescription d’achat sans financement établi, l’autre laisse aussi le maintien de cette prescription inconnu. Aucun ne crée de coupe autonome. Cette convergence partielle ne suffit pas à affirmer que le sens des réponses est identique. Pour examiner ces cas, distinguer la personne qui organise et celle qui est obligée, puis la prescription initiale, son maintien après retrait et son exécution matérielle. Aucune réponse n’a été retouchée.
+
+Les cinq cas déclenchent une revue sous les règles de la préparation. Leur sélection délibérée empêche d’en extrapoler une fréquence. La capacité à répondre en entier au plus grand lot reste à vérifier. Les essais servent à tester les consignes, sans production d’un indicateur R4.
+
+## Provenance et limites des contrôles
+
+Les trois appels de génération par agy ont chacun utilisé un répertoire vide, une conversation distincte et un seul tour. Les événements observés sont limités à l’entrée et à la réponse. Les traces résumées conservent les consignes, les modèles, les compteurs et les empreintes des lectures [initiale](essais/gemini-trace.json), [critique](essais/claude-trace.json) et [révisée](essais/neon-trace.json). Des erreurs de syntaxe de lancement ont précédé le premier appel sans ouvrir de tour de génération. Le [dépôt Codex](essais/codex-trace.json) atteste les pièces et le contexte déclaré. Aucun compteur de jetons ni journal détaillé d’exécution n’est disponible pour ce dépôt.
+
+Un autre contrôle technique isolé en lecture seule a reproduit quatre lacunes. Les inventaires de sortie acceptaient des fichiers étrangers. Des textes vides et un booléen à la place du nombre de tours passaient les contrôles. La ponctuation permettait de maquiller un appui inconnu. Une espace pouvait distinguer artificiellement deux branches et un cumul sous exclusion pouvait contenir un seul niveau. Les [tests de préparation](../../../../tests/test_v30_preparation04.py) et [tests de trace](../../../../tests/test_v30_trace04.py) couvrent les corrections. Le [rejeu](../../../../scripts/v30_preparation04.py) refuse les résultats ou autorisations ajoutés au répertoire préparatoire. Il ne prouve ni l’exhaustivité des branches ni la pertinence d’un passage.
+
+Les manifestes en modes stricts, les alignements complets, la synthèse, le passage budgétaire, la simulation et l’agrégat ont été exécutés localement. Pas de nouveau balayage HTTP. Les tests web et les builds Vite et Cloudflare ont été exécutés localement, sans mise en ligne. Sous Windows, le second build utilise le répertoire `bin` de Git dans le PATH pour résoudre Bash.

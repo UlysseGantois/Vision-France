@@ -45,6 +45,29 @@ def headline(programs):
     return "\n".join(body)
 
 
+def neutralisations(programs):
+    rows = ["### Effet des neutralisations sur la demande intérieure", "",
+            SCALE + " Écart en 2032 entre le chemin central et un calcul qui réintroduirait "
+            "la seule ligne indiquée dans la demande, à budget direct identique. PIB et retour sur "
+            "prélèvements en Md€ 2026, dette en Md€ courants et en points de PIB. "
+            "Les effets sur les ratios ne s’additionnent pas.", "",
+            *header("Flux isolé", "Montant écarté en 2032", "Δ PIB", "Δ prélèvements", "Δ dette", "Δ points")]
+    labels = {"P1-03": "Mutualisation militaire", "P1-05": "Terrains", "P1-08": "Soins déjà couverts",
+              "P1-18": "Appel européen", "P2-18": "Dons extérieurs", "P3-18": "Convergence européenne",
+              "P3-12": "TVA sur achats publics"}
+    for p in programs:
+        for key, effects in p["simulation"]["neutralisations_2032"].items():
+            rows.append(line(key + " · " + labels.get(key, "Autres flux"), fr(effects["montant"], 3),
+                             *numbers(effects, "pib_reel", "retour_po", "dette", "dette_pib_pct", digits=3)))
+    rows += ["", "Le calcul ne présume aucun retour en commandes françaises des contributions et dons "
+             "extérieurs. Dans P3-18, la moitié des transferts finance l’accompagnement en France. "
+             "Acheter un terrain existant ne crée pas de production. Pour P1-08, la baisse des primes privées "
+             "compense exactement les remboursements de soins existants retirés des transferts. "
+             "La variation nette de cette correction symétrique est donc nulle. Pour P3-12, la TVA "
+             "sur les achats publics est retirée à la fois des achats réels et des prélèvements sur les ménages."]
+    return "\n".join(rows)
+
+
 def paths_table(sim):
     body = [*header("Exercice", "PIB réel", "PIB courant", "Recettes", "Dépenses", "Primaire",
                     "Intérêts", "Solde", "Solde / PIB", "Dette", "Dette / PIB")]
@@ -317,6 +340,7 @@ def verify(directory, audit, model, scenarios, coherence, book):
         require(headline(programs) in page and decisions(programs) in page, "Comparaison périmée")
     require(eu_table(programs) in coherence and risk_table(programs) in coherence,
             "Contrôles UE et sensibilités périmés")
+    require(neutralisations(programs) in coherence, "Neutralisations périmées")
     require(vat_test(programs) in coherence and cost_test(programs) in coherence,
             "Sensibilité TVA ou coûts périmée")
     for p in programs:

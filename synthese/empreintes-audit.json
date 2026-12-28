@@ -1,16 +1,16 @@
 {
   "source": "synthese",
-  "provisoire": true,
+  "provisoire": false,
   "synthese": {
     "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
-    "modele-macro.json": "d3d98e35a049d40ad10aba64c0e3aca68e4e035f1863ccc7857147c11b0f0c76",
-    "scenarios-globaux.json": "3f0bb75d5f61688e3320ef8a431f724783ab4ab6ba798850c6f71d51916fd258",
-    "coherence-budgetaire.md": "0b85d293e944af137813c9511d30c36fdbc1db0e46b3c55873b4ec9869c45043"
+    "modele-macro.json": "33e2e153c61af4cbfa3fa0f4eda926f6409e0873ac9f811773cde9dde54ba39d",
+    "scenarios-globaux.json": "48a709f87f7749c4a409867d46fa1cf1febed6a87e674ac16749411e454f0449",
+    "coherence-budgetaire.md": "5521e0fc6b18c3a3a5cc7d546d29f61b002c96f5cbf64122578f2da385504f8a"
   },
   "themes": {
     "01-energie-climat": {
       "manifest.json": "ae43351fe14defdd672dd9b92076d3f74c76a4185c140db18082526d09e6fb6e",
-      "dossier.md": "96105eda635f0e76bf71d039ce48082bc3a1d665f9977a8fc35662b98809ba17",
+      "dossier.md": "1b3d799f46f91fb991db5bc95e704635822867c4938ddc2b411d33e7db50db2b",
       "notes/04_critique.md": "bd9b786ceeedf75b8ad8887168f29781de9218ed423038a43aeec711a8270ce8"
     },
     "02-industrie-souverainete": {
@@ -65,7 +65,7 @@
     },
     "12-fiscalite-finances-publiques": {
       "manifest.json": "b25d4ae13133de512c0d3dfd151b0ead4cdfb1204a5a0d1530b58455a100a6e2",
-      "dossier.md": "80c7fef351976655b24d315684fcab356216d88faf390a38d52d919b4dc93d4b",
+      "dossier.md": "d5f75544783ccd9869b74da5eb31f5cf3845f0753a2943479782cb8aa3dd05b3",
       "notes/04_critique.md": "359699d98df9bd11b0dd74d828238ec601bc6f19de8185863dd3cf0a208cf4ad"
     },
     "13-agriculture-alimentation": {
@@ -132,17 +132,17 @@
     }
   },
   "annexes_et_avis": {
-    "_resume.md": "3c44c2b3dbe98ed6817c40fdadd10185fe761b8d83ca605905941de9fa9f6fa9",
+    "_resume.md": "9730e2fc93fab977216cd5c1a434acb5594aab5b0e15268dc57919a9185987fd",
     "rapport-interdependances.md": "1c7a3796a63febce6b07b45ba9398c81e6b4f774d5209a7c8082a0a3ea467c09",
-    "scenarios-globaux.md": "a89e6eb63c9b29dc1c696049b02941a6704aefb107107da3e4930f750e39f469",
+    "scenarios-globaux.md": "74fd92bc086ae4ab85fa2d09620761372387d37d59afa1d1644181218484cfd5",
     "critique-finale.json": "aa962248346af8deb18cfa3a76dbd50caebc3242b3a5ea901f94cc4b4b37dd8a",
-    "ventilation-programmes.json": "0cfe2468d960d3b180504f7e164b46f5448b3db8ec4fe5f3f8a799c1a83f993c",
-    "registre-financement.md": "9d939ca6bc19bdeba6e38723b71946c74138a67f74f6a4b713f29b1faf801ba0",
+    "ventilation-programmes.json": "38aa697f52b853d2a22b391ba0c7b6e6cefce02cfad6fe412793ba5b8622fb22",
+    "registre-financement.md": "9cae20fe0fbf5a2f49a100d0228457f33df9a336d0e683e77bc93fd83dd4217f",
     "instantane-audit/financement-4caaa7a.json": "efd2363d78b54b578f84d170c785da1c5baf9167ab8de78d7640dc77a77abe58",
     "instantane-audit/bilan-v1.json": "228a77acc9531baa622f7a1c796a164d9eed78c6eb703fc487aa459c2361a66a",
     "instantane-audit/liens-v1.md": "e88e57751e40dc9d990b95c614c009f7ce9b1c6e0820788fa39f78e169d22631",
-    "jury/synthese.json": "57305e9e19b3d0a79c4bd52be0a1b6356a4f792ff91504917934f172366b1557",
-    "jury/01-energie-climat.json": "4254ba6eec0323b6f50c97d2aa7d084235ff5e8526ca9845e902b91bdbdbc5f9",
+    "jury/synthese.json": "8228bdf3dc61309f66337c7c3c97d7d8b11c72978d687373ab8237f99e947973",
+    "jury/01-energie-climat.json": "d79b8a622026ba63c29ee74e8a6c03eb78e9677dc5bbc2d9bef48b932351d01b",
     "jury/02-industrie-souverainete.json": "d66963b17a4ebb5ab3ffa1dfae3d4249aa675bb8b328d4e5d246db94d7ba11c7",
     "jury/03-defense-armee.json": "a644f4824a15ef22ecb6ca88aaafdc74a84a369156bc0649dd5915e9759e4893",
     "jury/04-transports-mobilites.json": "24a45715d719e8243f763a38d68675c73efe33025b50766613d9d6ca9eaf9683",
@@ -153,7 +153,7 @@
     "jury/09-justice-prisons.json": "418cf7c1ff2f5f767c9860e8aff3fceac5b2923aa9a9f8a96c2308009ab64bae",
     "jury/10-securite-maintien-ordre.json": "173e18cd10c3877ee59964c6e63e1c7578e4a5c615ffb9c08a521649f094f86c",
     "jury/11-drogues-addictions.json": "2b29b21e2d94d15b5fc6a7597535c12dce0fb214a263f440ac43383c28ca004e",
-    "jury/12-fiscalite-finances-publiques.json": "3406c4d71428f6f60423c4bedbba4202e5b81588186bfaed357bd88b63044bc2",
+    "jury/12-fiscalite-finances-publiques.json": "e666b79674b8dfe5b570964c33a7d3294e237366bbaf68acd14fd6389934caf7",
     "jury/13-agriculture-alimentation.json": "3b301a3a7f82858e290ef665340ce1a6d8a63c931ec513450ccb020a494f829a",
     "jury/14-numerique-ia.json": "61ced7c7a2a831c8f6e0ba91b10488f703fc6338adbb1ebd173b7ecfb57c22fc",
     "jury/15-culture-tourisme-amenagement.json": "193ea7bc632405b19975a6a03c22b8c805179dd3946346bfdbf3b5081d4dc6e2",

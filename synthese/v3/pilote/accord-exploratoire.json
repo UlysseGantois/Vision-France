@@ -1,0 +1,1251 @@
+{
+  "statut": "exploratoire_pre_arbitrage",
+  "protocole": "v3-protocole-r4-1.3",
+  "seuils": {
+    "accord_brut_min_pct": 85.0,
+    "kappa_cohen_min": 0.75,
+    "ecart_mae_masses_max_pts": 10.0,
+    "ecart_biais_moyen_strate_max_pts": 8.0,
+    "effectif_min_strate_biais": 10,
+    "desaccord_bloquant_f3_ou_r1": 0,
+    "protocole_arbitrage": "Tout désaccord sur F3, R1 ou une candidature Niveau 2 déclenche une passe d'arbitrage aveugle documentée (tiers indépendant + validation humaine finale) avant décision ; aucun évaluateur initial n'arbitre son propre désaccord.",
+    "action_si_echec": "FAIL immédiat de la porte ; arbitrage documenté sur 100 % des désaccords + révision du guide de codage avant toute ré-évaluation."
+  },
+  "ordre_masses": [
+    "couvert",
+    "HS_etabli",
+    "U_indetermine",
+    "T_reoriente"
+  ],
+  "global": {
+    "n_fiches": 18,
+    "n_mesures": 60,
+    "etiquettes": {
+      "n": 60,
+      "accords": 57,
+      "desaccords": 3,
+      "accord_brut_pct": 95.0,
+      "kappa_cohen": 0.9110671936758893,
+      "accord_brut_seuil_atteint": true,
+      "kappa_seuil_atteint": true
+    },
+    "r1": {
+      "n": 18,
+      "accords": 18,
+      "desaccords": 0,
+      "accord_brut_pct": 100.0,
+      "kappa_cohen": 1.0,
+      "accord_brut_seuil_atteint": true,
+      "kappa_seuil_atteint": true
+    },
+    "moyennes_a_pct": {
+      "couvert": 17.833333333333332,
+      "HS_etabli": 63.666666666666664,
+      "U_indetermine": 3.2222222222222223,
+      "T_reoriente": 15.277777777777779
+    },
+    "moyennes_b_pct": {
+      "couvert": 13.166666666666666,
+      "HS_etabli": 65.11111111111111,
+      "U_indetermine": 4.555555555555555,
+      "T_reoriente": 17.166666666666668
+    },
+    "mae_masses_pts": 7.222222222222222,
+    "mae_seuil_respecte": true,
+    "biais_a_moins_b_pts": {
+      "couvert": 4.666666666666667,
+      "HS_etabli": -1.4444444444444444,
+      "U_indetermine": -1.3333333333333333,
+      "T_reoriente": -1.8888888888888888
+    },
+    "biais_seuil_respecte": {
+      "couvert": null,
+      "HS_etabli": null,
+      "U_indetermine": null,
+      "T_reoriente": null
+    }
+  },
+  "par_theme": {
+    "01-energie-climat": {
+      "n_fiches": 6,
+      "n_mesures": 20,
+      "etiquettes": {
+        "n": 20,
+        "accords": 18,
+        "desaccords": 2,
+        "accord_brut_pct": 90.0,
+        "kappa_cohen": 0.8165137614678899,
+        "accord_brut_seuil_atteint": true,
+        "kappa_seuil_atteint": true
+      },
+      "r1": {
+        "n": 6,
+        "accords": 6,
+        "desaccords": 0,
+        "accord_brut_pct": 100.0,
+        "kappa_cohen": null,
+        "accord_brut_seuil_atteint": true,
+        "kappa_seuil_atteint": null
+      },
+      "moyennes_a_pct": {
+        "couvert": 29.666666666666668,
+        "HS_etabli": 60.666666666666664,
+        "U_indetermine": 9.666666666666666,
+        "T_reoriente": 0.0
+      },
+      "moyennes_b_pct": {
+        "couvert": 17.666666666666668,
+        "HS_etabli": 72.66666666666667,
+        "U_indetermine": 9.666666666666666,
+        "T_reoriente": 0.0
+      },
+      "mae_masses_pts": 12.0,
+      "mae_seuil_respecte": false,
+      "biais_a_moins_b_pts": {
+        "couvert": 12.0,
+        "HS_etabli": -12.0,
+        "U_indetermine": 0.0,
+        "T_reoriente": 0.0
+      },
+      "biais_seuil_respecte": {
+        "couvert": null,
+        "HS_etabli": null,
+        "U_indetermine": null,
+        "T_reoriente": null
+      }
+    },
+    "06-travail-retraites": {
+      "n_fiches": 8,
+      "n_mesures": 27,
+      "etiquettes": {
+        "n": 27,
+        "accords": 27,
+        "desaccords": 0,
+        "accord_brut_pct": 100.0,
+        "kappa_cohen": 1.0,
+        "accord_brut_seuil_atteint": true,
+        "kappa_seuil_atteint": true
+      },
+      "r1": {
+        "n": 8,
+        "accords": 8,
+        "desaccords": 0,
+        "accord_brut_pct": 100.0,
+        "kappa_cohen": null,
+        "accord_brut_seuil_atteint": true,
+        "kappa_seuil_atteint": null
+      },
+      "moyennes_a_pct": {
+        "couvert": 17.875,
+        "HS_etabli": 75.875,
+        "U_indetermine": 0.0,
+        "T_reoriente": 6.25
+      },
+      "moyennes_b_pct": {
+        "couvert": 16.375,
+        "HS_etabli": 74.375,
+        "U_indetermine": 3.0,
+        "T_reoriente": 6.25
+      },
+      "mae_masses_pts": 3.0,
+      "mae_seuil_respecte": true,
+      "biais_a_moins_b_pts": {
+        "couvert": 1.5,
+        "HS_etabli": 1.5,
+        "U_indetermine": -3.0,
+        "T_reoriente": 0.0
+      },
+      "biais_seuil_respecte": {
+        "couvert": null,
+        "HS_etabli": null,
+        "U_indetermine": null,
+        "T_reoriente": null
+      }
+    },
+    "18-europe-politique-etrangere": {
+      "n_fiches": 4,
+      "n_mesures": 13,
+      "etiquettes": {
+        "n": 13,
+        "accords": 12,
+        "desaccords": 1,
+        "accord_brut_pct": 92.3076923076923,
+        "kappa_cohen": 0.8433734939759037,
+        "accord_brut_seuil_atteint": true,
+        "kappa_seuil_atteint": true
+      },
+      "r1": {
+        "n": 4,
+        "accords": 4,
+        "desaccords": 0,
+        "accord_brut_pct": 100.0,
+        "kappa_cohen": 1.0,
+        "accord_brut_seuil_atteint": true,
+        "kappa_seuil_atteint": true
+      },
+      "moyennes_a_pct": {
+        "couvert": 0.0,
+        "HS_etabli": 43.75,
+        "U_indetermine": 0.0,
+        "T_reoriente": 56.25
+      },
+      "moyennes_b_pct": {
+        "couvert": 0.0,
+        "HS_etabli": 35.25,
+        "U_indetermine": 0.0,
+        "T_reoriente": 64.75
+      },
+      "mae_masses_pts": 8.5,
+      "mae_seuil_respecte": true,
+      "biais_a_moins_b_pts": {
+        "couvert": 0.0,
+        "HS_etabli": 8.5,
+        "U_indetermine": 0.0,
+        "T_reoriente": -8.5
+      },
+      "biais_seuil_respecte": {
+        "couvert": null,
+        "HS_etabli": null,
+        "U_indetermine": null,
+        "T_reoriente": null
+      }
+    }
+  },
+  "par_strate": {
+    "millesime_source": {
+      "2027": {
+        "n_fiches": 16,
+        "n_mesures": 52,
+        "etiquettes": {
+          "n": 52,
+          "accords": 49,
+          "desaccords": 3,
+          "accord_brut_pct": 94.23076923076923,
+          "kappa_cohen": 0.9011406844106464,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 16,
+          "accords": 16,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "moyennes_a_pct": {
+          "couvert": 17.6875,
+          "HS_etabli": 61.5,
+          "U_indetermine": 3.625,
+          "T_reoriente": 17.1875
+        },
+        "moyennes_b_pct": {
+          "couvert": 13.1875,
+          "HS_etabli": 63.875,
+          "U_indetermine": 3.625,
+          "T_reoriente": 19.3125
+        },
+        "mae_masses_pts": 6.625,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 4.5,
+          "HS_etabli": -2.375,
+          "U_indetermine": 0.0,
+          "T_reoriente": -2.125
+        },
+        "biais_seuil_respecte": {
+          "couvert": true,
+          "HS_etabli": true,
+          "U_indetermine": true,
+          "T_reoriente": true
+        }
+      },
+      "votes_declaratif": {
+        "n_fiches": 2,
+        "n_mesures": 8,
+        "etiquettes": {
+          "n": 8,
+          "accords": 8,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 2,
+          "accords": 2,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 19.0,
+          "HS_etabli": 81.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 13.0,
+          "HS_etabli": 75.0,
+          "U_indetermine": 12.0,
+          "T_reoriente": 0.0
+        },
+        "mae_masses_pts": 12.0,
+        "mae_seuil_respecte": false,
+        "biais_a_moins_b_pts": {
+          "couvert": 6.0,
+          "HS_etabli": 6.0,
+          "U_indetermine": -12.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      }
+    },
+    "acteur_id": {
+      "dlf": {
+        "n_fiches": 3,
+        "n_mesures": 11,
+        "etiquettes": {
+          "n": 11,
+          "accords": 11,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 3,
+          "accords": 3,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 5.666666666666667,
+          "HS_etabli": 86.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 8.333333333333334
+        },
+        "moyennes_b_pct": {
+          "couvert": 5.666666666666667,
+          "HS_etabli": 86.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 8.333333333333334
+        },
+        "mae_masses_pts": 0.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 0.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "horizons": {
+        "n_fiches": 2,
+        "n_mesures": 6,
+        "etiquettes": {
+          "n": 6,
+          "accords": 6,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 2,
+          "accords": 2,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 33.5,
+          "HS_etabli": 50.0,
+          "U_indetermine": 16.5,
+          "T_reoriente": 0.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 33.5,
+          "HS_etabli": 50.0,
+          "U_indetermine": 16.5,
+          "T_reoriente": 0.0
+        },
+        "mae_masses_pts": 0.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 0.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "lfi": {
+        "n_fiches": 3,
+        "n_mesures": 11,
+        "etiquettes": {
+          "n": 11,
+          "accords": 11,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 3,
+          "accords": 3,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "moyennes_a_pct": {
+          "couvert": 19.0,
+          "HS_etabli": 50.333333333333336,
+          "U_indetermine": 8.333333333333334,
+          "T_reoriente": 22.333333333333332
+        },
+        "moyennes_b_pct": {
+          "couvert": 17.0,
+          "HS_etabli": 52.333333333333336,
+          "U_indetermine": 8.333333333333334,
+          "T_reoriente": 22.333333333333332
+        },
+        "mae_masses_pts": 2.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 2.0,
+          "HS_etabli": -2.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "lr": {
+        "n_fiches": 1,
+        "n_mesures": 3,
+        "etiquettes": {
+          "n": 3,
+          "accords": 2,
+          "desaccords": 1,
+          "accord_brut_pct": 66.66666666666667,
+          "kappa_cohen": 0.0,
+          "accord_brut_seuil_atteint": false,
+          "kappa_seuil_atteint": false
+        },
+        "r1": {
+          "n": 1,
+          "accords": 1,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 33.0,
+          "HS_etabli": 67.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 0.0,
+          "HS_etabli": 100.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "mae_masses_pts": 33.0,
+        "mae_seuil_respecte": false,
+        "biais_a_moins_b_pts": {
+          "couvert": 33.0,
+          "HS_etabli": -33.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "nouvelle-energie": {
+        "n_fiches": 3,
+        "n_mesures": 9,
+        "etiquettes": {
+          "n": 9,
+          "accords": 7,
+          "desaccords": 2,
+          "accord_brut_pct": 77.77777777777777,
+          "kappa_cohen": 0.625,
+          "accord_brut_seuil_atteint": false,
+          "kappa_seuil_atteint": false
+        },
+        "r1": {
+          "n": 3,
+          "accords": 3,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "moyennes_a_pct": {
+          "couvert": 22.333333333333332,
+          "HS_etabli": 66.66666666666667,
+          "U_indetermine": 0.0,
+          "T_reoriente": 11.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 11.333333333333334,
+          "HS_etabli": 66.33333333333333,
+          "U_indetermine": 0.0,
+          "T_reoriente": 22.333333333333332
+        },
+        "mae_masses_pts": 22.333333333333332,
+        "mae_seuil_respecte": false,
+        "biais_a_moins_b_pts": {
+          "couvert": 11.0,
+          "HS_etabli": 0.3333333333333333,
+          "U_indetermine": 0.0,
+          "T_reoriente": -11.333333333333334
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "pcf": {
+        "n_fiches": 2,
+        "n_mesures": 7,
+        "etiquettes": {
+          "n": 7,
+          "accords": 7,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 2,
+          "accords": 2,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "moyennes_a_pct": {
+          "couvert": 12.5,
+          "HS_etabli": 37.5,
+          "U_indetermine": 0.0,
+          "T_reoriente": 50.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 6.5,
+          "HS_etabli": 37.5,
+          "U_indetermine": 6.0,
+          "T_reoriente": 50.0
+        },
+        "mae_masses_pts": 6.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 6.0,
+          "HS_etabli": 0.0,
+          "U_indetermine": -6.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "ps": {
+        "n_fiches": 1,
+        "n_mesures": 4,
+        "etiquettes": {
+          "n": 4,
+          "accords": 4,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 1,
+          "accords": 1,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 13.0,
+          "HS_etabli": 87.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 13.0,
+          "HS_etabli": 75.0,
+          "U_indetermine": 12.0,
+          "T_reoriente": 0.0
+        },
+        "mae_masses_pts": 12.0,
+        "mae_seuil_respecte": false,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 12.0,
+          "U_indetermine": -12.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "reconquete": {
+        "n_fiches": 2,
+        "n_mesures": 6,
+        "etiquettes": {
+          "n": 6,
+          "accords": 6,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 2,
+          "accords": 2,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 12.5,
+          "HS_etabli": 62.5,
+          "U_indetermine": 0.0,
+          "T_reoriente": 25.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 12.5,
+          "HS_etabli": 62.5,
+          "U_indetermine": 0.0,
+          "T_reoriente": 25.0
+        },
+        "mae_masses_pts": 0.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 0.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "renaissance": {
+        "n_fiches": 1,
+        "n_mesures": 3,
+        "etiquettes": {
+          "n": 3,
+          "accords": 3,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 1,
+          "accords": 1,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 17.0,
+          "HS_etabli": 83.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 17.0,
+          "HS_etabli": 83.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "mae_masses_pts": 0.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 0.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      }
+    },
+    "pole_navigation": {
+      "Europe et frontières": {
+        "n_fiches": 4,
+        "n_mesures": 13,
+        "etiquettes": {
+          "n": 13,
+          "accords": 12,
+          "desaccords": 1,
+          "accord_brut_pct": 92.3076923076923,
+          "kappa_cohen": 0.8433734939759037,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 4,
+          "accords": 4,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "moyennes_a_pct": {
+          "couvert": 0.0,
+          "HS_etabli": 43.75,
+          "U_indetermine": 0.0,
+          "T_reoriente": 56.25
+        },
+        "moyennes_b_pct": {
+          "couvert": 0.0,
+          "HS_etabli": 35.25,
+          "U_indetermine": 0.0,
+          "T_reoriente": 64.75
+        },
+        "mae_masses_pts": 8.5,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 8.5,
+          "U_indetermine": 0.0,
+          "T_reoriente": -8.5
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "Économie, travail et finances": {
+        "n_fiches": 14,
+        "n_mesures": 47,
+        "etiquettes": {
+          "n": 47,
+          "accords": 45,
+          "desaccords": 2,
+          "accord_brut_pct": 95.74468085106383,
+          "kappa_cohen": 0.912639405204461,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 14,
+          "accords": 14,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 22.928571428571427,
+          "HS_etabli": 69.35714285714286,
+          "U_indetermine": 4.142857142857143,
+          "T_reoriente": 3.5714285714285716
+        },
+        "moyennes_b_pct": {
+          "couvert": 16.928571428571427,
+          "HS_etabli": 73.64285714285714,
+          "U_indetermine": 5.857142857142857,
+          "T_reoriente": 3.5714285714285716
+        },
+        "mae_masses_pts": 6.857142857142857,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 6.0,
+          "HS_etabli": -4.285714285714286,
+          "U_indetermine": -1.7142857142857142,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": true,
+          "HS_etabli": true,
+          "U_indetermine": true,
+          "T_reoriente": true
+        }
+      }
+    },
+    "mode_v2": {
+      "hors_spectre": {
+        "n_fiches": 5,
+        "n_mesures": 16,
+        "etiquettes": {
+          "n": 16,
+          "accords": 14,
+          "desaccords": 2,
+          "accord_brut_pct": 87.5,
+          "kappa_cohen": 0.7837837837837838,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 5,
+          "accords": 5,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "moyennes_a_pct": {
+          "couvert": 11.6,
+          "HS_etabli": 48.4,
+          "U_indetermine": 0.0,
+          "T_reoriente": 40.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 5.0,
+          "HS_etabli": 48.2,
+          "U_indetermine": 0.0,
+          "T_reoriente": 46.8
+        },
+        "mae_masses_pts": 13.4,
+        "mae_seuil_respecte": false,
+        "biais_a_moins_b_pts": {
+          "couvert": 6.6,
+          "HS_etabli": 0.2,
+          "U_indetermine": 0.0,
+          "T_reoriente": -6.8
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "hybride_pondere": {
+        "n_fiches": 1,
+        "n_mesures": 4,
+        "etiquettes": {
+          "n": 4,
+          "accords": 4,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": 1.0,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 1,
+          "accords": 1,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 38.0,
+          "HS_etabli": 62.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "moyennes_b_pct": {
+          "couvert": 38.0,
+          "HS_etabli": 62.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "mae_masses_pts": 0.0,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 0.0,
+          "HS_etabli": 0.0,
+          "U_indetermine": 0.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": null,
+          "HS_etabli": null,
+          "U_indetermine": null,
+          "T_reoriente": null
+        }
+      },
+      "unique": {
+        "n_fiches": 12,
+        "n_mesures": 40,
+        "etiquettes": {
+          "n": 40,
+          "accords": 39,
+          "desaccords": 1,
+          "accord_brut_pct": 97.5,
+          "kappa_cohen": 0.95,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": true
+        },
+        "r1": {
+          "n": 12,
+          "accords": 12,
+          "desaccords": 0,
+          "accord_brut_pct": 100.0,
+          "kappa_cohen": null,
+          "accord_brut_seuil_atteint": true,
+          "kappa_seuil_atteint": null
+        },
+        "moyennes_a_pct": {
+          "couvert": 18.75,
+          "HS_etabli": 70.16666666666667,
+          "U_indetermine": 4.833333333333333,
+          "T_reoriente": 6.25
+        },
+        "moyennes_b_pct": {
+          "couvert": 14.5,
+          "HS_etabli": 72.41666666666667,
+          "U_indetermine": 6.833333333333333,
+          "T_reoriente": 6.25
+        },
+        "mae_masses_pts": 5.25,
+        "mae_seuil_respecte": true,
+        "biais_a_moins_b_pts": {
+          "couvert": 4.25,
+          "HS_etabli": -2.25,
+          "U_indetermine": -2.0,
+          "T_reoriente": 0.0
+        },
+        "biais_seuil_respecte": {
+          "couvert": true,
+          "HS_etabli": true,
+          "U_indetermine": true,
+          "T_reoriente": true
+        }
+      }
+    }
+  },
+  "sensibilite_2027": {
+    "n_fiches": 16,
+    "n_mesures": 52,
+    "etiquettes": {
+      "n": 52,
+      "accords": 49,
+      "desaccords": 3,
+      "accord_brut_pct": 94.23076923076923,
+      "kappa_cohen": 0.9011406844106464,
+      "accord_brut_seuil_atteint": true,
+      "kappa_seuil_atteint": true
+    },
+    "r1": {
+      "n": 16,
+      "accords": 16,
+      "desaccords": 0,
+      "accord_brut_pct": 100.0,
+      "kappa_cohen": 1.0,
+      "accord_brut_seuil_atteint": true,
+      "kappa_seuil_atteint": true
+    },
+    "moyennes_a_pct": {
+      "couvert": 17.6875,
+      "HS_etabli": 61.5,
+      "U_indetermine": 3.625,
+      "T_reoriente": 17.1875
+    },
+    "moyennes_b_pct": {
+      "couvert": 13.1875,
+      "HS_etabli": 63.875,
+      "U_indetermine": 3.625,
+      "T_reoriente": 19.3125
+    },
+    "mae_masses_pts": 6.625,
+    "mae_seuil_respecte": true,
+    "biais_a_moins_b_pts": {
+      "couvert": 4.5,
+      "HS_etabli": -2.375,
+      "U_indetermine": 0.0,
+      "T_reoriente": -2.125
+    },
+    "biais_seuil_respecte": {
+      "couvert": null,
+      "HS_etabli": null,
+      "U_indetermine": null,
+      "T_reoriente": null
+    }
+  },
+  "seuils_non_respectes": [],
+  "criteres_indefinis": [],
+  "n_fiches_desaccord_f3_ou_r1": 0,
+  "desaccords": [
+    {
+      "id": "P05a0fa53dc",
+      "etiquettes": [
+        {
+          "mesure_index": 1,
+          "a": "couvert",
+          "b": "HS_etabli"
+        }
+      ],
+      "masses": {
+        "a": [
+          50,
+          50,
+          0,
+          0
+        ],
+        "b": [
+          17,
+          83,
+          0,
+          0
+        ]
+      },
+      "motifs_tiers": [],
+      "tiers_requis": false
+    },
+    {
+      "id": "P6043c6b555",
+      "etiquettes": [
+        {
+          "mesure_index": 1,
+          "a": "HS_etabli",
+          "b": "F1"
+        }
+      ],
+      "masses": {
+        "a": [
+          0,
+          67,
+          0,
+          33
+        ],
+        "b": [
+          0,
+          33,
+          0,
+          67
+        ]
+      },
+      "motifs_tiers": [],
+      "tiers_requis": false
+    },
+    {
+      "id": "P6854b3ed6a",
+      "etiquettes": [],
+      "masses": {
+        "a": [
+          19,
+          56,
+          25,
+          0
+        ],
+        "b": [
+          13,
+          62,
+          25,
+          0
+        ]
+      },
+      "motifs_tiers": [
+        "niveau2"
+      ],
+      "tiers_requis": true
+    },
+    {
+      "id": "P71c70af977",
+      "etiquettes": [],
+      "masses": {
+        "a": [
+          25,
+          75,
+          0,
+          0
+        ],
+        "b": [
+          13,
+          75,
+          12,
+          0
+        ]
+      },
+      "motifs_tiers": [
+        "niveau2"
+      ],
+      "tiers_requis": true
+    },
+    {
+      "id": "P7a510b2295",
+      "etiquettes": [
+        {
+          "mesure_index": 1,
+          "a": "couvert",
+          "b": "HS_etabli"
+        }
+      ],
+      "masses": {
+        "a": [
+          33,
+          67,
+          0,
+          0
+        ],
+        "b": [
+          0,
+          100,
+          0,
+          0
+        ]
+      },
+      "motifs_tiers": [],
+      "tiers_requis": false
+    },
+    {
+      "id": "Pacd2a02c40",
+      "etiquettes": [],
+      "masses": {
+        "a": [
+          13,
+          87,
+          0,
+          0
+        ],
+        "b": [
+          13,
+          75,
+          12,
+          0
+        ]
+      },
+      "motifs_tiers": [
+        "niveau2"
+      ],
+      "tiers_requis": true
+    }
+  ],
+  "tiers_requis": [
+    "P6854b3ed6a",
+    "P71c70af977",
+    "Pacd2a02c40"
+  ],
+  "reprise_integrale_desaccords_requise": true,
+  "sources_partielles": [
+    "S78c65f17e346",
+    "Scbd2faff0fc3"
+  ],
+  "series": {
+    "A": {
+      "etiquettes": {
+        "HS_etabli": 36,
+        "F1": 8,
+        "couvert": 14,
+        "F2": 2
+      },
+      "r1": {
+        "indetermine": 3,
+        "non_transferable": 15
+      },
+      "candidatures": [
+        "P5ba579578a",
+        "P6854b3ed6a",
+        "P71688e9ef1",
+        "P71c70af977",
+        "P8f1945a6f8",
+        "Pacd2a02c40",
+        "Pb60e7d6c60",
+        "Pddb291a0e8",
+        "Pe4b4ce0410",
+        "Pe6424d1c0c"
+      ],
+      "exclusions_f3": []
+    },
+    "B": {
+      "etiquettes": {
+        "F1": 9,
+        "HS_etabli": 37,
+        "couvert": 12,
+        "F2": 2
+      },
+      "r1": {
+        "indetermine": 3,
+        "non_transferable": 15
+      },
+      "candidatures": [
+        "P5ba579578a",
+        "P6854b3ed6a",
+        "P71688e9ef1",
+        "P71c70af977",
+        "P8f1945a6f8",
+        "Pacd2a02c40",
+        "Pb60e7d6c60",
+        "Pddb291a0e8",
+        "Pe4b4ce0410",
+        "Pe6424d1c0c"
+      ],
+      "exclusions_f3": []
+    }
+  }
+}

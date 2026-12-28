@@ -1,30 +1,30 @@
-# Audit de qualité · Vision France
+# Audit de qualité · Visions France
 
-Contrôle du 2026-12-24 · 18 dossiers · 72 variantes · moyenne de 4,0/5.
+Mesure HTTP du 2026-12-24 · 18 dossiers · 72 variantes · moyenne de 4,1/5.
 
-Solide — 16 · À renforcer — 2 · À refaire — 0
+Solide — 18 · À renforcer — 0 · À refaire — 0
 
 ## Financement des quatre programmes
 
-La [revue indépendante](jury/synthese.json) conclut à **A_RENFORCER**. Les programmes de la [référence historique](instantane-audit/financement-4caaa7a.json) étaient différents. La comparaison ci-dessous utilise les cibles H recalculées sur les sélections actuelles.
+La [revue indépendante](jury/synthese.json) conclut à **SOLID**. Les programmes de la [référence historique](instantane-audit/financement-4caaa7a.json) étaient différents. La comparaison ci-dessous utilise les cibles H recalculées sur les sélections actuelles.
 
 **[Estimation ordre de grandeur]** Les six colonnes chiffrées sont en Md€ 2026 pour 2032. H mesure le redressement associé à la cible. La marge directe déduit le besoin sectoriel des recettes nationales supplémentaires. Le gain de solde compare au témoin après activité et intérêts. L’écart à la cible est recalculé dans le modèle civil.
 
 | Choix | Cible H | Besoin civil | Rendement national | Marge directe | Gain de solde | Écart à la cible |
 |---|---:|---:|---:|---:|---:|---:|
-| P1 | -8,47 | 52,02 | 0,00 | -52,02 | -30,78 | 27,39 |
-| P2 | 56,11 | -14,05 | 0,00 | 14,05 | 11,64 | 59,77 |
-| P3 | 28,32 | 17,52 | 0,00 | -17,52 | -7,10 | 47,29 |
-| P4 | 38,21 | 4,95 | 0,00 | -4,95 | 0,53 | 50,99 |
+| P1 | -8,47 | 52,02 | 0,00 | -52,02 | -36,47 | 33,97 |
+| P2 | 56,11 | -14,05 | 0,00 | 14,05 | 11,93 | 59,44 |
+| P3 | 28,32 | 17,52 | 0,00 | -17,52 | -9,26 | 49,69 |
+| P4 | 38,21 | 4,95 | 0,00 | -4,95 | 0,46 | 51,07 |
 
 En % du PIB. L’ancienne dette cible incorporait l’effort intégral. La dette simulée après révision comprend le déficit effectivement calculé et les opérations hors solde. Les colonnes de taux portent sur la dette en 2032.
 
 | Choix | Dette cible H | Dette sans H | Déficit 2029 | Déficit 2032 | Dette centrale | +50 pb | +100 pb |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 135,43 | 133,03 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
-| P2 | 127,96 | 133,03 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
-| P3 | 130,40 | 133,03 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
-| P4 | 129,44 | 133,03 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
+| P1 | 135,43 | 133,03 | 6,06 | 7,90 | 135,58 | 136,78 | 138,00 |
+| P2 | 127,96 | 133,03 | 5,65 | 6,52 | 133,81 | 134,99 | 136,20 |
+| P3 | 130,40 | 133,03 | 5,80 | 7,12 | 133,95 | 135,13 | 136,33 |
+| P4 | 129,44 | 133,03 | 5,66 | 6,84 | 133,65 | 134,82 | 136,02 |
 
 Les quatre programmes dépassent le seuil de 3 % en 2029. Les [comptes](coherence-budgetaire.md) quantifient l’écart européen, les conditions d’emprunt et la décision à prendre en cas de refus. Aucun scénario ne stabilise la dette au terme du calcul.
 
@@ -51,7 +51,7 @@ Aucune erreur 404, 410 ou DNS observée dans la synthèse.
 
 Les axes sont notés indépendamment. Moyennes sur cinq pour les 18 dossiers.
 
-Rigueur 3,9 · Différenciation 4,7 · Transposition 3,9 · Traitement des objections 4,2 · Chiffrage 3,3
+Rigueur 4,0 · Différenciation 4,8 · Transposition 4,0 · Traitement des objections 4,2 · Chiffrage 3,3
 
 ## Ordre de reprise
 
@@ -59,13 +59,13 @@ Les notes mesurent la solidité de l’argumentation. Elles ne départagent pas 
 
 | Thème | Rigueur | Différenciation | Transposition | Critique | Chiffrage | Moyenne /5 | Verdict | 2xx/3xx | Accès limité | 404/410/DNS | Autres |
 |---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|
-| 01 · Énergie et climat | 3 | 4 | 4 | 4 | 3 | 3,6 | À renforcer | 79,2 % | 6 | 1 | 9 |
-| 12 · Fiscalité et finances publiques | 4 | 5 | 3 | 4 | 3 | 3,8 | À renforcer | 78,9 % | 19 | 1 | 7 |
+| 01 · Énergie et climat | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 79,2 % | 6 | 1 | 9 |
 | 03 · Défense et armées | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 72,0 % | 9 | 2 | 10 |
 | 04 · Transports et mobilités | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 65,7 % | 28 | 0 | 6 |
 | 06 · Travail et retraites | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 69,3 % | 9 | 0 | 18 |
 | 07 · Éducation et recherche | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 48,1 % | 15 | 0 | 25 |
 | 08 · Santé et autonomie | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 71,9 % | 14 | 0 | 13 |
+| 12 · Fiscalité et finances publiques | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 78,9 % | 19 | 1 | 7 |
 | 13 · Agriculture et alimentation | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 85,6 % | 8 | 2 | 4 |
 | 14 · Numérique et intelligence artificielle | 4 | 5 | 4 | 4 | 3 | 4,0 | Solide | 79,6 % | 10 | 3 | 10 |
 | 15 · Culture, tourisme et aménagement | 4 | 4 | 4 | 5 | 3 | 4,0 | Solide | 76,5 % | 10 | 0 | 9 |
@@ -90,11 +90,11 @@ La référence du 2026-12-22 est le [bilan V1](instantane-audit/bilan-v1.json) d
 | 03 · Défense et armées | 3,4 | 4,0 | À renforcer | Solide | 0 | 2 | 76,7 % | 72,0 % |
 | 06 · Travail et retraites | 3,6 | 4,0 | À renforcer | Solide | 0 | 0 | 61,5 % | 69,3 % |
 | 18 · Europe et politique étrangère | 3,6 | 4,0 | À renforcer | Solide | 0 | 0 | 73,1 % | 69,6 % |
-| 01 · Énergie et climat | 3,8 | 3,6 | À renforcer | À renforcer | 0 | 1 | 83,5 % | 79,2 % |
+| 01 · Énergie et climat | 3,8 | 4,0 | À renforcer | Solide | 0 | 1 | 83,5 % | 79,2 % |
 | 07 · Éducation et recherche | 3,8 | 4,0 | À renforcer | Solide | 2 | 0 | 49,4 % | 48,1 % |
 | 08 · Santé et autonomie | 3,8 | 4,0 | À renforcer | Solide | 1 | 0 | 63,5 % | 71,9 % |
 | 04 · Transports et mobilités | 4,0 | 4,0 | Solide | Solide | 1 | 0 | 64,6 % | 65,7 % |
-| 12 · Fiscalité et finances publiques | 4,0 | 3,8 | Solide | À renforcer | 0 | 1 | 68,1 % | 78,9 % |
+| 12 · Fiscalité et finances publiques | 4,0 | 4,0 | Solide | Solide | 0 | 1 | 68,1 % | 78,9 % |
 | 13 · Agriculture et alimentation | 4,0 | 4,0 | Solide | Solide | 1 | 2 | 77,8 % | 85,6 % |
 | 14 · Numérique et intelligence artificielle | 4,0 | 4,0 | Solide | Solide | 1 | 3 | 85,7 % | 79,6 % |
 | 15 · Culture, tourisme et aménagement | 4,0 | 4,0 | Solide | Solide | 0 | 0 | 81,5 % | 76,5 % |
@@ -176,7 +176,7 @@ Sur 1489 ressources sectorielles, 1343 réponses HTTP, dont 1078 en 2xx ou 3xx. 
 
 ## Cohérence des scénarios
 
-Source provisoire — `synthese`. La matrice recense 0 conflit(s) de sévérité bloquante et 113 dépendances bloquantes. Le contrôle structurel et arithmétique recalcule les budgets, applique les corrections et vérifie la compatibilité des dépendances. Il ne valide pas les hypothèses macroéconomiques. Une condition suspensive exige encore une action avant engagement.
+Source publiée — `synthese`. La matrice recense 0 conflit(s) de sévérité bloquante et 113 dépendances bloquantes. Le contrôle structurel et arithmétique recalcule les budgets, applique les corrections et vérifie la compatibilité des dépendances. Il ne valide pas les hypothèses macroéconomiques. Une condition suspensive exige encore une action avant engagement.
 
 | Méta-programme | Thèmes | Conflits bloquants | Conditions | Solde ajusté¹ |
 |---|---:|---:|---:|---:|
@@ -187,41 +187,39 @@ Source provisoire — `synthese`. La matrice recense 0 conflit(s) de sévérité
 
 ¹ Md€ constants 2026 par an à cinq ans. Central hors financement complémentaire. Le passage du solde SEC 2010 à la trésorerie est propre à chaque scénario.
 
-### Quatre choix de société distincts, sans compression apparente autour de zéro
+### Quatre choix de société distincts
 
-_resume.md, lignes 47 à 58, distingue la mutualisation européenne, l’initiative privée, la sécurité des parcours locaux et le partage du temps. Les quatre programmes sélectionnent 72 variantes distinctes. Leurs soldes sectoriels centraux vont de −55,33 à +14,05 Md€ 2026 par an. Les 109 conditions recensées correspondent aux couples de variantes classés sous conditions dans matrice-dependances.json.
+Les sections 1 à 4 relient mutualisation européenne, initiative privée, sécurité des parcours et temps disponible à 18 choix chacune. Elles nomment les perdants, le pouvoir de décision et les droits prioritaires. Les calendriers répartissent 109 conditions, dont 28 critiques dès la première année.
 
-La faisabilité des engagements reste incertaine. Pour P4, scenarios-globaux.md, ligne 877, place le déploiement des promotions en 2030. Le modèle engage déjà 0,588 puis 1,176 Md€ en 2028 et 2029 sur P4-03 sans isoler les préparatifs des frais de promotion.
+Les contrôles identifient les ressources rares. Les volumes effectivement livrables restent tributaires des disponibilités locales et des engagements antérieurs.
 
-### Agrégats réconciliés, composition des dépenses peu crédible
+### Cohérence comptable interne vérifiée
 
-Les quatre soldes et leurs bornes croisées se recalculent. Les trajectoires centrales et les deux chocs de taux concordent entre les JSON, y compris les ajustements de dette. Les objections B01 à B04 sont traitées dans scenarios-globaux.md, lignes 166, 450, 599 à 601 et 810 à 812. P1 retire notamment 3,308 Md€ d’intérêts du besoin primaire, évitant leur double imputation.
+Les 20 comptes sectoriels annuels vérifient F + I + T − recettes = besoin primaire. P1 retire une seule fois 3,308 Md€ d’intérêts du besoin statique de 55,3293. Les 16 trajectoires nationales 2028–2037 réconcilient primaire, intérêts, solde, dette et ajustements stock-flux aux arrondis près.
 
-Dans ventilation-programmes.json, 38 variantes sur 72 suivent à l’arrondi près la même répartition de 30 % en fonctionnement, 35 % en investissement et 35 % en transferts. Pour la retraite à 62 ans, coherence-budgetaire.md, ligne 1884, décrit 8,3328 Md€ de transferts et en retient 3,0038. Pour les 32 heures, ligne 1995, le modèle retient 4,882 Md€ d’investissement pour 0,60 décrit. Les multiplicateurs dépendent de ces classements.
+Ces identités ne valident ni les élasticités extrapolées ni le classement SEC définitif. Les 35 Md€ d’économies structurelles de P2 restent à documenter poste par poste.
 
-### Le coût du déséquilibre national est visible, son arbitrage reste ouvert
+### Le coût politique du seuil de 2029 est visible
 
-Dans scenarios-globaux.json, simulation.chemins.central, les déficits simulés de 2029 atteignent 5,63 à 6,20 % du PIB. L’écart à la cible de 3 % retenue par le dossier représente 87,39 à 107,81 Md€ courants. Le témoin atteint déjà 134,09 % de dette en 2032, contre 133,59 à 135,02 % pour les programmes.
+Les votes complémentaires ramènent les déficits simulés de 5,65–6,06 % à 2,68–2,90 % du PIB. En 2030, P4 ajoute 17 points de CSG et coûte 2 960 € au salarié modeste du cas type. P2 ajoute 14 points de TVA et fait perdre 13 000 € au commerce étudié.
 
-Les trois barèmes nationaux supplémentaires restent nuls. Les décisions proposées dans scenarios-globaux.md, sections 10 et 11, ne chiffrent ni un redressement compatible avec chaque vision ni les conséquences d’un report sur les droits promis. L’horizon 2033–2037 reste surtout qualitatif. Ces simulations internes ne valent pas vérification des références externes.
+Les paniers fixes et les tests de ventes indépendants ne mesurent pas la distribution complète des pertes. Les rendements de ces hausses dépassent le domaine des variations documentées.
+
+### Les reports déplacent le risque et la stabilisation demeure partielle
+
+Sous stress, les reports laissent encore 13,51 à 24,98 Md€ courants à couvrir en 2029. Le rattrapage de P1 en 2030 transforme une marge de 0,27 en manque de 5,15. Après les décisions complémentaires de 2037, P1 dégage une marge de stabilisation de 3,05 Md€ mais dépasse encore le seuil de déficit de 28,64 Md€. P2, P3 et P4 manquent respectivement de 38,90, 19,07 et 23,37 Md€ pour stabiliser leur dette.
+
+La démonstration éditoriale est solide. Aucune des quatre visions ne démontre à la fois un retour durable sous 3 % et une stabilisation robuste de la dette.
 
 ## Défauts à traiter par thème
 
-### 01 · Énergie et climat — 3,6/5
+### 01 · Énergie et climat — 4,0/5
 
-15829 mots · 77 sources · 4/4 notes intermédiaires · [Justifications des cinq notes](jury/01-energie-climat.json)
+28604 mots · 77 sources · 4/4 notes intermédiaires · [Justifications des cinq notes](jury/01-energie-climat.json)
 
-1. Réconcilier les bilans énergétiques de la section 6.1 par usage et par saison, puis simuler les quatre systèmes sur des chroniques horaires européennes communes. Publier les heures de défaillance, l’énergie non servie, les émissions marginales et le coût à fiabilité égale.
-2. Établir un compte différentiel 2027–2037 commun aux quatre variantes, rapprochant les engagements EPR2, les prêts et garanties, les indemnités C1, les aides existantes et les rémunérations de capacité. Documenter les financements résiduels et leur coût de dette.
-3. Établir les assiettes fiscales effectivement mobilisables pour A4, B1, C4 et D4. Produire une microsimulation distributive par catégorie d’usager et des bilans hydriques saisonniers par sous-bassin, avec scénarios de rendement dégradé et financement de remplacement.
-
-### 12 · Fiscalité et finances publiques — 3,8/5
-
-17217 mots · 128 sources · 4/4 notes intermédiaires · [Justifications des cinq notes](jury/12-fiscalite-finances-publiques.json)
-
-1. V1 (§5.2) reste dépourvue d'une ventilation opposable des 26 Md€ de transferts supprimés. Identifier les programmes, bénéficiaires, dispositions juridiques, échéances et coûts de substitution permettant de reconstituer chaque économie.
-2. V2 et V4 (§§5.3 et 5.5) nécessitent une microsimulation des assiettes réellement éligibles, des interactions fiscales et des pertes par catégorie de ménage. Recalculer les scénarios dégradés sur les instruments définitifs, notamment le stress conjoint de V4.
-3. La trajectoire européenne et la capacité d'exécution de V3 (§§5.1 et 5.4) restent insuffisamment démontrées. Établir le tendanciel nominal harmonisé, calculer les écarts annuels et cumulés pour les quatre variantes et adosser les tranches d'investissement à des projets identifiés avec financement de sortie vérifiable.
+1. Remplacer les chroniques stylisées du § 6.1.1 par plusieurs années horaires européennes synchronisées, avec disponibilité réelle des moyens, stocks hydrauliques, recharge et émissions marginales. Publier les coûts et émissions nettes à service comparable.
+2. Établir le compte différentiel sur les engagements opposables, en rapprochant les anciennes lignes budgétaires, les conventions de financement EPR2, les ressources supplémentaires de A, les indemnités C1 et les aides D3 déjà attribuées. Reporter cette distinction dans le manifeste.
+3. Étalonner les assiettes A4, B1, C4 et D4 sur les déclarations fiscales et comptages locaux, puis remplacer les douze ménages synthétiques par une microsimulation représentative intégrant statut locatif, alternatives accessibles, érosion des accises et non-recours.
 
 ### 03 · Défense et armées — 4,0/5
 
@@ -262,6 +260,14 @@ Les trois barèmes nationaux supplémentaires restent nuls. Les décisions propo
 1. Établir pour V1, V3 et V4 une trajectoire annuelle des effectifs par métier et bassin, intégrant formation, départs, remplacements, supervision et pertes dans les services d’origine. Conditionner les ouvertures aux heures nettes réellement disponibles.
 2. Reconstruire le panier de V2 par acte, tarif opposable et financeur initial. Rapprocher les 22,40 Md€ de remboursements complémentaires transférés des 23 Md€ de primes éteintes et des économies de gestion supposées, puis chiffrer le comparateur restreint à périmètre constant.
 3. Remplacer les assiettes fiscales conventionnelles par des simulations consolidées distinguant employeurs privés et publics, indépendants, pensions et exonérations. Identifier le prélèvement compensant la TSA et produire un échéancier des investissements, transitions, recettes, besoins de trésorerie et intérêts.
+
+### 12 · Fiscalité et finances publiques — 4,0/5
+
+28786 mots · 128 sources · 4/4 notes intermédiaires · [Justifications des cinq notes](jury/12-fiscalite-finances-publiques.json)
+
+1. Établir les assiettes effectivement mobilisables sur données administratives, notamment les bénéficiaires P3 et P4 de V1, les ventes reclassables de V2 et les fractions imposables de V4. Publier les écarts entre les populations observées et les pondérations synthétiques.
+2. Compléter le §5.1.1 par une trajectoire corrective européenne chiffrée jusqu’en 2037, distinguant effort tendanciel commun et effets propres des variantes. Pour V3, rapprocher chaque tranche des chantiers exécutables, des capacités disponibles et des économies de sortie certifiables.
+3. Synchroniser le manifeste et la matrice du §6.1 avec les simulations définitives, particulièrement le stress conjoint V4 de +17,46696 Md€, et conserver séparément les anciens scénarios à titre historique.
 
 ### 13 · Agriculture et alimentation — 4,0/5
 

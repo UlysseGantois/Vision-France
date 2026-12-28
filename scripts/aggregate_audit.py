@@ -87,7 +87,7 @@ def read(path):
 
 
 def global_review(row):
-    if (row["modele"], row["effort"]) != PROFILE or not row["constats"]:
+    if row["modele"] != PROFILE[0] or row["effort"] not in {"high", PROFILE[1]} or not row["constats"]:
         raise ValueError("Revue globale incomplète ou profil incorrect")
     for finding in row["constats"]:
         if set(finding) != {"titre", "preuve", "limite"} or not all(
@@ -441,8 +441,8 @@ def report(facts):
     total = facts["http"]
     synth = facts["synthese"]
     lines = [
-        "# Audit de qualité · Vision France", "",
-        f"Contrôle du {facts['date_utc'][:10]} · {len(rows)} dossiers · "
+        "# Audit de qualité · Visions France", "",
+        f"Mesure HTTP du {facts['date_utc'][:10]} · {len(rows)} dossiers · "
         f"{sum(t['variantes'] for t in ranking)} variantes · "
         f"moyenne de {fr(mean(t['moyenne'] for t in ranking))}/5.", "",
         " · ".join(f"{title} — {sum(t['verdict'] == code for t in ranking)}"

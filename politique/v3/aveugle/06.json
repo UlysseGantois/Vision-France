@@ -1,0 +1,385 @@
+{
+  "version": "V3-0.1",
+  "theme_id": "06-travail-retraites",
+  "variantes": [
+    {
+      "id": "semaine-trente-deux-heures",
+      "nom": "Semaine de 32 heures et maîtrise des horaires",
+      "vision_directrice": "Donner aux salariés davantage de temps disponible pendant les années où se cumulent emploi, enfants et aide aux proches. La priorité va aux heures réellement libérées et à la prévisibilité des horaires. Les cotisants, les actionnaires et les employeurs financent une partie du changement, avec un besoin public durable pour les services continus.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Passage progressif aux 32 heures",
+          "description": "Fixer la référence à 34 heures en 2028, 33 en 2030 et 32 en 2032. Adapter les forfaits-jours et l’annualisation, garantir le salaire mensuel brut au SMIC et négocier sa compensation au-dessus. Donner aux temps partiels un choix écrit entre maintien des heures revalorisées et maintien de la quotité.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Contrôle des plannings et de la charge",
+          "description": "Prévoir quatorze jours de prévenance ordinaire et compenser les changements urgents. Publier avant chaque palier les heures retirées, les postes pourvus et les plages d’ouverture. Ouvrir un mandat territorial de négociation aux petites entreprises.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Financement par la paie et les distributions",
+          "description": "Prélever 0,5 point sur la paie privée assujettie et 2 % sur les distributions nettes éligibles aux personnes physiques. Consolider les opérations intragroupe et recalculer la référence des allègements à quotité constante.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Relèves et équipements publics",
+          "description": "Financer par paliers jusqu’à 240 000 équivalents temps plein de relève dans le scénario central. Acheter les équipements nécessaires aux rotations et vérifier les heures de service assurées dans chaque établissement.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Aide unique aux entreprises réorganisées",
+          "description": "Verser 10 000 € par établissement entrant sur preuve du temps libéré et du service assuré. Récupérer l’aide si le recours régulier aux heures supplémentaires annule la réduction déclarée.",
+          "instrument": "incitation_marche"
+        }
+      ]
+    },
+    {
+      "id": "retraite-soixante-deux-ans",
+      "nom": "Retraite à 62 ans financée par la répartition",
+      "vision_directrice": "Accorder davantage d’années de retraite en bonne santé, notamment aux personnes qui ont déjà perdu leur emploi et aux aidants. Le droit combine un âge d’ouverture plus bas, une durée réduite pour le taux plein et des droits pour soins. Son financement sollicite aussi les actifs modestes et peut accélérer les départs dans des métiers rares.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Ouverture à 62 ans et durée réduite",
+          "description": "Avancer l’ouverture par paliers maximaux de 3, 6, 12, 18 puis 24 mois de 2028 à 2032, avec plancher à 62 ans et maintien des dérogations plus favorables. Réduire de quatre trimestres la durée requise pour le taux plein de chaque génération.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Cotisation partagée et contribution sur les hauts revenus",
+          "description": "Lever 1,5 point sur la paie privée, à parts égales entre salariés et employeurs. Prélever 2 % sur les fractions de pensions dépassant 3 000 € bruts mensuels et de revenus nets de capital imposables dépassant 20 000 € annuels par adulte. Indexer les seuils et intégrer un correctif familial.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Droits résiduels pour les aidants",
+          "description": "Reconnaître jusqu’à huit trimestres d’interruption attestée pour soins à un proche. Rapprocher les périodes déjà validées et attribuer le droit résiduel le plus favorable par trimestre civil.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Simulation individuelle avant liquidation",
+          "description": "Équiper les caisses pour rapprocher les carrières multirégimes. Notifier pour plusieurs dates le taux, la proratisation et les pensions de base et complémentaires, puis suivre les corrections et les délais de paiement.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Carrières européennes",
+          "description": "Échanger les justificatifs en amont de la liquidation pour totaliser les périodes européennes et calculer la part due par chaque régime national.",
+          "instrument": "diplomatie_ue"
+        }
+      ]
+    },
+    {
+      "id": "vie-active-prolongee",
+      "nom": "Vie active prolongée et retraite professionnelle",
+      "vision_directrice": "Affecter une partie des gains de longévité au travail rémunéré et diversifier les pensions futures. La collectivité finance l’adaptation des postes et protège les salariés exposés. Les actifs et les employeurs assument une contribution supplémentaire, tandis que les affiliés supportent le risque de marché sur leur épargne.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Règle démographique avec préavis",
+          "description": "Dès la génération 1969, affecter à l’âge d’ouverture deux tiers de la hausse positive de l’espérance de vie à 60 ans par rapport à 2015–2019. Utiliser cinq tables définitives, arrondir au mois inférieur et plafonner à trois mois par génération et douze mois cumulés. Prévenir cinq ans à l’avance et maintenir les dérogations pour incapacité ou exposition reconnue.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Exposition, reclassement et recours",
+          "description": "Ouvrir en milieu de carrière un relevé d’exposition contestable. Avant une rupture pour inaptitude, instruire sous trois mois les solutions d’aménagement, de reclassement ou de départ dérogatoire, sous réserve des urgences médicales.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Adaptation des postes",
+          "description": "Équiper les postes publics et cofinancer sur facture les adaptations privées. Vérifier la réalisation des prescriptions et le maintien en emploi à un an.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Cotisation additionnelle et crédit remboursable",
+          "description": "Prélever 2 % de la paie couverte, à parts égales entre employeur et salarié. Rembourser au maximum la part salariale acquittée dans la limite de 300 € par an, intégralement jusqu’à 1,2 SMIC puis de façon dégressive jusqu’à 1,6 SMIC. Éviter la double déduction fiscale.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Portabilité et maîtrise des frais",
+          "description": "Organiser la conservation des droits professionnels en cas de mobilité européenne. Diversifier la gestion par défaut, réduire l’exposition au risque près de la retraite et plafonner les frais complets à 0,35 % de l’encours annuel.",
+          "instrument": "diplomatie_ue"
+        }
+      ]
+    },
+    {
+      "id": "continuite-emploi-salaire",
+      "nom": "Continuité de revenu entre deux emplois et progression salariale",
+      "vision_directrice": "Donner au salarié les moyens de quitter un emploi sans perspective et de préparer une qualification reconnue. La collectivité garantit une partie du revenu pendant la transition. Les employeurs qui multiplient les ruptures supportent une contribution accrue et les secteurs qui perdent des allègements financent une partie de la progression salariale près du SMIC.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Révision des allègements et contribution mutualisée",
+          "description": "Conserver l’allègement au SMIC, ralentir sa dégressivité juste au-dessus, restaurer des cotisations plus haut et ramener progressivement le coefficient à zéro à trois SMIC. Lever 0,5 point sur la paie privée retenue et publier le coût d’une hausse de 100 € par tranche.",
+          "instrument": "fiscalite"
+        },
+        {
+          "nom": "Bonus-malus et emplois mutualisés",
+          "description": "Moduler les cotisations sur trois années de ruptures imputables suivies de réinscription. Comparer les employeurs par taille et secteur, prévoir une franchise et un recours. Autoriser les groupements à mutualiser des CDI avec un minimum contractuel de jours payés.",
+          "instrument": "reglementation"
+        },
+        {
+          "nom": "Garantie mensuelle de transition",
+          "description": "Ouvrir après rupture ou admission en reconversion jusqu’à cinq mois de garantie sur douze. Sur le salaire net moyen des douze mois antérieurs, viser 80 % avec plancher de 1 100 € et plafond de 1 800 € en euros 2026, dans la limite du salaire de référence. France Travail verse la différence positive après déduction des montants imputables effectivement payés pour le mois.",
+          "instrument": "organisation_etat"
+        },
+        {
+          "nom": "Formation continue et suivi des parcours",
+          "description": "Acheter des places correspondant aux besoins locaux, payer les formations vérifiées et équiper les services publics pour suivre jours payés et rémunérations à six, douze et vingt-quatre mois. Ajuster l’évaluation au profil initial des bénéficiaires.",
+          "instrument": "investissement_public"
+        },
+        {
+          "nom": "Reconnaissance des parcours frontaliers",
+          "description": "Convenir avec les administrations voisines des justificatifs de périodes d’emploi et de reconnaissance des certifications. Limiter les échanges aux données nécessaires au suivi des réembauches.",
+          "instrument": "diplomatie_ue"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "01-energie-climat",
+      "perimetre_synthetique": "Mix électrique, nucléaire et ENR, réseaux, marché européen de l'électricité, décarbonation de la chaleur et de l'industrie, signal-prix carbone, eau et adaptation climatique."
+    },
+    {
+      "id": "02-industrie-souverainete",
+      "perimetre_synthetique": "Réindustrialisation, chaînes de valeur critiques, compétitivité hors-prix et coût, financement productif, commande publique, foncier et normes industrielles, politique commerciale."
+    },
+    {
+      "id": "03-defense-armee",
+      "perimetre_synthetique": "Format des armées, dissuasion nucléaire, haute intensité, stocks et BITD, réserve, espace et cyberdéfense militaire, LPM, OTAN et défense européenne."
+    },
+    {
+      "id": "04-transports-mobilites",
+      "perimetre_synthetique": "Rail (fret, RER métropolitains, petites lignes, concurrence), route et périurbain, électrification des flottes, aérien et maritime, tarification et péages, gouvernance AOM et SNCF."
+    },
+    {
+      "id": "05-logement-urbanisme",
+      "perimetre_synthetique": "Construction, foncier et ZAN, densification, logement social (HLM), locatif privé et encadrement des loyers, DPE et rénovation thermique, copropriétés, sans-abrisme."
+    },
+    {
+      "id": "06-travail-retraites",
+      "perimetre_synthetique": "Marché du travail, assurance chômage, temps de travail, salaires et partage de la valeur, formation continue, dialogue social, système de retraites (répartition, capitalisation, âge, pénibilité)."
+    },
+    {
+      "id": "07-education-recherche",
+      "perimetre_synthetique": "Enseignement primaire, secondaire et professionnel, carte scolaire, public et privé sous contrat, statut des enseignants, enseignement supérieur et grandes écoles, recherche publique et transfert."
+    },
+    {
+      "id": "08-sante-autonomie",
+      "perimetre_synthetique": "Hôpital et cliniques, médecine de ville et déserts médicaux, prévention, santé mentale, régulation Ondam et complémentaires, médicament, perte d'autonomie et grand âge."
+    },
+    {
+      "id": "09-justice-prisons",
+      "perimetre_synthetique": "Justice civile, pénale et administrative, délais et moyens humains, politique pénale et peines, prisons et alternatives à l'incarcération, prévention de la récidive, justice des mineurs, indépendance du parquet."
+    },
+    {
+      "id": "10-securite-maintien-ordre",
+      "perimetre_synthetique": "Police nationale, gendarmerie, polices municipales et sécurité privée, prévention et répression de la délinquance, crime organisé, maintien de l'ordre, déontologie et contrôle, outils technologiques et vidéo."
+    },
+    {
+      "id": "11-drogues-addictions",
+      "perimetre_synthetique": "Régime légal et régulation des substances (cannabis, cocaïne, opioïdes, drogues de synthèse, alcool, tabac) et addictions comportementales, réduction des risques, soins addictologiques, économie des trafics."
+    },
+    {
+      "id": "12-fiscalite-finances-publiques",
+      "perimetre_synthetique": "Structure des prélèvements (IR, TVA, IS, capital, successions, impôts locaux), niches fiscales, revue et maîtrise des dépenses publiques, trajectoire dette et déficit, conformité aux règles européennes."
+    },
+    {
+      "id": "13-agriculture-alimentation",
+      "perimetre_synthetique": "Revenu agricole et partage de la valeur, renouvellement des générations et foncier agricole, PAC, pesticides, eau, élevage et méthane, souveraineté protéique, agroécologie et agriculture de précision, accès à une alimentation saine."
+    },
+    {
+      "id": "14-numerique-ia",
+      "perimetre_synthetique": "Infrastructures (cloud, data centers, fibre et 5G), IA (capacités de calcul, modèles, adoption PME et État), régulation des plateformes (DSA/DMA, mineurs, désinformation), cybersécurité civile, État plateforme."
+    },
+    {
+      "id": "15-culture-tourisme-amenagement",
+      "perimetre_synthetique": "Politique culturelle (exception culturelle, audiovisuel public, patrimoine, intermittence), gestion des flux touristiques et surtourisme, aménagement territorial (villes moyennes, ruralité, services de proximité)."
+    },
+    {
+      "id": "16-institutions-decentralisation",
+      "perimetre_synthetique": "Ve République (régime, mode de scrutin, 49.3, référendum, rôle du Parlement), millefeuille territorial, autonomie fiscale locale, différenciation et Outre-mer, fonction publique, simplification normative."
+    },
+    {
+      "id": "17-immigration-integration",
+      "perimetre_synthetique": "Gestion des flux (travail, études, famille, asile), contrôle des frontières et OQTF, Schengen et Pacte Asile-Migration, intégration (langue, emploi, reconnaissance des diplômes, laïcité, mixité), accès aux droits sociaux."
+    },
+    {
+      "id": "18-europe-politique-etrangere",
+      "perimetre_synthetique": "Gouvernance et budget de l'UE, dette commune, élargissement, marché unique et commerce européen, relation franco-allemande, autonomie stratégique (États-Unis, Chine), Afrique et Méditerranée, APD, multilatéralisme."
+    }
+  ],
+  "fiches": [
+    {
+      "id": "P0e7fc95b2c",
+      "mesures": [
+        {
+          "id": "P0e7fc95b2c-1",
+          "source": "Sbb8882095478",
+          "intitule": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans"
+        },
+        {
+          "id": "P0e7fc95b2c-2",
+          "source": "Sce041ff1b51c",
+          "intitule": "Étendre la capitalisation collective à tous les salariés en complément de la répartition"
+        },
+        {
+          "id": "P0e7fc95b2c-3",
+          "source": "S80ea1c1b74b5",
+          "intitule": "Ouvrir un plan d’épargne retraite à chaque Français avec 500 € versés par l’État au premier emploi"
+        }
+      ]
+    },
+    {
+      "id": "P5ba579578a",
+      "mesures": [
+        {
+          "id": "P5ba579578a-1",
+          "source": "Sf7412035c49f",
+          "intitule": "Supprimer l’âge légal de départ et fonder le calcul de la pension sur la durée de cotisation"
+        },
+        {
+          "id": "P5ba579578a-2",
+          "source": "S153584db316e",
+          "intitule": "Généraliser un complément de retraite par capitalisation pour financer l’innovation française"
+        },
+        {
+          "id": "P5ba579578a-3",
+          "source": "Sf40da9acdd82",
+          "intitule": "Affecter obligatoirement la moitié de l’intéressement et de la participation à des plans d’épargne retraite"
+        }
+      ]
+    },
+    {
+      "id": "P71c70af977",
+      "mesures": [
+        {
+          "id": "P71c70af977-1",
+          "source": "S5c10cc696137",
+          "intitule": "Porter le Smic à 2 200 € bruts"
+        },
+        {
+          "id": "P71c70af977-2",
+          "source": "S2599da3ffae1",
+          "intitule": "Indexer les salaires sur l’inflation"
+        },
+        {
+          "id": "P71c70af977-3",
+          "source": "S954e68627fa6",
+          "intitule": "Fixer un plancher de pension au niveau du Smic"
+        },
+        {
+          "id": "P71c70af977-4",
+          "source": "S677bf41e4553",
+          "intitule": "Ouvrir les droits à la retraite à 60 ans et tenir compte de la pénibilité"
+        }
+      ]
+    },
+    {
+      "id": "Pacd2a02c40",
+      "mesures": [
+        {
+          "id": "Pacd2a02c40-1",
+          "source": "S05b838ff2970",
+          "intitule": "Porter le Smic à 1 700 € nets avec une aide ciblée aux petites entreprises"
+        },
+        {
+          "id": "Pacd2a02c40-2",
+          "source": "Sff5f9d05f795",
+          "intitule": "Subordonner les aides publiques aux entreprises à des engagements de hausse salariale"
+        },
+        {
+          "id": "Pacd2a02c40-3",
+          "source": "S19a38b5fd8a4",
+          "intitule": "Attribuer aux salariés au moins un euro supplémentaire par euro de dividendes versé"
+        },
+        {
+          "id": "Pacd2a02c40-4",
+          "source": "S5f4789bc7f39",
+          "intitule": "Rétablir l’âge légal de départ à la retraite à 62 ans et annuler l’accélération de l’allongement de la durée de cotisation"
+        }
+      ]
+    },
+    {
+      "id": "Pd4405f2b56",
+      "mesures": [
+        {
+          "id": "Pd4405f2b56-1",
+          "source": "S02e3627c60ea",
+          "intitule": "Abroger le passage à 64 ans puis ramener l’âge de départ à 60 ans à taux plein avec 40 annuités"
+        },
+        {
+          "id": "Pd4405f2b56-2",
+          "source": "Sa4b7eee86d75",
+          "intitule": "Supprimer la décote sur les pensions de retraite"
+        },
+        {
+          "id": "Pd4405f2b56-3",
+          "source": "S700c84502b5a",
+          "intitule": "Fixer la pension minimale pour une carrière complète au niveau du SMIC revalorisé"
+        },
+        {
+          "id": "Pd4405f2b56-4",
+          "source": "S20577d0a19c0",
+          "intitule": "Passer à 32 heures par semaine dans les métiers pénibles ou de nuit et négocier l’extension de cette durée"
+        }
+      ]
+    },
+    {
+      "id": "Pddb291a0e8",
+      "mesures": [
+        {
+          "id": "Pddb291a0e8-1",
+          "source": "Sfd463cb1abc8",
+          "intitule": "Rétablir le cumul emploi-retraite entre 62 et 67 ans et réindexer les pensions sur l’inflation"
+        },
+        {
+          "id": "Pddb291a0e8-2",
+          "source": "Sd94b4bc25e8b",
+          "intitule": "Doter chaque nouveau-né français de 10 000 € dans un fonds public de retraite par capitalisation complémentaire à la répartition"
+        },
+        {
+          "id": "Pddb291a0e8-3",
+          "source": "S09d5080627c8",
+          "intitule": "Porter le SMIC net à 1 600 € par mois en réduisant les cotisations salariales de façon dégressive"
+        },
+        {
+          "id": "Pddb291a0e8-4",
+          "source": "S677fc87cfada",
+          "intitule": "Exonérer de cotisations salariales jusqu’à 300 heures supplémentaires par an au-delà de 1 607 heures pour un temps plein"
+        }
+      ]
+    },
+    {
+      "id": "Pe4b4ce0410",
+      "mesures": [
+        {
+          "id": "Pe4b4ce0410-1",
+          "source": "S3102b9f4aeb4",
+          "intitule": "Remplacer les CDI et les CDD par un contrat de travail unique à droits progressifs"
+        },
+        {
+          "id": "Pe4b4ce0410-2",
+          "source": "Sa2965105e3b8",
+          "intitule": "Porter l’âge légal de départ à 65 ans et la durée de cotisation à 43 ans et demi"
+        },
+        {
+          "id": "Pe4b4ce0410-3",
+          "source": "Se52e030623af",
+          "intitule": "Conserver une pension minimale par répartition dès 65 ans et introduire une capitalisation obligatoire"
+        }
+      ]
+    },
+    {
+      "id": "Pe6424d1c0c",
+      "mesures": [
+        {
+          "id": "Pe6424d1c0c-1",
+          "source": "S7af1134cf7f3",
+          "intitule": "Faire passer les retraites de la répartition à la capitalisation"
+        },
+        {
+          "id": "Pe6424d1c0c-2",
+          "source": "Sf8e0408398fe",
+          "intitule": "Supprimer la CSG sur les revenus d’activité"
+        }
+      ]
+    }
+  ]
+}

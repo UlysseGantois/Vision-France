@@ -1,0 +1,67 @@
+{
+  "-m scripts.v30_gel02": {
+    "code": 0,
+    "sortie": "aveugle/guide.md 4762 6ead7610dd73d7bb85623303e05ab1670885c6aea842fb2ed02a800fef57ccc5\naveugle/18.json 20514 f89bd3657e2d25e5516e78d8309a96c0c9140d6b98cbbc8c89740d1809c958a9\naveugle/01.json 19665 90d5db25226868f3a7ac45563fdb958941f7df5bc320f9679e0f8ca6e5d8de34\naveugle/06.json 22603 24373c72b1c0c65e7510825a69cee87c16b0d7ddd6e0c53eb573381d9b800986\n",
+    "erreur": ""
+  },
+  "-m scripts.v30_relecture": {
+    "code": 0,
+    "sortie": "A.json 0c1304fa05a6746cf95ba2c31a19a9756eadb3fba3dca18552d88e61e5f0075c\nG.json 7a23ae487bc785ede6d9a5e3c4649902227748be31e9cae48a1cb821b6a8964a\naccord.json 4032f9746292677b8d6266d0d8f183eb6462a0afabedfe4c14229d04ae17ad64\nT.json 2c451c5ef13fb87235007f2720ecfd4c73ea2370c8dac27aa6277794717bcb4c\narbitrages.json 834089a981a7293a8d58885afd087e551449724bc8bf8b970af8d9d90e256be3\n",
+    "erreur": ""
+  },
+  "-m scripts.v30_preuves02": {
+    "code": 0,
+    "sortie": "justificatifs-f2-reprise02.json 18\ncomparables.json 2\nexecutions.json 6\n",
+    "erreur": ""
+  },
+  "-m scripts.v30_campagne03": {
+    "code": 0,
+    "sortie": "Rejeu conforme · comparaison suspendue ['A01/P6854b3ed6a-1', 'G01/P05a0fa53dc-2', 'G01/P6854b3ed6a-1', 'G01/P6854b3ed6a-3', 'G01/P6854b3ed6a-4', 'G01/P7a510b2295-3', 'G01/P8f1945a6f8-1', 'G06/P71c70af977-4', 'G06/Pacd2a02c40-1', 'G06/Pd4405f2b56-4', 'G18/P71688e9ef1-2'] []\n",
+    "erreur": ""
+  },
+  "-m scripts.v30_lecture04": {
+    "code": 0,
+    "sortie": "Comparaison suspendue 3 lots avec incidents et 16 revues ouvertes\n",
+    "erreur": ""
+  },
+  "-m scripts.v30_bilan04": {
+    "code": 0,
+    "sortie": "Bilan documentaire reproduit, sans mesure d’accord\n",
+    "erreur": ""
+  },
+  "-m scripts.v30_verifier05": {
+    "code": 0,
+    "sortie": "Guide, essai, mandat et trois paquets conformes\nSix dépôts conformes aux traces, collision de nom maintenue\nComparaison suspendue\n0e73f1bd1eea3e54d739dbf0c002aeb36ae495f0f967b063a2ebfac0f5f6ed49\n",
+    "erreur": ""
+  },
+  "scripts/validate_manifests.py --strict-all --strict-urls": {
+    "code": 0,
+    "sortie": "\nRésumé : 18/18 thème(s) valide(s), 0 en échec.\n",
+    "erreur": ""
+  },
+  "scripts/validate_politique.py --full": {
+    "code": 0,
+    "sortie": "01-energie-climat · caractères hors bibliographie · dlf=1143 horizons=1096 lfi=1227 lr=1144 nouvelle-energie=1080 pcf=1067 ps=1241 reconquete=1028 renaissance=977 rn=977\n02-industrie-souverainete · caractères hors bibliographie · dlf=1092 horizons=1184 lfi=1187 lr=1068 nouvelle-energie=1105 pcf=1096 ps=1168 reconquete=1068 renaissance=1184 rn=1119\n03-defense-armee · caractères hors bibliographie · dlf=1159 horizons=1182 lfi=1375 lr=1017 nouvelle-energie=960 pcf=1044 ps=1208 reconquete=1018 renaissance=1193 rn=1205\n04-transports-mobilites · caractères hors bibliographie · dlf=1203 horizons=1111 lfi=1188 lr=1069 nouvelle-energie=1086 pcf=1198 ps=1110 reconquete=1127 renaissance=1182 rn=1204\n05-logement-urbanisme · caractères hors bibliographie · dlf=1160 horizons=1250 lfi=1079 lr=1197 nouvelle-energie=1203 pcf=1059 ps=998 reconquete=1048 renaissance=1013 rn=1044\n06-travail-retraites · caractères hors bibliographie · dlf=1234 horizons=1208 lfi=1107 lr=1271 nouvelle-energie=1096 pcf=1116 ps=1338 reconquete=966 renaissance=1185 rn=919\n07-education-recherche · caractères hors bibliographie · dlf=1186 horizons=1054 lfi=1121 lr=1193 nouvelle-energie=1198 pcf=1108 ps=1140 reconquete=940 renaissance=1156 rn=1123\n08-sante-autonomie · caractères hors bibliographie · dlf=1057 horizons=1369 lfi=1093 lr=1033 nouvelle-energie=1084 pcf=884 ps=1347 reconquete=905 renaissance=1062 rn=1090\n09-justice-prisons · caractères hors bibliographie · dlf=1034 horizons=1155 lfi=1237 lr=1021 nouvelle-energie=1052 pcf=1115 ps=1192 reconquete=1102 renaissance=1171 rn=1213\n10-securite-maintien-ordre · caractères hors bibliographie · dlf=1044 horizons=1043 lfi=1166 lr=1129 nouvelle-energie=1206 pcf=1048 ps=1301 reconquete=1040 renaissance=1148 rn=994\n11-drogues-addictions · caractères hors bibliographie · dlf=1095 horizons=1205 lfi=1197 lr=1159 nouvelle-energie=1067 pcf=870 ps=1142 reconquete=1111 renaissance=1209 rn=962\n12-fiscalite-finances-publiques · caractères hors bibliographie · dlf=1367 horizons=1107 lfi=1186 lr=1176 nouvelle-energie=966 pcf=1215 ps=1117 reconquete=914 renaissance=1271 rn=956\n13-agriculture-alimentation · caractères hors bibliographie · dlf=1317 horizons=1169 lfi=1232 lr=1272 nouvelle-energie=1139 pcf=1182 ps=1219 reconquete=1180 renaissance=1216 rn=1257\n14-numerique-ia · caractères hors bibliographie · dlf=1142 horizons=1105 lfi=1138 lr=1190 nouvelle-energie=1052 pcf=1152 ps=1248 reconquete=1126 renaissance=1124 rn=1069\n15-culture-tourisme-amenagement · caractères hors bibliographie · dlf=968 horizons=1064 lfi=1236 lr=1114 nouvelle-energie=1129 pcf=971 ps=1137 reconquete=941 renaissance=1078 rn=1129\n16-institutions-decentralisation · caractères hors bibliographie · dlf=1160 horizons=1093 lfi=1130 lr=1090 nouvelle-energie=1177 pcf=1221 ps=1195 reconquete=1114 renaissance=1078 rn=1013\n17-immigration-integration · caractères hors bibliographie · dlf=1263 horizons=1336 lfi=1174 lr=1236 nouvelle-energie=1183 pcf=1239 ps=1199 reconquete=971 renaissance=1147 rn=1122\n18-europe-politique-etrangere · caractères hors bibliographie · dlf=1109 horizons=1019 lfi=1127 lr=1357 nouvelle-energie=1052 pcf=956 ps=1273 reconquete=1079 renaissance=1181 rn=1224\n10 acteurs · 180 fiches · 207 URL distinctes\nPASS\n",
+    "erreur": ""
+  },
+  "scripts/check_synthese.py": {
+    "code": 0,
+    "sortie": "OK : 4 programmes de 18 thèmes, compatibilité, budgets et URL contrôlés.\n",
+    "erreur": ""
+  },
+  "scripts/passage_budgetaire.py": {
+    "code": 0,
+    "sortie": "OK · Ventilation, corrections et échéanciers des quatre programmes rapprochés.\n",
+    "erreur": ""
+  },
+  "scripts/simulate_macro_trajectories.py": {
+    "code": 0,
+    "sortie": "solidarites-et-puissance-europeennes · dette 2032 en % du PIB (central, +50, +100 pb) 135,58 / 136,78 / 138,00\nliberte-de-produire-etat-regalien · dette 2032 en % du PIB (central, +50, +100 pb) 133,81 / 134,99 / 136,20\nbassins-emploi-et-securite-des-parcours · dette 2032 en % du PIB (central, +50, +100 pb) 133,95 / 135,13 / 136,33\ntemps-partage-et-resilience-territoriale · dette 2032 en % du PIB (central, +50, +100 pb) 133,65 / 134,82 / 136,02\n",
+    "erreur": ""
+  },
+  "scripts/macro_tables.py": {
+    "code": 0,
+    "sortie": "",
+    "erreur": ""
+  }
+}

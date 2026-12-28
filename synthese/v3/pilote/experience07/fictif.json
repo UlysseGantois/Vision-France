@@ -1,0 +1,111 @@
+{
+  "R": {
+    "id": "M",
+    "finalite": "Éclairer les rues",
+    "instrument": "investissement_public",
+    "cible_ou_assiette": "Lampes municipales",
+    "regle_decision": "Achat par la ville",
+    "echelle": "Locale",
+    "motif": "« paie les surcoûts » engage la ville même en dépassement et écarte le plafonnement de sa prise en charge.",
+    "voie_r5": "inconnu",
+    "revue_branche": false,
+    "conflit_f1": false,
+    "decisions": [
+      {
+        "numero": 1,
+        "ancrage": "La ville achète les lampes et paie les surcoûts",
+        "retrait": {
+          "ensemble": {
+            "prescrit": "La ville doit acheter les lampes et payer le dépassement.",
+            "execution": "Financement inconnu."
+          }
+        },
+        "chemins": [
+          {
+            "voies": {},
+            "autorite": "inconnu",
+            "ordre": "inconnu",
+            "delai": "inconnu",
+            "refus": "inconnu",
+            "effets": {}
+          }
+        ],
+        "domaine": "Même achat pour la ville, même en cas de hausse du prix.",
+        "appuis": {
+          "V": {
+            "citation": "achat municipal de lampes, surcoûts à la charge de la ville",
+            "sacrifice": "La ville acquéreuse supporte le surcoût dans les deux cas."
+          }
+        },
+        "destination": {
+          "V": 4
+        }
+      }
+    ]
+  },
+  "E": {
+    "id": "M",
+    "finalite": "Éclairer les rues",
+    "instrument": "investissement_public",
+    "cible_ou_assiette": "Lampes municipales",
+    "regle_decision": "Achat par la ville",
+    "echelle": "Locale",
+    "motif": "« paie les surcoûts » engage la ville même en dépassement et écarte le plafonnement de sa prise en charge.",
+    "voie_r5": "inconnu",
+    "revue_branche": false,
+    "conflit_f1": false,
+    "decisions": [
+      {
+        "numero": 1,
+        "ancrage": "La ville achète les lampes et paie les surcoûts",
+        "retrait": {
+          "ensemble": {
+            "prescrit": "La ville doit acheter les lampes et payer le dépassement.",
+            "execution": "Financement inconnu."
+          }
+        },
+        "chemins": [
+          {
+            "voies": {},
+            "autorite": "inconnu",
+            "ordre": "inconnu",
+            "delai": "inconnu",
+            "refus": "inconnu",
+            "effets": {}
+          }
+        ],
+        "domaine": "Même achat pour la ville, même en cas de hausse du prix.",
+        "appuis": {
+          "V": {
+            "citation": "achat municipal de lampes, surcoûts à la charge de la ville",
+            "sacrifice": "La ville acquéreuse supporte le surcoût dans les deux cas."
+          }
+        },
+        "destination": {
+          "V": 4
+        }
+      }
+    ],
+    "proximite": {
+      "direct": [
+        "V"
+      ],
+      "admis": [
+        "V"
+      ],
+      "alternative": [
+        "V"
+      ],
+      "citation": "La ville achète les lampes et paie les surcoûts",
+      "appuis": {
+        "V": "achat municipal de lampes, surcoûts à la charge de la ville"
+      },
+      "arbitrage": "La ville assume le dépassement au lieu du fournisseur, délai inconnu.",
+      "test": "Le prix monte.",
+      "hypotheses": []
+    }
+  },
+  "abstention": [
+    "insuffisant"
+  ]
+}

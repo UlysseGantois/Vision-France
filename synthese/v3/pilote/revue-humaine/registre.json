@@ -1,0 +1,887 @@
+{
+  "date": "2026-12-26",
+  "phase": "V3-0",
+  "derniere_campagne": "V3-0.2",
+  "r4": "FAIL",
+  "gel_preparatoire_sha256": "b87605b39a39782a61f3a8f8c17adf3bb9d5e77631f5eceb84d0e5cf3380e5b3",
+  "pieces_sha256": {
+    "reponses.md": "732b488dd832bd99738428ace18e9e825012780bd1ee048c6ed6baa0a5c902d2",
+    "arbitrages.json": "295215ca576d930949ef4e93ef2c461d84646eaabc6e0f44f99be67bdea5054a",
+    "europe.md": "eebcad268b42d047bd904951dc254def632e47d91393f440db93388cfd7eff51",
+    "traitements.md": "8ea4e329b45c10b06cc2e13b0029827dd4baf0dde6ce8d3e2932d1a8b6e14c44"
+  },
+  "editions": {
+    "01": {
+      "champs": {
+        "contraintes_juridiques_r5": 41,
+        "etiquette": 12,
+        "parts": 15,
+        "instrument": 8,
+        "champ_manquant": 6,
+        "masses": 13,
+        "ponderation_variantes": 9,
+        "theme_cible": 3,
+        "r1": 1,
+        "niveau2": 2
+      },
+      "total": 110,
+      "mesures_avec_ecart": 51,
+      "fiches": {
+        "P05a0fa53dc": {
+          "avis": "../arbitrages-agy.json#/fiches/P05a0fa53dc/differends/neon",
+          "fiche_par_point": {
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "P05a0fa53dc-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P05a0fa53dc-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P05a0fa53dc-3": [
+              "etiquette",
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P0e7fc95b2c": {
+          "avis": "../arbitrages-agy.json#/fiches/P0e7fc95b2c/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P0e7fc95b2c-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P0e7fc95b2c-2": [
+              "parts",
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ],
+            "P0e7fc95b2c-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P5ba579578a": {
+          "avis": "../arbitrages-agy.json#/fiches/P5ba579578a/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P5ba579578a-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P5ba579578a-2": [
+              "etiquette",
+              "parts",
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ],
+            "P5ba579578a-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P6043c6b555": {
+          "avis": "../arbitrages-agy.json#/fiches/P6043c6b555/differends/neon",
+          "fiche_par_point": {
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "P6043c6b555-1": [
+              "etiquette",
+              "parts",
+              "theme_cible",
+              "contraintes_juridiques_r5"
+            ],
+            "P6043c6b555-2": [
+              "instrument"
+            ],
+            "P6043c6b555-3": [
+              "etiquette",
+              "parts",
+              "champ_manquant"
+            ]
+          }
+        },
+        "P6854b3ed6a": {
+          "avis": "../arbitrages-agy.json#/fiches/P6854b3ed6a/differends/neon",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "P6854b3ed6a-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P6854b3ed6a-4": [
+              "instrument"
+            ]
+          }
+        },
+        "P6bda350eb5": {
+          "avis": "../arbitrages-agy.json#/fiches/P6bda350eb5/differends/neon",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "P6bda350eb5-1": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P71688e9ef1": {
+          "avis": "../arbitrages-agy.json#/fiches/P71688e9ef1/differends/neon",
+          "fiche_par_point": {
+            "r1": 4,
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "P71688e9ef1-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71688e9ef1-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71688e9ef1-3": [
+              "etiquette",
+              "parts",
+              "instrument",
+              "theme_cible"
+            ]
+          }
+        },
+        "P71c70af977": {
+          "avis": "../arbitrages-agy.json#/fiches/P71c70af977/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P71c70af977-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71c70af977-3": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71c70af977-4": [
+              "etiquette",
+              "parts",
+              "champ_manquant"
+            ]
+          }
+        },
+        "P7a510b2295": {
+          "avis": "../arbitrages-agy.json#/fiches/P7a510b2295/differends/neon",
+          "fiche_par_point": {
+            "niveau2": 2,
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P7a510b2295-1": [
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "P7a510b2295-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P7a510b2295-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P84ddd13a29": {
+          "avis": "../arbitrages-agy.json#/fiches/P84ddd13a29/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P84ddd13a29-1": [
+              "etiquette",
+              "parts"
+            ],
+            "P84ddd13a29-2": [
+              "etiquette",
+              "parts"
+            ],
+            "P84ddd13a29-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P8f1945a6f8": {
+          "avis": "../arbitrages-agy.json#/fiches/P8f1945a6f8/differends/neon",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "P8f1945a6f8-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P8f1945a6f8-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P8f1945a6f8-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pacd2a02c40": {
+          "avis": "../arbitrages-agy.json#/fiches/Pacd2a02c40/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pacd2a02c40-2": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ],
+            "Pacd2a02c40-4": [
+              "parts",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pb60e7d6c60": {
+          "avis": "../arbitrages-agy.json#/fiches/Pb60e7d6c60/differends/neon",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "Pb60e7d6c60-1": [
+              "instrument"
+            ],
+            "Pb60e7d6c60-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pb60e7d6c60-3": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pb60e7d6c60-4": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pd4405f2b56": {
+          "avis": "../arbitrages-agy.json#/fiches/Pd4405f2b56/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pd4405f2b56-1": [
+              "etiquette",
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "Pd4405f2b56-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pd4405f2b56-3": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pd4405f2b56-4": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pddb291a0e8": {
+          "avis": "../arbitrages-agy.json#/fiches/Pddb291a0e8/differends/neon",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "Pddb291a0e8-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pddb291a0e8-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pddb291a0e8-3": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pddb291a0e8-4": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pe4b4ce0410": {
+          "avis": "../arbitrages-agy.json#/fiches/Pe4b4ce0410/differends/neon",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pe4b4ce0410-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pe4b4ce0410-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pe4b4ce0410-3": [
+              "etiquette",
+              "parts",
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pe6424d1c0c": {
+          "avis": "../arbitrages-agy.json#/fiches/Pe6424d1c0c/differends/neon",
+          "fiche_par_point": {
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "Pe6424d1c0c-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pe6424d1c0c-2": [
+              "etiquette",
+              "parts",
+              "theme_cible"
+            ]
+          }
+        },
+        "Peda1e0a9cb": {
+          "avis": "../arbitrages-agy.json#/fiches/Peda1e0a9cb/differends/neon",
+          "fiche_par_point": {
+            "niveau2": 5,
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Peda1e0a9cb-1": [
+              "etiquette",
+              "parts"
+            ],
+            "Peda1e0a9cb-3": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        }
+      }
+    },
+    "02": {
+      "champs": {
+        "instrument": 17,
+        "contraintes_juridiques_r5": 48,
+        "champ_manquant": 17,
+        "parts": 24,
+        "citation": 12,
+        "etiquette": 7,
+        "masses": 13,
+        "ponderation_variantes": 10,
+        "theme_cible": 1,
+        "niveau2": 2,
+        "r1": 1
+      },
+      "total": 152,
+      "mesures_avec_ecart": 57,
+      "fiches": {
+        "P05a0fa53dc": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P05a0fa53dc",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "P05a0fa53dc-1": [
+              "instrument"
+            ],
+            "P05a0fa53dc-2": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ],
+            "P05a0fa53dc-3": [
+              "instrument"
+            ]
+          }
+        },
+        "P0e7fc95b2c": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P0e7fc95b2c",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "P0e7fc95b2c-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P0e7fc95b2c-2": [
+              "instrument",
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ],
+            "P0e7fc95b2c-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P5ba579578a": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P5ba579578a",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P5ba579578a-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P5ba579578a-2": [
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ],
+            "P5ba579578a-3": [
+              "etiquette",
+              "parts",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P6043c6b555": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P6043c6b555",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P6043c6b555-1": [
+              "parts",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ],
+            "P6043c6b555-2": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ],
+            "P6043c6b555-3": [
+              "etiquette",
+              "parts",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P6854b3ed6a": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P6854b3ed6a",
+          "fiche_par_point": {
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "P6854b3ed6a-1": [
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ],
+            "P6854b3ed6a-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P6854b3ed6a-3": [
+              "parts",
+              "champ_manquant",
+              "citation"
+            ],
+            "P6854b3ed6a-4": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P6bda350eb5": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P6bda350eb5",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "P6bda350eb5-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P6bda350eb5-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P6bda350eb5-3": [
+              "instrument"
+            ]
+          }
+        },
+        "P71688e9ef1": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P71688e9ef1",
+          "fiche_par_point": {
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "P71688e9ef1-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71688e9ef1-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71688e9ef1-3": [
+              "etiquette",
+              "parts",
+              "instrument",
+              "theme_cible",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P71c70af977": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P71c70af977",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P71c70af977-1": [
+              "etiquette",
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "P71c70af977-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "P71c70af977-3": [
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ],
+            "P71c70af977-4": [
+              "parts",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P7a510b2295": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P7a510b2295",
+          "fiche_par_point": {
+            "niveau2": 2,
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P7a510b2295-1": [
+              "parts",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P84ddd13a29": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P84ddd13a29",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "P84ddd13a29-1": [
+              "parts",
+              "instrument",
+              "contraintes_juridiques_r5"
+            ],
+            "P84ddd13a29-2": [
+              "parts",
+              "instrument",
+              "champ_manquant"
+            ],
+            "P84ddd13a29-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "P8f1945a6f8": {
+          "avis": "../reprise02/arbitrages.json#/divergences/P8f1945a6f8",
+          "fiche_par_point": {
+            "r1": 1
+          },
+          "mesures_point_8": {
+            "P8f1945a6f8-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "P8f1945a6f8-2": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ],
+            "P8f1945a6f8-3": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pacd2a02c40": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Pacd2a02c40",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pacd2a02c40-1": [
+              "etiquette",
+              "parts",
+              "champ_manquant"
+            ],
+            "Pacd2a02c40-2": [
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "citation"
+            ],
+            "Pacd2a02c40-3": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pacd2a02c40-4": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pb60e7d6c60": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Pb60e7d6c60",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pb60e7d6c60-1": [
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "Pb60e7d6c60-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pb60e7d6c60-3": [
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ],
+            "Pb60e7d6c60-4": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pd4405f2b56": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Pd4405f2b56",
+          "fiche_par_point": {
+            "niveau2": 3,
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pd4405f2b56-1": [
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "Pd4405f2b56-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pd4405f2b56-3": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pd4405f2b56-4": [
+              "parts",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pddb291a0e8": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Pddb291a0e8",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Pddb291a0e8-1": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pddb291a0e8-2": [
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "Pddb291a0e8-3": [
+              "etiquette",
+              "parts",
+              "contraintes_juridiques_r5"
+            ],
+            "Pddb291a0e8-4": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pe4b4ce0410": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Pe4b4ce0410",
+          "fiche_par_point": {},
+          "mesures_point_8": {
+            "Pe4b4ce0410-1": [
+              "champ_manquant",
+              "contraintes_juridiques_r5"
+            ],
+            "Pe4b4ce0410-2": [
+              "contraintes_juridiques_r5"
+            ],
+            "Pe4b4ce0410-3": [
+              "instrument",
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Pe6424d1c0c": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Pe6424d1c0c",
+          "fiche_par_point": {
+            "masses": 8
+          },
+          "mesures_point_8": {
+            "Pe6424d1c0c-1": [
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ],
+            "Pe6424d1c0c-2": [
+              "contraintes_juridiques_r5"
+            ]
+          }
+        },
+        "Peda1e0a9cb": {
+          "avis": "../reprise02/arbitrages.json#/divergences/Peda1e0a9cb",
+          "fiche_par_point": {
+            "masses": 8,
+            "ponderation_variantes": 8
+          },
+          "mesures_point_8": {
+            "Peda1e0a9cb-1": [
+              "etiquette",
+              "parts"
+            ],
+            "Peda1e0a9cb-3": [
+              "parts",
+              "instrument",
+              "champ_manquant",
+              "citation",
+              "contraintes_juridiques_r5"
+            ],
+            "Peda1e0a9cb-4": [
+              "parts",
+              "champ_manquant",
+              "citation"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "f2": {
+    "identifiants": 18,
+    "justificatifs": 33,
+    "complements": 10,
+    "requetes_mentionnees": 51
+  },
+  "pertes": {
+    "11": {
+      "pertes_par_masse": {
+        "couvert": "0",
+        "HS_etabli": "1/3",
+        "F2": "0",
+        "F1": "0"
+      },
+      "invisibles": [],
+      "decisions_invisibles": [],
+      "sensibilite_masses": 0
+    },
+    "12": {
+      "pertes_par_masse": {
+        "couvert": "0",
+        "HS_etabli": "1/2",
+        "F2": "0",
+        "F1": "0"
+      },
+      "invisibles": [
+        "HS_etabli"
+      ],
+      "decisions_invisibles": [],
+      "sensibilite_masses": 1
+    },
+    "12_F2": {
+      "pertes_par_masse": {
+        "couvert": "0",
+        "HS_etabli": "0",
+        "F2": "1/2",
+        "F1": "0"
+      },
+      "invisibles": [
+        "F2"
+      ],
+      "decisions_invisibles": [],
+      "sensibilite_masses": 1
+    },
+    "F1_minoritaire": {
+      "pertes_par_masse": {
+        "couvert": "1/5",
+        "HS_etabli": "0",
+        "F2": "0",
+        "F1": "0"
+      },
+      "invisibles": [],
+      "decisions_invisibles": [],
+      "sensibilite_masses": 0
+    },
+    "F1_egalite": {
+      "pertes_par_masse": {
+        "couvert": "0",
+        "HS_etabli": "0",
+        "F2": "0",
+        "F1": "1/2"
+      },
+      "invisibles": [
+        "F1"
+      ],
+      "decisions_invisibles": [
+        8
+      ],
+      "sensibilite_masses": 1
+    },
+    "trois_variantes": {
+      "pertes_par_masse": {
+        "couvert": "0",
+        "HS_etabli": "0",
+        "F2": "0",
+        "F1": "0"
+      },
+      "invisibles": [],
+      "decisions_invisibles": [],
+      "sensibilite_masses": 0
+    },
+    "planchers_initiaux": {
+      "pertes_par_masse": {
+        "couvert": "0",
+        "HS_etabli": "0",
+        "F2": "1/3",
+        "F1": "0"
+      },
+      "invisibles": [
+        "F2"
+      ],
+      "decisions_invisibles": [],
+      "sensibilite_masses": 0
+    }
+  },
+  "points_valides_provisoirement": [
+    1,
+    4
+  ],
+  "points_non_tranches": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "revue_close": false,
+  "campagne_autorisee": false,
+  "gel_formel": null,
+  "validation_externe_ouverte": false,
+  "ajouts_autorises": 0,
+  "go_v3_1": false
+}

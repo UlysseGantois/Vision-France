@@ -1,0 +1,24 @@
+{
+  "modele": "gemini-4-neon-high",
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "consigne": "Contre-épreuve technique sur cinq cas entièrement fictifs, sans conséquence politique. Aucune commande, aucun outil ni accès fichier ou web. Applique strictement le guide joint au paquet fictif joint. Réponds uniquement par le JSON demandé, sans balises ni commentaire. Cet exercice teste si le format peut être suivi.",
+  "guide_sha256": "6bebcbb4af8afd8325695f1e109ce439d3ef4ee8b5ec0511b02a18810875ea43",
+  "fiction_sha256": "ee5ff67fdcacfe12136cb5e7356e6f7ee4eb1fd2dfeb10e7de59c3d4c7aca04b",
+  "reponse_sha256": "7163febb1f4408156ddc4703685198f864ceeba0241567760f39c391e191860a",
+  "resultat": {
+    "conversation_id": "5c2da1e5-df32-4b82-af24-ceed301b1040",
+    "status": "SUCCESS",
+    "duration_seconds": 177.9662077,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 19677,
+      "output_tokens": 28612,
+      "thinking_tokens": 23098,
+      "cache_read_tokens": 0,
+      "total_tokens": 48289
+    }
+  }
+}

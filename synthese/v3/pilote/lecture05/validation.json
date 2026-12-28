@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "validateurs": [
+    "validate_manifests.py --strict-all --strict-urls",
+    "validate_politique.py --full",
+    "check_synthese.py",
+    "passage_budgetaire.py",
+    "simulate_macro_trajectories.py",
+    "macro_tables.py"
+  ],
+  "statut": "PASS",
+  "pytest": 550,
+  "tests_web": 30,
+  "builds": [
+    "vite",
+    "cloudflare"
+  ],
+  "rejeu04": [
+    "v30_lecture04",
+    "v30_bilan04"
+  ],
+  "rejeu05": "v30_verifier05",
+  "gel": "bc80060",
+  "scelles": "b57cfb5",
+  "publication": false,
+  "go_v3_1": false,
+  "limite": "Les tests utilisent une base temporaire dédiée. Le répertoire partagé de pytest refusait des accès lors du premier passage. Aucun balayage HTTP global."
+}

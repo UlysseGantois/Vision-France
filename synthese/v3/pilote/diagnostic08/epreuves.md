@@ -1,0 +1,31 @@
+# Épreuves approfondies des droits et des priorités
+
+[Table des thèmes](themes.md) · [Plan proposé](plan-pilote-propose.md) · [Passages repérés par ligne](reperes.json)
+
+Les faits portent sur le contenu des textes. Les situations sont construites. Un silence laisse le fait ouvert, même si le choix entre deux principes est intelligible. Les assemblages ci-dessous testent la possibilité de reproduire une décision. Ils n’autorisent ni l’addition des budgets ni le cumul des pouvoirs.
+
+## 18 · La règle à laquelle on a déjà consenti
+
+[0303c, mécanismes 1, 2 et 4 et 682d8, mécanisme 1](../../../../themes/18-europe-politique-etrangere/manifest.json) permettent de négocier une latitude sur des fonds, de coopérer par contrat, de soumettre les mandats aux commissions et de chercher une autre coalition. Le [dossier, lignes 14, 244 et 347](../../../../themes/18-europe-politique-etrangere/dossier.md) distingue obligations nouvelles, maintien de droits et autonomie industrielle. Aucun de ces passages ne suffit à faire du vote une suspension après refus. Un autre texte démontrant cette faculté dans le même champ changerait l’avis.
+
+La combinaison suffit pour refuser une nouvelle convention facultative. Elle ne suffit plus si l’obligation existe, si la négociation a échoué et si une majorité veut malgré tout la mettre en suspens. Imaginons une qualification professionnelle dont la reconnaissance serait contestée. Le Parlement revendique le dernier mot, le professionnel perd la prévisibilité du traitement de son dossier. Dans un marché commun, le même conflit pourrait toucher un fournisseur. Ces cas ne sont attribués à aucune source. Ce qui distingue la piste est la persistance du pouvoir revendiqué après le refus. Ni l’efficacité du vote, ni le sort du professionnel, ni une économie budgétaire n’en découlent. Voir les [conditions de fermeture](plan-pilote-propose.md).
+
+## 06 · Carrière complète, petite pension
+
+[842a3, moyens 1, 3 et 4](../../../../themes/06-travail-retraites/manifest.json) change la date, reconnaît des trimestres de soins et permet de simuler la liquidation. [Le plancher de la ligne 228](../../../../themes/06-travail-retraites/dossier.md) concerne l’âge. Le revenu de transition de 86274 concerne un intervalle entre emplois. Les cotisations professionnelles de 66f10 dépendent de la durée et du rendement. En outre, les calendriers de 842a3 et 66f10 ne peuvent régir simultanément le même assuré. Même en retenant seulement l’épargne compatible en complément, aucun de ces moyens ne promet le montant manquant.
+
+**Cas contraire.** Un trimestre de soins peut suffire à éviter une décote et à faire passer une pension au-dessus du seuil. Cela ne répond pas au cas de la personne déjà à taux plein. Un minimum inférieur au calcul ordinaire ne change rien pour elle. Une garantie différentielle perdure pour la carrière à salaire encore plus faible. Si l’on privilégie la garantie même lorsque le coût oblige à réduire d’autres droits contributifs, on dispose d’une priorité défendable. Si seul compte un relèvement ponctuel, le débat porte sur le barème. La définition des périodes assimilées et le financeur restent ouverts.
+
+## 01 · Titre d’exploitation et accès commercial
+
+[48a7b, moyen 5 et 66347, moyens 1 et 2](../../../../themes/01-energie-climat/manifest.json) peuvent traiter l’adjudication ouverte et les priorités d’étiage. L’autorité du bassin n’est pas identifiée ici comme celle qui réserve le titre. L’adjudication d’un service n’équivaut pas à l’achat d’un droit virtuel de vente. Les mentions d’hydroélectricité aux [lignes 73 et 99](../../../../themes/01-energie-climat/dossier.md) ne tranchent pas cette question. Si le titulaire est aussi le meilleur candidat en procédure ouverte, on observera le même exploitant. Son droit d’écarter un meilleur rival demeure le cas révélateur. Ni l’échec des enchères ni la répartition des pertes de production ne sont réglés par cette analogie. Une règle de reconduction générale serait une question de pouvoir. La durée d’une concession isolée en est un indice faible.
+
+## 14 · Une administration signale une anomalie la veille du versement
+
+[a4d6a, moyens 1 à 3](../../../../themes/14-numerique-ia/manifest.json) préserve la date, désigne le responsable, permet le réexamen et la correction. La reprise technique après panne de a727a ne donne pas au responsable du dossier le pouvoir d’avancer de l’argent. [Le dossier, ligne 19](../../../../themes/14-numerique-ia/dossier.md) va jusqu’au versement. Il ne suffit pas à garantir l’avance sur simple alerte.
+
+À justificatifs identiques et sans temps pour contrôler, la priorité à la continuité met le risque temporaire d’indu à la charge de la caisse. La priorité au contrôle expose le ménage à un loyer impayé. Si la vérification finit avant vendredi, le conflit disparaît. Raccourcir le délai sans le faire passer avant l’échéance conserve la différence. Une fraude établie sort du cas. Tester une clause de maintien sous réserve, un contrôle contradictoire rapide, un responsable de la récupération et un recours. Vérifier le mandat du payeur, les sommes irrécouvrables et le sort du recours en cas de refus. Une règle existante couvrant exactement ce signalement fermerait la lacune. Cette question existe aussi avec une alerte manuelle. L’instrument peut changer un droit, son autonomie comme philosophie du numérique reste faible.
+
+## Une famille de problèmes sans solution uniforme
+
+Dans la santé, la justice civile et les addictions, le rendez-vous de demain peut arriver trop tard. Le dernier créneau pourrait aller au demandeur le plus ancien, à celui qui perd son dernier recours ou à celui pour qui on évite le plus grand préjudice. Une règle de dernière chance pourrait associer une échéance documentée, une priorité révisable, un réexamen de la personne évincée et une limite au nombre de reports. Elle sacrifie la prévisibilité de la file et risque de défavoriser les personnes incapables de prouver leur échéance. Si les deux pertes sont réversibles ou si l’urgence est inégale, le cas ne tranche plus. Une règle de même portée dans les procédures existantes fermerait la piste localement. Un gestionnaire de consultations ne commande pas l’ordre des audiences. Le principe se compare entre thèmes, les autorités et les droits ne se transportent pas.

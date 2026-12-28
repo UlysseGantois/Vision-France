@@ -249,6 +249,152 @@ Le tableau suivant rend le rapprochement annuel reproductible. `[Estimation ordr
 
 Pour chaque année, ajouter la cellule au niveau nominal de dépenses nettes du scénario de référence réconcilié avec les textes votés. Diviser le résultat par le niveau corrigé de l’année précédente pour la progression annuelle et par celui de 2023 pour la progression cumulée. Comparer aux plafonds applicables, puis reporter les écarts selon les conventions européennes. Additionner des niveaux annuels ne donne pas une croissance cumulée. Le niveau de base harmonisé, les retraitements nationaux complets et la trajectoire décidée après 2029 manquent dans les notes. Le tableau chiffre donc le déplacement imputable à chaque choix, sans prétendre certifier la conformité de la trajectoire nationale.
 
+
+#### 5.1.1. Trajectoire européenne harmonisée (PSMT 2028–2032) et portefeuille de chantiers vérifiable de V3
+
+**(a) Base européenne documentée.** L’annexe de l’[avis C(2026)9506 de la Commission européenne du 24 novembre 2026, tableau des dépenses nettes et des écarts, p. 8](https://economy-finance.ec.europa.eu/document/download/d9859437-3474-40c0-a9a9-3c4924ee7601_en?filename=C_2026_9506_1_EN_France_v2.pdf) fournit les niveaux nécessaires au raccordement. Les lignes 7 à 17 distinguent les dépenses primaires financées nationalement, les incidences **incrémentales** des mesures discrétionnaires de recettes, la croissance nette et les écarts annuels et cumulés. La [recommandation du Conseil du 21 janvier 2025, annexe](https://data.consilium.europa.eu/doc/document/ST-5033-2025-REV-1/en/pdf) fixe les plafonds jusqu’en 2029. Les chiffres de 2026 et 2027 sont des projections de la Commission au millésime de cet avis.
+
+| Md€ courants, sauf taux | 2023 | 2024 | 2025 | 2026 | 2027 |
+|---|---:|---:|---:|---:|---:|
+| Dépenses publiques totales | 1 608,3 | 1 672,7 | 1 714,1 | 1 763,8 | 1 816,4 |
+| Intérêts de la série européenne | 53,4 | 60,1 | 65,7 | 80,3 | 95,5 |
+| Chômage cyclique | −1,0 | −0,3 | 2,4 | 7,9 | 14,1 |
+| Financement UE | 12,3 | 10,4 | 9,0 | 6,3 | 5,1 |
+| Cofinancement national éligible | 3,4 | 2,9 | 2,4 | 2,8 | 2,9 |
+| Dépenses ponctuelles retenues | 2,0 | 1,5 | 0 | 0 | 0 |
+| **Dépenses primaires nationales avant mesures discrétionnaires, B** | **1 538,2** | **1 598,1** | **1 634,5** | **1 666,4** | **1 698,9** |
+| Variation corrigée de rupture de série | — | 59,1 | 36,5 | 31,9 | 32,4 |
+| Effet incrémental des recettes discrétionnaires | — | 8,9 | 22,5 | 13,3 | 13,3 |
+| Variation nette après mesures de recettes | — | 50,2 | 14,0 | 18,6 | 19,1 |
+| Croissance nette publiée | — | 3,3 % | 0,9 % | 1,1 % | 1,1 % |
+| Maximum annuel | — | 3,8 % de raccordement | 0,8 % | 1,2 % | 1,2 % |
+| Maximum cumulé depuis 2023 | — | — | 4,6 % | 5,8 % | 7,1 % |
+| Écart annuel publié | — | −8,3 | +1,2 | −1,0 | −0,9 |
+| **Écart cumulé publié** | — | **−8,3** | **−7,0** | **−8,0** | **−9,0** |
+| PIB nominal de contrôle | 2 833,8 | 2 935,2 | 2 991,1 | 3 054,5 | 3 133,2 |
+
+Le raccordement 2027 donne 1 816,4 − 95,5 − 14,1 − 5,1 − 2,9 = **1 698,8 Md€** avec les composantes affichées au dixième. La ligne 7 publiée donne **1 698,9 Md€** et fait foi pour les calculs. La rupture de série de 2024 liée au reclassement de l’AFPA est corrigée de 726 M€ dans l’annexe. Les différences de millésime, dont les 65,7 Md€ d’intérêts européens de 2025 contre 64,7 Md€ dans les comptes nationaux de mai cités au §2.2, imposent de conserver chaque série dans sa propre convention. L’écart cumulé de départ vaut −9,0 Md€, soit environ −0,3 % du PIB. Il ne constitue pas un crédit d’investissement disponible.
+
+**(b) Tendanciel et méthode harmonisée — [Estimation ordre de grandeur].** À partir de 2028, la projection conventionnelle retient une croissance réelle de la dépense primaire nationale de 1 % et un déflateur de 2 %. Leur produit donne `(1,01 × 1,02) − 1 = 3,02 %` de croissance nominale annuelle. Le PIB nominal est prolongé au même rythme pour le seul calcul des ratios. Ce choix commun permet d’isoler les quatre décisions. Il ne prolonge aucune prévision officielle de croissance, de déficit ou de dette.
+
+Les hypothèses sont une absence de nouvelles mesures discrétionnaires nationales dans le tendanciel après 2027, des dépenses supplémentaires entièrement nationales, aucune nouvelle correction de périmètre et aucune neutralisation exceptionnelle. Les maxima 2030–2032 de 1,50 % constituent **des repères de simulation**. Ils seront remplacés par les recommandations effectivement applicables. Le millésime national doit également être rapproché des lois financières adoptées avant toute déclaration de conformité.
+
+| Année | B tendanciel courant | PIB courant simulé | Maximum annuel | Maximum cumulé depuis 2023 | Niveau annuel maximal depuis B tendanciel précédent | Statut |
+|---|---:|---:|---:|---:|---:|---|
+| 2027 | 1 698,900 | 3 133,200 | 1,20 % | 7,10 % | Variation nette autorisée de 1 666,4 × 1,2 % = 19,997 | Avis européen |
+| 2028 | 1 750,207 | 3 227,823 | 1,20 % | 8,40 % | 1 719,287 | Conseil |
+| 2029 | 1 803,063 | 3 325,303 | 1,10 % | 9,50 % | 1 769,459 | Conseil |
+| 2030 | 1 857,516 | 3 425,727 | 1,50 % | 11,1425 % | 1 830,109 | Simulation |
+| 2031 | 1 913,612 | 3 529,184 | 1,50 % | 12,8096 % | 1 885,378 | Simulation |
+| 2032 | 1 971,404 | 3 635,765 | 1,50 % | 14,5018 % | 1 942,317 | Simulation |
+
+Le niveau annuel maximal de référence vaut `B(t−1) × (1+m_t)` en l’absence de recettes nouvelles. Il est recalculé à partir du niveau propre de chaque variante pour mesurer son écart annuel. Le plafond cumulé après 2029 est `1,095 × 1,015^(t−2029) − 1`. Les pourcentages publiés jusqu’en 2029 sont conservés directement afin d’éviter la dérive liée à la composition de taux arrondis.
+
+**Décomposition des mesures.** Pour les exercices 2028 à 2032, F_t = 1,02^(t−2026). Les séries ci-dessous sont les niveaux annuels d’écart au tendanciel, avant intérêts, en Md€ constants 2026. D représente la dépense primaire, R la recette discrétionnaire. Les quatre variantes partent de D = R = 0 en 2027.
+
+| Variante | D, de 2028 à 2032 | R, de 2028 à 2032 | D − R en 2032 |
+|---|---|---|---:|
+| V1 | −3 / −10 / −19 / −28 / −35 | 0 / 0 / 0 / 0 / 0 | −35,000 |
+| V2 | 0,50 / 12,20 / 12,20 / 12,20 / 12,20 | 0 / 12,448 / 12,448 / 12,448 / 12,448 | −0,248 |
+| V3 | 26,25 / 26,25 / 26,25 / 26,25 / 26,25 | 0 / 0 / 0 / 0 / 0 | +26,250 |
+| V4 | 1,60 / 1,20 / 0,80 / 0,40 / 0 | 3,85 / 7,85 / 11,85 / 15,90 / 20,00 | −20,000 |
+
+Pour V4, les recettes hors transmissions valent 19,25 Md€ en régime permanent, et les crédits payables économisés atteignent 2 Md€. Avec `a = 20/40/60/80/100 %`, on obtient `D = 2 − 2a` et `R = 19,25a + 0/0,15/0,30/0,50/0,75`. En 2031, 19,25 × 80 % + 0,50 = 15,90. Le solde primaire de 15,50 est ainsi conservé. Pour V2, les achats publics induits demeurent dans D et leur TVA dans R. Pour V3, la charge d’intérêts est exclue de la règle de dépenses, tout en restant enregistrée dans le besoin SEC.
+
+**Calcul des écarts.** Pour chaque variante v, `P(v,t) = B_t + F_t × D(v,t)` représente le niveau avant correction des recettes. L’incidence incrémentale retenue est `M(v,t) = F_t × [R(v,t) − R(v,t−1)]`. Cette convention traite la simple indexation d’un dispositif déjà instauré comme évolution spontanée. Les administrations devront réconcilier l’incidence effectivement notifiée avec les barèmes nominaux. Les équations suivantes reproduisent le principe de l’annexe européenne.
+
+- Croissance annuelle nette `g(v,t) = [P(v,t) − P(v,t−1) − M(v,t)] / P(v,t−1)`.
+- Écart annuel en points de pourcentage `e(v,t) = 100 × (g(v,t) − m_t)`.
+- Écart annuel en Md€ courants `E(v,t) = [g(v,t) − m_t] × P(v,t−1)`.
+- Cumul monétaire indicatif `Z(v,t) = −9 + Σ E(v,j)` pour j allant de 2028 à t. Le rapport au PIB vaut `100Z/PIB_t`.
+- Indice de croissance cumulée `H(v,t) = H(v,t−1) × [1 + g(v,t)]`. La base 2027 reconstruite est `(1+50,2/1 538,2) × (1+14/1 598,1) × (1+18,6/1 634,5) × (1+19,1/1 666,4) = 1,06561125`. L’écart au maximum cumulé K_t, en points, vaut `100 × [H(v,t) − (1+K_t)]`.
+
+Le cumul monétaire additionne les écarts annuels suivant le principe du compte de contrôle. L’indice cumulé compose les taux de croissance. Ces deux calculs ont des dénominateurs différents. Le simple cumul des niveaux de mesures de chaque variante reproduirait incorrectement une nouvelle hausse ou baisse fiscale chaque année.
+
+**Écarts au cadre de référence — [Estimation ordre de grandeur].** Chaque cellule indique `écart annuel en points / écart annuel en Md€ courants / écart de croissance cumulée en points / écart monétaire cumulé en Md€ courants`. Un signe positif correspond à un dépassement. Les écarts de 2027 sont communs aux quatre variantes. La croissance nette publiée de 1,1 % donne environ −0,1 point annuel et l’indice reconstruit donne −0,539 point cumulé. La Commission publie −0,9 Md€ annuels et −9,0 Md€ cumulés.
+
+| Exercice | V1 | V2 | V3, droit commun | V4 |
+|---|---|---|---|---|
+| 2027 | −0,100 / −0,90 / −0,539 / −9,00 | −0,100 / −0,90 / −0,539 / −9,00 | −0,100 / −0,90 / −0,539 / −9,00 | −0,100 / −0,90 / −0,539 / −9,00 |
+| 2028 | +1,636 / +27,80 / +1,183 / +18,80 | +1,851 / +31,44 / +1,412 / +22,44 | +3,428 / +58,23 / +3,092 / +49,23 | +1,682 / +28,58 / +1,232 / +19,58 |
+| 2029 | +1,497 / +26,15 / +2,929 / +44,95 | +1,874 / +32,81 / +3,578 / +55,26 | +1,904 / +33,85 / +5,342 / +83,08 | +1,652 / +28,95 / +3,150 / +48,53 |
+| 2030 | +0,983 / +17,61 / +4,078 / +62,56 | +1,513 / +27,47 / +5,342 / +82,73 | +1,504 / +27,55 / +7,150 / +110,63 | +1,255 / +22,65 / +4,611 / +71,18 |
+| 2031 | +0,990 / +18,19 / +5,280 / +80,75 | +1,513 / +28,30 / +7,185 / +111,03 | +1,505 / +28,38 / +9,037 / +139,00 | +1,255 / +23,33 / +6,135 / +94,51 |
+| 2032 | +1,118 / +21,05 / +6,679 / +101,80 | +1,513 / +29,15 / +9,108 / +140,18 | +1,505 / +29,23 / +11,006 / +168,23 | +1,255 / +24,02 / +7,718 / +118,52 |
+
+Les écarts V4 de 2031 et 2032 tiennent compte de la correction incrémentale de 15,90 Md€ en 2031. Les valeurs sont présentées à une précision indicative. Les calculs de notification doivent conserver les séries avant arrondi.
+
+**Exemple de vérification.** En 2028, V1 donne `P = 1 698,9 × 1,0302 − 3 × 1,0404 = 1 747,08558`. Le plafond propre est `1 698,9 × 1,012 = 1 719,2868`. L’écart annuel vaut 27,79878 Md€ et le cumul 18,79878. En V3, `P = 1 750,20678 + 26,25 × 1,0404 = 1 777,51728`. L’écart annuel est 58,23048 Md€ et le cumul 49,23048. L’écart V3–V1 de cette année est donc 30,4317 Md€, soit 29,25 × 1,0404.
+
+**Clause d’investissement hypothétique.** L’article 2 du [règlement 2024/1263](https://eur-lex.europa.eu/eli/reg/2024/1263/oj?locale=fr), repris dans l’avis de la Commission, ne prévoit pas une exclusion générale de la formation de capital nationale. L’exclusion ci-dessous est un test institutionnel contrefactuel limité aux 25 Md€ d’actifs supplémentaires de V3. Les 1,25 Md€ de fonctionnement restent compris. Les investissements de transformation administrative de V1, V2 et V4 ne sont pas éligibles à cette hypothèse. Leur trajectoire est inchangée. Aucun cofinancement européen futur n’est présumé.
+
+| V3 avec exclusion hypothétique des travaux | Écart annuel, points | Écart annuel, Md€ | Écart cumulé, points | Cumul monétaire, Md€ | Cumul en % du PIB |
+|---|---:|---:|---:|---:|---:|
+| 2027 | −0,100 | −0,90 | −0,539 | −9,00 | −0,287 % |
+| 2028 | +1,897 | +32,22 | +1,461 | +23,22 | +0,719 % |
+| 2029 | +1,919 | +33,62 | +3,678 | +56,84 | +1,709 % |
+| 2030 | +1,519 | +27,41 | +5,452 | +84,25 | +2,459 % |
+| 2031 | +1,519 | +28,24 | +7,306 | +112,49 | +3,187 % |
+| 2032 | +1,519 | +29,09 | +9,240 | +141,58 | +3,894 % |
+
+En 2032, les cumuls monétaires ordinaires représentent environ **2,80/3,86/4,63/3,26 %** du PIB simulé pour V1/V2/V3/V4. Le dépassement apparaît dès 2028 dans les quatre cas. L’exclusion hypothétique des travaux ramène le dépassement cumulé de V3 à 141,58 Md€, contre 168,23 en droit commun. Elle laisse subsister le déséquilibre du tendanciel. La France devrait obtenir une trajectoire recevable, voter un effort complémentaire ou modifier le calendrier des tranches. Les déficits et la dette de Maastricht restent affectés par les investissements, y compris dans le scénario de dérogation. Aucun ajustement correctif supplémentaire n’est incorporé aux soldes sectoriels.
+
+**Portefeuille physique de V3 — [Estimation ordre de grandeur].** La formation brute de capital fixe publique atteignait 132,2 Md€ en 2025, dont 70,7 Md€ pour les administrations locales. [Insee, dépenses par administration, 2026](https://www.insee.fr/fr/statistiques/2381404). La tranche de 25 Md€ représente 25/132,2 = 18,91 % de cette référence historique. Le portefeuille ci-dessous identifie six programmes proposés, leurs ouvrages-types, les compétences nécessaires et leurs conditions de livraison. Les 500 lots annuels de 50 M€ sont des équivalents physiques. L’inventaire nominatif des sites, les devis et les marchés attribués ne figurent pas dans les sources autorisées.
+
+| Programme proposé, maîtrise d’ouvrage à confirmer | Contenu physique d’un lot de 50 M€ aux prix 2026 | Lots 2028 / 2029 / 2030 / 2031 / 2032 | Lots cumulés | Travaux cumulés Md€ | ETP de réalisation / ingénierie incorporée par lot-année |
+|---|---|---|---:|---:|---:|
+| A · Ferroviaire et fret, gestionnaires d’infrastructures relevant du périmètre APU | 10 km de renouvellement lourd de voies, signalisation et accès fret à 5 M€/km | 90 / 105 / 120 / 135 / 150 | 600 | 30,00 | 200 / 20 |
+| B · Écoles et hôpitaux, collectivités et établissements publics de santé | 100 000 m² rénovés à 500 €/m², enveloppe, ventilation, chauffage et régulation | 180 / 165 / 150 / 135 / 120 | 750 | 37,50 | 250 / 10 |
+| C · Réseaux électriques et eau, collectivités et maîtres d’ouvrage publics éligibles | 20 km de conduites à 1 M€/km et 6 postes électriques à 5 M€ | 110 / 105 / 100 / 95 / 90 | 500 | 25,00 | 180 / 15 |
+| D · Défense et industrie, État propriétaire des installations | Deux ateliers publics de réparation ou de production à 25 M€, équipements durables compris | 40 / 50 / 60 / 70 / 80 | 300 | 15,00 | 150 / 25 |
+| E · Numérique souverain, administrations propriétaires de l’actif | Cinq plateformes publiques de calcul, stockage ou continuité à 10 M€, hors abonnements courants | 60 / 50 / 40 / 30 / 20 | 200 | 10,00 | 100 / 40 |
+| F · Ports et voies fluviales, maîtres d’ouvrage publics éligibles | Deux ouvrages de quai, d’écluse ou de desserte à 25 M€ | 20 / 25 / 30 / 35 / 40 | 150 | 7,50 | 200 / 20 |
+| **Total** | **50 M€ par lot** | **500 / 500 / 500 / 500 / 500** | **2 500** | **125,00** | **Selon composition annuelle** |
+
+La montée en charge sectorielle est compensée par la diminution des lots de bâtiments et de numérique immédiatement mobilisables. Le total annuel demeure exactement 25 Md€, conformément aux cinq tranches du manifeste. Le portefeuille vise 6 000 km de voies, 75 millions de m² rénovés, 10 000 km de conduites, 3 000 postes, 600 ateliers, 1 000 plateformes et 300 ouvrages portuaires ou fluviaux. Les quantités doivent être confrontées à l’inventaire des actifs réellement renouvelables. Une société publique marchande extérieure au périmètre APU ne peut être assimilée automatiquement à une administration. Toute substitution par une subvention externe, une prise de participation ou une garantie impose de corriger le classement SEC et la maîtrise d’ouvrage. Le portefeuille central suppose des investissements finaux des APU et zéro transfert externe.
+
+| Ressource ou résultat | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---:|---:|---:|---:|---:|
+| Travaux exécutés, Md€ | 25 | 25 | 25 | 25 | 25 |
+| Stock livré cumulé, Md€ | 25 | 50 | 75 | 100 | 125 |
+| ETP de réalisation requis | 98 800 | 98 650 | 98 500 | 98 350 | 98 200 |
+| ETP d’ingénierie incorporée requis | 9 050 | 9 075 | 9 100 | 9 125 | 9 150 |
+| Maintenance à 1 % du stock, Md€ | 0,25 | 0,50 | 0,75 | 1,00 | 1,25 |
+| Ingénierie courante hors coût de l’actif, Md€ | 1,00 | 0,75 | 0,50 | 0,25 | 0 |
+| **Besoin primaire, Md€** | **26,25** | **26,25** | **26,25** | **26,25** | **26,25** |
+
+Pour 2028, les ETP de réalisation valent `90×200 + 180×250 + 110×180 + 40×150 + 60×100 + 20×200 = 98 800`. Les ingénieurs incorporés valent `90×20 + 180×10 + 110×15 + 40×25 + 60×40 + 20×20 = 9 050`. À un coût complet conventionnel de 70 000 € par ETP de réalisation et 120 000 € par ETP d’ingénierie, les charges incorporées atteignent 6,916 + 1,086 = 8,002 Md€ en 2028. Le solde de 16,998 Md€ couvre matériaux, équipements, foncier éligible et autres coûts des marchés. L’ingénierie courante distincte de 1 Md€ financerait au maximum 1 000 000 000/120 000 = 8 333 ETP équivalents de préparation et de contrôle en 2028. Cette dernière enveloppe décroît avec la livraison des actifs. Les mêmes heures ne peuvent être imputées aux travaux et au fonctionnement.
+
+**Épreuve de capacité.** Pour chaque métier et bassin de travaux, `heures mobilisables = effectifs disponibles × heures productives − engagements existants − indisponibilités`. Avec une hypothèse de 1 500 heures productives par ETP, la première tranche exige 148,2 millions d’heures de réalisation et 13,575 millions d’heures d’ingénierie incorporée. Ces besoins incluent les redéploiements depuis des marchés existants. Un transfert de main-d’œuvre depuis la construction privée doit apparaître dans les effets de bord. Si seulement 80 % du volume est mobilisable de manière proportionnelle, la capacité tombe à 400 lots et 20 Md€ la première année. Il faudrait alors livrer `(125−20)/4 = 26,25 Md€` par an en moyenne pendant les quatre exercices suivants pour conserver le portefeuille. Les intérêts seraient recalculés sur les flux effectifs.
+
+La première tranche de 500 lots exige dès 2027 des dossiers techniques, du foncier et des autorisations disponibles, des diagnostics et des consultations permettant de rendre la capacité crédible. La sélection suit quatre étapes distinctes, diagnostic, attribution, exécution et réception, à l’image de la distinction documentée par le [Cerema, Programme national Ponts Travaux, 2026](https://www.cerema.fr/fr/programmenationalpontstravaux). Chaque dossier reçoit un identifiant d’actif, un maître d’ouvrage, un coût unitaire contradictoire, un échéancier de facturation, un indicateur de service rétabli et un plan de maintenance. Les capacités des soumissionnaires doivent être rapprochées entre marchés pour éviter de réserver plusieurs fois les mêmes équipes. Le financement d’un ouvrage inscrit ici est retiré de toute enveloppe concurrente des thèmes sectoriels.
+
+**Dette, intérêts et sortie.** Avec émissions en fin d’exercice, déflateur de 2 % et taux de 3,14 %, la récurrence du §5.4 donne `B₃₂ = 26,25 × Σ(1,0314/1,02)^j`, pour j de 0 à 4, soit 134,216796968 Md€ constants 2026. Les intérêts de 2032 atteignent 3,286947280 Md€. Le besoin de l’année est `25 + 1,25 + 3,286947280 = 29,536947280`, arrondi à **29,54 Md€**, avec zéro recette. Le solde est −29,54 Md€. Les bornes de dépenses restent 17,31/29,54/43,48 Md€.
+
+En 2033, le stock d’ouverture déflaté vaut 134,216796968/1,02 = 131,585095067. L’intérêt atteint 4,131771985 et le principal amorti 6,579254753. Avec l’entretien, le besoin vaut **11,961026738 Md€**, arrondi à **11,96 Md€**. Les emplois de caisse et les ressources au centième sont rapprochés ci-dessous.
+
+| Ressource de sortie proposée | Calcul annuel après réception | Md€ constants 2026 |
+|---|---|---:|
+| Contribution générale sur fractions de revenus retenues | 600 Md€ × 1 % | 6,00 |
+| Majoration sur les fractions supérieures incluses dans les 600 Md€ | 200 Md€ × 2 points supplémentaires | 4,00 |
+| A · Rail, interventions d’urgence et locations évitées | 600 lots × 0,50 M€ nets | 0,30 |
+| B · Bâtiments, économies de chaleur et d’électricité | 75 millions de m² × 100 kWh/m²/an × 0,10 €/kWh | 0,75 |
+| C · Eau et électricité, pertes et pompage évités | 500 lots × 0,60 M€ nets | 0,30 |
+| D · Ateliers, prestations externes effectivement résiliées | 300 lots × 0,60 M€ nets | 0,18 |
+| E · Numérique, contrats externes supprimés après migration | 200 lots × 1,70 M€ nets | 0,34 |
+| F · Ports et voies fluviales, réparations d’urgence évitées | 150 lots × 0,60 M€ nets | 0,09 |
+| **Total des prélèvements** | **600 × 1 % + 200 × 2 %** | **10,00** |
+| **Total des économies conditionnelles** | **0,30 + 0,75 + 0,30 + 0,18 + 0,34 + 0,09** | **1,96** |
+| **Total des ressources au centième** | **10,00 + 1,96** | **11,96** |
+
+L’assiette fiscale est une assiette de tranches de revenu réalisé après exclusions et abattements. Sa décomposition illustrative est 400 Md€ imposés à 1 % et 200 Md€ imposés à 3 %, soit 4 + 6 = 10. Les deux tranches doivent être recalculées sur déclarations individuelles avant vote. Le reliquat de précision de 0,001026738 Md€, environ 1,027 M€, relève de la régularisation de caisse. Une couverture exacte par la première contribution exige une majoration de `100 × 0,001026738/600 = 0,000171123` point de taux. Le besoin public présenté à deux décimales reste inchangé.
+
+**Certification des économies.** Pour chaque lot, l’économie admissible est `dépense de référence à service et prix comparables − facture résiduelle − charges nouvelles d’exploitation − coûts de transition restant dus`. La référence est corrigée de la météo pour le chauffage, du trafic pour le rail et les ports, des volumes distribués pour les réseaux et des services informatiques effectivement fournis. Le programme B suppose 7,5 TWh annuels évités. À 60 kWh/m² au lieu de 100, le produit tombe à 0,45 Md€, soit 0,30 de moins. Les économies des programmes A et F excluent l’entretien courant déjà provisionné. Les contrats du programme E doivent être effectivement résiliés et les nouveaux coûts d’électricité, d’hébergement et de personnel déduits. Les gains captés exclusivement par un opérateur marchand ou ses clients restent hors financement des APU.
+
+La certification exige procès-verbal de réception, factures antérieures et postérieures, compteurs lorsque disponibles, preuve de résiliation et visa du responsable budgétaire. Une année incomplète est proratisée. Le manque de financement vaut `11,961026738 − recettes effectivement liquidées − économies certifiées`. À 50 % de réalisation des 1,96 Md€, il reste environ 0,98103 Md€ à couvrir. À zéro économie certifiée, il faut environ 11,96103 Md€ de recettes ou un amortissement plus lent. Avec une maintenance de 2 % du stock, ajouter 1,25 Md€ dans chaque cas. Le remboursement du principal reste hors dépense SEC. L’entretien et l’intérêt constituent ensemble environ 5,38 Md€ de dépenses SEC en 2033.
+
+**(c) Arbitrage et conditions de décision.** V3 transmet un actif et une obligation financière aux contribuables futurs. Ses bénéficiaires directs sont les usagers des réseaux et bâtiments effectivement remis en service. Les ménages soumis à la contribution de sortie et les secteurs privés concurrencés pour les compétences de chantier supportent une partie du coût. Les dépendances bloquantes `16-institutions-decentralisation` et `18-europe-politique-etrangere` restent déterminantes. Le Parlement doit arbitrer entre une première tranche immédiatement exécutable, une réduction du volume, un financement complémentaire et un calendrier européen révisé. Le portefeuille chiffré définit la capacité à démontrer. La disponibilité des entreprises, l’éligibilité SEC des maîtres d’ouvrage et les économies après livraison ne sont certifiables qu’à partir des pièces d’exécution.
+
 ### 5.2. Variante 1 (`consolidation-structurelle-depense`) — Réduire les engagements publics par des décisions sur les missions
 
 **Vision et arbitrage.** V1 donne la priorité aux marges financières futures. Elle retire des ressources à des activités identifiables aujourd’hui. Elle accepte une moindre couverture de certaines prestations et une réorganisation de services employant des agents. Dans le scénario central, les achats ne produisent que 6 des 38 Md€ bruts recherchés. Les deux blocs de transferts en représentent 26. Le choix décisif concerne donc les bénéficiaires auxquels l’État ou les organismes payeurs annonceront une moindre prise en charge.
@@ -283,6 +429,55 @@ La référence `plafond-depense-achats` conserve **+0,04 Md€/an** au centre su
 **Ancrage, droit et exécution.** Les revues étrangères explorant 10 ou 20 % de baisse établissent la possibilité d’examiner des choix radicaux. Le rendement apparaît après décision et exécution. En France, la décision 2012-658 DC protège la liberté d’appréciation du Gouvernement et les prérogatives budgétaires annuelles du Parlement. Le plafond crée une procédure d’explication et de vote. Les restructurations respectent contrats, continuité et égalité du service. L’allotissement des marchés doit permettre la concurrence sans préférence d’origine nationale. Des conventions locales précisent les charges transférées et leur financement. [OCDE, revues de dépenses](https://www.oecd.org/en/publications/quality-budget-institutions_8e811202-en/full-report/regular-spending-reviews_f483fc6d.html) · [Conseil constitutionnel, 2012-658 DC](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147053).
 
 **Gagnants, perdants et garde-fous.** Les contribuables futurs et les missions préservées gagnent si la baisse est durable. Les agents redéployés, bénéficiaires sortants, fournisseurs évincés et ménages contraints de parcourir davantage de kilomètres perdent immédiatement. Pour 10 Md€ de réduction nouvelle, un multiplicateur de 0,3 à 0,6 donne 3 à 6 Md€ d’activité en moins à court terme. À sensibilité fiscale illustrative de 45 %, le retour défavorable représente 1,35 à 2,70 Md€ avant prestations induites. Publier avant chaque fermeture les délais, coûts de déplacement et solutions d’accès, puis contrôler six et douze mois après. La microsimulation préalable doit associer DSN, échéancier des conventions et droits des bénéficiaires. **Entrants** `06-travail-retraites`, `16-institutions-decentralisation`, `18-europe-politique-etrangere`. **Sortants** `02-industrie-souverainete`, `01-energie-climat`, `07-education-recherche`, `04-transports-mobilites`.
+
+
+#### 5.2.1. Ventilation opposable des 26 Md€ de transferts supprimés (missions, base juridique, échéances et coûts de substitution)
+
+**(a) Faits établis et périmètre de contrôle.** Le [projet de loi relatif aux résultats de la gestion 2025, Direction du budget, 2026, tableaux des dépenses par programme](https://www.budget.gouv.fr/documentation/file-download/33241) indique notamment 11,752 Md€ exécutés au programme 103, 2,396 au programme 134, 2,144 au programme 149, 9,715 au programme 345, 0,983 au programme 131, 16,656 au programme 109 et 14,573 au programme 304. Ces montants courants portent sur des programmes entiers. Ils bornent la plausibilité des prélèvements envisagés sans établir la fraction effectivement résiliable en 2032. Les crédits des opérateurs et les prestations des branches sociales nécessitent en outre une consolidation par bénéficiaire final. Les 192,1 Md€ d’autres transferts et subventions de 2025 constituent un contrôle agrégé complémentaire. [Insee, comptes des APU, mai 2026](https://www.insee.fr/fr/statistiques/8997691).
+
+**(b) Ventilation de décision — [Estimation ordre de grandeur].** Les dix lignes suivantes constituent des plafonds d’économie à soumettre au vote. Les volumes, réductions unitaires et coûts de report sont des paramètres explicites de la simulation. Les montants sont en Md€ constants 2026 par an, à pleine application en 2032. Le brut désigne la réduction du droit ou du concours initial. Le report comprend les dépenses supplémentaires induites chez toutes les APU. Le net constitue l’économie de transfert retenue au §5.2, avant les coûts communs de transformation.
+
+| Réf. et mission ou branche | Décision proposée et bénéficiaires affectés | Calcul brut | Substitution ou report financé | Net | Vecteur proposé et échéance |
+|---|---|---:|---|---:|---|
+| C1 · Travail, emploi et administration des ministères sociaux, P103 | Retirer les aides directes à l’embauche d’apprentis sur les contrats supérieurs sélectionnés, en protégeant les premiers niveaux de qualification | 500 000 contrats × 5 000 € = 2,50 | 50 000 jeunes × 4 000 € de réorientation ou d’insertion = 0,20 | **2,30** | LFI et décret modifiant l’aide aux nouveaux contrats en 2028, extinction des cohortes antérieures en 2030 |
+| C2 · Même mission, P103 et circuit de financement de France compétences | Réduire les prises en charge pédagogiques des formations supérieures les plus coûteuses, après déduction des paiements aux employeurs de C1. CFA et organismes privés concernés | 600 000 contrats-année × 7 500 € = 4,50 | 75 000 places de substitution × 4 000 € = 0,30 | **4,20** | Disposition législative sur le financement, décret et conventions de prise en charge dès 2028, cible 2032 |
+| C3 · Économie, P134 Développement des entreprises et régulations | Éteindre les concours budgétaires directs aux entreprises matures et les compensations sectorielles sélectionnées, hors allègements fiscaux | 1 900 conventions × 500 000 € = 0,95 | 100 conventions litigieuses × 500 000 € = 0,05 | **0,90** | LFI 2028, non-renouvellement conventionnel, extinction 2031 |
+| C4 · Agriculture, alimentation, forêt et affaires rurales, P149 | Resserrement des aides nationales aux investissements agricoles ordinaires, hors fonds européens et contreparties obligatoires. Exploitations et coopératives | 65 000 dossiers × 10 000 € = 0,65 | 10 000 dossiers fragiles × 5 000 € de filet national ou local = 0,05 | **0,60** | LFI, décrets et conventions 2028–2032, contrôle préalable des engagements européens |
+| C5 · Écologie, développement et mobilité durables, P345 Service public de l’énergie | Réduire les volumes de nouveaux soutiens et les renouvellements à échéance pour les filières retenues. Producteurs et porteurs de projets concernés | 38 TWh × 100 €/MWh = 3,80 | 2 TWh × 50 €/MWh de couverture de substitution = 0,10 | **3,70** | Loi modifiant les régimes futurs, LFI et cahiers des charges 2030–2032, contrats acquis préservés |
+| C6 · Culture, P131 Création | Réduire les conventions récurrentes de diffusion et de production avec structures extérieures aux APU. Compagnies, associations et lieux conventionnés | 1 400 conventions × 250 000 € = 0,35 | 250 lieux × 200 000 € de continuité locale ou de sortie = 0,05 | **0,30** | LFI 2028, révision à échéance des conventions, cible 2031 |
+| | **Conventions externes C1 à C6** | **12,75** | **0,75** | **12,00** | **100 × 12 % nets** |
+| P1 · Cohésion des territoires, P109 Aide à l’accès au logement | Réduire les plafonds de loyers et les droits des ménages au-dessus du seuil de protection retenu, APL et autres aides personnelles liquidées ensemble | 4 millions de foyers × 1 150 € = 4,60 | 600 000 foyers × 1 000 € de fonds logement, hébergement et prévention des expulsions = 0,60 | **4,00** | Loi sur les paramètres d’éligibilité, LFI et décret de barème 2029–2032 |
+| P2 · Solidarité, insertion et égalité des chances, P304 Inclusion sociale et protection des personnes | Accroître la dégressivité de la prime d’activité au-delà d’un revenu d’activité protégé. Travailleurs modestes et couples biactifs | 4 millions de foyers × 1 100 € = 4,40 | 200 000 foyers × 2 000 € de RSA ou secours supplémentaires après nouvelle liquidation = 0,40 | **4,00** | Disposition législative et décret de calcul, crédits LFI, déploiement 2028–2032 |
+| P3 · PLFSS, branche Famille, allocations familiales | Renforcer la modulation selon les ressources et abaisser les montants des tranches supérieures. Familles de deux enfants et plus | 2,5 millions de familles × 1 700 € = 4,25 | 250 000 familles × 1 000 € de compléments sociaux et aides locales = 0,25 | **4,00** | LFSS et décret de modulation 2028–2032, liquidation par les caisses |
+| P4 · PLFSS, branche Famille, complément de libre choix du mode de garde | Réduire la prise en charge des frais de garde dans les tranches supérieures, avec maintien d’un plancher d’activité | 1 million de familles × 2 200 € = 2,20 | 40 000 équivalents-places × 5 000 € de prise en charge supplémentaire = 0,20 | **2,00** | LFSS et décret de barème 2029–2032, conventions locales pour les places de remplacement |
+| | **Prestations P1 à P4** | **15,45** | **1,45** | **14,00** | **200 × 7 % nets** |
+| | **Ensemble des dix décisions** | **28,20** | **2,20** | **26,00** | **26 000 000 000 € dans la simulation** |
+
+Le calcul énergétique utilise 1 TWh = 1 million de MWh. Le différentiel payé par MWh doit être reconstitué contrat par contrat selon les prix de marché. Une diminution de production nécessitant des achats plus coûteux réduit l’économie. Le paiement à un CFA extérieur et l’aide versée à l’employeur sont deux objets distincts qui peuvent concerner le même apprenti. Pour C2, seule la réduction de la dépense finale consolidée est recevable. Une diminution de la dotation de l’État intégralement compensée par l’endettement ou les ressources d’un autre organisme public donne zéro économie.
+
+**Contrôle des ratios et des limites documentaires.** C1+C2 représentent 7,00/11,752 = 59,6 % des dépenses historiques du P103 si toute la charge lui est imputée. La fraction effectivement portée par les opérateurs doit être isolée. C3 représente 0,95/2,396 = 39,6 % du P134, C4 0,65/2,144 = 30,3 % du P149, C5 3,80/9,715 = 39,1 % du P345, C6 0,35/0,983 = 35,6 % du P131, P1 4,60/16,656 = 27,6 % du P109 et P2 4,40/14,573 = 30,2 % du P304. Ces ratios comparent des millésimes et des prix distincts à titre de contrôle de taille. Le coût des dispositifs précis, les engagements restant à courir, les effectifs de P3 et P4 et les assiettes de revue de 100 et 200 Md€ demeurent à établir. Les crédits de personnel, les achats et les concours intra-APU sont exclus du gisement de transferts. Une suppression d’exonération de cotisations augmentant les recettes serait incompatible avec la ligne de recettes nulles de V1. La simulation retient donc des aides décaissées.
+
+**Échéancier de liquidation — [Estimation ordre de grandeur].** Les économies sont des niveaux atteints chaque année relativement au tendanciel. Les groupes C1–C4 et C6 atteignent ensemble 8,30 Md€. P2 et P3 atteignent 8 Md€, P1 et P4 atteignent 6 Md€. Pour rendre chaque ligne recalculable, multiplier son économie terminale par la fraction de réalisation du groupe indiquée ci-dessous. Appliquer la même fraction à son brut et à son report. Les calendriers de fin des aides aux nouveaux entrants peuvent précéder la pleine disparition de la dépense des anciennes cohortes. Les fractions constituent une convention annuelle de liquidation.
+
+| Md€ constants 2026 | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---:|---:|---:|---:|---:|
+| C1–C4 et C6, cible 8,30 | 1 | 3 | 5 | 7 | 8,30 |
+| C5, cible 3,70 | 0 | 0 | 1 | 2 | 3,70 |
+| P2 et P3, cible 8 | 1 | 3 | 5 | 7 | 8 |
+| P1 et P4, cible 6 | 0 | 2 | 4 | 5 | 6 |
+| Transferts nets des reports | 2 | 8 | 15 | 21 | 26 |
+| Achats et missions administratives | 3 | 5 | 7 | 10 | 12 |
+| Économies avant transformation au sens du manifeste | 5 | 13 | 22 | 31 | 38 |
+| Transformation commune | −2 | −3 | −3 | −3 | −3 |
+| **Solde primaire direct** | **+3** | **+10** | **+19** | **+28** | **+35** |
+
+**Réconciliation comptable.** Les 28,20 Md€ de retraits initiaux et 2,20 Md€ de dépenses de substitution constituent la décomposition interne des 26 Md€ de transferts du manifeste. À ce premier niveau, 40,20 − 2,20 = 38,00 Md€ d’économies avant transformation, dont 12 de fonctionnement. Les coûts communs couvrent exclusivement reconversion administrative, systèmes et registre. Ainsi, `Δfonctionnement = −6 − 6 + 2,40 = −9,60`, `Δinvestissement = +0,60`, `Δtransferts = −28,20 + 2,20 = −26,00`, `Δdépenses = −35,00`, `Δrecettes = 0`, `Δsolde = +35,00`. Les cinq soldes cumulés donnent 95 Md€. Les bornes d’effort demeurent +20/+35/+50 Md€.
+
+**(c) Arbitrage et opposabilité.** L’opposabilité proposée repose sur une annexe annuelle aux textes financiers identifiant le droit antérieur, sa modification, les crédits de paiement, le payeur final, les échéances contractuelles et le coût complet de substitution. Une réduction de crédits seule ne supprime pas un droit individuel existant. Les fondements sectoriels exacts et le domaine respectif des lois ordinaires, financières et de financement doivent être contrôlés avant dépôt. Le corpus autorisé ne contient pas l’intégralité de ces articles. La liberté du vote annuel demeure protégée par la décision 2012-658 DC citée au §5.2.
+
+Chaque bénéficiaire reçoit une simulation de perte et les modalités de recours. Les caisses et collectivités rapprochent les dossiers après six et douze mois. Les droits de substitution sont recalculés conjointement, notamment lorsque le même ménage reçoit P1, P2 et P3. La somme des reports est plafonnée au coût effectivement supporté, sans duplication d’un secours entre lignes. L’économie certifiée de chaque intervention vaut `dépense finale tendancielle − dépense finale exécutée − reports supplémentaires − charges exigibles différées`. Une insuffisance de justificatifs laisse la ligne en attente de certification. Une réalisation de 75 % des économies de prestations retire 14 × 25 % = 3,50 Md€ au solde. Une impossibilité d’éteindre C5 en retire encore 3,70. Le solde éprouvé devient alors **+27,80 Md€**.
+
+Le choix assume une perte de couverture des familles et des travailleurs, une sélection plus restrictive des formations et un ralentissement de certaines politiques énergétiques. Les contribuables futurs bénéficient de la réduction de dette si les économies persistent. Le coût privé de garde, de logement ou de formation qui subsiste chez les ménages entre au bilan distributif, même lorsqu’il ne réapparaît pas dans les dépenses publiques.
 
 ### 5.3. Variante 2 (`bascule-production-consommation`) — Alléger les établissements et compenser directement les ménages
 
@@ -325,6 +520,93 @@ Dans le pivot central, si la hausse entre en vigueur le 1er janvier N, verser la
 **Références et risque assumé.** Le cas hôtelier initial conserve sa formule `ventes hôtelières HT éligibles × variation de taux × réalisation`, ses ménages compensés et son dégrèvement de CFE. Son solde central appartient à la plage historique commune de 0 à +0,04 Md€/an, sans valeur individuelle disponible. La note 03 retenait 15/25/40 de TVA mécanique, 13,5/24/38 après érosion et des soldes de −2/+1/+4. Avec le surcoût public indicatif de l’audit de 2,08/3,69/5,85, ces soldes devenaient −4,08/−2,69/−1,85. Au centre du nouveau dispositif, une réalisation de 85 % donne \(29,2×0,85-15-12,2=-2,38\) Md€. L’alternative assumée est un déficit transitoire ou un nouveau vote sur le taux et les bases. L’acompte promis aux ménages doit rester finançable au moment de ce vote.
 
 **Gagnants, perdants et garanties.** Les entreprises effectivement imposées avant bénéfice gagnent en trésorerie. Les salariés gagnent si la marge libérée finance emploi ou salaires. Les propriétaires peuvent capter l’avantage via le loyer. Certains retraités et familles nombreuses perdent malgré une compensation moyenne de leur décile. L’autonomie financière garantie par l’article 72-2 de la Constitution et le pouvoir de voter les taux constituent deux dimensions distinctes. Publier par commune le produit garanti, son indexation, le taux encore modulable et l’effet de la péréquation. Chaque avantage sélectif relève d’un examen des articles 107 et 108 du TFUE. Lorsqu’une aide nouvelle doit être notifiée, l’article 108 §3 impose la suspension jusqu’à autorisation. Une exemption RGEC ou un régime applicable de service d’intérêt économique général exige de satisfaire et documenter ses conditions propres. Un allègement général de droit commun, vérifié au regard de la sélectivité, constitue le premier instrument de remplacement. **Entrants** `02-industrie-souverainete`, `06-travail-retraites`, `16-institutions-decentralisation`, `18-europe-politique-etrangere`. **Sortants** `15-culture-tourisme-amenagement`, `05-logement-urbanisme`, `01-energie-climat`, `14-numerique-ia`. [Conseil constitutionnel, 2009-599 DC](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000021668038/) · [TFUE consolidé](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/oj?locale=fr).
+
+
+#### 5.3.1. Microsimulation distributive, assiettes TVA/production éligibles et conformité européenne
+
+**(a) Données de référence.** La collecte de TVA de 211,7 Md€ en 2025, les 96 Md€ d’impôts de production de 2024 et les produits détaillés de fiscalité locale rappelés au §5.3 appartiennent à des périmètres différents. Le rapprochement doit identifier le consommateur final, les déductions, les remboursements et l’affectataire de chaque impôt. Les comptes distribués permettent de contrôler la dispersion des charges par niveau de vie. Ils ne donnent pas directement la ventilation des dépenses de chaque famille entre les taux modifiés. [Insee, comptes distribués pour 2023, publication 2026](https://www.insee.fr/fr/statistiques/8974371) et [IPP, perspectives budgétaires, tableau 2.1, 2026](https://www.ipp.eu/wp-content/uploads/2026/04/chapitre_2_fiscalite_web.pdf#page=8).
+
+**(b) Reconstitution des ventes exposées — [Estimation ordre de grandeur].** Pour chaque catégorie, `base HT exposée = ventes domestiques taxables + acquisitions et importations finales taxables − achats ouvrant droit à déduction − opérations déjà exonérées ou remboursées − opérations hors changement de taux`. Les flux sont classés une fois, par emploi final, avec un identifiant de facture et de taux initial. La simulation dimensionne les sous-assiettes suivantes en Md€ constants 2026.
+
+| Emploi final | Base initialement à 20 % | Base reclassée de 10 % | TVA mécanique supplémentaire | Contrôle d’éligibilité |
+|---|---:|---:|---:|---|
+| Ménages, biens et services au taux normal | 600 | 0 | 18,00 | Paniers HT pondérés ci-dessous |
+| Ménages, hébergement taxable et autres prestations comparables sélectionnées | 0 | 21 | 2,73 | Transactions effectives au taux initial de 10 %, hors opérations déjà au taux normal |
+| Entreprises, associations et autres organismes hors APU sans droit intégral à déduction | 125 | 4 | 3,75 + 0,52 = 4,27 | Fraction définitivement non récupérable après prorata de déduction |
+| APU, achats et immobilisations non récupérables | 75 | 15 | 2,25 + 1,95 = 4,20 | Élimination des remboursements et compensations internes |
+| **Total** | **800** | **40** | **29,20** | **800 × 0,03 + 40 × 0,13** |
+
+Le reclassement de 40 Md€ est une condition de rendement. Les 15 Md€ de ventes aux APU actuellement à 10 % sont particulièrement sensibles à la délimitation des prestations. Sans extraction par emploi, aucune ventilation sectorielle de ces 15 Md€ ne peut être présentée comme observée. Le contrôle consiste à rapprocher les déclarations de TVA des achats publics, des comptes des fournisseurs et des factures des établissements exonérés. Le passage de 20 à 23 % représente une augmentation TTC de 3/120 = 2,5 %. Le passage de 10 à 23 % représente 13/110 = 11,8182 %.
+
+**Consolidation de la TVA.** La réalisation globale de 94 % regroupe l’érosion d’assiette et le défaut de recouvrement. En supposant les achats publics intégralement acquittés, le coefficient compatible sur les seules ventes externes vaut `r = (29,20 × 0,94 − 4,20)/(29,20 − 4,20) = 0,92992`. On obtient `4,20 + 25 × 0,92992 = 27,448`. L’annulation du surcoût public en dépenses laisse **23,248 Md€** de TVA additionnelle provenant des autres agents. Appliquer une nouvelle décote de 6 % à ce montant compterait deux fois la même érosion.
+
+**Impôts productifs mobilisables — [Estimation ordre de grandeur].** Les références historiques utilisées au §5.3 sont conservées. Les exclusions suivantes constituent un test de disponibilité sur rôles, en Md€.
+
+| Prélèvement | Référence du dossier | Passage illustratif au produit éligible | Réduction retenue | Produit éligible résiduel |
+|---|---:|---|---:|---:|
+| CFE | 8,381 | 8,381 − 0,381 de cotisations exclues ou déjà dégrevées = 8,00 | 8 × 50 % = 4,00 | 4,00 |
+| C3S | 5,40 | 5,40 de produit supprimable sous réserve du produit réellement dû | 5,40 × 100 % = 5,40 | 0 |
+| Foncier professionnel non industriel | 10,88 | 10,88 − 1,38 de locaux ou fractions exclus = 9,50 | 9,50 × 45 % = 4,275 | 5,225 |
+| Foncier industriel | 2,90 | 2,90 − 0,25 de fractions exclues = 2,65 | 2,65 × 50 % = 1,325 | 1,325 |
+| **Total** | **27,561** | **25,55** | **15,00** | **10,55** |
+
+Les fractions exclues sont à vérifier au millésime d’application. Le dégrèvement est borné à la cotisation exigible après les dégrèvements de référence. Le foncier est imputé au propriétaire légal, puis son incidence est répartie selon le bail et la variation du loyer observée. La CFE est calculée au taux local de référence, avec maintien du vote sur la fraction résiduelle. Les transferts compensatoires entre État, collectivités et administrations sociales s’éliminent. Une baisse de taxe déductible peut accroître le bénéfice imposable. Aucun retour d’IS supplémentaire n’est intégré au solde central. Les paramètres de 45 et 50 % doivent également être confrontés au contrôle de sélectivité décrit ci-après.
+
+**Microsimulation de seize cellules — [Estimation ordre de grandeur].** La population synthétique comprend 30 millions de ménages. Les quatre groupes représentent respectivement 6/9/9/6 millions, répartis également entre les quatre compositions. Une cellule pèse donc 1,50/2,25/2,25/1,50 million de ménages selon son groupe. Ces poids servent à réconcilier la simulation avec les enveloppes. Ils ne constituent pas une estimation de la structure familiale française. Les déciles sont des rangs conventionnels de niveau de vie. Une exploitation administrative devra pondérer les personnes et reclasser les ménages selon les seuils observés.
+
+On retient 1/1,5/2,1/1 unité de consommation pour une personne seule active, un couple sans enfant, un couple avec deux enfants de moins de 14 ans et une personne retraitée seule. Les niveaux de vie illustratifs sont 13 000/21 000/32 000/65 000 € par UC. Le revenu disponible annuel `Y` est le produit du niveau de vie par les UC. `N` et `R` sont les achats annuels HT respectivement au taux normal et au taux reclassé. Le reste du budget couvre logement, consommations non touchées, autres dépenses et épargne.
+
+- Supplément mécanique à panier constant `T = 0,03N + 0,13R`.
+- Transmission centrale aux prix de 80 %. Surcoût immédiat `0,8T`.
+- Droit annuel cible `K = b × UC + 64 × nombre d’enfants`, avec `b = 500/200/0/0 €` et supplément enfant réservé aux deux premiers groupes. L’indexation illustrative `I` vaut 80 € pour le retraité et zéro pour les autres cas. Le versement nouveau vaut `max(0,K−I)`. La protection totale `C = I + max(0,K−I)` évite de compter deux fois l’indexation.
+- Répercussion favorable des allègements `H = 0,001N + 0,001Y` pour les actifs et `H = 0,001N` pour les retraités. Le premier terme représente une modération de prix hors TVA, le second un gain de rémunération disponible. Aucun de ces effets privés ne finance le budget.
+- Perte annuelle centrale `L = 0,8T − C − H`. Une valeur négative indique un gain de pouvoir d’achat. Perte dégradée `L* = 0,985T − C`, à transmission intégrale, volume consommé réduit de 1,5 % et bénéfice productif nul. Cette dernière mesure porte sur les achats maintenus. Elle omet la perte d’utilité des achats abandonnés.
+
+| Rang et ménage | Y €/an | N / R HT € | TVA centrale € | C € | H € | L €/an | L/Y | L* €/an | L*/Y |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| D1–D2 · seul actif | 13 000 | 6 000 / 0 | 144,0 | 500 | 19,0 | −375,0 | −2,88 % | −322,70 | −2,48 % |
+| D1–D2 · couple | 19 500 | 10 000 / 100 | 250,4 | 750 | 29,5 | −529,1 | −2,71 % | −441,69 | −2,27 % |
+| D1–D2 · famille | 27 300 | 14 000 / 200 | 356,8 | 1 178 | 41,3 | −862,5 | −3,16 % | −738,69 | −2,71 % |
+| D1–D2 · retraité | 13 000 | 6 000 / 100 | 154,4 | 500 | 6,0 | −351,6 | −2,70 % | −309,89 | −2,38 % |
+| D3–D5 · seul actif | 21 000 | 10 000 / 200 | 260,8 | 200 | 31,0 | +29,8 | +0,14 % | +121,11 | +0,58 % |
+| D3–D5 · couple | 31 500 | 16 000 / 400 | 425,6 | 300 | 47,5 | +78,1 | +0,25 % | +224,02 | +0,71 % |
+| D3–D5 · famille | 44 100 | 24 000 / 700 | 648,8 | 548 | 68,1 | +32,7 | +0,07 % | +250,84 | +0,57 % |
+| D3–D5 · retraité | 21 000 | 10 000 / 300 | 271,2 | 200 | 10,0 | +61,2 | +0,29 % | +133,92 | +0,64 % |
+| D6–D8 · seul actif | 32 000 | 15 000 / 500 | 412,0 | 0 | 47,0 | +365,0 | +1,14 % | +507,28 | +1,59 % |
+| D6–D8 · couple | 48 000 | 24 000 / 900 | 669,6 | 0 | 72,0 | +597,6 | +1,25 % | +824,45 | +1,72 % |
+| D6–D8 · famille | 67 200 | 34 000 / 1 700 | 992,8 | 0 | 101,2 | +891,6 | +1,33 % | +1 222,39 | +1,82 % |
+| D6–D8 · retraité | 32 000 | 15 000 / 900 | 453,6 | 80 | 15,0 | +358,6 | +1,12 % | +478,50 | +1,50 % |
+| D9–D10 · seul actif | 65 000 | 25 000 / 700 | 672,8 | 0 | 90,0 | +582,8 | +0,90 % | +828,39 | +1,27 % |
+| D9–D10 · couple | 97 500 | 38 000 / 1 200 | 1 036,8 | 0 | 135,5 | +901,3 | +0,92 % | +1 276,56 | +1,31 % |
+| D9–D10 · famille | 136 500 | 54 000 / 2 800 | 1 587,2 | 0 | 190,5 | +1 396,7 | +1,02 % | +1 954,24 | +1,43 % |
+| D9–D10 · retraité | 65 000 | 25 000 / 500 | 652,0 | 80 | 25,0 | +547,0 | +0,84 % | +722,78 | +1,11 % |
+
+Les calculs conservent les montants non arrondis avant affichage. Pour la famille D3–D5, `T = 24 000 × 0,03 + 700 × 0,13 = 811 €`, puis `L = 648,80 − 548 − 68,10 = 32,70 €`. Si cette famille dépense 2 700 € au lieu de 700 € dans la catégorie reclassée, sa perte augmente de 2 000 × 13 % × 80 % = 208 €, soit **240,70 €**. À ressources identiques, le panier change donc sensiblement le résultat. Le non-recours au versement de 548 € porterait sa perte à 580,70 €.
+
+**Bouclage des poids.** Avec les poids en millions, diviser chaque somme pondérée en euros par 1 000 pour obtenir des Md€. Les sommes de N par groupe sont 36 000/60 000/88 000/142 000 €. Ainsi `ΣwN/1 000 = [1,5 × (36 000 + 142 000) + 2,25 × (60 000 + 88 000)]/1 000 = 600`. Pour R, les sommes sont 400/1 600/4 000/5 200 €, soit `[1,5 × 5 600 + 2,25 × 5 600]/1 000 = 21`. Les droits pondérés atteignent `[1,5 × 2 928 + 2,25 × 1 248 + 2,25 × 80 + 1,5 × 80]/1 000 = 7,50`. Les indexations valent 7,5 millions de retraités × 80 € = 0,60 Md€. Les versements nouveaux valent 6,90 Md€. Le total correspond à 12,5 millions de ménages **équivalents à 600 €**, et non à un effectif observé de bénéficiaires. L’avance mensuelle maximale reste 7,50/12 = 0,625 Md€.
+
+Le gain privé salarial et de prix agrégé atteint 1,68675 Md€, soit 11,245 % des 15 Md€ d’allègements. Le reste peut financer marges, investissement, loyers ou coûts d’adaptation. Dans cette population synthétique, 24 millions de ménages sur 30 supportent une perte positive. Cette proportion dépend entièrement des poids et des paniers choisis. Le contrôle obligatoire est une estimation sur données appariées, avec distribution des pertes à l’intérieur de chaque décile, taux de recours et délais de paiement.
+
+**Stress macro-budgétaire conjoint — [Estimation ordre de grandeur].** Le défaut d’identification de 10 % des ventes externes éligibles s’applique aux poids de transactions taxables à l’échelle nationale. Il demeure distinct de la contraction de 1,5 % des quantités achetées par les ménages effectivement exposés. Les achats publics sont maintenus, les allègements et compensations demeurent financés intégralement.
+
+| Flux annuel consolidé, Md€ | Central | Dégradé |
+|---|---:|---:|
+| TVA mécanique externe des ménages | 20,730 | 20,730 × 0,90 × 0,985 = 18,376155 |
+| Autres emplois externes | 4,270 | 4,270 × 0,90 = 3,843000 |
+| TVA externe réalisée | 25 × 0,92992 = 23,248 | 22,219155 × 0,92992 = 20,6629572384 |
+| TVA sur achats publics | 4,200 | 4,200 |
+| Allègements productifs | −15,000 | −15,000 |
+| **Recettes SEC additionnelles** | **12,448** | **9,8629572384** |
+| Transferts + fonctionnement + investissement | 7,50 + 3,55 + 1,15 = 12,20 | 12,20 |
+| **Solde direct sur les mesures nouvelles** | **+0,248** | **−2,3370427616** |
+
+Une contraction de consommation induite par la réforme diminue aussi la TVA qui aurait été perçue aux anciens taux. Sous la même convention de réalisation, cette perte supplémentaire vaut `(600 × 0,20 + 21 × 0,10) × 0,90 × 0,015 × 0,92992 = 1,532833632 Md€`. L’effet élargi atteint alors **−3,8698763936 Md€**, avant variation de l’IR, de l’IS et des autres consommations. Si la baisse de volume appartient déjà au tendanciel, cette dernière correction doit être écartée. Un test uniforme indépendant appliquant les deux chocs à toute la TVA mécanique donne `29,20 × 0,94 × 0,90 × 0,985 − 27,20 = −2,867348 Md€`. Le seuil de réalisation du centre est `27,20/29,20 = 93,1507 %`. La marge initiale de 0,8493 point explique la fragilité de l’équilibre. Les bornes du manifeste demeurent −4,08/+0,248/+0,57 Md€.
+
+**(c) Choix normatif et conditions européennes.** Le texte proposé maintient les taux réduits ordinaires de 5,5 et 10 % et porte le taux normal unique à 23 %. Les articles 96 à 98 de la [directive 2006/112/CE, version consolidée au 1er janvier 2025](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A02006L0112-20250101) permettent un taux normal d’au moins 15 % et encadrent les taux réduits. Le retour au taux normal de catégories auparavant réduites évite la création d’un troisième taux réduit ordinaire. Chaque catégorie doit être décrite par ses caractéristiques objectives et sa substituabilité du point de vue du consommateur. L’hébergement et les prestations accessoires nécessitent une analyse des opérations complexes et des prestations comparables. [CJUE, C-409/24 et affaires jointes, 2026](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A62024CJ0409).
+
+Pour le foncier, comparer le traitement des locaux industriels et non industriels au régime fiscal de référence, justifier les critères objectifs et simuler une réduction uniforme de remplacement de `5,60/12,15 = 46,0905 %` si la différenciation est juridiquement fragile. Une mesure sélective relevant d’une aide nouvelle exige le respect de la procédure de l’article 108 §3 TFUE mentionnée au §5.3. L’avis juridique sur les catégories, la garantie de produit local et le contrôle européen des aides précèdent l’application. Les dépendances bloquantes `16-institutions-decentralisation` et `18-europe-politique-etrangere` restent intégrales.
+
+L’arbitrage accepte que les ménages intermédiaires exposés et les retraités sans transmission salariale restent perdants. Le gain productif doit être apprécié sur les établissements réellement allégés, notamment lorsque leurs propriétaires captent la baisse de taxe foncière. Une réduction du reclassement de 40 à 30 Md€ à coefficient global inchangé retire 10 × 13 % × 94 % = 1,222 Md€ et ramène le solde à −0,974 Md€, sous maintien des dépenses. Toute correction de taux ou de compensation relève alors d’un vote explicite.
 
 ### 5.4. Variante 3 (`investissement-public-regle-or`) — Emprunter pour transmettre des équipements utilisables
 
@@ -428,6 +710,93 @@ Un plafonnement de *toute* l’imposition à 45 % restituerait 60 000 € dans l
 **Droit, administration et acceptabilité.** Les capacités contributives, l’égalité devant les charges publiques et le droit de recours doivent guider barèmes et transitions. La décision 2012-662 DC sur le plafonnement de l’ISF impose une prudence particulière dans l’usage personnel de revenus dont le contribuable n’a pas disposé. Le pivot impose le bénéfice dans la société et le revenu réalisé chez la personne. L’arrêt *N.K.M. c. Hongrie* examine une charge disproportionnée dans ses circonstances, sans établir de plafond universel. L’article 63 TFUE et l’arrêt *Welte* encadrent les différences de traitement des successions transfrontières. Le registre exige finalité légale, conservation justifiée, accès journalisés et rectification conforme au RGPD. Le contribuable reçoit le détail de ses actes, des droits imputés et du calcul marginal. [Conseil constitutionnel, 2012-662 DC](https://www.legifrance.gouv.fr/cons/id/CONSTEXT000027147057) · [CEDH, N.K.M.](https://hudoc.echr.coe.int/eng?i=001-119704) · [CJUE, Welte](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A62012CJ0181) · [RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra).
 
 **Gagnants, perdants et garde-fous.** Les contribuables disposant de peu de patrimoine hérité gagnent en équité relative. Le budget n’inscrit pas de transfert monétaire en leur faveur. Les héritiers importants, certains retraités, les détenteurs de sociétés imposables et les bénéficiaires des niches visées perdent. Une transmission d’entreprise illiquide ouvre un examen individuel du différé. Les aides sélectives de remplacement sont examinées au regard des articles 107 et 108 TFUE. Une évaluation contradictoire publie créations d’emplois, R&D, recours à l’aide à domicile et transmissions d’entreprises après réforme. L’administration irlandaise suit les donations et successions par catégories depuis décembre 1991. Les recettes sur donations y passent de 71 M€ en 2020 à 124,8 en 2024 et 146,6 en 2025. Cette expérience documente la tenue d’un registre, sans prédire les flux français des premières cohortes. **Entrants** `02-industrie-souverainete`, `05-logement-urbanisme`, `14-numerique-ia`, `18-europe-politique-etrangere`. **Sortants** `06-travail-retraites`, `07-education-recherche`, `16-institutions-decentralisation`. [Irish Revenue, agrégation](https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-aggregation-rules.aspx) · [Irish Revenue, séries de recettes](https://www.revenue.ie/en/corporate/documents/statistics/receipts/cat-receipts.pdf).
+
+
+#### 5.5.1. Microsimulation croisée revenus-patrimoine-transmissions et stress conjoint recalculé sur les instruments définitifs
+
+**(a) Références observées.** Début 2024, les seuils de patrimoine brut et net atteignent respectivement 205 100/148 100 € à la médiane, 857 700/750 400 € à P90, 1 268 200/1 151 500 € à P95 et 3 020 900/2 728 900 € à P99. [Insee, distribution du patrimoine, 2026](https://www.insee.fr/fr/statistiques/2388851). Les bénéfices fiscaux positifs des sociétés atteignent 284 Md€ en 2024 et les déficits 112 Md€. Les déficits d’entreprises distinctes ne sont pas automatiquement imputables les uns sur les autres. [Insee, fiscalité des entreprises, 2026](https://www.insee.fr/fr/statistiques/8996930). Les coûts conventionnels des cinq niches retenues figurent au tableau 1 de la [Cour des comptes, inventaire de novembre 2026](https://www.ccomptes.fr/sites/default/files/2026-11/20261109-note-structurelle-Depenses-fiscales.pdf#page=18).
+
+**(b) Architecture de simulation — [Estimation ordre de grandeur].** Le registre relie foyer fiscal, personnes, sociétés contrôlées, actifs et actes de donation ou succession. Les cas pondérés ci-dessous forment un échantillon synthétique de liquidation. Ils sont calibrés pour tester simultanément les paramètres du manifeste. Les poids ne permettent pas d’inférer la distribution française effective des fortunes, revenus et transmissions. Le droit en vigueur est liquidé avant chaque modification. Les seuils additionnels suivants constituent des choix proposés pour rendre les instruments calculables.
+
+1. **Niches.** Récupérer 400 € d’impôt par foyer de retraités sélectionné, 500 € par salarié bénéficiaire d’avantages d’épargne et 100 000 € par transmission professionnelle sélectionnée. Réduire séparément les crédits payables de recherche et d’emploi à domicile. Les personnes dépendantes sont exclues de ce dernier resserrement.
+2. **IS.** Majorer de trois points le bénéfice résiduel effectivement taxable après imputations admissibles, intégration fiscale et réactions de bénéfices. Aucun calcul de bénéfice excédentaire ne subsiste.
+3. **Revenu personnel.** Pour `p` parts de calcul, retenir `X = max(0,U + M − 40 000p − J/0,04)`, où `U` représente les revenus réalisés relevant du barème après déductions, `M` les revenus réalisés soumis au PFU qui ne figurent pas déjà dans U, et `J` les contributions additionnelles expressément imputables. Le complément est `0,04X`. L’option pour le barème déplace M vers U après les ajustements applicables et interdit sa seconde inscription. Le PFU et l’impôt ordinaire demeurent dans le tendanciel. Le complément porte sur la fraction supérieure réalisée. Les bénéfices laissés en société sont exclus du revenu personnel.
+4. **Patrimoine.** Pour un foyer, `W = max(0, immobilier + actifs financiers + autres actifs − dettes justifiées − actifs professionnels protégés − 2 000 000)`. La contribution additionnelle vaut `0,0025W`. Le seuil de 2 M€ est proposé par foyer. L’IFI ordinaire reste liquidé, la valeur immobilière sous-jacente d’une société est comptée une seule fois et aucune recette de l’IFI existant n’est reprise. Les actifs professionnels protégés exigent une activité effective. Le différé sous sûreté traite l’illiquidité sans créer une exonération automatique.
+5. **Transmissions.** Calculer les droits ordinaires D après révision de Dutreil. En milliers d’euros, poser `Q = 0,10 × [max(0,C+A−1 000) − max(0,C−1 000)]` et `S = min(Q,max(0,0,45A−D))`. L’équivalent d’assiette est `S/0,10`. C est le cumul prospectif antérieur et A la valeur nette du nouvel acte après dettes et exclusions retenues. Les abattements et droits ordinaires sont liquidés séparément. La limite de 45 % concerne le supplément uniquement, conformément aux quatre contrôles du §5.5.
+
+**Matrice croisée de liquidation — [Estimation ordre de grandeur].** Tous les montants individuels sont en milliers d’euros, sauf la perte finale en euros. Les rangs de revenu sont des catégories simulées de niveau de vie. Les rangs patrimoniaux sont déduits des seuils observés de 2024. Le patrimoine est mesuré avant l’acte de l’année. Les transmissions de l’année entreront dans le stock du millésime suivant. Les lignes sont disjointes. Les cellules témoins de D1 à D5 sans prélèvement ont un poids nul dans le chiffrage des recettes additionnelles.
+
+| Rang, composition et profil | Poids en milliers | U + M / parts | Brut / net et rangs brut-net | C / A / D | X | W | Supplément successoral S | Perte directe annuelle ou de l’acte, € |
+|---|---:|---|---|---|---:|---:|---:|---:|
+| D1 · seul sans actif liquide | Témoin | 12 + 0 / 1 | 5 / 3, <P10 | 0 / 0 / 0 | 0 | 0 | 0 | 0 |
+| D2 · parent avec enfant | Témoin | 20 + 0 / 1,5 | 20 / 15, P20–P30 | 0 / 0 / 0 | 0 | 0 | 0 | 0 |
+| D3 · couple endetté | Témoin | 32 + 0 / 2 | 250 / 65, P50–P60 et P30–P40 | 0 / 70 / 0 | 0 | 0 | 0 | 0 |
+| D4 · repreneur d’entreprise, revenu faible | 10 | 23 + 0 / 1 | 1 500 / 1 200, P95–P99 | 900 / 400 / 160 | 0 | 0 | 20 | 120 000 |
+| D5 · famille, deux enfants | Témoin | 48 + 0 / 3 | 330 / 180, P60–P70 et P50–P60 | 150 / 100 / 10 | 0 | 0 | 0 | 0 |
+| D6 · retraité seul | 3 000 | 31 + 0 / 1 | 340 / 320, P60–P70 et P70–P80 | 0 / 0 / 0 | 0 | 0 | 0 | 400 |
+| D7 · héritier salarié, couple | 15 | 55 + 0 / 2 | 950 / 800, P90–P95 | 900 / 400 / 40 | 0 | 0 | 30 | 30 000 |
+| D8 · couple retraité, emploi à domicile | 2 000 | 70 + 0 / 2 | 850 / 700, P80–P90 | 0 / 0 / 0 | 0 | 0 | 0 | 900 |
+| D9 · salarié seul, épargne salariale | 2 000 | 55 + 0 / 1 | 600 / 480, P80–P90 | 0 / 0 / 0 | 15 | 0 | 0 | 1 100 |
+| D9 · couple héritier | 2,5 | 78 + 0 / 2 | 1 250 / 1 100, P90–P95 | 1 100 / 400 / 40 | 0 | 0 | 40 | 40 000 |
+| D10 · famille biactive, deux enfants | 1 000 | 170 + 0 / 3 | 1 000 / 800, P90–P95 | 0 / 0 / 0 | 50 | 0 | 0 | 2 000 |
+| D10 · couple, portefeuille mixte | 500 | 190 + 30 / 2 | 2 700 / 2 400, P95–P99 | 0 / 0 / 0 | 140 | 400 | 0 | 6 600 |
+| D10 · seul, revenus financiers élevés | 100 | 350 + 200 / 1 | 5 500 / 5 000, ≥P99 | 0 / 0 / 0 | 500 | 3 000 | 0 | 27 500 |
+
+Dans la dernière cellule, J vaut 400 € d’imputation proposée, soit 10 000 € d’équivalent de base. On retrouve `X = 550 − 40 − 10 = 500 k€`. J est nul ailleurs. Le foyer D4 supporte 100 000 € de droits ordinaires supplémentaires liés à Dutreil et 20 000 € de supplément. Ses droits ordinaires de référence étaient de 60 000 €. La cellule D8 additionne 400 € de révision de l’abattement et 500 € de crédit payable en moins. La cellule D9 salariée additionne 15 000 × 4 % et 500 € de réforme de l’épargne salariale. L’IS n’est imputé directement à aucun actionnaire dans cette colonne. Son incidence économique sur salaires, prix et valeur des titres reste à estimer.
+
+**Réconciliation séquentielle des assiettes.** Pour une base individuelle en milliers d’euros et un poids en milliers de foyers, le produit divisé par 1 000 donne des Md€. Les masses sont arrondies uniquement après liquidation.
+
+| Mesure définitive | Calcul de la fraction éligible | Effet SEC central, Md€ |
+|---|---|---:|
+| Abattement sur pensions | (3 + 2) millions de foyers × 400 € | +2,00 recettes |
+| Dutreil | 10 000 actes × (160 000 − 60 000) € | +1,00 recettes |
+| Épargne salariale | 2 millions × 500 € | +1,00 recettes |
+| IS additionnel | 1 million de sociétés × 100 000 € + 100 000 sociétés × 1 M€ = 200 Md€ de bénéfices éligibles, à 3 % | +6,00 recettes |
+| Revenu personnel | (2 000 × 15 + 1 000 × 50 + 500 × 140 + 100 × 500)/1 000 = 200 Md€, à 4 % | +8,00 recettes |
+| Patrimoine | (500 × 400 + 100 × 3 000)/1 000 = 500 Md€, à 0,25 % | +1,25 recettes |
+| Transmissions | (10 × 20 + 15 × 30 + 2,5 × 40)/1 000 = 0,75 Md€, soit 7,50 Md€ équivalents à 10 % | +0,75 recettes |
+| **Total des recettes nouvelles** | **2 + 1 + 1 + 6 + 8 + 1,25 + 0,75** | **+20,00** |
+| CIR payable | 10 000 bénéficiaires × 100 000 € de crédit réduit | −1,00 dépense |
+| Emploi à domicile payable | 2 millions de foyers D8 × 500 € | −1,00 dépense |
+| Gestion et registre | 2 × 80 % de fonctionnement et 2 × 20 % d’investissement | +2,00 dépenses |
+| **Dépenses finales et solde direct** | **−1 − 1 + 1,60 + 0,40 = 0** | **0,00 de dépenses, +20,00 de solde** |
+
+**Tests d’assiette.** Pour l’IS, la base synthétique de 200 Md€ exige une masse égale à 70,42 % des 284 Md€ de bénéfices positifs historiques. Un passage indicatif de contrôle, à prix et année de référence inchangés, retranche 35 Md€ de reports imputables, 19 de neutralisations de groupe, 15 d’exclusions et 15 de réactions, soit 284 − 35 − 19 − 15 − 15 = 200. Ces déductions sont hypothétiques et disjointes. Elles ne s’ajoutent pas aux deux catégories d’entreprises pondérées. Pour les deux cellules patrimoniales, les couples détiennent 1,4 M€ d’immobilier et 1,3 M€ de titres avec 0,3 M€ de dette. Les personnes seules détiennent 2 M€ d’immobilier et 3,5 M€ de titres avec 0,5 M€ de dette. Les 600 000 foyers représentent 1 900 Md€ bruts, 200 Md€ de dettes, 1 200 Md€ de franchises et 500 Md€ éligibles. Un patrimoine professionnel exonéré est retranché avant franchise. Les 493 Md€ historiques d’immobilier net déclaré à l’IFI ne constituent donc ni le point de départ mécanique ni un rendement additionnel de cette base élargie.
+
+La transmission D4 donne `Q = 30 k€`, puis `min(30,180−160) = 20 k€`. D7 donne `min(30,180−40) = 30 k€`. D9 donne `min(40,180−40) = 40 k€`. Le premier acte montre qu’une hausse de droits ordinaires limite parfois la recette additionnelle. Pour la cohorte annuelle, 25 % de 0,75 = 0,1875 Md€ sont différés et 0,5625 Md€ encaissés immédiatement. Les créances irrécouvrables sont déduites avant reconnaissance du rendement. Les trois soldes du manifeste restent +10/+20/+35 Md€.
+
+**Stress conjoint sur les instruments définitifs — [Estimation ordre de grandeur].** Le +9,25 Md€ de la note antérieure reste un témoin historique. Le stress applicable à la version retenue est calculé ci-dessous, instrument par instrument. Les chocs portent sur une même année de liquidation. Ils associent départs de contribuables, opérations via holdings ou sociétés civiles, baisse de 20 % des titres cotés et baisse de 10 % de l’immobilier. Les hypothèses de comportement représentent des sensibilités choisies. Elles ne sont pas des élasticités françaises estimées.
+
+Pour chaque ligne, les pertes sont séquentielles et les catégories sont disjointes. Les départs retirent 4 % des bases mobiles concernées. Les réorganisations retirent ensuite un sixième des bases mobiles restantes, soit 16 % de la base initiale. Il subsiste 80 % avant valorisation. Pour l’IS, seules les réorganisations affectant réellement l’assiette française sont retenues. Pour les revenus, les titulaires de titres peuvent différer leurs distributions, sans déduire une seconde fois les mêmes revenus du complément d’IS.
+
+| Instrument et unité de base en Md€ | Base centrale | Départs | Holdings, sociétés civiles ou reports | Titres −20 % | Immobilier −10 % | Base dégradée | Taux | Produit dégradé |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pensions, rendement récupérable | 2,00 | 0 | 0 | 0 | 0 | 2,00 | 100 % | 2,00000 |
+| Dutreil, droits supplémentaires | 1,00 | 0,04 | 0,16 | 0 | 0 | 0,80 | 100 % | 0,80000 |
+| Épargne salariale, rendement récupérable | 1,00 | 0 | 0 | 0,10 | 0 | 0,90 | 100 % | 0,90000 |
+| Bénéfices imposables | 200,00 | 0 | 12,00 | 4,00 | 1,00 | 183,00 | 3 % | 5,49000 |
+| Fractions personnelles réalisées | 200,00 | 4,80 | 5,60 | 5,60 | 0,576 | 183,424 | 4 % | 7,33696 |
+| Fortune additionnelle après seuil | 500,00 | 20,00 | 80,00 | 160,00 | 72,00 | 168,00 | 0,25 % | 0,42000 |
+| Transmissions, équivalent après limitation | 7,50 | 0,30 | 1,20 | 0,48 | 0,32 | 5,20 | 10 % | 0,52000 |
+| **Recettes nouvelles** | | | | | | | | **17,46696** |
+| Économies de crédits payables | 2,00 | 0 | 0 | 0 | 0 | 2,00 | 100 % | **+2,00000** |
+| Gestion et investissement | 2,00 | 0 | 0 | 0 | 0 | 2,00 | 100 % | **−2,00000** |
+| **Solde direct dégradé** | | | | | | | | **+17,46696** |
+
+**Décomposition des pertes de base.**
+
+- **Niches et IS.** Pour l’épargne salariale, la moitié du rendement est supposée exposée aux titres, soit 0,50 × 20 % = 0,10. Les actes Dutreil concernés par les reports sortent également du calcul du supplément de l’année. Les titres professionnels non cotés conservés sont supposés stables dans ce test. L’IS perd 6 % de 200 par réorganisations, puis 20 % d’une base distincte de 20 Md€ de profits liés aux marchés et 10 % de 10 Md€ de profits immobiliers. Les baisses de cours ne deviennent des pertes fiscales que par les bénéfices réalisés ou les dépréciations admises dans cette hypothèse. Les contribuables qui déplacent uniquement leur résidence sans déplacer le bénéfice français ne réduisent pas l’IS.
+- **Revenus.** Les deux dernières cellules représentent 120 Md€ de fractions supérieures. Les départs en soustraient 120 × 4 % = 4,80. Les revenus mobiliers de ces cellules représentent 500 000 × 30 000 + 100 000 × 200 000 = 35 Md€. Les reports de distribution retirent 35 × 16 % = 5,60. La baisse de valeur se transmet ensuite intégralement, par hypothèse, aux revenus mobiliers réalisés sur les 80 % restants, soit 35 × 80 % × 20 % = 5,60. Les revenus immobiliers réalisés sont fixés à 10 000 € dans chacune des 600 000 déclarations, inclus dans U. La baisse de rendement supposée retire 6 × 96 % × 10 % = 0,576. Les autres revenus demeurent stables.
+- **Patrimoine.** Le seuil reste fixe. Après départs et réorganisations, 400 000 couples et 80 000 personnes seules demeurent exposés. Les couples passent de 400 000 € éligibles à `max(0,1,4 × 0,9 + 1,3 × 0,8 − 0,3 − 2) = 0 M€`. Les personnes seules passent de 3 à `2 × 0,9 + 3,5 × 0,8 − 0,5 − 2 = 2,1 M€`. Il reste 80 000 × 2,1 M€ = 168 Md€. La perte boursière vaut 80 % × (650 + 350) × 20 % = 160 Md€, la perte immobilière 80 % × (700 + 200) × 10 % = 72 Md€. Les dettes restent nominalement inchangées. Ce calcul capture l’amplification liée à la franchise fixe.
+- **Transmissions.** Après disparition ou report de 20 % des actes, les effectifs sont 8 000/12 000/2 000. D4 conserve 20 000 € de supplément sur un actif professionnel stable. D7 reçoit 200 000 € de titres et 200 000 € d’immobilier avant choc, puis 160 000 + 180 000 = 340 000 €. Avec C = 900 000 €, Q tombe à 24 000 €. En conservant un taux effectif ordinaire illustratif de 10 %, D = 34 000 € et la limitation reste inactive. D9 reçoit 360 000 € d’immobilier, C dépasse déjà le seuil et le supplément vaut 36 000 €. Le produit devient `8 000 × 20 000 + 12 000 × 24 000 + 2 000 × 36 000 = 520 000 000 €`. La perte de base boursière vaut 12 000 × 40 000 € = 0,48 Md€. La perte immobilière vaut 12 000 × 20 000 + 2 000 × 40 000 = 0,32 Md€. Les actes reportés sont suivis séparément des pertes définitives.
+
+Le manque à gagner conjoint atteint **20 − 17,46696 = 2,53304 Md€**, soit 12,6652 % de la cible. La créance différée sur la cohorte successorale tombe à 0,52 × 25 % = 0,13 Md€. Une dégradation supplémentaire portant sur le CIR ou le crédit d’emploi à domicile réduirait le solde à due concurrence. Le maintien des deux économies de crédits payables est donc une hypothèse favorable résiduelle. Les effets sur les recettes ordinaires d’IS, de PFU, d’IFI et de DMTG perdues par migration ou baisse de valorisation doivent être suivis dans le bouclage national, en séparant le choc commun au tendanciel de celui causé par la réforme.
+
+**(c) Choix normatifs et garanties.** Une résidence déclarée à l’étranger ne suffit pas à imputer une perte intégrale. Le contrôle doit déterminer la résidence fiscale, la localisation des biens, la source des bénéfices et la convention applicable par type d’impôt. Le registre distingue sociétés opérationnelles et structures de détention, déduit les dettes documentées engagées pour acquérir les actifs correspondants, élimine les prêts circulaires et reconstitue la valeur des participations sans additionner simultanément titres et actifs sous-jacents. Une valorisation contestée ouvre une expertise contradictoire et un recours. Un différé garanti est proposé lorsque la charge est disproportionnée aux liquidités disponibles.
+
+Pour chaque relation bilatérale, établir avant le vote une fiche séparant impôts sur le revenu et la fortune, droits successoraux, résolution des doubles résidences, attribution du pouvoir d’imposer, imputation plafonnée de l’impôt étranger et procédure amiable. Une convention sur le revenu ne présume pas la couverture des successions. Le corpus autorisé ne contient pas les textes bilatéraux nécessaires à une certification pays par pays. Les crédits étrangers déjà accordés sont retranchés du rendement français. L’article 63 TFUE, la jurisprudence *Welte*, la décision 2012-662 DC et les règles de protection des données rappelées au §5.5 encadrent la rédaction. Les conditions techniques de `14-numerique-ia` restent bloquantes.
+
+Le coût politique se concentre ici sur certains retraités et salariés qui perdent des avantages, les entreprises dont le bénéfice ordinaire est majoré et les héritiers d’actifs peu liquides. Un contribuable de D4 peut supporter une perte ponctuelle supérieure à son revenu annuel. Cette situation justifie un examen de liquidité individualisé. Les ménages faiblement dotés bénéficient d’une amélioration relative de leur position et du maintien des services de référence. Aucun transfert nouveau en leur faveur n’est inscrit.
 
 ## 6. Comparaison multicritères, liens intersectoriels et bilan épistémologique
 

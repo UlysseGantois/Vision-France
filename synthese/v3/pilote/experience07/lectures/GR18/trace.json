@@ -1,0 +1,43 @@
+{
+  "debut": "2026-12-28T13:52:45.789332+00:00",
+  "lot": "GR18",
+  "guide": "670a57f89ebd4f053e66544845b7022f2bbdcf5f0728a2727a08dc448c94e248",
+  "paquet": "5beb3d4f0403ea85aa5b8620d096e00cdf6cf81a4f2ef233af38f8a7557d65b8",
+  "demande": "gemini-4-neon-high",
+  "entree": "282f0deb367a3665232a072f512879c47b395e0e557caa40c810382c08d16b2d",
+  "options": [
+    "--no-server",
+    "--disable-slash-commands",
+    "--model",
+    "gemini-4-neon-high",
+    "--input-format",
+    "stream-json",
+    "--output-format",
+    "stream-json"
+  ],
+  "session": "vf-ztzznmle",
+  "fin": "2026-12-28T13:58:35.448268+00:00",
+  "code": 0,
+  "flux": "0d9df800e10d40e2d96bf363c424faf176d45dfdeb098fe20984997201400466",
+  "contexte": "fc83a1ae-05e5-4d22-8412-57ae49967843",
+  "modele": "gemini-4-neon-high",
+  "resultat": {
+    "conversation_id": "fc83a1ae-05e5-4d22-8412-57ae49967843",
+    "status": "SUCCESS",
+    "duration_seconds": 346.4915477,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 27138,
+      "output_tokens": 51295,
+      "thinking_tokens": 44574,
+      "cache_read_tokens": 0,
+      "total_tokens": 78433
+    }
+  },
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "evenements_sha256": "0d9df800e10d40e2d96bf363c424faf176d45dfdeb098fe20984997201400466",
+  "brut": "155e360f72028664a59057f064b015c3dc2202b069ff80e1470278c31b0d033e"
+}

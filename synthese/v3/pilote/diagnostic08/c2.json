@@ -1,0 +1,217 @@
+{
+  "Transports et mobilités": {
+    "paires": [
+      [
+        "17854",
+        4,
+        "9fca5",
+        1,
+        "Un seul conducteur est disponible pour ouvrir le bus express avant la perception du péage ou assurer le dernier retour des salariés sans voiture. 17854 l’affecte à l’express pour ouvrir le cordon à la date prévue. 9fca5 assure le retour.",
+        "Temps perdu à la pointe ou possibilité de rentrer."
+      ],
+      [
+        "17854",
+        4,
+        "eb84f",
+        4,
+        "Un même car peut doubler le bus express sur un axe saturé avant la mise à péage ou assurer, pendant des travaux sur les voies, la correspondance des voyageurs du train. 17854 renforce l’axe routier, eb84f protège la correspondance.",
+        "Fluidité de la route ou continuité du trajet ferroviaire."
+      ],
+      [
+        "17854",
+        2,
+        "f8e02",
+        4,
+        "Sur un axe saturé où les bornes manquent, la métropole peut engager un seul chantier. 17854 prépare le cordon payant une fois les bus en place, f8e02 installe les points de recharge et accepte la persistance des files.",
+        "Réduire les franchissements de pointe ou remplacer les kilomètres thermiques."
+      ],
+      [
+        "9fca5",
+        1,
+        "eb84f",
+        4,
+        "Pendant des travaux, le conducteur du soir peut desservir le village sans autre retour ou prendre les voyageurs du train de 19 heures, qui auraient un autre car une heure plus tard. 9fca5 dessert le village, eb84f prend la correspondance.",
+        "Accès minimal à un aller-retour ou fiabilité d’une chaîne de déplacement."
+      ],
+      [
+        "9fca5",
+        2,
+        "f8e02",
+        1,
+        "Dans un bassin d’emploi à horaires décalés, une même enveloppe peut payer des courses réservées aux salariés sans voiture ou aider les gros rouleurs modestes à convertir leur véhicule. 9fca5 commande les courses, f8e02 finance les conversions.",
+        "Accès sans voiture ou autonomie des personnes qui doivent conduire."
+      ],
+      [
+        "eb84f",
+        3,
+        "f8e02",
+        3,
+        "Dans un bassin industriel, un seul projet peut démarrer cette année. eb84f cofinance le raccordement du terminal ferroviaire, f8e02 aide les artisans à convertir leurs utilitaires. Les deux projets ont des usagers identifiés.",
+        "Accès au fret ferroviaire ou conversion des trajets assurés en utilitaire."
+      ]
+    ],
+    "retraits": {
+      "17854": "9fca5, eb84f et f8e02 peuvent offrir des alternatives ou changer la motorisation. Leur combinaison laisse disparaître le prix attaché au franchissement à l’heure saturée (17854/2).",
+      "9fca5": "L’express de 17854, les correspondances de eb84f et les véhicules de f8e02 laissent sans engagement de dernier retour le salarié sans voiture hors corridor (9fca5/1–2).",
+      "eb84f": "17854, 9fca5 et f8e02 peuvent améliorer le trajet jusqu’à la gare. Aucun de leurs moyens ne renouvelle la voie ni ne résorbe un goulet partagé par voyageurs et fret (eb84f/1–2).",
+      "f8e02": "Les cars de 17854, les retours de 9fca5 et le rail de eb84f laissent sans aide à la conversion l’artisan dont la tournée exige un utilitaire (f8e02/3)."
+    },
+    "lecture": "Au dépôt, la perte du seul retour départage 9fca5/1 et la priorité aux correspondances de eb84f/4 si le car dessert le train pendant les travaux. Le critère de pointe de 17854 ne classe pas deux services du soir sans effet documenté sur la congestion. Au pont, 9fca5/1–2 prévoit déjà la navette et la réservation, et f8e02 suppose qu’un véhicule reste utilisable. Le choix dépend des trajets qui resteraient sans solution.",
+    "pistes": [
+      {
+        "idee": "Donner aux usagers le choix de l’heure de passage pendant la fermeture, quitte à épuiser le contingent mensuel.",
+        "cas": "Au pont, à enveloppe et demande identiques, rembourser les trajets librement demandés sert un salarié en horaire décalé mais peut laisser sans retour un autre salarié en fin de mois.",
+        "objection": "9fca5/1–2 et 5 combine navette, réservation téléphonique et retour de secours pour une réservation défaillante. Ce dispositif peut offrir de la souplesse, mais épuiser le contingent au détriment d’un retour nécessaire heurte sa priorité.",
+        "variation": "Si le contingent couvre toutes les demandes, ou si la navette dessert aussi les horaires décalés, le choix d’instrument perd sa portée.",
+        "cloture": "Un engagement explicite de 9fca5 sur l’ordre de réservation et les refus lorsque le contingent est épuisé permettrait de vérifier le recouvrement.",
+        "portee": "La règle porte sur l’attribution des courses en période de pénurie. Il reste à établir qu’elle devrait s’appliquer au-delà d’une interruption temporaire."
+      }
+    ]
+  },
+  "Logement et urbanisme": {
+    "paires": [
+      [
+        "47dd6",
+        1,
+        "78dc2",
+        1,
+        "Un seul raccordement dessert soit du neuf près de la gare sur un terrain libre, soit des bureaux convertibles proches des services à coût admissible, hors bassin industriel en croissance. 47dd6 donne priorité au projet de gare pour les entrants, 78dc2 à la conversion qui préserve le sol.",
+        "Accès des entrants près des emplois ou préservation du sol."
+      ],
+      [
+        "47dd6",
+        1,
+        "968bf",
+        1,
+        "Pour un même terrain près d’une gare, la collectivité doit choisir entre laisser le propriétaire qui souhaite densifier lancer son projet privé et acquérir le sol pour le louer à un bailleur social. 47dd6 ouvre le droit de construire, 968bf privilégie l’acquisition et réserve les logements aux attributaires.",
+        "Initiative du propriétaire ou maîtrise durable du foncier par un office."
+      ],
+      [
+        "47dd6",
+        1,
+        "d3f7b",
+        1,
+        "Dans le secteur d’une gare équipée, une commune refuse une division conforme aux conditions du droit proposé au seul motif qu’elle souhaite moins de logements. 47dd6 ouvre le droit de diviser, d3f7b conserve le choix communal et la commune renonce au remboursement lié à la livraison.",
+        "Titulaire de la décision de construire."
+      ],
+      [
+        "78dc2",
+        5,
+        "968bf",
+        1,
+        "Pour le seul engagement foncier de l’année, il faut choisir entre réhabiliter des logements vacants sous bail près des services et acquérir le sol d’une opération sociale. 78dc2 mobilise le parc vacant, 968bf conserve le terrain et le loue au bailleur.",
+        "Remise en usage du bâti ou maîtrise collective durable du terrain."
+      ],
+      [
+        "78dc2",
+        1,
+        "d3f7b",
+        2,
+        "En zone tendue, une opération de conversion techniquement admissible et un programme locatif neuf intermédiaire sont prêts. Un seul peut être aidé. 78dc2 finance la conversion, d3f7b ouvre son avantage fiscal au programme neuf engagé pour neuf ans.",
+        "Réemploi de bureaux ou soutien au locatif intermédiaire neuf."
+      ],
+      [
+        "968bf",
+        2,
+        "d3f7b",
+        1,
+        "Sur une grande opération publique dont le foncier est maîtrisé et les services disponibles, la commune en carence refuse la moitié de logements abordables. 968bf exige cette part et prévoit un transfert temporaire des permis après débat. d3f7b conserve le choix communal et rembourse les équipements selon les livraisons additionnelles.",
+        "Obligation d’offre abordable ou décision communale incitée."
+      ]
+    ],
+    "retraits": {
+      "47dd6": "Même réunis, le réemploi de 78dc2, les offices de 968bf et la dotation de d3f7b ne donnent pas au propriétaire le droit de densifier autour d’une gare équipée malgré l’opposition communale à la densité (47dd6/1).",
+      "78dc2": "47dd6 densifie, 968bf peut attribuer au besoin et d3f7b soutient les travaux. Leur combinaison perd la bourse d’échange assortie d’une prime qui aide le senior volontaire à libérer un grand logement déjà occupé (78dc2/3).",
+      "968bf": "Les droits à bâtir de 47dd6, les conversions de 78dc2 et les primes de d3f7b laissent disparaître le portage du sol par un office qui le loue aux bailleurs pour 60 à 99 ans (968bf/1).",
+      "d3f7b": "47dd6 rembourse aussi des équipements mais ouvre des droits nationaux en quartier de gare. Son association avec 78dc2 et 968bf ne restitue pas la dotation liée aux livraisons additionnelles à l’initiative de la commune, y compris hors gare (d3f7b/1)."
+    },
+    "lecture": "La gare et les nouveaux entrants donnent une raison à 47dd6/1 de soutenir les petits logements, sous réserve de capacité certifiée. L’attribution au besoin de 968bf/5 peut bénéficier aux familles en surpeuplement une fois les logements ouverts. Elle ne réserve pas à elle seule le raccordement. 78dc2/3 dépend de logements échangeables et de ménages volontaires. d3f7b/1 laisse la commune trancher.",
+    "pistes": [
+      {
+        "idee": "Donner la priorité de raccordement à la sortie du surpeuplement des enfants lorsque le changement de quartier leur ferait changer d’école.",
+        "cas": "Pendant les quatre années d’attente, réserver le réseau à l’opération familiale prive les personnes seules de la possibilité d’habiter près de leur emploi, même si les deux opérations sont faisables et abordables.",
+        "objection": "78dc2/3 peut libérer de grands logements par échange et 968bf/2 et 5 en réserver à des familles selon leurs besoins. Faute de logement échangeable, ces moyens n’arbitrent pas quelle opération raccorder en premier. d3f7b/1 permet une décision communale dans les deux sens.",
+        "variation": "Si des logements familiaux disponibles près de l’école peuvent être attribués, la même règle laisse le raccordement aux petits logements. L’ancienneté des parents dans la commune ne renseigne pas sur le surpeuplement.",
+        "cloture": "Une règle de programmation de 968bf reliant le besoin vérifié au rang du raccordement, ou des échanges suffisants pour reloger ces enfants près de l’école, fermerait le cas.",
+        "portee": "Priorité possible de programmation entre opérations, distincte du barème individuel d’attribution. Sa portée hors pénurie de réseau reste à établir."
+      }
+    ]
+  },
+  "Travail et retraites": {
+    "paires": [
+      [
+        "66f10",
+        1,
+        "842a3",
+        1,
+        "Pour la même génération soumise aux deux calendriers proposés, si la longévité augmente et sans dérogation individuelle, 66f10 reporte l’ouverture selon sa formule et son préavis, 842a3 l’avance par paliers et réduit la durée nécessaire au taux plein.",
+        "Part de la vie supplémentaire consacrée au travail ou disponible après liquidation."
+      ],
+      [
+        "66f10",
+        3,
+        "86274",
+        4,
+        "Un salarié peut rester si son poste est adapté mais souhaite se qualifier pour un autre métier local. Avec un seul financement possible, 66f10 paie l’adaptation qui permet le maintien en emploi, 86274 la formation demandée.",
+        "Maintien sur un poste compatible ou capacité de changer de métier."
+      ],
+      [
+        "66f10",
+        3,
+        "fdd5e",
+        4,
+        "Dans un service public continu, une seule dépense est possible entre adapter le poste d’un senior pour qu’il reste en emploi et financer une relève pour libérer du temps aux équipes. 66f10 équipe le poste, fdd5e finance la relève.",
+        "Durée de carrière ou temps disponible pendant la carrière."
+      ],
+      [
+        "842a3",
+        1,
+        "86274",
+        3,
+        "Un salarié licencié, encore sous l’âge d’ouverture antérieur mais ayant atteint le nouvel âge et la durée requise, demande à sécuriser son revenu. 842a3 ouvre dès maintenant la liquidation à taux plein. 86274 sert après rupture un complément de revenu pour cinq mois au plus sur douze.",
+        "Disponibilité d’une pension dès cet âge ou continuité de revenu entre deux emplois."
+      ],
+      [
+        "842a3",
+        3,
+        "fdd5e",
+        2,
+        "Une salariée doit libérer du temps pour soigner un proche et a déjà interrompu son emploi. Si une seule des deux protections peut être instituée, 842a3 lui valide les trimestres résiduels pour l’interruption attestée, fdd5e rend son planning prévisible pour organiser les soins actuels.",
+        "Réparer la perte de droits futurs ou donner prise sur le calendrier de travail présent."
+      ],
+      [
+        "86274",
+        4,
+        "fdd5e",
+        4,
+        "Un établissement peut payer une formation de reconversion reconnue à un salarié qui veut partir ou recruter une relève qualifiée pour réduire les heures des équipes en place. 86274 finance la formation, fdd5e la relève.",
+        "Mobilité vers un autre métier ou réduction effective des heures dans le métier actuel."
+      ]
+    ],
+    "retraits": {
+      "86274": "66f10 aménage les postes, 842a3 ouvre la pension et fdd5e réorganise le temps travaillé. Leur combinaison ne remplace pas le revenu mensuel garanti sous conditions pendant une reconversion avant liquidation (86274/3).",
+      "66f10": "842a3 facilite le départ, 86274 finance une transition et fdd5e libère des heures en emploi. Ensemble ils ne relient pas l’âge d’ouverture à l’évolution de la longévité avec préavis et dérogations (66f10/1).",
+      "842a3": "Les dérogations pour incapacité de 66f10, la garantie de transition de 86274 et les horaires de fdd5e ne restituent ni l’ouverture générale à 62 ans ni les trimestres résiduels pour soins (842a3/1 et 3).",
+      "fdd5e": "66f10 peut adapter un poste, 842a3 avancer le départ et 86274 financer une reconversion. Aucun de ces moyens ne libère chaque semaine des heures pour les équipes en place avec une relève financée dans les services continus (fdd5e/1 et 4)."
+    },
+    "lecture": "La place de formation du même atelier reste à départager. 66f10/2 examine les solutions individuelles, 86274/4 commande des places selon les besoins locaux, et la proximité de la retraite ou le nombre d’années futures ne suffit dans aucun des deux cas à fixer le rang. Après formation sans poste, 66f10/2 instruit un départ dérogatoire, 842a3/1 ouvre selon l’âge et 86274/3 couvre au plus cinq mois sur douze. fdd5e/1 peut aider si réduire le temps rend le poste compatible.",
+    "pistes": [
+      {
+        "idee": "Réserver la dernière place de reconversion au salarié dont la prochaine session arriverait trop tard pour reprendre un emploi avant la retraite.",
+        "cas": "À aptitude et débouché égaux, si le salarié proche de la retraite perd sa dernière occasion de reprendre et la collègue plus jeune peut encore suivre la prochaine session, celle-ci attend avec un revenu réduit.",
+        "objection": "66f10/2 peut trouver un reclassement et 86274/3–4 peut acheter une place et compenser une partie de la perte de revenu. Si le siège reste unique et les deux dossiers recevables, leur combinaison laisse le rang ouvert.",
+        "variation": "Si le salarié le plus jeune perd seul une offre d’emploi qui expire avant la session suivante, préserver la dernière possibilité effective de retour peut lui donner priorité. Un classement par âge seul donnerait le résultat inverse.",
+        "cloture": "Un critère existant d’attribution de 86274/4 qui départage explicitement deux dossiers selon la perte d’une possibilité de retour fermerait cette piste.",
+        "portee": "Règle de file d’attente à vérifier sur la date de la prochaine session et les offres disponibles."
+      },
+      {
+        "idee": "Ouvrir, sur demande, un départ anticipé après une reconversion pour raison de santé si le reclassement a été instruit sans aucune offre compatible.",
+        "cas": "À âge, exposition et carrière identiques, un salarié encore sous les seuils existants pourrait choisir une pension après l’échec du reclassement. La caisse prendrait en charge le départ plus tôt, tandis qu’une garantie temporaire laisserait le salarié en attente.",
+        "objection": "66f10/2 instruit déjà aménagement, reclassement et dérogation. 842a3/1 avance l’âge et 86274/3 peut couvrir une recherche temporaire. Le cas résiduel est celui du salarié qui ne satisfait aucune condition de liquidation et pour qui la seule absence de poste ouvrirait le choix.",
+        "variation": "Une offre compatible disponible après la formation écarterait le nouveau motif. L’attente avant une offre déjà programmée oblige à préciser quand le reclassement est épuisé.",
+        "cloture": "Si le départ dérogatoire examiné sous 66f10/2 est déjà ouvert au salarié du seul fait de cet échec, ou si tous les salariés visés peuvent liquider sous 842a3/1, le cas disparaît.",
+        "portee": "Condition d’ouverture de la pension à distinguer d’un simple allongement de la garantie mensuelle. La durée de recherche, le contrôle des offres et le calcul de la pension restent ouverts."
+      }
+    ]
+  }
+}

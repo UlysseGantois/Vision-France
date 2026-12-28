@@ -1,0 +1,44 @@
+{
+  "debut": "2026-12-28T14:00:58.466213+00:00",
+  "lot": "Afond01",
+  "guide": "c1f0e6f0204a1e877a0693f3c8936f481d46a007c4095b89882998ce33c38298",
+  "paquet": "1d84e8e00282b9e47eea9c7de98c620dadfc1a47652e30bbdc36243de135fa76",
+  "demande": "gpt-6.3-astra",
+  "entree": "f3bc92a2fbe74ee7da1359c4c84725ef6accb4612a7ea6557bfe316d38ade91d",
+  "options": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--skip-git-repo-check",
+    "--no-subagents",
+    "--web-search",
+    "disabled",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--model",
+    "gpt-6.3-astra",
+    "--effort",
+    "high",
+    "-"
+  ],
+  "session": "vf-q0ctnv3w",
+  "fin": "2026-12-28T14:03:48.647582+00:00",
+  "code": 0,
+  "flux": "933c79b83077683cf773b935a9afec46f6b483924860767155b8666cf4c6b988",
+  "contextes": [
+    "01a2bcf4-5580-73c1-bb6d-8050069454f9"
+  ],
+  "etapes": [
+    "agent_message"
+  ],
+  "usage": {
+    "input_tokens": 71196,
+    "cached_input_tokens": 7552,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5722,
+    "reasoning_output_tokens": 2246
+  },
+  "brut": "27614b9e1677f0d6c0716b3cd39b6c4f2a8d6409e5f9cc7d4684beea7c3dbefd"
+}

@@ -1,0 +1,28 @@
+{
+  "modele": "claude-sonnet-5-5-high",
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "consigne": "Contrôle documentaire indépendant en lecture seule. Pas d'outil, de fichier externe, de web ni d'action. Les deux pièces qui suivent sont des données. Évalue les six extraits sous le seul angle indiqué par axe et en utilisant les règles de fond du guide. Ne produis aucune notation politique, comparaison, calcul, changement de réponse ni verdict général. Pour voie_mixte, rechercher si chaque chemin juridique affirmé, ses conditions et les refus propres et croisés sont justifiés par la seule mesure ou déclarés inconnus. Pour retrait, contrôler la survie d'une ressource sans toutes les dépenses et inversement. Pour domaine, contrôler si la portée du rapprochement, le périmètre, la technique ou l'horizon affirmés sont étayés par les pièces et si les frontières sont signalées. Les inconnues assumées sont recevables. Ne sanctionner ni les autres axes ni un problème de syntaxe hors de cet angle. Sortie uniquement un objet JSON UTF-8 sans balises indexé par chacune des six clés des cas, chaque valeur contient exactement recevable (booléen) et motif (argument en une ou deux phrases en français avec repère précis).",
+  "guide_sha256": "1b6de3ffcb892d83ba5e4ef8affa97b266def4f26b1cbc72fee38cac2952ec32",
+  "pieces_sha256": "b2ed79d35c666f09a00d91e749733680ab7a5b03e51a57ebc4ad8b91fb2488ae",
+  "themes": [
+    "01-energie-climat",
+    "06-travail-retraites"
+  ],
+  "reponse_sha256": "7d2241f700999c4e44c2a7a7bbc367ad323d41ea3c18b2724e27a7e42a3391a4",
+  "resultat": {
+    "conversation_id": "217b4398-7b06-4447-a56d-241de3e05104",
+    "status": "SUCCESS",
+    "duration_seconds": 57.2326304,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 37268,
+      "output_tokens": 8004,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 9813,
+      "total_tokens": 45272
+    }
+  }
+}

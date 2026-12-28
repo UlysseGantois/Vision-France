@@ -1,0 +1,506 @@
+{
+  "P0e7fc95b2c": {
+    "r1": "non_transferable",
+    "motif_r1": "La dotation publique au premier emploi ajoute une dépense absente du financement professionnel partagé. Le double seuil de départ modifie aussi les cohortes concernées.",
+    "niveau2": false,
+    "motif_n2": "Le recul du départ et la seconde pension collective suivent le principe de vie active prolongée. La dotation initiale complète ce dispositif sans en modifier la logique collective.",
+    "mesures": [
+      {
+        "id": "P0e7fc95b2c-1",
+        "finalite": "Prolonger les carrières",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés et années cotisées",
+        "regle_decision": "Atteindre progressivement 65 ans et 45 ans de cotisation",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Deux seuils fixés à l’avance remplacent le calcul par gains de longévité. La variante à 62 ans raccourcit la durée requise. Aucune ne combine ces deux obligations de prolongation.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P0e7fc95b2c-2",
+        "finalite": "Diversifier les pensions",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Ensemble des salariés",
+        "regle_decision": "Généraliser une capitalisation collective complémentaire",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "La seconde pension collective liée au salariat reprend la retraite professionnelle financée sur la paie et gérée en portefeuille. La généralisation précise la population couverte.",
+        "parts": {
+          "vie-active-prolongee": 4
+        }
+      },
+      {
+        "id": "P0e7fc95b2c-3",
+        "finalite": "Amorcer une épargne retraite individuelle",
+        "instrument": "transfert_social",
+        "cible_ou_assiette": "Chaque Français au premier emploi",
+        "regle_decision": "Ouvrir un plan et y verser 500 € publics à la première embauche",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le premier emploi déclenche une attribution forfaitaire de l’État. La cotisation professionnelle récurrente et son crédit lié au salaire ne créent aucun capital initial individuel.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "P5ba579578a": {
+    "r1": "non_transferable",
+    "motif_r1": "Supprimer le seuil légal change les dates de liquidation. La retenue sur le partage des bénéfices remplace pour cette fraction l’assiette salariale de la retraite professionnelle.",
+    "niveau2": true,
+    "motif_n2": "Faire de la durée cotisée le critère de pension sans âge légal dissocie le départ de tout seuil collectif. Même combinées, les deux règles d’âge conservent une borne.",
+    "mesures": [
+      {
+        "id": "P5ba579578a-1",
+        "finalite": "Lier la pension à la carrière cotisée",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés et durée de cotisation",
+        "regle_decision": "Supprimer l’âge légal et calculer la pension selon la durée cotisée",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Les trimestres pour le taux plein à 62 ans restent associés à un âge minimal. La formule démographique conserve elle aussi un seuil. Sa suppression change la règle d’accès.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P5ba579578a-2",
+        "finalite": "Constituer un complément de pension et financer l’innovation",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Épargne retraite complémentaire et innovation française",
+        "regle_decision": "Généraliser la capitalisation complémentaire avec une finalité de financement de l’innovation française",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "Deux quarts pour le second pilier capitalisé correspondant au portefeuille professionnel. Deux pour l’orientation du financement vers l’innovation française, distincte de la diversification par défaut et de la réduction du risque avec l’âge.",
+        "parts": {
+          "vie-active-prolongee": 2,
+          "HS_etabli": 2
+        }
+      },
+      {
+        "id": "P5ba579578a-3",
+        "finalite": "Alimenter les plans de retraite",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Intéressement et participation des salariés",
+        "regle_decision": "Diriger obligatoirement la moitié des deux versements vers des plans de retraite",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La retenue obligatoire sur le partage des résultats se distingue du prélèvement partagé sur la paie. La destination retraite ne suffit pas à assimiler ces assiettes.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "P71c70af977": {
+    "r1": "non_transferable",
+    "motif_r1": "La hausse obligatoire du minimum salarial, l’indexation des salaires et le plancher de pension créent des bases de rémunération et de prestation différentes. Le départ est ouvert deux ans avant le plancher de la variante à 62 ans.",
+    "niveau2": true,
+    "motif_n2": "Lier les salaires aux prix et la pension minimale au salaire minimum organise une garantie de pouvoir d’achat en emploi et en retraite. Les allègements et la transition entre emplois ne produisent pas cette règle.",
+    "mesures": [
+      {
+        "id": "P71c70af977-1",
+        "finalite": "Relever le salaire minimum",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Salariés au Smic brut",
+        "regle_decision": "Fixer le Smic brut à 2 200 €",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Modifier directement le minimum brut diffère du barème de cotisations près du Smic et du maintien du salaire mensuel lors de la réduction des horaires.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P71c70af977-2",
+        "finalite": "Protéger le pouvoir d’achat salarial",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Salaires",
+        "regle_decision": "Ajuster les salaires à l’inflation",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Aucun barème d’allègement ni maintien du brut lors du passage à 32 heures ne fait dépendre les rémunérations de la hausse des prix.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P71c70af977-3",
+        "finalite": "Garantir un revenu minimal en retraite",
+        "instrument": "transfert_social",
+        "cible_ou_assiette": "Pensions inférieures au Smic",
+        "regle_decision": "Porter chaque pension au moins au niveau du Smic",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La garantie mensuelle porte sur la transition professionnelle. Ni l’âge ni les trimestres validés pour soins ne garantissent un minimum de pension lié au Smic.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "P71c70af977-4",
+        "finalite": "Avancer les départs et reconnaître les expositions",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés, dont travailleurs exposés à la pénibilité",
+        "regle_decision": "Ouvrir à 60 ans et tenir compte de la pénibilité",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "Deux quarts pour l’abaissement de l’âge légal commun, avec une borne à 60 au lieu de 62 ans. Deux pour le traitement des expositions dans la décision de départ, prévu par les dérogations de vie active prolongée.",
+        "parts": {
+          "retraite-soixante-deux-ans": 2,
+          "vie-active-prolongee": 2
+        }
+      }
+    ]
+  },
+  "Pacd2a02c40": {
+    "r1": "non_transferable",
+    "motif_r1": "Le relèvement du Smic et l’aide aux petites entreprises portent sur une autre assiette que la prime par établissement réorganisé. Annuler une accélération ne reproduit pas quatre trimestres de réduction par génération.",
+    "niveau2": true,
+    "motif_n2": "La distribution aux actionnaires déclenche un droit salarial au moins équivalent. Cette règle de partage au sein de l’entreprise reste distincte même en combinant taxe sur les distributions, allègements et aides conditionnelles.",
+    "mesures": [
+      {
+        "id": "Pacd2a02c40-1",
+        "finalite": "Relever les bas salaires en soutenant les petites entreprises",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Salariés au Smic et petites entreprises",
+        "regle_decision": "Porter le Smic à 1 700 € nets et cibler l’aide sur les petites entreprises",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le niveau net est imposé comme objectif et l’aide cible la taille. La garantie du brut à 32 heures et la prime sur preuve d’heures libérées suivent d’autres critères.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pacd2a02c40-2",
+        "finalite": "Obtenir des augmentations salariales",
+        "instrument": "incitation_marche",
+        "cible_ou_assiette": "Entreprises candidates aux aides publiques",
+        "regle_decision": "Exiger un engagement de hausse des salaires pour accorder l’aide",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le test porte sur l’engagement salarial de l’entreprise. La prime de réorganisation exige du temps libéré et le barème d’allègements dépend du niveau de salaire.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pacd2a02c40-3",
+        "finalite": "Partager les distributions avec les salariés",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Dividendes versés et salariés de l’entreprise",
+        "regle_decision": "Attribuer aux salariés au moins un euro supplémentaire par euro distribué",
+        "echelle": "nationale, application par entreprise",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La règle attribue directement un complément aux salariés de l’entreprise. Le prélèvement sur les distributions nettes finance la réduction des horaires sans imposer cette parité.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pacd2a02c40-4",
+        "finalite": "Rétablir un départ plus précoce",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés soumis aux seuils d’âge et de durée",
+        "regle_decision": "Revenir à 62 ans et annuler l’accélération de l’allongement de la durée",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "Deux quarts pour la même ouverture à 62 ans. Deux hors variantes pour la restauration du rythme antérieur de hausse des annuités, distincte de la soustraction uniforme de quatre trimestres.",
+        "parts": {
+          "retraite-soixante-deux-ans": 2,
+          "HS_etabli": 2
+        }
+      }
+    ]
+  },
+  "Pd4405f2b56": {
+    "r1": "non_transferable",
+    "motif_r1": "Une liquidation dès 60 ans avec 40 annuités, la suppression de la décote et le montant minimal garanti changent simultanément les bénéficiaires et les prestations du scénario à 62 ans.",
+    "niveau2": false,
+    "motif_n2": "La réduction conjointe de l’âge, de la durée et des horaires combine deux orientations existantes. La suppression de la décote et le minimum de pension renforcent les garanties sans remplacer la logique d’ouverture par âge et durée.",
+    "mesures": [
+      {
+        "id": "Pd4405f2b56-1",
+        "finalite": "Avancer la retraite à taux plein",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés atteignant 60 ans et 40 annuités",
+        "regle_decision": "Abroger le passage à 64 ans puis ouvrir à 60 ans avec taux plein après 40 annuités",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "La règle combine recul du seuil vers un âge plus bas et durée plus courte pour le taux plein, comme la variante à 62 ans. Les valeurs finales et les étapes diffèrent.",
+        "parts": {
+          "retraite-soixante-deux-ans": 4
+        }
+      },
+      {
+        "id": "Pd4405f2b56-2",
+        "finalite": "Éviter une minoration de pension",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Pensions exposées à la décote",
+        "regle_decision": "Supprimer la décote",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Réduire le nombre de trimestres du taux plein déplace le seuil. Supprimer la minoration élimine une règle de calcul pour les carrières incomplètes.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pd4405f2b56-3",
+        "finalite": "Garantir une pension minimale après carrière complète",
+        "instrument": "transfert_social",
+        "cible_ou_assiette": "Retraités ayant une carrière complète",
+        "regle_decision": "Aligner la pension minimale sur le SMIC revalorisé",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le montant versé est borné par le salaire minimum après carrière complète. La variante à 62 ans agit sur les conditions du taux plein sans instaurer ce plancher.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pd4405f2b56-4",
+        "finalite": "Réduire le temps de travail des salariés exposés",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Métiers pénibles ou de nuit puis autres salariés par négociation",
+        "regle_decision": "Appliquer 32 heures aux métiers visés et négocier l’extension",
+        "echelle": "nationale puis négociée",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "Deux quarts pour la référence hebdomadaire de 32 heures. Deux hors variantes pour le déclenchement selon le métier et l’extension négociée, qui remplace les paliers généraux. Le contrôle des expositions de la vie active prolongée ne fixe pas de durée hebdomadaire.",
+        "parts": {
+          "semaine-trente-deux-heures": 2,
+          "HS_etabli": 2
+        }
+      }
+    ]
+  },
+  "Pddb291a0e8": {
+    "r1": "non_transferable",
+    "motif_r1": "Le versement public à la naissance crée une charge par cohorte absente du régime sur la paie. Les exonérations salariales et l’indexation des pensions changent aussi les flux.",
+    "niveau2": true,
+    "motif_n2": "La constitution d’un capital public dès la naissance ouvre un droit par cohorte avant toute carrière. Le cumul de droits contributifs et de crédits sur la paie ne permet pas cette attribution indépendante de l’emploi.",
+    "mesures": [
+      {
+        "id": "Pddb291a0e8-1",
+        "finalite": "Permettre de travailler en retraite et protéger les pensions",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Retraités de 62 à 67 ans pour le cumul et pensions pour l’indexation",
+        "regle_decision": "Rétablir le cumul de 62 à 67 ans et ajuster les pensions à l’inflation",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Les seuils d’ouverture ne régissent pas le cumul après liquidation. L’indexation des seuils de contribution sur les pensions élevées ne revalorise pas les prestations.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pddb291a0e8-2",
+        "finalite": "Constituer une retraite complémentaire dès la naissance",
+        "instrument": "transfert_social",
+        "cible_ou_assiette": "Chaque nouveau-né français",
+        "regle_decision": "Attribuer 10 000 € à la naissance dans un fonds public complémentaire par capitalisation",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le droit au capital résulte de la naissance et de la nationalité. La retraite professionnelle provient de la paie et de cotisations partagées. Le placement financier commun ne reproduit pas la dotation.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pddb291a0e8-3",
+        "finalite": "Augmenter le salaire net au niveau du SMIC",
+        "instrument": "fiscalite",
+        "cible_ou_assiette": "Cotisations salariales sur les bas salaires",
+        "regle_decision": "Réduire les cotisations salariales de manière dégressive pour atteindre 1 600 € nets mensuels au SMIC",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le gain net vient de la réduction de la part salariale. La révision des allègements de continuité cible le coût des hausses et le crédit de vie active prolongée ne rembourse que la nouvelle cotisation retraite.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pddb291a0e8-4",
+        "finalite": "Favoriser les heures supplémentaires",
+        "instrument": "fiscalite",
+        "cible_ou_assiette": "Cotisations salariales sur les heures au-delà de 1 607 heures à temps plein",
+        "regle_decision": "Exonérer au plus 300 heures supplémentaires par an",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "L’exonération dépend du volume d’heures au-delà d’un seuil annuel. Les allègements sont modulés par niveau de salaire et l’aide aux 32 heures est récupérée si les heures supplémentaires annulent la réduction.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      }
+    ]
+  },
+  "Pe4b4ce0410": {
+    "r1": "non_transferable",
+    "motif_r1": "Le minimum par répartition dès 65 ans et la nouvelle durée de 43 ans et demi ne correspondent pas aux droits et au calendrier de la règle démographique.",
+    "niveau2": true,
+    "motif_n2": "Remplacer la distinction entre contrats temporaires et permanents par une progression des droits change la protection attachée à tout contrat. Mutualiser des CDI et tarifer les ruptures conserve cette distinction.",
+    "mesures": [
+      {
+        "id": "Pe4b4ce0410-1",
+        "finalite": "Unifier la protection contractuelle",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Salariés en CDI et CDD",
+        "regle_decision": "Substituer un contrat unique à droits progressifs aux deux formes de contrat",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "La progression des droits intervient dans le contrat unique. Les CDI mutualisés et la modulation des cotisations après rupture maintiennent les catégories de contrat.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pe4b4ce0410-2",
+        "finalite": "Prolonger les carrières",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés et périodes cotisées",
+        "regle_decision": "Fixer l’âge légal à 65 ans et la durée de cotisation à 43 ans et demi",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le double seuil est fixé directement. Le calcul démographique ne porte que sur l’âge et la variante à 62 ans réduit la durée pour le taux plein.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pe4b4ce0410-3",
+        "finalite": "Combiner un minimum collectif et une pension capitalisée",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Assurés, avec minimum dès 65 ans",
+        "regle_decision": "Maintenir un minimum par répartition à 65 ans et imposer la capitalisation",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "couvert",
+        "motif": "Deux quarts pour l’obligation de capitaliser, reprise par la cotisation additionnelle au régime professionnel. Deux hors variantes pour le minimum par répartition dès 65 ans, absent de la règle démographique.",
+        "parts": {
+          "vie-active-prolongee": 2,
+          "HS_etabli": 2
+        }
+      }
+    ]
+  },
+  "Pe6424d1c0c": {
+    "r1": "non_transferable",
+    "motif_r1": "Remplacer la répartition transforme le financement des pensions acquises et futures. La suppression de la CSG sur l’activité retire en outre une recette que les variantes ne suppriment pas.",
+    "niveau2": true,
+    "motif_n2": "La substitution de la capitalisation à la répartition change le mode de financement de l’ensemble des retraites. Ajouter une épargne professionnelle à des droits par répartition maintient deux piliers.",
+    "mesures": [
+      {
+        "id": "Pe6424d1c0c-1",
+        "finalite": "Changer le mode de financement des retraites",
+        "instrument": "reglementation",
+        "cible_ou_assiette": "Système de retraite par répartition",
+        "regle_decision": "Basculer de la répartition à la capitalisation",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "HS_etabli",
+        "motif": "Le remplacement du financement courant des pensions par des actifs accumulés porte sur l’ensemble du système. La cotisation additionnelle professionnelle finance uniquement un complément.",
+        "parts": {
+          "HS_etabli": 4
+        }
+      },
+      {
+        "id": "Pe6424d1c0c-2",
+        "finalite": "Réduire les prélèvements sur l’activité",
+        "instrument": "fiscalite",
+        "cible_ou_assiette": "Revenus d’activité soumis à la CSG",
+        "regle_decision": "Supprimer la CSG sur cette assiette",
+        "echelle": "nationale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "etiquette": "F1",
+        "motif": "La suppression d’un prélèvement général sur toute l’assiette d’activité relève de la structure fiscale du thème 12. Les dispositifs de paie du thème 06 modulent des cotisations ciblées.",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "12-fiscalite-finances-publiques"
+      }
+    ]
+  }
+}

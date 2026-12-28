@@ -252,28 +252,28 @@
   },
   "ventilation": {
     "renouvellement-nucleaire-en-serie": {
-      "fonctionnement": 0.36,
-      "investissement": 0.42,
-      "transferts": 0.42,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 100 expertises × 1 M€ = 0,10. Investissement de 50 lots × 10 M€ = 0,50. Transfert de bonification de 20 Md€ × 3…"
+      "fonctionnement": 0.1,
+      "investissement": 0.5,
+      "transferts": 0.6,
+      "justification": "Les 100 expertises coûtent 0,10 Md€, les 50 lots de formation et d’essais représentent 0,50 Md€ et la bonification des prêts atteint 0,60 Md€."
     },
     "dividende-climatique": {
-      "fonctionnement": 1.2,
-      "investissement": 1.4,
-      "transferts": 1.4,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Produit brut de 100 Mt × 40 €/t = 4,00. Remboursements de 10 Mt × 40 €/t = 0,40. Baisse d’accise de 200 TWh × 5 €/MWh = 1,00. Rec…"
+      "fonctionnement": 0.2,
+      "investissement": 0.2,
+      "transferts": 3.6,
+      "justification": "La gestion et les achats d’effacement coûtent 0,20 Md€, l’équipement des 2 000 sites publics 0,20 Md€ et le dividende versé aux habitants 3,60 Md€."
     },
     "contrats-flexibilite": {
-      "fonctionnement": 0.933,
-      "investissement": 1.088,
-      "transferts": 1.089,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 150 programmes × 1 M€ = 0,15 et de 6 000 MW × 60 000 € + 2 000 MW × 100 000 € = 0,56. Investissement direct de …"
+      "fonctionnement": 0.71,
+      "investissement": 0.4,
+      "transferts": 2,
+      "justification": "La coordination et les achats de flexibilité représentent 0,15 + 0,56 Md€. Les 40 stockages publics coûtent 0,40 Md€ et les subventions en capital aux réseaux atteignent 2,00 Md€."
     },
     "chaleur-collective-et-eau": {
-      "fonctionnement": 0.66,
-      "investissement": 0.77,
-      "transferts": 0.77,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 100 conventions × 1 M€ = 0,10. Investissement direct de 90 ouvrages hydriques × 10 M€ = 0,90. Transfert en capi…"
+      "fonctionnement": 0.1,
+      "investissement": 0.9,
+      "transferts": 1.2,
+      "justification": "Les 100 conventions mobilisent 0,10 Md€, les 90 ouvrages hydriques publics 0,90 Md€ et les subventions couvrant 40 % des travaux de chaleur 1,20 Md€."
     },
     "comp-horizontale": {
       "fonctionnement": 0.1,
@@ -300,28 +300,28 @@
       "justification": "Conduite, investissement et interventions. Les 2,5 d’achats d’actifs sont suivis hors solde."
     },
     "autonomie-haute-intensite": {
-      "fonctionnement": 3.48,
-      "investissement": 4.06,
-      "transferts": 4.06,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément du socle 2030 prolongé, avant intérêts. Fonctionnement de 2,50 / 3,50 / 4,50 pour 15 000 / 20 000 / 25 000 emplois nets à 100 000 € et 10 / …"
+      "fonctionnement": 3.5,
+      "investissement": 8,
+      "transferts": 0.1,
+      "justification": "Les 20 000 emplois et 15 millions d’heures externes coûtent 3,50 Md€. Les 12 tranches d’équipements de 6,00 Md€ et la constitution nette de stocks de 2,00 Md€ sont regroupées en investissement au sens large, auxquels s’ajoutent 0,10 Md€ d’aides aux foyers."
     },
     "specialisation-europeenne": {
-      "fonctionnement": 0.99,
-      "investissement": 1.155,
-      "transferts": 1.155,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément du socle 2030 prolongé, avant intérêts et économies nationales constatées. Pour 4 / 6 / 8 lots de chaque nature, calculer les services à 0,2…"
+      "fonctionnement": 1.5,
+      "investissement": 1.2,
+      "transferts": 0.6,
+      "justification": "Les six lots de chaque nature représentent 1,50 Md€ de prestations, 1,20 Md€ d’actifs sous contrôle français et 0,60 Md€ de transferts sans contrepartie directe."
     },
     "projection-reserve-volontaire": {
-      "fonctionnement": 0.458,
-      "investissement": 0.534,
-      "transferts": 0.533,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément du socle 2030 prolongé, avant intérêts. Fonctionnement de 20 000 / 30 000 / 40 000 professionnels × 10 000 € et 0,50 / 0,75 / 1 million de j…"
+      "fonctionnement": 0.45,
+      "investissement": 1,
+      "transferts": 0.075,
+      "justification": "Les primes professionnelles et les journées de réserve coûtent 0,450 Md€, les cinq tranches d’équipements 1,000 Md€ et les 375 000 journées de remplacement civil indemnisées 0,075 Md€."
     },
     "mobilisation-territoriale-obligatoire": {
-      "fonctionnement": 0.882,
-      "investissement": 1.029,
-      "transferts": 1.029,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, au-delà du socle 2030 prolongé, avant intérêts. Promotions de 40 000 / 60 000 / 80 000 personnes × 10 mois × 1 500 €, plus 4 000 / 6 000 / 8 000 cadres ne…"
+      "fonctionnement": 1.62,
+      "investissement": 1.2,
+      "transferts": 0.12,
+      "justification": "Les incorporations, l’encadrement et les rappels représentent respectivement 0,90, 0,60 et 0,12 Md€. Les six tranches d’accueil coûtent 1,20 Md€ et les aides de transition aux 60 000 incorporés 0,12 Md€."
     },
     "rail-fiable": {
       "fonctionnement": 0.36,
@@ -348,52 +348,52 @@
       "justification": "Exploitation et instruction, 2 000 points de recharge, aides aux véhicules et bornes privées."
     },
     "choc-offre-georgiste": {
-      "fonctionnement": 0.282,
-      "investissement": 0.329,
-      "transferts": 0.329,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031. Convention du dossier en dépenses larges et ressources incluant les économies. Fonctionnement de 0,340 pour 2 500 postes × 100 000 € et 6 000 p…"
+      "fonctionnement": 0.34,
+      "investissement": 0.3,
+      "transferts": 0.3,
+      "justification": "Les 2 500 postes et 6 000 places accompagnées coûtent 0,340 Md€, les équipements des quartiers de gare 0,300 Md€ et les compléments aux 500 000 ménages 0,300 Md€. Les économies restent comptabilisées en ressources conformément au manifeste."
     },
     "service-public-foncier": {
-      "fonctionnement": 1.195,
-      "investissement": 1.394,
-      "transferts": 1.393,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031, offices consolidés dans les administrations publiques. Investissement foncier de 30 000 × 50 000 € = 1,500. Transferts de 30 000 × 48 000 € pou…"
+      "fonctionnement": 0.258,
+      "investissement": 1.5,
+      "transferts": 2.224,
+      "justification": "Les agents, les places accompagnées et les intérêts représentent 0,090 + 0,150 + 0,018 Md€. Les acquisitions foncières atteignent 1,500 Md€ et les aides au bâti et au logement 1,440 + 0,784 Md€."
     },
     "subsidiarite-incitative": {
-      "fonctionnement": 0.447,
-      "investissement": 0.522,
-      "transferts": 0.522,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031. Fonctionnement de 800 postes × 100 000 € et 6 000 places × 10 000 €, soit 0,140. Investissement de 50 000 livraisons × 12 500 € et 200 friches …"
+      "fonctionnement": 0.14,
+      "investissement": 0.825,
+      "transferts": 0.526,
+      "justification": "Les postes et l’intermédiation coûtent 0,140 Md€, les équipements communaux et les friches 0,625 + 0,200 Md€. Les primes de rénovation de 0,400 Md€ et l’avantage fiscal Jeanbrun de 0,126 Md€ sont regroupés en transferts selon la convention de dépenses larges."
     },
     "sobriete-reallocation": {
-      "fonctionnement": 0.552,
-      "investissement": 0.644,
-      "transferts": 0.644,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031. Fonctionnement de 12 000 places × 10 000 € et 1 000 postes × 100 000 €, soit 0,220. Transferts et pertes fiscales de 2 000 conversions × 50 000…"
+      "fonctionnement": 0.22,
+      "investissement": 0,
+      "transferts": 1.62,
+      "justification": "Les places d’intermédiation et les agents coûtent 0,220 Md€, sans investissement public direct. Les aides aux conversions, copropriétés et déménagements ainsi que la réduction de droits représentent 0,100 + 1,200 + 0,140 + 0,180 Md€ en dépenses larges."
     },
     "semaine-trente-deux-heures": {
-      "fonctionnement": 4.185,
-      "investissement": 4.882,
-      "transferts": 4.883,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Fonctionnement de 12,15 pour 240 000 relèves et 3 000 postes de contrôle à 50 000 € chacun. Investissement de 0,60 pour 3 …"
+      "fonctionnement": 12.15,
+      "investissement": 0.6,
+      "transferts": 1.2,
+      "justification": "Les 240 000 postes de relève et 3 000 postes de contrôle à 50 000 € représentent 12,15 Md€. Les 3 000 projets d’équipement coûtent 0,60 Md€ et les aides de 10 000 € versées à 120 000 établissements 1,20 Md€."
     },
     "retraite-soixante-deux-ans": {
-      "fonctionnement": 2.575,
-      "investissement": 3.004,
-      "transferts": 3.0038,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Transferts de 718 000 × 6 mois × 1 600 € + 400 000 × 3 000 € + 200 000 × 1 200 €, soit 8,3328 Md€. Fonctionnement de 3 000…"
+      "fonctionnement": 0.15,
+      "investissement": 0.1,
+      "transferts": 8.3328,
+      "justification": "Les pensions anticipées et les droits supplémentaires représentent 6,8928 + 1,2000 + 0,2400 = 8,3328 Md€. Les 3 000 agents de gestion coûtent 0,15 Md€ et les 100 lots informatiques des caisses 0,10 Md€."
     },
     "vie-active-prolongee": {
-      "fonctionnement": 0.615,
-      "investissement": 0.718,
-      "transferts": 0.717,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Transferts de 4,5 millions × 200 € de crédit remboursable et 50 000 × 10 000 € d’adaptations privées. Investissement de 50…"
+      "fonctionnement": 0.15,
+      "investissement": 0.5,
+      "transferts": 1.4,
+      "justification": "Les 3 000 agents coûtent 0,15 Md€ et l’adaptation des 50 000 postes publics 0,50 Md€. Le crédit remboursable et les aides aux adaptations privées représentent 0,90 + 0,50 Md€ de transferts."
     },
     "continuite-emploi-salaire": {
-      "fonctionnement": 1.86,
-      "investissement": 2.17,
-      "transferts": 2.17,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Fonctionnement de 800 000 places × 3 500 € et 8 000 postes × 50 000 €, soit 3,20 Md€. Investissement de 200 lots × 1 M€. T…"
+      "fonctionnement": 3.2,
+      "investissement": 0.2,
+      "transferts": 2.8,
+      "justification": "Les 800 000 places de formation et 8 000 agents représentent 2,80 + 0,40 Md€, les 200 lots d’équipements 0,20 Md€. La garantie de transition de cinq mois à 700 € pour 800 000 personnes atteint 2,80 Md€."
     },
     "socle-primaire-garanti": {
       "fonctionnement": 0.7632,
@@ -420,28 +420,28 @@
       "justification": "Contrats et gestion de l’affectation, recherche capitalisable et appui à la mobilité."
     },
     "reseau-hospitalier-etat": {
-      "fonctionnement": 1.26,
-      "investissement": 1.47,
-      "transferts": 1.47,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Variations annuelles consolidées en Md€ constants 2026 en 2032, hors intérêts et transition. Fonctionnement de 2,00 / 3,00 / 4,00 pour 20 000 / 30 000 / 40 000 ETP à 80 000 €, plus 0,20 / 0…"
+      "fonctionnement": 3,
+      "investissement": 1,
+      "transferts": 0.2,
+      "justification": "Les 30 000 ETP, le transport et la disponibilité pharmaceutique coûtent 2,40 + 0,30 + 0,30 Md€. Les 50 opérations hospitalières représentent 1,00 Md€ et le million de sorties accompagnées à 200 € représente 0,20 Md€."
     },
     "grande-securite-sociale": {
-      "fonctionnement": 8.64,
-      "investissement": 10.08,
-      "transferts": 10.08,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, panier large. Transferts de soins existants de 32 × 50 / 70 / 90 % + 20 × 10 / 20 / 30 %, soit 18,00 / 26,40 / 34,80. Recours nouveaux de 10 / 30 / 60 mil…"
+      "fonctionnement": 0.7,
+      "investissement": 0.2,
+      "transferts": 27.9,
+      "justification": "Les 8 000 ETP et la gestion coûtent 0,70 Md€, les 20 lots informatiques 0,20 Md€. Les remboursements de soins existants de 26,40 Md€ et les 30 millions de recours nouveaux à 50 € représentent 27,90 Md€ de transferts."
     },
     "responsabilite-territoriale": {
-      "fonctionnement": 0.96,
-      "investissement": 1.12,
-      "transferts": 1.12,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 0,90 / 1,80 / 2,70 pour 10 000 / 20 000 / 30 000 ETP × 75 000 € et 150 / 300 / 450 programmes × 1 M€ hors personnel déjà compté. Investi…"
+      "fonctionnement": 1.8,
+      "investissement": 0.4,
+      "transferts": 1,
+      "justification": "Les 20 000 ETP et les 300 programmes coûtent 1,50 + 0,30 Md€, les 200 centres aménagés 0,40 Md€. Les séances libérales et les forfaits hors centres représentent 0,40 + 0,60 Md€ de transferts."
     },
     "autonomie-choisie": {
-      "fonctionnement": 1.836,
-      "investissement": 2.142,
-      "transferts": 2.142,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 0,30 / 0,60 / 0,90 pour 5 000 / 10 000 / 15 000 ETP de coordination × 60 000 €. Investissement de 0,20 / 0,40 / 0,60 pour 100 / 200 / 30…"
+      "fonctionnement": 0.6,
+      "investissement": 0.4,
+      "transferts": 5.12,
+      "justification": "Les 10 000 ETP de coordination coûtent 0,60 Md€ et les 200 équipements publics 0,40 Md€. Les prestations à domicile, les journées de répit et les aides aux adaptations des logements représentent 4,48 + 0,40 + 0,24 Md€ de transferts."
     },
     "execution-penale": {
       "fonctionnement": 0.186,
@@ -516,76 +516,76 @@
       "justification": "Suivi, équipements et transferts, hors produit des clubs."
     },
     "consolidation-structurelle-depense": {
-      "fonctionnement": -14.0,
-      "investissement": 0.0,
-      "transferts": -21.0,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels de dépenses finales des APU au tendanciel en Md€ constants 2026, horizon 2032. Scénarios d'effort faible, central et fort : achats, assiette de 120 Md€ multipliée par 2,5/5/7…"
+      "fonctionnement": -9.6,
+      "investissement": 0.6,
+      "transferts": -26,
+      "justification": "Dossier 12 §5.2.1. Achats et missions −12, transition +2,40 de fonctionnement et +0,60 de systèmes. Les retraits de 28,20 moins 2,20 de substitution réduisent les transferts de 26."
     },
     "bascule-production-consommation": {
-      "fonctionnement": 3.66,
-      "investissement": 4.27,
-      "transferts": 4.27,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026, horizon 2032. TVA mécanique par scénario : 750 × 2 % ; 800 × 3 % + 40 × 13 % ; 900 × 4 % + 50 × 14 %, soit 15/29,2/43 Md€. Les coefficien…"
+      "fonctionnement": 3.55,
+      "investissement": 1.15,
+      "transferts": 7.5,
+      "justification": "Le surcoût des achats publics de 4,20 Md€ se répartit entre 3,15 Md€ de fonctionnement et 1,05 Md€ d’investissement, complétés par 0,40 Md€ de gestion et 0,10 Md€ d’informatique. Les compensations à 12,5 millions de ménages équivalents atteignent 7,50 Md€."
     },
     "investissement-public-regle-or": {
-      "fonctionnement": 8.862,
-      "investissement": 10.339,
-      "transferts": 10.339,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026 en 2032, dernière des cinq tranches 2028-2032. Les travaux représentent 300/500/700 lots équivalents multipliés par 0,05 Md€, soit 15/25/3…"
+      "fonctionnement": 4.54,
+      "investissement": 25,
+      "transferts": 0,
+      "justification": "Les 500 lots de travaux à 50 M€ représentent 25,00 Md€ d’investissement. L’ingénierie et l’entretien de 1,25 Md€ sont regroupés avec les 3,29 Md€ d’intérêts en charges courantes par convention de ventilation à trois postes, les intérêts restant distincts de la consommation publique au sens SEC."
     },
     "justice-fiscale-capital-transmissions": {
-      "fonctionnement": 0,
-      "investissement": 0,
-      "transferts": 0,
-      "justification": "[Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026, horizon 2032. Les révisions de l'abattement sur pensions, du pacte Dutreil et de l'épargne salariale procurent 2/4/6 Md€ de recettes supp…"
+      "fonctionnement": 1.6,
+      "investissement": 0.4,
+      "transferts": -2,
+      "justification": "Dossier 12 §5.5. Le registre et le contrôle coûtent 2, répartis à 80 % en fonctionnement et 20 % en investissement. Deux crédits payables réduits de 1 chacun compensent ces charges."
     },
     "fiscalite-environnementale-agricole": {
-      "fonctionnement": 0.321,
-      "investissement": 0.374,
-      "transferts": 0.375,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, avant financement général. Fonctionnement de 900 ETP × 100 000 € = 0,090. Transferts en capital de 1 800 projets × 100 000 € = 0,180. Transferts courants …"
+      "fonctionnement": 0.09,
+      "investissement": 0,
+      "transferts": 0.98,
+      "justification": "Les 900 ETP coûtent 0,090 Md€. Les subventions en capital aux 1 800 projets de matériel collectif et les forfaits aux 80 000 exploitations représentent 0,180 + 0,800 Md€ de transferts, sans acquisition publique directe."
     },
     "transmission-producteurs-autonomes": {
-      "fonctionnement": 0.21,
-      "investissement": 0.245,
-      "transferts": 0.245,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Scénario corrigé après audit en Md€ constants 2026 par an en 2032. Fonctionnement de 800 ETP × 100 000 € = 0,080 et remplacement de 25 000 personnes × 10 jours × 200 € = 0,050. Transferts e…"
+      "fonctionnement": 0.13,
+      "investissement": 0.14,
+      "transferts": 0.43,
+      "justification": "Les 800 ETP et les remplacements coûtent 0,080 + 0,050 Md€, les acquisitions nettes de 20 000 hectares 0,140 Md€. Les aides aux ateliers et aux 25 000 bénéficiaires représentent 0,180 + 0,250 Md€ de transferts."
     },
     "plafonds-ecologiques-par-bassin": {
-      "fonctionnement": 0.267,
-      "investissement": 0.312,
-      "transferts": 0.311,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 900 ETP × 100 000 € = 0,090. Investissement public de 200 opérations × 1 M€ = 0,200. Transferts de 60 000 contrats actifs × 10 000 € = 0…"
+      "fonctionnement": 0.09,
+      "investissement": 0.2,
+      "transferts": 0.6,
+      "justification": "Les 900 ETP coûtent 0,090 Md€, les 200 opérations publiques de comptage et de restauration 0,200 Md€ et les 60 000 contrats de reconversion à 10 000 € représentent 0,600 Md€."
     },
     "service-public-territorial-des-repas": {
-      "fonctionnement": 0.309,
-      "investissement": 0.36,
-      "transferts": 0.361,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 150 millions de repas additionnels en régie × 5 € = 0,750. Investissement public de 200 opérations × 1 M€ = 0,200. Transferts en nature …"
+      "fonctionnement": 0.75,
+      "investissement": 0.2,
+      "transferts": 0.08,
+      "justification": "Les 150 millions de repas produits en régie à 5 € coûtent 0,750 Md€, les 200 opérations d’équipement 0,200 Md€. Les 20 millions de repas achetés à 4 € constituent 0,080 Md€ de transferts en nature."
     },
     "souverainete-industrielle-numerique": {
-      "fonctionnement": 0.504,
-      "investissement": 0.588,
-      "transferts": 0.588,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Volumes bas, central et haut respectivement. Fonctionnement de 6/10/14 blocs × 20 M€ + 40/60/80 équipes × 2 M€ + 50…"
+      "fonctionnement": 0.4,
+      "investissement": 0.98,
+      "transferts": 0.3,
+      "justification": "L’exploitation des blocs, les équipes et les groupements représentent 0,400 Md€. Les acquisitions initiales de 0,680 Md€ et les renouvellements de 0,300 Md€ constituent l’investissement, les 60 conventions de R&D subventionnées représentant 0,300 Md€ de transferts."
     },
     "diffusion-productive-ia": {
-      "fonctionnement": 0.12,
-      "investissement": 0.14,
-      "transferts": 0.14,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Fonctionnement de 40/60/80 centres × 2 M€ + 10/20/30 évaluations × 1 M€. Investissement de 5/10/15 lots neufs et au…"
+      "fonctionnement": 0.14,
+      "investissement": 0.02,
+      "transferts": 0.24,
+      "justification": "Les 60 centres et 20 évaluations coûtent 0,140 Md€, les acquisitions et renouvellements 0,010 + 0,010 Md€. Les crédits payables aux PME et les compensations de formation représentent 0,200 + 0,040 Md€ de transferts."
     },
     "acces-effectif-aux-droits": {
-      "fonctionnement": 0.101,
-      "investissement": 0.118,
-      "transferts": 0.117,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Fonctionnement de 2 000/3 000/4 000 ETP × 60 000 € + 200/300/400 implantations × 0,1 M€. Investissement de 8/10/14 …"
+      "fonctionnement": 0.21,
+      "investissement": 0.056,
+      "transferts": 0.07,
+      "justification": "Les 3 000 ETP et les 300 implantations représentent 0,210 Md€, les dix lots neufs et quatre remplacements 0,056 Md€. Les prestations supplémentaires versées à 35 000 bénéficiaires à 2 000 € atteignent 0,070 Md€."
     },
     "regulation-democratique-des-plateformes": {
-      "fonctionnement": 0.026,
-      "investissement": 0.03,
-      "transferts": 0.029,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Fonctionnement de 150/250/350 postes × 100 000 € + 50/100/150 audits × 0,2 M€ + 4/8/12 panels et contrats × 1 M€. I…"
+      "fonctionnement": 0.053,
+      "investissement": 0.012,
+      "transferts": 0.02,
+      "justification": "Les 250 postes, 100 audits et huit panels ou contrats coûtent 0,025 + 0,020 + 0,008 Md€. Les quatre lots neufs ou remplacés représentent 0,012 Md€ et l’accompagnement de 20 000 dossiers 0,020 Md€ de transferts."
     },
     "garantie-nationale-acces": {
       "fonctionnement": 0.1248,
@@ -636,52 +636,52 @@
       "justification": "20 pactes, instruction, investissement et 20 000 aides, hors équipements sectoriels."
     },
     "maitrise-nationale-des-admissions-et-des-sejours": {
-      "fonctionnement": 0.078,
-      "investissement": 0.091,
-      "transferts": 0.091,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Fonctionnement de 0,180 pour 1 800 postes à 75 000 €, 5 000 opérations à 5 000 € et 100 000 vérifications à 200 €. Investissement de…"
+      "fonctionnement": 0.18,
+      "investissement": 0.04,
+      "transferts": 0.04,
+      "justification": "Les 1 800 postes, opérations et vérifications coûtent 0,135 + 0,025 + 0,020 Md€. L’équipement de 80 sites représente 0,040 Md€ et les aides individuelles complétées par l’appui européen 0,010 + 0,030 Md€ de transferts."
     },
     "protection-europeenne-et-accueil-en-france": {
-      "fonctionnement": 0.154,
-      "investissement": 0.18,
-      "transferts": 0.18,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Fonctionnement de 0,300 pour 8 000 lits × 20 000 €, 15 000 personnes × 6 000 € de services, 5 000 ménages × 6 000 € d’intermédiation…"
+      "fonctionnement": 0.3,
+      "investissement": 0.154,
+      "transferts": 0.06,
+      "justification": "Les lits, services, dépenses d’intermédiation et agents coûtent 0,160 + 0,090 + 0,030 + 0,020 Md€. Les réhabilitations, créations de places et logements publics représentent 0,154 Md€ et les 15 000 aides uniques à 4 000 € représentent 0,060 Md€."
     },
     "sortie-du-travail-irregulier": {
-      "fonctionnement": 0.048,
-      "investissement": 0.056,
-      "transferts": 0.056,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Hypothèse de 40 000, 50 000 ou 60 000 admissions annuelles avec réforme contre 30 000 à champ identique sans réforme. Le stock centr…"
+      "fonctionnement": 0.07,
+      "investissement": 0.01,
+      "transferts": 0.08,
+      "justification": "Les instructions, les 500 postes et les accompagnements coûtent 0,010 + 0,040 + 0,020 Md€. Les 50 sites aménagés représentent 0,010 Md€ et les prestations versées à 80 000 personnes à 1 000 € représentent 0,080 Md€."
     },
     "priorite-aux-competences-des-residents": {
-      "fonctionnement": 0.216,
-      "investissement": 0.252,
-      "transferts": 0.252,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Fonctionnement de 0,450 pour 100 000 parcours × 250 h × 12 €, 25 000 parents × 200 h × 10 €, 100 sites × 0,30 M€ de locaux et 100 00…"
+      "fonctionnement": 0.45,
+      "investissement": 0.04,
+      "transferts": 0.23,
+      "justification": "Les parcours de formation, la garde, les locaux et les évaluations coûtent 0,300 + 0,050 + 0,030 + 0,070 Md€. L’aménagement des 100 sites représente 0,040 Md€ et les aides individuelles aux 100 000 participants 0,230 Md€."
     },
     "europe-ouverte": {
-      "fonctionnement": 0.84,
-      "investissement": 0.98,
-      "transferts": 0.98,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032 après cinq exercices de déploiement. Fonctionnement : 10/20/30 équipes × 0,010 = 0,100/0,200/0,300. Investissement productif :…"
+      "fonctionnement": 0.2,
+      "investissement": 1,
+      "transferts": 1.6,
+      "justification": "Les 20 équipes transfrontalières coûtent 0,200 Md€ et les dix tranches d’investissement 1,000 Md€. L’accompagnement des 80 000 travailleurs et la contribution européenne de convergence représentent chacun 0,800 Md€ de transferts."
     },
     "europe-puissance": {
-      "fonctionnement": 1.231,
-      "investissement": 1.436,
-      "transferts": 1.435,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026 pour les administrations publiques françaises en 2032. Fonctionnement national : 250/500/750 ETPT × 200 000 € = 0,050/0,100/0,150. Investissement…"
+      "fonctionnement": 0.1,
+      "investissement": 0.2,
+      "transferts": 3.802,
+      "justification": "Les 500 ETPT nationaux coûtent 0,100 Md€ et les quatre lots français 0,200 Md€. La contribution française à l’appel RNB européen représente 16 % de 23,7656 Md€, soit 3,802 Md€ après arrondi, sans réintégration des actifs européens."
     },
     "autonomie-strategique-multipolaire": {
-      "fonctionnement": 1.116,
-      "investissement": 1.302,
-      "transferts": 1.302,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032. Fonctionnement diplomatique : 300/600/900 ETPT × 200 000 € = 0,060/0,120/0,180. Fonctionnement industriel : 10/20/30 fonction…"
+      "fonctionnement": 1.12,
+      "investissement": 0.6,
+      "transferts": 2,
+      "justification": "Les 600 ETPT diplomatiques et les 20 prestations de disponibilité industrielle coûtent 0,120 + 1,000 Md€. Les douze tranches de plateformes françaises représentent 0,600 Md€ et les vingt tranches de dons aux partenaires 2,000 Md€."
     },
     "europe-des-nations": {
-      "fonctionnement": 0.528,
-      "investissement": 0.616,
-      "transferts": 0.616,
-      "justification": "[Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032. Fonctionnement : 10/20/30 sites ou équipes × 0,020 = 0,200/0,400/0,600, entretien du parc livré compris. Investissement produ…"
+      "fonctionnement": 0.4,
+      "investissement": 1.2,
+      "transferts": 0.16,
+      "justification": "Les 20 sites ou équipes, entretien compris, coûtent 0,400 Md€, les douze tranches de matériels 1,200 Md€ et le crédit payable 0,800 × 25 % × 80 % = 0,160 Md€."
     }
   },
   "reclassements": {

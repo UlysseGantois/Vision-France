@@ -7,12 +7,12 @@
   },
   "synthese": {
     "source": "synthese",
-    "provisoire": true,
+    "provisoire": false,
     "pieces_sha256": {
       "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
-      "modele-macro.json": "d3d98e35a049d40ad10aba64c0e3aca68e4e035f1863ccc7857147c11b0f0c76",
-      "scenarios-globaux.json": "3f0bb75d5f61688e3320ef8a431f724783ab4ab6ba798850c6f71d51916fd258",
-      "coherence-budgetaire.md": "0b85d293e944af137813c9511d30c36fdbc1db0e46b3c55873b4ec9869c45043"
+      "modele-macro.json": "33e2e153c61af4cbfa3fa0f4eda926f6409e0873ac9f811773cde9dde54ba39d",
+      "scenarios-globaux.json": "48a709f87f7749c4a409867d46fa1cf1febed6a87e674ac16749411e454f0449",
+      "coherence-budgetaire.md": "5521e0fc6b18c3a3a5cc7d546d29f61b002c96f5cbf64122578f2da385504f8a"
     },
     "conflits_bloquants_matrice": 0,
     "dependances_bloquantes": 113,
@@ -54,11 +54,11 @@
   "themes": [
     {
       "theme_id": "01-energie-climat",
-      "mots": 15829,
+      "mots": 28604,
       "variantes": 4,
       "pieces_sha256": {
         "manifest.json": "ae43351fe14defdd672dd9b92076d3f74c76a4185c140db18082526d09e6fb6e",
-        "dossier.md": "96105eda635f0e76bf71d039ce48082bc3a1d665f9977a8fc35662b98809ba17",
+        "dossier.md": "1b3d799f46f91fb991db5bc95e704635822867c4938ddc2b411d33e7db50db2b",
         "notes/04_critique.md": "bd9b786ceeedf75b8ad8887168f29781de9218ed423038a43aeec711a8270ce8"
       },
       "confiance": {
@@ -182,33 +182,33 @@
       "effort": "high",
       "axes": {
         "rigueur_empirique": {
-          "note": 3,
-          "justification": "Les sections 2.2 et 3.1 distinguent correctement observations, évaluations causales et simulations. Les quatre échecs documentés en 3.3 éclairent les mécanismes de risque. Toutefois, la section 6.1 laisse inexpliqués 107, 56, 14 et 70 TWh de demande électrique selon les variantes. Le coefficient uniforme de substitution de 0,4 demeure sans ventilation sectorielle. Les tests de pointe sont reproductibles, mais insuffisants pour établir la fiabilité et les émissions à service comparable. Plusieurs séries héritées restent sans source primaire directement rattachée."
+          "note": 4,
+          "justification": "Les §§ 2.2 et 3.1 distinguent observations, évaluations causales et résultats de modélisation. Le § 6.1.1 rend reproductibles les conversions sectorielles et les tests de défaillance. Toutefois, les 8 592 heures ordinaires sont supposées couvertes, les probabilités de choc sont conventionnelles et plusieurs séries historiques restent sans référence primaire directe. Le bilan climatique net comparé demeure incomplet. Les références externes n’ont pas été vérifiées dans cette évaluation."
         },
         "differenciation_variantes": {
-          "note": 4,
-          "justification": "La matrice 5.1 et les mécanismes A1–D5 portent quatre visions de société réellement contrastées et d’échelle nationale. A engage une industrie nucléaire de série, B organise les arbitrages individuels par le prix et la redistribution, C assume le non-renouvellement nucléaire et une majorité renouvelable, D territorialise les infrastructures thermiques et le partage de l’eau. Les gagnants, perdants et sacrifices sont explicites. Aucune micro-neutralisation financière artificielle autour de zéro ne subsiste dans les comptes présentés, dont les soldes centraux vont de −0,800 à −2,910 Md€/an et les investissements de 17,10 à 21,49 Md€/an. La réserve tient au maintien de la série initiale dans A, B et D ainsi qu’aux instruments communs A4/C4 et B4/C3, qui réduisent partiellement la différenciation opérationnelle."
+          "note": 5,
+          "justification": "Le § 5.1.1 démontre quatre véritables visions de société à échelle pertinente. A engage une série nucléaire souveraine, B privilégie la liberté de conversion sous contrainte carbone, C organise le non-renouvellement nucléaire et D subordonne les investissements aux ressources territoriales. Le test d’une nouvelle paire de réacteurs rend leurs décisions distinctes. Les accises A4 et C4 restent un instrument fiscal commun, sans constituer artificiellement deux innovations. Aucune micro-neutralisation financière autour de zéro ne subsiste dans les comptes proposés, avec des soldes centraux de −0,800 à −2,910 Md€/an et des investissements couverts de 17,10 à 21,49 Md€/an."
         },
         "transposabilite_france": {
           "note": 4,
-          "justification": "Les six comparaisons de la section 3.2 et les contre-exemples de 3.3 débouchent sur des adaptations françaises précises. A1 reprend les enseignements d’Olkiluoto, B1 traite les accises et l’égalité devant les charges publiques, C3 intègre les contraintes européennes de cumul et D4 identifie la réforme législative nécessaire. Les responsabilités institutionnelles et interdépendances sont bien identifiées en 6.2. La capacité effective de déploiement demeure insuffisamment établie, notamment pour les raccordements éoliens de C et les volumes hydriques mesurables de D."
+          "justification": "Les §§ 3.2 et 3.3 explicitent les résultats, effets secondaires et conditions françaises de six expériences étrangères. Les échecs finlandais et danois débouchent sur des règles opérationnelles en A1–A3 et C3–C5. Le § 6.1.3 quantifie les accélérations de raccordement nécessaires en C et les arbitrages hydriques de D. La capacité effective des opérateurs et collectivités à atteindre ces cadences reste à démontrer. Les bilans de bassin sont encore hypothétiques."
         },
         "integration_avocat_du_diable": {
           "note": 4,
-          "justification": "L’objection 04 §6.2 reçoit une réponse substantielle en 5.4. Le dossier chiffre l’achat supplémentaire de 10 GW longs à 1 Md€/an, recalcule le solde à −3,910 Md€ et reconnaît les 9,60 GW encore manquants après les deux achats longs. Les objections 04 §5.1 et §7.1 conduisent également au pivot forfaitaire de B et à la reconnaissance explicite du retard thermique de D. La critique est intégrée aux mécanismes et aux comptes. Les exigences de validation horaire du §2.3 et de rapprochement financier du §10 restent cependant ouvertes."
+          "justification": "L’objection du § 6.2 de la critique sur les 21,60 GW manquants de C reçoit une réponse substantielle aux §§ 5.4 et 6.1.1–6.1.2. Les achats longs supplémentaires de 19,60 GW sont isolés et valorisés à 1,960 Md€/an, avec contrôle du cumul des rémunérations. Les objections relatives au financement nucléaire, au barème carbone et à la cible thermique de D sont également traitées. Le rapprochement historique demandé au § 1 de la critique reste ouvert, tout comme la validation empirique des réserves et des assiettes."
         },
         "credibilite_chiffrage": {
           "note": 3,
-          "justification": "Les comptes des sections 5.2 à 5.5 sont arithmétiquement cohérents avec le manifeste. Pour B, 100 Mt × 40 €/t donnent 4 Md€, puis 0,4 Md€ de remboursements et 1 Md€ d’allégement électrique ramènent les recettes à 2,6 Md€. Les dépenses de 4 Md€, dividende compris, établissent bien un solde de −1,4 Md€/an. La distinction entre investissements, transferts, prêts et garanties est rigoureuse. Toutefois, la section 6.1 retient une même tranche EPR2 de 7,5 Md€ pour A, B et D, avec 4 Md€ de prêts nouveaux uniquement pour A, sans rapprochement suffisant avec le financement annoncé. Les assiettes fiscales, les indemnités C1 et l’additionnalité des subventions D3 demeurent indéterminées. Les bornes corrélées de ±20 % mesurent principalement le déploiement."
+          "justification": "Le calcul de B au § 5.3 est exact. Les 100 Mt à 40 €/t produisent 4 Md€, ramenés à 2,6 Md€ après remboursements et allégement électrique. Les dépenses de 4 Md€ donnent bien −1,4 Md€/an. Le § 6.1.2 distingue dépenses publiques, prêts recouvrables, garanties et investissements hors APU. Il identifie également 4 Md€ supplémentaires à sécuriser chez les opérateurs pour financer intégralement l’extension de A. Les assiettes fiscales, les indemnités C1, les recouvrements D3 et les prix de réserve restent conventionnels. Les soldes différentiels illustratifs hors intérêts demeurent insuffisamment étayés pour une consolidation définitive."
         }
       },
-      "verdict": "A_RENFORCER",
+      "verdict": "SOLID",
       "defauts_majeurs": [
-        "Réconcilier les bilans énergétiques de la section 6.1 par usage et par saison, puis simuler les quatre systèmes sur des chroniques horaires européennes communes. Publier les heures de défaillance, l’énergie non servie, les émissions marginales et le coût à fiabilité égale.",
-        "Établir un compte différentiel 2027–2037 commun aux quatre variantes, rapprochant les engagements EPR2, les prêts et garanties, les indemnités C1, les aides existantes et les rémunérations de capacité. Documenter les financements résiduels et leur coût de dette.",
-        "Établir les assiettes fiscales effectivement mobilisables pour A4, B1, C4 et D4. Produire une microsimulation distributive par catégorie d’usager et des bilans hydriques saisonniers par sous-bassin, avec scénarios de rendement dégradé et financement de remplacement."
+        "Remplacer les chroniques stylisées du § 6.1.1 par plusieurs années horaires européennes synchronisées, avec disponibilité réelle des moyens, stocks hydrauliques, recharge et émissions marginales. Publier les coûts et émissions nettes à service comparable.",
+        "Établir le compte différentiel sur les engagements opposables, en rapprochant les anciennes lignes budgétaires, les conventions de financement EPR2, les ressources supplémentaires de A, les indemnités C1 et les aides D3 déjà attribuées. Reporter cette distinction dans le manifeste.",
+        "Étalonner les assiettes A4, B1, C4 et D4 sur les déclarations fiscales et comptages locaux, puis remplacer les douze ménages synthétiques par une microsimulation représentative intégrant statut locatif, alternatives accessibles, érosion des accises et non-recours."
       ],
-      "moyenne": 3.6,
+      "moyenne": 4,
       "titre": "Énergie et climat",
       "bilan_liens": {
         "codes_http": {
@@ -2174,11 +2174,11 @@
     },
     {
       "theme_id": "12-fiscalite-finances-publiques",
-      "mots": 17217,
+      "mots": 28786,
       "variantes": 4,
       "pieces_sha256": {
         "manifest.json": "b25d4ae13133de512c0d3dfd151b0ead4cdfb1204a5a0d1530b58455a100a6e2",
-        "dossier.md": "80c7fef351976655b24d315684fcab356216d88faf390a38d52d919b4dc93d4b",
+        "dossier.md": "d5f75544783ccd9869b74da5eb31f5cf3845f0753a2943479782cb8aa3dd05b3",
         "notes/04_critique.md": "359699d98df9bd11b0dd74d828238ec601bc6f19de8185863dd3cf0a208cf4ad"
       },
       "confiance": {
@@ -2354,32 +2354,32 @@
       "axes": {
         "rigueur_empirique": {
           "note": 4,
-          "justification": "Les §§2.2, 3.1 et 3.3 distinguent correctement les populations statistiques, les révisions comptables, les résultats causaux et les corrélations historiques. Les contre-exemples français, britannique et suédois éclairent les mécanismes d'échec. Le §6.3 explicite les incertitudes persistantes. La matrice distributive croisant revenus, patrimoine, composition familiale et transmissions reste cependant à produire. Évaluation fondée sur les pièces fournies, sans vérification externe des références."
+          "justification": "Les §2.2, 3.1 et 3.3 distinguent correctement populations statistiques, millésimes, résultats causaux et corrélations. Les échecs français de TVA et suédois de financement éclairent les mécanismes proposés. Les simulations des §5.3.1 et 5.5.1 restent cependant calibrées sur des populations synthétiques dont les pondérations ne démontrent pas l’incidence française effective. Évaluation interne sans vérification externe des références."
         },
         "differenciation_variantes": {
           "note": 5,
-          "justification": "Les §§5.1 à 5.5 présentent quatre véritables visions de société à échelle nationale, sans micro-neutralisation financière artificielle. V1 réduit les engagements publics de 35 Md€ nets, V2 déplace 27,448 Md€ de TVA vers des allègements productifs et des compensations, V3 assume 29,54 Md€ de déficit supplémentaire intérêts compris, V4 recherche 20 Md€ de consolidation contributive. Le quasi-équilibre de V2 correspond à une transformation substantielle des prélèvements. Les instruments décisifs, les bénéficiaires et les sacrifices distinguent clairement les quatre options malgré des dispositifs administratifs communs."
+          "justification": "La matrice du §5.1 et les instruments des §5.2 à 5.5 établissent quatre visions de société réellement contrastées à échelle nationale. V1 réduit les engagements publics, V2 déplace la fiscalité productive vers la consommation, V3 assume un endettement productif et V4 augmente les contributions sur les capacités économiques supérieures. Aucune micro-neutralisation financière artificielle. Les soldes primaires centraux atteignent respectivement +35, +0,248, −26,25 et +20 Md€. La quasi-neutralité de V2 correspond à une bascule substantielle mobilisant 27,448 Md€ de TVA supplémentaire et 15 Md€ d’allègements productifs. Les sacrifices et bénéficiaires sont distincts."
         },
         "transposabilite_france": {
-          "note": 3,
-          "justification": "Le §3.2 traite sérieusement les différences institutionnelles, monétaires et sociales des comparateurs étrangers. Les §§5.2 à 5.5 précisent les responsabilités françaises, les contraintes constitutionnelles, la fiscalité locale et les conditions européennes. Toutefois, le §5.1 ne calcule pas les écarts effectifs aux plafonds européens faute de tendanciel harmonisé. V3 ne dispose pas encore du portefeuille de chantiers permettant d'établir la faisabilité de 25 Md€ de travaux annuels."
+          "note": 4,
+          "justification": "Le §3.2 explicite les différences monétaires, institutionnelles et comptables des expériences étrangères. Les §5.1.1 à 5.5.1 traduisent ces enseignements en procédures parlementaires, contraintes européennes, responsabilités locales et conditions administratives françaises. Le portefeuille V3 quantifie les besoins humains et physiques. Sa faisabilité reste conditionnelle à l’identification des sites, aux capacités disponibles et au classement des maîtres d’ouvrage. Les dépassements européens dès 2028 demeurent sans trajectoire corrective chiffrée."
         },
         "integration_avocat_du_diable": {
           "note": 4,
-          "justification": "Les objections des §§4.3 et 4.4 de la critique entraînent au §5.3 l'abandon du troisième taux réduit hôtelier et l'intégration de 4,20 Md€ de surcoût des achats publics. Le §5.5 résout précisément l'ambiguïté successorale du §6.5 de la critique avec quatre cas de contrôle. Le §5.4 introduit également un entretien dépendant du stock livré. En revanche, les objections majeures des §§3.2 et 2.4 concernant l'identification des prestations réduites et la conformité européenne restent partiellement traitées."
+          "justification": "La critique §4.3–4.4 entraîne au §5.3 le remplacement du troisième taux réduit et l’intégration de 4,20 Md€ d’achats publics supplémentaires. L’objection successorale du §6.5 est résolue au §5.5 par une limitation du seul supplément, éprouvée sur quatre cas. Le §5.2.1 ventile également les 26 Md€ de transferts contestés. L’intégration demeure incomplète dans la synthèse et le manifeste, qui privilégient encore le stress historique V4 de +9,25 Md€ malgré le recalcul des instruments définitifs à +17,46696 Md€ au §5.5.1."
         },
         "credibilite_chiffrage": {
           "note": 3,
-          "justification": "Les calculs directs sont reproductibles. Au §5.3, (800 × 3 % + 40 × 13 %) × 94 % − 15 − 12,20 donne bien +0,248 Md€ sur le périmètre consolidé des APU. Au §5.4, les 11,96 Md€ de ressources nécessaires en 2033 correspondent à 10 Md€ de prélèvements et 1,96 Md€ d'économies conditionnelles, avec distinction correcte du principal hors solde SEC. La crédibilité économique demeure limitée par les 26 Md€ de transferts non attribués de V1, les bases fiscales hypothétiques de V2 et V4 et l'absence de certification des économies de sortie de V3. Le stress à +9,25 Md€ de V4 porte sur les anciennes assiettes."
+          "justification": "Les identités centrales sont reproductibles. En V1, 28,20 − 2,20 + 12 − 3 = 35 Md€. En V2, 29,2 × 94 % − 15 − 12,20 = +0,248 Md€. En V3, le besoin SEC de 29,54 Md€ en 2032 inclut les intérêts, tandis que le remboursement du principal reste hors solde. Les 11,96 Md€ de financement de sortie reposent sur 10 Md€ de prélèvements et 1,96 Md€ d’économies conditionnelles. Les périmètres consolidés sont explicités, mais les effectifs de prestations, les assiettes fiscales pondérées et les économies d’exploitation restent largement hypothétiques. La précision arithmétique dépasse donc la précision économique démontrée."
         }
       },
-      "verdict": "A_RENFORCER",
+      "verdict": "SOLID",
       "defauts_majeurs": [
-        "V1 (§5.2) reste dépourvue d'une ventilation opposable des 26 Md€ de transferts supprimés. Identifier les programmes, bénéficiaires, dispositions juridiques, échéances et coûts de substitution permettant de reconstituer chaque économie.",
-        "V2 et V4 (§§5.3 et 5.5) nécessitent une microsimulation des assiettes réellement éligibles, des interactions fiscales et des pertes par catégorie de ménage. Recalculer les scénarios dégradés sur les instruments définitifs, notamment le stress conjoint de V4.",
-        "La trajectoire européenne et la capacité d'exécution de V3 (§§5.1 et 5.4) restent insuffisamment démontrées. Établir le tendanciel nominal harmonisé, calculer les écarts annuels et cumulés pour les quatre variantes et adosser les tranches d'investissement à des projets identifiés avec financement de sortie vérifiable."
+        "Établir les assiettes effectivement mobilisables sur données administratives, notamment les bénéficiaires P3 et P4 de V1, les ventes reclassables de V2 et les fractions imposables de V4. Publier les écarts entre les populations observées et les pondérations synthétiques.",
+        "Compléter le §5.1.1 par une trajectoire corrective européenne chiffrée jusqu’en 2037, distinguant effort tendanciel commun et effets propres des variantes. Pour V3, rapprocher chaque tranche des chantiers exécutables, des capacités disponibles et des économies de sortie certifiables.",
+        "Synchroniser le manifeste et la matrice du §6.1 avec les simulations définitives, particulièrement le stress conjoint V4 de +17,46696 Md€, et conserver séparément les anciens scénarios à titre historique."
       ],
-      "moyenne": 3.8,
+      "moyenne": 4,
       "titre": "Fiscalité et finances publiques",
       "bilan_liens": {
         "codes_http": {
@@ -12388,11 +12388,11 @@
       "themes": [
         {
           "theme_id": "01-energie-climat",
-          "moyenne": 3.6,
-          "verdict": "A_RENFORCER",
+          "moyenne": 4,
+          "verdict": "SOLID",
           "notes": {
-            "rigueur_empirique": 3,
-            "differenciation_variantes": 4,
+            "rigueur_empirique": 4,
+            "differenciation_variantes": 5,
             "transposabilite_france": 4,
             "integration_avocat_du_diable": 4,
             "credibilite_chiffrage": 3
@@ -12688,12 +12688,12 @@
         },
         {
           "theme_id": "12-fiscalite-finances-publiques",
-          "moyenne": 3.8,
-          "verdict": "A_RENFORCER",
+          "moyenne": 4,
+          "verdict": "SOLID",
           "notes": {
             "rigueur_empirique": 4,
             "differenciation_variantes": 5,
-            "transposabilite_france": 3,
+            "transposabilite_france": 4,
             "integration_avocat_du_diable": 4,
             "credibilite_chiffrage": 3
           },
@@ -12907,35 +12907,40 @@
   },
   "revue_globale": {
     "modele": "gpt-6.3-astra",
-    "effort": "xhigh",
-    "verdict": "A_RENFORCER",
+    "effort": "high",
+    "verdict": "SOLID",
     "constats": [
       {
-        "titre": "Quatre choix de société distincts, sans compression apparente autour de zéro",
-        "preuve": "_resume.md, lignes 47 à 58, distingue la mutualisation européenne, l’initiative privée, la sécurité des parcours locaux et le partage du temps. Les quatre programmes sélectionnent 72 variantes distinctes. Leurs soldes sectoriels centraux vont de −55,33 à +14,05 Md€ 2026 par an. Les 109 conditions recensées correspondent aux couples de variantes classés sous conditions dans matrice-dependances.json.",
-        "limite": "La faisabilité des engagements reste incertaine. Pour P4, scenarios-globaux.md, ligne 877, place le déploiement des promotions en 2030. Le modèle engage déjà 0,588 puis 1,176 Md€ en 2028 et 2029 sur P4-03 sans isoler les préparatifs des frais de promotion."
+        "titre": "Quatre choix de société distincts",
+        "preuve": "Les sections 1 à 4 relient mutualisation européenne, initiative privée, sécurité des parcours et temps disponible à 18 choix chacune. Elles nomment les perdants, le pouvoir de décision et les droits prioritaires. Les calendriers répartissent 109 conditions, dont 28 critiques dès la première année.",
+        "limite": "Les contrôles identifient les ressources rares. Les volumes effectivement livrables restent tributaires des disponibilités locales et des engagements antérieurs."
       },
       {
-        "titre": "Agrégats réconciliés, composition des dépenses peu crédible",
-        "preuve": "Les quatre soldes et leurs bornes croisées se recalculent. Les trajectoires centrales et les deux chocs de taux concordent entre les JSON, y compris les ajustements de dette. Les objections B01 à B04 sont traitées dans scenarios-globaux.md, lignes 166, 450, 599 à 601 et 810 à 812. P1 retire notamment 3,308 Md€ d’intérêts du besoin primaire, évitant leur double imputation.",
-        "limite": "Dans ventilation-programmes.json, 38 variantes sur 72 suivent à l’arrondi près la même répartition de 30 % en fonctionnement, 35 % en investissement et 35 % en transferts. Pour la retraite à 62 ans, coherence-budgetaire.md, ligne 1884, décrit 8,3328 Md€ de transferts et en retient 3,0038. Pour les 32 heures, ligne 1995, le modèle retient 4,882 Md€ d’investissement pour 0,60 décrit. Les multiplicateurs dépendent de ces classements."
+        "titre": "Cohérence comptable interne vérifiée",
+        "preuve": "Les 20 comptes sectoriels annuels vérifient F + I + T − recettes = besoin primaire. P1 retire une seule fois 3,308 Md€ d’intérêts du besoin statique de 55,3293. Les 16 trajectoires nationales 2028–2037 réconcilient primaire, intérêts, solde, dette et ajustements stock-flux aux arrondis près.",
+        "limite": "Ces identités ne valident ni les élasticités extrapolées ni le classement SEC définitif. Les 35 Md€ d’économies structurelles de P2 restent à documenter poste par poste."
       },
       {
-        "titre": "Le coût du déséquilibre national est visible, son arbitrage reste ouvert",
-        "preuve": "Dans scenarios-globaux.json, simulation.chemins.central, les déficits simulés de 2029 atteignent 5,63 à 6,20 % du PIB. L’écart à la cible de 3 % retenue par le dossier représente 87,39 à 107,81 Md€ courants. Le témoin atteint déjà 134,09 % de dette en 2032, contre 133,59 à 135,02 % pour les programmes.",
-        "limite": "Les trois barèmes nationaux supplémentaires restent nuls. Les décisions proposées dans scenarios-globaux.md, sections 10 et 11, ne chiffrent ni un redressement compatible avec chaque vision ni les conséquences d’un report sur les droits promis. L’horizon 2033–2037 reste surtout qualitatif. Ces simulations internes ne valent pas vérification des références externes."
+        "titre": "Le coût politique du seuil de 2029 est visible",
+        "preuve": "Les votes complémentaires ramènent les déficits simulés de 5,65–6,06 % à 2,68–2,90 % du PIB. En 2030, P4 ajoute 17 points de CSG et coûte 2 960 € au salarié modeste du cas type. P2 ajoute 14 points de TVA et fait perdre 13 000 € au commerce étudié.",
+        "limite": "Les paniers fixes et les tests de ventes indépendants ne mesurent pas la distribution complète des pertes. Les rendements de ces hausses dépassent le domaine des variations documentées."
+      },
+      {
+        "titre": "Les reports déplacent le risque et la stabilisation demeure partielle",
+        "preuve": "Sous stress, les reports laissent encore 13,51 à 24,98 Md€ courants à couvrir en 2029. Le rattrapage de P1 en 2030 transforme une marge de 0,27 en manque de 5,15. Après les décisions complémentaires de 2037, P1 dégage une marge de stabilisation de 3,05 Md€ mais dépasse encore le seuil de déficit de 28,64 Md€. P2, P3 et P4 manquent respectivement de 38,90, 19,07 et 23,37 Md€ pour stabiliser leur dette.",
+        "limite": "La démonstration éditoriale est solide. Aucune des quatre visions ne démontre à la fois un retour durable sous 3 % et une stabilisation robuste de la dette."
       }
     ],
     "defauts_majeurs": [
-      "La répartition forfaitaire des dépenses contredit les mécanismes décrits et fragilise les effets simulés sur l’activité, les prélèvements et la dette.",
-      "Le modèle applique une montée en charge linéaire à 67 des 72 lignes de dépenses civiles sans rapprochement suffisant avec les autorisations, les capacités et les dates de déploiement.",
-      "Aucun programme ne chiffre un arbitrage complet face à l’écart de déficit de 2029 et aux charges durables après 2032, avec ses conséquences pour les bénéficiaires et les contributeurs."
+      "Rapprocher les économies de P2 des contrats, postes et prestations effectivement supprimables, avec dates de sortie, coûts de transition et capacités de service préservées.",
+      "Simuler conjointement les prélèvements sectoriels et nationaux par décile et type d’entreprise, notamment la TVA de P3, avec plusieurs hypothèses de transmission, d’activité et de compensation.",
+      "Chiffrer pour chaque vision une seconde décision en cas de rendement bas dès 2029, puis un calendrier 2033–2037 couvrant les écarts résiduels ou assumant explicitement une autre cible, avec effets sur les services et la dette."
     ],
     "pieces_sha256": {
       "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
-      "modele-macro.json": "d3d98e35a049d40ad10aba64c0e3aca68e4e035f1863ccc7857147c11b0f0c76",
-      "scenarios-globaux.json": "3f0bb75d5f61688e3320ef8a431f724783ab4ab6ba798850c6f71d51916fd258",
-      "coherence-budgetaire.md": "0b85d293e944af137813c9511d30c36fdbc1db0e46b3c55873b4ec9869c45043"
+      "modele-macro.json": "33e2e153c61af4cbfa3fa0f4eda926f6409e0873ac9f811773cde9dde54ba39d",
+      "scenarios-globaux.json": "48a709f87f7749c4a409867d46fa1cf1febed6a87e674ac16749411e454f0449",
+      "coherence-budgetaire.md": "5521e0fc6b18c3a3a5cc7d546d29f61b002c96f5cbf64122578f2da385504f8a"
     }
   },
   "bilan_synthese": {
@@ -13144,7 +13149,7 @@
       "http_global": null
     },
     "apres": {
-      "verdict": "A_RENFORCER",
+      "verdict": "SOLID",
       "date_utc": "2026-12-24T17:09:37+00:00",
       "programmes": [
         {
@@ -13155,18 +13160,18 @@
             "critique_an1": 7,
             "structurelle_an2_3": 12
           },
-          "deficit_2029_pct": 6.19953667,
+          "deficit_2029_pct": 6.06123395,
           "dette_2032_pct": {
-            "central": 135.01676521,
-            "plus50": 136.21673491,
-            "plus100": 137.43900202
+            "central": 135.5816247,
+            "plus50": 136.7812293,
+            "plus100": 138.00308231
           },
-          "deficit_2032_pct": 7.69793246,
+          "deficit_2032_pct": 7.90283073,
           "besoin_sectoriel_2032": 52.0213,
           "rendement_national_2032": 0.0,
           "marge_directe_2032": -52.0213,
-          "gain_solde_2032": -30.78056729,
-          "ecart_cible_2032": 27.38765296,
+          "gain_solde_2032": -36.47017863,
+          "ecart_cible_2032": 33.97091616,
           "marge_minimale_sans_produits": -87.4518
         },
         {
@@ -13177,19 +13182,19 @@
             "critique_an1": 7,
             "structurelle_an2_3": 13
           },
-          "deficit_2029_pct": 5.6317139,
+          "deficit_2029_pct": 5.64527794,
           "dette_2032_pct": {
-            "central": 133.81024871,
-            "plus50": 134.99051015,
-            "plus100": 136.1927916
+            "central": 133.81155366,
+            "plus50": 134.99300705,
+            "plus100": 136.19651337
           },
-          "deficit_2032_pct": 6.5326099,
+          "deficit_2032_pct": 6.52205575,
           "besoin_sectoriel_2032": -14.05285,
           "rendement_national_2032": 0.0,
           "marge_directe_2032": 14.05285,
-          "gain_solde_2032": 11.63973603,
-          "ecart_cible_2032": 59.76969833,
-          "marge_minimale_sans_produits": -33.03915
+          "gain_solde_2032": 11.92823461,
+          "ecart_cible_2032": 59.44481608,
+          "marge_minimale_sans_produits": -36.03915
         },
         {
           "id": "bassins-emploi-et-securite-des-parcours",
@@ -13199,18 +13204,18 @@
             "critique_an1": 7,
             "structurelle_an2_3": 14
           },
-          "deficit_2029_pct": 5.78867274,
+          "deficit_2029_pct": 5.79918459,
           "dette_2032_pct": {
-            "central": 133.59142225,
-            "plus50": 134.76974937,
-            "plus100": 135.97001879
+            "central": 133.94654828,
+            "plus50": 135.12780686,
+            "plus100": 136.33105325
           },
-          "deficit_2032_pct": 7.0457542,
+          "deficit_2032_pct": 7.12186604,
           "besoin_sectoriel_2032": 17.5174,
           "rendement_national_2032": 0.0,
           "marge_directe_2032": -17.5174,
-          "gain_solde_2032": -7.09989457,
-          "ecart_cible_2032": 47.28654234,
+          "gain_solde_2032": -9.25875825,
+          "ecart_cible_2032": 49.69032583,
           "marge_minimale_sans_produits": -39.8672
         },
         {
@@ -13221,19 +13226,19 @@
             "critique_an1": 7,
             "structurelle_an2_3": 10
           },
-          "deficit_2029_pct": 5.70706803,
+          "deficit_2029_pct": 5.65748601,
           "dette_2032_pct": {
-            "central": 133.66040701,
-            "plus50": 134.8390403,
-            "plus100": 136.03963803
+            "central": 133.64538385,
+            "plus50": 134.82363073,
+            "plus100": 136.02383532
           },
-          "deficit_2032_pct": 6.83681599,
+          "deficit_2032_pct": 6.83941809,
           "besoin_sectoriel_2032": 4.9487,
           "rendement_national_2032": 0.0,
           "marge_directe_2032": -4.9487,
-          "gain_solde_2032": 0.52798043,
-          "ecart_cible_2032": 50.98949917,
-          "marge_minimale_sans_produits": -38.5527
+          "gain_solde_2032": 0.46028762,
+          "ecart_cible_2032": 51.06985292,
+          "marge_minimale_sans_produits": -40.5527
         }
       ],
       "http": {
@@ -13286,12 +13291,12 @@
   },
   "classement": [
     "01-energie-climat",
-    "12-fiscalite-finances-publiques",
     "03-defense-armee",
     "04-transports-mobilites",
     "06-travail-retraites",
     "07-education-recherche",
     "08-sante-autonomie",
+    "12-fiscalite-finances-publiques",
     "13-agriculture-alimentation",
     "14-numerique-ia",
     "15-culture-tourisme-amenagement",

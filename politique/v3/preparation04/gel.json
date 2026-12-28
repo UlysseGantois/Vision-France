@@ -1,0 +1,261 @@
+{
+  "version": "V3-0.4",
+  "phase": "V3-0",
+  "date": "2026-12-26",
+  "reference": "6c91f1c4b2753b0d4fcfc032b00a99926d62b6b7",
+  "statut": "preparatoire_non_diffusable",
+  "etat_03_sha256": "0bcc6be01529bfb21223bb9163eaaa9727aed4ffabf228664d55435f8f6b509a",
+  "dernier_accord": "V3-0.2",
+  "r4": "FAIL",
+  "comparaison_03": false,
+  "examen": {
+    "A01/P6854b3ed6a-1": {
+      "piece": "/fiches/1/mesures/0/intitule",
+      "motif": "/P6854b3ed6a/mesures/0/motif",
+      "controle": "compression",
+      "cloture_03": false
+    },
+    "A01/P7a510b2295-3": {
+      "piece": "/fiches/2/mesures/2/precision",
+      "motif": "/P7a510b2295/mesures/2/motif",
+      "controle": "voie_mixte",
+      "cloture_03": true
+    },
+    "G01/P05a0fa53dc-2": {
+      "piece": "/fiches/0/mesures/1/precision",
+      "motif": "/P05a0fa53dc/mesures/1/motif",
+      "controle": "compression",
+      "cloture_03": false
+    },
+    "G01/P6854b3ed6a-1": {
+      "piece": "/fiches/1/mesures/0/intitule",
+      "motif": "/P6854b3ed6a/mesures/0/motif",
+      "controle": "compression",
+      "cloture_03": false
+    },
+    "G01/P6854b3ed6a-3": {
+      "piece": "/fiches/1/mesures/2/precision",
+      "motif": "/P6854b3ed6a/mesures/2/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G01/P6854b3ed6a-4": {
+      "piece": "/fiches/1/mesures/3/precision",
+      "motif": "/P6854b3ed6a/mesures/3/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G01/P7a510b2295-3": {
+      "piece": "/fiches/2/mesures/2/precision",
+      "motif": "/P7a510b2295/mesures/2/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G01/P8f1945a6f8-1": {
+      "piece": "/fiches/4/mesures/0/precision",
+      "motif": "/P8f1945a6f8/mesures/0/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G06/P71c70af977-4": {
+      "piece": "/fiches/2/mesures/3/precision",
+      "motif": "/P71c70af977/mesures/3/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G06/Pacd2a02c40-1": {
+      "piece": "/fiches/3/mesures/0/precision",
+      "motif": "/Pacd2a02c40/mesures/0/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G06/Pd4405f2b56-4": {
+      "piece": "/fiches/4/mesures/3/precision",
+      "motif": "/Pd4405f2b56/mesures/3/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    },
+    "G18/P71688e9ef1-2": {
+      "piece": "/fiches/2/mesures/1/intitule",
+      "motif": "/P71688e9ef1/mesures/1/motif",
+      "controle": "voie_mixte",
+      "cloture_03": false
+    }
+  },
+  "essais_fictifs": {
+    "gemini": {
+      "Z-1": {
+        "decisions": 2,
+        "voie": "mixte",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-2": {
+        "decisions": 2,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-3": {
+        "decisions": 3,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": true,
+        "revue_requise": true
+      },
+      "Z-4": {
+        "decisions": 2,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-5": {
+        "decisions": 1,
+        "voie": "alternatives",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      }
+    },
+    "codex": {
+      "Z-1": {
+        "decisions": 2,
+        "voie": "mixte",
+        "condition_residuelle": true,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-2": {
+        "decisions": 2,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-3": {
+        "decisions": 3,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": true,
+        "revue_requise": true
+      },
+      "Z-4": {
+        "decisions": 2,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-5": {
+        "decisions": 1,
+        "voie": "alternatives",
+        "condition_residuelle": true,
+        "compression": false,
+        "revue_requise": true
+      }
+    },
+    "neon": {
+      "Z-1": {
+        "decisions": 2,
+        "voie": "mixte",
+        "condition_residuelle": true,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-2": {
+        "decisions": 2,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-3": {
+        "decisions": 3,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": true,
+        "revue_requise": true
+      },
+      "Z-4": {
+        "decisions": 2,
+        "voie": "inconnu",
+        "condition_residuelle": false,
+        "compression": false,
+        "revue_requise": true
+      },
+      "Z-5": {
+        "decisions": 1,
+        "voie": "alternatives",
+        "condition_residuelle": true,
+        "compression": false,
+        "revue_requise": true
+      }
+    }
+  },
+  "validation_humaine": null,
+  "campagne_autorisee": false,
+  "plan_approuve": false,
+  "go_v3_1": false,
+  "validation_externe_ouverte": false,
+  "ajouts_autorises": 0,
+  "entrees_lf": {
+    "synthese/v3/pilote/preparation04/arbitrage.md": "4ac056c5d53d9e5313f720110265f8ebad641fbfba83ffec4afa6beda181683d",
+    "synthese/v3/pilote/preparation04/contre-audit.md": "63f41e1f660170e1aa6c79317f38cccf2ad03afc6dbabc8c919649b2c3c51b2d",
+    "synthese/v3/pilote/preparation04/examen.json": "417402528441d8548f6add45087daf7db250efcb8705b753215c5674932bd654",
+    "synthese/v3/pilote/preparation04/instruction.md": "5af9cf7cad9606e46b1a479490d6aafbc5e134154e514433df7671af341ccdbb",
+    "synthese/v3/pilote/preparation04/jury.md": "49e154c162af8d307cd9872c4095a589ded1bd4ab269e2771a10a0e939cdc4ae",
+    "synthese/v3/pilote/preparation04/rapport.md": "4588418525a099e063e8be5bf2cebc4cb65c0071dd4a34852dab5dc761f42024",
+    "synthese/v3/pilote/preparation04/essais/claude-trace.json": "b4c7bd626abc0627261a79adabd3958c120cc5e81a101490bfbd7d1af1a95a49",
+    "synthese/v3/pilote/preparation04/essais/claude.md": "956211222c9c075afd0644bdc58cf1b3232ec1e89e2e44560df4e0cba673ed83",
+    "synthese/v3/pilote/preparation04/essais/codex-trace.json": "507155af94e3f8c3229435419d77781893e9ea1fd3c222f121b3be6a0808dd53",
+    "synthese/v3/pilote/preparation04/essais/codex.json": "f41cdba578510f046ea4251ca472ca6b975bf4cede00637ae457814539c1a3fd",
+    "synthese/v3/pilote/preparation04/essais/fiction.json": "ee5ff67fdcacfe12136cb5e7356e6f7ee4eb1fd2dfeb10e7de59c3d4c7aca04b",
+    "synthese/v3/pilote/preparation04/essais/gemini-trace.json": "3945a4409996e0c2e0d7f35424f90cc40d0121bec827bbc2c014e4fd19f91372",
+    "synthese/v3/pilote/preparation04/essais/gemini.json": "7163febb1f4408156ddc4703685198f864ceeba0241567760f39c391e191860a",
+    "synthese/v3/pilote/preparation04/essais/guide-essai.md": "6bebcbb4af8afd8325695f1e109ce439d3ef4ee8b5ec0511b02a18810875ea43",
+    "synthese/v3/pilote/preparation04/essais/neon-trace.json": "85202c1839be36bccd27aabadcfaea6261a44640d3da50b8b9083a8ebb526199",
+    "synthese/v3/pilote/preparation04/essais/neon.json": "3a71608e7ddb5493dc520179be4633291baf6fa200c7090b1d95b713000354cb",
+    "synthese/v3/pilote/campagne03/validation.json": "a9387554eeed77aa3909462c72873737b14923fe4068c6c9f4f9d1dc8e700589",
+    "synthese/v3/pilote/campagne03/revues.json": "52af1e67dc17fe1df92e37f6b1ef3c55c2d150dd6ab1b36ee6248367bf1b4652",
+    "politique/v3/campagne03/gel-formel.json": "c676fd1f606a2a4be4c5a096a7bfb7da2abbbe11ed6cf4e43974f0aeb4fb9d94",
+    "politique/protocole_v3.json": "4278b58b91c2ac63775a176e60b87aeb9a5c4290d5d17398a42f0b0e2734c531",
+    "synthese/v3/plan-pilote-v3-1.json": "9b26c3870a4c9e8a49803e97d8a3f6c1c7bc5299bdee895221abec05b2e773d6",
+    "scripts/v30_trace04.py": "99c5e189bd2919c321dabd927608cc7a3c1b62be2bc25b6918ec54a3f28cc93e",
+    "scripts/v30_preparation04.py": "4ef5f0e7e1a1b4ac32c683237810997d6672dedbdd0d0d4442c49d097ccae227",
+    "synthese/v3/pilote/reprise02/accord.json": "4032f9746292677b8d6266d0d8f183eb6462a0afabedfe4c14229d04ae17ad64",
+    "synthese/v3/pilote/reprise02/decision.json": "33df96f08bb8e00bbed954ea140d74b945e8af3ae933b4dcd72037c8c54f1fcb"
+  },
+  "sha256": {
+    "aveugle/guide.md": "1b6de3ffcb892d83ba5e4ef8affa97b266def4f26b1cbc72fee38cac2952ec32",
+    "aveugle/18.json": "9fe4b00b46a0e90344a1ace54982fbca76cbaf7988373f2da0de03b7787ee878",
+    "aveugle/01.json": "35442557e601303f709eb692cee2ebbdd68e36e3a57d52b194a5fb1feaa30ccf",
+    "aveugle/06.json": "b8281670d2c66e83d104ac9dbba0060fab5a57744b2c80ff5a2ab4635ca11feb"
+  },
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "doubles": [
+    "P05a0fa53dc",
+    "P0e7fc95b2c",
+    "P5ba579578a",
+    "P6043c6b555",
+    "P6854b3ed6a",
+    "P6bda350eb5",
+    "P71688e9ef1",
+    "P71c70af977",
+    "P7a510b2295",
+    "P84ddd13a29",
+    "P8f1945a6f8",
+    "Pacd2a02c40",
+    "Pb60e7d6c60",
+    "Pd4405f2b56",
+    "Pddb291a0e8",
+    "Pe4b4ce0410",
+    "Pe6424d1c0c",
+    "Peda1e0a9cb"
+  ],
+  "tirage_sha256": "de82f9146b0bcd1785fb36385bed83d16ddfee9d5a2375edc77fae03194ba00a",
+  "meta_sha256": "05370050c87fb0479c6301e3ac046e0f4817c9bf5b04f98aba793b2a3cd0a667",
+  "mesures": 60
+}

@@ -171,24 +171,20 @@ Au centre, les cinq tranches annuelles de la règle d’or comprennent chacune 2
 
 ### 1.5. Trajectoire de dette et calendrier du quinquennat
 
-**[Estimation ordre de grandeur]** En notant \(S\) le solde central exact publié en annexe, \(t\) l’année du mandat de 1 à 5 et \(p=t/5\), le besoin primaire additionnel est calculé ainsi.
+**[Estimation ordre de grandeur]** Pour chaque année de 2028 à 2032, le besoin primaire additionnel est la somme des dépenses de fonctionnement, d’investissement et de transferts des 18 choix, moins les économies et recettes nettes du registre. La règle d’or mobilise 26,25 Md€ par exercice avant intérêts. Seuls les achats d’actifs financiers suivent ici la convention p = t/5, avec t de 1 à 5.
 
-\[
-b_t=26{,}25+p(-S-29{,}54-0{,}018+2{,}4905)-L_t
-\]
-
-La capacité sectorielle de retraite \(L_t\) progresse linéairement de 1,75986 à 2,4905 Md€. Cette convention respecte le cumul de 10,6259 Md€ sur 2027–2032, avec une contribution additionnelle conventionnellement nulle en 2027.
+Pour les retraites, les premières liquidations et les cotisations avancent par cohortes. Les soldes annuels atteignent +1,26914 / +2,07428 / +2,32942 / +2,51256 / +2,49050 Md€. Avec 0,05 de préparation absorbé par le socle 2027, le cumul sectoriel est de +10,6259. Les conversions de primes santé suivent les fractions de remboursements migrés, soit 0 / 12 / 48 / 82 / 100 %. Le décalage par rapport au calendrier sectoriel suppose de maintenir les contrats des autres assurés.
 
 Les acquisitions financières additionnelles valent \(A_t=0{,}40p\). Les formules communes de dette, d’intérêts et de trésorerie figurent dans la dernière section du rapport.
 
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Préparer l’accord de coalition, inventorier les engagements irrévocables et établir le mandat de négociation européenne. | 122 % |
-| An 1 · 2028 | Soumettre l’accord de coalition, les procédures de continuité financière et la programmation des actifs. Autoriser la première tranche sous réserve de D075 et D076. Auditer les garanties industrielles et les assiettes sociales. | 123,00 % |
-| An 2 · 2029 | Contrôler les dépenses nettes et présenter la correction du déficit hérité. Ratifier les accords disponibles, tester le soutien militaire concurrent et ouvrir les premiers lots de réseaux, de calcul et de logements certifiés. Autoriser les premières cohortes de retraite financées. | 125,09 % |
-| An 3 · 2030 | Migrer les premières cohortes de santé après simulation fiscale et exercice de panne. Ouvrir les dessertes de repas et les hébergements judiciaires vérifiés. Contractualiser l’accueil humanitaire et les engagements scientifiques et artistiques couverts. | 127,92 % |
-| An 4 · 2031 | Étendre les remboursements publics et les conversions automobiles après évaluation. Tester les réserves électriques avant les retraits de capacité. Réexaminer les importations et les garanties. Maintenir la préparation sanitaire du cannabis tant que D070 demeure ouverte. | 131,24 % |
-| An 5 · 2032 | Réceptionner les actifs et publier leurs coûts complets. Conditionner la dernière tranche à l’entretien et au financement de sortie. Réévaluer les pensions, les contributions et les obligations européennes jusqu’en 2037. Soumettre toute distribution publique de cannabis à un vote distinct. | 135,02 % |
+| An 1 · 2028 | Soumettre l’accord de coalition, les procédures de continuité financière et la programmation des actifs. Autoriser la première tranche sous réserve de D075 et D076. Auditer les garanties industrielles et les assiettes sociales. Ouvrir les premières liquidations de retraite couvertes. | 122,68 % |
+| An 2 · 2029 | Contrôler les dépenses nettes et présenter la correction du déficit hérité. Ratifier les accords disponibles, tester le soutien militaire concurrent et ouvrir les premiers lots de réseaux, de calcul et de logements certifiés. Étendre les cohortes de retraite financées et tester la migration des remboursements de santé. | 125,01 % |
+| An 3 · 2030 | Étendre la migration des cohortes de santé après simulation fiscale et exercice de panne. Ouvrir les dessertes de repas et les hébergements judiciaires vérifiés. Contractualiser l’accueil humanitaire et les engagements scientifiques et artistiques couverts. | 128,04 % |
+| An 4 · 2031 | Étendre les remboursements publics et les conversions automobiles après évaluation. Tester les réserves électriques avant les retraits de capacité. Réexaminer les importations et les garanties. Maintenir la préparation sanitaire du cannabis tant que D070 demeure ouverte. | 131,54 % |
+| An 5 · 2032 | Réceptionner les actifs et publier leurs coûts complets. Conditionner la dernière tranche à l’entretien et au financement de sortie. Réévaluer les pensions, les contributions et les obligations européennes jusqu’en 2037. Soumettre toute distribution publique de cannabis à un vote distinct. | 135,58 % |
 
 **[Estimation ordre de grandeur]** Au taux de 4,656 %, la récurrence corrigée donne une dette additionnelle de 159,5743 Md€ fin 2031 et de 216,1508 Md€ fin 2032. Les intérêts additionnels de 2032 valent 159,5743 × 4,656 % / 1,02 ≈ 7,2841 Md€. La variation de B.9 avant rétroactions atteint −52,0213 − 7,2841 ≈ −59,3054 Md€.
 
@@ -405,29 +401,19 @@ Les garanties nucléaires font l’objet d’un relevé des risques. Les prêts 
 
 ### 2.5. Trajectoire de dette et calendrier du quinquennat
 
-**[Estimation ordre de grandeur]** Le besoin primaire annuel suit la relation
+**[Estimation ordre de grandeur]** Le calcul annuel additionne les flux propres aux 18 choix selon le § 1.5. Le besoin industriel atteint 1,58 / 2,93 / 4,28 / 5,63 / 3,93 Md€ constants 2026. La perte de C3S progresse par quarts jusqu’en 2031. Le crédit de robotisation de 1,70 expire ensuite. Le cumul de 2028 à 2031 atteint 14,42 Md€.
 
-\[
-b_t=p(-S-3{,}93)+C_t
-\]
-
-Le profil industriel \(C_t\), en Md€ constants 2026, vaut successivement
-
-\[
-1{,}465\ /\ 2{,}93\ /\ 4{,}395\ /\ 5{,}63\ /\ 3{,}93
-\]
-
-Les trois premières années sont interpolées proportionnellement à 1 / 2 / 3 sur le cumul restant après réservation du pic de 2031. Le cumul industriel de 2028 à 2031 atteint ainsi 14,42 Md€.
+Après transformation, les économies du thème 12 atteignent 3 / 10 / 19 / 28 / 35 Md€, soit 95 sur cinq ans. Les prestations et conventions représentent à terme 26 de retraits nets, les missions et achats 12, la transition coûte 3. La préparation de la prolongation de la vie active absorbe 0,05 dans le socle 2027, puis les cinq paliers coûtent 6,15 au total avant toute économie démographique.
 
 Les prêts nucléaires additionnels suivent \(A_t=4p\) tant que leur recouvrement éventuel avec les concours existants reste à déterminer.
 
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Inventorier les conventions, prestations, postes et marchés susceptibles de révision. Identifier les engagements industriels, nucléaires et militaires déjà couverts. | 122 % |
-| An 1 · 2028 | Voter les plafonds triennaux et les premières extinctions identifiées. Auditer la fiscalité productive et le CIR. Sécuriser les prêts nucléaires et les capacités de maintenance. Tester la reprise administrative et les procédures de recours. | 123,66 % |
-| An 2 · 2029 | Publier les économies exécutées et le contrôle européen des dépenses nettes. Engager les allègements autorisés. Tester les affectations scolaires et la procédure d’exposition professionnelle. Ouvrir les droits à construire sur les sites desservis. | 125,76 % |
-| An 3 · 2030 | Engager les commandes nucléaires et militaires ayant franchi leurs contrôles. Mettre en service les bus express puis les tarifs routiers validés. Déployer la fiscalité agricole après déclaration à blanc. Tester les conversions hospitalières et les fonds professionnels. | 128,18 % |
-| An 4 · 2031 | Couvrir le pic industriel de 5,63 Md€ et les créances acquises. Si les économies tardent, suspendre les nouvelles entrées au crédit de robotisation avant son extinction fin 2031. Déployer les équipes patrimoniales et les capacités pénales selon les journées d’audience disponibles. Réviser les contingents professionnels et les contrats de destination. | 130,87 % |
+| An 1 · 2028 | Voter les plafonds triennaux et les premières extinctions identifiées. Auditer la fiscalité productive et le CIR. Sécuriser les prêts nucléaires et les capacités de maintenance. Tester la reprise administrative et les procédures de recours. | 123,61 % |
+| An 2 · 2029 | Publier les économies exécutées et le contrôle européen des dépenses nettes. Engager les allègements autorisés. Tester les affectations scolaires et la procédure d’exposition professionnelle. Ouvrir les droits à construire sur les sites desservis. | 125,64 % |
+| An 3 · 2030 | Engager les commandes nucléaires et militaires ayant franchi leurs contrôles. Mettre en service les bus express puis les tarifs routiers validés. Déployer la fiscalité agricole après déclaration à blanc. Tester les conversions hospitalières et les fonds professionnels. | 128,06 % |
+| An 4 · 2031 | Couvrir le pic industriel de 5,63 Md€ et les créances acquises. Si les économies tardent, suspendre les nouvelles entrées au crédit de robotisation avant son extinction fin 2031. Déployer les équipes patrimoniales et les capacités pénales selon les journées d’audience disponibles. Réviser les contingents professionnels et les contrats de destination. | 130,83 % |
 | An 5 · 2032 | Vérifier les économies récurrentes, l’investissement, les exportations et les frais des fonds professionnels. Affecter les excédents réalisés à la réduction des émissions. En cas de stress, voter le financement du besoin résiduel sans économie supplémentaire sur le crédit éteint. Publier les garanties et paiements futurs des commandes jusqu’en 2037. | 133,81 % |
 
 L’amélioration relative par rapport à la trajectoire inertielle suppose la réalisation effective des économies et leur affectation au désendettement. Le ratio de dette demeure supérieur à celui du début du mandat.
@@ -637,24 +623,18 @@ Avant toute estimation de demande réelle, les effets de prix purs de TVA sur le
 
 ### 3.5. Trajectoire de dette et calendrier du quinquennat
 
-**[Estimation ordre de grandeur]** En l’absence d’un profil sectoriel annuel complet, les besoins primaires additionnels suivent une montée en charge conventionnelle.
+**[Estimation ordre de grandeur]** Le compte additionne les flux des 18 choix, sans acquisition financière additionnelle. Le dividende versé correspond au produit carbone après remboursements chaque année. La bascule fiscale coûte 0,50 Md€ de préparation en 2028 puis rapporte 0,248 par an dès 2029 si les compensations et le changement de barème entrent en vigueur ensemble. Les 4,20 de TVA sur achats publics figurent en recettes et en dépenses, hors impulsion de demande réelle.
 
-\[
-b_t=-pS
-\qquad
-A_t=0
-\]
-
-Cette convention restitue le risque d’endettement en l’absence de réduction complémentaire des allègements ou de financement permanent supplémentaire.
+Les cinq paliers de garantie de revenu concernent 160 000 bénéficiaires supplémentaires par an, dès 2028. Ils coûtent 10,20 Md€ nets cumulés, auxquels le compte sectoriel ajoute 0,10 de préparation absorbé par le socle 2027.
 
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Cartographier les bassins, les pénuries de services, les qualifications disponibles et les opérations fiscales existantes. | 122 % |
-| An 1 · 2028 | Voter les garanties nationales de droits et de péréquation. Constituer les bassins volontaires. Tester conjointement les paies, les compensations de TVA et les acomptes carbone. Sélectionner les pôles selon les logements, dessertes et formateurs disponibles. | 123,49 % |
-| An 2 · 2029 | Publier le contrôle européen et arbitrer le redressement hérité. Autoriser les modifications fiscales après D073 et D074. Ouvrir les guichets habilités à corriger les dossiers et les premiers contrats de mobilité. Engager les ateliers disposant d’enseignants. | 125,43 % |
-| An 3 · 2030 | Déployer la garantie mensuelle de transition après les essais multi-employeurs. Déléguer les enveloppes sanitaires sécurisées. Ouvrir les soins et logements accompagnés. Mettre en œuvre la prévention locale, les relais après détention et les contrôles du travail dissimulé. | 127,78 % |
-| An 4 · 2031 | Ouvrir les pôles dans la limite des logements et capacités de formation livrés. Vérifier les retours culturels, les parcours agricoles et la reconnaissance des qualifications européennes. Observer deux trimestres de délais effectifs d’addictologie dans chaque bassin. | 130,50 % |
-| An 5 · 2032 | Décider de la dépénalisation nationale uniquement après satisfaction de D066 à D069. Publier les résultats de revenu disponible et de reconversion. Réviser les allègements selon le produit constaté et contractualiser l’entretien et les péréquations jusqu’en 2037. | 133,59 % |
+| An 1 · 2028 | Voter les garanties nationales de droits et de péréquation. Constituer les bassins volontaires. Tester conjointement les paies, les compensations de TVA et les acomptes carbone. Ouvrir les premières garanties de revenu sur paies vérifiées. Sélectionner les pôles selon les logements, dessertes et formateurs disponibles. | 123,61 % |
+| An 2 · 2029 | Publier le contrôle européen et arbitrer le redressement hérité. Autoriser les modifications fiscales après D073 et D074. Ouvrir les guichets habilités à corriger les dossiers et les premiers contrats de mobilité. Engager les ateliers disposant d’enseignants. | 125,64 % |
+| An 3 · 2030 | Étendre la garantie mensuelle de transition après les essais multi-employeurs. Déléguer les enveloppes sanitaires sécurisées. Ouvrir les soins et logements accompagnés. Mettre en œuvre la prévention locale, les relais après détention et les contrôles du travail dissimulé. | 128,02 % |
+| An 4 · 2031 | Ouvrir les pôles dans la limite des logements et capacités de formation livrés. Vérifier les retours culturels, les parcours agricoles et la reconnaissance des qualifications européennes. Observer deux trimestres de délais effectifs d’addictologie dans chaque bassin. | 130,77 % |
+| An 5 · 2032 | Décider de la dépénalisation nationale uniquement après satisfaction de D066 à D069. Publier les résultats de revenu disponible et de reconversion. Réviser les allègements selon le produit constaté et contractualiser l’entretien et les péréquations jusqu’en 2037. | 133,95 % |
 
 ### 3.6. Stress financier et territorial
 
@@ -853,30 +833,20 @@ Les appels bruts et les récupérations sont publiés séparément. Les concours
 
 ### 4.5. Trajectoire de dette et calendrier du quinquennat
 
-**[Estimation ordre de grandeur]** Le besoin primaire annuel est calculé selon la relation
+**[Estimation ordre de grandeur]** Le compte additionne les flux des 18 choix. Les relèves nécessaires aux 32 heures passent par paliers de 80 000, 160 000 et 240 000 postes. Le besoin net annuel atteint 3,45 / 2,90 / 6,35 / 5,80 / 9,25 Md€ constants 2026. Avec 0,15 de préparation dans le socle 2027, le cumul sectoriel atteint 27,90. Le registre patrimonial et le contrôle coûtent 2 chaque année. Après économies sur crédits payables et recettes nouvelles, le gain fiscal atteint 2,25 / 6,65 / 11,05 / 15,50 / 20,00.
 
-\[
-b_t=p(-S-9{,}25)+H_t
-\]
-
-Le profil sectoriel \(H_t\) de la semaine de 32 heures vaut successivement, en Md€ constants 2026,
-
-\[
-1{,}910\ /\ 3{,}745\ /\ 5{,}580\ /\ 7{,}415\ /\ 9{,}250
-\]
-
-Cette interpolation respecte le besoin sectoriel cumulé de 27,90 Md€ sur 2027–2032, avec une année 2027 conventionnellement nulle.
+**Mobilisation territoriale.** La combinaison avec les relèves civiles décale la première incorporation de 2028 à 2030 par rapport au dossier 03. En 2028 et 2029, les préparatifs coûtent 0,081 et 0,1944 en fonctionnement, les travaux 0,18 et 0,54. Aucune indemnité ni journée de rappel n’est due. Le prélèvement finance les préparatifs dès 2028. Les promotions de 30 000 / 48 000 / 60 000 personnes mobilisent chacune un cadre pour dix appelés. En 2031, 30 000 anciens × 5 jours × 200 € coûtent 0,030 Md€. Pour maintenir en 2032 les 600 000 journées du dossier avec seulement 78 000 anciens, il faut porter le rappel à huit jours pour 54 000 personnes et sept pour 24 000. Cette extension exige un vote et des remplacements civils. À cinq jours pour tous, le service perd 210 000 journées et coûte 0,042 Md€ de moins. Dès 2033, le test revient à cinq jours par ancien sur cinq promotions glissantes.
 
 Les participations industrielles supplémentaires suivent \(A_t=2{,}50p\).
 
 | Année | Séquence politique et opérationnelle | Dette/PIB indicative |
 |---|---|---:|
 | Préparation · 2027 | Préparer les inventaires de patrimoine, de logements et de ressources en eau. Cartographier les métiers nécessitant des relèves et les services à protéger. | 122 % |
-| An 1 · 2028 | Voter les garanties nationales, le cadre des pactes locaux et le registre prospectif des transmissions. Tester les paies et tableaux de relève avant le premier palier horaire. Instruire les acquisitions industrielles et leurs autorisations européennes. | 123,54 % |
-| An 2 · 2029 | Vérifier la trajectoire européenne et publier les premières liquidations patrimoniales contrôlées. Soumettre les pactes financés au vote local. Contractualiser la chaleur, les volumes agricoles et les compensations départementales. Lancer les travaux ferroviaires et adaptations de logements vérifiés. | 125,54 % |
-| An 3 · 2030 | Étendre les 32 heures dans les unités disposant de remplaçants éprouvés. Ouvrir les tournées d’aide et groupes de tutorat financés. Déployer les promotions territoriales après contrôle parlementaire et certification des hébergements. | 127,92 % |
-| An 4 · 2031 | Réviser les volumes d’eau et les reconversions selon les prélèvements mesurés. Vérifier les retours au logement permanent et les reports touristiques. Étendre la reconnaissance professionnelle. Autoriser uniquement les étapes associatives juridiquement sécurisées. | 130,62 % |
-| An 5 · 2032 | Examiner le dernier palier horaire par métier et territoire. Publier les heures libérées, les interventions manquées, les délais de justice et les ressources hydriques préservées. Réviser les pactes et programmer les capacités industrielles et civiles jusqu’en 2037. | 133,66 % |
+| An 1 · 2028 | Voter les garanties nationales, le cadre des pactes locaux et le registre prospectif des transmissions. Tester les paies et tableaux de relève avant le premier palier horaire. Instruire les acquisitions industrielles et leurs autorisations européennes. | 123,47 % |
+| An 2 · 2029 | Vérifier la trajectoire européenne et publier les premières liquidations patrimoniales contrôlées. Soumettre les pactes financés au vote local. Contractualiser la chaleur, les volumes agricoles et les compensations départementales. Lancer les travaux ferroviaires et adaptations de logements vérifiés. | 125,55 % |
+| An 3 · 2030 | Étendre les 32 heures dans les unités disposant de remplaçants éprouvés. Ouvrir les tournées d’aide et groupes de tutorat financés. Déployer les promotions territoriales après contrôle parlementaire et certification des hébergements. | 127,88 % |
+| An 4 · 2031 | Réviser les volumes d’eau et les reconversions selon les prélèvements mesurés. Vérifier les retours au logement permanent et les reports touristiques. Étendre la reconnaissance professionnelle. Autoriser uniquement les étapes associatives juridiquement sécurisées. | 130,63 % |
+| An 5 · 2032 | Examiner le dernier palier horaire par métier et territoire. Publier les heures libérées, les interventions manquées, les délais de justice et les ressources hydriques préservées. Réviser les pactes et programmer les capacités industrielles et civiles jusqu’en 2037. | 133,65 % |
 
 ### 4.6. Stress financier et disponibilité des personnels
 
@@ -890,6 +860,8 @@ Les participations industrielles supplémentaires suivent \(A_t=2{,}50p\).
 | Réduction de moitié de la recette hydrique énergétique | 0,60 × 50 % | 0,30 Md€ |
 | Scénario agricole sec | 0,915 − 0,740 | 0,175 Md€ |
 | **Dégradation conjointe** | **Somme des cinq écarts** | **7,455 Md€** |
+
+Le test de collecte à 75 % reste une sensibilité distincte. Avec les instruments définitifs du dossier 12 § 5.5.1, le rendement fiscal dégradé est de 17,46696 au lieu de 20. Remplacer la première ligne par 2,53304 ramène le choc cumulé à 4,98804 Md€, contre 7,455. Le test historique à 9,25 de rendement reposait sur des instruments abandonnés. Ces chocs alternatifs ne se cumulent pas.
 
 Les 240 000 relèves prévues dans la simulation sectorielle des 32 heures constituent une hypothèse de capacité à vérifier par métier et par établissement. Les financements disponibles ne garantissent pas la présence des travailleurs nécessaires.
 
@@ -1053,7 +1025,7 @@ Les prêts recouvrables et les participations acquises à juste valeur suivent u
 
 Le module [Mésange Vert, Direction générale du Trésor, 2024](https://www.tresor.economie.gouv.fr/Articles/7b1004b8-1182-4ec9-b01d-3c386e6be026/files/a1ce02b3-f58e-470b-8506-e55ae6616647#page=27) rappelle que l’effet de demande d’une dépense ne suffit pas à démontrer sa contribution durable à la capacité productive.
 
-**[Estimation ordre de grandeur]** La comparaison utilise une relation simplifiée.
+**[Estimation ordre de grandeur]** Ce repère statique à un an illustre la sensibilité de la demande. Les trajectoires publiées utilisent les réponses annuelles du modèle, avec des effets distincts par instrument et par année depuis le choc.
 
 \[
 k=q\times a\times c\times(1-m)\times L
@@ -1077,7 +1049,7 @@ Le terme \(E\) désigne les transferts sans demande française directe. Sa valeu
 
 Les effets de prix purs, substitutions de financement privé et acquisitions de terrains sont neutralisés avant application des coefficients. Les aides aux entreprises nécessitent une estimation propre de la fraction investie et des effets d’aubaine.
 
-Les coefficients intègrent déjà les fuites correspondant aux importations et à l’épargne.
+Les coefficients intègrent déjà les fuites correspondant aux importations et à l’épargne. Les [comptes annuels](coherence-budgetaire.md#effet-des-neutralisations-sur-la-demande-intérieure) chiffrent séparément les effets des sept neutralisations sur le PIB, les prélèvements et la dette.
 
 ### 7.2. Retours fiscaux et PIB potentiel
 
@@ -1342,7 +1314,7 @@ J_t=\frac{i_tK_{t-1}}{1+\pi_t}
 
 La dernière relation est calculée avant retours macroéconomiques et reclassements supplémentaires.
 
-Les calendriers présentés dans les quatre programmes utilisent le taux central de 4,656 % et le déflateur conventionnel de 2 %, sans remboursement additionnel de principal introduit avant 2032.
+Ce calcul isolé illustre le coût d’une émission marginale avant effets sur l’activité. Les calendriers publiés et la comparaison du § 9.5 reprennent les comptes nationaux simulés avec effets sur le PIB et refinancement par cohorte.
 
 Le rapport de dette au PIB est alors
 
@@ -1374,11 +1346,11 @@ Il atteint environ 3,1062 au taux de 4,656 % et 3,1473 au taux de 5,656 %. Les p
 | Année | Investir et protéger ensemble en Europe | Liberté de produire, autorité de l’État | Changer de métier sans quitter son territoire | Partager le temps et préserver les lieux de vie |
 |---|---:|---:|---:|---:|
 | 2027 | 122,00 % | 122,00 % | 122,00 % | 122,00 % |
-| 2028 | 123,00 % | 123,66 % | 123,49 % | 123,54 % |
-| 2029 | 125,09 % | 125,76 % | 125,43 % | 125,54 % |
-| 2030 | 127,92 % | 128,18 % | 127,78 % | 127,92 % |
-| 2031 | 131,24 % | 130,87 % | 130,50 % | 130,62 % |
-| 2032 | 135,02 % | 133,81 % | 133,59 % | 133,66 % |
+| 2028 | 122,68 % | 123,61 % | 123,61 % | 123,47 % |
+| 2029 | 125,01 % | 125,64 % | 125,64 % | 125,55 % |
+| 2030 | 128,04 % | 128,06 % | 128,02 % | 127,88 % |
+| 2031 | 131,54 % | 130,83 % | 130,77 % | 130,63 % |
+| 2032 | 135,58 % | 133,81 % | 133,95 % | 133,65 % |
 
 **Incertitude commune.** Ces simulations illustrent l’effet des programmes sur une référence identique avant correction supplémentaire de la trajectoire héritée. Elles ne constituent ni une prévision officielle ni une certification de soutenabilité.
 
@@ -1433,7 +1405,7 @@ Le montant annuel de 2032 ne peut être reconduit uniformément pendant cinq ann
 
 Pour chaque exercice, l’actualisation doit réconcilier les comptes des administrations centrales, locales et sociales, les autorisations d’engagement, les crédits de paiement, les dépenses d’exploitation, les acquisitions financières, les garanties, les échéances de principal et les intérêts par cohorte.
 
-Les calendriers contractuels, les décisions fiscales à venir et les conditions européennes postérieures à 2029 ne permettent pas de produire une trajectoire nationale chiffrée fiable de dette et de solde pour 2033–2037. Les obligations identifiables sont donc conservées séparément, sans prolongation mécanique des hypothèses de 2032.
+Les calendriers contractuels, les décisions fiscales à venir et les conditions européennes postérieures à 2029 ne permettent pas de produire une trajectoire nationale chiffrée fiable de dette et de solde pour 2033–2037. Les [arbitrages complémentaires](#arbitrages-complémentaires-de-2029-à-2037) testent les décisions de financement, leur report et un choc défavorable. Le prolongement conditionnel distingue les charges qui s’éteignent et celles qui augmentent.
 
 ## 12. Les critères de réussite du choix collectif
 
@@ -1454,7 +1426,7 @@ Chacune de ces priorités oblige à différer d’autres engagements. La respons
 
 ## Simulation annuelle des quatre programmes
 
-[Estimation ordre de grandeur] Le compte civil applique les profils des sections 1.5 à 4.5 des scénarios. Les barèmes nationaux supplémentaires restent nuls. Les actifs additionnels financés par dette et les intérêts retirés de la dépense primaire sont distincts du test H à périmètre constant.
+[Estimation ordre de grandeur] Le compte civil additionne les 18 échéanciers propres à chaque programme. Les trois barèmes nationaux supplémentaires restent nuls au centre. Les votes complémentaires sont simulés séparément. Le test H à périmètre constant conserve ses propres hypothèses.
 
 Même base que la ventilation, soit 1 787 Md€ en 2027 pour le test, contre 1 786 dans le cadrage documentaire. Le taux marginal est de 4,656 %. Les paramètres de refinancement et de contrôle européen sont des sensibilités reprises du modèle antérieur. Les bornes des recettes sont celles des manifestes après corrections SEC. Les économies structurelles varient selon les bornes de dépenses, les autres dépenses restent au centre.
 
@@ -1462,10 +1434,10 @@ La ventilation F/I/T publiée prévaut sur les décompositions indicatives des n
 
 | Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 52,02 | 0,00 | 25,51 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
-| P2 | −14,05 | 0,00 | −3,09 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
-| P3 | 17,52 | 0,00 | 11,05 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
-| P4 | 4,95 | 0,00 | 5,56 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
+| P1 | 52,02 | 0,00 | 19,73 | 6,06 | 7,90 | 135,58 | 136,78 | 138,00 |
+| P2 | −14,05 | 0,00 | −2,75 | 5,65 | 6,52 | 133,81 | 134,99 | 136,20 |
+| P3 | 17,52 | 0,00 | 9,10 | 5,80 | 7,12 | 133,95 | 135,13 | 136,33 |
+| P4 | 4,95 | 0,00 | 5,45 | 5,66 | 6,84 | 133,65 | 134,82 | 136,02 |
 
 Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
 
@@ -1485,33 +1457,33 @@ Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil co
 
 | Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 9,100 | 14,782 | 14,596 | 8,336 | 30,143 | 0,000 | 0,000 | 0,000 | 14,012 | −16,517 |
-| 2029 | 12,628 | 19,225 | 18,853 | 15,094 | 35,612 | 0,000 | 0,000 | 0,000 | 20,138 | −16,623 |
-| 2030 | 16,156 | 23,668 | 23,111 | 21,853 | 41,082 | 0,000 | 0,000 | 0,000 | 22,607 | −20,465 |
-| 2031 | 19,684 | 28,111 | 27,368 | 28,611 | 46,552 | 0,000 | 0,000 | 0,000 | 24,281 | −25,291 |
-| 2032 | 23,212 | 32,554 | 31,625 | 35,370 | 52,021 | 0,000 | 0,000 | 0,000 | 25,513 | −30,781 |
+| 2028 | 1,873 | 25,792 | 1,079 | 3,071 | 25,673 | 0,000 | 0,000 | 0,000 | 15,449 | −10,469 |
+| 2029 | 2,871 | 27,124 | 6,781 | 8,550 | 28,226 | 0,000 | 0,000 | 0,000 | 17,158 | −11,829 |
+| 2030 | 4,517 | 29,433 | 22,610 | 18,878 | 37,681 | 0,000 | 0,000 | 0,000 | 17,906 | −21,296 |
+| 2031 | 6,054 | 31,494 | 37,728 | 28,790 | 46,485 | 0,000 | 0,000 | 0,000 | 19,306 | −29,864 |
+| 2032 | 7,227 | 32,864 | 47,300 | 35,370 | 52,021 | 0,000 | 0,000 | 0,000 | 19,731 | −36,470 |
 
 **Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3127,44 | 3256,98 | 1703,03 | 1890,79 | −81,28 | 106,47 | −187,75 | −5,76 | 4005,94 | 123,00 |
-| 2029 | 3172,19 | 3369,66 | 1767,92 | 1976,82 | −82,87 | 126,04 | −208,90 | −6,20 | 4215,02 | 125,09 |
-| 2030 | 3209,02 | 3476,96 | 1830,92 | 2063,46 | −88,45 | 144,09 | −232,54 | −6,69 | 4447,82 | 127,92 |
-| 2031 | 3244,38 | 3585,56 | 1895,05 | 2152,58 | −95,12 | 162,42 | −257,54 | −7,18 | 4705,71 | 131,24 |
-| 2032 | 3279,05 | 3696,36 | 1960,69 | 2245,23 | −102,51 | 182,03 | −284,54 | −7,70 | 4990,70 | 135,02 |
+| 2028 | 3130,67 | 3260,35 | 1699,05 | 1880,50 | −75,13 | 106,32 | −181,45 | −5,57 | 3999,65 | 122,68 |
+| 2029 | 3165,48 | 3362,53 | 1757,80 | 1961,61 | −78,19 | 125,62 | −203,81 | −6,06 | 4203,63 | 125,01 |
+| 2030 | 3198,43 | 3465,48 | 1822,61 | 2056,05 | −89,86 | 143,58 | −233,44 | −6,74 | 4437,33 | 128,04 |
+| 2031 | 3233,17 | 3573,18 | 1889,75 | 2152,34 | −100,54 | 162,05 | −262,59 | −7,35 | 4700,27 | 131,54 |
+| 2032 | 3266,02 | 3681,68 | 1954,17 | 2245,13 | −109,03 | 181,93 | −290,96 | −7,90 | 4991,68 | 135,58 |
 
 **Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,47 | 108,40 | 110,33 | 5,76 | 5,82 | 5,88 | 123,00 | 123,05 | 123,11 |
-| 2029 | 126,04 | 131,56 | 137,13 | 6,20 | 6,36 | 6,53 | 125,09 | 125,31 | 125,53 |
-| 2030 | 144,09 | 152,90 | 161,84 | 6,69 | 6,94 | 7,20 | 127,92 | 128,39 | 128,86 |
-| 2031 | 162,42 | 174,62 | 187,05 | 7,18 | 7,52 | 7,87 | 131,24 | 132,03 | 132,84 |
-| 2032 | 182,03 | 197,93 | 214,24 | 7,70 | 8,13 | 8,57 | 135,02 | 136,22 | 137,44 |
+| 2028 | 106,32 | 108,23 | 110,15 | 5,57 | 5,62 | 5,68 | 122,68 | 122,73 | 122,79 |
+| 2029 | 125,62 | 131,10 | 136,62 | 6,06 | 6,22 | 6,39 | 125,01 | 125,23 | 125,45 |
+| 2030 | 143,58 | 152,33 | 161,21 | 6,74 | 6,99 | 7,24 | 128,04 | 128,51 | 128,98 |
+| 2031 | 162,05 | 174,20 | 186,58 | 7,35 | 7,69 | 8,04 | 131,54 | 132,33 | 133,14 |
+| 2032 | 181,93 | 197,81 | 214,09 | 7,90 | 8,33 | 8,78 | 135,58 | 136,78 | 138,00 |
 
 | Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
 |---|---|---|---|
@@ -1529,33 +1501,33 @@ Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil co
 
 | Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | −0,928 | 1,887 | −2,726 | 0,364 | −2,132 | 0,000 | 0,000 | 0,000 | 0,099 | 2,265 |
-| 2029 | −1,855 | 3,773 | −5,452 | 0,729 | −4,263 | 0,000 | 0,000 | 0,000 | −0,392 | 3,993 |
-| 2030 | −2,783 | 5,660 | −8,179 | 1,093 | −6,395 | 0,000 | 0,000 | 0,000 | −1,050 | 5,594 |
-| 2031 | −3,710 | 7,546 | −10,905 | 1,688 | −8,756 | 0,000 | 0,000 | 0,000 | −1,772 | 7,399 |
-| 2032 | −4,638 | 9,433 | −13,631 | 5,217 | −14,053 | 0,000 | 0,000 | 0,000 | −3,094 | 11,640 |
+| 2028 | 0,568 | 2,481 | −0,956 | 1,041 | 1,052 | 0,000 | 0,000 | 0,000 | 1,346 | 0,282 |
+| 2029 | 1,476 | 4,935 | −6,345 | 1,483 | −1,417 | 0,000 | 0,000 | 0,000 | 1,851 | 3,284 |
+| 2030 | 1,771 | 7,419 | −11,645 | 2,454 | −4,908 | 0,000 | 0,000 | 0,000 | 0,964 | 6,011 |
+| 2031 | 0,866 | 9,843 | −16,139 | 3,194 | −8,623 | 0,000 | 0,000 | 0,000 | −0,816 | 8,140 |
+| 2032 | 0,750 | 12,089 | −21,675 | 5,217 | −14,053 | 0,000 | 0,000 | 0,000 | −2,748 | 11,928 |
 
 **Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3096,10 | 3224,34 | 1680,24 | 1848,44 | −62,16 | 106,03 | −168,19 | −5,22 | 3987,13 | 123,66 |
-| 2029 | 3125,95 | 3320,54 | 1730,85 | 1917,85 | −62,32 | 124,69 | −187,00 | −5,63 | 4175,84 | 125,76 |
-| 2030 | 3155,74 | 3419,22 | 1782,80 | 1987,10 | −62,65 | 141,66 | −204,31 | −5,98 | 4382,74 | 128,18 |
-| 2031 | 3185,70 | 3520,71 | 1836,50 | 2057,91 | −62,78 | 158,62 | −221,41 | −6,29 | 4607,69 | 130,87 |
-| 2032 | 3214,62 | 3623,73 | 1894,45 | 2131,17 | −60,28 | 176,45 | −236,72 | −6,53 | 4848,92 | 133,81 |
+| 2028 | 3098,91 | 3227,27 | 1682,25 | 1852,51 | −64,18 | 106,08 | −170,26 | −5,28 | 3989,20 | 123,61 |
+| 2029 | 3131,01 | 3325,91 | 1734,03 | 1921,79 | −62,96 | 124,80 | −187,76 | −5,65 | 4178,65 | 125,64 |
+| 2030 | 3160,28 | 3424,14 | 1786,46 | 1990,31 | −62,07 | 141,78 | −203,85 | −5,95 | 4385,11 | 128,06 |
+| 2031 | 3187,85 | 3523,10 | 1839,22 | 2059,81 | −61,87 | 158,72 | −220,59 | −6,26 | 4609,24 | 130,83 |
+| 2032 | 3215,40 | 3624,61 | 1894,84 | 2131,24 | −59,89 | 176,51 | −236,40 | −6,52 | 4850,14 | 133,81 |
 
 **Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,03 | 107,91 | 109,80 | 5,22 | 5,27 | 5,33 | 123,66 | 123,72 | 123,77 |
-| 2029 | 124,69 | 130,06 | 135,47 | 5,63 | 5,79 | 5,96 | 125,76 | 125,98 | 126,20 |
-| 2030 | 141,66 | 150,19 | 158,85 | 5,98 | 6,22 | 6,48 | 128,18 | 128,64 | 129,11 |
-| 2031 | 158,62 | 170,38 | 182,36 | 6,29 | 6,62 | 6,96 | 130,87 | 131,66 | 132,45 |
-| 2032 | 176,45 | 191,69 | 207,31 | 6,53 | 6,95 | 7,38 | 133,81 | 134,99 | 136,19 |
+| 2028 | 106,08 | 107,96 | 109,85 | 5,28 | 5,33 | 5,39 | 123,61 | 123,67 | 123,73 |
+| 2029 | 124,80 | 130,18 | 135,61 | 5,65 | 5,81 | 5,97 | 125,64 | 125,86 | 126,08 |
+| 2030 | 141,78 | 150,33 | 159,00 | 5,95 | 6,20 | 6,46 | 128,06 | 128,53 | 128,99 |
+| 2031 | 158,72 | 170,48 | 182,47 | 6,26 | 6,60 | 6,94 | 130,83 | 131,61 | 132,41 |
+| 2032 | 176,51 | 191,76 | 207,40 | 6,52 | 6,94 | 7,37 | 133,81 | 134,99 | 136,20 |
 
 | Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
 |---|---|---|---|
@@ -1573,33 +1545,33 @@ Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil co
 
 | Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 2,727 | 3,428 | 2,339 | 4,990 | 3,503 | 0,000 | 0,000 | 0,000 | 2,792 | −0,729 |
-| 2029 | 5,455 | 6,855 | 4,677 | 9,980 | 7,007 | 0,000 | 0,000 | 0,000 | 5,410 | −1,669 |
-| 2030 | 8,182 | 10,283 | 7,016 | 14,970 | 10,510 | 0,000 | 0,000 | 0,000 | 7,619 | −3,072 |
-| 2031 | 10,909 | 13,710 | 9,354 | 19,960 | 14,014 | 0,000 | 0,000 | 0,000 | 9,498 | −4,876 |
-| 2032 | 13,637 | 17,138 | 11,693 | 24,950 | 17,517 | 0,000 | 0,000 | 0,000 | 11,047 | −7,100 |
+| 2028 | 2,208 | 1,049 | 1,640 | 2,500 | 2,396 | 0,000 | 0,000 | 0,000 | 1,490 | −0,927 |
+| 2029 | 7,521 | 3,694 | 11,095 | 17,449 | 4,862 | 0,000 | 0,000 | 0,000 | 3,230 | −1,715 |
+| 2030 | 9,785 | 6,269 | 13,519 | 19,949 | 9,623 | 0,000 | 0,000 | 0,000 | 5,509 | −4,335 |
+| 2031 | 11,925 | 8,866 | 15,900 | 22,449 | 14,242 | 0,000 | 0,000 | 0,000 | 7,742 | −6,977 |
+| 2032 | 13,803 | 10,704 | 17,961 | 24,950 | 17,517 | 0,000 | 0,000 | 0,000 | 9,102 | −9,259 |
 
 **Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3102,17 | 3230,66 | 1687,87 | 1859,18 | −65,22 | 106,09 | −171,31 | −5,30 | 3989,42 | 123,49 |
-| 2029 | 3139,02 | 3334,42 | 1746,84 | 1939,86 | −68,13 | 124,89 | −193,02 | −5,79 | 4182,44 | 125,43 |
-| 2030 | 3175,27 | 3440,38 | 1807,23 | 2020,92 | −71,57 | 142,13 | −213,70 | −6,21 | 4396,13 | 127,78 |
-| 2031 | 3211,08 | 3548,77 | 1869,15 | 2104,12 | −75,49 | 159,48 | −234,97 | −6,62 | 4631,11 | 130,50 |
-| 2032 | 3246,47 | 3659,63 | 1932,63 | 2190,48 | −79,93 | 177,92 | −257,85 | −7,05 | 4888,96 | 133,59 |
+| 2028 | 3099,24 | 3227,61 | 1683,92 | 1855,43 | −65,43 | 106,09 | −171,52 | −5,31 | 3989,63 | 123,61 |
+| 2029 | 3134,11 | 3329,21 | 1752,46 | 1945,52 | −68,16 | 124,90 | −193,07 | −5,80 | 4182,69 | 125,64 |
+| 2030 | 3170,51 | 3435,23 | 1810,34 | 2025,40 | −72,89 | 142,17 | −215,06 | −6,26 | 4397,76 | 128,02 |
+| 2031 | 3207,13 | 3544,40 | 1869,96 | 2107,25 | −77,69 | 159,61 | −237,30 | −6,69 | 4635,05 | 130,77 |
+| 2032 | 3242,08 | 3654,69 | 1930,44 | 2190,72 | −82,12 | 178,16 | −260,28 | −7,12 | 4895,34 | 133,95 |
 
 **Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,09 | 107,97 | 109,86 | 5,30 | 5,36 | 5,42 | 123,49 | 123,54 | 123,60 |
-| 2029 | 124,89 | 130,29 | 135,73 | 5,79 | 5,95 | 6,11 | 125,43 | 125,65 | 125,87 |
-| 2030 | 142,13 | 150,71 | 159,42 | 6,21 | 6,46 | 6,71 | 127,78 | 128,24 | 128,71 |
-| 2031 | 159,48 | 171,33 | 183,41 | 6,62 | 6,96 | 7,30 | 130,50 | 131,28 | 132,07 |
-| 2032 | 177,92 | 193,34 | 209,14 | 7,05 | 7,47 | 7,90 | 133,59 | 134,77 | 135,97 |
+| 2028 | 106,09 | 107,97 | 109,87 | 5,31 | 5,37 | 5,43 | 123,61 | 123,67 | 123,73 |
+| 2029 | 124,90 | 130,30 | 135,74 | 5,80 | 5,96 | 6,12 | 125,64 | 125,85 | 126,08 |
+| 2030 | 142,17 | 150,76 | 159,47 | 6,26 | 6,51 | 6,76 | 128,02 | 128,48 | 128,95 |
+| 2031 | 159,61 | 171,48 | 183,57 | 6,69 | 7,03 | 7,37 | 130,77 | 131,55 | 132,35 |
+| 2032 | 178,16 | 193,60 | 209,43 | 7,12 | 7,54 | 7,98 | 133,95 | 135,13 | 136,33 |
 
 | Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
 |---|---|---|---|
@@ -1617,33 +1589,33 @@ Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil co
 
 | Année | F | I | T | Recettes sectorielles | Besoin primaire | CSG nette | TVA nette | Retraites nettes | Retour sur prélèvements | Gain final |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 2,239 | 2,447 | 3,084 | 6,721 | 1,050 | 0,000 | 0,000 | 0,000 | 1,813 | 0,770 |
-| 2029 | 4,478 | 4,895 | 6,093 | 13,442 | 2,024 | 0,000 | 0,000 | 0,000 | 3,186 | 1,178 |
-| 2030 | 6,717 | 7,342 | 9,102 | 20,162 | 2,999 | 0,000 | 0,000 | 0,000 | 4,203 | 1,218 |
-| 2031 | 8,957 | 9,790 | 12,111 | 26,883 | 3,974 | 0,000 | 0,000 | 0,000 | 4,994 | 1,004 |
-| 2032 | 11,196 | 12,237 | 15,120 | 33,604 | 4,949 | 0,000 | 0,000 | 0,000 | 5,561 | 0,528 |
+| 2028 | 6,251 | 1,245 | 1,333 | 6,571 | 2,258 | 0,000 | 0,000 | 0,000 | 2,706 | 0,448 |
+| 2029 | 7,200 | 2,526 | 3,401 | 13,292 | −0,164 | 0,000 | 0,000 | 0,000 | 2,603 | 2,806 |
+| 2030 | 12,759 | 4,154 | 7,008 | 20,012 | 3,909 | 0,000 | 0,000 | 0,000 | 4,393 | 0,542 |
+| 2031 | 14,190 | 5,495 | 10,374 | 26,783 | 3,275 | 0,000 | 0,000 | 0,000 | 4,554 | 1,298 |
+| 2032 | 19,327 | 6,512 | 12,714 | 33,604 | 4,949 | 0,000 | 0,000 | 0,000 | 5,454 | 0,460 |
 
 **Comptes des administrations publiques.** Md€ courants, sauf PIB réel en Md€ 2026 et ratios en %. Les dépenses comprennent les intérêts. Un solde négatif indique un déficit.
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3099,96 | 3228,36 | 1688,65 | 1858,40 | −63,69 | 106,06 | −169,75 | −5,26 | 3988,38 | 123,54 |
-| 2029 | 3134,01 | 3329,10 | 1748,15 | 1938,15 | −65,20 | 124,80 | −189,99 | −5,71 | 4179,44 | 125,54 |
-| 2030 | 3167,57 | 3432,05 | 1809,15 | 2018,20 | −67,13 | 141,92 | −209,05 | −6,09 | 4390,11 | 127,92 |
-| 2031 | 3200,94 | 3537,56 | 1871,82 | 2100,30 | −69,38 | 159,10 | −228,48 | −6,46 | 4620,79 | 130,62 |
-| 2032 | 3234,11 | 3645,70 | 1936,21 | 2185,46 | −71,94 | 177,31 | −249,25 | −6,84 | 4872,86 | 133,66 |
+| 2028 | 3101,98 | 3230,46 | 1689,42 | 1859,51 | −64,01 | 106,07 | −170,08 | −5,27 | 3988,71 | 123,47 |
+| 2029 | 3132,70 | 3327,71 | 1747,37 | 1935,64 | −63,49 | 124,77 | −188,26 | −5,66 | 4178,04 | 125,55 |
+| 2030 | 3168,00 | 3432,51 | 1809,19 | 2018,97 | −67,91 | 141,87 | −209,78 | −6,11 | 4389,45 | 127,88 |
+| 2031 | 3199,95 | 3536,46 | 1871,22 | 2099,38 | −69,09 | 159,06 | −228,15 | −6,45 | 4619,81 | 130,63 |
+| 2032 | 3233,87 | 3645,43 | 1936,08 | 2185,41 | −72,06 | 177,26 | −249,33 | −6,84 | 4871,95 | 133,65 |
 
 **Choc permanent de taux à compter de 2028.** Intérêts en Md€ courants. Déficit et dette en % du PIB. 0 désigne le taux central. Les écarts de 50 et 100 points de base portent sur la fraction refinancée et les emprunts nouveaux.
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,06 | 107,94 | 109,83 | 5,26 | 5,32 | 5,37 | 123,54 | 123,60 | 123,66 |
-| 2029 | 124,80 | 130,18 | 135,61 | 5,71 | 5,87 | 6,03 | 125,54 | 125,76 | 125,98 |
-| 2030 | 141,92 | 150,48 | 159,16 | 6,09 | 6,34 | 6,59 | 127,92 | 128,38 | 128,84 |
-| 2031 | 159,10 | 170,91 | 182,95 | 6,46 | 6,79 | 7,13 | 130,62 | 131,40 | 132,19 |
-| 2032 | 177,31 | 192,65 | 208,38 | 6,84 | 7,26 | 7,69 | 133,66 | 134,84 | 136,04 |
+| 2028 | 106,07 | 107,95 | 109,84 | 5,27 | 5,32 | 5,38 | 123,47 | 123,53 | 123,59 |
+| 2029 | 124,77 | 130,15 | 135,58 | 5,66 | 5,82 | 5,98 | 125,55 | 125,77 | 125,99 |
+| 2030 | 141,87 | 150,42 | 159,10 | 6,11 | 6,36 | 6,61 | 127,88 | 128,34 | 128,81 |
+| 2031 | 159,06 | 170,86 | 182,90 | 6,45 | 6,79 | 7,13 | 130,63 | 131,41 | 132,21 |
+| 2032 | 177,26 | 192,60 | 208,32 | 6,84 | 7,26 | 7,69 | 133,65 | 134,82 | 136,02 |
 
 | Code | Décision bloquée en 2028 | Pourquoi commencer ici | Si la preuve manque |
 |---|---|---|---|
@@ -1654,6 +1626,253 @@ Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil co
 | D054 | Aide à domicile | Les plages d’intervention engagent la continuité des soins au premier palier. | Limiter les nouvelles prises en charge aux tournées garanties et financer une solution de répit pour les interventions manquées. |
 | D077 | Assiettes patrimoniales | Le registre conditionne le rendement et le contrôle du cumul des prélèvements. | Différer les prélèvements dépendant du registre et exclure leur rendement jusqu'à fiabilisation des dossiers. |
 | D100 | Pactes locaux | Les transferts de responsabilité dépendent des garanties de ressources. | Reporter la saisine et maintenir le financement des droits obligatoires en retirant les options sans couverture. |
+
+## Arbitrages complémentaires de 2029 à 2037
+
+**[Estimation ordre de grandeur]** Chaque vote ci-dessous s’ajoute à une seule vision. Les quatre trajectoires de référence restent inchangées. Le test cherche des barèmes capables de passer sous 3 % en 2029 en conservant les engagements essentiels. Leur ampleur dépasse largement les variations qui servent à estimer les réactions des ménages. Ces rendements sont très incertains.
+
+**Lecture du test.** Le Parlement voterait un premier palier en 2028, son extension en 2029 puis un renforcement en 2030, maintenu en volume jusqu’en 2037. Un report de deux ans décale les barèmes et laisse en place les allègements jusqu’en 2030, sans rappel rétroactif. Le stress cumule les rendements nationaux bas et 100 points de base sur les émissions et refinancements dès 2028. Hors reprises explicites, les recettes et économies sectorielles restent au centre.
+
+Les écarts au seuil de 3 % sont en Md€ courants. Une valeur positive mesure le besoin restant, une valeur négative la marge. Le contrôle cumulé des dépenses nettes de 2029 est un écran indicatif distinct. Aucun plafond européen futur ni accord de report n’est présumé.
+
+| Vision | Écart 2029 initial | Après vote | Déficit voté (% PIB) | Écart UE cumulé | Écart à 3 % en stress | Déficit voté 2032 (%) | Écart à 3 % en 2037 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| P1 | 102,93 | −8,01 | 2,76 | −44,72 | 21,35 | 2,97 | 31,29 |
+| P2 | 87,98 | −3,20 | 2,90 | −50,42 | 15,03 | 3,13 | 70,47 |
+| P3 | 93,19 | −8,83 | 2,73 | −45,18 | 13,74 | 2,96 | 50,43 |
+| P4 | 88,43 | −10,44 | 2,68 | −63,07 | 25,19 | 2,95 | 52,48 |
+
+**Calcul des instruments.** Les points de CSG et de TVA sont des hausses cumulées par rapport à chaque vision. La minoration des pensions porte sur la seule revalorisation de l’année. Avant réactions, un point de CSG sur l’activité rapporte 12,215 Md€ 2026 et un point de TVA normale hors achats publics 7,628. Multiplier chaque valeur par les points votés. Un point de moindre revalorisation des pensions de base économise 3 Md€ la première année. Le modèle retranche les pertes de base, les effets d’indexation et les compensations des petites pensions selon l’instrument. Le pouvoir d’achat des pensions retrouve le niveau de référence au sixième exercice du vote. Les reprises correspondent aux allègements abandonnés. Les bornes portent sur le rendement direct avant effets du PIB et des intérêts.
+
+**Hypothèses après 2032.** Le calcul repart de la dette de chaque chemin. La croissance tendancielle et le déflateur gardent leurs dernières valeurs, la réponse de chaque impulsion se stabilise à son niveau de cinquième année. Un cinquième du stock de 2027 encore à ancien taux fin 2032 est refinancé par an. Le remboursement du principal par réémission ne réduit pas le déficit. La dette de la règle d’or porte déjà intérêt dans le total national. Les achats nets d’actifs cessent après 2032, sans produit de cession ni appel de garantie. Les flux sectoriels non détaillés gardent leur volume 2032. Ces conventions servent à mesurer le risque, sans préjuger des échéanciers contractuels.
+
+Les tableaux de charges séparent fonctionnement (F), investissement (I), transferts (T) et recettes sectorielles en Md€ 2026. Le besoin sectoriel vaut F + I + T moins les recettes. Le déficit et la dette couvrent toutes les administrations en % du PIB. Les intérêts et le résidu à 3 % sont en Md€ courants.
+
+### P1 · Qui finance le redressement ?
+
+Préserver les chantiers et la couverture maladie. Les actifs financent une part accrue des droits des assurés, y compris des retraités. Le cumul avec la TVA ampute aussi les achats des ménages modestes. Si les recettes manquent, suspendre les nouveaux marchés avant de toucher aux droits ouverts.
+
+| Année | Points CSG / TVA / pension | CSG nette | TVA nette | Pensions nettes | Reprises | Total min / central / max (Md€ 2026) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2028 | 4,0 / 3,0 / 0,0 | 42,91 | 21,05 | 0,00 | 0,00 | 54,33 / 63,96 / 69,63 |
+| 2029 | 9,0 / 6,0 / 0,0 | 95,27 | 42,10 | 0,00 | 0,00 | 113,66 / 137,38 / 151,01 |
+| 2030 | 15,0 / 10,0 / 0,0 | 155,97 | 70,17 | 0,00 | 0,00 | 181,96 / 226,14 / 251,07 |
+| 2031 | 15,0 / 10,0 / 0,0 | 155,97 | 70,17 | 0,00 | 0,00 | 181,96 / 226,14 / 251,07 |
+| 2032 | 15,0 / 10,0 / 0,0 | 155,97 | 70,17 | 0,00 | 0,00 | 181,96 / 226,14 / 251,07 |
+
+En 2029, pour 1 000 € de revenu d’activité assujetti, la CSG supplémentaire coûte 90 €. Pour 1 000 € d’achats hors taxe au taux normal, le supplément de TVA atteint 60 € si le vendeur le répercute intégralement.
+
+En 2029, le rendement direct de 137,38 Md€ 2026 s’accompagne d’un écart de PIB réel de −79,94 et d’un retour sur prélèvements de −35,49 Md€ 2026 par rapport à la vision initiale. La charge d’intérêts varie de −5,27 Md€ courants.
+
+Arrêter les tranches de 25 en 2033 et conserver les 1,25 d’entretien déjà inscrits. Remplacer les 0,50 annuels des consortiums B4 par leurs échéances de 0,40 / 0,25 / 0,05 / 0,05 / 0, dont 10 % de gestion et 90 % de recherche, sans nouveaux contrats. Chaque nouvelle cohorte ajoute par hypothèse 2 % du transfert 2032 du thème 06. Aucune seconde contribution de sortie acquise.
+
+| Année | F | I | T | Recettes | Besoin | Vote net | Intérêts | Déficit (%) | Dette (%) | Résidu à 3 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 7,217 | 7,774 | 47,467 | 35,370 | 27,088 | 226,14 | 165,02 | 2,88 | 123,62 | −4,32 |
+| 2034 | 7,202 | 7,639 | 47,633 | 35,370 | 27,105 | 226,14 | 178,11 | 3,17 | 123,16 | 6,03 |
+| 2035 | 7,182 | 7,459 | 47,800 | 35,370 | 27,071 | 226,14 | 191,79 | 3,38 | 122,75 | 14,15 |
+| 2036 | 7,182 | 7,459 | 47,967 | 35,370 | 27,238 | 226,14 | 206,02 | 3,58 | 122,54 | 22,65 |
+| 2037 | 7,177 | 7,414 | 48,133 | 35,370 | 27,355 | 226,14 | 220,82 | 3,78 | 122,52 | 31,29 |
+
+| Choix | Déficit 2029 (%) | Dette 2032 (%) | Intérêts 2037 | Dette 2037 (%) | Résidu 2037 |
+|---|---:|---:|---:|---:|---:|
+| Sans vote | 6,06 | 135,58 | 301,82 | 159,86 | 282,77 |
+| Vote dès 2028 | 2,76 | 123,24 | 220,82 | 122,52 | 31,29 |
+| Vote en 2030 | 6,06 | 131,53 | 241,14 | 133,68 | 51,61 |
+| Vote dès 2028 sous stress | 3,65 | 127,83 | 302,72 | 138,18 | 147,79 |
+
+### P2 · Qui finance le redressement ?
+
+Maintenir les crédits régaliens. Renoncer à la perte fiscale nette de P2-02 selon son échéancier. Les entreprises perdent une partie de l’allègement promis. Les acheteurs au taux normal et les retraités hors compensation paient davantage. Si les marchés publics ne dégagent pas les économies prévues, geler les commandes encore révocables et publier les capacités militaires différées.
+
+| Année | Points CSG / TVA / pension | CSG nette | TVA nette | Pensions nettes | Reprises | Total min / central / max (Md€ 2026) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2028 | 1,0 / 5,0 / 1,5 | 10,81 | 35,09 | 2,88 | 0,75 | 45,93 / 49,52 / 52,29 |
+| 2029 | 3,0 / 10,0 / 1,5 | 32,26 | 70,17 | 5,76 | 2,10 | 100,68 / 110,29 / 117,20 |
+| 2030 | 4,0 / 14,0 / 0,0 | 42,91 | 98,24 | 5,76 | 3,45 | 137,71 / 150,36 / 159,24 |
+| 2031 | 4,0 / 14,0 / 0,0 | 42,91 | 98,24 | 5,60 | 4,80 | 138,93 / 151,55 / 160,38 |
+| 2032 | 4,0 / 14,0 / 0,0 | 42,91 | 98,24 | 5,28 | 4,80 | 138,69 / 151,23 / 159,98 |
+
+En 2029, pour 1 000 € de revenu d’activité assujetti, la CSG supplémentaire coûte 30 €. Pour 1 000 € d’achats hors taxe au taux normal, le supplément de TVA atteint 100 € si le vendeur le répercute intégralement.
+
+En 2029, le rendement direct de 110,29 Md€ 2026 s’accompagne d’un écart de PIB réel de −59,99 et d’un retour sur prélèvements de −26,64 Md€ 2026 par rapport à la vision initiale. La charge d’intérêts varie de −4,23 Md€ courants.
+
+Clore les travaux pénitentiaires de 0,225 et ajouter 0,030 d’exploitation. Chaque année, l’entretien des matériels s’accroît de 2 % des investissements de défense de 2032. Aucune livraison nucléaire anticipée.
+
+| Année | F | I | T | Recettes | Besoin | Vote net | Intérêts | Déficit (%) | Dette (%) | Résidu à 3 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 0,940 | 11,864 | −21,675 | 5,217 | −14,088 | 145,95 | 168,91 | 3,62 | 124,72 | 22,17 |
+| 2034 | 1,100 | 11,864 | −21,675 | 5,217 | −13,928 | 145,95 | 183,31 | 3,90 | 124,88 | 33,07 |
+| 2035 | 1,260 | 11,864 | −21,675 | 5,217 | −13,768 | 145,95 | 198,40 | 4,17 | 125,32 | 44,69 |
+| 2036 | 1,420 | 11,864 | −21,675 | 5,217 | −13,608 | 145,95 | 214,21 | 4,46 | 126,05 | 57,24 |
+| 2037 | 1,580 | 11,864 | −21,675 | 5,217 | −13,448 | 145,95 | 230,79 | 4,74 | 127,05 | 70,47 |
+
+| Choix | Déficit 2029 (%) | Dette 2032 (%) | Intérêts 2037 | Dette 2037 (%) | Résidu 2037 |
+|---|---:|---:|---:|---:|---:|
+| Sans vote | 5,65 | 133,81 | 285,19 | 152,14 | 232,69 |
+| Vote dès 2028 | 2,90 | 124,67 | 230,79 | 127,05 | 70,47 |
+| Vote en 2030 | 5,65 | 130,39 | 243,54 | 133,96 | 82,99 |
+| Vote dès 2028 sous stress | 3,46 | 127,75 | 301,33 | 137,34 | 150,69 |
+
+### P3 · Qui finance le redressement ?
+
+Protéger les ménages déjà indemnisés et les conventions de formation. Dès 2029, reprendre la moitié des 11 de baisse de C3S et de fiscalité foncière professionnelle au prorata du profil P3-12. Les établissements imposés perdent en trésorerie et la TVA supplémentaire déborde la compensation initiale. Suspendre les nouvelles implantations si les collectivités ne peuvent servir les droits acquis.
+
+| Année | Points CSG / TVA / pension | CSG nette | TVA nette | Pensions nettes | Reprises | Total min / central / max (Md€ 2026) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2028 | 3,0 / 4,0 / 0,0 | 32,26 | 28,07 | 0,00 | 0,00 | 52,98 / 60,33 / 64,79 |
+| 2029 | 6,0 / 8,0 / 0,0 | 64,03 | 56,14 | 0,00 | 5,50 | 110,13 / 125,67 / 134,97 |
+| 2030 | 10,0 / 11,0 / 0,0 | 105,56 | 77,19 | 0,00 | 5,50 | 160,74 / 188,25 / 204,30 |
+| 2031 | 10,0 / 11,0 / 0,0 | 105,56 | 77,19 | 0,00 | 5,50 | 160,74 / 188,25 / 204,30 |
+| 2032 | 10,0 / 11,0 / 0,0 | 105,56 | 77,19 | 0,00 | 5,50 | 160,74 / 188,25 / 204,30 |
+
+En 2029, pour 1 000 € de revenu d’activité assujetti, la CSG supplémentaire coûte 60 €. Pour 1 000 € d’achats hors taxe au taux normal, le supplément de TVA atteint 80 € si le vendeur le répercute intégralement.
+
+En 2029, le rendement direct de 125,67 Md€ 2026 s’accompagne d’un écart de PIB réel de −72,28 et d’un retour sur prélèvements de −32,09 Md€ 2026 par rapport à la vision initiale. La charge d’intérêts varie de −4,92 Md€ courants.
+
+Clore les travaux, dépollutions et ateliers de P3-02 en maintenant 0,40 de recherche. Porter l’entretien de 0,228 à 0,304 par an. Chaque cohorte ajoute 2 % des transferts de transition professionnelle de 2032. Le dividende reste adossé à la collecte carbone centrale.
+
+| Année | F | I | T | Recettes | Besoin | Vote net | Intérêts | Déficit (%) | Dette (%) | Résidu à 3 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 13,879 | 5,916 | 18,017 | 24,950 | 12,862 | 188,25 | 165,60 | 3,17 | 122,86 | 6,07 |
+| 2034 | 13,879 | 5,916 | 18,073 | 24,950 | 12,918 | 188,25 | 179,24 | 3,46 | 122,70 | 16,86 |
+| 2035 | 13,879 | 5,916 | 18,129 | 24,950 | 12,974 | 188,25 | 193,54 | 3,73 | 122,79 | 27,76 |
+| 2036 | 13,879 | 5,916 | 18,185 | 24,950 | 13,030 | 188,25 | 208,51 | 4,00 | 123,13 | 38,93 |
+| 2037 | 13,879 | 5,916 | 18,241 | 24,950 | 13,086 | 188,25 | 224,18 | 4,25 | 123,69 | 50,43 |
+
+| Choix | Déficit 2029 (%) | Dette 2032 (%) | Intérêts 2037 | Dette 2037 (%) | Résidu 2037 |
+|---|---:|---:|---:|---:|---:|
+| Sans vote | 5,80 | 133,95 | 292,48 | 155,18 | 259,86 |
+| Vote dès 2028 | 2,73 | 123,10 | 224,18 | 123,69 | 50,43 |
+| Vote en 2030 | 5,80 | 130,06 | 240,82 | 132,76 | 67,07 |
+| Vote dès 2028 sous stress | 3,42 | 126,87 | 299,63 | 136,44 | 147,78 |
+
+### P4 · Qui finance le redressement ?
+
+Préserver les relèves, les prestations d’autonomie et les taux de TVA. L’effort supplémentaire porte sur les revenus d’activité, y compris ceux des salariés dont les horaires ne baissent pas encore. L’avantage en temps se paie en revenu disponible. Si les recrutements ou la collecte échouent, différer les nouvelles branches et maintenir les tournées déjà assurées.
+
+| Année | Points CSG / TVA / pension | CSG nette | TVA nette | Pensions nettes | Reprises | Total min / central / max (Md€ 2026) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2028 | 6,0 / 0,0 / 0,0 | 64,03 | 0,00 | 0,00 | 0,00 | 49,71 / 64,03 / 72,11 |
+| 2029 | 12,0 / 0,0 / 0,0 | 125,94 | 0,00 | 0,00 | 0,00 | 93,71 / 125,94 / 143,75 |
+| 2030 | 17,0 / 0,0 / 0,0 | 175,60 | 0,00 | 0,00 | 0,00 | 125,40 / 175,60 / 203,03 |
+| 2031 | 17,0 / 0,0 / 0,0 | 175,60 | 0,00 | 0,00 | 0,00 | 125,40 / 175,60 / 203,03 |
+| 2032 | 17,0 / 0,0 / 0,0 | 175,60 | 0,00 | 0,00 | 0,00 | 125,40 / 175,60 / 203,03 |
+
+En 2029, pour 1 000 € de revenu d’activité assujetti, la CSG supplémentaire coûte 120 €. Pour 1 000 € d’achats hors taxe au taux normal, le supplément de TVA atteint 0 € si le vendeur le répercute intégralement.
+
+En 2029, le rendement direct de 125,94 Md€ 2026 s’accompagne d’un écart de PIB réel de −79,17 et d’un retour sur prélèvements de −35,15 Md€ 2026 par rapport à la vision initiale. La charge d’intérêts varie de −4,96 Md€ courants.
+
+Augmenter chaque année les dépenses de remplacement de 2 % du fonctionnement de P4-06 en 2032. Après les travaux initiaux de P4-03, consacrer chaque année 20 % de la tranche 2032 au renouvellement. Les promotions de 30 000, 48 000 puis 60 000 appelés par an forment un vivier glissant de cinq promotions antérieures. Compter cinq jours à 200 € par ancien et retrancher les 600 000 jours déjà financés. Éroder chaque année de 2 % du produit initial le rendement patrimonial de P4-12.
+
+| Année | F | I | T | Recettes | Besoin | Vote net | Intérêts | Déficit (%) | Dette (%) | Résidu à 3 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 19,588 | 5,552 | 12,714 | 33,204 | 4,650 | 175,60 | 166,38 | 3,17 | 122,91 | 6,19 |
+| 2034 | 19,891 | 5,552 | 12,714 | 32,804 | 5,353 | 175,60 | 180,03 | 3,45 | 122,67 | 16,55 |
+| 2035 | 20,194 | 5,552 | 12,714 | 32,404 | 6,056 | 175,60 | 194,35 | 3,74 | 122,76 | 28,06 |
+| 2036 | 20,467 | 5,552 | 12,714 | 32,004 | 6,729 | 175,60 | 209,38 | 4,02 | 123,13 | 40,11 |
+| 2037 | 20,722 | 5,552 | 12,714 | 31,604 | 7,384 | 175,60 | 225,14 | 4,30 | 123,74 | 52,48 |
+
+| Choix | Déficit 2029 (%) | Dette 2032 (%) | Intérêts 2037 | Dette 2037 (%) | Résidu 2037 |
+|---|---:|---:|---:|---:|---:|
+| Sans vote | 5,66 | 133,65 | 289,53 | 153,71 | 251,51 |
+| Vote dès 2028 | 2,68 | 123,48 | 225,14 | 123,74 | 52,48 |
+| Vote en 2030 | 5,66 | 130,46 | 241,19 | 132,46 | 68,53 |
+| Vote dès 2028 sous stress | 3,77 | 128,48 | 311,00 | 140,37 | 176,82 |
+
+Sources internes du calcul — modele-macro.json · simulation et scénarios §§ 1–4, 9–11, thème 12 variante de bascule fiscale et thème 03 variante de mobilisation territoriale. Les taux votés et les profils 2033–2037 sont des choix de simulation. Tout résidu positif reste à financer.
+
+## Qui supporte les votes de 2029 et 2030 ?
+
+**[Estimation ordre de grandeur]** Cas hypothétiques en euros 2026 par an, par rapport à chaque vision avant vote complémentaire. Les paniers restent fixes pour les ménages. Les tests de ventes des entreprises sont indépendants. Aucun de ces exemples ne s’ajoute aux comptes nationaux.
+
+| Ménage | Activité assujettie | Achats HT au taux normal | Pension de base |
+|---|---:|---:|---:|
+| Salarié modeste | 18000 | 6000 | 0 |
+| Couple biactif | 60000 | 18000 | 0 |
+| Petite pension garantie | 0 | 5000 | 12000 |
+| Retraité hors garantie | 0 | 10000 | 30000 |
+
+La CSG porte sur le revenu multiplié par (1 − hausse de CSG en fraction / (1 − 0,4)) à la puissance 0,1. Le ménage paie 80 % de la hausse de TVA sur son panier HT. Les minorations de pension s’additionnent dans la limite de chaque revalorisation. La petite pension récupère toute sa perte, l’autre aucune. La compensation moyenne du modèle ne se cumule pas avec cette garantie. Les montants excluent la perte de revenu liée au changement d’activité, les effets indirects sur les prestations et les impôts antérieurs.
+
+Le commerce vend 300 000 € HT avec une marge de 20 %, le fabricant 2 M€ avec une marge de 30 %. À coût unitaire fixe, les volumes suivent le rapport des prix TTC à la puissance −1,5. La perte de marge sur ventes disparues s’ajoute à la baisse du prix HT encaissé sur les ventes restantes. Seul le fabricant perd aussi un avantage net hypothétique de 40 000 € au prorata de la reprise votée dans P2 ou P3. Dans P3, ces 40 000 € visent la seule moitié déjà reprise.
+
+| Vote | Assiette / ventes perdues (%) | Salarié modeste | Couple biactif | Petite pension garantie | Retraité hors garantie | Commerce local | Fabricant imposé |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| P1 · 2029 | 1,61 / 5,71 | 1882 | 6177 | 240 | 480 | 6122 | 52240 |
+| P1 · 2030 | 2,84 / 9,23 | 3103 | 10185 | 400 | 800 | 9726 | 83292 |
+| P2 · 2029 | 0,51 / 9,23 | 1017 | 3231 | 400 | 1700 | 9726 | 100792 |
+| P2 · 2030 | 0,69 / 12,53 | 1387 | 4399 | 560 | 2020 | 13000 | 140471 |
+| P3 · 2029 | 1,05 / 7,50 | 1453 | 4714 | 320 | 640 | 7968 | 108113 |
+| P3 · 2030 | 1,81 / 10,07 | 2295 | 7476 | 440 | 880 | 10574 | 130633 |
+| P4 · 2029 | 2,21 / 0,00 | 2112 | 7041 | 0 | 0 | 0 | 0 |
+| P4 · 2030 | 3,28 / 0,00 | 2960 | 9866 | 0 | 0 | 0 | 0 |
+
+## Que différer si les recettes manquent en 2029 ?
+
+**[Estimation ordre de grandeur]** Sous stress, reporter à 2030 la moitié des crédits indiqués si les contrats restent révocables. Chaque report déplace le paiement d’un an. Il ne procure aucune économie permanente. Les recettes sectorielles sont supposées indépendantes des marchés reportés. Les montants directs et le PIB réel sont en Md€ 2026, les autres en Md€ courants.
+
+| Report | Crédits | Reporté | Δ PIB réel | Δ primaire | Écart à 3 % avant | Après |
+|---|---:|---:|---:|---:|---:|---:|
+| P1-12 · Différer les nouveaux chantiers. Les entreprises de travaux perdent des commandes. | 25,00 | 12,50 | −16,38 | 5,56 | 21,35 | 16,16 |
+| P2-03 · Repousser des commandes militaires. Les unités attendent leurs matériels. | 3,20 | 1,60 | −2,10 | 0,71 | 15,03 | 14,36 |
+| P3-02 · Décaler la réhabilitation des friches. Les bassins retenus attendent leurs ateliers. | 1,14 | 0,57 | −0,75 | 0,25 | 13,74 | 13,51 |
+| P4-06 · Différer les aides aux nouvelles branches. Les salariés attendent la réduction des horaires. | 0,48 | 0,24 | −0,10 | 0,21 | 25,19 | 24,98 |
+
+En 2030, les paiements reportés s’ajoutent aux crédits prévus. La variation de PIB combine le rebond des commandes et l’effet persistant du report. Les deux colonnes d’écart se rapportent au même scénario de stress en 2030.
+
+| Vision | Paiement supplémentaire | Δ PIB réel | Δ primaire | Écart à 3 % avant | Après |
+|---|---:|---:|---:|---:|---:|
+| P1 | 12,50 | 15,50 | −6,09 | −0,27 | 5,15 |
+| P2 | 1,60 | 1,98 | −0,78 | 6,93 | 7,62 |
+| P3 | 0,57 | 0,71 | −0,28 | −0,22 | 0,02 |
+| P4 | 0,24 | −0,00 | −0,26 | 27,21 | 27,47 |
+
+## Quel effort stabiliserait la dette après 2032 ?
+
+**[Estimation ordre de grandeur]** Chaque décision repart du vote central de 2032, indépendamment du report sous stress. Dès 2033, le Parlement retire chaque année un cinquième supplémentaire du plafond annuel. Celui-ci vaut la moitié des crédits de 2032 reconduits, ou dans P3 les 11 Md€ d’allègements moins la reprise déjà votée. Les engagements signés restent protégés. Sans crédits libres, l’écart initial demeure.
+
+Le gain direct réduit la demande selon les réponses du modèle pour les investissements ou les transferts, ces derniers servant aussi pour la reprise fiscale. La contribution européenne P1-18 reste intégralement hors demande intérieure, avec un effet nul sur le PIB français. Le calcul réintègre les pertes de prélèvements, puis les intérêts sur la dette révisée. Le primaire stabilisant vaut les intérêts plus l’ajustement stock-flux moins la dette de début d’année multipliée par la croissance nominale du PIB. Un écart positif mesure le manque pour maintenir le ratio de l’année précédente. Un écart négatif indique une marge. Le seuil de déficit de 3 % fait l’objet d’un calcul séparé. Les soldes et les écarts sont en Md€ courants.
+
+**P1-18 · Négocier une moindre contribution aux projets communs. Les partenaires européens doivent réduire les programmes ou apporter la différence. Sans accord, le gain tombe à zéro.** Plafond de 1,901 Md€ 2026 par an.
+
+| Année | Direct (Md€ 2026) | Δ primaire courant | Primaire obtenu | Primaire requis | Manque initial | Manque après décision | Écart à 3 % | Dette (% PIB) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 0,38 | 0,44 | 63,67 | 76,69 | 13,46 | 13,01 | −4,77 | 123,61 |
+| 2034 | 0,76 | 0,89 | 63,67 | 46,09 | −16,67 | −17,59 | 5,09 | 123,12 |
+| 2035 | 1,14 | 1,36 | 66,23 | 49,21 | −15,60 | −17,02 | 12,69 | 122,67 |
+| 2036 | 1,52 | 1,86 | 68,85 | 58,82 | −8,09 | −10,03 | 20,62 | 122,41 |
+| 2037 | 1,90 | 2,37 | 71,80 | 68,76 | −0,55 | −3,05 | 28,64 | 122,34 |
+
+**P2-03 · Renoncer à de nouvelles séries de matériels. Les fournisseurs perdent des marchés et les forces renouvellent moins vite leurs équipements. L’entretien reste financé.** Plafond de 4 Md€ 2026 par an.
+
+| Année | Direct (Md€ 2026) | Δ primaire courant | Primaire obtenu | Primaire requis | Manque initial | Manque après décision | Écart à 3 % | Dette (% PIB) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 0,80 | 0,38 | 39,62 | 42,55 | 1,82 | 2,93 | 21,81 | 124,75 |
+| 2034 | 1,60 | 0,76 | 40,17 | 46,92 | 5,93 | 6,75 | 32,35 | 124,93 |
+| 2035 | 2,40 | 1,21 | 40,68 | 57,74 | 16,90 | 17,07 | 43,51 | 125,38 |
+| 2036 | 3,20 | 1,74 | 40,98 | 69,24 | 28,83 | 28,27 | 55,48 | 126,10 |
+| 2037 | 4,00 | 2,36 | 41,34 | 80,24 | 40,29 | 38,90 | 68,02 | 127,06 |
+
+**P3-12 · Retirer le solde de l’allègement de C3S et de fiscalité foncière professionnelle. Les établissements imposés paient davantage. Les compensations aux ménages restent acquises.** Plafond de 5,5 Md€ 2026 par an.
+
+| Année | Direct (Md€ 2026) | Δ primaire courant | Primaire obtenu | Primaire requis | Manque initial | Manque après décision | Écart à 3 % | Dette (% PIB) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 1,10 | 1,03 | 53,37 | 44,41 | −8,53 | −8,95 | 5,02 | 122,85 |
+| 2034 | 2,20 | 1,87 | 53,80 | 47,52 | −5,65 | −6,27 | 14,95 | 122,68 |
+| 2035 | 3,30 | 2,71 | 54,66 | 56,67 | 3,44 | 2,01 | 24,92 | 122,73 |
+| 2036 | 4,40 | 3,60 | 55,85 | 66,38 | 12,97 | 10,53 | 35,08 | 123,00 |
+| 2037 | 5,50 | 4,55 | 57,35 | 76,41 | 22,58 | 19,07 | 45,45 | 123,47 |
+
+**P4-02 · Restreindre les nouveaux contrats de soutien industriel. Les exploitants financent la conversion ou reportent les travaux. Les prises de participation restent hors du calcul.** Plafond de 2,215 Md€ 2026 par an.
+
+| Année | Direct (Md€ 2026) | Δ primaire courant | Primaire obtenu | Primaire requis | Manque initial | Manque après décision | Écart à 3 % | Dette (% PIB) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2033 | 0,44 | 0,42 | 53,04 | 32,42 | −20,45 | −20,62 | 5,77 | 122,91 |
+| 2034 | 0,89 | 0,75 | 53,34 | 44,11 | −8,98 | −9,23 | 15,78 | 122,66 |
+| 2035 | 1,33 | 1,09 | 53,09 | 55,99 | 3,48 | 2,90 | 26,92 | 122,74 |
+| 2036 | 1,77 | 1,45 | 52,93 | 66,40 | 14,45 | 13,47 | 38,55 | 123,08 |
+| 2037 | 2,22 | 1,83 | 53,07 | 76,44 | 24,79 | 23,37 | 50,47 | 123,66 |
 
 ## Annexe de consolidation vérifiée
 

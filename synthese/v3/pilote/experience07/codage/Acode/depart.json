@@ -1,0 +1,26 @@
+{
+  "debut": "2026-12-28T13:04:16.312472+00:00",
+  "lot": "Acode",
+  "guide": "6d8e73248f83ee9a83b52cb88e6fe759fb91ae770dfdd3fbfcf35985c68a73d2",
+  "paquet": "43d930d2825c5fc44dcddc72e8ea2652da0c28c8b039c793619f5be10e9ba8b2",
+  "demande": "gpt-6.3-astra",
+  "entree": "c7b99110bf17b17ebed13afb5460e71af7cd2ce856bbeaf67ff84daa3c04e9fc",
+  "options": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--skip-git-repo-check",
+    "--no-subagents",
+    "--web-search",
+    "disabled",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--model",
+    "gpt-6.3-astra",
+    "--effort",
+    "high",
+    "-"
+  ]
+}

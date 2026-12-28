@@ -1,0 +1,402 @@
+{
+  "version": "V3-0.1",
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "seed": "visions-france-v3-r4-double-eval-20261225",
+  "univers": "Découverte des trois thèmes pilotes exclusivement. Toute fiche retenue est lue intégralement.",
+  "ordre": "SHA256 UTF-8 de seed|cle_strate|id_fiche croissant, puis id. Premier plafond(n/5) par marge et global.",
+  "complement": "Recensement intégral incluant strates rares, intersections, F3 et candidatures Niveau 2 des deux lectures.",
+  "axes": [
+    "acteur_id",
+    "millesime_source",
+    "pole_navigation",
+    "mode_v2"
+  ],
+  "strates": {
+    "acteur_id|dlf": {
+      "ordre": [
+        "Pddb291a0e8",
+        "Pb60e7d6c60",
+        "P8f1945a6f8"
+      ],
+      "aleatoire": [
+        "Pddb291a0e8"
+      ],
+      "rare": true,
+      "retenus": [
+        "Pddb291a0e8",
+        "Pb60e7d6c60",
+        "P8f1945a6f8"
+      ]
+    },
+    "acteur_id|horizons": {
+      "ordre": [
+        "P0e7fc95b2c",
+        "P84ddd13a29"
+      ],
+      "aleatoire": [
+        "P0e7fc95b2c"
+      ],
+      "rare": true,
+      "retenus": [
+        "P0e7fc95b2c",
+        "P84ddd13a29"
+      ]
+    },
+    "acteur_id|lfi": {
+      "ordre": [
+        "Pd4405f2b56",
+        "P71688e9ef1",
+        "P6854b3ed6a"
+      ],
+      "aleatoire": [
+        "Pd4405f2b56"
+      ],
+      "rare": true,
+      "retenus": [
+        "Pd4405f2b56",
+        "P71688e9ef1",
+        "P6854b3ed6a"
+      ]
+    },
+    "acteur_id|lr": {
+      "ordre": [
+        "P7a510b2295"
+      ],
+      "aleatoire": [
+        "P7a510b2295"
+      ],
+      "rare": true,
+      "retenus": [
+        "P7a510b2295"
+      ]
+    },
+    "acteur_id|nouvelle-energie": {
+      "ordre": [
+        "Pe4b4ce0410",
+        "P05a0fa53dc",
+        "P6043c6b555"
+      ],
+      "aleatoire": [
+        "Pe4b4ce0410"
+      ],
+      "rare": true,
+      "retenus": [
+        "Pe4b4ce0410",
+        "P05a0fa53dc",
+        "P6043c6b555"
+      ]
+    },
+    "acteur_id|pcf": {
+      "ordre": [
+        "P71c70af977",
+        "P6bda350eb5"
+      ],
+      "aleatoire": [
+        "P71c70af977"
+      ],
+      "rare": true,
+      "retenus": [
+        "P71c70af977",
+        "P6bda350eb5"
+      ]
+    },
+    "acteur_id|ps": {
+      "ordre": [
+        "Pacd2a02c40"
+      ],
+      "aleatoire": [
+        "Pacd2a02c40"
+      ],
+      "rare": true,
+      "retenus": [
+        "Pacd2a02c40"
+      ]
+    },
+    "acteur_id|reconquete": {
+      "ordre": [
+        "Pe6424d1c0c",
+        "Peda1e0a9cb"
+      ],
+      "aleatoire": [
+        "Pe6424d1c0c"
+      ],
+      "rare": true,
+      "retenus": [
+        "Pe6424d1c0c",
+        "Peda1e0a9cb"
+      ]
+    },
+    "acteur_id|renaissance": {
+      "ordre": [
+        "P5ba579578a"
+      ],
+      "aleatoire": [
+        "P5ba579578a"
+      ],
+      "rare": true,
+      "retenus": [
+        "P5ba579578a"
+      ]
+    },
+    "global": {
+      "ordre": [
+        "P6854b3ed6a",
+        "P0e7fc95b2c",
+        "Pddb291a0e8",
+        "Pb60e7d6c60",
+        "Pacd2a02c40",
+        "P71688e9ef1",
+        "Pd4405f2b56",
+        "Pe4b4ce0410",
+        "P71c70af977",
+        "P84ddd13a29",
+        "P5ba579578a",
+        "P8f1945a6f8",
+        "P6043c6b555",
+        "P05a0fa53dc",
+        "Pe6424d1c0c",
+        "P6bda350eb5",
+        "Peda1e0a9cb",
+        "P7a510b2295"
+      ],
+      "aleatoire": [
+        "P6854b3ed6a",
+        "P0e7fc95b2c",
+        "Pddb291a0e8",
+        "Pb60e7d6c60"
+      ],
+      "rare": false,
+      "retenus": [
+        "P6854b3ed6a",
+        "P0e7fc95b2c",
+        "Pddb291a0e8",
+        "Pb60e7d6c60",
+        "Pacd2a02c40",
+        "P71688e9ef1",
+        "Pd4405f2b56",
+        "Pe4b4ce0410",
+        "P71c70af977",
+        "P84ddd13a29",
+        "P5ba579578a",
+        "P8f1945a6f8",
+        "P6043c6b555",
+        "P05a0fa53dc",
+        "Pe6424d1c0c",
+        "P6bda350eb5",
+        "Peda1e0a9cb",
+        "P7a510b2295"
+      ]
+    },
+    "millesime_source|2027": {
+      "ordre": [
+        "P7a510b2295",
+        "Pddb291a0e8",
+        "P6bda350eb5",
+        "P84ddd13a29",
+        "P05a0fa53dc",
+        "Pd4405f2b56",
+        "P5ba579578a",
+        "Peda1e0a9cb",
+        "P6043c6b555",
+        "Pb60e7d6c60",
+        "P0e7fc95b2c",
+        "P8f1945a6f8",
+        "Pe4b4ce0410",
+        "Pe6424d1c0c",
+        "P6854b3ed6a",
+        "P71688e9ef1"
+      ],
+      "aleatoire": [
+        "P7a510b2295",
+        "Pddb291a0e8",
+        "P6bda350eb5",
+        "P84ddd13a29"
+      ],
+      "rare": false,
+      "retenus": [
+        "P7a510b2295",
+        "Pddb291a0e8",
+        "P6bda350eb5",
+        "P84ddd13a29",
+        "P05a0fa53dc",
+        "Pd4405f2b56",
+        "P5ba579578a",
+        "Peda1e0a9cb",
+        "P6043c6b555",
+        "Pb60e7d6c60",
+        "P0e7fc95b2c",
+        "P8f1945a6f8",
+        "Pe4b4ce0410",
+        "Pe6424d1c0c",
+        "P6854b3ed6a",
+        "P71688e9ef1"
+      ]
+    },
+    "millesime_source|votes_declaratif": {
+      "ordre": [
+        "P71c70af977",
+        "Pacd2a02c40"
+      ],
+      "aleatoire": [
+        "P71c70af977"
+      ],
+      "rare": true,
+      "retenus": [
+        "P71c70af977",
+        "Pacd2a02c40"
+      ]
+    },
+    "mode_v2|hors_spectre": {
+      "ordre": [
+        "Peda1e0a9cb",
+        "P6043c6b555",
+        "P71688e9ef1",
+        "P6bda350eb5",
+        "P7a510b2295"
+      ],
+      "aleatoire": [
+        "Peda1e0a9cb"
+      ],
+      "rare": true,
+      "retenus": [
+        "Peda1e0a9cb",
+        "P6043c6b555",
+        "P71688e9ef1",
+        "P6bda350eb5",
+        "P7a510b2295"
+      ]
+    },
+    "mode_v2|hybride_pondere": {
+      "ordre": [
+        "Pd4405f2b56"
+      ],
+      "aleatoire": [
+        "Pd4405f2b56"
+      ],
+      "rare": true,
+      "retenus": [
+        "Pd4405f2b56"
+      ]
+    },
+    "mode_v2|unique": {
+      "ordre": [
+        "P0e7fc95b2c",
+        "P05a0fa53dc",
+        "Pe6424d1c0c",
+        "Pe4b4ce0410",
+        "P71c70af977",
+        "Pddb291a0e8",
+        "P84ddd13a29",
+        "Pb60e7d6c60",
+        "P8f1945a6f8",
+        "P5ba579578a",
+        "Pacd2a02c40",
+        "P6854b3ed6a"
+      ],
+      "aleatoire": [
+        "P0e7fc95b2c",
+        "P05a0fa53dc",
+        "Pe6424d1c0c"
+      ],
+      "rare": false,
+      "retenus": [
+        "P0e7fc95b2c",
+        "P05a0fa53dc",
+        "Pe6424d1c0c",
+        "Pe4b4ce0410",
+        "P71c70af977",
+        "Pddb291a0e8",
+        "P84ddd13a29",
+        "Pb60e7d6c60",
+        "P8f1945a6f8",
+        "P5ba579578a",
+        "Pacd2a02c40",
+        "P6854b3ed6a"
+      ]
+    },
+    "pole_navigation|Europe et frontières": {
+      "ordre": [
+        "P6bda350eb5",
+        "P6043c6b555",
+        "Pb60e7d6c60",
+        "P71688e9ef1"
+      ],
+      "aleatoire": [
+        "P6bda350eb5"
+      ],
+      "rare": true,
+      "retenus": [
+        "P6bda350eb5",
+        "P6043c6b555",
+        "Pb60e7d6c60",
+        "P71688e9ef1"
+      ]
+    },
+    "pole_navigation|Économie, travail et finances": {
+      "ordre": [
+        "Pd4405f2b56",
+        "P5ba579578a",
+        "Pddb291a0e8",
+        "P6854b3ed6a",
+        "Pacd2a02c40",
+        "P71c70af977",
+        "P05a0fa53dc",
+        "P84ddd13a29",
+        "Peda1e0a9cb",
+        "P0e7fc95b2c",
+        "Pe6424d1c0c",
+        "P8f1945a6f8",
+        "P7a510b2295",
+        "Pe4b4ce0410"
+      ],
+      "aleatoire": [
+        "Pd4405f2b56",
+        "P5ba579578a",
+        "Pddb291a0e8"
+      ],
+      "rare": false,
+      "retenus": [
+        "Pd4405f2b56",
+        "P5ba579578a",
+        "Pddb291a0e8",
+        "P6854b3ed6a",
+        "Pacd2a02c40",
+        "P71c70af977",
+        "P05a0fa53dc",
+        "P84ddd13a29",
+        "Peda1e0a9cb",
+        "P0e7fc95b2c",
+        "Pe6424d1c0c",
+        "P8f1945a6f8",
+        "P7a510b2295",
+        "Pe4b4ce0410"
+      ]
+    }
+  },
+  "doubles": [
+    "P05a0fa53dc",
+    "P0e7fc95b2c",
+    "P5ba579578a",
+    "P6043c6b555",
+    "P6854b3ed6a",
+    "P6bda350eb5",
+    "P71688e9ef1",
+    "P71c70af977",
+    "P7a510b2295",
+    "P84ddd13a29",
+    "P8f1945a6f8",
+    "Pacd2a02c40",
+    "Pb60e7d6c60",
+    "Pd4405f2b56",
+    "Pddb291a0e8",
+    "Pe4b4ce0410",
+    "Pe6424d1c0c",
+    "Peda1e0a9cb"
+  ],
+  "paquets_sha256": {
+    "18": "b74fcb4db67e7f66df0f9c38da37be49240ba84837ca22333610a32424b6ed58",
+    "01": "98ace402968becd8264bc3735509b0bd15164d6ec7cd55ead2f6927df61db5cc",
+    "06": "773778fb54515b0360bba4190eaf52e19ba2506a062498bf09bcadb469ef7c9b"
+  },
+  "guide_sha256": "8ee28915007b2f37d6943f76165f86d54a492d4c3639855f8bb2594cd87ce9d1"
+}

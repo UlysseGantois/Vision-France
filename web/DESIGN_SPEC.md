@@ -1,5 +1,17 @@
 # Visions France V2 · Spécification de lecture et de navigation
 
+> **Cible du pilote V3-1a, hors application publiée.** Le [plan du porteur](../synthese/v3/PLAN_V3-1.md) et les [conditions de migration](../synthese/v3/IMPACTS_V3-1.md) régissent le démonstrateur. Les parcours V2 ci-dessous documentent l’existant. Les règles de score partisan et de choix unique de la V2 ne s’imposent pas à la comparaison exploratoire.
+
+## Démonstrateur V3-1a · Comprendre avant de choisir
+
+- Ouvrir sur une situation précise. Montrer la décision en jeu, son bénéficiaire et ce qui arrive en cas de refus. Donner le même accès à chaque réponse et à sa meilleure objection. Garder l’inventaire complet et les cas non examinés accessibles depuis la situation. Aucun choix précoché ni mise en avant de la recommandation interne.
+- Distinguer « Comparer ces options » et « Ajouter à mon programme ». Le prototype autorise l’exploration de plusieurs réponses par thème, sans écrire dans le panier. Montrer la relation avec un libellé et une condition concrète. Un conflit de ressources peut disparaître si les ressources changent. Une incompatibilité de droits peut subsister. La compatibilité non vérifiée reste visible.
+- Utiliser des cases de même taille, des textes courts et des symboles également lisibles sans couleur. Un pourcentage descriptif précise exactement ce qui est compté, avec effectif, dénominateur, période et inconnues. Aucun calcul de proximité implicite, podium ou note d’intensité. Distinguer rapprochement documenté, analogie hypothétique et divergence. Chaque énoncé mène à la source ou à la limite du raisonnement.
+- Les lettres changent de sens selon le thème. Une famille transversale peut relier plusieurs options sans dicter de scénario P1–P4. Décrire le compromis du scénario s’il contredit l’intuition donnée par son titre.
+- Vérifier au clavier et sur mobile que le lecteur retrouve une autre décision, sa conséquence et la source, puis l’inventaire. Tester si le lecteur distingue une hypothèse d’un droit applicable et sait qu’aucun montant ne résulte d’une comparaison. Distinguer recette technique et test de compréhension auprès de personnes.
+
+## Référence V2
+
 **Phase 0 · Proposition soumise à validation avant implémentation.** La phase 1 organise les parcours et les indicateurs du corpus analytique. La phase 2 valide les sources et les rattachements politiques. Les fonctions marquées **phase 3** deviennent visibles après cette validation. En phase 1, omettre leurs commandes et leurs libellés, y compris à l’accueil. Aucun écran d’attente pour une fonction future.
 
 La première lecture doit permettre de répondre à trois questions. Que change cette option dans la vie des gens ? Qui en bénéficie et qui en supporte le coût ou le risque ? Qu’est-ce qui pourrait la faire échouer ? Un coût élevé ne retire jamais une option de la comparaison. Les preuves, les objections et les hypothèses restent accessibles depuis le passage concerné.

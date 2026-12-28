@@ -104,17 +104,17 @@ def transferable_budget(card, amounts):
         return None
     tb = link.get("transfert_budgetaire") or {}
     statut = tb.get("statut")
+    if statut not in ("integral_transferable", "partiel_identifie"):
+        return None
+    # Même contrôle des mécanismes et des montants à la lecture et à la validation.
+    try:
+        verify_alignment(link, amounts, theme_id=card.get("theme_id"),
+                         n_measures=len(card["mesures_phares"]) if "mesures_phares" in card else None)
+    except ValueError:
+        return None
     if statut == "integral_transferable":
-        parts = link["ponderation_variantes"]
-        if (link["mode"] != "unique" or len(parts) != 1 or parts[0]["poids_pct"] != 100
-                or not (tb.get("perimetre_identique") and tb.get("financements_documentes") and tb.get("calibrage_comparable"))):
-            return None
-        vid = parts[0]["variante_id"]
+        vid = link["ponderation_variantes"][0]["variante_id"]
         b = amounts[vid]
-        manifest_mechs = set(b.get("_mecanismes") or [])
-        covered_mechs = set(tb.get("mecanismes_couverts") or [])
-        if not covered_mechs or (manifest_mechs and covered_mechs != manifest_mechs):
-            return None
         dep = {lvl: Decimal(str(b[f"depenses_{lvl}"])) for lvl in LEVELS}
         rec = {lvl: Decimal(str(b[f"recettes_{lvl}"])) for lvl in LEVELS}
         solde = {lvl: rec[lvl] - dep[opp] for lvl, opp in zip(LEVELS, reversed(LEVELS))}
@@ -220,22 +220,21 @@ def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qu
                 "integral_transferable exige périmètre, financements, calibrage et mécanismes documentés")
         vid = parts[0]["variante_id"]
         manifest_mechs = set(amounts[vid].get("_mecanismes") or [])
-        if manifest_mechs:
-            unknown = covered_mechs - manifest_mechs
-            missing = manifest_mechs - covered_mechs
-            require(not unknown,
-                    f"integral_transferable : mécanisme(s) inconnu(s) du manifeste de '{vid}' : {sorted(unknown)}")
-            require(not missing,
-                    f"integral_transferable exige une couverture exhaustive des mécanismes de '{vid}' "
-                    f"(manquants : {sorted(missing)} ; utiliser partiel_identifie pour une couverture partielle)")
+        require(manifest_mechs, f"Référentiel des mécanismes absent ou vide pour '{vid}'")
+        unknown = covered_mechs - manifest_mechs
+        missing = manifest_mechs - covered_mechs
+        require(not unknown,
+                f"integral_transferable : mécanisme(s) inconnu(s) du manifeste de '{vid}' : {sorted(unknown)}")
+        require(not missing,
+                f"integral_transferable exige une couverture exhaustive des mécanismes de '{vid}' "
+                f"(manquants : {sorted(missing)} ; utiliser partiel_identifie pour une couverture partielle)")
         require(table is None, "integral_transferable n'utilise pas de table externe partielle")
     elif statut == "partiel_identifie":
         require(len(covered_mechs) >= 1, "partiel_identifie exige mecanismes_couverts")
         allowed_mechs = {m for vid in weights for m in (amounts[vid].get("_mecanismes") or [])}
-        if allowed_mechs:
-            unknown_partial = covered_mechs - allowed_mechs
-            require(not unknown_partial,
-                    f"partiel_identifie : mécanisme(s) absent(s) des variantes couvertes : {sorted(unknown_partial)}")
+        unknown_partial = covered_mechs - allowed_mechs
+        require(not unknown_partial,
+                f"partiel_identifie : mécanisme(s) absent(s) des variantes couvertes : {sorted(unknown_partial)}")
         if table is not None:
             lignes = table["lignes"]
             require(len(lignes) >= 1, "Table externe réconciliée sans ligne")
@@ -247,10 +246,9 @@ def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qu
                         f"Table externe R1 : variante '{vid}' absente des ponderation_variantes couvertes")
                 require(mech in covered_mechs,
                         f"Table externe R1 : mécanisme '{mech}' absent de transfert_budgetaire.mecanismes_couverts")
-                manifest_mechs = amounts[vid].get("_mecanismes")
-                if manifest_mechs:
-                    require(mech in manifest_mechs,
-                            f"Table externe R1 : mécanisme '{mech}' introuvable dans le manifeste de '{vid}'")
+                manifest_mechs = amounts[vid].get("_mecanismes") or []
+                require(mech in manifest_mechs,
+                        f"Table externe R1 : mécanisme '{mech}' introuvable dans le manifeste de '{vid}'")
                 pair = (vid, mech)
                 require(pair not in seen_mech_pairs,
                         f"Table externe R1 : double compte détecté sur ({vid}, {mech})")

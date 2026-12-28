@@ -21,6 +21,7 @@
       "D1_redaction_dossier_md",
       "D1_fix_dossier_md",
       "quality_gate",
+      "evaluateur_aveugle",
       "jury_editorial",
       "D2_extraction_manifest",
       "complement_search",
@@ -139,6 +140,13 @@
       "search": false,
       "description": "Contre-audit technique/méthodologique intermédiaire et porte Go/No-Go (distinct de jury_editorial en xhigh)."
     },
+    "evaluateur_aveugle": {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "write_access": false,
+      "search": false,
+      "description": "Examen qualitatif symétrique sur paquet anonymisé. Aucun outil, aucun fichier supplémentaire, aucun jugement de préférence politique."
+    },
     "jury_editorial": {
       "model": "gpt-6.3-astra",
       "effort": "xhigh",
@@ -209,6 +217,7 @@
     "architecte-variantes": "architecte_variantes",
     "avocat-du-diable": "critique",
     "quality-gate": "quality_gate",
+    "evaluateur-aveugle": "evaluateur_aveugle",
     "jury-editorial": "jury_editorial",
     "analyste-alignement": "analyste_alignement",
     "collecteur-programme": "collecteur_programme",

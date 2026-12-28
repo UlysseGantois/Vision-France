@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-25",
+  "phase": "V3-0",
+  "version": "V3-0.2",
+  "decision_anterieure": "../decision.json",
+  "gel": "cffc18b1f127f000734481129842c5ae176699cc",
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "r4": {
+    "statut": "FAIL",
+    "rapport_formel": "accord.json",
+    "sha256": "4032f9746292677b8d6266d0d8f183eb6462a0afabedfe4c14229d04ae17ad64",
+    "paires_conformes": 18,
+    "mesures": 60,
+    "accord_brut_pct": 88.33333333333333,
+    "kappa_cohen": 0.8111510791366906,
+    "r1": {"accord_brut_pct": 94.44444444444444, "kappa_cohen": 0.8524590163934426},
+    "mae_masses_pts": 15.166666666666666,
+    "biais_absolu_max_strates_eligibles_pts": 6.428571428571429,
+    "seuils_non_respectes": ["mae_masses", "desaccord_bloquant_f3_ou_r1"],
+    "desaccords_bloquants": {"F3": [], "R1": ["P8f1945a6f8"], "niveau2": ["P7a510b2295", "Pd4405f2b56"]},
+    "avis_tiers": "arbitrages.json",
+    "fiches_relues_par_tiers": 18,
+    "validation_humaine": null,
+    "prochaine_reprise": "Arbitrer tous les écarts, réviser et figer le guide puis reprendre les deux lectures intégrales.",
+    "reevaluation_suivante_lancee": false
+  },
+  "rejeu": "executions.json",
+  "exploratoire_version_anterieure_uniquement": "../accord-sonnet.json",
+  "plan": "synthese/v3/plan-pilote-v3-1.json",
+  "plan_approuve": false,
+  "ajouts_autorises": 0,
+  "go_v3_1": false,
+  "validation_externe_ouverte": false,
+  "controle_local": {
+    "prefixe": "uv run --no-sync",
+    "codes_sortie": {
+      "python scripts/validate_manifests.py --strict-all --strict-urls": 0,
+      "python scripts/validate_politique.py --full": 0,
+      "python scripts/check_synthese.py": 0,
+      "python scripts/passage_budgetaire.py": 0,
+      "python scripts/simulate_macro_trajectories.py": 0,
+      "python scripts/aggregate_audit.py": 0,
+      "pytest": 0,
+      "npm.cmd --prefix web test": 0,
+      "npm.cmd --prefix web run build": 0,
+      "npm.cmd --prefix web run build:cf": 0
+    },
+    "tests_python_reussis": 337,
+    "tests_web_reussis": 30,
+    "baseline_sha256_octets": "5218d762669dc8bae99ec7fac638a1d75c836ff578d26896b25e18171188e486"
+  }
+}

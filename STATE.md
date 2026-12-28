@@ -1,6 +1,6 @@
-# Visions France · État du projet au 25 décembre 2026
+# Visions France · État du projet au 28 décembre 2026
 
-**L’application permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** La référence factuelle de la branche active `feat/v3-extension-spectre` (`cf07fdf`) est gelée automatiquement dans [synthese/v3/baseline_ref.json](synthese/v3/baseline_ref.json). La **Phase V3-−1 (pré-requis bloquants R1–R7)** est en cours d’exécution selon [ROADMAP.md](ROADMAP.md).
+**L’application permet de comparer quatre scénarios analytiques, d’explorer les positions sourcées de dix acteurs politiques sur 18 thèmes et de composer ou mixer une sélection libre.** La [référence historique](synthese/v3/baseline_ref.json) de la branche `feat/v3-extension-spectre` est gelée à `cf07fdf`. Après la clôture des prérequis R1–R7 au jalon `8df777d` et la consolidation de 01, 12 et de la synthèse, le porteur a [clos la campagne méthodologique V3-0.1 à .07](synthese/v3/CLOTURE_V3-0.md).
 
 [Guide de lecture](README.md) · [Reproduire les contrôles](TECHNICAL.md) · [Comprendre les versions](HISTORIQUE.md)
 
@@ -8,9 +8,9 @@
 
 ### Trois verdicts indépendants à ne jamais confondre
 
-1. **Validation éditoriale des dossiers** : **16 dossiers `SOLID` et 2 dossiers `A_RENFORCER`** (`01-energie-climat` à `3,6/5` et `12-fiscalite-finances-publiques` à `3,8/5`), pour une moyenne de **`4,03/5`**.
+1. **Validation éditoriale des dossiers** — Les 18 dossiers sont classés `SOLID`, pour une moyenne de **4,07/5**. Les deux nouveaux avis, [énergie](synthese/jury/01-energie-climat.json) et [fiscalité](synthese/jury/12-fiscalite-finances-publiques.json), attribuent chacun 4/5.
 2. **Intégrité technique de la simulation `P1`–`P4`** : les 4 scénarios, leurs 72 choix, les 7 corrections (`SEC01`–`SEC05`, `DC01`–`DC02`) et les 109 conditions suspensives se réconcilient arithmétiquement.
-3. **Soutenabilité macroéconomique et revue globale** : la revue de synthèse [synthese/jury/synthese.json](synthese/jury/synthese.json) conclut **`A_RENFORCER`** (édition marquée `provisoire`, 3 défauts majeurs sur la ventilation 30/35/35, le calendrier linéaire civil et l’absence de couverture chiffrée complète de l’écart aux 3 % en 2029). Le [jury global de financement](synthese/jury/global.json) antérieur reste archivé (`SOLID`).
+3. **Soutenabilité macroéconomique** — La revue de synthèse conclut à **`SOLID`**. Le [jury de synthèse](synthese/jury/synthese.json) évalue la démonstration. La dette augmente encore dans les quatre trajectoires centrales. Le [jury global de financement](synthese/jury/global.json) reste archivé.
 
 ### Les dossiers sont étayés, les coûts restent des ordres de grandeur
 
@@ -34,12 +34,14 @@ Les quatre programmes n’activent aucun conflit bloquant dans la [matrice](synt
 
 | Programme | Déficit 2029 | Déficit 2032 | Dette 2032 (central) | Dette 2032 (+100 pb) |
 |---|---:|---:|---:|---:|
-| P1 · Investir et protéger ensemble en Europe | 6,20 | 7,70 | **135,02** | 137,44 |
-| P2 · Liberté de produire, autorité de l’État | 5,63 | 6,53 | **133,81** | 136,19 |
-| P3 · Changer de métier sans quitter son territoire | 5,79 | 7,05 | **133,59** | 135,97 |
-| P4 · Partager le temps et préserver les lieux de vie | 5,71 | 6,84 | **133,66** | 136,04 |
+| P1 · Investir et protéger ensemble en Europe | 6,06 | 7,90 | **135,58** | 138,00 |
+| P2 · Liberté de produire, autorité de l’État | 5,65 | 6,52 | **133,81** | 136,20 |
+| P3 · Changer de métier sans quitter son territoire | 5,80 | 7,12 | **133,95** | 136,33 |
+| P4 · Partager le temps et préserver les lieux de vie | 5,66 | 6,84 | **133,65** | 136,02 |
 
-Le choc de taux touche les nouveaux emprunts de l’État et la dette renouvelée à échéance. Dans les quatre trajectoires centrales, le déficit dépasse largement 3 % du PIB en 2029 (5,63 à 6,20 %) et 2032 (6,53 à 7,70 %), et la dette continue de progresser en 2032 sans stabilisation acquise.
+Le choc de taux touche les nouveaux emprunts et la dette renouvelée à échéance. Sans vote complémentaire, le déficit atteint 5,65 à 6,06 % du PIB en 2029 et 6,52 à 7,90 % en 2032.
+
+Les [arbitrages jusqu’en 2037](synthese/scenarios-globaux.md#arbitrages-complémentaires-de-2029-à-2037) donnent un déficit de 2,68 à 2,90 % en 2029 après vote et de 3,42 à 3,77 % sous stress. Les barèmes testés atteignent dans certains cas 17 points supplémentaires de CSG sur les revenus d’activité ou 14 points de TVA au taux normal dès 2030. Les effets extrapolés restent très incertains. Après le vote initial et son renforcement, il manque encore 31,29 à 70,47 Md€ courants pour revenir à 3 % en 2037. Une décision supplémentaire par vision est testée séparément au regard de la stabilisation du ratio de dette.
 
 ## Ce qui a été vérifié
 
@@ -65,8 +67,16 @@ Une redirection ou un code 200 ne démontre pas que la source valide le propos ;
 
 - **Instantané de référence `cf07fdf`** — `pytest -q` : **189 PASS** ; `npm.cmd --prefix web test` : **29 PASS** ; `validate_politique.py --full` : **PASS** (10 acteurs, 180 fiches, 207 URL distinctes sans contrôle HTTP) ; `check_synthese.py` : échoue sur l’empreinte unique mélangeant corpus et `AGENTS.md` (résolu par la séparation en 4 empreintes de Phase V3-−1).
 
-## Priorités en cours (Phase V3-−1)
+- **Consolidation avant V3-0** — Les 18 manifestes, 180 fiches, quatre programmes et empreintes passent les contrôles. Les 241 tests Python et 30 tests web réussissent, ainsi que les builds locaux Vite et Cloudflare. Le [contre-audit GPT](synthese/v3/contre-audit-consolidation.json) précise les calculs vérifiés. Le relevé HTTP reste celui du 24 décembre.
 
-1. **Lever intégralement les 7 pré-requis bloquants R1–R7** ([ROADMAP.md](ROADMAP.md) § 1) sans modifier les 72 variantes historiques pendant V3-−1.
-2. **Arbitrage humain consigné sur les réserves historiques (`01`, `12`, `synthese`)** : une passe éditoriale et macro dédiée devra **consolider `01-energie-climat`, `12-fiscalite-finances-publiques` et `synthese/jury/synthese.json` après clôture de V3-−1 et avant l’ouverture de V3-0** (hors périmètre immédiat de R1–R7).
-3. **Valider les 4 empreintes, le registre `D001`–`D113`, la migration atomique R2 des 180 fiches et le build Cloudflare fail-fast** avant la porte Go/No-Go finale de V3-−1.
+## Clôture méthodologique et prochaine décision
+
+Sur 27 mesures ciblées, l’[expérience interne V3-0.7](synthese/v3/pilote/experience07/rapport.md) relève un seul accord strict. En admettant les inférences, les deux lecteurs retiennent la même variante unique pour 12 mesures. Le porteur a tranché les [quatre questions de méthode](synthese/v3/pilote/experience07/arbitrages.json) dans les [décisions du 28 décembre](synthese/v3/CLOTURE_V3-0.md) (A/A/B/A). L’IA peut aider à rédiger une comparaison qualitative par mesure. Tout rattachement à une vision demande une vérification humaine.
+
+Le [diagnostic V3-0.6](synthese/v3/pilote/diagnostic06/rapport.md) confirme l’échec de V3-0.2 au [protocole R4](politique/protocole_v3.json). Les comparaisons officielles de V3-0.3 à V3-0.5 et la publication de scores partisans restent suspendues. Les 45 fiches de validation externe restent fermées.
+
+Le [diagnostic V3-0.8](synthese/v3/pilote/diagnostic08/rapport.md) du 28 décembre 2026, repris depuis `f2048c6`, couvre 18 thèmes, 108 paires, 72 retraits et 72 choix de P1–P4. Le porteur a clos V3-0 et [consigné ses décisions](synthese/v3/pilote/diagnostic08/arbitrages.json). L’étude européenne examinera au niveau 2 la priorité donnée au mandat national après un refus. Le minimum de pension reste à examiner comme droit transversal ou vision distincte. Pour les barrages, l’étude distinguera le titre d’exploitation de l’accès commercial. La présentation de la censure est maintenue à titre provisoire.
+
+Pour la file d’attente (FILE), le porteur a reformulé la question. Il s’agit de comparer, dans les soins et la justice, l’ordre ordinaire, la dernière chance, le délai maximal et la latitude locale. Le choix de la priorité revient au citoyen. La lecture commencera par un arbitrage vécu, avec accès à toutes les options et à leurs sources.
+
+**Le [plan V3-1](synthese/v3/PLAN_V3-1.md) est approuvé. Le porteur doit encore demander explicitement le [lancement de V3-1a](synthese/v3/PROMPT_V3-1a.md) en nouvelle session.** Le pilote européen inclura onze paires de contrôle. Après son bilan, le porteur décidera du passage à V3-1b, consacré aux retraites (06) puis à l’énergie (01). Toute modification du catalogue publié exige une décision distincte.

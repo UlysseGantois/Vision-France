@@ -1,0 +1,164 @@
+{
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "usage": "Étalonnage technique des cas témoins. Aucune notation ni décision R4.",
+  "commande": "uv run --no-sync python scripts/v30_temoins.py",
+  "effectif": 27,
+  "cas_obligatoires": [
+    "02-industrie-souverainete::nouvelle-energie",
+    "06-travail-retraites::lr",
+    "06-travail-retraites::rn"
+  ],
+  "controles_r1": {
+    "01-energie-climat::rn": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "02-industrie-souverainete::nouvelle-energie": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true,
+      "reprise_rejetee_meme_sans_verrou_r2": true
+    },
+    "02-industrie-souverainete::reconquete": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "04-transports-mobilites::dlf": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "04-transports-mobilites::horizons": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "04-transports-mobilites::lr": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "04-transports-mobilites::nouvelle-energie": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "04-transports-mobilites::reconquete": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "04-transports-mobilites::rn": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "05-logement-urbanisme::lr": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "06-travail-retraites::lr": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true,
+      "reprise_rejetee_meme_sans_verrou_r2": true
+    },
+    "06-travail-retraites::rn": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true,
+      "reprise_rejetee_meme_sans_verrou_r2": true
+    },
+    "07-education-recherche::horizons": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "08-sante-autonomie::dlf": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "09-justice-prisons::pcf": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "10-securite-maintien-ordre::dlf": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "10-securite-maintien-ordre::renaissance": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "11-drogues-addictions::nouvelle-energie": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "12-fiscalite-finances-publiques::renaissance": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "12-fiscalite-finances-publiques::rn": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "13-agriculture-alimentation::lr": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "14-numerique-ia::lfi": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "15-culture-tourisme-amenagement::reconquete": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "17-immigration-integration::dlf": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "17-immigration-integration::nouvelle-energie": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "18-europe-politique-etrangere::horizons": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    },
+    "18-europe-politique-etrangere::ps": {
+      "budget_transferable": null,
+      "interpolation_rejetee": true,
+      "reprise_integrale_r2_rejetee": true
+    }
+  },
+  "controles_synthetiques": {
+    "fichier": "tests/test_v3_prerequis_r1_r5.py",
+    "tests_reussis": [
+      "test_r1_controles_stricts_table_partielle_et_statut_indetermine",
+      "test_r1_interdit_interpolation_lineaire_et_partiel_sans_table",
+      "test_r1_mesure_doctrinale_neutre_zero_variation_financiere",
+      "test_r3_conservation_4_masses_f1_anti_double_comptage_et_f3",
+      "test_r3_degradation_f2_accroit_u_sans_hausse_hs",
+      "test_r5_propagation_indetermination_si_non_decomposable",
+      "test_r5_rejet_niveau_non_couvert_et_flux_dupliques",
+      "test_r5_suspension_symetrique_et_trois_scenarios"
+    ]
+  }
+}

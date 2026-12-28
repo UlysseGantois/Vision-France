@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28",
+  "phase": "V3-0.6",
+  "reprise": "3ad34a4",
+  "base": "8df777d",
+  "bundle": "Visions-France-V3-0-diagnostic06.bundle",
+  "perimetre": "18 fiches de découverte, 60 mesures, thèmes 01, 06, 18. Comparaison rétrospective interne uniquement.",
+  "officiel": "R4 .02 FAIL reproduit à l’identique. Suspensions .03 .04 .05 maintenues.",
+  "diagnostic": "MAE sur 17 fiches communes 15,29 / 10,53 / 9,71 / 11,76 points. .05 sur 18 fiches 11,83 points, 54/60 étiquettes, κ 0,745, R1 16/18 κ 0.",
+  "avis": "Instruction éditoriale recommandée sur les trois thèmes, usage public des scores déconseillé. Trois questions de méthode sans choix enregistré. Aucun GO.",
+  "registre": "73 occurrences distinctes, 53 mesures. 17 des 21 signaux d’erreur conjoints .05 accompagnent un accord d’étiquette.",
+  "validations": "Six commandes de validation locales réussies, 573 tests Python, 30 tests web, builds Vite et Cloudflare réussis. Aucun balayage HTTP.",
+  "rejets_attendus": {
+    "scripts.v30_campagne03.comparer()": "ValueError: Comparaison suspendue",
+    "scripts.v30_lecture04.comparer()": "ValueError: Comparaison suspendue",
+    "scripts.v30_lecture05.lire_six(GEL_SHA256)": "ValueError: Contexte réutilisé ou déplacé"
+  },
+  "go_v3_1": false,
+  "publication": false,
+  "nouvelle_campagne": false,
+  "validation_externe_ouverte": false
+}

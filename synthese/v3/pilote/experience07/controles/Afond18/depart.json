@@ -1,0 +1,26 @@
+{
+  "debut": "2026-12-28T14:06:55.606598+00:00",
+  "lot": "Afond18",
+  "guide": "c1f0e6f0204a1e877a0693f3c8936f481d46a007c4095b89882998ce33c38298",
+  "paquet": "f45ba5879c318259e6fe2f34adb6fa543bb3f60e9f87f6e0908a106175b53e11",
+  "demande": "gpt-6.3-astra",
+  "entree": "e5feaad50414679e087c29173fe228ec650797e61f2d0318345e4b949eacb0d9",
+  "options": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--skip-git-repo-check",
+    "--no-subagents",
+    "--web-search",
+    "disabled",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--model",
+    "gpt-6.3-astra",
+    "--effort",
+    "high",
+    "-"
+  ]
+}

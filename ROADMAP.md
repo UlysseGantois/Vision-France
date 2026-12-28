@@ -1,8 +1,9 @@
 # Visions France V3 · Roadmap, Pré-requis R1–R7 & Architecture Multi-Agents
 
-> **Statut** : feuille de route V3 cadrée après double contre-audit indépendant Codex (`gpt-6.3-astra / high`) — **Phase V3-−1 (R1–R7) ouverte en pré-requis bloquant** avant tout lancement V3-0 / V3-1.  
+> Les prérequis R1–R7 sont clos au jalon `8df777d`. La [consolidation](STATE.md) précède le [pilote V3-0](synthese/v3/PROMPT_V3-0.md).
+> **28 décembre 2026 · V3-0 close.** [Diagnostic .08](synthese/v3/pilote/diagnostic08/rapport.md) · [Décisions du porteur](synthese/v3/pilote/diagnostic08/arbitrages.json) · [Plan V3-1 approuvé](synthese/v3/PLAN_V3-1.md) · [Mandat de lancement V3-1a](synthese/v3/PROMPT_V3-1a.md). Le séquençage est approuvé. Le pilote attend une demande explicite de lancement en nouvelle session. R4 .02 reste en échec, .03 à .05 suspendues. Les 45 fiches externes restent fermées.
 > **Branche V3** : `feat/v3-extension-spectre` (déploiement cible sur `main` : Cloudflare Workers Static Assets `visions-france` via `web/wrangler.jsonc`).  
-> **Référence factuelle sur la branche active** *(à authentifier automatiquement en tâche 1 de V3-−1 ; voir [synthese/rapport-audit.md](synthese/rapport-audit.md) et [synthese/rapport-interdependances.md](synthese/rapport-interdependances.md))* : **18 dossiers** (**16 `SOLID`**, **2 `A_RENFORCER`** : `01-energie-climat` et `12-fiscalite-finances-publiques`), **72 variantes**, **4 scénarios `P1`–`P4`** (dette centrale 2032 : `135,02 / 133,81 / 133,59 / 133,66 %` du PIB ; revue macro `synthese/jury/synthese.json` en `A_RENFORCER` ; synthèse `provisoire`), **113 dépendances bloquantes (`D001`–`D113`)**, **109 conditions suspensives activées** (dont 28 critiques en an 1), **1 519 URL** dans l'audit global (`72,4 %` 2xx/3xx), et couche `politique/` (**10 acteurs × 18 thèmes = 180 fiches**, **551 mesures** dont 478 non chiffrées et 73 chiffrées par le parti).
+> La [référence historique gelée](synthese/v3/baseline_ref.json) précède la consolidation. Pour les verdicts et les trajectoires en vigueur, consulter [l’audit](synthese/rapport-audit.md) et les [scénarios](synthese/scenarios-globaux.md).
 
 ---
 
@@ -10,17 +11,17 @@
 
 Visions France **n'est pas un comparateur ou un catalogue de programmes électoraux**. Par construction ([AGENTS.md](AGENTS.md) § 1), le corpus repose sur des **visions politico-philosophiques cohérentes** déduites par principes premiers (incitations économiques, démographie, physique/énergie, capacités administratives, droit). Les programmes des partis viennent ensuite se projeter dans cet espace — **jamais l'inverse**.
 
-**Principe d'indépendance substantielle** : toute variante Visions France doit conserver sa pleine justification intellectuelle si l'ensemble des programmes partisans disparaît du corpus. Les fiches politiques servent uniquement à détecter des arbitrages absents et à éprouver le pouvoir discriminant des visions. **Le taux de couverture ne commande ni l'ouverture, ni la conservation, ni la suppression d'une variante.**
+Chaque vision doit rester défendable si les programmes partisans disparaissent. Les fiches servent à repérer des angles morts et à expliquer des rapprochements qualitatifs vérifiés. Aucun taux de couverture ne commande l’ouverture, la conservation ou la suppression d’une variante.
 
 Quatre garde-fous non négociables gouvernent la V3 :
-1. **Parcimonie stricte (`0` à `9` ajouts max, aucun quota minimal)** : la majorité stricte des 18 thèmes conserve exactement **4 variantes** (Niveaux 0 et 1 réunis). Le **plafond strict** est fixé à **9 nouvelles variantes** sur l'ensemble du corpus (au plus 7 thèmes de Niveau 2, dont au maximum 2 thèmes passant à 6 variantes ; total maximal `81` variantes ; l'ajout nul est explicitement admis).
+1. **Même exigence pour toute vision.** Le citoyen choisit les priorités politiques. Le porteur décide de la représentation des alternatives et tranche les conventions éditoriales non résolues. Le pilote peut recommander conservation, ajout, retrait, fusion, scission ou rapprochement sans quota intellectuel. La charte et les limites techniques du catalogue courant s’appliquent à toute activation tant qu’une migration explicite n’a pas été approuvée.
 2. **Séparation définitive entre poids doctrinaux et flux budgétaires (`R1`)** : un poids de rattachement (`poids_pct`) mesure une fraction de propositions rattachées, **jamais** une fraction de dépenses ou de recettes publiques. Toute interpolation financière linéaire fondée sur `poids_pct` est interdite par défaut.
 3. **Conservation explicite des masses d'incertitude (`R3`) et filtres falsifiables symétriques (`R4`)** : l'absence de preuve documentaire augmente l'indétermination déclarée — jamais le hors-spectre doctrinal ni une incompatibilité implicite.
-4. **Distinction entre trois verdicts indépendants** : la *validation éditoriale* d'une variante (`SOLID`), l'*intégrité technique de sa simulation* (non-régression `P1`–`P4`) et la *soutenabilité macroéconomique* du programme consolidé (déficits 2032 entre 6,53 % et 7,70 % PIB, dette non stabilisée, 109 conditions suspensives) ne doivent jamais être confondues.
+4. **Distinction entre trois verdicts indépendants** : la *validation éditoriale* d'une variante (`SOLID`), l'*intégrité technique de sa simulation* (non-régression `P1`–`P4`) et la *soutenabilité macroéconomique* du programme consolidé (déficits 2032 entre 6,52 % et 7,90 % PIB, dette non stabilisée, 109 conditions suspensives) ne doivent jamais être confondues.
 
 ---
 
-## 1. Phase V3-−1 · Pré-requis bloquants (R1–R7) & Gel de référence *(NO-GO V3 tant que non levés)*
+## 1. Référence historique V3-−1 · Prérequis R1–R7 levés
 
 Avant toute qualification politique ou ouverture de variante V3, **sept pré-requis bloquants (`R1`–`R7`)** issus du contre-audit indépendant `gpt-6.3-astra / high` doivent être intégralement spécifiés, implémentés, testés et audités dans une **Phase V3-−1 dédiée** :
 
@@ -43,10 +44,10 @@ Avant toute qualification politique ou ouverture de variante V3, **sept pré-req
 
 ---
 
-## 2. Diagnostic factuel consolidé (à certifier par la Tâche −1.1)
+## 2. Diagnostic historique avant consolidation
 
-### 2.1 Écart historique et réserves actives de la branche
-| Indicateur | Édition historique (`STATE.md` pré-V3-−1) | État sur la branche active (`rapport-audit.md`) |
+### 2.1 Écart entre les deux éditions antérieures
+| Indicateur | Édition historique (`STATE.md` pré-V3-−1) | Gel initial V3 (`baseline_ref.json`) |
 |---|---:|---:|
 | Dossiers `SOLID` / `A_RENFORCER` | 18 / 0 | **16 / 2** (`01-energie-climat`, `12-fiscalite-finances-publiques`) |
 | Revue macro globale (`synthese/jury/synthese.json`) | `SOLID` | **`A_RENFORCER`** (synthèse `provisoire`) |
@@ -57,18 +58,29 @@ Avant toute qualification politique ou ouverture de variante V3, **sept pré-req
 ### 2.2 État de la couche politique (180 fiches, 551 mesures)
 - **Répartition vérifiée** : 180 fiches (82 `unique`, 23 `hybride_pondere`, 75 `hors_spectre`) ; 551 mesures (478 non chiffrées soit `86,8 %`, 73 chiffrées par le parti, 0 par organisme indépendant) ; `hors_spectre_pct` moyen `85,19 %` ; 3 fiches `> 50 %` de couverture, 8 à `50 %`, 1 seule fiche interpolée en V2 (`nouvelle-energie/02`, qui servira de cas de contrôle négatif R1/R2).
 - **Asymétrie documentaire par millésime** : 140 fiches `2027`, 33 `votes_declaratif`, 7 `2024_legislatives` — imposant une ventilation systématique par origine documentaire et par acteur dans tout contrôle d'impartialité (R4).
-- **Sanctuarisation des variantes délaissées** : aucune variante V1/V2 à 0 % de rattachement partisan ne sera supprimée ni affadie.
+- **Protection contre le biais partisan**. Une absence de rattachement ne justifie jamais un retrait. Toute vision peut faire l’objet du même examen de fond.
 
 ---
 
-## 3. Gouvernance éditoriale en 3 niveaux & Protocole de qualification (Phases V3-0 → V3-2)
+## 3. Gouvernance éditoriale après V3-0.8
 
-### 3.1 Hiérarchie stricte d'intervention par thème
-- **Niveau 0 · Invariance complète du dossier et du manifeste** *(cas par défaut)* : aucune retouche des 4 variantes ni du texte sectoriel.
-- **Niveau 1 · Clarification exclusivement interprétative dans une couche séparée** (`politique/guide-correspondances.json`) : `themes/*/manifest.json` et `dossier.md` restent **strictement intacts à l'octet près** (aucun élargissement des bénéficiaires, assiettes, instruments, financements ou conditions d'exécution). Les thèmes de Niveau 0 et Niveau 1 réunis constituent une **majorité stricte ($\ge 11 / 18$)** conservant exactement 4 variantes.
-- **Niveau 2 · Ajout d'une vision politico-philosophique substantiellement distincte** : ouvert uniquement sur justification indépendante des partis + contrôle d'irréductibilité. **Plafond strict : 0 à 9 nouvelles variantes au total** (au plus 7 thèmes de Niveau 2, au plus 2 thèmes passant à 6 variantes ; total maximal `81` variantes).
+L’[avenant de clôture](synthese/v3/CLOTURE_V3-0.md) dissocie l’instruction éditoriale de la publication de scores partisans. Les contrats et archives du [protocole quantitatif](politique/protocole_v3.json) demeurent. Le [plan V3-1](synthese/v3/PLAN_V3-1.md) reprend la [proposition .08](synthese/v3/pilote/diagnostic08/plan-pilote-propose.md) avec les décisions du porteur. Le [plan .03](synthese/v3/plan-pilote-v3-1.json) reste une référence historique. Les contrôles R1, R3, R4, R5 et le tiers requis pour les litiges continuent de s’appliquer dans leur domaine.
 
-### 3.2 Qualification, exclusions falsifiables & indépendance de conception
+### 3.0 Ce que l’on cherche à représenter
+
+- Les [108 comparaisons](synthese/v3/pilote/diagnostic08/themes.md) signalent [onze cas à réexaminer](synthese/v3/pilote/diagnostic08/recouvrements.md). Une réponse commune sur un exemple peut masquer une différence de principe ou deux décisions cumulables. Étudier le gain et la perte d’information si l’on retire chaque option.
+- Codex et Gemini Neon jugent en aveugle sur un socle de connaissances commun, sans provenance, rang, statut ni conclusion attendue. Même qualité de présentation et mêmes objections pour toutes les options. Les agents proposent un verdict motivé. Le porteur tranche les conventions de représentation, les désaccords normatifs et toute modification effective du catalogue.
+- Explorer plusieurs choix dans un thème est légitime. Décomposer les décisions et établir les relations de compatibilité avant tout cumul. Un même bénéficiaire, un effectif rare ou une enveloppe partagée exigent un contrôle de cohérence distinct.
+- Les [familles transversales](synthese/v3/pilote/diagnostic08/familles.md) décrivent des règles susceptibles de se recouper. Une vision locale peut relever de plusieurs familles ou d’aucune. P1–P4 restent des scénarios nationaux avec leurs propres compromis. Aucun produit systématique familles × thèmes.
+
+### 3.1 Décisions possibles et portée du pilote
+
+- **Niveau 0 · Maintien.** Justifier l’utilité de chaque option et la condition qui rouvrirait le cas.
+- **Niveau 1 · Clarification externe.** Expliquer les priorités ou les compatibilités sans modifier droits, bénéficiaires, assiettes, instruments ou flux.
+- **Niveau 2 · Recompositions proposées.** Éprouver la meilleure combinaison compatible, le cas de rupture et la variation des paramètres. Documenter les droits perdus et les droits nouveaux. Les variantes examinées ont toutes vocation à justifier trois à cinq mécanismes cohérents. Consigner séparément un instrument manquant qui changerait les droits sans constituer une vision.
+- **Activation distincte.** Les historiques restent consultables et reproductibles. Les plafonds actuels (4 à 6 par thème, 9 ajouts, 7 thèmes étendus, 2 sixièmes, 81 au total) encadrent la version publiée. Une révision affectant la charte, les cardinalités ou les scénarios requiert une décision du porteur et un plan de migration. Comptabiliser séparément entrées et sorties. Aucun effacement de l’historique.
+
+### 3.2 Qualification des pièces, exclusions et conception indépendante
 1. **Qualification structurée versionnée (hors `manifest.json`)** : chaque mesure reçoit un ID stable, une source, une unité d'analyse et un codage explicite (*finalité*, *instrument* sur taxonomie de qualification séparée distinguant `investissement_public` et `monopole_public`, *cible/assiette*, *règle de décision*, *échelle*, *contraintes juridiques*, `inconnu` explicite).
 2. **Qualifications falsifiables par mécanisme** (toute formulation subjective telle que `pensée floue`, `pensée magique`, `sans colonne vertébrale` est interdite) :
    - **F1 · Réorienté inter-thèmes** ($T_{\text{réorienté}}$) : `theme_id` cible, propriétaire comptable unique et règle anti-double-comptage.
@@ -86,14 +98,16 @@ Avant toute qualification politique ou ouverture de variante V3, **sept pré-req
 ## 4. Architecture logicielle, Synthèse verticale, ACP & Cloudflare
 
 ### 4.1 Périmètres macro strictement séparés
-- **Catalogue** : $\sum_t N_t \in [72, 81]$ variantes (`minItems: 4, maxItems: 6`, lettres `A`–`F` réservées à l'affichage ; styles WCAG AA ajoutés pour `E`/`F` dans `positions.css` et grilles 5–6 dans `reader.css`).
+- **Catalogue courant** · Les schémas acceptent de 4 à 6 variantes par thème. Les lettres sont locales. Voir les [impacts techniques](synthese/v3/IMPACTS_V3-1.md) avant de changer une cardinalité, une référence ou la règle de composition. La comparaison éditoriale est distincte du panier simulable.
 - **Ventilation sectorielle (`ventilation-programmes.json`)** : 1 entrée documentée par variante publiée (interdiction de la clé par défaut 30/35/35 de `update_ventilation_bridge.py`).
 - **Échéanciers civils (`depenses_civiles`) & `simulation.priorites`** : strictement les **$4 \times 18 = 72$ choix** et conditions activées de `P1`–`P4` (contrôle ensembliste exact des identifiants, jamais par simple cardinalité). Tout échéancier libre vit dans un espace distinct.
 - **Corrections inter-thèmes** : conventions existantes `SEC01`–`SEC05` et `DC01`–`DC02`, avec règle explicite d'affectation pour toute correction multi-variantes.
 
-### 4.2 Diagnostics ACP 2D, Boussole & Panorama
-- **ACP 2D (`web/scripts/political_data.py`, R7)** : publier par périmètre la variance expliquée, l'inertie par thème et par type d'observation (`P1`–`P4` vs acteurs), la stabilité sous perturbations (alignement des plans et distances) et tester en parallèle une **ACP acteurs seuls avec `P1`–`P4` projetés en individus supplémentaires** (en conservant la dissociation stricte entre projection 2D et calculs de la Boussole).
-- **Boussole & Panorama (`web/src/political.ts`, `Panorama.tsx`)** : conserver le recouvrement brut sans renormalisation, afficher conjointement les masses couvertes (dont $U_{\text{indéterminé}}$ et $T_{\text{réorienté}}$) et le nombre de paires/thèmes comparables, préenregistrer les seuils de « comparaison fragile » avant observation et renommer les tris en « Recouvrement faible / élevé ».
+### 4.2 Lecture des rapprochements et des scénarios
+
+La cible B1 est une comparaison qualitative par mesure. Afficher la source, la priorité partagée, le point de rupture, les inconnues et les hypothèses réversibles. Vérification humaine avant toute attribution. Montrer les cas sans rapprochement et les renvois. Présenter les choix par thème et permettre d’ouvrir les preuves. Les proportions descriptives doivent donner le numérateur, le dénominateur, le périmètre et les cas non examinés. Les distinguer des scores doctrinaux.
+
+Lors de la transition B2, isoler les anciennes proximités partisanes, leur classement et leur ACP dans une archive V2 clairement datée ou les masquer tant que le nouveau parcours reste incomplet. Vérifier aussi Panorama, Boussole, initialisation du panier, alertes, exports et reprise budgétaire. Conserver les calculs historiques pour le rejeu. La comparaison directe avec les scénarios sur des choix de variantes identifiables peut subsister séparément. Éprouver une matrice de symboles et de libellés accessibles, sans longueur de barre ni gradient qui suggérerait une intensité inventée. Tester la compréhension avant de figer le visuel.
 
 ### 4.3 Publication & Cloudflare Workers (`web/wrangler.jsonc`)
 - La compilation destinée à la publication échoue sur toute empreinte incohérente, référence orpheline, population macro inexpliquée ou couche politique invalide (zéro repli silencieux).
@@ -101,16 +115,19 @@ Avant toute qualification politique ou ouverture de variante V3, **sept pré-req
 
 ---
 
-## 5. Roadmap phasée V3 (6 phases étanches : V3-−1 puis V3-0 à V3-4)
+## 5. Phases V3 et conditions de passage
 
 | Phase | Objectif | Livrables principaux | Porte de sortie (« Done ») |
 |---|---|---|---|
 | **Phase V3-−1 · Pré-requis bloquants (R1–R7) & Gel de référence** | Lever intégralement **R1 à R7** avant tout lancement V3 : geler la référence automatisée, arbitrer `01`/`12`/`synthese`, amender la charte et le routage, livrer les contrats V3 (`transfert_budgetaire`, 4 masses, porte juridique 3 scénarios, registre `D001`–`D113`, 4 empreintes, ACP R7, fail-fast Cloudflare), migrer atomiquement les 180 fiches et écrire tous les tests négatifs | `baseline_ref.json`, `STATE.md`/`README.md` synchronisés, `AGENTS.md`/`DESIGN_SPEC.md`/`codex_routing.json` amendés, `registre-dependances.json`, schémas & code V3-−1, 180 fiches migrées (`indeterminee`), batterie de tests négatifs (`nouvelle-energie/02`, `lr/06`, `rn/06`, R1–R7) | **R1–R7 levés 100 %**, `validate_politique.py --full`, `pytest -q`, `npm test`, `npm run build` & `build:cf` 100 % PASS + **contre-audit indépendant (Codex + Gemini) `SOLID`** + **GO humain** |
-| **Phase V3-0 · Pilote méthodologique & Plan Pilote V3-1** | Exécuter le pilote méthodologique de qualification (Étapes 1–2) avec double évaluation opérationnelle inter-familles dès V3-0, mesurer l'accord inter-évaluateurs et approuver le **Plan Pilote V3-1** distinct du plan global | Paquets versionnés du pilote méthodologique, rapport d'accord/impartialité ventilé par millésime et acteur, **Plan Pilote V3-1** approuvé | Seuils d'accord préenregistrés atteints, zéro biais documentaire non expliqué, **GO humain V3-1** |
-| **Phase V3-1 · Pilote Tri-Pôles complet (intégration verticale jusqu'à l'UI)** | Éprouver bout en bout les 3 risques majeurs sur 3 pôles distincts (`18-europe-politique-etrangere`, `01-energie-climat`, `06-travail-retraites` — niveaux déterminés par le diagnostic sans forcer de Niveau 1 artificiel) | Intégration verticale complète : manifestes/guide, registre `D114+`, matrice bidirectionnelle, faisabilité 4 états, ventilation, jurys sectoriels + `synthese.json`, re-projection des 30 fiches, test externe anti-contamination, UI & budgets | Variantes nouvelles `SOLID` (et statut explicite des réserves historiques), `P1`–`P4` intacts, contre-audit inter-familles PASS, **arbitrage humain** avant passage à l'échelle |
-| **Phase V3-2 · Qualification globale & Vagues verticales ($\le 3$ thèmes)** | Qualifier les 15 thèmes restants (paquets versionnés réutilisables), approuver le **Plan Global V3-2** (`0` à `9` ajouts max strict), puis exécuter les seuls thèmes Niveau 2 retenus par **vagues verticales intégrées** ($\le 3$ thèmes) | `synthese/v3/plan-extension-v3.json` approuvé ; à chaque vague : dossiers `SOLID`, test externe, registre `Dxxx` inter-vagues, matrice bidirectionnelle complète, ventilation, jurys & empreintes synchronisés | À chaque fin de vague : tous validateurs Python, `check_synthese.py`, `passage_budgetaire.py`, `simulate_macro_trajectories.py`, `pytest -q` & `npm run build` 100 % PASS |
-| **Phase V3-3 · Consolidation transversale, Re-projection globale & Millésime 2027** | Consolider `synthese/` (`jury/synthese.json` inclus), projeter les fiches politiques restantes (4 masses + `transfert_budgetaire`), actualiser les fiches non-2027 disponibles (avec horodatage/archivage des liens) et régénérer l'audit qualité complet | `matrice-dependances.json`, `ventilation-programmes.json`, `modele-macro.json`, `politique/alignements/*.json`, `politique/guide-correspondances.json`, `empreintes-audit.json`, `audit-qualite.json` | Symétrie vérifiée par origine documentaire et acteur, cohérence juridique R5, `validate_politique.py --full --check-http` & non-régression `P1`–`P4` 100 % PASS |
-| **Phase V3-4 · Stabilisation UI 4–6 variantes, ACP & Recette Cloudflare V3** | Finaliser l'UI (`positions.css` E/F, `reader.css`, `Reader.tsx`, masses couvertes Boussole/Panorama), trancher l'ACP acteurs seuls vs actuelle, exécuter la recette Playwright et Cloudflare (`visions-france`), puis synchroniser la documentation racine | UI `web/` complète, diagnostics ACP publiés, QA Playwright (1440×900, 390×844, clair/sombre, zoom 200 %), recette Cloudflare Workers vérifiée, `sync-docs-phase` | `npm test`, `npm run build`, `npm run build:cf`, `npm run qa`, `qa-visuelle` PASS, `jury-editorial` `SOLID`, publication complète vérifiée avec réserves résiduelles affichées |
+| **V3-0.1 à .07 · Clôture méthodologique** | Clore la série de lectures et consigner ses limites | Avenant éditorial et arbitrages A/A/B/A | Clôture sans PASS R4. Évaluation quantitative suspendue, aucun GO V3-1 |
+| **V3-0.8 · Diagnostic clos** | 18 thèmes, 108 paires et 72 choix de P1–P4 | Avis Codex et Neon, décisions éditoriales et plan approuvé | Démarrage de V3-1a sur demande explicite. Aucun ajout acquis |
+| **V3-1a · Europe et contrôle de symétrie** | Préparer et éprouver à l’aveugle l’ensemble des options européennes et les onze paires de contrôle, avec contexte commun | Deux avis indépendants, proposition de catalogue, R5, effets budgétaires, démonstrateur qualitatif isolé et impacts de migration | Bilan contradictoire et choix humains avant toute activation ou passage à 1b |
+| **V3-1b · Deux épreuves successives** | 06 Retraites puis 01 Énergie après bilan de 1a | Même exigence pour les priorités, les instruments et les combinaisons | Bilan du pilote, arbitrage humain avant extension |
+| **Intégration des seules décisions approuvées** | À chaque activation, appliquer le plan de migration et la charte en vigueur | Dossiers, registres, budgets, ventilation, matrice, faisabilité, jury SOLID, test réservé sur autorisation distincte, UI et contrôles de non-régression | Aucun orphelin, aucune substitution implicite, validation du porteur. Une recommandation seule ne change rien au catalogue |
+| **V3-2 · Extensions retenues** | Réutiliser le diagnostic global et soumettre le plan définitif avant les vagues verticales de trois thèmes maximum | `synthese/v3/plan-extension-v3.json`, niveaux motivés, intégration et contrôles du § 3, suivi des réserves | Charte respectée, jurys SOLID applicables, tests externes protégés, valideurs, tests et builds réussis |
+| **V3-3 · Consolidation** | Actualiser les sources partisanes et vérifier les rapprochements qualitatifs par mesure, y compris les abstentions. Consolider les dépendances et la synthèse | Guide de correspondances, sources datées, limites par acteur et millésime, matrice et audit macro | Contrôle humain des attributions, R1 et R5, non-régression P1–P4, vérification des sources et de la symétrie du traitement |
+| **V3-4 · Interface et recette** | Finaliser la lecture B1 et la transition depuis B2, le catalogue approuvé et la comparaison aux scénarios | Tests de compréhension, accessibilité et Playwright sur mobile et bureau, vérification des exports et de Cloudflare | Aucune précision partisane injustifiée, tests web et builds réussis, validation de publication distincte |
 
 ---
 
@@ -119,13 +136,13 @@ Avant toute qualification politique ou ouverture de variante V3, **sept pré-req
 | Rôle / Tâche V3 | Circuit & modèle effectif | Isolement & usage strict |
 |---|---|---|
 | **Orchestration principale** | `Gemini Neon` / **`high`** *(session Antigravity, propriété `agy`)* | Pilotage de phase, exécution des contrôles déterministes, lancement des workers Codex bornés et coordination des contre-audits ; **jamais évaluateur aveugle** sur les fiches nominatives |
-| **Qualification aveugle, Critique & `quality_gate`** | Codex `gpt-6.3-astra` / **`high`** (`roles.critique` & `roles.quality_gate`) | Contextes neufs isolés sans identités partisanes pour les qualifications, crash-test contradictoire et audits techniques intermédiaires |
+| **Critique et contrôle de procédure** | Codex `gpt-6.3-astra` / **`high`** (`roles.critique` & `roles.quality_gate`) | Vérification du masquage, fidélité des cartes, objections et audit technique intermédiaire. Lecteurs distincts du jury et des évaluateurs aveugles. |
 | **Jury éditorial indépendant (`jury-editorial`)** | Codex `gpt-6.3-astra` / **`xhigh`** (lecture seule, contexte isolé) | Distinct de `quality_gate/high` : validation finale `SOLID` des thèmes Niveau 2, de `synthese/jury/synthese.json` et relecture UI V3 |
 | **Conception Niveau 2, Rédaction D1 & Re-projection** | Codex `gpt-6.2-astra` / **`high`** | `architecte-variantes` (hors partis), `redacteur-schema` (D1), `analyste-alignement` |
 | **Code, scripts, collecte, D2 JSON & Frontend** | Codex `gpt-6.2-sol` / **`medium`** | Scripts Python/TS, schémas, tests contradictoires, `benchmark-voisins` (`--search`), `collecteur-programme`, D2 JSON, `dev-frontend` (< 100 K contexte) |
 | **QA Visuelle Playwright (`qa-visuelle`)** | Codex `gpt-6.1-terra` / **`medium`** | 2–4 captures ciblées par passe (1440×900 & 390×844, clair/sombre) |
 | **Contrôles mécaniques & Journal (`journal-phase`)** | `Gemini Helium` / **`low`** *(ou Codex `gpt-6-luna` / `low`)* | Journal `CURRENT_PHASE_DEV.md` + append `HISTORIQUE.md` en fin de vague/jalon uniquement |
-| **Contre-audit inter-familles & Sync docs** | `Gemini Neon` (`high`) · `Gemini Helium` (`medium` pour `sync-docs-phase`) | Double évaluation indépendante sur paquets JSON compacts (100 % des F3, candidatures Niveau 2, strate aléatoire) et porte Go/No-Go ; synchronisation documentaire en fin de phase validée |
+| **Évaluation en aveugle et documentation** | `evaluateur-aveugle` sur Codex et Gemini Neon High via agy en contexte séparé | [Consigne commune](synthese/v3/GRILLE_V3-1.md), deux résultats scellés puis contradiction. `quality-gate` contrôle la procédure, `jury-editorial` reste distinct. Synchronisation documentaire en fin de phase validée. |
 
 ### Garde-fous opérationnels
 - **Concurrence bornée** : respecter `max_concurrency: 2` pour les workers lourds Codex (`config/codex_routing.json`).

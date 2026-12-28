@@ -1,0 +1,2576 @@
+{
+  "P05a0fa53dc": {
+    "etiquettes": [
+      "couvert",
+      "couvert",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": false,
+    "motif_n2": "La prolongation et le remplacement relèvent de la série nucléaire. Les petits réacteurs et le redéploiement des aides changent les moyens sans fixer de critère autonome de sélection des capacités. Le prix des contrats reste ouvert.",
+    "masses": [
+      42,
+      42,
+      16,
+      0
+    ],
+    "quarts": [
+      5,
+      5,
+      2,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P05a0fa53dc-1",
+        "mesure_index": 1,
+        "source": "Sc24505c35550",
+        "unite_analyse": "Prolonger l’exploitation des réacteurs nucléaires jusqu’à 60 ans",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Réacteurs existants et soutiens dérogatoires aux renouvelables",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Maintenir le parc en service",
+        "instrument": "organisation_etat",
+        "motif": "Trois quarts pour la priorité donnée au maintien du parc dont dépend la production de la série nucléaire. Un quart pour le redéploiement des aides, absent de sa majoration sur le gaz.",
+        "regle_decision": "Viser 60 ans et affecter une partie des économies de soutien à la prolongation",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 3,
+          "HS_etabli": 1
+        },
+        "intitule": "Prolonger l’exploitation des réacteurs nucléaires jusqu’à 60 ans",
+        "precision": "La fiche prévoit de réaffecter des économies sur les soutiens dérogatoires aux renouvelables à plusieurs usages nucléaires, dont la prolongation jusqu’à 60 ans."
+      },
+      {
+        "mesure_id": "P05a0fa53dc-2",
+        "mesure_index": 2,
+        "source": "S0ea764fdbb6a",
+        "unite_analyse": "Construire des EPR de nouvelle génération et déployer de petits réacteurs",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Nouveaux EPR, petits réacteurs et soutiens aux renouvelables",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Renouveler les capacités nucléaires",
+        "instrument": "investissement_public",
+        "motif": "Deux quarts pour la construction d’EPR comme dans la série, sans reprendre le nombre d’une tribune antérieure. Un quart pour les petits réacteurs absents de la série et un pour la réaffectation des aides.",
+        "regle_decision": "Construire les deux formats en réaffectant des économies sur les soutiens",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Construire des EPR de nouvelle génération et déployer de petits réacteurs",
+        "precision": "La fiche prévoit de réaffecter des économies sur les soutiens dérogatoires aux renouvelables aux nouveaux réacteurs. La série de six EPR citée vient d’une tribune antérieure."
+      },
+      {
+        "mesure_id": "P05a0fa53dc-3",
+        "mesure_index": 3,
+        "source": "S2099457f1be4",
+        "unite_analyse": "Proposer aux entreprises des contrats énergétiques de trois à cinq ans",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Fourniture d’énergie aux entreprises",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Donner aux entreprises un horizon contractuel pluriannuel",
+        "instrument": "incitation_marche",
+        "motif": "Deux quarts pour l’offre à durée définie aux entreprises, distincte des engagements de consommation préalables aux commandes et des adjudications de production. Deux restent ouverts entre prix négocié et tarif nucléaire encadré.",
+        "regle_decision": "Offrir des contrats de trois à cinq ans",
+        "parts": {
+          "HS_etabli": 2,
+          "F2": 2
+        },
+        "champ_manquant": "regle_decision",
+        "citation": "sans établir le lien avec les contrats ni préciser la fixation de leur prix",
+        "intitule": "Proposer aux entreprises des contrats énergétiques de trois à cinq ans",
+        "precision": "Le texte évoque aussi une révision des contraintes européennes sur les tarifs nucléaires, sans établir le lien avec les contrats ni préciser la fixation de leur prix."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "renouvellement-nucleaire-en-serie",
+        "poids_pct": 42
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "La série nucléaire finance notamment sa bonification de prêt par une majoration de l’accise gazière. La fiche mobilise des économies sur les soutiens aux renouvelables pour le parc ancien et le neuf. Cette réaffectation modifie à la fois la ressource et ses bénéficiaires.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P6854b3ed6a": {
+    "etiquettes": [
+      "couvert",
+      "couvert",
+      "HS_etabli",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Garantir une tranche essentielle gratuite puis asseoir le tarif sur les coûts privilégie l’accès de base et sacrifie la recette sur les premiers volumes. Ni le dividende indépendant de la consommation ni les contrats de production, même combinés, ne créent ce droit tarifaire.",
+    "masses": [
+      31,
+      69,
+      0,
+      0
+    ],
+    "quarts": [
+      5,
+      11,
+      0,
+      0
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "P6854b3ed6a-1",
+        "mesure_index": 1,
+        "source": "S9f3d8dba8f86",
+        "unite_analyse": "Sortir des énergies fossiles avant 2050 et atteindre 100 % d’énergies renouvelables au plus tard en 2060",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Consommation et production de toutes les énergies",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Sortir des combustibles fossiles et généraliser les renouvelables",
+        "instrument": "organisation_etat",
+        "motif": "Un quart pour la montée des renouvelables et un pour les stockages et l’équilibrage des contrats de flexibilité. La sortie intégrale des fossiles avec fin des aides et la cible toutes énergies dépassent chacune d’un quart la majorité électrique proposée.",
+        "regle_decision": "Sortir des fossiles avant 2050, atteindre 100 % renouvelables au plus tard en 2060 et planifier l’équilibrage",
+        "parts": {
+          "contrats-flexibilite": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Sortir des énergies fossiles avant 2050 et atteindre 100 % d’énergies renouvelables au plus tard en 2060",
+        "precision": "Le texte prévoit sobriété, efficacité, production renouvelable, fin des aides aux fossiles et planification du stockage et de l’équilibrage. Les capacités restent à chiffrer."
+      },
+      {
+        "mesure_id": "P6854b3ed6a-2",
+        "mesure_index": 2,
+        "source": "S15d569711354",
+        "unite_analyse": "Arrêter le programme EPR2 et fermer progressivement les centrales nucléaires existantes au plus tard après 60 ans de fonctionnement",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Programme EPR2 et réacteurs en fonctionnement",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Organiser la sortie du nucléaire",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour la sortie des EPR2 et un pour le retrait progressif du parc comme dans la variante de flexibilité. Le plafond d’âge ajoute un quart distinct à la règle de remplacement vérifié.",
+        "regle_decision": "Arrêter le programme et fermer progressivement chaque réacteur au plus tard à 60 ans",
+        "parts": {
+          "contrats-flexibilite": 3,
+          "HS_etabli": 1
+        },
+        "intitule": "Arrêter le programme EPR2 et fermer progressivement les centrales nucléaires existantes au plus tard après 60 ans de fonctionnement",
+        "precision": "L’arrêt du programme EPR2 s’accompagne d’une fermeture progressive du parc existant. Soixante ans constituent un plafond de fonctionnement par réacteur."
+      },
+      {
+        "mesure_id": "P6854b3ed6a-3",
+        "mesure_index": 3,
+        "source": "S8d206eb07a5e",
+        "unite_analyse": "Rétablir des tarifs réglementés de l’énergie fondés sur les coûts de production, avec une première quantité gratuite pour les besoins essentiels",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Tarifs de fourniture et première tranche de consommation",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Garantir l’accès à l’énergie essentielle",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour le tarif de vente au coût de production et deux pour la gratuité en volume. L’offre prévisible du dividende ne fixe aucune de ces règles et son versement individuel est indépendant des achats.",
+        "regle_decision": "Fonder le tarif sur les coûts de production et rendre gratuite la tranche essentielle",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Rétablir des tarifs réglementés de l’énergie fondés sur les coûts de production, avec une première quantité gratuite pour les besoins essentiels",
+        "precision": "Le coût de production servirait de base aux tarifs réglementés. La première tranche gratuite couvrirait les besoins essentiels, sans volume fixé dans ce passage."
+      },
+      {
+        "mesure_id": "P6854b3ed6a-4",
+        "mesure_index": 4,
+        "source": "S4a8e4054279e",
+        "unite_analyse": "Créer un pôle public de l’énergie avec EDF et les coopératives locales et renationaliser Engie",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "EDF, coopératives locales et capital d’Engie",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Regrouper des opérateurs énergétiques sous impulsion publique",
+        "instrument": "organisation_etat",
+        "motif": "Deux quarts pour le pôle associant EDF et les coopératives et deux pour la reprise du capital d’Engie. La coordination territoriale des parcs et de la chaleur ne règle ni ce regroupement ni la propriété. Aucune exclusivité de production n’est indiquée.",
+        "regle_decision": "Associer les opérateurs au sein d’un pôle et reprendre Engie dans le secteur public",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Créer un pôle public de l’énergie avec EDF et les coopératives locales et renationaliser Engie",
+        "precision": "Le pôle public associerait EDF et les coopératives locales à la reprise d’Engie par l’État."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "contrats-flexibilite",
+        "poids_pct": 31
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "L’arrêt des EPR2 écarte les nouvelles commandes que finance le prêt bonifié de la série nucléaire. Les engagements antérieurs et leurs éventuels coûts de sortie restent à isoler.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P7a510b2295": {
+    "etiquettes": [
+      "couvert",
+      "HS_etabli",
+      "HS_etabli"
+    ],
+    "r1": "indetermine",
+    "niveau2": true,
+    "motif_n2": "Réserver durablement l’exploitation hydraulique aux titulaires en place tout en ouvrant aux enchères une part de la production sépare stabilité industrielle et accès commercial. La concurrence pour exploiter les ouvrages est sacrifiée. Les adjudications de flexibilité et la gestion de bassin ne dissocient pas ces deux droits.",
+    "masses": [
+      33,
+      67,
+      0,
+      0
+    ],
+    "quarts": [
+      4,
+      8,
+      0,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P7a510b2295-1",
+        "mesure_index": 1,
+        "source": "Sbf6ed1bb0c13",
+        "unite_analyse": "Viser 80 ans d’exploitation pour les centrales nucléaires sous contrôle décennal",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "cible_ou_assiette": "Réacteurs nucléaires existants",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Prolonger le service des centrales aptes",
+        "instrument": "reglementation",
+        "motif": "Les quatre quarts relèvent du maintien des réacteurs aptes au service dans le dividende. L’âge visé reste conditionnel aux contrôles et ne garantit aucune autorisation.",
+        "regle_decision": "Viser 80 ans sous réserve des contrôles décennaux de sûreté",
+        "parts": {
+          "dividende-climatique": 4
+        },
+        "intitule": "Viser 80 ans d’exploitation pour les centrales nucléaires sous contrôle décennal",
+        "precision": "L’objectif de 80 ans dépendrait des contrôles de sûreté décennaux. Le coût du grand carénage ne distingue pas le surcoût propre à la prolongation."
+      },
+      {
+        "mesure_id": "P7a510b2295-2",
+        "mesure_index": 2,
+        "source": "S34d4ef51693e",
+        "unite_analyse": "Remplacer les concessions hydroélectriques par des autorisations de 70 ans pour les exploitants actuels",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Exploitants en place et tiers acheteurs de droits virtuels",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Stabiliser l’exploitation hydraulique et ouvrir l’accès à la production",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour les autorisations réservées aux exploitants en place et deux pour les droits virtuels de tiers. Ni les priorités d’étiage ni les adjudications de services de flexibilité n’attribuent ces droits.",
+        "regle_decision": "Accorder 70 ans aux titulaires et ouvrir aux enchères au moins 40 % des capacités",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Remplacer les concessions hydroélectriques par des autorisations de 70 ans pour les exploitants actuels",
+        "precision": "Les exploitants en place recevraient des autorisations de 70 ans. Des enchères de droits de production virtuels ouvriraient au moins 40 % des capacités à des tiers."
+      },
+      {
+        "mesure_id": "P7a510b2295-3",
+        "mesure_index": 3,
+        "source": "S259bbb429c30",
+        "unite_analyse": "Suspendre les nouveaux appels d’offres photovoltaïques et éoliens en mer et retirer les avantages des nouvelles installations solaires",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "cible_ou_assiette": "Appels d’offres photovoltaïques et éoliens en mer et avantages des nouvelles installations solaires",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Conditionner les nouveaux soutiens à la demande électrique",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour le gel des appels d’offres selon la demande et deux pour le retrait des avantages solaires. Les conditions de commande des EPR portent sur une autre filière et le calendrier des parcs ne prévoit aucun de ces retraits.",
+        "regle_decision": "Suspendre les appels jusqu’à une nette hausse de la demande et retirer les avantages solaires après promulgation",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Suspendre les nouveaux appels d’offres photovoltaïques et éoliens en mer et retirer les avantages des nouvelles installations solaires",
+        "precision": "La suspension durerait jusqu’à une nette hausse de la demande. Le retrait des avantages viserait les installations solaires mises en service après la promulgation."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "dividende-climatique",
+        "poids_pct": 33
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "indetermine",
+      "justification": "Le coût du carénage ne donne pas la dépense supplémentaire liée à 80 ans. Il manque aussi la correspondance entre les aides solaires retirées et les ouvrages de réseau ou de stockage cofinancés par les contrats de flexibilité.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P84ddd13a29": {
+    "etiquettes": [
+      "couvert",
+      "F2",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": false,
+    "motif_n2": "Le nombre d’EPR change l’échelle de la série. Les filières locales et le renforcement du prix frontalier ne fixent pas de règle autonome pour arbitrer les projets énergétiques ou répartir leurs coûts.",
+    "masses": [
+      34,
+      33,
+      33,
+      0
+    ],
+    "quarts": [
+      4,
+      4,
+      4,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P84ddd13a29-1",
+        "mesure_index": 1,
+        "source": "S083b190cf16e",
+        "unite_analyse": "Lancer huit EPR en complément des six déjà prévus",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Huit EPR supplémentaires",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Accroître la série de réacteurs",
+        "instrument": "organisation_etat",
+        "motif": "Les quatre quarts prolongent la construction d’EPR en série. Le volume des commandes change sans autre critère de sélection établi.",
+        "regle_decision": "Ajouter huit réacteurs aux six prévus",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 4
+        },
+        "intitule": "Lancer huit EPR en complément des six déjà prévus",
+        "precision": "Les huit réacteurs annoncés s’ajouteraient aux six déjà prévus, pour un total de quatorze."
+      },
+      {
+        "mesure_id": "P84ddd13a29-2",
+        "mesure_index": 2,
+        "source": "S6fdafa7b9225",
+        "unite_analyse": "Développer la géothermie et le biométhane avec les collectivités et les agriculteurs",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Géothermie et biométhane avec collectivités et agriculteurs",
+        "echelle": "Territoires et exploitations agricoles",
+        "etiquette": "F2",
+        "finalite": "Développer deux filières avec les acteurs locaux",
+        "instrument": "inconnu",
+        "motif": "Deux quarts pour chaque filière restent ouverts. La géothermie peut alimenter un réseau collectif ou un site isolé, le biométhane un chauffage local ou un réseau gazier. La seule association des acteurs ne précise aucun mode de livraison.",
+        "regle_decision": "inconnu",
+        "parts": {
+          "F2": 4
+        },
+        "champ_manquant": "instrument",
+        "citation": "La fiche ne précise ni la mise en œuvre des projets ni leur financement.",
+        "intitule": "Développer la géothermie et le biométhane avec les collectivités et les agriculteurs",
+        "precision": "Le plan commun aux deux filières associe collectivités et agriculteurs. La fiche ne précise ni la mise en œuvre des projets ni leur financement."
+      },
+      {
+        "mesure_id": "P84ddd13a29-3",
+        "mesure_index": 3,
+        "source": "S2d0da2328b1a",
+        "unite_analyse": "Renforcer la tarification du carbone aux frontières européennes",
+        "contraintes_juridiques_r5": [
+          "acte_ue_art_288_tfue"
+        ],
+        "cible_ou_assiette": "Carbone des produits entrant sur le marché européen",
+        "echelle": "Union européenne",
+        "etiquette": "HS_etabli",
+        "finalite": "Protéger l’industrie qui décarbone sa production",
+        "instrument": "fiscalite",
+        "motif": "Les quatre quarts visent le différentiel de coût carbone face aux importations. Le barème national par usage et sa coordination avec les quotas ne tarifent pas les produits à la frontière.",
+        "regle_decision": "Renforcer la tarification du carbone à l’entrée dans l’Union",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Renforcer la tarification du carbone aux frontières européennes",
+        "precision": "La tarification à la frontière européenne vise à protéger les industries qui réduisent leurs émissions face aux concurrents qui ne les réduisent pas."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "renouvellement-nucleaire-en-serie",
+        "poids_pct": 34
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "La série finance et qualifie six EPR2 par paires. Huit EPR de plus portent à quatorze le périmètre des commandes, ce qui empêche de reprendre tel quel le calibrage des essais et du financement de la série.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P8f1945a6f8": {
+    "etiquettes": [
+      "HS_etabli",
+      "couvert",
+      "HS_etabli"
+    ],
+    "r1": "indetermine",
+    "niveau2": true,
+    "motif_n2": "Réserver production et distribution à EDF et garantir un prix national privilégie l’uniformité du tarif en renonçant à la concurrence de production et à la fixation européenne du prix. La série nucléaire et l’offre prévisible du dividende ne confèrent ensemble ni exclusivité ni garantie uniforme.",
+    "masses": [
+      17,
+      83,
+      0,
+      0
+    ],
+    "quarts": [
+      2,
+      10,
+      0,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P8f1945a6f8-1",
+        "mesure_index": 1,
+        "source": "Sb42a1a46bcff",
+        "unite_analyse": "Sortir du mécanisme européen de fixation des prix, rétablir le monopole de production et de distribution d’EDF et garantir un tarif national de 110 €/MWh",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "acte_ue_art_288_tfue"
+        ],
+        "cible_ou_assiette": "Fixation des prix, production et distribution d’EDF et tarif national",
+        "echelle": "France et marché européen",
+        "etiquette": "HS_etabli",
+        "finalite": "Maîtriser nationalement le prix de l’électricité",
+        "instrument": "monopole_public",
+        "motif": "Un quart pour la sortie de la fixation européenne, deux pour les exclusivités de production et de distribution, un pour le tarif garanti. Les adjudications transfrontalières, la série nucléaire et l’offre prévisible ne créent aucun de ces droits.",
+        "regle_decision": "Quitter la fixation européenne, réserver production et distribution à EDF et garantir contractuellement 110 €/MWh",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Sortir du mécanisme européen de fixation des prix, rétablir le monopole de production et de distribution d’EDF et garantir un tarif national de 110 €/MWh",
+        "precision": "La garantie de 110 €/MWh serait contractuelle. Le monopole d’EDF couvrirait la production et la distribution, avec sortie du système européen de fixation du prix."
+      },
+      {
+        "mesure_id": "P8f1945a6f8-2",
+        "mesure_index": 2,
+        "source": "Sbec25c07d274",
+        "unite_analyse": "Accélérer la construction des EPR2 et le déploiement de petits réacteurs modulaires français pour remplacer les centrales en fin de vie",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "EPR2 et petits réacteurs modulaires français",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Remplacer les centrales en fin de vie",
+        "instrument": "organisation_etat",
+        "motif": "Deux quarts pour les EPR2 destinés à la relève du parc comme dans la série. Les deux autres portent sur le déploiement industriel de petits réacteurs modulaires absent des quatre visions.",
+        "regle_decision": "Accélérer conjointement les deux programmes de remplacement",
+        "parts": {
+          "renouvellement-nucleaire-en-serie": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Accélérer la construction des EPR2 et le déploiement de petits réacteurs modulaires français pour remplacer les centrales en fin de vie",
+        "precision": "Le programme associe les EPR2 et de petits réacteurs modulaires français pour remplacer les centrales en fin de vie."
+      },
+      {
+        "mesure_id": "P8f1945a6f8-3",
+        "mesure_index": 3,
+        "source": "Se7b4beb9a0d4",
+        "unite_analyse": "Annuler le décret de la troisième programmation pluriannuelle de l’énergie pour supprimer les aides de l’État à l’installation d’éoliennes et de panneaux solaires",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "cible_ou_assiette": "Aides publiques aux installations éoliennes et solaires",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Supprimer les soutiens à l’installation éolienne et solaire",
+        "instrument": "reglementation",
+        "motif": "Les quatre quarts portent sur la suppression des aides d’installation. La déduction des subventions dans les tarifs de réseau évite une double rémunération et maintient la possibilité d’une aide.",
+        "regle_decision": "Annuler le décret de programmation pour retirer les aides",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Annuler le décret de la troisième programmation pluriannuelle de l’énergie pour supprimer les aides de l’État à l’installation d’éoliennes et de panneaux solaires",
+        "precision": "L’annulation du décret viserait les aides à l’installation. Le tableau présente des économies sur cinq exercices sans établir leur réalisation."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "renouvellement-nucleaire-en-serie",
+        "poids_pct": 17
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "indetermine",
+      "justification": "Le tarif garanti ne précise ni les volumes ni le payeur des écarts de prix. Les aides à l’installation supprimées ne sont pas identifiées aux cofinancements des réseaux et stockages. Le monopole seul ne permet pas de déduire les flux du prêt nucléaire.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Peda1e0a9cb": {
+    "etiquettes": [
+      "couvert",
+      "HS_etabli",
+      "HS_etabli",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": false,
+    "motif_n2": "Les baisses de taxes modifient les taux. Le retrait des aides et l’abandon de l’ordre de mérite ne donnent ni critère opérationnel de défaillance ni règle de remplacement pour sélectionner et rémunérer la production.",
+    "masses": [
+      25,
+      69,
+      6,
+      0
+    ],
+    "quarts": [
+      4,
+      11,
+      1,
+      0
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "Peda1e0a9cb-1",
+        "mesure_index": 1,
+        "source": "Se7e6e937177e",
+        "unite_analyse": "Supprimer l’accise sur l’électricité",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Accise électrique",
+        "echelle": "France",
+        "etiquette": "couvert",
+        "finalite": "Réduire le prélèvement sur l’électricité",
+        "instrument": "fiscalite",
+        "motif": "Les quatre quarts reprennent la baisse distincte de l’accise électrique du dividende, poussée ici jusqu’à zéro. Aucun autre prélèvement n’est inclus.",
+        "regle_decision": "Ramener l’accise à zéro",
+        "parts": {
+          "dividende-climatique": 4
+        },
+        "intitule": "Supprimer l’accise sur l’électricité",
+        "precision": "La suppression vise l’accise sur l’électricité. La baisse de la fiscalité sur les carburants fait l’objet d’une proposition distincte."
+      },
+      {
+        "mesure_id": "Peda1e0a9cb-2",
+        "mesure_index": 2,
+        "source": "Sd490212811bf",
+        "unite_analyse": "Réduire de 40 centimes par litre les taxes sur les carburants",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Taxes par litre de carburant",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Alléger la fiscalité des carburants",
+        "instrument": "fiscalite",
+        "motif": "Les quatre quarts portent sur une baisse des taxes au litre. Le supplément carbone par produit et les majorations sur le gaz ne couvrent pas cet allègement.",
+        "regle_decision": "Réduire le prélèvement de 40 centimes par litre",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Réduire de 40 centimes par litre les taxes sur les carburants",
+        "precision": "La baisse annoncée de 40 centimes par litre concerne la fiscalité des carburants. Le message sur l’accise électrique constitue une autre annonce."
+      },
+      {
+        "mesure_id": "Peda1e0a9cb-3",
+        "mesure_index": 3,
+        "source": "S3b72663c63c7",
+        "unite_analyse": "Mettre fin aux aides publiques aux énergies intermittentes",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Énergies intermittentes jugées défaillantes",
+        "echelle": "France",
+        "etiquette": "HS_etabli",
+        "finalite": "Retirer les soutiens aux productions jugées défaillantes",
+        "instrument": "organisation_etat",
+        "motif": "Trois quarts pour l’arrêt des soutiens, distinct du contrôle de disponibilité des réserves et de la prévention des doubles financements. Un quart reste ouvert entre retrait général et sélection de certaines filières.",
+        "regle_decision": "Arrêter les aides publiques aux filières retenues",
+        "parts": {
+          "HS_etabli": 3,
+          "F2": 1
+        },
+        "champ_manquant": "cible_ou_assiette",
+        "citation": "sans dresser la liste des filières concernées",
+        "intitule": "Mettre fin aux aides publiques aux énergies intermittentes",
+        "precision": "Le message limite l’arrêt des soutiens publics aux énergies intermittentes jugées défaillantes, sans dresser la liste des filières concernées."
+      },
+      {
+        "mesure_id": "Peda1e0a9cb-4",
+        "mesure_index": 4,
+        "source": "Sadfb2db01765",
+        "unite_analyse": "Supprimer la règle de l’ordre de mérite sur le marché européen de l’électricité",
+        "contraintes_juridiques_r5": [
+          "acte_ue_art_288_tfue"
+        ],
+        "cible_ou_assiette": "Ordre de mérite du marché électrique européen",
+        "echelle": "Union européenne",
+        "etiquette": "HS_etabli",
+        "finalite": "Réduire les prix électriques et protéger l’industrie",
+        "instrument": "diplomatie_ue",
+        "motif": "Les quatre quarts portent sur l’abandon explicite de la règle de marché. Les contrats longs organisent les risques de prix sans supprimer l’ordre de mérite. Aucun mode de fixation alternatif n’est attribué.",
+        "regle_decision": "Supprimer l’ordre de mérite",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Supprimer la règle de l’ordre de mérite sur le marché européen de l’électricité",
+        "precision": "Le texte associe ce retrait à l’arrêt des aides aux énergies intermittentes jugées défaillantes pour réduire les prix et protéger l’industrie, sans règle de remplacement."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "dividende-climatique",
+        "poids_pct": 25
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "Le barème du dividende prévoit un supplément carbone par produit et usage. La baisse de 40 centimes par litre réduit directement le prélèvement sur les carburants et modifie les recettes disponibles pour redistribution. La suppression de l’accise électrique fixe aussi sa recette à zéro.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P0e7fc95b2c": {
+    "etiquettes": [
+      "couvert",
+      "couvert",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "L’entrée dans l’emploi déclenche une dotation publique individuelle uniforme. Elle privilégie l’amorçage précoce au prix d’un moindre ciblage sur les bas salaires et laisse les personnes sans premier emploi sans versement. Ni le crédit sur cotisation professionnelle ni les droits de répartition ne créent ce capital initial.",
+    "masses": [
+      42,
+      50,
+      8,
+      0
+    ],
+    "quarts": [
+      5,
+      6,
+      1,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P0e7fc95b2c-1",
+        "mesure_index": 1,
+        "source": "Sbb8882095478",
+        "unite_analyse": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Futurs retraités, dont personnes en mauvaise santé",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Prolonger la vie active en ménageant la mauvaise santé",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour le relèvement progressif et la protection sanitaire, présents dans la règle démographique et ses dérogations. Deux hors spectre pour le terme fixe indépendant de la longévité et l’allongement de la durée cotisée, que la variante à 62 ans raccourcit.",
+        "regle_decision": "Viser 65 ans et 45 ans cotisés en moins de dix ans, avec anticipations et âge inchangé en mauvaise santé.",
+        "parts": {
+          "vie-active-prolongee": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans",
+        "precision": "Le relèvement s’étalerait sur moins de dix ans. Des départs anticipés sont prévus et l’âge resterait inchangé pour les personnes en mauvaise santé."
+      },
+      {
+        "mesure_id": "P0e7fc95b2c-2",
+        "mesure_index": 2,
+        "source": "Sce041ff1b51c",
+        "unite_analyse": "Étendre la capitalisation collective à tous les salariés en complément de la répartition",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Ensemble des salariés",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Compléter la répartition par une épargne collective",
+        "instrument": "reglementation",
+        "motif": "Trois quarts pour le complément professionnel collectif des salariés exposé au marché. Le dernier dépend du choix entre prélèvement obligatoire partagé et adhésion financée autrement.",
+        "regle_decision": "Étendre à tous un complément collectif distinct du plan individuel.",
+        "parts": {
+          "vie-active-prolongee": 3,
+          "F2": 1
+        },
+        "champ_manquant": "regle_decision",
+        "citation": "La fiche ne précise ni l’obligation de cotiser, ni le taux, ni la répartition entre employeur et salarié.",
+        "intitule": "Étendre la capitalisation collective à tous les salariés en complément de la répartition",
+        "precision": "Le complément collectif est distinct du plan individuel. La fiche ne précise ni l’obligation de cotiser, ni le taux, ni la répartition entre employeur et salarié."
+      },
+      {
+        "mesure_id": "P0e7fc95b2c-3",
+        "mesure_index": 3,
+        "source": "S80ea1c1b74b5",
+        "unite_analyse": "Ouvrir un plan d’épargne retraite à chaque Français avec 500 € versés par l’État au premier emploi",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Chaque Français au premier emploi",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Amorcer une épargne retraite individuelle",
+        "instrument": "transfert_social",
+        "motif": "Le fait générateur et le droit individuel définissent ensemble la dotation. Le crédit professionnel rembourse une cotisation sous condition de revenu sans ouvrir un tel droit.",
+        "regle_decision": "Ouvrir un plan individuel et y verser 500 € publics au premier emploi.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Ouvrir un plan d’épargne retraite à chaque Français avec 500 € versés par l’État au premier emploi",
+        "precision": "L’État verserait 500 € dès le premier emploi sur le plan individuel ouvert à chaque Français. La fiche présente séparément le complément collectif des salariés."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "vie-active-prolongee",
+        "poids_pct": 42
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "Dans Vie active prolongée, la cotisation sur paie est partagée et le crédit plafonné à 300 € dépend de la part salariale acquittée. Les 500 € publics au premier emploi créent une dépense individuelle indépendante de cette cotisation.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P5ba579578a": {
+    "etiquettes": [
+      "HS_etabli",
+      "HS_etabli",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Faire dépendre la pension des années cotisées avec décote et surcote, sans âge d’ouverture, favorise les carrières précoces et pénalise les interruptions. Les deux règles historiques d’âge imposent toujours un seuil, même avec des dérogations.",
+    "masses": [
+      8,
+      92,
+      0,
+      0
+    ],
+    "quarts": [
+      1,
+      11,
+      0,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P5ba579578a-1",
+        "mesure_index": 1,
+        "source": "Sf7412035c49f",
+        "unite_analyse": "Supprimer l’âge légal de départ et fonder le calcul de la pension sur la durée de cotisation",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Tous les assurés",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Faire dépendre le départ du parcours cotisé",
+        "instrument": "reglementation",
+        "motif": "La durée remplace entièrement le filtre d’âge. À 62 ans elle s’y ajoute et la règle démographique maintient également un seuil.",
+        "regle_decision": "Supprimer le seuil d’âge et moduler la pension par décote et surcote selon la durée cotisée.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Supprimer l’âge légal de départ et fonder le calcul de la pension sur la durée de cotisation",
+        "precision": "Le dispositif universel retiendrait la durée cotisée avec une décote et une surcote, sans âge légal de départ."
+      },
+      {
+        "mesure_id": "P5ba579578a-2",
+        "mesure_index": 2,
+        "source": "S153584db316e",
+        "unite_analyse": "Généraliser un complément de retraite par capitalisation pour financer l’innovation française",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Épargnants, nouveau-nés et investissements innovants français",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Constituer un complément de pension et financer l’innovation française",
+        "instrument": "organisation_etat",
+        "motif": "Un quart pour le complément capitalisé comme dans la retraite professionnelle. Un quart hors spectre pour le fléchage sectoriel et deux pour le plan doté à la naissance, étrangers à la gestion diversifiée et au financement sur paie.",
+        "regle_decision": "Généraliser le complément capitalisé, privilégier l’innovation française, notamment l’IA souveraine, et ouvrir un plan de 1 000 € à la naissance.",
+        "parts": {
+          "vie-active-prolongee": 1,
+          "HS_etabli": 3
+        },
+        "intitule": "Généraliser un complément de retraite par capitalisation pour financer l’innovation française",
+        "precision": "L’innovation française, en priorité l’IA souveraine, serait privilégiée, sans quota ni procédure de sélection. Un plan doté de 1 000 € serait ouvert à la naissance."
+      },
+      {
+        "mesure_id": "P5ba579578a-3",
+        "mesure_index": 3,
+        "source": "Sf40da9acdd82",
+        "unite_analyse": "Affecter obligatoirement la moitié de l’intéressement et de la participation à des plans d’épargne retraite",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Intéressement et participation des salariés",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Réserver une part du partage de la valeur à la retraite",
+        "instrument": "reglementation",
+        "motif": "L’arbitrage imposé entre liquidité et épargne porte sur les primes de partage de la valeur. La cotisation additionnelle sur paie ne répartit pas ces primes.",
+        "regle_decision": "Affecter obligatoirement la moitié aux plans retraite et laisser le solde disponible.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Affecter obligatoirement la moitié de l’intéressement et de la participation à des plans d’épargne retraite",
+        "precision": "La moitié de la participation et de l’intéressement irait obligatoirement à l’épargne retraite. L’autre moitié resterait disponible immédiatement."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "vie-active-prolongee",
+        "poids_pct": 8
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "Le dispositif à 62 ans conserve un âge plancher en plus de la durée requise. Sa suppression universelle change les dates de liquidation possibles et donc les générations à servir chaque année.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P71c70af977": {
+    "etiquettes": [
+      "HS_etabli",
+      "HS_etabli",
+      "HS_etabli",
+      "couvert"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Aligner automatiquement salaires et pensions sur les prix fait supporter le risque d’inflation aux employeurs et aux régimes et réduit la latitude de négociation. Combiner allègements, maintien du salaire lors des 32 heures et départ anticipé ne crée aucune garantie générale d’indexation.",
+    "masses": [
+      19,
+      69,
+      12,
+      0
+    ],
+    "quarts": [
+      3,
+      11,
+      2,
+      0
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "P71c70af977-1",
+        "mesure_index": 1,
+        "source": "S5c10cc696137",
+        "unite_analyse": "Porter le Smic à 2 200 € bruts",
+        "contraintes_juridiques_r5": [
+          "reglementaire"
+        ],
+        "cible_ou_assiette": "Salariés au Smic",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Relever la rémunération minimale brute",
+        "instrument": "reglementation",
+        "motif": "Le plancher brut obligatoire diffère de la progression au-dessus du Smic par allègements et du maintien mensuel lors des 32 heures.",
+        "regle_decision": "Fixer le Smic à 2 200 € bruts.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Porter le Smic à 2 200 € bruts",
+        "precision": "Le montant de 2 200 € est exprimé en brut. L’indexation des salaires et des pensions fait l’objet d’une proposition distincte."
+      },
+      {
+        "mesure_id": "P71c70af977-2",
+        "mesure_index": 2,
+        "source": "S2599da3ffae1",
+        "unite_analyse": "Indexer les salaires sur l’inflation",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Salaires et pensions",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Préserver le pouvoir d’achat des salaires et pensions",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour les salaires, sans clause générale de prix dans le maintien aux 32 heures, et deux pour les pensions, dont les variantes règlent l’ouverture ou l’épargne sans cette clause.",
+        "regle_decision": "Indexation commune des deux revenus sur l’inflation.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Indexer les salaires sur l’inflation",
+        "precision": "La même clause d’indexation sur l’inflation couvrirait les salaires et les pensions."
+      },
+      {
+        "mesure_id": "P71c70af977-3",
+        "mesure_index": 3,
+        "source": "S954e68627fa6",
+        "unite_analyse": "Fixer un plancher de pension au niveau du Smic",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Pensionnés",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Garantir un minimum de pension",
+        "instrument": "transfert_social",
+        "motif": "Trois quarts pour le plancher lié au Smic, absent des règles d’âge et de durée. Le dernier dépend d’un accès universel, réservé aux carrières complètes ou proratisé.",
+        "regle_decision": "Fixer le minimum au Smic, conditions de carrière inconnues.",
+        "parts": {
+          "HS_etabli": 3,
+          "F2": 1
+        },
+        "champ_manquant": "cible_ou_assiette",
+        "citation": "Le discours ne précise pas les conditions de carrière.",
+        "intitule": "Fixer un plancher de pension au niveau du Smic",
+        "precision": "La hausse porterait les pensions au moins au niveau du salaire minimum. Le discours ne précise pas les conditions de carrière."
+      },
+      {
+        "mesure_id": "P71c70af977-4",
+        "mesure_index": 4,
+        "source": "S677bf41e4553",
+        "unite_analyse": "Ouvrir les droits à la retraite à 60 ans et tenir compte de la pénibilité",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Assurés, notamment aides-soignantes, ouvriers et travailleurs de nuit",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Avancer le départ et reconnaître la pénibilité",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour l’abaissement général de l’âge comme à 62 ans. Un pour la prise en compte des expositions comme dans Vie active prolongée. Un reste ouvert entre anticiper le départ et bonifier la durée.",
+        "regle_decision": "Ouvrir à 60 ans et tenir compte de la pénibilité selon des modalités inconnues.",
+        "parts": {
+          "retraite-soixante-deux-ans": 2,
+          "vie-active-prolongee": 1,
+          "F2": 1
+        },
+        "champ_manquant": "regle_decision",
+        "citation": "sans fixer de seuil d’exposition ni d’effet sur l’âge ou la durée de cotisation.",
+        "intitule": "Ouvrir les droits à la retraite à 60 ans et tenir compte de la pénibilité",
+        "precision": "Le texte cite les aides-soignantes, les ouvriers et le travail de nuit sans fixer de seuil d’exposition ni d’effet sur l’âge ou la durée de cotisation."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "retraite-soixante-deux-ans",
+        "poids_pct": 13
+      },
+      {
+        "variante_id": "vie-active-prolongee",
+        "poids_pct": 6
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "L’ouverture à 60 ans élargit aux 60–61 ans le droit général que le mécanisme historique borne à 62 ans hors dérogations. Le nombre de pensions à servir change.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Pacd2a02c40": {
+    "etiquettes": [
+      "HS_etabli",
+      "HS_etabli",
+      "HS_etabli",
+      "couvert"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Chaque euro de dividendes déclenche au moins un euro pour les salariés. Cette priorité au partage dans l’entreprise réduit la liberté de distribution et exclut du déclenchement les salariés des entreprises sans dividendes. Taxer les distributions pour les 32 heures et alléger la paie ne lient pas les deux versements.",
+    "masses": [
+      19,
+      75,
+      6,
+      0
+    ],
+    "quarts": [
+      3,
+      12,
+      1,
+      0
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "Pacd2a02c40-1",
+        "mesure_index": 1,
+        "source": "S05b838ff2970",
+        "unite_analyse": "Porter le Smic à 1 700 € nets avec une aide ciblée aux petites entreprises",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "cible_ou_assiette": "Salariés au Smic et petites entreprises ayant besoin d’aide",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Relever le revenu minimum en soutenant les petites entreprises",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour le nouveau plancher net, distinct des allègements de progression. Un pour le ciblage par besoin, absent de l’aide à la réorganisation. Le dernier reste ouvert entre subvention et allègement.",
+        "regle_decision": "Porter le Smic à 1 700 € nets et cibler l’aide selon le besoin.",
+        "parts": {
+          "HS_etabli": 3,
+          "F2": 1
+        },
+        "champ_manquant": "instrument",
+        "citation": "Sa forme, son calcul et les critères de besoin restent ouverts.",
+        "intitule": "Porter le Smic à 1 700 € nets avec une aide ciblée aux petites entreprises",
+        "precision": "L’aide publique viserait les petites entreprises qui en ont besoin. Sa forme, son calcul et les critères de besoin restent ouverts. La condition salariale est évoquée séparément."
+      },
+      {
+        "mesure_id": "Pacd2a02c40-2",
+        "mesure_index": 2,
+        "source": "Sff5f9d05f795",
+        "unite_analyse": "Subordonner les aides publiques aux entreprises à des engagements de hausse salariale",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire",
+          "reglementaire"
+        ],
+        "cible_ou_assiette": "Entreprises bénéficiaires d’aides publiques",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Lier l’aide publique aux augmentations salariales",
+        "instrument": "reglementation",
+        "motif": "La condition est une promesse salariale. L’aide des 32 heures vérifie les heures libérées et le service assuré. Le barème des allègements n’exige aucun engagement.",
+        "regle_decision": "Exiger un engagement de hausse salariale pour obtenir les aides.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Subordonner les aides publiques aux entreprises à des engagements de hausse salariale",
+        "precision": "La condition porte sur des engagements de hausse salariale. Le communiqué ne précise pas si elle s’applique aussi à l’aide liée au relèvement du salaire minimum."
+      },
+      {
+        "mesure_id": "Pacd2a02c40-3",
+        "mesure_index": 3,
+        "source": "S19a38b5fd8a4",
+        "unite_analyse": "Attribuer aux salariés au moins un euro supplémentaire par euro de dividendes versé",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Dividendes versés et salariés de l’entreprise",
+        "echelle": "entreprise",
+        "etiquette": "HS_etabli",
+        "finalite": "Partager la valeur distribuée avec les salariés",
+        "instrument": "reglementation",
+        "motif": "La parité crée un droit direct des salariés. Le prélèvement des 32 heures sur les distributions finance une politique collective sans droit proportionnel dans l’entreprise.",
+        "regle_decision": "Verser au moins un euro supplémentaire aux salariés par euro de dividendes, en rémunération, participation ou intéressement.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Attribuer aux salariés au moins un euro supplémentaire par euro de dividendes versé",
+        "precision": "Chaque euro de dividendes ouvrirait aux salariés un supplément d’au moins un euro sous forme de rémunération, de participation ou d’intéressement."
+      },
+      {
+        "mesure_id": "Pacd2a02c40-4",
+        "mesure_index": 4,
+        "source": "S5f4789bc7f39",
+        "unite_analyse": "Rétablir l’âge légal de départ à la retraite à 62 ans et annuler l’accélération de l’allongement de la durée de cotisation",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Générations touchées par le report et l’accélération",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Rétablir l’ouverture à 62 ans et ralentir l’allongement de la durée",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour l’âge de 62 ans et un pour l’allègement de durée des générations touchées. Un hors spectre pour le retour au calendrier antérieur, distinct des quatre trimestres retranchés à chaque génération.",
+        "regle_decision": "Amendement tombé en commission visant à rétablir 62 ans et à annuler l’accélération de l’allongement.",
+        "parts": {
+          "retraite-soixante-deux-ans": 3,
+          "HS_etabli": 1
+        },
+        "intitule": "Rétablir l’âge légal de départ à la retraite à 62 ans et annuler l’accélération de l’allongement de la durée de cotisation",
+        "precision": "L’amendement visait le report de 62 à 64 ans et l’accélération de l’allongement de la durée de cotisation. Il est tombé en commission en novembre 2025."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "retraite-soixante-deux-ans",
+        "poids_pct": 19
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "L’aide unique des 32 heures rémunère une réorganisation prouvée par établissement. L’aide au Smic cible les petites entreprises selon leur besoin face à une hausse salariale. L’assiette des bénéficiaires change.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Pd4405f2b56": {
+    "etiquettes": [
+      "couvert",
+      "HS_etabli",
+      "HS_etabli",
+      "couvert"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Réserver d’emblée les 32 heures aux métiers pénibles ou de nuit et subordonner l’extension à la négociation privilégie les plus exposés au prix d’écarts persistants entre métiers. Les paliers généraux des 32 heures combinés au reclassement pour exposition ne donnent pas à la négociation le pouvoir de décider de l’extension.",
+    "masses": [
+      38,
+      62,
+      0,
+      0
+    ],
+    "quarts": [
+      6,
+      10,
+      0,
+      0
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "Pd4405f2b56-1",
+        "mesure_index": 1,
+        "source": "S02e3627c60ea",
+        "unite_analyse": "Abroger le passage à 64 ans puis ramener l’âge de départ à 60 ans à taux plein avec 40 annuités",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Assurés réunissant quarante annuités",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Avancer l’accès au taux plein",
+        "instrument": "reglementation",
+        "motif": "Le double choix d’un départ plus tôt et d’une durée réduite pour le taux plein reprend la logique de la variante à 62 ans. Les seuils distincts changent le coût sans inverser ce choix.",
+        "regle_decision": "Abroger le passage à 64 ans puis atteindre progressivement le taux plein à 60 ans avec quarante annuités.",
+        "parts": {
+          "retraite-soixante-deux-ans": 4
+        },
+        "intitule": "Abroger le passage à 64 ans puis ramener l’âge de départ à 60 ans à taux plein avec 40 annuités",
+        "precision": "Après l’abrogation du report à 64 ans, le retour au taux plein dès 60 ans pour quarante annuités serait progressif."
+      },
+      {
+        "mesure_id": "Pd4405f2b56-2",
+        "mesure_index": 2,
+        "source": "Sa4b7eee86d75",
+        "unite_analyse": "Supprimer la décote sur les pensions de retraite",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Pensions soumises à décote",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Supprimer la minoration de pension par décote",
+        "instrument": "reglementation",
+        "motif": "Réduire de quatre trimestres la durée requise déplace le seuil du taux plein. Cette règle ne supprime pas la sanction en deçà.",
+        "regle_decision": "Supprimer la décote indépendamment de la mesure de durée.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Supprimer la décote sur les pensions de retraite",
+        "precision": "La suppression demandée porte sur la décote. La même rubrique traite séparément de l’âge de départ et de la durée requise pour le taux plein."
+      },
+      {
+        "mesure_id": "Pd4405f2b56-3",
+        "mesure_index": 3,
+        "source": "S700c84502b5a",
+        "unite_analyse": "Fixer la pension minimale pour une carrière complète au niveau du SMIC revalorisé",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Retraités ayant une carrière complète",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Garantir une pension minimale après carrière complète",
+        "instrument": "transfert_social",
+        "motif": "Les trimestres pour soins et la réduction de durée facilitent le taux plein sans garantir un montant lié au Smic.",
+        "regle_decision": "Fixer la pension minimale au Smic revalorisé, séparément du minimum vieillesse.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Fixer la pension minimale pour une carrière complète au niveau du SMIC revalorisé",
+        "precision": "Le plancher serait égal au salaire minimum revalorisé pour une carrière complète. Le texte le distingue du minimum vieillesse."
+      },
+      {
+        "mesure_id": "Pd4405f2b56-4",
+        "mesure_index": 4,
+        "source": "S20577d0a19c0",
+        "unite_analyse": "Passer à 32 heures par semaine dans les métiers pénibles ou de nuit et négocier l’extension de cette durée",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Métiers pénibles ou de nuit, puis périmètre négocié",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Réduire prioritairement les heures des métiers exposés",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour la norme de 32 heures. Un pour la priorité d’accès par métier et un pour l’extension laissée à la négociation, absents des paliers généraux qui négocient surtout la compensation.",
+        "regle_decision": "Appliquer les 32 heures aux métiers ciblés et confier l’extension à la négociation collective.",
+        "parts": {
+          "semaine-trente-deux-heures": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Passer à 32 heures par semaine dans les métiers pénibles ou de nuit et négocier l’extension de cette durée",
+        "precision": "Le passage à 32 heures viserait les métiers pénibles ou de nuit. La négociation collective déterminerait l’extension de cette durée."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "semaine-trente-deux-heures",
+        "poids_pct": 13
+      },
+      {
+        "variante_id": "retraite-soixante-deux-ans",
+        "poids_pct": 25
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "Le taux plein à 60 ans avec quarante annuités ouvre des droits généraux avant le plancher historique de 62 ans et substitue une durée fixe à la réduction de quatre trimestres par génération. Dates et montants de liquidation changent.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Pddb291a0e8": {
+    "etiquettes": [
+      "HS_etabli",
+      "HS_etabli",
+      "couvert",
+      "HS_etabli"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Doter à la naissance un fonds public bloqué jusqu’à la retraite dissocie le capital complémentaire du parcours professionnel. Le coût est immédiat et le rendement futur incertain. Aucun assemblage de cotisations professionnelles et de trimestres pour soins ne constitue un tel capital dès la naissance.",
+    "masses": [
+      19,
+      81,
+      0,
+      0
+    ],
+    "quarts": [
+      3,
+      13,
+      0,
+      0
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "Pddb291a0e8-1",
+        "mesure_index": 1,
+        "source": "Sfd463cb1abc8",
+        "unite_analyse": "Rétablir le cumul emploi-retraite entre 62 et 67 ans et réindexer les pensions sur l’inflation",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Personnes de 62 à 67 ans pour le cumul et pensionnés pour l’indexation",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Permettre un revenu mixte et protéger la pension contre l’inflation",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour le cumul après liquidation, distinct du report de l’âge d’ouverture. Deux pour l’indexation sur les prix, absente des règles historiques de pension.",
+        "regle_decision": "Rétablir le cumul emploi-retraite entre 62 et 67 ans et réindexer les pensions sur les prix.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Rétablir le cumul emploi-retraite entre 62 et 67 ans et réindexer les pensions sur l’inflation",
+        "precision": "Le texte associe le cumul d’un emploi et d’une retraite entre 62 et 67 ans à l’indexation des pensions sur l’évolution des prix."
+      },
+      {
+        "mesure_id": "Pddb291a0e8-2",
+        "mesure_index": 2,
+        "source": "Sd94b4bc25e8b",
+        "unite_analyse": "Doter chaque nouveau-né français de 10 000 € dans un fonds public de retraite par capitalisation complémentaire à la répartition",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Chaque nouveau-né français",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Constituer un capital complémentaire dès la naissance",
+        "instrument": "transfert_social",
+        "motif": "Un quart pour le complément par capitalisation. Les trois autres portent sur le droit à la naissance, la dotation forfaitaire et le fonds public, absents de l’épargne professionnelle alimentée sur paie.",
+        "regle_decision": "Doter de 10 000 € un fonds public bloqué jusqu’à la retraite, en complément de la répartition.",
+        "parts": {
+          "vie-active-prolongee": 1,
+          "HS_etabli": 3
+        },
+        "intitule": "Doter chaque nouveau-né français de 10 000 € dans un fonds public de retraite par capitalisation complémentaire à la répartition",
+        "precision": "La dotation de 10 000 € par nouveau-né français resterait bloquée jusqu’à la retraite en complément de la répartition. Le rendement annoncé est une hypothèse."
+      },
+      {
+        "mesure_id": "Pddb291a0e8-3",
+        "mesure_index": 3,
+        "source": "S09d5080627c8",
+        "unite_analyse": "Porter le SMIC net à 1 600 € par mois en réduisant les cotisations salariales de façon dégressive",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Cotisations salariales au Smic et dans la zone de dégressivité",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Augmenter le salaire net au minimum salarial",
+        "instrument": "fiscalite",
+        "motif": "Deux quarts pour l’allègement dégressif près du Smic. Deux pour l’augmentation nette garantie au minimum par réduction de la part salariale, là où le barème historique maintient l’allègement au Smic et favorise les progressions au-dessus.",
+        "regle_decision": "Réduire les cotisations salariales de façon dégressive pour atteindre 1 600 € nets par mois au Smic.",
+        "parts": {
+          "continuite-emploi-salaire": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Porter le SMIC net à 1 600 € par mois en réduisant les cotisations salariales de façon dégressive",
+        "precision": "La réduction dégressive porte sur les cotisations salariales. Le montant visé pour le salaire minimum est exprimé en revenu net mensuel."
+      },
+      {
+        "mesure_id": "Pddb291a0e8-4",
+        "mesure_index": 4,
+        "source": "S677fc87cfada",
+        "unite_analyse": "Exonérer de cotisations salariales jusqu’à 300 heures supplémentaires par an au-delà de 1 607 heures pour un temps plein",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Cotisations salariales sur les heures supplémentaires des temps pleins",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Accroître la rémunération nette des heures supplémentaires",
+        "instrument": "fiscalite",
+        "motif": "L’exonération dépend du volume d’heures au-delà du seuil. Le barème de progression dépend du salaire et l’aide aux 32 heures sanctionne les heures supplémentaires qui annulent la réduction.",
+        "regle_decision": "Exonérer au maximum 300 heures annuelles au-delà de 1 607 heures.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Exonérer de cotisations salariales jusqu’à 300 heures supplémentaires par an au-delà de 1 607 heures pour un temps plein",
+        "precision": "Pour un temps plein, seules les heures au-delà de 1 607 heures annuelles ouvriraient droit à l’exonération salariale, dans la limite de 300 heures par an."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "vie-active-prolongee",
+        "poids_pct": 6
+      },
+      {
+        "variante_id": "continuite-emploi-salaire",
+        "poids_pct": 13
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "La dotation publique de 10 000 € par nouveau-né français engage une cohorte entière à la naissance. Le crédit de Vie active prolongée rembourse au plus 300 € par an sur une cotisation salariale acquittée. Bénéficiaires et calendrier de dépense divergent.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Pe4b4ce0410": {
+    "etiquettes": [
+      "HS_etabli",
+      "couvert",
+      "couvert"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "Remplacer CDI et CDD par un contrat à droits progressifs supprime la frontière entre statuts en renonçant à deux cadres distincts de protection. Ni le bonus-malus sur les ruptures ni la mutualisation de CDI ne font varier les droits au sein d’un contrat unique.",
+    "masses": [
+      34,
+      58,
+      8,
+      0
+    ],
+    "quarts": [
+      4,
+      7,
+      1,
+      0
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "Pe4b4ce0410-1",
+        "mesure_index": 1,
+        "source": "S3102b9f4aeb4",
+        "unite_analyse": "Remplacer les CDI et les CDD par un contrat de travail unique à droits progressifs",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Salariés en CDI et en CDD",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Unifier les statuts contractuels",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour la fusion des contrats, un pour le principe de progression interne, étrangers au bonus-malus et aux CDI mutualisés. Le dernier reste ouvert sur les droits concernés et les jalons de progression.",
+        "regle_decision": "Remplacer les deux contrats par un contrat unique à droits progressifs.",
+        "parts": {
+          "HS_etabli": 3,
+          "F2": 1
+        },
+        "champ_manquant": "regle_decision",
+        "citation": "Le texte prévoit des droits progressifs pour les salariés sans détailler leur évolution.",
+        "intitule": "Remplacer les CDI et les CDD par un contrat de travail unique à droits progressifs",
+        "precision": "Le contrat unique remplacerait à la fois les CDI et les CDD. Le texte prévoit des droits progressifs pour les salariés sans détailler leur évolution."
+      },
+      {
+        "mesure_id": "Pe4b4ce0410-2",
+        "mesure_index": 2,
+        "source": "Sa2965105e3b8",
+        "unite_analyse": "Porter l’âge légal de départ à 65 ans et la durée de cotisation à 43 ans et demi",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Assurés concernés par les conditions de liquidation",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Prolonger l’activité dans un régime mixte",
+        "instrument": "reglementation",
+        "motif": "Un quart pour le report et un pour la diversification progressive des pensions. Le seuil fixe indépendant de la longévité et la durée imposée en plus de l’âge occupent chacun un quart hors de la règle démographique.",
+        "regle_decision": "Porter l’âge légal à 65 ans et la durée cotisée à 43 ans et demi, avec transition vers un système mixte.",
+        "parts": {
+          "vie-active-prolongee": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Porter l’âge légal de départ à 65 ans et la durée de cotisation à 43 ans et demi",
+        "precision": "L’entretien associe un âge légal de 65 ans et 43 ans et demi de cotisation à une transition progressive vers un système mixte de répartition et de capitalisation."
+      },
+      {
+        "mesure_id": "Pe4b4ce0410-3",
+        "mesure_index": 3,
+        "source": "Se52e030623af",
+        "unite_analyse": "Conserver une pension minimale par répartition dès 65 ans et introduire une capitalisation obligatoire",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Personnes de 65 ans ou plus et cotisations de retraite",
+        "echelle": "nationale",
+        "etiquette": "couvert",
+        "finalite": "Assurer un minimum et imposer un complément capitalisé",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour la coexistence de la répartition et d’une cotisation obligatoire capitalisée comme dans Vie active prolongée. Deux pour la garantie de base sans condition de carrière, absente des mécanismes historiques.",
+        "regle_decision": "Garantir un minimum inconditionnel dès 65 ans, réserver 24 points à la répartition et 3 à la capitalisation obligatoire.",
+        "parts": {
+          "vie-active-prolongee": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Conserver une pension minimale par répartition dès 65 ans et introduire une capitalisation obligatoire",
+        "precision": "Le minimum par répartition serait inconditionnel dès 65 ans. Le résumé réserve 24 points de cotisation à la répartition et 3 à la capitalisation obligatoire."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "vie-active-prolongee",
+        "poids_pct": 34
+      }
+    ],
+    "reorientations_f1": [],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "Vie active prolongée prélève 2 % supplémentaires sur la paie couverte pour l’épargne professionnelle. La ventilation obligatoire de 24 points en répartition et 3 en capitalisation modifie le taux affecté au complément et y associe un minimum inconditionnel dès 65 ans.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Pe6424d1c0c": {
+    "etiquettes": [
+      "HS_etabli",
+      "F1"
+    ],
+    "r1": "non_transferable",
+    "niveau2": true,
+    "motif_n2": "La capitalisation devient le mode de financement des retraites. Cette substitution expose les pensions au risque de marché et oblige à traiter les droits déjà acquis. Le complément professionnel conserve la répartition, y compris combiné aux autres visions.",
+    "masses": [
+      0,
+      50,
+      0,
+      50
+    ],
+    "quarts": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "n_evaluable": 2,
+    "mesures": [
+      {
+        "mesure_id": "Pe6424d1c0c-1",
+        "mesure_index": 1,
+        "source": "S7af1134cf7f3",
+        "unite_analyse": "Faire passer les retraites de la répartition à la capitalisation",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Ensemble du système de retraite",
+        "echelle": "nationale",
+        "etiquette": "HS_etabli",
+        "finalite": "Financer les retraites par accumulation de capital",
+        "instrument": "organisation_etat",
+        "motif": "La substitution est la décision centrale. L’épargne professionnelle complète la répartition et n’organise pas son remplacement.",
+        "regle_decision": "Passer de la répartition à la capitalisation, calendrier et financement transitoire inconnus.",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Faire passer les retraites de la répartition à la capitalisation",
+        "precision": "Le message annonce le passage de la répartition à la capitalisation sans détailler le calendrier complet ni le financement de la transition."
+      },
+      {
+        "mesure_id": "Pe6424d1c0c-2",
+        "mesure_index": 2,
+        "source": "Sf8e0408398fe",
+        "unite_analyse": "Supprimer la CSG sur les revenus d’activité",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "CSG sur les revenus d’activité",
+        "echelle": "nationale",
+        "etiquette": "F1",
+        "finalite": "Supprimer un prélèvement sur les revenus du travail",
+        "instrument": "fiscalite",
+        "motif": "L’objet directement modifié est une contribution sur les revenus d’activité, sans condition de contrat, d’horaire ou de pension. Le thème fiscal détient cette mesure entière.",
+        "regle_decision": "Supprimer la CSG sur cette assiette.",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "12-fiscalite-finances-publiques",
+        "proprietaire_comptable": "12-fiscalite-finances-publiques",
+        "intitule": "Supprimer la CSG sur les revenus d’activité",
+        "precision": "La suppression porte sur la CSG prélevée sur les revenus du travail. Le message distingue cette contribution des autres prélèvements."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [],
+    "reorientations_f1": [
+      {
+        "mesure_index": 2,
+        "theme_cible": "12-fiscalite-finances-publiques",
+        "proprietaire_comptable": "12-fiscalite-finances-publiques",
+        "motif": "L’objet directement modifié est une contribution sur les revenus d’activité, sans condition de contrat, d’horaire ou de pension. Le thème fiscal détient cette mesure entière.",
+        "poids_pct": 50
+      }
+    ],
+    "transfert_budgetaire": {
+      "statut": "non_transferable",
+      "justification": "Vie active prolongée ajoute une cotisation de 2 % à une répartition maintenue. Le passage de la répartition à la capitalisation substitue le financement des pensions par des actifs accumulés au maintien des cotisations courantes pour ce même rôle. La transition reste à chiffrer.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P6043c6b555": {
+    "etiquettes": [
+      "couvert",
+      "F1",
+      "HS_etabli"
+    ],
+    "r1": "indetermine",
+    "niveau2": false,
+    "motif_n2": "La négociation de marges nationales relève déjà du consentement des États. La réciprocité demandée à la Chine ne tranche pas entre maintien des échanges et restriction en cas de refus.",
+    "masses": [
+      17,
+      50,
+      0,
+      33
+    ],
+    "quarts": [
+      2,
+      6,
+      0,
+      4
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P6043c6b555-1",
+        "mesure_index": 1,
+        "source": "S7974d3b04c59",
+        "unite_analyse": "Négocier pour la France une dérogation aux règles communes de l’Union européenne en matière d’asile et d’immigration",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Règles européennes communes d’asile et d’immigration applicables à la France",
+        "echelle": "France et Union européenne",
+        "etiquette": "couvert",
+        "finalite": "Recouvrer une marge nationale en matière d’asile et d’immigration",
+        "instrument": "diplomatie_ue",
+        "motif": "Deux quarts pour la latitude nationale obtenue par accord avec les partenaires, comme pour les fonds de cohésion. Deux hors spectre pour l’exemption française de règles communes existantes, qui dépasse la gestion décentralisée dans un cadre commun ou le refus d’engagements nouveaux.",
+        "regle_decision": "Négocier une dérogation française",
+        "parts": {
+          "europe-des-nations": 2,
+          "HS_etabli": 2
+        },
+        "intitule": "Négocier pour la France une dérogation aux règles communes de l’Union européenne en matière d’asile et d’immigration",
+        "precision": "La réponse confirme la demande de dérogation pour l’asile et l’immigration et cite le cas danois. Elle laisse ouverte la procédure de négociation."
+      },
+      {
+        "mesure_id": "P6043c6b555-2",
+        "mesure_index": 2,
+        "source": "Scbd2faff0fc3",
+        "unite_analyse": "Maintenir la participation française au commandement intégré de l’OTAN",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Participation française au commandement intégré de l’OTAN",
+        "echelle": "France et OTAN",
+        "etiquette": "F1",
+        "finalite": "Participer aux décisions du commandement allié",
+        "instrument": "organisation_etat",
+        "motif": "Les quatre quarts portent sur la place de la France dans un commandement militaire, objet du thème 03. L’avis favorable ne suffit pas à établir une promesse de maintien.",
+        "regle_decision": "Participation jugée pertinente, engagement de maintien inconnu",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "intitule": "Maintenir la participation française au commandement intégré de l’OTAN",
+        "precision": "La participation aux décisions du commandement intégré est jugée pertinente. L’entretien ne contient aucun engagement formel de maintien."
+      },
+      {
+        "mesure_id": "P6043c6b555-3",
+        "mesure_index": 3,
+        "source": "S9023ab97440a",
+        "unite_analyse": "Demander à la Chine, à l’échelle européenne, une réciprocité technologique et industrielle",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Relations technologiques et industrielles entre Europe et Chine",
+        "echelle": "Union européenne et Chine",
+        "etiquette": "HS_etabli",
+        "finalite": "Obtenir une réciprocité technologique et industrielle avec la Chine",
+        "instrument": "diplomatie_ue",
+        "motif": "Les quatre quarts portent sur une exigence de réciprocité dans la négociation avec la Chine. Ni l’accès progressif des candidats à l’Union, ni la substitution de fournisseurs, ni le mandat multilatéral ne posent cette exigence. Aucune sanction ne se déduit de la demande.",
+        "regle_decision": "Utiliser le poids du marché européen pour négocier la réciprocité",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Demander à la Chine, à l’échelle européenne, une réciprocité technologique et industrielle",
+        "precision": "Les Européens utiliseraient le poids de leur marché pour négocier avec la Chine. Aucun critère de réciprocité ni aucune réponse à un refus ne sont précisés."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "europe-des-nations",
+        "poids_pct": 17
+      }
+    ],
+    "reorientations_f1": [
+      {
+        "mesure_index": 2,
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "motif": "Les quatre quarts portent sur la place de la France dans un commandement militaire, objet du thème 03. L’avis favorable ne suffit pas à établir une promesse de maintien.",
+        "poids_pct": 33
+      }
+    ],
+    "transfert_budgetaire": {
+      "statut": "indetermine",
+      "justification": "Ni la demande de dérogation ni la négociation avec la Chine ne précisent les moyens à mobiliser. Il manque le lien entre ces mandats et les coûts des équipes diplomatiques ou du contrôle des engagements européens.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P6bda350eb5": {
+    "etiquettes": [
+      "F1",
+      "F1",
+      "F1"
+    ],
+    "r1": "indetermine",
+    "niveau2": false,
+    "motif_n2": "L’alternative à l’OTAN et le gel des crédits tranchent des choix de défense. Ils ne fixent aucune règle distincte de gouvernance européenne civile ou de coalition diplomatique.",
+    "masses": [
+      0,
+      0,
+      0,
+      100
+    ],
+    "quarts": [
+      0,
+      0,
+      0,
+      12
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P6bda350eb5-1",
+        "mesure_index": 1,
+        "source": "S196d98f0ad54",
+        "unite_analyse": "Retirer la France de l’OTAN",
+        "contraintes_juridiques_r5": [
+          "traite_international"
+        ],
+        "cible_ou_assiette": "Adhésion de la France à l’OTAN",
+        "echelle": "France et OTAN",
+        "etiquette": "F1",
+        "finalite": "Mettre fin à l’appartenance française à l’Alliance",
+        "instrument": "diplomatie_ue",
+        "motif": "Le retrait de l’alliance militaire relève intégralement du thème 03. La liberté d’appréciation diplomatique par dossier ne statue pas sur cette adhésion.",
+        "regle_decision": "Retirer la France de l’Alliance elle-même",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "intitule": "Retirer la France de l’OTAN",
+        "precision": "Le retrait envisagé porte sur l’appartenance de la France à l’Alliance elle-même."
+      },
+      {
+        "mesure_id": "P6bda350eb5-2",
+        "mesure_index": 2,
+        "source": "Sa74c0f80bc51",
+        "unite_analyse": "Organiser la sécurité européenne indépendamment de l’OTAN par la coopération et la sécurité collective",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Organisation de sécurité européenne",
+        "echelle": "Europe",
+        "etiquette": "F1",
+        "finalite": "Organiser une sécurité collective européenne indépendante de l’OTAN",
+        "instrument": "diplomatie_ue",
+        "motif": "Les quatre quarts concernent l’organisation de la défense européenne hors OTAN. Les conventions de services et la réserve civile commune ne règlent pas cette question militaire.",
+        "regle_decision": "Fonder la sécurité collective sur une coopération indépendante de l’Alliance",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "intitule": "Organiser la sécurité européenne indépendamment de l’OTAN par la coopération et la sécurité collective",
+        "precision": "La coopération et la sécurité collective fonderaient une organisation européenne de sécurité indépendante de l’Alliance."
+      },
+      {
+        "mesure_id": "P6bda350eb5-3",
+        "mesure_index": 3,
+        "source": "S5195e1a29d76",
+        "unite_analyse": "Geler les budgets militaires français",
+        "contraintes_juridiques_r5": [
+          "loi_ordinaire"
+        ],
+        "cible_ou_assiette": "Budgets militaires français",
+        "echelle": "France",
+        "etiquette": "F1",
+        "finalite": "Stabiliser les budgets militaires",
+        "instrument": "reglementation",
+        "motif": "L’enveloppe militaire relève intégralement du thème 03. L’incertitude sur l’indexation ne modifie pas le propriétaire de ces crédits.",
+        "regle_decision": "Geler les crédits, référence nominale ou réelle inconnue",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "intitule": "Geler les budgets militaires français",
+        "precision": "Le gel porte sur les budgets militaires français. Le texte ne dit pas si leur montant serait maintenu en euros courants ou corrigé de l’inflation."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [],
+    "reorientations_f1": [
+      {
+        "mesure_index": 1,
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "motif": "Le retrait de l’alliance militaire relève intégralement du thème 03. La liberté d’appréciation diplomatique par dossier ne statue pas sur cette adhésion.",
+        "poids_pct": 34
+      },
+      {
+        "mesure_index": 2,
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "motif": "Les quatre quarts concernent l’organisation de la défense européenne hors OTAN. Les conventions de services et la réserve civile commune ne règlent pas cette question militaire.",
+        "poids_pct": 33
+      },
+      {
+        "mesure_index": 3,
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "motif": "L’enveloppe militaire relève intégralement du thème 03. L’incertitude sur l’indexation ne modifie pas le propriétaire de ces crédits.",
+        "poids_pct": 33
+      }
+    ],
+    "transfert_budgetaire": {
+      "statut": "indetermine",
+      "justification": "Le gel concerne les crédits militaires. Rien ne relie leur périmètre au coût des réserves civiles historiques ou aux effectifs diplomatiques. Il manque une ventilation des moyens touchés par la réorganisation militaire.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "P71688e9ef1": {
+    "etiquettes": [
+      "HS_etabli",
+      "F1",
+      "F1"
+    ],
+    "r1": "indetermine",
+    "niveau2": true,
+    "motif_n2": "En cas de nécessité pour le programme majoritaire, le Parlement pourrait suspendre une obligation existante avant sa révision. Ce choix sacrifie la prévisibilité des engagements réciproques. Ni le refus de nouvelles obligations ni les coalitions dans les compétences nationales ne permettent cette suspension unilatérale.",
+    "masses": [
+      0,
+      33,
+      0,
+      67
+    ],
+    "quarts": [
+      0,
+      4,
+      0,
+      8
+    ],
+    "n_evaluable": 3,
+    "mesures": [
+      {
+        "mesure_id": "P71688e9ef1-1",
+        "mesure_index": 1,
+        "source": "S1137e1f0c7c4",
+        "unite_analyse": "Faire voter par le Parlement français la suspension de certaines règles de l’Union européenne en attendant leur révision",
+        "contraintes_juridiques_r5": [
+          "constitution_art_55",
+          "constitution_art_88_1"
+        ],
+        "cible_ou_assiette": "Règles européennes faisant obstacle au programme",
+        "echelle": "France et Union européenne",
+        "etiquette": "HS_etabli",
+        "finalite": "Permettre l’application du programme majoritaire",
+        "instrument": "reglementation",
+        "motif": "Les quatre quarts tiennent au pouvoir de suspendre avant tout accord. Le contrôle parlementaire des mandats et la renégociation des règlements n’autorisent pas une mise à l’écart nationale provisoire.",
+        "regle_decision": "Faire voter leur suspension par le Parlement si elle est indispensable, dans l’attente de leur révision",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Faire voter par le Parlement français la suspension de certaines règles de l’Union européenne en attendant leur révision",
+        "precision": "Le Parlement français voterait la suspension en attendant la révision des règles, si elle est indispensable à l’application du programme choisi par la majorité."
+      },
+      {
+        "mesure_id": "P71688e9ef1-2",
+        "mesure_index": 2,
+        "source": "S02075fca47e5",
+        "unite_analyse": "Quitter immédiatement le commandement intégré de l’OTAN, puis l’Alliance par étapes",
+        "contraintes_juridiques_r5": [
+          "traite_international"
+        ],
+        "cible_ou_assiette": "Commandement intégré puis appartenance à l’Alliance",
+        "echelle": "France et OTAN",
+        "etiquette": "F1",
+        "finalite": "Sortir de l’OTAN en deux temps",
+        "instrument": "diplomatie_ue",
+        "motif": "Les deux étapes concernent le thème 03, deux quarts pour la structure de commandement et deux pour l’appartenance à l’alliance militaire.",
+        "regle_decision": "Quitter immédiatement le commandement puis sortir de l’Alliance par étapes",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "intitule": "Quitter immédiatement le commandement intégré de l’OTAN, puis l’Alliance par étapes",
+        "precision": "Le retrait immédiat concerne le commandement intégré. La sortie de l’Alliance elle-même se ferait par étapes."
+      },
+      {
+        "mesure_id": "P71688e9ef1-3",
+        "mesure_index": 3,
+        "source": "Sccbd4de4bd48",
+        "unite_analyse": "Conditionner toute intervention militaire à un mandat explicite de l’ONU",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Toute intervention militaire française",
+        "echelle": "France et Nations unies",
+        "etiquette": "F1",
+        "finalite": "Encadrer le recours à la force militaire",
+        "instrument": "reglementation",
+        "motif": "Les quatre quarts régissent l’autorisation d’engager les forces françaises. L’ONU fournit la condition de décision militaire sans modification proposée de son fonctionnement ou des coalitions diplomatiques.",
+        "regle_decision": "Exiger pour chaque intervention un mandat explicite de l’ONU",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "intitule": "Conditionner toute intervention militaire à un mandat explicite de l’ONU",
+        "precision": "L’intervention militaire serait subordonnée à un mandat clair des Nations unies. Cette condition vaut pour toute intervention dans le passage cité."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [],
+    "reorientations_f1": [
+      {
+        "mesure_index": 2,
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "motif": "Les deux étapes concernent le thème 03, deux quarts pour la structure de commandement et deux pour l’appartenance à l’alliance militaire.",
+        "poids_pct": 34
+      },
+      {
+        "mesure_index": 3,
+        "theme_cible": "03-defense-armee",
+        "proprietaire_comptable": "03-defense-armee",
+        "motif": "Les quatre quarts régissent l’autorisation d’engager les forces françaises. L’ONU fournit la condition de décision militaire sans modification proposée de son fonctionnement ou des coalitions diplomatiques.",
+        "poids_pct": 33
+      }
+    ],
+    "transfert_budgetaire": {
+      "statut": "indetermine",
+      "justification": "La suspension ne désigne ni les règles visées ni les paiements qui en dépendent. On ignore si la ressource européenne directe ou les conventions de coopération seraient touchées et pour quelle durée.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  },
+  "Pb60e7d6c60": {
+    "etiquettes": [
+      "HS_etabli",
+      "F1",
+      "HS_etabli",
+      "HS_etabli"
+    ],
+    "r1": "indetermine",
+    "niveau2": true,
+    "motif_n2": "Faire prévaloir le droit national et soumettre aux électeurs le remplacement de l’adhésion par un traité de coopération privilégie la décision nationale au prix des garanties du cadre commun. Les conventions volontaires et la révision négociée des règles ne remplacent pas l’adhésion ni la hiérarchie des normes.",
+    "masses": [
+      6,
+      69,
+      0,
+      25
+    ],
+    "quarts": [
+      1,
+      11,
+      0,
+      4
+    ],
+    "n_evaluable": 4,
+    "mesures": [
+      {
+        "mesure_id": "Pb60e7d6c60-1",
+        "mesure_index": 1,
+        "source": "Sdc3378ee5f3c",
+        "unite_analyse": "Soumettre à référendum la sortie de l’Union européenne et un nouveau traité de coopération après un moratoire d’un an",
+        "contraintes_juridiques_r5": [
+          "retrait_ue_art_50_tue",
+          "traite_international"
+        ],
+        "cible_ou_assiette": "Adhésion française à l’Union et nouveau traité de coopération",
+        "echelle": "France et Union européenne",
+        "etiquette": "HS_etabli",
+        "finalite": "Soumettre aux électeurs le remplacement de l’adhésion par une coopération conventionnelle",
+        "instrument": "diplomatie_ue",
+        "motif": "Un quart pour la coopération négociée par convention. Trois hors spectre pour le retrait, le moratoire de négociation et le vote conjoint sur la substitution du traité à l’adhésion. Les conventions volontaires historiques se concluent dans l’Union.",
+        "regle_decision": "Négocier un an puis faire voter ensemble la sortie et le traité",
+        "parts": {
+          "europe-des-nations": 1,
+          "HS_etabli": 3
+        },
+        "intitule": "Soumettre à référendum la sortie de l’Union européenne et un nouveau traité de coopération après un moratoire d’un an",
+        "precision": "Le traité de coopération serait négocié pendant un moratoire d’un an. Le référendum porterait à la fois sur ce traité et sur la sortie de l’Union."
+      },
+      {
+        "mesure_id": "Pb60e7d6c60-2",
+        "mesure_index": 2,
+        "source": "S78c65f17e346",
+        "unite_analyse": "Quitter l’espace Schengen et rétablir les contrôles aux frontières nationales",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Participation à Schengen et contrôles frontaliers",
+        "echelle": "France et espace Schengen",
+        "etiquette": "F1",
+        "finalite": "Reprendre le contrôle des frontières nationales",
+        "instrument": "reglementation",
+        "motif": "Deux quarts pour la sortie de Schengen et deux pour les contrôles nationaux, tous deux du ressort du thème 17. Aucune demande de dérogation négociée aux règles communes n’est formulée ici.",
+        "regle_decision": "Quitter Schengen et rétablir les contrôles pendant les négociations",
+        "parts": {
+          "F1": 4
+        },
+        "theme_cible": "17-immigration-integration",
+        "proprietaire_comptable": "17-immigration-integration",
+        "intitule": "Quitter l’espace Schengen et rétablir les contrôles aux frontières nationales",
+        "precision": "La sortie de Schengen est explicite. Le contrôle des frontières figure dans un autre texte pour la durée des négociations. Ses modalités restent ouvertes."
+      },
+      {
+        "mesure_id": "Pb60e7d6c60-3",
+        "mesure_index": 3,
+        "source": "S0d3a6b0ef1e8",
+        "unite_analyse": "Faire primer le droit national sur le droit européen",
+        "contraintes_juridiques_r5": [
+          "constitution_art_55",
+          "constitution_art_88_1"
+        ],
+        "cible_ou_assiette": "Rapport entre droit national et droit européen",
+        "echelle": "France et Union européenne",
+        "etiquette": "HS_etabli",
+        "finalite": "Donner priorité au droit national en cas de conflit",
+        "instrument": "reglementation",
+        "motif": "La priorité générale du droit national est explicite et occupe les quatre quarts. Elle dépasse le consentement aux obligations nouvelles et la liberté d’action dans les compétences conservées. La procédure demeure inconnue.",
+        "regle_decision": "Faire prévaloir le droit national",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Faire primer le droit national sur le droit européen",
+        "precision": "Le texte donne priorité au droit national sur le droit européen sans préciser, dans cette mesure, la procédure qui établirait cette priorité."
+      },
+      {
+        "mesure_id": "Pb60e7d6c60-4",
+        "mesure_index": 4,
+        "source": "Sfde2fff7b774",
+        "unite_analyse": "Supprimer la contribution nette de la France au budget de l’Union européenne",
+        "contraintes_juridiques_r5": [
+          "inconnu"
+        ],
+        "cible_ou_assiette": "Contribution nette française au budget de l’Union",
+        "echelle": "France et Union européenne",
+        "etiquette": "HS_etabli",
+        "finalite": "Réaffecter le solde net européen à des priorités nationales",
+        "instrument": "inconnu",
+        "motif": "Deux quarts pour l’objectif de solde net nul, absent du prélèvement européen et de l’appel RNB. Deux pour la réaffectation nationale à trois usages distincts de la reconversion ciblée et du crédit industriel. Le gain effectif demeure inconnu.",
+        "regle_decision": "Supprimer le solde net versé et le réaffecter à l’agriculture, à la santé et au pouvoir d’achat",
+        "parts": {
+          "HS_etabli": 4
+        },
+        "intitule": "Supprimer la contribution nette de la France au budget de l’Union européenne",
+        "precision": "Le texte vise le solde net et prévoit de le réaffecter à l’agriculture, à la santé et au pouvoir d’achat. L’économie annoncée reste à vérifier."
+      }
+    ],
+    "exclusions_f3": [],
+    "ponderation_variantes": [
+      {
+        "variante_id": "europe-des-nations",
+        "poids_pct": 6
+      }
+    ],
+    "reorientations_f1": [
+      {
+        "mesure_index": 2,
+        "theme_cible": "17-immigration-integration",
+        "proprietaire_comptable": "17-immigration-integration",
+        "motif": "Deux quarts pour la sortie de Schengen et deux pour les contrôles nationaux, tous deux du ressort du thème 17. Aucune demande de dérogation négociée aux règles communes n’est formulée ici.",
+        "poids_pct": 25
+      }
+    ],
+    "transfert_budgetaire": {
+      "statut": "indetermine",
+      "justification": "La réaffectation vise un solde net. Sans détail des versements, des retours et des dépenses nationales de remplacement, ce solde ne permet pas de déduire le sort du prélèvement européen sur les ventes ni de l’appel RNB résiduel.",
+      "mecanismes_couverts": [],
+      "perimetre_identique": null,
+      "financements_documentes": null,
+      "calibrage_comparable": null,
+      "table_externe_reconciliee": null
+    },
+    "chiffrage_interpole": null,
+    "scenarios_juridiques": {
+      "a_droit_constant": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "apres_realisation": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      },
+      "refus_repli": {
+        "depenses_central": null,
+        "recettes_central": null,
+        "solde_net_central": null,
+        "indetermine": true,
+        "detail": "Aucun flux identifié et réconcilié au titre de R1."
+      }
+    }
+  }
+}

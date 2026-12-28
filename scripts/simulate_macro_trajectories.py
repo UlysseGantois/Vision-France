@@ -137,6 +137,9 @@ def check_inputs(audit, model, scenarios, portfolios, inputs):
             "Périmètre exact des 72 échéanciers civils P1-P4 altéré")
     for key, row in keys.items():
         require(row["calcul"] and set(row["hors_demande"]) <= set(KINDS), f"{key} · ventilation")
+        if "primes_evitees" in row:
+            require(row["primes_evitees"] == row["hors_demande"].get("transferts"),
+                    f"{key} · substitution des primes non symétrique")
         for kind in KINDS:
             prof = row[kind]
             skip = row["hors_demande"].get(kind, [0] * 5)
@@ -153,6 +156,11 @@ def check_inputs(audit, model, scenarios, portfolios, inputs):
                 f"{key} · assiette ou preuve manquante")
         require(len(line["profil"]) == 5 and min(line["profil"]) >= 0 and line["profil"][-1] == 1,
                 f"{key} · profil incohérent")
+        if "tva_achats_publics" in line:
+            excluded = keys[key]["hors_demande"]
+            require(line["nature"] == "recette" and line["tva_achats_publics"] == [
+                sum(excluded[k][j] for k in ("fonctionnement", "investissement")) for j in range(5)
+            ], f"{key} · TVA sur achats publics non symétrique")
         low, center, high = line["bornes"]
         sign = -1 if kind == "perte" else 1
         require(low <= center <= high and center == line["manifeste"] and
@@ -177,6 +185,8 @@ def check_inputs(audit, model, scenarios, portfolios, inputs):
         flows = [x for x in params["assiettes"] if x["cle"] == key]
         product, = [x for x in flows if x.get("dividende")]
         relief, = [x for x in flows if x.get("accise_liee")]
+        require(keys[key]["transferts"] == [product["manifeste"] * p for p in product["profil"]],
+                f"{key} · dividende annuel différent du produit carbone")
         budget = audit["variantes"][keys[key]["variante"]]["budget"]
         for i, level in enumerate(("min", "central", "max")):
             require(product["bornes"][i] + relief["bornes"][2-i] == budget["recettes"][level],
@@ -199,7 +209,7 @@ def sector_ledger(params, code):
             continue
         row = line_template(r["cle"], r["nom"], r["nature"], r["calcul"], r["justification"],
                             r["condition"], r["sources"])
-        for attr in ("manifeste", "dividende", "poste", "accise_liee"):
+        for attr in ("manifeste", "dividende", "poste", "accise_liee", "tva_achats_publics"):
             if attr in r:
                 row[attr] = r[attr]
         for load in r["profil"]:
@@ -277,12 +287,14 @@ def sector_budget(params, code, ledger, policy, level):
     for j in range(5):
         spends = dict.fromkeys(KINDS, ZERO)
         excluded = dict.fromkeys(KINDS, ZERO)
+        premiums = ZERO
         for key, r in params["depenses_civiles"].items():
             if key.startswith(code + "-"):
+                premiums += r.get("primes_evitees", [0] * 5)[j]
                 for k in KINDS:
                     spends[k] += r[k][j]
                     excluded[k] += r["hors_demande"].get(k, [0] * 5)[j]
-        receipts = dividend = reference = loss = savings = ZERO
+        receipts = dividend = reference = loss = savings = public_vat = ZERO
         deferred = D(policy["droits_differes_regime"]) * (j + 1) / 5
         for line in ledger:
             # Pour un même volume de carbone, une forte collecte entraîne
@@ -294,6 +306,10 @@ def sector_budget(params, code, ledger, policy, level):
                 savings += value
                 continue
             receipts += value
+            if line.get("tva_achats_publics"):
+                # La TVA versée par les administrations ne réduit pas le revenu des ménages.
+                # Le produit est net des allègements et peut être inférieur à cette TVA.
+                public_vat += line["tva_achats_publics"][j]
             if line.get("dividende"):
                 dividend += value
                 reference += line["statique"][j]
@@ -309,7 +325,8 @@ def sector_budget(params, code, ledger, policy, level):
         adjustment = assets[j] + change_advance + change_claims + deposits[j]
         output.append(dict(annee=2028 + j, **spends, hors_demande=excluded,
             depenses=sum(spends.values()), recettes=receipts, pertes=loss, economies=savings,
-            besoin=sum(spends.values()) - receipts, dividende=dividend,
+            besoin=sum(spends.values()) - receipts, dividende=dividend, tva_achats_publics=public_vat,
+            primes_evitees=premiums,
             actifs=assets[j], depot=deposits[j], encours_avance=advance, nouveaux_differes=deferred,
             variation_avance=change_advance, variation_creances=change_claims, hors_solde=adjustment))
     return output
@@ -328,7 +345,8 @@ def annual_budget(sector, national, with_sectors=True, with_cover=True):
         require(abs(receipts - spending - (n["rendement"] - s["besoin"])) < D("1e-18"),
                 "Les mesures ne se réconcilient pas avec le solde primaire")
         demand = {k: s[k] - s["hors_demande"][k] for k in KINDS}
-        demand["transferts"] -= s["recettes"] + n["retraites_nettes"]
+        demand["transferts"] -= (s["recettes"] - s["tva_achats_publics"] - s["primes_evitees"]
+                                 + n["retraites_nettes"])
         demand["csg"] = -n["csg"]
         # Mésange normalise le choc avant les interactions sur les revenus.
         demand["tva"] = -n["tva"]
@@ -465,6 +483,25 @@ def scenario(params, program, bridge_inputs, legacy):
         for x, center in zip(paths[name], paths["central"], strict=True):
             x["surcout_oat"] = x["interets"] - center["interets"]
     central = paths["central"]
+    # Contrefactuel comptable à dépenses et prélèvements inchangés.
+    # Réintroduire chaque ligne séparément pour mesurer le biais de demande.
+    neutralisations = {}
+    for key, row in params["depenses_civiles"].items():
+        if not key.startswith(code + "-") or not row["hors_demande"]:
+            continue
+        gross = []
+        for j, entry in enumerate(accounts["net"]):
+            demand = entry["demande"].copy()
+            for kind, amounts in row["hors_demande"].items():
+                demand[kind] += amounts[j]
+            demand["transferts"] -= row.get("primes_evitees", [0]*5)[j]
+            demand["transferts"] -= sum(x["tva_achats_publics"][j] for x in ledger
+                                        if x["cle"] == key and "tva_achats_publics" in x)
+            gross.append(dict(entry, demande=demand))
+        end = trajectory(params, gross)[-1]
+        neutralisations[key] = {k: central[-1][k] - end[k] for k in
+                                ("pib_reel", "retour_po", "dette", "dette_pib_pct")}
+        neutralisations[key]["montant"] = sum(x[-1] for x in row["hors_demande"].values())
     no_policies = trajectory(params, annual_budget(sector["net"], effects["net"], False, False))
     no_new_taxes = trajectory(params, annual_budget(sector["net"], effects["net"], True, False))
     conservative = trajectory(params, accounts["min"], 100)
@@ -476,6 +513,7 @@ def scenario(params, program, bridge_inputs, legacy):
         entry = dict(x)
         if entry["nature"] != "perte":
             entry["net"] = [ZERO] * 5
+            entry.pop("tva_achats_publics", None)
         floor.append(entry)
     residual = sector_budget(params, code, floor, civil, "net")
     residual_budget = annual_budget(residual, effects["min"])
@@ -516,7 +554,7 @@ def scenario(params, program, bridge_inputs, legacy):
         ressources=national + ledger, comptes_sectoriels=sector["net"], compte_national=effects["net"],
         comparaison_cibles=targets, temoin=no_policies, sans_couverture=no_new_taxes,
         prudent=conservative, favorable=upside, sans_produits_sectoriels=no_sector_gains,
-        choc_combine=combined,
+        choc_combine=combined, neutralisations_2032=neutralisations,
         sensibilite_multiplicateurs={
             "reponse_75": [x["dette_pib_pct"] for x in weak_response],
             "reponse_125": [x["dette_pib_pct"] for x in strong_response]}))

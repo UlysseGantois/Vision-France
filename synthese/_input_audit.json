@@ -23,9 +23,9 @@
   },
   "empreintes": {
     "corpus_sha256": "b4801334484bb70268ef81723b70b50e46b0356f06e6454b8c3261fb9df17209",
-    "governance_sha256": "3dbec9274b06d672fdeca72c359c1b3f95f3fd859de444218d23f9b6f011dde7",
-    "execution_sha256": "dc8d1e83afd087a8525ae1fca3badd467dadca2206073ba05fa2cf31238ef4b2",
-    "publication_sha256": "86046445f14812e4a845ca9cb8fa77646de3590ab591f28f3e811eb6f7e35793",
+    "governance_sha256": "11cf6e04d5729f05d2d12e86ffbf47a0ad8a6179e86b645fadda147e2810b628",
+    "execution_sha256": "da582e2822acd1a84baf8974faeb3396464839ac6c239329ec2e0f9dc6b5b0de",
+    "publication_sha256": "2b9a317b4ce71a4c3c42cce57c7554cb7325f9b12dc056b3ba01b3d0d5feea13",
     "fichiers": {
       "corpus": [
         "themes/taxonomy.json",
@@ -72,6 +72,12 @@
         "scripts/run_synthese.py",
         "scripts/passage_budgetaire.py",
         "scripts/simulate_macro_trajectories.py",
+        "scripts/arbitrages_macro.py",
+        "scripts/replis_macro.py",
+        "scripts/macro_tables.py",
+        "scripts/publish_macro.py",
+        "scripts/aggregate_audit.py",
+        "scripts/audit_deterministe.py",
         "scripts/update_ventilation_bridge.py",
         "web/scripts/build_data.py",
         "web/scripts/political_data.py",

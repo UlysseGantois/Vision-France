@@ -16,6 +16,8 @@ from urllib.parse import unquote, urlsplit
 import passage_budgetaire as bridge
 import simulate_macro_trajectories as simulator
 import macro_tables
+import arbitrages_macro as arbitrages
+import replis_macro as replis
 from audit_manifests import (
     AUDIT, CONVENTION, FLOWS, LEVELS, OUT, ROOT, budget, build_audit, normalize, read_json, require,
 )
@@ -428,6 +430,16 @@ def check(directory=OUT, *, final=True):
     if "simulation" in data[MACRO]:
         inputs = read_json(directory / bridge.BRIDGE)
         simulator.verify(audit, data[MACRO], data[SCENARIOS], inputs)
+        programmes = data[SCENARIOS]["programmes"]
+        resultat = arbitrages.calculer(programmes, data[MACRO])
+        require(data[MACRO]["simulation"].get("arbitrages_complementaires") == resultat,
+                "Arbitrages complémentaires périmés")
+        require(data[BOOK].count(arbitrages.TITLE) == 1 and arbitrages.rendre(resultat) in data[BOOK],
+                "Arbitrages complémentaires absents ou divergents")
+        decisions = replis.calculer(resultat, data[MACRO])
+        require(data[MACRO]["simulation"].get("replis_complementaires") == decisions
+                and data[BOOK].count(replis.rendre(decisions)) == 1,
+                "Incidences et replis absents ou divergents")
         macro_tables.verify(directory, audit, data[MACRO], data[SCENARIOS],
                             data[COHERENCE], data[BOOK])
         check_document_urls(macro_tables.REGISTER,

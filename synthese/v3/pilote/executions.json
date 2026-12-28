@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-25",
+  "gel": "616642102b1cad9601fc5d1de192980636a6063c",
+  "preenregistrement": "f3fab639dab8b35b3f2505cf07bcbabec270e40f",
+  "modele": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "fork_turns": "none",
+  "preuve": "Appels Codex de cette session et empreintes des fichiers remis. Aucune attestation fournisseur indépendante.",
+  "tokens_par_mission": null,
+  "guide_sha256": "8ee28915007b2f37d6943f76165f86d54a492d4c3639855f8bb2594cd87ce9d1",
+  "series": {
+    "A": "Première lecture Codex",
+    "B": "Lecture à blanc GPT isolée",
+    "T": "Tiers aveugle sur tous les cas, hors accord"
+  },
+  "executions": [
+    {
+      "agent": "lecteur_a18",
+      "paquet_sha256": "b74fcb4db67e7f66df0f9c38da37be49240ba84837ca22333610a32424b6ed58",
+      "reponse": "A18.json",
+      "sha256": "59a29109e5f4758ed787cbb2b3abedc5868e6b4544ada40281bab63f63035ba8",
+      "fiches": 4,
+      "mesures": 13
+    },
+    {
+      "agent": "lecteur_a01",
+      "paquet_sha256": "98ace402968becd8264bc3735509b0bd15164d6ec7cd55ead2f6927df61db5cc",
+      "reponse": "A01.json",
+      "sha256": "8ba75af6e17f2e4e3babebda2beaaf905bac74efe17c255446ebecdc0f977aad",
+      "fiches": 6,
+      "mesures": 20
+    },
+    {
+      "agent": "lecteur_a06",
+      "paquet_sha256": "773778fb54515b0360bba4190eaf52e19ba2506a062498bf09bcadb469ef7c9b",
+      "reponse": "A06.json",
+      "sha256": "132247d15e92f85d53fc6eed69de277c6236d6416308fdd291c4bd0a941f37a9",
+      "fiches": 8,
+      "mesures": 27
+    },
+    {
+      "agent": "lecteur_b18",
+      "paquet_sha256": "b74fcb4db67e7f66df0f9c38da37be49240ba84837ca22333610a32424b6ed58",
+      "reponse": "B18.json",
+      "sha256": "34d29fa33eab3669688ca1aee2cf441b49d81b387d725fae657917a3f8233562",
+      "fiches": 4,
+      "mesures": 13
+    },
+    {
+      "agent": "lecteur_b01",
+      "paquet_sha256": "98ace402968becd8264bc3735509b0bd15164d6ec7cd55ead2f6927df61db5cc",
+      "reponse": "B01.json",
+      "sha256": "8592d99c326761360eaa64d6a530a06b422d5cd83551a0d6c12448270e0a8c5f",
+      "fiches": 6,
+      "mesures": 20
+    },
+    {
+      "agent": "lecteur_b06",
+      "paquet_sha256": "773778fb54515b0360bba4190eaf52e19ba2506a062498bf09bcadb469ef7c9b",
+      "reponse": "B06.json",
+      "sha256": "41846124692f532e23a3fbce9c1ab89c86e8fb83090f50e1e16bcde54ef61ef2",
+      "fiches": 8,
+      "mesures": 27
+    },
+    {
+      "agent": "tiers18",
+      "paquet_sha256": "b74fcb4db67e7f66df0f9c38da37be49240ba84837ca22333610a32424b6ed58",
+      "reponse": "T18.json",
+      "sha256": "dac7be6c94d18d302125aed887ec7f582c046081ae30ef34b8c72478c1fbae44",
+      "fiches": 4,
+      "mesures": 13
+    },
+    {
+      "agent": "tiers01",
+      "paquet_sha256": "98ace402968becd8264bc3735509b0bd15164d6ec7cd55ead2f6927df61db5cc",
+      "reponse": "T01.json",
+      "sha256": "ab8036fc8b94e85d7ffbbe4faf22b39ebda833438db5e170381eec5c165fff47",
+      "fiches": 6,
+      "mesures": 20
+    },
+    {
+      "agent": "tiers06",
+      "paquet_sha256": "773778fb54515b0360bba4190eaf52e19ba2506a062498bf09bcadb469ef7c9b",
+      "reponse": "T06.json",
+      "sha256": "1eb4adb432fbe876a410ce11489ebf2aaca4ecfd5baad1bddf63e7d8cc5cd628",
+      "fiches": 8,
+      "mesures": 27
+    }
+  ]
+}

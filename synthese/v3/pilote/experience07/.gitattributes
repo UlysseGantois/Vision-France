@@ -1,0 +1,4 @@
+*.gz binary
+brut.txt -text
+# Une ligne de contexte vide dans un diff unifié contient une espace obligatoire.
+guides/*.diff whitespace=-blank-at-eol

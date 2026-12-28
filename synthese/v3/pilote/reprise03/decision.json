@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-26",
+  "phase": "V3-0",
+  "version": "V3-0.3",
+  "decision": "NO-GO V3-1",
+  "preparation": "scelle_preparatoire_recevable",
+  "r4": {
+    "statut": "FAIL",
+    "derniere_campagne": "V3-0.2",
+    "decision_source": "../reprise02/decision.json",
+    "accord_sha256": "4032f9746292677b8d6266d0d8f183eb6462a0afabedfe4c14229d04ae17ad64",
+    "diagnostic": "diagnostic.json",
+    "mae_masses_pts": 15.166666666666666,
+    "seuils_non_respectes": [
+      "mae_masses",
+      "desaccord_bloquant_f3_ou_r1"
+    ],
+    "desaccords_bloquants": {
+      "F3": [],
+      "R1": [
+        "P8f1945a6f8"
+      ],
+      "niveau2": [
+        "P7a510b2295",
+        "Pd4405f2b56"
+      ]
+    },
+    "validation_humaine": null
+  },
+  "campagne_03": {
+    "lancee": false,
+    "autorisee": false,
+    "resultat_officiel": null,
+    "appels_formels": 0,
+    "appels_agy_generation": 0
+  },
+  "revue_humaine": "arbitrages.md",
+  "reprise": "prompt.md",
+  "gel_preparatoire_sha256": "b87605b39a39782a61f3a8f8c17adf3bb9d5e77631f5eceb84d0e5cf3380e5b3",
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "validation_externe_ouverte": false,
+  "plan_approuve": false,
+  "ajouts_autorises": 0,
+  "go_v3_1": false,
+  "controle_local": {
+    "prefixe": "uv run --no-sync",
+    "codes_sortie": {
+      "python scripts/validate_manifests.py --strict-all --strict-urls": 0,
+      "python scripts/validate_politique.py --full": 0,
+      "python scripts/check_synthese.py": 0,
+      "python scripts/passage_budgetaire.py": 0,
+      "python scripts/simulate_macro_trajectories.py": 0,
+      "python scripts/aggregate_audit.py": 0,
+      "npm.cmd --prefix web test": 0,
+      "npm.cmd --prefix web run build": 0,
+      "npm.cmd --prefix web run build:cf": 0,
+      "pytest -q -p no:cacheprovider --basetemp=<unique>": 0,
+      "python -m scripts.v30_gel03": 0,
+      "python -m scripts.v30_diagnostic03": 0,
+      "pytest -q -p no:cacheprovider tests/test_v30_rejeu02.py tests/test_v30_gel03.py tests/test_v30_diagnostic03.py tests/test_v30_quarts03.py": 0
+    },
+    "tests_python_reussis": 394,
+    "tests_cibles_inclus": 57,
+    "tests_web_reussis": 30,
+    "temoins_r1": 27,
+    "export_git_verifie": "09116b43a329b200f15de562a3ef212880514c3d",
+    "invariance": "invariance.json"
+  },
+  "pieces_sha256": {
+    "arbitrages.md": "a0a70556b482ad6c600af80add333d0b066abcb6a53dc18e801b331d9a1bb694",
+    "causes.md": "79f37f8e3fb0c35ea76defe9422c622ecbb60555b991abfdc3b97e9d77f85698",
+    "compression.json": "877742c64b55175f7ef3d926be17694795eb1c940c8ebc520434012b74041fe0",
+    "contre-audit.md": "e6ec60885c15c411c6ff9834dd5cc476a5970dadfb3f81d77f78e25d0d5ca1d5",
+    "diagnostic.json": "c9d32569bffbfbf949968807849e47194b21b39994acb29f475ac253f68bc74e",
+    "droit.md": "04d9542d1c5922246ff2bc3363e213c5927656455a7d0422ad7f7762ae6d1a00",
+    "essais.md": "3afd999e4d290d5428caad98afc1dfaa048d13c35cd338fc05fc753f4f300f45",
+    "etalonnage.md": "9a4ad64c5a5bfd041e03c86141ebaf064794421ed88d1d20f24952fc2e1f4a3a",
+    "grille-essai.md": "ad70651bc5aa0628b84da77ab4b9ce16e11a22f956015f00131737495bb8da66",
+    "invariance.json": "a183917f14c61f2777bc68dc4bcc7694cd3d6b31f502ff8263bf774c968c583e",
+    "irreductibilite.md": "5335cf992fa9d8075bd01024287620b522917af4f5b4cd09676d6a7008bebb4b",
+    "jury.md": "118cfcff4fed1aaf807b1ef264ea082b98dfb1979323d1f2e8a1e7c66c39f3a5",
+    "limites.md": "2fc6b984fbb039656e4c44da1202aaf447bf8508c170386cd06a0d0041e0c938",
+    "prompt.md": "9c1db6da51ca7432436c4ff2508c8077d3d64748f0d1d3d730524af61b354178",
+    "rapport.md": "c394882f35aca5449e91fc9d8028b15f3358998eef4fe4b635263762f240975b"
+  },
+  "bundle": "Visions-France-V3-0-3.bundle",
+  "base_git": "8df777d5694f7c22325f99b8e579e5d63e6178e3",
+  "reference": "016d2264735df354cb1794abe8965f53fd904b3d"
+}

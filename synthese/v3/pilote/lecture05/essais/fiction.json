@@ -1,0 +1,264 @@
+{
+  "version": "V3-0.5",
+  "theme_id": "atelier-fictif",
+  "variantes": [
+    {
+      "id": "atlas",
+      "nom": "Accès garanti",
+      "vision_directrice": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Accès garanti",
+          "description": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "instrument": "transfert_social"
+        }
+      ]
+    },
+    {
+      "id": "brume",
+      "nom": "Gestion locale",
+      "vision_directrice": "La commune achète un four et un séchoir pour son atelier. Elle paie intégralement les surcoûts des deux achats.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Gestion locale",
+          "description": "La commune achète un four et un séchoir pour son atelier. Elle paie intégralement les surcoûts des deux achats.",
+          "instrument": "investissement_public"
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "nom": "Équilibre",
+      "vision_directrice": "La commune supprime la prime des visiteurs même sans nouvelle dépense et conserve les économies.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Équilibre",
+          "description": "La commune supprime la prime des visiteurs même sans nouvelle dépense et conserve les économies.",
+          "instrument": "reglementation"
+        }
+      ]
+    },
+    {
+      "id": "dune",
+      "nom": "Information",
+      "vision_directrice": "Le port publie les émissions du secours et impose en 2035 la propulsion électrique de tous les navires de service. Les exploitants financent le remplacement.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Information",
+          "description": "Le port publie les émissions du secours et impose en 2035 la propulsion électrique de tous les navires de service. Les exploitants financent le remplacement.",
+          "instrument": "reglementation"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "atelier-fictif",
+      "perimetre_synthetique": "Tous les dispositifs décrits dans cet exercice imaginaire."
+    }
+  ],
+  "fiches": [
+    {
+      "id": "Z0",
+      "mesures": [
+        {
+          "id": "Z0-1",
+          "source": "S0",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Un second acte ouvre une négociation pour étendre le dispositif aux visiteurs. Son ouverture reste obligatoire même sans gratuité. Le premier droit entre en vigueur par loi ordinaire, indépendamment de la négociation."
+        },
+        {
+          "id": "Z0-2",
+          "source": "S1",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "Les achats sont indépendants et les surcoûts intégralement à la charge de la commune. Les économies sur la prime des visiteurs sont réaffectées aux achats."
+        },
+        {
+          "id": "Z0-3",
+          "source": "S2",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "La commune supprime la prime des visiteurs même si les deux commandes sont annulées. Les achats sont indépendants, dus même sans suppression et les surcoûts sont intégralement à la charge de la commune."
+        }
+      ]
+    },
+    {
+      "id": "Z1",
+      "mesures": [
+        {
+          "id": "Z1-1",
+          "source": "S3",
+          "intitule": "Le port publie les émissions du secours.",
+          "precision": "Le port impose en 2035 la propulsion électrique de toute sa flotte, navires de service et navires commerciaux. Les exploitants financent le remplacement. Chaque obligation subsiste si l’autre est retirée."
+        },
+        {
+          "id": "Z1-2",
+          "source": "S4",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Il faut une loi ordinaire et, au choix, un acte réglementaire ou un acte de l’Union. Si une option échoue, l’autre reste ouverte. Sans loi, aucune entrée gratuite."
+        },
+        {
+          "intitule": "Garantir une pension minimale à toute personne ayant une carrière complète, même si ses cotisations ouvrent des droits inférieurs",
+          "precision": "Le montant et le financeur restent ouverts.",
+          "id": "Z1-3",
+          "source": "S5"
+        }
+      ]
+    },
+    {
+      "id": "Z2",
+      "mesures": [
+        {
+          "intitule": "Revaloriser les petites pensions",
+          "precision": "La hausse sera décidée au printemps.",
+          "id": "Z2-1",
+          "source": "S6"
+        },
+        {
+          "intitule": "Retirer les primes des visiteurs pour les inscriptions après promulgation",
+          "precision": "Les droits acquis restent inchangés.",
+          "id": "Z2-2",
+          "source": "S7"
+        },
+        {
+          "intitule": "La commune achète un four pour son atelier.",
+          "precision": "La commune assume les dépassements. Elle abandonne cet achat si le vendeur refuse la garantie.",
+          "id": "Z2-3",
+          "source": "S8"
+        },
+        {
+          "intitule": "La régie rembourse un billet par mois à tous les résidents.",
+          "precision": "Même en dépassement, les réserves de la régie couvrent le remboursement. Le remboursement intégral est immédiat.",
+          "id": "Z2-4",
+          "source": "S9"
+        }
+      ]
+    },
+    {
+      "id": "Z3",
+      "mesures": [
+        {
+          "intitule": "Le port publie les émissions du secours.",
+          "precision": "Le calendrier est inconnu.",
+          "id": "Z3-1",
+          "source": "S10"
+        },
+        {
+          "intitule": "La commune finance les appareils de son atelier.",
+          "precision": "Le contrat pourrait prendre la forme d’un achat aux risques de la commune ou d’une location aux risques du fournisseur.",
+          "id": "Z3-2",
+          "source": "S11"
+        },
+        {
+          "id": "Z3-3",
+          "source": "S12",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Un second acte ouvre une négociation pour étendre le dispositif aux visiteurs. Son ouverture reste obligatoire même sans gratuité. Le premier droit entre en vigueur par loi ordinaire, indépendamment de la négociation."
+        },
+        {
+          "id": "Z3-4",
+          "source": "S13",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "Les achats sont indépendants et les surcoûts intégralement à la charge de la commune. Les économies sur la prime des visiteurs sont réaffectées aux achats."
+        }
+      ]
+    },
+    {
+      "id": "Z4",
+      "mesures": [
+        {
+          "id": "Z4-1",
+          "source": "S14",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "La commune supprime la prime des visiteurs même si les deux commandes sont annulées. Les achats sont indépendants, dus même sans suppression et les surcoûts sont intégralement à la charge de la commune."
+        },
+        {
+          "id": "Z4-2",
+          "source": "S15",
+          "intitule": "Le port publie les émissions du secours.",
+          "precision": "Le port impose en 2035 la propulsion électrique de toute sa flotte, navires de service et navires commerciaux. Les exploitants financent le remplacement. Chaque obligation subsiste si l’autre est retirée."
+        },
+        {
+          "id": "Z4-3",
+          "source": "S16",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Il faut une loi ordinaire et, au choix, un acte réglementaire ou un acte de l’Union. Si une option échoue, l’autre reste ouverte. Sans loi, aucune entrée gratuite."
+        },
+        {
+          "intitule": "Garantir une pension minimale à toute personne ayant une carrière complète, même si ses cotisations ouvrent des droits inférieurs",
+          "precision": "Le montant et le financeur restent ouverts.",
+          "id": "Z4-4",
+          "source": "S17"
+        }
+      ]
+    },
+    {
+      "id": "Z5",
+      "mesures": [
+        {
+          "intitule": "Revaloriser les petites pensions",
+          "precision": "La hausse sera décidée au printemps.",
+          "id": "Z5-1",
+          "source": "S18"
+        },
+        {
+          "intitule": "Retirer les primes des visiteurs pour les inscriptions après promulgation",
+          "precision": "Les droits acquis restent inchangés.",
+          "id": "Z5-2",
+          "source": "S19"
+        },
+        {
+          "intitule": "La commune achète un four pour son atelier.",
+          "precision": "La commune assume les dépassements. Elle abandonne cet achat si le vendeur refuse la garantie.",
+          "id": "Z5-3",
+          "source": "S20"
+        },
+        {
+          "intitule": "La régie rembourse un billet par mois à tous les résidents.",
+          "precision": "Même en dépassement, les réserves de la régie couvrent le remboursement. Le remboursement intégral est immédiat.",
+          "id": "Z5-4",
+          "source": "S21"
+        }
+      ]
+    },
+    {
+      "id": "Z6",
+      "mesures": [
+        {
+          "intitule": "Le port publie les émissions du secours.",
+          "precision": "Le calendrier est inconnu.",
+          "id": "Z6-1",
+          "source": "S22"
+        },
+        {
+          "intitule": "La commune finance les appareils de son atelier.",
+          "precision": "Le contrat pourrait prendre la forme d’un achat aux risques de la commune ou d’une location aux risques du fournisseur.",
+          "id": "Z6-2",
+          "source": "S23"
+        },
+        {
+          "id": "Z6-3",
+          "source": "S24",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Un second acte ouvre une négociation pour étendre le dispositif aux visiteurs. Son ouverture reste obligatoire même sans gratuité. Le premier droit entre en vigueur par loi ordinaire, indépendamment de la négociation."
+        }
+      ]
+    },
+    {
+      "id": "Z7",
+      "mesures": [
+        {
+          "id": "Z7-1",
+          "source": "S25",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "Les achats sont indépendants et les surcoûts intégralement à la charge de la commune. Les économies sur la prime des visiteurs sont réaffectées aux achats."
+        },
+        {
+          "id": "Z7-2",
+          "source": "S26",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "La commune supprime la prime des visiteurs même si les deux commandes sont annulées. Les achats sont indépendants, dus même sans suppression et les surcoûts sont intégralement à la charge de la commune."
+        }
+      ]
+    }
+  ]
+}

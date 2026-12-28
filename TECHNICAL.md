@@ -1,6 +1,6 @@
 # Visions France · Architecture et fonctionnement du code
 
-Ce guide décrit le code de **Visions France V2** (Phases −1 à 3 closes sur la branche `feat/v2-recadrage-ux-politique`, corpus analytique de référence `7a1bfa9` inchangé). Les pistes V3 décrites dans la [feuille de route](ROADMAP.md) restent hors périmètre actuel. Pour simplement ouvrir le site, voir le [guide de démarrage](README.md).
+Ce guide décrit l’application **Visions France V2** (phases −1 à 3 closes sur la branche `feat/v2-recadrage-ux-politique`, référence historique `7a1bfa9`) et les contrôles de la branche V3. Pour simplement ouvrir le site, voir le [guide de démarrage](README.md).
 
 **Le site fonctionne en deux temps.** Avant publication, Python lit les dossiers, vérifie les calculs et prépare des fichiers JSON. Après publication, React charge ces fichiers et calcule les effets d’une sélection libre dans le navigateur. Les trajectoires nationales des quatre programmes, plus complexes, sont calculées à l’avance.
 
@@ -68,7 +68,7 @@ Exemple de sélection partielle, valide pendant la composition d’un programme.
 | [scenarios-globaux.json](synthese/scenarios-globaux.json) | Quels choix et conditions composent chaque programme ? On y trouve également les budgets consolidés et les résultats annuels détaillés. |
 | [audit-qualite.json](synthese/audit-qualite.json) | Quels documents ont été évalués, avec quelles notes, réserves et mesures réseau ? |
 
-Le dossier [instantane-audit/](synthese/instantane-audit/README.md) conserve la référence antérieure. Le [résumé de clôture](synthese/_resume.md) explique pourquoi le premier traitement automatisé est resté en échec et comment l’édition publiée a ensuite été consolidée.
+Le dossier [instantane-audit/](synthese/instantane-audit/README.md) conserve la référence antérieure. Le [résumé](synthese/_resume.md) reprend les résultats centraux et renvoie aux décisions complémentaires. Le gel antérieur à la consolidation reste dans [baseline_ref.json](synthese/v3/baseline_ref.json).
 
 ### La couche politique (`politique/`, isolée du corpus)
 
@@ -85,6 +85,12 @@ Les outils de production servent à rédiger ou à réviser le corpus. Leur exé
 3. [audit_manifests.py](scripts/audit_manifests.py) construit l’inventaire par `build_audit()`. Cette fonction renvoie les données en mémoire. Lancer le script directement écrit `_input_audit.json`. Les rapprochements de mots entre thèmes signalent des risques de double compte à examiner.
 4. [run_synthese.py](scripts/run_synthese.py) orchestre la production de la matrice, du modèle et des programmes, puis la critique et une éventuelle correction. [synthese_constraints.py](scripts/synthese_constraints.py) élimine les choix incompatibles et cherche des sélections réalisables. Ces exemples vérifient la faisabilité sans classer les politiques.
 5. Le traitement travaille dans un répertoire intermédiaire. Avant publication, il vérifie les résultats et s’assure que les entrées n’ont pas changé. Le mode `uv run --no-sync python scripts/run_synthese.py --dry-run` utilise les cas simulés de [dry_run_synthese.py](scripts/dry_run_synthese.py). Il teste l’enchaînement des étapes. Les comptes réels disposent de leurs propres contrôles.
+
+### Recalculer les quatre trajectoires et les décisions complémentaires
+
+Depuis la racine, `uv run --no-sync python scripts/publish_macro.py` recalcule les comptes annuels, leur résumé et les tableaux avant publication locale. [arbitrages_macro.py](scripts/arbitrages_macro.py) produit quatre chemins par vision de 2028 à 2037. [replis_macro.py](scripts/replis_macro.py) mesure l’incidence sur les cas types, les reports en cas de choc et l’écart au solde primaire qui stabiliserait la dette. Les résultats se trouvent dans `modele-macro.json`, sous `simulation.arbitrages_complementaires` et `simulation.replis_complementaires`. Les trajectoires centrales 2027–2032 restent dans `scenarios-globaux.json`. Le test H garde ses propres cibles.
+
+`check_synthese.py` reproduit les calculs et les tableaux. Après modification des pièces évaluées, un nouvel avis indépendant et la vérification des empreintes sont nécessaires avant agrégation. `audit_deterministe.py --reuse-http` conserve la date et les réponses du relevé initial et refuse toute URL inconnue. La publication locale ne déploie rien sur Cloudflare.
 
 Deux utilitaires concernent l’environnement de travail. [check_codex_profiles.py](scripts/check_codex_profiles.py) vérifie les profils d’agents et [integrate_delivery.py](scripts/integrate_delivery.py) sert à intégrer les livraisons Git.
 
@@ -235,6 +241,16 @@ Le compilateur web importe `app.engine` sans exécuter `streamlit_app.py`. Une �
 
 ## 8. Développer, vérifier et diagnostiquer
 
+Consultez les instructions de reproduction du [diagnostic V3-0.6](synthese/v3/pilote/diagnostic06/reproduction.md) et de l’[expérience interne V3-0.7](synthese/v3/pilote/experience07/reproduction.md). Les [déterminants de l’accord](synthese/v3/pilote/experience07/determinants.md) précisent le rôle des inférences.
+
+La [clôture du 28 décembre 2026](synthese/v3/CLOTURE_V3-0.md) conserve le [protocole quantitatif](politique/protocole_v3.json) pour le rejeu. R4 a échoué en .02 et les comparaisons .03 à .05 restent suspendues. La [feuille de route](ROADMAP.md#42-lecture-des-rapprochements-et-des-scénarios) prévoit une lecture qualitative par mesure et l’isolement des anciennes proximités partisanes et de leur ACP. Pour le [diagnostic V3-0.8](synthese/v3/pilote/diagnostic08/rapport.md), Neon High a examiné six lots et six contre-épreuves via `agy`. Le [contre-audit](synthese/v3/pilote/diagnostic08/contre-audit.md) documente les deux lectures transversales retenues. Les validateurs et les deux builds ont réussi.
+
+### Évaluation en aveugle du pilote V3-1
+
+Le profil configuré `evaluateur-aveugle` suit la [grille commune](synthese/v3/GRILLE_V3-1.md). Selon le [plan approuvé](synthese/v3/PLAN_V3-1.md), Codex et Gemini Neon High via `agy` reçoivent le même dossier de fond et les mêmes cartes anonymisées dans deux contextes indépendants. Seuls les pseudonymes et l’ordre varient. Chaque évaluateur scelle son avis avant la confrontation anonymisée. Le contrôle de procédure et le jury éditorial interviennent séparément.
+
+Le [mandat V3-1a](synthese/v3/PROMPT_V3-1a.md) attend une demande explicite de lancement en nouvelle session. Les propositions restent isolées du catalogue publié. Le [plan de migration](synthese/v3/IMPACTS_V3-1.md) précise les contrôles requis avant activation.
+
 Depuis la racine, utilisez Python 3.12 ou ultérieur, uv, Node.js 22.12 ou ultérieur et npm. Sur macOS ou Linux, remplacez `npm.cmd` par `npm`. Les versions Python sont définies dans [pyproject.toml](pyproject.toml) et `uv.lock`. L’ancien `requirements.txt` est incomplet.
 
 ```powershell
@@ -264,7 +280,7 @@ npm.cmd --prefix web run qa
 
 Les commandes de passage budgétaire et de simulation isolent deux contrôles déjà inclus dans la vérification globale de l’édition actuelle. Le simulateur accepte aussi `--export chemin/nouveau.json` pour écrire les calculs dans un fichier inexistant sans remplacer la publication.
 
-Les tests Python (189 tests sur la suite complète, dont 95 pour les contrats et la couche politique) couvrent le moteur, Streamlit, les audits, la couche politique, l’édition et les trajectoires. Les 29 tests Node (`web/tests/*.test.mjs`) vérifient le moteur TypeScript, le mixage, l’état et `political.ts` face aux données générées. La [recette Playwright](web/scripts/qa.mjs) (complétée par [qa-political.mjs](web/scripts/qa-political.mjs)) ouvre le site compilé sur le port 4173, produit 20 captures bureau/mobile en clair/sombre avec contrôles clavier/focus et écrit son bilan dans `web/qa-screenshots/`. Elle utilise Edge sous Windows. Ailleurs, installez Chromium depuis `web/` avec `npx playwright install chromium`.
+Les 609 tests Python validés en V3-0.8 couvrent le moteur, Streamlit, les audits, la couche politique, l’édition et les trajectoires. Les 30 tests Node (`web/tests/*.test.mjs`) vérifient le moteur TypeScript, le mixage, l’état et `political.ts` face aux données générées. La [recette Playwright](web/scripts/qa.mjs) (complétée par [qa-political.mjs](web/scripts/qa-political.mjs)) ouvre le site compilé sur le port 4173, produit 20 captures bureau/mobile en clair/sombre avec contrôles clavier/focus et écrit son bilan dans `web/qa-screenshots/`. Elle utilise Edge sous Windows. Ailleurs, installez Chromium depuis `web/` avec `npx playwright install chromium`.
 
 ### Où chercher en cas d’écart ?
 

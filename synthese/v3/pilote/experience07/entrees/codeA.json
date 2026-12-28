@@ -1,0 +1,767 @@
+[
+  {
+    "theme": "01-energie-climat",
+    "variantes": [
+      {
+        "id": "renouvellement-nucleaire-en-serie",
+        "nom": "Renouvellement nucléaire en série",
+        "vision_directrice": "Engager une série de six EPR2 pour préserver les compétences de construction et préparer le remplacement du parc après 2037. D’ici là, la cible de 380 TWh nucléaires en 2037 dépend entièrement des réacteurs existants, Flamanville 3 compris, de leur maintenance et des décisions de sûreté. L’État accepte une exposition financière avant la première livraison.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Revue indépendante de chaque paire de réacteurs",
+            "description": "Publier le coût prévisionnel à terminaison, les écarts de calendrier, les qualifications acquises et les équipes réservées à la maintenance du parc en service. Préserver l’autonomie de décision de l’ASNR.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Formation, essais et financement de la série",
+            "description": "Équiper les centres publics de formation et d’essais. Contractualiser la bonification du prêt et publier séparément les tirages, les intérêts, l’encours et les garanties.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Conditions de poursuite des commandes",
+            "description": "Conditionner chaque engagement à la maturité des plans, à la qualification des fournisseurs et à des solutions autorisables pour l’eau, les combustibles usés et les déchets. Exiger des engagements industriels de consommation avant de réserver durablement des capacités.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Majoration différentielle de l’accise sur le gaz",
+            "description": "Soumettre au Parlement une hausse centrale de 2 €/MWh. Présenter la charge par profil de consommation et le besoin de financement général si le Parlement retient un taux nul.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Partage contractuel des risques de chantier",
+            "description": "Soumettre le soutien au contrôle européen des aides et négocier la répartition des surcoûts, des défauts de livraison et du risque de prix après démarrage.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      },
+      {
+        "id": "dividende-climatique",
+        "nom": "Dividende climatique",
+        "vision_directrice": "Donner aux ménages et aux entreprises une trajectoire de prix du carbone qui leur permette de choisir quand remplacer leurs équipements. Redistribuer aux habitants le produit national après remboursements sectoriels, indépendamment de leur consommation future. Conserver les réacteurs aptes au service et conditionner les commandes après la série engagée aux besoins observés.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Barème carbone par produit et par usage",
+            "description": "Voter un supplément tenant compte des accises et des quotas applicables à chaque catégorie. Publier les facteurs d’émission, les remboursements et la baisse distincte de l’accise électrique.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Acomptes et régularisation du dividende",
+            "description": "Verser les droits individuels par avance puis les ajuster au produit national encaissé après remboursements. Suivre les paiements échoués, les recours et les pertes après facture.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Comptage et pilotage des bâtiments publics",
+            "description": "Équiper les sites publics et comparer les soutirages avant et après intervention à température et qualité de service comparables.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Effacement volontaire et offre prévisible",
+            "description": "Acheter des réductions temporaires de consommation par zone et durée. Tester la disponibilité, mesurer la reprise ultérieure et maintenir une offre prévisible accessible aux usagers captifs.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Coordination avec les marchés européens du carbone",
+            "description": "Articuler le barème national avec les calendriers et périmètres ETS1 et ETS2. Comptabiliser séparément les recettes européennes et les compensations nationales.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      },
+      {
+        "id": "contrats-flexibilite",
+        "nom": "Majorité renouvelable et contrats de flexibilité",
+        "vision_directrice": "Renégocier les six EPR2 conditionnellement engagés et organiser le non-renouvellement progressif du parc nucléaire. Viser en 2037 une production renouvelable théorique de 362 TWh sur 628 TWh, soit 57,6 %. Donner aux territoires un pouvoir sur les implantations et conditionner chaque retrait programmé à la disponibilité vérifiée de son remplacement.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Règle de retrait et renégociation des EPR2",
+            "description": "Inventorier les engagements et négocier les sorties. Avant chaque fermeture programmée, publier le bilan horaire du remplacement raccordé, les émissions du secours et les conséquences industrielles. Appliquer immédiatement les arrêts imposés par la sûreté.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Calendrier territorial des parcs et des lignes",
+            "description": "Coordonner les dates des parcs, postes et lignes avec les gestionnaires et les collectivités. Négocier par branche les usages décalables, les durées maximales et la protection des services essentiels.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Réseaux, stockage et réserves de longue durée",
+            "description": "Cofinancer les ouvrages critiques et les stockages thermiques. Acheter séparément les services courts et longs, avec contrôle de l’énergie restante, du rebond, de la disponibilité simultanée et des pénalités.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Financement des ouvrages sans double rémunération",
+            "description": "Soumettre au vote une majoration centrale de 1 €/MWh sur le gaz. Déduire les subventions publiques des coûts des mêmes ouvrages récupérables par les tarifs de réseau.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Contrats longs et ouverture des adjudications",
+            "description": "Organiser l’accès transfrontalier admissible aux adjudications et préciser la charge des prix négatifs, du profil déficitaire, des retards de raccordement et du défaut d’une contrepartie.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-collective-et-eau",
+        "nom": "Chaleur collective et partage de l’eau",
+        "vision_directrice": "Confier aux intercommunalités la livraison de chaleur collective et aux instances de bassin le partage saisonnier de l’eau. Concentrer les travaux sur les quartiers disposant d’abonnés engagés et de sources durables. Conserver le nucléaire existant sous conditions de sûreté et de ressource, puis examiner les nouveaux projets site par site après la série engagée.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Plans intercommunaux de chaleur et bilans de bassin",
+            "description": "Publier les engagements d’abonnement, les restrictions envisagées, les obligations envers les usagers d’aval et les responsables de la continuité du chauffage et de l’eau.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Conditions de raccordement et priorités d’étiage",
+            "description": "Conditionner les extensions à la densité thermique et au plafond d’appoint fossile. Protéger l’eau potable et les débits écologiques en suivant les prélèvements, les restitutions, les températures et l’évaporation.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Aides liées aux livraisons et ouvrages hydriques",
+            "description": "Verser une fraction des aides à la chaleur après mesure des livraisons. Financer les ouvrages hydriques publics après examen de leurs effets en aval et de leurs coûts d’entretien.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Tarification saisonnière de la consommation nette d’eau",
+            "description": "Définir par la loi les restitutions admissibles, les usages essentiels protégés et les règles locales de calcul. Appliquer le supplément dans les bassins où les volumes peuvent être contrôlés.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Coordination des bassins transfrontaliers",
+            "description": "Partager les données de débit et de température avec les pays voisins et coordonner les restrictions susceptibles de réduire simultanément la production électrique.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      }
+    ],
+    "mesures": [
+      {
+        "id": "M01",
+        "source": "S01",
+        "intitule": "Prolonger l’exploitation des réacteurs nucléaires jusqu’à 60 ans",
+        "precision": "La fiche prévoit de réaffecter des économies sur les soutiens dérogatoires aux renouvelables à plusieurs usages nucléaires, dont la prolongation jusqu’à 60 ans."
+      },
+      {
+        "id": "M02",
+        "source": "S02",
+        "intitule": "Construire des EPR de nouvelle génération et déployer de petits réacteurs",
+        "precision": "La fiche prévoit de réaffecter des économies sur les soutiens dérogatoires aux renouvelables aux nouveaux réacteurs. La série de six EPR citée vient d’une tribune antérieure. Les projets renouvelables qui dérogent aux prix du marché ou aux règles d’urbanisme reviendraient au droit commun. Les économies financeraient notamment les nouveaux réacteurs, la prolongation du parc et la recherche sur le traitement des déchets, sans part précisée pour chaque usage."
+      },
+      {
+        "id": "M03",
+        "source": "S03",
+        "intitule": "Proposer aux entreprises des contrats énergétiques de trois à cinq ans",
+        "precision": "Le texte évoque aussi une révision des contraintes européennes sur les tarifs nucléaires, sans établir le lien avec les contrats ni préciser la fixation de leur prix."
+      },
+      {
+        "id": "M04",
+        "source": "S04",
+        "intitule": "Sortir des énergies fossiles avant 2050 et atteindre 100 % d’énergies renouvelables au plus tard en 2060",
+        "precision": "Le texte prévoit sobriété, efficacité, production renouvelable, fin des aides aux fossiles et planification du stockage et de l’équilibrage. La planification maritime viserait en 2050 au moins 45 GW d’éolien en mer et 5 GW d’hydrolien. L’État expérimenterait des études de viabilité des sites avant leur attribution. Pour la sortie des fossiles, le chapitre général indique avant 2050 et le plan maritime indique 2050."
+      },
+      {
+        "id": "M05",
+        "source": "S05",
+        "intitule": "Arrêter le programme EPR2 et fermer progressivement les centrales nucléaires existantes au plus tard après 60 ans de fonctionnement",
+        "precision": "L’arrêt du programme EPR2 s’accompagne d’une fermeture progressive du parc existant. Soixante ans constituent un plafond de fonctionnement par réacteur. Une précision ultérieure situe la sortie du nucléaire en 2060 et maintient le plafond de soixante ans même si certains réacteurs pouvaient techniquement fonctionner plus longtemps."
+      },
+      {
+        "id": "M06",
+        "source": "S06",
+        "intitule": "Rétablir des tarifs réglementés de l’énergie fondés sur les coûts de production, avec une première quantité gratuite pour les besoins essentiels",
+        "precision": "Le coût de production servirait de base aux tarifs réglementés. La première tranche gratuite couvrirait les besoins essentiels, sans volume fixé dans ce passage. Les tarifs réglementés viseraient les particuliers, les entreprises, les collectivités locales et les bailleurs sociaux. Tous les ménages auraient droit aux premières quantités gratuites, avec une modulation possible selon leurs besoins."
+      },
+      {
+        "id": "M07",
+        "source": "S07",
+        "intitule": "Créer un pôle public de l’énergie avec EDF et les coopératives locales et renationaliser Engie",
+        "precision": "Le pôle public associerait EDF et les coopératives locales à la reprise d’Engie par l’État."
+      },
+      {
+        "id": "M08",
+        "source": "S08",
+        "intitule": "Viser 80 ans d’exploitation pour les centrales nucléaires sous contrôle décennal",
+        "precision": "L’objectif de 80 ans dépendrait des contrôles de sûreté décennaux. Le coût du grand carénage ne distingue pas le surcoût propre à la prolongation. L’horizon de 80 ans serait fixé dès le départ. Les contrôles décennaux vérifieraient la trajectoire prévue. La mise en œuvre dépendrait des conclusions de l’autorité de sûreté sur l’exploitation après 60 ans."
+      },
+      {
+        "id": "M09",
+        "source": "S09",
+        "intitule": "Remplacer les concessions hydroélectriques par des autorisations de 70 ans pour les exploitants actuels",
+        "precision": "Les exploitants en place recevraient des autorisations de 70 ans. Des enchères de droits de production virtuels ouvriraient au moins 40 % des capacités à des tiers."
+      },
+      {
+        "id": "M10",
+        "source": "S10",
+        "intitule": "Suspendre les nouveaux appels d’offres photovoltaïques et éoliens en mer et retirer les avantages des nouvelles installations solaires",
+        "precision": "La suspension durerait jusqu’à une nette hausse de la demande. Le retrait des avantages viserait les installations solaires mises en service après la promulgation. La suppression des avantages fiscaux et tarifaires concernerait les installations photovoltaïques mises en service après la promulgation de la loi. Les appels d’offres encore sans attributaire seraient déclarés infructueux. L’État honorerait ses engagements antérieurs. Les projets économiquement autonomes pourraient être autorisés et les soutiens spécifiques outre-mer subsisteraient."
+      },
+      {
+        "id": "M11",
+        "source": "S11",
+        "intitule": "Lancer huit EPR en complément des six déjà prévus",
+        "precision": "Les huit réacteurs annoncés s’ajouteraient aux six déjà prévus, pour un total de quatorze."
+      },
+      {
+        "id": "M12",
+        "source": "S12",
+        "intitule": "Développer la géothermie et le biométhane avec les collectivités et les agriculteurs",
+        "precision": "Le plan commun aux deux filières associe collectivités et agriculteurs. La fiche ne précise ni la mise en œuvre des projets ni leur financement."
+      },
+      {
+        "id": "M13",
+        "source": "S13",
+        "intitule": "Renforcer la tarification du carbone aux frontières européennes",
+        "precision": "La tarification à la frontière européenne vise à protéger les industries qui réduisent leurs émissions face aux concurrents qui ne les réduisent pas."
+      },
+      {
+        "id": "M14",
+        "source": "S14",
+        "intitule": "Sortir du mécanisme européen de fixation des prix, rétablir le monopole de production et de distribution d’EDF et garantir un tarif national de 110 €/MWh",
+        "precision": "La garantie de 110 €/MWh serait contractuelle. Le monopole d’EDF couvrirait la production et la distribution, avec sortie du système européen de fixation du prix. Le tarif national serait réglementé. Les trois mesures sont présentées ensemble pour viser une division par deux du prix de l’électricité dès la première année."
+      },
+      {
+        "id": "M15",
+        "source": "S15",
+        "intitule": "Accélérer la construction des EPR2 et le déploiement de petits réacteurs modulaires français pour remplacer les centrales en fin de vie",
+        "precision": "Le programme associe les EPR2 et de petits réacteurs modulaires français pour remplacer les centrales en fin de vie."
+      },
+      {
+        "id": "M16",
+        "source": "S16",
+        "intitule": "Annuler le décret de la troisième programmation pluriannuelle de l’énergie pour supprimer les aides de l’État à l’installation d’éoliennes et de panneaux solaires",
+        "precision": "L’annulation du décret viserait les aides à l’installation. Le tableau présente des économies sur cinq exercices sans établir leur réalisation."
+      },
+      {
+        "id": "M17",
+        "source": "S17",
+        "intitule": "Supprimer l’accise sur l’électricité",
+        "precision": "La suppression vise l’accise sur l’électricité. La baisse de la fiscalité sur les carburants fait l’objet d’une proposition distincte."
+      },
+      {
+        "id": "M18",
+        "source": "S18",
+        "intitule": "Réduire de 40 centimes par litre les taxes sur les carburants",
+        "precision": "La baisse annoncée de 40 centimes par litre concerne la fiscalité des carburants. Le message sur l’accise électrique constitue une autre annonce."
+      },
+      {
+        "id": "M19",
+        "source": "S19",
+        "intitule": "Mettre fin aux aides publiques aux énergies intermittentes",
+        "precision": "Le message limite l’arrêt des soutiens publics aux énergies intermittentes jugées défaillantes, sans dresser la liste des filières concernées. L’éolien et le photovoltaïque sont cités dans le passage qui précède la demande de suppression des soutiens. Un autre entretien vise les soutiens aux énergies intermittentes sans reprendre la condition de défaillance."
+      },
+      {
+        "id": "M20",
+        "source": "S20",
+        "intitule": "Supprimer la règle de l’ordre de mérite sur le marché européen de l’électricité",
+        "precision": "Le texte associe ce retrait à l’arrêt des aides aux énergies intermittentes jugées défaillantes pour réduire les prix et protéger l’industrie, sans règle de remplacement."
+      }
+    ]
+  },
+  {
+    "theme": "06-travail-retraites",
+    "variantes": [
+      {
+        "id": "semaine-trente-deux-heures",
+        "nom": "Semaine de 32 heures et maîtrise des horaires",
+        "vision_directrice": "Donner aux salariés davantage de temps disponible pendant les années où se cumulent emploi, enfants et aide aux proches. La priorité va aux heures réellement libérées et à la prévisibilité des horaires. Les cotisants, les actionnaires et les employeurs financent une partie du changement, avec un besoin public durable pour les services continus.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Passage progressif aux 32 heures",
+            "description": "Fixer la référence à 34 heures en 2028, 33 en 2030 et 32 en 2032. Adapter les forfaits-jours et l’annualisation, garantir le salaire mensuel brut au SMIC et négocier sa compensation au-dessus. Donner aux temps partiels un choix écrit entre maintien des heures revalorisées et maintien de la quotité.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Contrôle des plannings et de la charge",
+            "description": "Prévoir quatorze jours de prévenance ordinaire et compenser les changements urgents. Publier avant chaque palier les heures retirées, les postes pourvus et les plages d’ouverture. Ouvrir un mandat territorial de négociation aux petites entreprises.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Financement par la paie et les distributions",
+            "description": "Prélever 0,5 point sur la paie privée assujettie et 2 % sur les distributions nettes éligibles aux personnes physiques. Consolider les opérations intragroupe et recalculer la référence des allègements à quotité constante.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Relèves et équipements publics",
+            "description": "Financer par paliers jusqu’à 240 000 équivalents temps plein de relève dans le scénario central. Acheter les équipements nécessaires aux rotations et vérifier les heures de service assurées dans chaque établissement.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Aide unique aux entreprises réorganisées",
+            "description": "Verser 10 000 € par établissement entrant sur preuve du temps libéré et du service assuré. Récupérer l’aide si le recours régulier aux heures supplémentaires annule la réduction déclarée.",
+            "instrument": "incitation_marche"
+          }
+        ]
+      },
+      {
+        "id": "retraite-soixante-deux-ans",
+        "nom": "Retraite à 62 ans financée par la répartition",
+        "vision_directrice": "Accorder davantage d’années de retraite en bonne santé, notamment aux personnes qui ont déjà perdu leur emploi et aux aidants. Le droit combine un âge d’ouverture plus bas, une durée réduite pour le taux plein et des droits pour soins. Son financement sollicite aussi les actifs modestes et peut accélérer les départs dans des métiers rares.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Ouverture à 62 ans et durée réduite",
+            "description": "Avancer l’ouverture par paliers maximaux de 3, 6, 12, 18 puis 24 mois de 2028 à 2032, avec plancher à 62 ans et maintien des dérogations plus favorables. Réduire de quatre trimestres la durée requise pour le taux plein de chaque génération.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Cotisation partagée et contribution sur les hauts revenus",
+            "description": "Lever 1,5 point sur la paie privée, à parts égales entre salariés et employeurs. Prélever 2 % sur les fractions de pensions dépassant 3 000 € bruts mensuels et de revenus nets de capital imposables dépassant 20 000 € annuels par adulte. Indexer les seuils et intégrer un correctif familial.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Droits résiduels pour les aidants",
+            "description": "Reconnaître jusqu’à huit trimestres d’interruption attestée pour soins à un proche. Rapprocher les périodes déjà validées et attribuer le droit résiduel le plus favorable par trimestre civil.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Simulation individuelle avant liquidation",
+            "description": "Équiper les caisses pour rapprocher les carrières multirégimes. Notifier pour plusieurs dates le taux, la proratisation et les pensions de base et complémentaires, puis suivre les corrections et les délais de paiement.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Carrières européennes",
+            "description": "Échanger les justificatifs en amont de la liquidation pour totaliser les périodes européennes et calculer la part due par chaque régime national.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      },
+      {
+        "id": "vie-active-prolongee",
+        "nom": "Vie active prolongée et retraite professionnelle",
+        "vision_directrice": "Affecter une partie des gains de longévité au travail rémunéré et diversifier les pensions futures. La collectivité finance l’adaptation des postes et protège les salariés exposés. Les actifs et les employeurs assument une contribution supplémentaire, tandis que les affiliés supportent le risque de marché sur leur épargne.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Règle démographique avec préavis",
+            "description": "Dès la génération 1969, affecter à l’âge d’ouverture deux tiers de la hausse positive de l’espérance de vie à 60 ans par rapport à 2015–2019. Utiliser cinq tables définitives, arrondir au mois inférieur et plafonner à trois mois par génération et douze mois cumulés. Prévenir cinq ans à l’avance et maintenir les dérogations pour incapacité ou exposition reconnue.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Exposition, reclassement et recours",
+            "description": "Ouvrir en milieu de carrière un relevé d’exposition contestable. Avant une rupture pour inaptitude, instruire sous trois mois les solutions d’aménagement, de reclassement ou de départ dérogatoire, sous réserve des urgences médicales.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Adaptation des postes",
+            "description": "Équiper les postes publics et cofinancer sur facture les adaptations privées. Vérifier la réalisation des prescriptions et le maintien en emploi à un an.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Cotisation additionnelle et crédit remboursable",
+            "description": "Prélever 2 % de la paie couverte, à parts égales entre employeur et salarié. Rembourser au maximum la part salariale acquittée dans la limite de 300 € par an, intégralement jusqu’à 1,2 SMIC puis de façon dégressive jusqu’à 1,6 SMIC. Éviter la double déduction fiscale.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Portabilité et maîtrise des frais",
+            "description": "Organiser la conservation des droits professionnels en cas de mobilité européenne. Diversifier la gestion par défaut, réduire l’exposition au risque près de la retraite et plafonner les frais complets à 0,35 % de l’encours annuel.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      },
+      {
+        "id": "continuite-emploi-salaire",
+        "nom": "Continuité de revenu entre deux emplois et progression salariale",
+        "vision_directrice": "Donner au salarié les moyens de quitter un emploi sans perspective et de préparer une qualification reconnue. La collectivité garantit une partie du revenu pendant la transition. Les employeurs qui multiplient les ruptures supportent une contribution accrue et les secteurs qui perdent des allègements financent une partie de la progression salariale près du SMIC.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Révision des allègements et contribution mutualisée",
+            "description": "Conserver l’allègement au SMIC, ralentir sa dégressivité juste au-dessus, restaurer des cotisations plus haut et ramener progressivement le coefficient à zéro à trois SMIC. Lever 0,5 point sur la paie privée retenue et publier le coût d’une hausse de 100 € par tranche.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Bonus-malus et emplois mutualisés",
+            "description": "Moduler les cotisations sur trois années de ruptures imputables suivies de réinscription. Comparer les employeurs par taille et secteur, prévoir une franchise et un recours. Autoriser les groupements à mutualiser des CDI avec un minimum contractuel de jours payés.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Garantie mensuelle de transition",
+            "description": "Ouvrir après rupture ou admission en reconversion jusqu’à cinq mois de garantie sur douze. Sur le salaire net moyen des douze mois antérieurs, viser 80 % avec plancher de 1 100 € et plafond de 1 800 € en euros 2026, dans la limite du salaire de référence. France Travail verse la différence positive après déduction des montants imputables effectivement payés pour le mois.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Formation continue et suivi des parcours",
+            "description": "Acheter des places correspondant aux besoins locaux, payer les formations vérifiées et équiper les services publics pour suivre jours payés et rémunérations à six, douze et vingt-quatre mois. Ajuster l’évaluation au profil initial des bénéficiaires.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Reconnaissance des parcours frontaliers",
+            "description": "Convenir avec les administrations voisines des justificatifs de périodes d’emploi et de reconnaissance des certifications. Limiter les échanges aux données nécessaires au suivi des réembauches.",
+            "instrument": "diplomatie_ue"
+          }
+        ]
+      }
+    ],
+    "mesures": [
+      {
+        "id": "M21",
+        "source": "S21",
+        "intitule": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans",
+        "precision": "Le relèvement s’étalerait sur moins de dix ans. Des départs anticipés sont prévus et l’âge resterait inchangé pour les personnes en mauvaise santé. Le report vise à éviter une hausse des cotisations des actifs et une baisse des pensions. Les départs anticipés pour carrière longue seraient maintenus et les critères de pénibilité seraient négociés avec les partenaires sociaux."
+      },
+      {
+        "id": "M22",
+        "source": "S22",
+        "intitule": "Étendre la capitalisation collective à tous les salariés en complément de la répartition",
+        "precision": "Le complément collectif est distinct du plan individuel. La fiche ne précise ni l’obligation de cotiser, ni le taux, ni la répartition entre employeur et salarié. Dans un entretien ultérieur, les excédents attendus du régime complémentaire des salariés du privé serviraient à amorcer la capitalisation. Le versement au premier emploi concerne un plan individuel distinct."
+      },
+      {
+        "id": "M23",
+        "source": "S23",
+        "intitule": "Ouvrir un plan d’épargne retraite à chaque Français avec 500 € versés par l’État au premier emploi",
+        "precision": "L’État verserait 500 € dès le premier emploi sur le plan individuel ouvert à chaque Français. La fiche présente séparément le complément collectif des salariés."
+      },
+      {
+        "id": "M24",
+        "source": "S24",
+        "intitule": "Supprimer l’âge légal de départ et fonder le calcul de la pension sur la durée de cotisation",
+        "precision": "Le dispositif universel retiendrait la durée cotisée avec une décote et une surcote, sans âge légal de départ."
+      },
+      {
+        "id": "M25",
+        "source": "S25",
+        "intitule": "Généraliser un complément de retraite par capitalisation pour financer l’innovation française",
+        "precision": "L’innovation française, en priorité l’IA souveraine, serait privilégiée, sans quota ni procédure de sélection. Un plan doté de 1 000 € serait ouvert à la naissance. Les parents et grands-parents pourraient abonder le plan ouvert à la naissance sans impôt. L’épargne investie dans des entreprises innovantes deviendrait disponible au départ en retraite. La première présentation prévoit que l’État ouvre le plan à chaque naissance et décrit les versements familiaux comme exonérés. Une présentation ultérieure précise que les parents et grands-parents pourraient verser jusqu’aux 18 ans de l’enfant et évoque un avantage fiscal sans en fixer le taux."
+      },
+      {
+        "id": "M26",
+        "source": "S26",
+        "intitule": "Affecter obligatoirement la moitié de l’intéressement et de la participation à des plans d’épargne retraite",
+        "precision": "La moitié de la participation et de l’intéressement irait obligatoirement à l’épargne retraite. L’autre moitié resterait disponible immédiatement."
+      },
+      {
+        "id": "M27",
+        "source": "S27",
+        "intitule": "Porter le Smic à 2 200 € bruts",
+        "precision": "Le montant de 2 200 € est exprimé en brut. L’indexation des salaires et des pensions fait l’objet d’une proposition distincte."
+      },
+      {
+        "id": "M28",
+        "source": "S28",
+        "intitule": "Indexer les salaires sur l’inflation",
+        "precision": "La même clause d’indexation sur l’inflation couvrirait les salaires et les pensions."
+      },
+      {
+        "id": "M29",
+        "source": "S29",
+        "intitule": "Fixer un plancher de pension au niveau du Smic",
+        "precision": "La hausse porterait les pensions au moins au niveau du salaire minimum. Le discours ne précise pas les conditions de carrière."
+      },
+      {
+        "id": "M30",
+        "source": "S30",
+        "intitule": "Ouvrir les droits à la retraite à 60 ans et tenir compte de la pénibilité",
+        "precision": "Le texte cite les aides-soignantes, les ouvriers et le travail de nuit sans fixer de seuil d’exposition ni d’effet sur l’âge ou la durée de cotisation."
+      },
+      {
+        "id": "M31",
+        "source": "S31",
+        "intitule": "Porter le Smic à 1 700 € nets avec une aide ciblée aux petites entreprises",
+        "precision": "L’aide publique viserait les petites entreprises qui en ont besoin. Sa forme, son calcul et les critères de besoin restent ouverts. La condition salariale est évoquée séparément."
+      },
+      {
+        "id": "M32",
+        "source": "S32",
+        "intitule": "Subordonner les aides publiques aux entreprises à des engagements de hausse salariale",
+        "precision": "La condition porte sur des engagements de hausse salariale. Le communiqué ne précise pas si elle s’applique aussi à l’aide liée au relèvement du salaire minimum."
+      },
+      {
+        "id": "M33",
+        "source": "S33",
+        "intitule": "Attribuer aux salariés au moins un euro supplémentaire par euro de dividendes versé",
+        "precision": "Chaque euro de dividendes ouvrirait aux salariés un supplément d’au moins un euro sous forme de rémunération, de participation ou d’intéressement."
+      },
+      {
+        "id": "M34",
+        "source": "S34",
+        "intitule": "Rétablir l’âge légal de départ à la retraite à 62 ans et annuler l’accélération de l’allongement de la durée de cotisation",
+        "precision": "L’amendement visait le report de 62 à 64 ans et l’accélération de l’allongement de la durée de cotisation. Il est tombé en commission en novembre 2025. Le même alinéa proposait d’abroger au 1er janvier 2026 la hausse de l’âge d’ouverture des droits et l’accélération du calendrier de durée d’assurance nécessaire au taux plein."
+      },
+      {
+        "id": "M35",
+        "source": "S35",
+        "intitule": "Abroger le passage à 64 ans puis ramener l’âge de départ à 60 ans à taux plein avec 40 annuités",
+        "precision": "Après l’abrogation du report à 64 ans, le retour au taux plein dès 60 ans pour quarante annuités serait progressif. Le dossier budgétaire présente l’abrogation du report à 64 ans comme immédiate et le retour à 60 ans avec quarante annuités comme l’objectif d’un mandat."
+      },
+      {
+        "id": "M36",
+        "source": "S36",
+        "intitule": "Supprimer la décote sur les pensions de retraite",
+        "precision": "La suppression demandée porte sur la décote. La même rubrique traite séparément de l’âge de départ et de la durée requise pour le taux plein."
+      },
+      {
+        "id": "M37",
+        "source": "S37",
+        "intitule": "Fixer la pension minimale pour une carrière complète au niveau du SMIC revalorisé",
+        "precision": "Le plancher serait égal au salaire minimum revalorisé pour une carrière complète. Le texte le distingue du minimum vieillesse."
+      },
+      {
+        "id": "M38",
+        "source": "S38",
+        "intitule": "Passer à 32 heures par semaine dans les métiers pénibles ou de nuit et négocier l’extension de cette durée",
+        "precision": "Le passage à 32 heures viserait les métiers pénibles ou de nuit. La négociation collective déterminerait l’extension de cette durée. Dans la même phrase, l’immédiateté concerne le rétablissement des 35 heures. Le texte ne date pas le passage aux 32 heures dans les métiers visés et donne à la négociation collective pour objectif d’en favoriser la généralisation."
+      },
+      {
+        "id": "M39",
+        "source": "S39",
+        "intitule": "Rétablir le cumul emploi-retraite entre 62 et 67 ans et réindexer les pensions sur l’inflation",
+        "precision": "Le texte associe le cumul d’un emploi et d’une retraite entre 62 et 67 ans à l’indexation des pensions sur l’évolution des prix. Le rétablissement du cumul emploi-retraite figure dans la phrase qui suit celle sur la réindexation des pensions."
+      },
+      {
+        "id": "M40",
+        "source": "S40",
+        "intitule": "Doter chaque nouveau-né français de 10 000 € dans un fonds public de retraite par capitalisation complémentaire à la répartition",
+        "precision": "La dotation de 10 000 € par nouveau-né français resterait bloquée jusqu’à la retraite en complément de la répartition. Le rendement annoncé est une hypothèse."
+      },
+      {
+        "id": "M41",
+        "source": "S41",
+        "intitule": "Porter le SMIC net à 1 600 € par mois en réduisant les cotisations salariales de façon dégressive",
+        "precision": "La réduction dégressive porte sur les cotisations salariales. Le montant visé pour le salaire minimum est exprimé en revenu net mensuel."
+      },
+      {
+        "id": "M42",
+        "source": "S42",
+        "intitule": "Exonérer de cotisations salariales jusqu’à 300 heures supplémentaires par an au-delà de 1 607 heures pour un temps plein",
+        "precision": "Pour un temps plein, seules les heures au-delà de 1 607 heures annuelles ouvriraient droit à l’exonération salariale, dans la limite de 300 heures par an."
+      },
+      {
+        "id": "M43",
+        "source": "S43",
+        "intitule": "Remplacer les CDI et les CDD par un contrat de travail unique à droits progressifs",
+        "precision": "Le contrat unique remplacerait à la fois les CDI et les CDD. Le texte prévoit des droits progressifs pour les salariés sans détailler leur évolution. Le contrat unique concernerait les nouveaux emplois. Les indemnités de licenciement seraient progressives."
+      },
+      {
+        "id": "M44",
+        "source": "S44",
+        "intitule": "Porter l’âge légal de départ à 65 ans et la durée de cotisation à 43 ans et demi",
+        "precision": "L’entretien associe un âge légal de 65 ans et 43 ans et demi de cotisation à une transition progressive vers un système mixte de répartition et de capitalisation."
+      },
+      {
+        "id": "M45",
+        "source": "S45",
+        "intitule": "Conserver une pension minimale par répartition dès 65 ans et introduire une capitalisation obligatoire",
+        "precision": "Le minimum par répartition serait inconditionnel dès 65 ans. Le résumé réserve 24 points de cotisation à la répartition et 3 à la capitalisation obligatoire. Le programme présente le relèvement de l’âge légal à 65 ans comme préalable à la réforme d’ensemble. Il prévoit environ huit tranches de transition et permettrait à chacun de choisir le dispositif individuel où investir les cotisations obligatoires des salariés et des employeurs. La répartition en 24 et 3 points provient d’un entretien distinct."
+      },
+      {
+        "id": "M46",
+        "source": "S46",
+        "intitule": "Faire passer les retraites de la répartition à la capitalisation",
+        "precision": "Le message annonce le passage de la répartition à la capitalisation sans détailler le calendrier complet ni le financement de la transition."
+      },
+      {
+        "id": "M47",
+        "source": "S47",
+        "intitule": "Supprimer la CSG sur les revenus d’activité",
+        "precision": "La suppression porte sur la CSG prélevée sur les revenus du travail. Le message distingue cette contribution des autres prélèvements."
+      }
+    ]
+  },
+  {
+    "theme": "18-europe-politique-etrangere",
+    "variantes": [
+      {
+        "id": "europe-ouverte",
+        "nom": "Europe ouverte — Ouvrir le marché et préparer l'élargissement",
+        "vision_directrice": "La France privilégie l'accès effectif à un grand marché européen et l'extension progressive de ses débouchés. Elle soutient l'adhésion des candidats satisfaisant aux conditions négociées, même en l'absence d'une extension générale préalable des compétences politiques de l'Union. Elle défend ses intérêts commerciaux dans les institutions compétentes et accepte les décisions régulièrement adoptées malgré une éventuelle opposition française. Cette doctrine assume une redistribution des fonds européens et des pertes économiques territorialisées, compensées partiellement par un accompagnement national ciblé. Le critère principal de réussite est l'exercice effectif des droits économiques, associé au maintien du revenu et de l'emploi des populations exposées.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Accès progressif au marché européen",
+            "description": "Négocier avec les candidats un accès sectoriel progressif, conditionné au respect des règles communes, avec transitions agricoles et sociales, clauses de sauvegarde et réexamen des engagements. Constituer des coalitions différenciées avec les Pays-Bas, l'Allemagne et les États agricoles.",
+            "instrument": "diplomatie_ue"
+          },
+          {
+            "nom": "Reconnaissance effective des qualifications",
+            "description": "Faire respecter les procédures européennes de reconnaissance professionnelle, publier les délais de dépôt, de complétude et de décision, motiver les refus et assurer des recours effectifs. Maintenir les contrôles linguistiques et sanitaires prévus par le droit applicable.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Équipes d'instruction transfrontalières",
+            "description": "Financer vingt équipes au scénario central, placées auprès des autorités disposant du pouvoir de décision. Suivre les flux professionnels dans les deux sens, les pénuries locales, les recours et les écarts entre délais administratifs et accès réel au travail.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Investissements transfrontaliers ciblés",
+            "description": "Financer dix tranches annuelles au scénario central, consacrées aux systèmes de vérification, à la formation et aux équipements levant des obstacles documentés. Conditionner chaque convention à un gestionnaire identifié et à un budget d'exploitation.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Contribution de solidarité et reconversion",
+            "description": "Majorer de 1 % la cotisation d'impôt sur le revenu au scénario central. Financer séparément une année d'accompagnement à hauteur de 10 000 € par bénéficiaire, pour 80 000 bénéficiaires-années, après déduction des prestations identiques déjà financées.",
+            "instrument": "fiscalite"
+          }
+        ]
+      },
+      {
+        "id": "europe-puissance",
+        "nom": "Europe puissance — Partager la décision, les ressources et les capacités",
+        "vision_directrice": "La France accepte de partager une partie de son pouvoir de décision diplomatique et de financer des actifs européens dont elle ne contrôle pas seule l'utilisation. Une majorité européenne peut engager la France dans un domaine transféré malgré une opposition française. L'Union dispose de ressources identifiées et d'une capacité d'emprunt encadrée pour des investissements durables. Les secours civils communs sont affectés selon la gravité des besoins, avec un socle national résiduel. Un élargissement majeur est conditionné à un accord préalable sur la gouvernance, la PAC, la cohésion et le service de la dette. Cette doctrine privilégie la capacité collective de décision et accepte les sacrifices de veto, de priorité nationale et de liberté budgétaire qui en résultent.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Mandat diplomatique européen délimité",
+            "description": "Confier au représentant européen un mandat précis sur certaines positions multilatérales et sanctions civiles, assorti d'une procédure de révision, d'une responsabilité politique identifiable et d'une restitution publique des positions adoptées.",
+            "instrument": "diplomatie_ue"
+          },
+          {
+            "nom": "Extension juridiquement encadrée des décisions majoritaires",
+            "description": "Négocier l'activation unanime de la passerelle spécifique de l'article 31 paragraphe 3 TUE pour les domaines admissibles. Traiter séparément les transferts nécessitant une révision des traités et les procédures nationales de ratification.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Ressource européenne directe et emprunt d'investissement",
+            "description": "Négocier un prélèvement européen de 0,2 % au scénario central sur les ventes finales hors TVA aux ménages soumises au taux normal dans l'État de consommation. Le compléter par un appel RNB résiduel et une émission nette réservée au financement d'actifs durables.",
+            "instrument": "fiscalite"
+          },
+          {
+            "nom": "Patrimoine européen et réserve civile commune",
+            "description": "Constituer un patrimoine commun dont chaque actif possède un gestionnaire, un dépositaire, une équipe opérationnelle et une règle de priorité en crise simultanée. Financer une capacité française résiduelle et maintenir le parc national jusqu'à deux exercices communs réussis.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Contrôle des engagements et disponibilité des équipements",
+            "description": "Renforcer le SGAE et la représentation permanente, publier les concessions et votes perdus, les refus d'assistance et les coûts complets des équipements. Associer les versements aux réceptions physiques et vérifier la disponibilité après livraison.",
+            "instrument": "organisation_etat"
+          }
+        ]
+      },
+      {
+        "id": "autonomie-strategique-multipolaire",
+        "nom": "Autonomie stratégique multipolaire — Préserver la liberté diplomatique française et celle des partenaires",
+        "vision_directrice": "La France conserve sa liberté d'appréciation dans les compétences nationales et construit des coalitions selon les dossiers, en Europe comme auprès des États africains, méditerranéens et d'autres partenaires. Elle assume la possibilité d'un désaccord avec un allié lorsque ses obligations juridiques et ses capacités matérielles le permettent. Cette liberté suppose de financer des solutions industrielles alternatives effectivement disponibles et d'accepter des fournisseurs étrangers dont l'indépendance technique et juridique est démontrée. La France reconnaît à ses partenaires le droit de définir leurs projets, de choisir leurs fournisseurs et de conserver leur autonomie diplomatique. Elle accepte un coût économique de diversification et le risque de rétorsions commerciales pour préserver cette capacité de décision.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Coalitions diplomatiques thématiques",
+            "description": "Constituer des coalitions variables autour d'objectifs explicites, notamment dans les organisations multilatérales. Documenter les obligations d'alliance, les engagements européens, les concessions et la capacité des partenaires à maintenir leur soutien lors d'un désaccord.",
+            "instrument": "diplomatie_ue"
+          },
+          {
+            "nom": "Renforcement ciblé de l'expertise diplomatique",
+            "description": "Ajouter 600 ETPT au scénario central, avec affectations durables de linguistes, ingénieurs et négociateurs dans les postes prioritaires et les représentations multilatérales. Mesurer l'occupation effective des postes et la continuité des compétences.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Obligation de démonstration de la substitution industrielle",
+            "description": "Exiger des opérateurs civils exposés une cartographie des fournisseurs ultimes, transformateurs, licences, juridictions, stocks utilisables et délais de remplacement. Vérifier la capacité réellement disponible lors de demandes concurrentes.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Plateformes de qualification et réservation industrielle",
+            "description": "Financer douze tranches annuelles de plateformes françaises de qualification au scénario central et contractualiser vingt fonctions industrielles disponibles à 50 M€ par fonction et par an, avec pénalités et obligations de disponibilité vérifiables.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Contribution sur les bénéfices et partenariats locaux",
+            "description": "Instaurer une contribution additionnelle de 0,50 point sur les bénéfices imposables après pertes admises. Financer des dons et l'entretien initial de services étrangers dont le maître d'ouvrage partenaire conserve la propriété et le choix des fournisseurs, sans condition de soutien diplomatique.",
+            "instrument": "fiscalite"
+          }
+        ]
+      },
+      {
+        "id": "europe-des-nations",
+        "nom": "Europe des nations — Garantir le consentement national et coopérer par contrat",
+        "vision_directrice": "La France veut garantir devant son Parlement un service minimal assuré par des moyens placés sous autorité nationale. Elle maintient le consentement des États pour les nouvelles obligations durables et développe des conventions de coopération volontaires précisant les services promis, les responsabilités et les coûts. Elle demande une plus grande latitude nationale et régionale dans la gestion des fonds territoriaux de cohésion, dans le respect des compétences européennes existantes ou après leur révision négociée. Cette doctrine accepte le coût de capacités redondantes et reconnaît aux partenaires le même droit de refuser un engagement nouveau. La préservation du consentement national prévaut lorsque les intérêts français et européens divergent sur l'attribution de moyens ou la création de responsabilités permanentes.",
+        "mecanismes_concrets": [
+          {
+            "nom": "Latitude nationale et régionale dans les fonds de cohésion",
+            "description": "Négocier une modification des règlements européens de cohésion afin d'accroître les marges nationales et régionales de sélection et de réaffectation des projets, dans les objectifs approuvés et sous contrôle des obligations d'audit, d'égalité et de résultat.",
+            "instrument": "reglementation"
+          },
+          {
+            "nom": "Conventions de coopération entre États volontaires",
+            "description": "Négocier des accords ciblés avec l'Espagne sur les réseaux, l'Italie sur les services méditerranéens et l'Allemagne sur les achats compatibles. Préciser les contributions, les responsabilités, les règles de priorité, les procédures de sortie et le règlement des différends.",
+            "instrument": "diplomatie_ue"
+          },
+          {
+            "nom": "Socle national de protection civile",
+            "description": "Acquérir douze tranches annuelles de matériels et plateformes d'essais au scénario central, avec des obligations de continuité de service, des équipages identifiés et des moyens de maintenance permettant une première intervention autonome.",
+            "instrument": "investissement_public"
+          },
+          {
+            "nom": "Contrôle parlementaire et exercices autonomes",
+            "description": "Soumettre aux commissions parlementaires les mandats de négociation et les coûts des blocages. Tester chaque année la capacité française sans renfort extérieur, avec indisponibilité d'un équipement majeur, et enregistrer les matériels déjà engagés ailleurs.",
+            "instrument": "organisation_etat"
+          },
+          {
+            "nom": "Contribution nationale et crédit payable de qualification",
+            "description": "Majorer de 0,4 % la cotisation d'impôt sur le revenu au scénario central. Accorder, sous réserve des règles d'aides d'État, un crédit payable de 25 % des frais industriels individualisés éligibles, avec un taux de recours estimé à 80 % et exclusion des dépenses déjà financées.",
+            "instrument": "fiscalite"
+          }
+        ]
+      }
+    ],
+    "mesures": [
+      {
+        "id": "M48",
+        "source": "S48",
+        "intitule": "Négocier pour la France une dérogation aux règles communes de l’Union européenne en matière d’asile et d’immigration",
+        "precision": "La réponse confirme la demande de dérogation pour l’asile et l’immigration et cite le cas danois. Elle laisse ouverte la procédure de négociation. Pour les règles de l’Union, le projet prévoit d’obtenir une dérogation au niveau européen. Une révision de la Constitution française est jugée insuffisante."
+      },
+      {
+        "id": "M49",
+        "source": "S49",
+        "intitule": "Maintenir la participation française au commandement intégré de l’OTAN",
+        "precision": "La participation aux décisions du commandement intégré est jugée pertinente. L’entretien ne contient aucun engagement formel de maintien."
+      },
+      {
+        "id": "M50",
+        "source": "S50",
+        "intitule": "Demander à la Chine, à l’échelle européenne, une réciprocité technologique et industrielle",
+        "precision": "Les Européens utiliseraient le poids de leur marché pour négocier avec la Chine. Aucun critère de réciprocité ni aucune réponse à un refus ne sont précisés. Pour illustrer la réciprocité recherchée, le texte cite des achats assortis de transferts de technologie et de la construction d’usines dans le pays acheteur."
+      },
+      {
+        "id": "M51",
+        "source": "S51",
+        "intitule": "Retirer la France de l’OTAN",
+        "precision": "Le retrait envisagé porte sur l’appartenance de la France à l’Alliance elle-même."
+      },
+      {
+        "id": "M52",
+        "source": "S52",
+        "intitule": "Organiser la sécurité européenne indépendamment de l’OTAN par la coopération et la sécurité collective",
+        "precision": "La coopération et la sécurité collective fonderaient une organisation européenne de sécurité indépendante de l’Alliance."
+      },
+      {
+        "id": "M53",
+        "source": "S53",
+        "intitule": "Geler les budgets militaires français",
+        "precision": "Le gel porte sur les budgets militaires français. Le texte ne dit pas si leur montant serait maintenu en euros courants ou corrigé de l’inflation."
+      },
+      {
+        "id": "M54",
+        "source": "S54",
+        "intitule": "Faire voter par le Parlement français la suspension de certaines règles de l’Union européenne en attendant leur révision",
+        "precision": "Le Parlement français voterait la suspension en attendant la révision des règles, si elle est indispensable à l’application du programme choisi par la majorité."
+      },
+      {
+        "id": "M55",
+        "source": "S55",
+        "intitule": "Quitter immédiatement le commandement intégré de l’OTAN, puis l’Alliance par étapes",
+        "precision": "Le retrait immédiat concerne le commandement intégré. La sortie de l’Alliance elle-même se ferait par étapes."
+      },
+      {
+        "id": "M56",
+        "source": "S56",
+        "intitule": "Conditionner toute intervention militaire à un mandat explicite de l’ONU",
+        "precision": "L’intervention militaire serait subordonnée à un mandat clair des Nations unies. Cette condition vaut pour toute intervention dans le passage cité."
+      },
+      {
+        "id": "M57",
+        "source": "S57",
+        "intitule": "Soumettre à référendum la sortie de l’Union européenne et un nouveau traité de coopération après un moratoire d’un an",
+        "precision": "Le traité de coopération serait négocié pendant un moratoire d’un an. Le référendum porterait à la fois sur ce traité et sur la sortie de l’Union."
+      },
+      {
+        "id": "M58",
+        "source": "S58",
+        "intitule": "Quitter l’espace Schengen et rétablir les contrôles aux frontières nationales",
+        "precision": "La sortie de Schengen est explicite. Le contrôle des frontières figure dans un autre texte pour la durée des négociations. Ses modalités restent ouvertes. La présentation des affaires européennes annonce un rétablissement immédiat des frontières. Le livret sur l’immigration associe la sortie de Schengen au recrutement de 10 000 agents spécialisés et prévoit notamment des contrôles aléatoires."
+      },
+      {
+        "id": "M59",
+        "source": "S59",
+        "intitule": "Faire primer le droit national sur le droit européen",
+        "precision": "Le texte donne priorité au droit national sur le droit européen sans préciser, dans cette mesure, la procédure qui établirait cette priorité. Un référendum inscrirait dans la Constitution la primauté du droit français sur toute norme européenne. Le programme prévoit aussi une consultation sur l’appartenance à l’Union."
+      },
+      {
+        "id": "M60",
+        "source": "S60",
+        "intitule": "Supprimer la contribution nette de la France au budget de l’Union européenne",
+        "precision": "Le texte vise le solde net et prévoit de le réaffecter à l’agriculture, à la santé et au pouvoir d’achat. L’économie annoncée reste à vérifier. Le plan économique présente l’économie sur le solde net comme une conséquence de la sortie de l’Union européenne et l’inscrit sur une ligne distincte du tableau des économies annuelles."
+      }
+    ]
+  }
+]

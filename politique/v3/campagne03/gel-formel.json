@@ -1,0 +1,56 @@
+{
+  "phase": "V3-0",
+  "date": "2026-12-26",
+  "statut": "formel_unique",
+  "prealables": {
+    "preparation": "b87605b39a39782a61f3a8f8c17adf3bb9d5e77631f5eceb84d0e5cf3380e5b3",
+    "registre": "344ed43f1a9e03b04d4d18607928ea97605f72f9f959d443d38480ef98bfe08a",
+    "validation": "a9387554eeed77aa3909462c72873737b14923fe4068c6c9f4f9d1dc8e700589"
+  },
+  "lots": [
+    "A18",
+    "A01",
+    "A06",
+    "G18",
+    "G01",
+    "G06"
+  ],
+  "modeles": {
+    "A": "gpt-6.3-astra/high",
+    "G": "gemini-4-neon-high"
+  },
+  "validation_externe_ouverte": false,
+  "go_v3_1": false,
+  "arret_au_premier_refus_quota": true,
+  "remplacement": false,
+  "sha256": {
+    "aveugle/guide.md": "0958d59bb096ce469e216370fe845830d0bd123eb63b9f1cf5223a2b8f3ee4de",
+    "aveugle/01.json": "ba9c9366b48d92ef78f20d3347b7c787274996cc9ea67f6eba72d910bf385303",
+    "aveugle/06.json": "c1f14a758a03fd0938f644ce431a9fee0a595258a258321042b1aaed0b553b0e",
+    "aveugle/18.json": "61b9c71b1197a7a804f16476a29166825cd3d497199a372db68b1f52098c9e55"
+  },
+  "doubles": [
+    "P05a0fa53dc",
+    "P0e7fc95b2c",
+    "P5ba579578a",
+    "P6043c6b555",
+    "P6854b3ed6a",
+    "P6bda350eb5",
+    "P71688e9ef1",
+    "P71c70af977",
+    "P7a510b2295",
+    "P84ddd13a29",
+    "P8f1945a6f8",
+    "Pacd2a02c40",
+    "Pb60e7d6c60",
+    "Pd4405f2b56",
+    "Pddb291a0e8",
+    "Pe4b4ce0410",
+    "Pe6424d1c0c",
+    "Peda1e0a9cb"
+  ],
+  "mesures": 60,
+  "meta_sha256": "05370050c87fb0479c6301e3ac046e0f4817c9bf5b04f98aba793b2a3cd0a667",
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "tirage_sha256": "de82f9146b0bcd1785fb36385bed83d16ddfee9d5a2375edc77fae03194ba00a"
+}

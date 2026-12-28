@@ -1,0 +1,22 @@
+{
+  "lot": "G06",
+  "modele": "gemini-4-neon-high",
+  "resultat": {
+    "conversation_id": "b1924fae-d6ac-40d7-a8d8-d50d82e03999",
+    "status": "SUCCESS",
+    "response": "",
+    "duration_seconds": 0,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 0,
+      "total_tokens": 0
+    },
+    "finished_reason": "print_timeout"
+  },
+  "events_sha256": "551b3e45043dd8f203b75fdb3489a9ca0775163f36b7223ae6582074f849025d",
+  "cause": "Rupture TCP distante au cours de la lecture du flux. Sortie vide malgré SUCCESS. Aucun refus de quota. Aucun contenu de notation consulté ou récupéré.",
+  "suite": "Nouvelle transmission technique du seul lot sans réponse, contexte neuf, mêmes octets. Aucun remplacement de résultat ou de modèle. Aucune relance sur une erreur de fond, de syntaxe ou de qualité."
+}

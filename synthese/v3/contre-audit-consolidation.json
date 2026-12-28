@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-25",
+  "base": "8df777d5694f7c22325f99b8e579e5d63e6178e3",
+  "modele": "gpt-6.3-astra",
+  "effort": "high",
+  "independance": "Contextes GPT isolés. Aucune évaluation inter-familles durant la consolidation.",
+  "perimetre": "Vérification interne des comptes et des scénarios, sans validation externe des hypothèses ni nouvelle campagne HTTP.",
+  "etapes": [
+    {
+      "controle": "Ventilation et échéanciers",
+      "verdict": "A_RENFORCER",
+      "suite": "Correction des paliers de travail, fiscalité et transports, des droits carbone, des recettes agricoles et du calendrier des rappels territoriaux. Les taux de rappel dérogatoires restent conditionnels."
+    },
+    {
+      "controle": "Première revue de synthèse",
+      "verdict": "A_RENFORCER",
+      "modele_macro_sha256": "67a196842b2479c56c9cdeaeec7ffa44f71fbc6af40fb074effa63b823cac4c9",
+      "suite": "Mesure des effets de sept neutralisations, cas types de ménages et d’entreprises, reports sous stress et décisions supplémentaires de stabilisation."
+    },
+    {
+      "controle": "Compte différentiel après 2032",
+      "suite": "Remplacement de la tranche scientifique B4 par ses échéances, entretien des pôles au coût incrémental, maintien de la recherche et correction du renouvellement territorial. TVA publique neutralisée en scénario prudent."
+    },
+    {
+      "controle": "Contre-audit technique après publication",
+      "verdict": "SOLID",
+      "controles": {
+        "soldes_annuels": 160,
+        "exercices_de_repli": 28,
+        "cas_types": 48,
+        "neutralisations": 7
+      },
+      "limite": "Les crédits reportables supposent des engagements révocables. Sous stress, les quatre replis laissent un besoin de financement en 2029. Seul P1 stabilise son ratio de dette en 2037 après décision complémentaire."
+    }
+  ],
+  "pieces_sha256": {
+    "matrice-dependances.json": "674b46b273c59c0a6741b44e80a9fca2fa2c8223ea1c0ac6dd5e0821ba6846bb",
+    "modele-macro.json": "33e2e153c61af4cbfa3fa0f4eda926f6409e0873ac9f811773cde9dde54ba39d",
+    "scenarios-globaux.json": "48a709f87f7749c4a409867d46fa1cf1febed6a87e674ac16749411e454f0449",
+    "coherence-budgetaire.md": "5521e0fc6b18c3a3a5cc7d546d29f61b002c96f5cbf64122578f2da385504f8a",
+    "scenarios-globaux.md": "74fd92bc086ae4ab85fa2d09620761372387d37d59afa1d1644181218484cfd5",
+    "ventilation-programmes.json": "38aa697f52b853d2a22b391ba0c7b6e6cefce02cfad6fe412793ba5b8622fb22",
+    "registre-financement.md": "9cae20fe0fbf5a2f49a100d0228457f33df9a336d0e683e77bc93fd83dd4217f"
+  }
+}

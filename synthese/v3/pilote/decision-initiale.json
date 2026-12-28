@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-25",
+  "phase": "V3-0",
+  "go_humain_v3_0": true,
+  "prerequis": {
+    "head": "8df777d5694f7c22325f99b8e579e5d63e6178e3",
+    "preuve_v3_moins_1": "CURRENT_PHASE_DEV.md et HISTORIQUE.md, entrées V3-−1 du 25 décembre. Double contrôle Codex et Gemini attesté par les journaux, sans verbatim indépendant joint.",
+    "consolidation": "2a0a1a0ca3e8787b0ee492129cafe8613d028210",
+    "etat_initial": "Travaux de consolidation présents dans l’arbre. Aucun écart textuel avec le bundle vérifié hors fins de ligne. Git principal protégé.",
+    "verdicts": {"01": "SOLID", "12": "SOLID", "synthese": "SOLID", "contre_audit_final": "SOLID"},
+    "preuve_consolidation": "synthese/v3/contre-audit-consolidation.json",
+    "pieces_concordantes": 7,
+    "baseline_sha256_octets": "5218d762669dc8bae99ec7fac638a1d75c836ff578d26896b25e18171188e486"
+  },
+  "acces": {
+    "gemini_neon": "Indisponibilité signalée dans le mandat. Aucune exécution.",
+    "verification_locale": ["Get-Command agy -All", "where.exe agy", "agy --version"],
+    "erreur": "CommandNotFoundException",
+    "installation": "Antigravity Desktop détecté. resources/bin contient agy-desktop-helper.exe, agy-desktop-rtc.exe et language_server.exe. Aucun CLI agy.exe trouvé dans le profil utilisateur.",
+    "opus_sonnet_via_agy": "Accès non établi. Aucun appel de modèle via agy.",
+    "substitution": "Contextes Codex isolés gpt-6.3-astra, high, fork_turns none. S'applique aux lecteurs, au tiers, au contre-audit et au jury."
+  },
+  "r4": {
+    "statut": "BLOQUEE",
+    "motif": "Absence de seconde famille conforme Gemini Neon high.",
+    "paires_conformes": 0,
+    "accord_brut_pct": null,
+    "kappa_cohen": null,
+    "mae_masses_pts": null,
+    "biais_par_strate": null,
+    "desaccords_bloquants": null,
+    "rapport_distinct": "accord-exploratoire.json",
+    "reprise": "Sur les mêmes paquets et le même guide, obtenir la lecture Gemini Neon high isolée et comparer à A avant arbitrage. En cas d’échec formel, FAIL immédiat, arbitrage documenté de tous les désaccords, révision versionnée du guide puis réévaluation intégrale. Tout désaccord F3, R1 ou Niveau 2 exige un tiers indépendant rendu aveugle puis une validation humaine."
+  },
+  "arbitrages_humains": null,
+  "plan": "synthese/v3/plan-pilote-v3-1.json",
+  "plan_approuve": false,
+  "go_v3_1": false,
+  "validation_externe_ouverte": false
+}

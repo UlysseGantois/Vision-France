@@ -1,0 +1,147 @@
+{
+  "inventaire_sans_quota": {
+    "methode": "Les 18 avis sont dans avis.json. Les 24 pistes de première lecture Codex et les objections Neon ont été rapprochées dans 40 questions, y compris des hypothèses de maintien. Une question ne correspond pas à un ajout.",
+    "candidature_argumentee": [
+      {
+        "theme": "18-europe-politique-etrangere",
+        "objet": "Dernier mot national après refus, vote temporaire de suspension sans présomption d’effet."
+      }
+    ],
+    "priorites_a_departager": [
+      {
+        "theme": "06-travail-retraites",
+        "objet": "Garantie d’un montant à carrière complète contre proportionnalité des droits."
+      },
+      {
+        "theme": "16-institutions-decentralisation",
+        "objet": "Retrait immédiat de confiance sans successeur. Autonomie du régime de remplacement non démontrée."
+      }
+    ],
+    "instruments_hors_niveau_1": [
+      "01 · Reconduction du titre et accès commercial distinct",
+      "03 · Refus de prolongation de mission",
+      "04 · Crédit de mobilité épuisable en substitution à la garantie",
+      "05 · Priorité de raccordement pour les familles",
+      "06 · Départ de droit après reclassement infructueux",
+      "09 · Rapprochement familial opposable",
+      "13 · Indivisibilité du bail et garantie de volume ou de paiement",
+      "14 · Avance temporaire en cas d’alerte",
+      "15 · Report accompagné garanti"
+    ],
+    "recouvrements_a_verifier": [
+      "09 · Qualification en détention et relais extérieur",
+      "10 et 11 · Vivier d’enquêteurs",
+      "16 et 17 · Pouvoirs et publics combinables"
+    ],
+    "transversal": "Priorité à la dernière chance, à la première couverture ou à l’ancienneté. Les autres hypothèses sont consultables par thème dans les six fichiers hypotheses-*.json."
+  },
+  "scenario_sous_charte": {
+    "ajouts_decides": 0,
+    "hypothese": "N’instruire comme candidature de Niveau 2 que 18 sous réserve des décisions. Aucun droit acquis. Maintien possible partout.",
+    "si_confirmee": {
+      "ajouts": 1,
+      "themes": 1,
+      "sixiemes": 0,
+      "total": 73
+    },
+    "sensibilite": "Même si 06 et 16 établissaient ultérieurement un principe autonome supplémentaire chacun, ce sous-ensemble atteindrait 3 ajouts, 3 thèmes, aucune sixième et 75 visions. Il ne préjuge pas des autres hypothèses.",
+    "plafonds_actuels": {
+      "ajouts": 9,
+      "themes": 7,
+      "sixiemes": 2,
+      "total": 81
+    },
+    "pression": "Aucun dépassement induit par les priorités argumentées. Réexaminer ensemble toute nouvelle candidature. Toute modification des plafonds relève exclusivement du porteur."
+  },
+  "decisions": [
+    {
+      "id": "UE",
+      "question": "Une majorité nationale doit-elle pouvoir revendiquer une suspension temporaire malgré le refus des partenaires sur une obligation déjà applicable ?",
+      "options": {
+        "A": "Instruire ce pouvoir en Niveau 2. La majorité gagne une faculté de contestation au prix de la prévisibilité des droits communs. Vérifier séparément son effet.",
+        "B": "Réserver la décision à la procédure commune. Préserver la prévisibilité et assumer que le mandat national puisse rester empêché.",
+        "C": "Différer le choix substantiel et demander un scénario de refus documenté avant de classer."
+      },
+      "recommandation": "A pour éprouver le principe. Neon conteste son assise. Exiger avant toute exécution une base juridique, la protection des droits des tiers et le traitement des engagements budgétaires. Fermer si le vote revient seulement à solliciter un accord.",
+      "annexe": "epreuves.md",
+      "choix": "A",
+      "notes": "Instruire la représentation de cette priorité, y compris si elle est minoritaire. Éprouver le refus, les droits des tiers et le repli sans présumer une validité juridique ni approuver la suspension."
+    },
+    {
+      "id": "PENSION",
+      "question": "À carrière complète, garantir un minimum même si les droits contributifs des autres assurés ou leur financement doivent être revus ?",
+      "options": {
+        "A": "Faire primer le résultat garanti. Identifier le payeur, les carrières concernées et la prestation qui cède.",
+        "B": "Maintenir la priorité au calcul contributif et accepter des pensions inférieures au seuil.",
+        "C": "Documenter la garantie manquante sans trancher son autonomie tant que le sacrifice est inconnu."
+      },
+      "recommandation": "C. Le cas établit un droit distinct mais laisse son financement et la priorité en cas de conflit indéterminés.",
+      "annexe": "epreuves.md",
+      "choix": "C",
+      "notes": "Examiner le droit garanti, le public, le payeur et la règle en cas de conflit. Aucune préférence entre garantie et contribution."
+    },
+    {
+      "id": "TITRE",
+      "question": "Protéger durablement l’exploitant en place même face à un meilleur candidat, à accès commercial identique ?",
+      "options": {
+        "A": "Privilégier la continuité et assumer la fermeture du titre à la concurrence. Éprouver le principe sur un autre ouvrage.",
+        "B": "Laisser le titre contestable et traiter le montage comme une question de droits distincts. Risque de changement d’opérateur.",
+        "C": "Suspendre la préférence en attendant les conditions de retrait et de réattribution."
+      },
+      "recommandation": "C. Une durée longue sur un ouvrage ne suffit pas à établir une préférence durable.",
+      "annexe": "plan-pilote-propose.md",
+      "choix": "C",
+      "notes": "Distinguer exploitation et accès commercial. Examiner la défaillance et la réattribution avant de conclure à une vision autonome."
+    },
+    {
+      "id": "CENSURE",
+      "question": "La faculté de congédier un cabinet sans successeur doit-elle constituer une priorité de conception autonome ?",
+      "options": {
+        "A": "Instruire un régime de révocabilité immédiate, au risque de prolonger les affaires courantes.",
+        "B": "Conserver la censure constructive comme seule réforme explicite et décrire la situation de départ séparément. Le refus sans successeur reste moins visible."
+      },
+      "recommandation": "B tant que continuité du budget et sortie de blocage ne forment pas un ensemble nouveau.",
+      "annexe": "recouvrements.md",
+      "choix": "B",
+      "notes": "Documenter aussi la révocabilité sans successeur. Réexaminer si une architecture de continuité et de sortie de blocage est proposée."
+    },
+    {
+      "id": "FILE",
+      "question": "Quand une personne perd sa dernière occasion, faut-il la faire passer avant une autre à urgence égale ?",
+      "options": {
+        "A": "Instruire une priorité exceptionnelle documentée assortie de recours. Les personnes déjà en attente supportent un nouveau délai.",
+        "B": "Préserver l’ordre ordinaire et accepter que certains renoncent définitivement.",
+        "C": "Laisser chaque autorité motiver les exceptions selon les conséquences locales au prix de différences de traitement."
+      },
+      "recommandation": "C avec publication des exceptions et des reports. Le même critère ne se transporte pas automatiquement du soin au tribunal.",
+      "annexe": "epreuves.md",
+      "choix": null,
+      "notes": "Question de préférence retirée de l’arbitrage du porteur. Représenter les arguments de l’ordre ordinaire, de la dernière chance, du délai maximal et de la latitude locale. Tester leurs limites en soins et en justice. Le choix politique appartient au citoyen."
+    },
+    {
+      "id": "LECTURE",
+      "question": "Quelle vue donner en premier au lecteur des rapprochements qualitatifs ?",
+      "options": {
+        "A": "Arbitrage vécu puis inventaire accessible. Les effets sont visibles avant la liste, avec risque de sélection des cas saillants.",
+        "B": "Grille exhaustive puis entrée par situation. Les omissions deviennent visibles mais le découpage des mesures prend plus de poids."
+      },
+      "recommandation": "A avec accès permanent à la liste et aux cas non examinés, sous réserve d’un test de compréhension.",
+      "annexe": "lecture-visuelle.md",
+      "choix": "A",
+      "notes": "Partir d’une situation concrète, conserver l’inventaire et les inconnues visibles. Tester la compréhension."
+    },
+    {
+      "id": "PLAN",
+      "question": "Retenir l’ordre d’instruction proposé sans autoriser son exécution ?",
+      "options": {
+        "A": "Approuver le séquençage 18, puis 06 et 01 après bilan intermédiaire. Les autres cas attendent sans perdre leur rang de fond.",
+        "B": "Garder le diagnostic et différer le pilote tant que les questions de priorité ne sont pas tranchées."
+      },
+      "recommandation": "A. Le GO de V3-1a doit faire l’objet d’une instruction humaine distincte.",
+      "annexe": "plan-pilote-propose.md",
+      "choix": "A",
+      "notes": "Ordre approuvé avec l’avenant V3-1a. Europe, puis retraites et énergie après bilan. Aucune autorisation d’exécution dans ce registre."
+    }
+  ],
+  "autorisation_v3_1": false
+}

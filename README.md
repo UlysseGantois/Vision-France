@@ -2,7 +2,7 @@
 
 Que change un choix de politique publique pour les autres secteurs, qui en supporte le coût et quelles décisions restent à prendre ? Visions France V2 propose **18 dossiers, 4 variantes par thème, 4 scénarios analytiques et 180 fiches sourcées couvrant 10 acteurs politiques (551 mesures)** pour explorer ces questions, comparer les positions et composer ou mixer votre propre programme.
 
-L’horizon politique va jusqu’en 2037. **Les comptes annuels s’arrêtent en 2032.** Pour une première lecture sans installation, ouvrez la [synthèse courte](synthese/_resume.md) ou les [quatre scénarios détaillés](synthese/scenarios-globaux.md).
+Les comptes centraux couvrent 2027–2032. Les [arbitrages complémentaires](synthese/scenarios-globaux.md#arbitrages-complémentaires-de-2029-à-2037) prolongent le calcul jusqu’en 2037 sous hypothèses. Pour une première lecture sans installation, ouvrez la [synthèse courte](synthese/_resume.md).
 
 ## Ouvrir l’application
 
@@ -25,9 +25,11 @@ Sous macOS ou Linux, remplacez `npm.cmd` par `npm`. La première installation n�
 3. Dans **Comparer**, confrontez les quatre scénarios publiés (et leur *Stress-test macro 2027–2032* séparé) ou ouvrez **Programmes des partis** pour explorer le **Panorama 18×10** (ou le face-à-face à 2 acteurs sur mobile) et la **Carte de proximité 2D** (accompagnée d’une liste accessible équivalente).
 4. Dans **Méthode & Audit**, consultez la transparence des sources, le glossaire, les notes d’audit et le graphe complet des 1 139 interdépendances.
 
+La Boussole et la Carte de proximité décrites ici appartiennent à la V2. La [clôture méthodologique du 28 décembre 2026](synthese/v3/CLOTURE_V3-0.md) prévoit pour la V3 une comparaison qualitative par mesure, avec la source, les points d’accord, les divergences et les incertitudes. Le [plan pilote approuvé](synthese/v3/PLAN_V3-1.md) prévoit de commencer par l’Europe. Le [lancement de V3-1a](synthese/v3/PROMPT_V3-1a.md) attend une demande explicite du porteur en nouvelle session.
+
 ## Comparer les quatre programmes
 
-Chaque programme retient une variante par thème. Les quatre passent les contrôles techniques de compatibilité (zéro conflit bloquant), tout en activant **109 conditions suspensives** au total dont **7 conditions critiques dès 2028 par programme** (`28` au total). L’édition de synthèse reste marquée **provisoire** (`synthese/jury/synthese.json` : `A_RENFORCER`).
+Chaque programme retient une variante par thème. Les quatre passent les contrôles techniques de compatibilité (zéro conflit bloquant), tout en activant **109 conditions suspensives** au total dont **7 conditions critiques dès 2028 par programme** (`28` au total). La revue de synthèse conclut à **`SOLID`**.
 
 | Programme | Arbitrage central | Solde à cinq ans | Conditions au total |
 |---|---|---:|---:|
@@ -40,9 +42,9 @@ Chaque programme retient une variante par thème. Les quatre passent les contrô
 
 ## Lire les résultats avec prudence
 
-- **Qui paie ?** Les simulations macroéconomiques exposent l’écart aux 3 % de déficit en 2029 (5,63 à 6,20 % du PIB) sans présumer de barèmes fiscaux nationaux votés ; les pistes de financement restent à arbitrer. Le [registre de financement](synthese/registre-financement.md) détaille les calculs et les conditions.
-- **Que reste-t-il à emprunter ?** Le déficit public inclut aussi les comptes existants, les intérêts et les effets sur l’activité. Les quatre simulations dépassent largement 3 % du PIB en 2029 et la dette atteint **133,59 à 135,02 % du PIB en 2032** (hors choc de taux).
-- **Distinguer trois verdicts indépendants :** (1) la *validation éditoriale* (**16 dossiers `SOLID` et 2 `A_RENFORCER`** : `01-energie-climat` et `12-fiscalite-finances-publiques` ; moyenne `4,03/5` ; **72/72** chiffrages en ordre de grandeur) ; (2) l’*intégrité technique* de la simulation `P1`–`P4` ; (3) la *soutenabilité macroéconomique* et la revue de synthèse (`A_RENFORCER`, provisoire). Un lien accessible ne garantit pas que la source démontre le propos.
+- **Qui paie ?** Sans vote complémentaire, le déficit simulé de 2029 atteint 5,65 à 6,06 % du PIB. Les [votes testés](synthese/scenarios-globaux.md#arbitrages-complémentaires-de-2029-à-2037) le ramènent entre 2,68 et 2,90 %. Les hausses de prélèvements sont hypothétiques et dépassent les variations ayant servi à estimer les réactions des ménages. Les quatre programmes dépassent à nouveau 3 % sous stress.
+- **Que reste-t-il à emprunter ?** Sur les chemins centraux, la dette atteint **133,65 à 135,58 % du PIB en 2032**. Le [registre de financement](synthese/registre-financement.md) détaille les conditions de réalisation.
+- **Que mesure le jury ?** Les [18 dossiers](synthese/rapport-audit.md) sont classés `SOLID` avec une moyenne de 4,07/5. Les 72 chiffrages restent des ordres de grandeur. La vérification des comptes et la soutenabilité de la dette font l’objet de contrôles distincts.
 - **Comment lire la couche politique ?** Aucun parti ne reçoit de note ni d’étiquette idéologique. Les noms des partis restent masqués par défaut dans *Thèmes* et *Mon programme*. Les poids doctrinaux (`poids_pct`) mesurent la part des propositions rattachées et sont strictement séparés des flux budgétaires (`transfert_budgetaire`, aucune interpolation linéaire par défaut) ; la Boussole ne renormalise pas les poids et affiche les masses d’incertitude et hors spectre.
 
 ## Pour aller plus loin

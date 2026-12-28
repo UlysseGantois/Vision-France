@@ -1,0 +1,29 @@
+{
+  "debut": "2026-12-26T14:38:06.318558+00:00",
+  "fin": "2026-12-26T14:47:25.850717+00:00",
+  "code": 0,
+  "theme": "01",
+  "modele": "gemini-4-neon-high",
+  "guide_sha256": "0958d59bb096ce469e216370fe845830d0bd123eb63b9f1cf5223a2b8f3ee4de",
+  "paquet_sha256": "ba9c9366b48d92ef78f20d3347b7c787274996cc9ea67f6eba72d910bf385303",
+  "stdin_sha256": "f165e154f7512fc43443a5008aaa81328892c135f25a8272b862def05181d2cd",
+  "gel_sha256": "c676fd1f606a2a4be4c5a096a7bfb7da2abbbe11ed6cf4e43974f0aeb4fb9d94",
+  "resultat": {
+    "conversation_id": "ed492d92-308c-4851-a586-ffc4e4c79c25",
+    "status": "SUCCESS",
+    "duration_seconds": 556.5054813,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 23222,
+      "output_tokens": 85015,
+      "thinking_tokens": 71180,
+      "cache_read_tokens": 0,
+      "total_tokens": 108237
+    }
+  },
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "brut_sha256": "d3229805d6087eb587e0f0664e7710f8a2e09a6365b425b13a89364ca3a6b654"
+}

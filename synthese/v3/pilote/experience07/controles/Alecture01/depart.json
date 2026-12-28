@@ -1,0 +1,26 @@
+{
+  "debut": "2026-12-28T13:58:59.386163+00:00",
+  "lot": "Alecture01",
+  "guide": "b7f33d3e26cd4da09eba9d4bec890cd98c3c685fa39df0616af9129778615ab2",
+  "paquet": "47dde1c9d12edd49491585b04fd498f2c1f6fbf93deef0b8388e676705c4b525",
+  "demande": "gpt-6.3-astra",
+  "entree": "1a0c433b50c718f7279fda4c01318f35bcf5a71095d590cc1e4152a8a6b3c00f",
+  "options": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--skip-git-repo-check",
+    "--no-subagents",
+    "--web-search",
+    "disabled",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--model",
+    "gpt-6.3-astra",
+    "--effort",
+    "high",
+    "-"
+  ]
+}

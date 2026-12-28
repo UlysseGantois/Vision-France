@@ -1,0 +1,23 @@
+# Lancement du pilote méthodologique V3-0
+
+À copier dans un nouveau fil Codex après validation de la consolidation et décision humaine d’ouvrir V3-0.
+
+```text
+Je donne le GO pour V3-0 uniquement. Orchestre et exécute le pilote méthodologique jusqu’à la décision de sortie. Lis AGENTS.md, CURRENT_PHASE_DEV.md, STATE.md, ROADMAP.md (§§ 3, 5, 6), politique/protocole_v3.json, scripts/partition_r4.py et les contrats R1/R3/R5. Vérifie le HEAD, l’état de travail et les preuves de clôture de V3-−1 et de consolidation de 01, 12 et synthese, y compris les verdicts et réserves. Si un préalable manque, documente le blocage avant tout gel ou qualification. Préserve les travaux existants et la référence historique baseline_ref.json.
+
+Dérogation de routage pour ce fil uniquement. Pilote sous Codex et délègue au maximum par lots courts, deux workers simultanés au plus, sans sous-délégation. Pour chaque agent Codex, jury compris, impose explicitement model="gpt-6.3-astra", reasoning_effort="high", fork_turns="none". Reprends les missions métier dans les consignes sans utiliser de profil qui impose un autre modèle ou effort. Sépare production, contrôle et jury indépendant en lecture seule. Aucun ancien verdict ni justification de correction au jury. L’orchestrateur ne note pas les fiches.
+
+1. Avant tout codage, fige et versionne la partition des 180 fiches R2 avec partition_corpus(load_migrated_cards(), load_protocol()). Trace la révision, les empreintes des entrées, la graine, les affectations et partition_sha256. Vérifie la reproductibilité, les groupes indivisibles, les trois témoins imposés et les effectifs attendus de 108 découverte, 27 témoins et 45 validation externe. Réserve les témoins à l’étalonnage. Maintiens la validation externe scellée, hors des paquets et des diagnostics.
+
+2. Prépare des paquets anonymisés et versionnés par mesure et thème. Isole la correspondance nominative et les sources vérifiées. Retire tout indice partisan, URL identifiante, couleur et score antérieur. Applique la grille R4, R1, R3 et R5. Justifie chaque F1, F2, F3-L ou F3-P par les preuves requises. Distingue lacune documentaire et hors-spectre établi. Contrôle les quatre masses, le dénominateur hors F3, l’arrondi de Hamilton et les transferts sans double comptage. Laisse intacts les 72 variantes, les fiches publiées, P1–P4 et l’UI.
+
+3. Préenregistre le tirage R4 avant notation, avec la graine prévue, les quatre axes de stratification, au moins 20 % aléatoires et l’exhaustivité des strates de moins de 10. Ajoute également 100 % des F3 et candidatures Niveau 2. Conserve les paquets identiques, les réponses indépendantes scellées, les modèles effectivement utilisés et les traces d’exécution.
+
+Gemini est indisponible. Pour les contre-audits, vérifie l’accès effectif à Opus ou Sonnet via agy, sinon utilise un autre GPT isolé. Exécute aussi une seconde notation à blanc sur les mêmes paquets anonymisés avec le modèle de substitution. Mesure et publie séparément son accord exploratoire, sans le mélanger au résultat officiel. Consigne la preuve d’accès ou l’échec et les limites. Ces contrôles ne remplacent jamais la double notation formelle Codex et Gemini Neon prévue par R4. Sans seconde famille conforme, avance sur les travaux indépendants, livre les paquets prêts à reprendre et marque la porte R4 bloquée. Aucun PASS, accord inter-familles inventé ou changement rétroactif du protocole.
+
+4. Rapporte effectifs, limites, biais par acteur et millésime et sensibilité 2027. Sur les doubles notes conformes, mesure avant arbitrage l’accord brut (≥ 85 %), le kappa (≥ 0,75), la MAE des masses (≤ 10 points) et le biais moyen par strate (≤ 8 points dès 10 observations). Exige zéro désaccord bloquant F3 ou R1. Tout désaccord F3, R1 ou Niveau 2 requiert un tiers aveugle indépendant puis validation humaine. En cas d’échec, marque FAIL et applique la reprise intégrale prévue par R4.
+
+5. Prépare synthese/v3/plan-pilote-v3-1.json pour 18, 01 et 06 uniquement. Motive les niveaux 0/1/2 sans quota, avec indépendance doctrinale et irréductibilité pour le Niveau 2. Garde le plan provisoire jusqu’à validation. Aucun plan global, ajout de variante ou démarrage de V3-1.
+
+Utilise uv run --no-sync. Valide les livrables, lance validate_manifests.py --strict-all --strict-urls, validate_politique.py --full, check_synthese.py, passage_budgetaire.py, simulate_macro_trajectories.py, aggregate_audit.py, pytest, les tests web et les builds Vite et Cloudflare. Respecte la discipline Git d’AGENTS.md. Livre les chemins, preuves, résultats, réserves et décisions humaines restantes. Arrête-toi avant V3-1, qui exige un GO humain distinct.
+```

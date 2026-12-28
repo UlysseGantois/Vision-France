@@ -1,0 +1,44 @@
+{
+  "debut": "2026-12-28T13:59:53.843791+00:00",
+  "lot": "Alecture06",
+  "guide": "b7f33d3e26cd4da09eba9d4bec890cd98c3c685fa39df0616af9129778615ab2",
+  "paquet": "3789ccc80de6ec8ecaee3f1f1a2d382f3946936325d4ff5b949fd4e2a75848f1",
+  "demande": "gpt-6.3-astra",
+  "entree": "2570fed374db5528e42f4cbd85ec2dd0560fb818f3d0d95758b7bf61413dcfea",
+  "options": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--skip-git-repo-check",
+    "--no-subagents",
+    "--web-search",
+    "disabled",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--model",
+    "gpt-6.3-astra",
+    "--effort",
+    "high",
+    "-"
+  ],
+  "session": "vf-4kfvua4p",
+  "fin": "2026-12-28T14:00:32.992008+00:00",
+  "code": 0,
+  "flux": "1391c2d93264b16173774876caa7eecd47869afa7aa7943221c1d442387ab65c",
+  "contextes": [
+    "01a2bcf3-58fd-7913-80c9-5ee9ec7de149"
+  ],
+  "etapes": [
+    "agent_message"
+  ],
+  "usage": {
+    "input_tokens": 18374,
+    "cached_input_tokens": 7552,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1032,
+    "reasoning_output_tokens": 288
+  },
+  "brut": "991c68f17f2f450dcf53db003570f2de8de2ab38c97083b441e4c1496f81a9b5"
+}

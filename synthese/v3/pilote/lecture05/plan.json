@@ -1,0 +1,22 @@
+{
+  "mandat": "Une campagne seulement, sous conditions cumulatives. Aucun lancement automatique.",
+  "phase": "V3-0",
+  "edition": "V3-0.5",
+  "base": "8df777d",
+  "reprise": "f788ced",
+  "date": "2026-12-28",
+  "controle_initial": {
+    "gemini": "gemini-4-neon-high",
+    "hebdomadaire_restant_pct": 37,
+    "cinq_heures_restant_pct": 100,
+    "codex_semaine_utilisee_pct": 1,
+    "expiration_credits": null
+  },
+  "population": "Tirage inchangé. Les 18 fiches et les 60 mesures des seuls thèmes 06, 01 et 18 sont toutes lues par les deux familles. Ni remplacement, ni exclusion a posteriori.",
+  "sortie": "Essai fictif complet sur 8 fiches et 27 mesures. Stockage progressif Codex, événements stream-json sur disque pour agy, un seul tour. Contrôler espace, modèle et compteurs avant chaque lot. Aucun plafond fournisseur garanti.",
+  "transmission": "Arrêt au premier refus de quota. Une retransmission strictement identique sur incident réseau documenté sans le moindre texte, dans un nouveau contexte, avec archivage de la transmission vide. Aucun autre motif. Aucun outil de qualification, aucun accès internet des lecteurs.",
+  "controles": "Deux contrôles aveugles distincts sur toutes les occurrences lisibles, sans ancienne appréciation ni origine du lecteur. Aucune sélection révélée. Un contrôle par contexte et par passe sur un lot, sans mettre les deux lectures de la même mesure en présence. Examiner aussi contradictions du motif avec les champs structurés et jugements de fiche. Tout axe contesté reste ouvert. Aucune réécriture.",
+  "indicateurs": "Compter en occurrences et mesures distinctes les incidents de forme, les inconnues documentées au niveau de l’occurrence entière et les erreurs et réserves par axe. Une objection est levée sur son axe si les deux contrôles le déclarent recevable. Une nouvelle réserve touche une paire occurrence et axe absente des réserves .04. Isoler les incidents de forme. Suivre séparément les douze cas historiques. Les populations examinées diffèrent. Aucune inférence causale.",
+  "comparaison": "Aucun calcul avant six lots recevables et clôture de toutes les revues. Accord brut et kappa étiquettes et R1, demi-L1 sur les quatre masses par fiche, biais par strate et ventilations R4, sensibilité 2027, deltas appariés .02 par statut des pièces face à .02 et .04. Aucun score .03 ou .04. La MAE est la moyenne des demi-sommes des écarts absolus entre les quatre masses par fiche, conformément au calcul préexistant de scripts/v30_accord.py. Si deux lecteurs proposent le niveau 2 ou une même étiquette F3 avec des motifs distincts, un tiers vérifie l’identité avant toute levée de l’arrêt.",
+  "arret": "Seuils R4 inchangés. Toute divergence critique F3, R1 ou niveau 2 impose tiers indépendant aveugle puis validation humaine. Aucun GO, relance, arbitrage définitif ni ouverture externe."
+}

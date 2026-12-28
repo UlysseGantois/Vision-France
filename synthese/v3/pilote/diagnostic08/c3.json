@@ -1,0 +1,233 @@
+{
+  "Éducation et recherche": {
+    "paires": [
+      [
+        "3d629",
+        4,
+        "4255a",
+        4,
+        "Deux étudiants sollicitent le même enseignant pour le semestre. L’un doit encore acquérir les prérequis, l’autre les a validés et veut changer de formation. Le premier obtient une remise à niveau avec 3d629, le second un semestre reconnu avec 4255a.",
+        "Acquérir les prérequis ou ouvrir un parcours après leur validation."
+      ],
+      [
+        "3d629",
+        5,
+        "52421",
+        3,
+        "Une enveloppe permet soit de doter plusieurs petites unités sans accès à un instrument, soit d’installer le plateau lourd d’un pôle. Les deux projets sont utilisables et la mutualisation existante a été vérifiée. 3d629 équipe les unités, 52421 le pôle avec des heures réservées aux équipes extérieures.",
+        "Accès des unités sous-équipées ou concentration des capacités lourdes."
+      ],
+      [
+        "3d629",
+        5,
+        "5e072",
+        5,
+        "Deux achats sont prêts. Un appareil lèverait un blocage dans une petite unité isolée. Un atelier déjà pourvu d’usagers issus de plusieurs établissements desservirait aussi un lycée professionnel. 3d629 donne priorité au premier achat, 5e072 au second.",
+        "Accès scientifique empêché ou partage entre lieux de formation."
+      ],
+      [
+        "4255a",
+        5,
+        "52421",
+        4,
+        "À qualité scientifique comparable, les crédits libres permettent soit un appel local à de nouvelles équipes, soit l’engagement sur cinq ans d’un consortium intersites. 4255a ouvre l’appel, 52421 engage le consortium.",
+        "Diversité des porteurs ou stabilité d’une masse critique."
+      ],
+      [
+        "4255a",
+        2,
+        "5e072",
+        3,
+        "Le même crédit de mobilité peut rembourser des trajets de collégiens boursiers inscrits au soutien ou maintenir un circuit vers une formation isolée dont les usagers ne sont pas boursiers. 4255a finance les premiers, 5e072 le circuit si sa desserte est réalisable.",
+        "Reste à charge des élèves éligibles ou continuité géographique du service."
+      ],
+      [
+        "52421",
+        1,
+        "5e072",
+        2,
+        "Un enseignant qualifié peut ouvrir un atelier scientifique avancé en réseau ou rétablir un cours de spécialité interrompu dans un lycée éloigné. 52421 ouvre l’atelier, 5e072 rétablit le cours.",
+        "Approfondissement sélectif ou continuité de la formation engagée."
+      ]
+    ],
+    "retraits": {
+      "52421": "Les lots de proximité de 3d629 et 5e072 et les appels locaux de 4255a peuvent équiper plusieurs équipes. Ils ne leur procurent pas l’engagement scientifique quinquennal d’un consortium (52421, moyen 4).",
+      "3d629": "4255a soutient des collégiens boursiers, 5e072 remplace des absents et 52421 ouvre des ateliers. Leur combinaison laisse sans dispositif de tutorat intensif l’écolier en difficulté dans une classe dont le poste est pourvu (3d629, moyen 1).",
+      "4255a": "Ni le tutorat de 3d629, ni la mobilité de 52421, ni les dessertes de 5e072 ne départagent les vœux concurrents des familles en maintenant une affectation publique et un recours humain (4255a, moyen 1).",
+      "5e072": "Le soutien de 3d629, les semestres partagés de 4255a et la mobilité de 52421 supposent de pouvoir suivre une formation. Aucun n’achète la pratique en atelier d’un apprenti privé d’employeur (5e072, moyen 4)."
+    },
+    "lecture": "Pour les six enfants, 3d629 (1) organise le rattrapage intensif. Le remplacement de 5e072 (2) protège les cours interrompus, sans départager rattrapage et intervention aux premiers signes dans des classes pourvues. Pour le laboratoire, 4255a (5) rouvre la compétition et 52421 (4) protège le temps convenu du consortium. À échéance, aucun des deux mécanismes ne désigne à lui seul l’équipe qui reçoit l’année disputée.",
+    "pistes": [
+      {
+        "idee": "Réserver une intervention dès les premières difficultés, même quand les places de rattrapage sont occupées.",
+        "cas": "À effectif enseignant constant, intervenir à la rentrée dans plusieurs classes retire aux six lecteurs déjà suivis leur rendez-vous quotidien.",
+        "objection": "3d629 (1) permet de cibler des élèves dès le CP et 5e072 (2) couvre les absences. Aucun de ces moyens ne réserve des heures aux premiers signes au prix d’un suivi engagé.",
+        "variation": "Si les nouveaux élèves remplissent déjà les critères du tutorat et qu’un groupe dispose de places, une adaptation des horaires suffit.",
+        "cloture": "Un calendrier à heures constantes et une règle d’admission arbitrant explicitement entre nouveaux élèves et groupes déjà suivis permettraient de vérifier le recouvrement.",
+        "portee": "Priorité entre cohortes. Un contingent de rentrée serait un instrument dont la taille reste à tester."
+      },
+      {
+        "idee": "Accorder un bref délai pour terminer une expérience dont l’interruption ferait perdre le résultat interprétable.",
+        "cas": "À expertise et coût comparables, une seule année est disponible. La prolongation permet de conclure l’expérience engagée et reporte la première tentative de l’autre équipe.",
+        "objection": "4255a (5) permet une nouvelle candidature et 52421 (4) un engagement long. La durée initiale protège le projet pendant le contrat, l’appel rouvert ne fixe pas de priorité à l’échéance.",
+        "variation": "Si les observations déjà acquises permettent de conclure, la justification du délai tombe et la nouvelle équipe peut commencer.",
+        "cloture": "Une clause de fin d’engagement qui arbitre sur la perte scientifique due à l’arrêt et consigne le projet entrant différé suffirait à couvrir le cas.",
+        "portee": "Règle d’arbitrage à l’échéance. Le nombre de mois accordés en est un paramètre."
+      }
+    ]
+  },
+  "Santé et autonomie": {
+    "paires": [
+      [
+        "0dca8",
+        1,
+        "35825",
+        3,
+        "Dans un bassin, la dernière vacation salariée peut compléter une garde ou assurer des deuxièmes rendez-vous déjà en attente chez les jeunes. 0dca8 complète la garde, 35825 réserve les rendez-vous.",
+        "Disponibilité à toute heure ou continuité ambulatoire."
+      ],
+      [
+        "0dca8",
+        1,
+        "4da13",
+        2,
+        "Une professionnelle qualifiée pour les deux services peut tenir la dernière relève d’une garde hospitalière ou remplacer une visiteuse de nuit absente. 0dca8 complète le tableau de garde, 4da13 rétablit la visite.",
+        "Permanence de l’équipe ou exécution d’un plan individuel."
+      ],
+      [
+        "0dca8",
+        1,
+        "aff93",
+        2,
+        "Un même crédit permet de tenir une garde nocturne peu fréquentée ou de déployer le tiers payant pour des consultations déjà disponibles. 0dca8 rémunère la garde, aff93 prend en charge le circuit de paiement.",
+        "Présence médicale ou accès financier au soin offert."
+      ],
+      [
+        "35825",
+        1,
+        "4da13",
+        2,
+        "Des heures de personnel utilisables en centre et à domicile restent à attribuer. Le bassin les affecterait au centre où s’accumulent les demandes, le département doit remplacer des visites déjà accordées. 35825 permet le premier arbitrage local, 4da13 engage le département sur les visites.",
+        "Réallocation selon les besoins du bassin ou exécution individuelle jusqu’à la visite."
+      ],
+      [
+        "35825",
+        3,
+        "aff93",
+        2,
+        "Deux obstacles coexistent dans le même bassin. Le centre manque d’heures de consultation et des personnes renoncent à d’autres créneaux faute de pouvoir avancer les frais. Le dernier crédit finance l’équipe salariée avec 35825, le tiers payant avec aff93.",
+        "Offre disponible ou conditions de paiement."
+      ],
+      [
+        "4da13",
+        2,
+        "aff93",
+        2,
+        "Un ménage signale à la fois une nuit d’aide accordée mais non livrée et une avance de frais pour des soins couverts. Une intervention supplémentaire est possible. 4da13 cherche une relève, aff93 règle la réclamation sur le paiement.",
+        "Responsabilité jusqu’à la présence au domicile ou jusqu’au paiement du soin."
+      ]
+    ],
+    "retraits": {
+      "35825": "Même réunis, le contrat de garde de 0dca8, le plan individuel de 4da13 et le panier d’aff93 ne confient pas aux habitants, élus et professionnels l’arbitrage public sur une enveloppe territoriale ajustée aux besoins (35825, moyen 1).",
+      "0dca8": "Les dotations de 35825, la relève de 4da13 et la caisse d’aff93 ne conditionnent pas la conversion d’un site à un essai nocturne de toute la chaîne jusqu’au site receveur (0dca8, moyen 2).",
+      "4da13": "La garde de 0dca8, le bassin de 35825 et la couverture d’aff93 laissent ouverte la responsabilité de trouver effectivement un remplaçant au domicile après une visite manquée (4da13, moyens 1 et 2).",
+      "aff93": "Les équipes garanties par 0dca8, la dotation de 35825 et le socle d’autonomie de 4da13 peuvent améliorer l’offre tout en laissant subsister l’avance des frais de soins et la répartition des primes. aff93 (2 et 3) agit sur les deux."
+    },
+    "lecture": "À urgence égale, 35825 (2 et 3) soutient la continuité et rend visibles des demandes sans solution, sans fixer l’ordre du dernier rendez-vous. aff93 (2) suit les délais au tarif couvert. Pour les nuits, 4da13 (1 à 3) impose de recueillir séparément le consentement de la fille et de chercher une relève ou un accueil. L’ordre entre trois foyers consentants reste à vérifier lorsque toute capacité supplémentaire est épuisée.",
+    "pistes": [
+      {
+        "idee": "Réserver une part des consultations aux personnes qui cherchent à entrer dans le suivi.",
+        "cas": "À urgence et durée égales, attribuer le dernier créneau au premier contact retarde l’ajustement du traitement du patient connu.",
+        "objection": "35825 (2 et 3) peut organiser premier accès et continuité au centre et aff93 (2) rendre les délais publics. Le suivi des deux files ne départage pas leurs demandes simultanées.",
+        "variation": "Si l’ajustement devient plus urgent, le cas cesse de tester l’ordre entre premier accès et continuité à urgence égale.",
+        "cloture": "Un protocole du bassin qui indique à qui revient le dernier créneau et relève le délai subi dans l’autre file rendrait inutile une règle supplémentaire.",
+        "portee": "Priorité d’entrée dans le suivi. La part réservée et la libération des créneaux inutilisés en seraient les paramètres."
+      },
+      {
+        "idee": "Départager les nuits selon les conséquences documentées pour tous les foyers qui perdraient leur relève.",
+        "cas": "À équipe et besoins de présence constants, préserver le relais de deux familles oblige la première personne à accepter une nuit sans présence ou à envisager un hébergement non souhaité.",
+        "objection": "4da13 (1 à 3) évalue les besoins, le consentement, les relais et l’accueil temporaire. 35825 (1) organise un arbitrage collectif sur des crédits, sans produire la nuit manquante ni fixer l’ordre individuel.",
+        "variation": "Si une relève acceptée est réellement libre ou si une famille refuse désormais toute garde, il faut réévaluer les solutions disponibles avant la comparaison.",
+        "cloture": "Une décision motivée sur trois foyers sans relève supplémentaire, consignant chaque consentement et la perte de nuits de chacun, permettrait de vérifier la règle déjà appliquée.",
+        "portee": "Règle de répartition d’une capacité indivisible dans 4da13. La disponibilité nocturne et le poids donné aux interruptions restent à documenter."
+      }
+    ]
+  },
+  "Justice et prisons": {
+    "paires": [
+      [
+        "8cb3d",
+        5,
+        "d2a93",
+        4,
+        "Une seule place d’hébergement convient à deux adultes. Pour l’un elle rendrait exécutable la peine en milieu ouvert examinée par le juge, pour l’autre elle éviterait une nuit sans abri à la libération. 8cb3d la réserve au premier, d2a93 finance l’accueil bref du second si son reste à charge est vérifié.",
+        "Faisabilité au jugement ou continuité à la sortie."
+      ],
+      [
+        "8cb3d",
+        1,
+        "d96ad",
+        2,
+        "Un crédit de personnel permet de documenter avant jugement la faisabilité d’un aménagement ou de notifier des peines déjà prononcées qui attendent leur exécution. 8cb3d instruit les conditions de l’aménagement, d96ad renforce les notifications.",
+        "Options effectivement ouvertes au juge ou exécution de la modalité décidée."
+      ],
+      [
+        "8cb3d",
+        1,
+        "e8d26",
+        1,
+        "Un ressort peut recruter pour instruire les conditions d’exécution en milieu ouvert ou pour traiter un portefeuille civil ancien. Les deux équipes sont prêtes. 8cb3d ouvre les enquêtes, e8d26 traite le portefeuille.",
+        "Préparer la décision pénale ou réduire l’attente civile."
+      ],
+      [
+        "d2a93",
+        3,
+        "d96ad",
+        2,
+        "Une enveloppe permet de réserver les premières séances de qualification dehors pour des sortants ou d’étendre les horaires du bureau où des condamnations restent à notifier. d2a93 garantit les relais, d96ad accélère les notifications. Leurs formations en détention se recouvrent.",
+        "Continuité après libération ou mise à exécution."
+      ],
+      [
+        "d2a93",
+        2,
+        "e8d26",
+        1,
+        "À enveloppe identique, financer des journées d’accueil éviterait une rupture scolaire à des mineurs suivis, financer le greffe permettrait de juger les dossiers familiaux anciens déjà instruits. d2a93 achète les journées, e8d26 renforce le greffe.",
+        "Continuité éducative ou décision civile attendue."
+      ],
+      [
+        "d96ad",
+        1,
+        "e8d26",
+        1,
+        "Le même renfort judiciaire peut juger des prévenus détenus en attente ou un stock civil ancien. d96ad l’affecte aux audiences pénales, e8d26 à l’équipe civile.",
+        "Temps de détention avant jugement ou durée d’incertitude civile."
+      ]
+    ],
+    "retraits": {
+      "8cb3d": "Les relais de d2a93, l’exécution de d96ad et les équipes d’e8d26 ne fournissent pas, avant jugement, une enquête sur le logement et un hébergement qui rendent une sanction non carcérale immédiatement praticable (8cb3d, moyens 1 et 5).",
+      "d2a93": "La formation avec relais de d96ad (5) recouvre d2a93 (3), mais ni elle, ni la probation de 8cb3d, ni l’accès au juge d’e8d26 n’achètent un accueil éducatif intensif pour des mineurs menacés de rupture (d2a93, moyen 2).",
+      "d96ad": "La probation de 8cb3d, le suivi des transitions de d2a93 et la spécialisation civile d’e8d26 ne rendent pas disponibles des places de détention supplémentaires dont l’ouverture dépend d’un roulement réellement assuré (d96ad, moyens 3 et 4).",
+      "e8d26": "L’enquête pénale de 8cb3d, les référents de d2a93 et les audiences pénales de d96ad ne traitent pas les stocks civils et administratifs avec des équipes spécialisées et un accès physique près des requérants (e8d26, moyens 1 à 3)."
+    },
+    "lecture": "e8d26 (1) sélectionne des portefeuilles selon l’ancienneté et les causes de renvoi. La préséance d’une famille au sein du portefeuille ne s’en déduit pas. 8cb3d (1 et 5) préserve des attaches quand une sanction en milieu ouvert est possible. Quand les deux personnes sont incarcérées, ni la place supplémentaire de d96ad (3), ni le relais de sortie de d2a93 (1) ne départagent rétablissement et maintien des visites.",
+    "pistes": [
+      {
+        "idee": "Avancer un dossier quand la prochaine audience ordinaire viendrait trop tard pour éviter un changement irréversible.",
+        "cas": "À durée d’audience et état d’instruction égaux, avancer le dossier de l’enfant avant la rentrée évite deux changements d’école mais prolonge la situation provisoire de l’autre famille.",
+        "objection": "e8d26 (1 et 3) cible des délais préjudiciables et organise des audiences. Sélectionner la matière et ouvrir une séance ne dit pas quel dossier y inscrire quand les deux familles relèvent de la même matière.",
+        "variation": "Si les deux audiences possibles précèdent la rentrée, la justification de l’avance disparaît et la famille qui attend depuis le plus longtemps peut passer en premier.",
+        "cloture": "Une règle d’audiencement appliquée à ces deux dossiers également prêts, avec trace du report et appréciation du juge, permettrait de vérifier que la priorité est déjà couverte.",
+        "portee": "Priorité d’audiencement à vérifier dans e8d26. Le délai avant l’événement est un paramètre."
+      },
+      {
+        "idee": "Comparer les visites à rétablir et les visites dont la rupture peut encore être évitée quand deux demandes portent sur la même place.",
+        "cas": "À contraintes de détention et de sécurité identiques, transférer la personne déjà éloignée rétablit ses visites et oblige les enfants de la personne entrante à interrompre les leurs.",
+        "objection": "8cb3d (1) peut préserver les attaches avant la détention et d96ad (3 et 4) ouvrir une place dotée. Une fois les deux détentions décidées, aucun de ces moyens ne désigne l’attributaire de la place proche.",
+        "variation": "Si l’une des deux familles peut encore rendre visite dans l’autre établissement, l’arbitrage change. Si aucune visite n’est souhaitée, la proximité seule ne suffit pas à le motiver.",
+        "cloture": "Un critère d’affectation ou de transfert qui départage explicitement perte imminente et interruption déjà subie, appliqué à la même place, suffirait à couvrir le cas.",
+        "portee": "Priorité d’attribution en détention. Examiner la faisabilité des visites, les souhaits des familles et la durée de séparation avant de fixer un seuil."
+      }
+    ]
+  }
+}

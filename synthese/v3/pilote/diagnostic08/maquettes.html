@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qui pourra rentrer ? Deux lectures d’un même texte</title>
+<style>
+*{box-sizing:border-box}body{font:1.04rem/1.55 system-ui;margin:auto;max-width:65rem;padding:clamp(1rem,4vw,3rem);background:#faf9f5;color:#182f3a}
+h1,h2{font-family:Georgia,serif;line-height:1.12}h1{font-size:clamp(2rem,6vw,4rem);margin:.3em 0}h2{font-size:1.75rem;margin:1.4em 0 .45em}
+header{border-top:5px solid #18594d;padding-top:1rem}a,small{color:#15554a;font-weight:650}summary{cursor:pointer;padding:1rem}details{background:white;border:1px solid #9aaba9;border-radius:.4rem}details p{padding:0 1rem;margin-top:0}
+small{display:block;font-size:.94rem}a:focus-visible,summary:focus-visible{outline:3px solid #95410b;outline-offset:3px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
+article{border-top:1px solid #9aaba9;padding:.9rem 0;display:grid;grid-template-columns:2fr 3fr;gap:1rem}
+article p{margin:0}footer{margin-top:2rem} @media(max-width:38rem){article{grid-template-columns:1fr;gap:.3rem}}
+</style>
+<header><small>EXEMPLE FICTIF · DOSSIER DES NAVETTES · HORS SITE</small>
+<h1>Qui pourra rentrer ?</h1>
+<p>Une association demande un trajet de retour le soir. Son texte en réserve l’accès aux personnes inscrites la veille. Ces deux demandes peuvent changer la réponse pour un salarié prévenu le jour même.</p>
+<a href="#situations">Lire par situation</a> · <a href="#mesures">Vérifier les six demandes</a></header>
+<main><h2 id="mesures">Toutes les demandes</h2>
+<p>Lecture effectuée pour 4 demandes sur 6. Les deux autres restent à examiner. Ouvrir une case pour lire le texte fictif et les limites de l’interprétation.</p>
+<section aria-label="Inventaire des demandes">
+<details id="m1"><summary>01 · Dernier retour<small>Principe commun</small></summary><p>§ 1 « Prévoir un retour le soir. » La possibilité de rentrer compte pour les deux approches. Le texte ne garantit aucun horaire, notamment après la fermeture d’un commerce.</p></details>
+<details id="m2"><summary>02 · Réservation<small>Divergence</small></summary><p>§ 2 « Inscription obligatoire la veille. » Le voyageur sans réservation ne peut compter sur l’accueil sans inscription, même avec une place libre. Vérifier si une dérogation est prévue ailleurs.</p></details>
+<details id="m3"><summary>03 · Prix du billet<small>À préciser</small></summary><p>§ 3 « Créer un tarif réduit. » Le texte ne précise pas qui peut l’obtenir. L’étendre aux intérimaires serait une hypothèse.</p></details>
+<details id="m4"><summary>04 · Bail des conducteurs<small>Autre thème</small></summary><p>§ 4 « Garantir les loyers des conducteurs saisonniers. » À instruire dans le logement. Le recrutement pourrait en bénéficier, sans garantie de retour pour un voyageur.</p></details>
+<details id="m5"><summary>05 · Vélo à bord<small>À examiner</small></summary><p>§ 5 « Accepter les vélos. » Analyse en attente.</p></details>
+<details id="m6"><summary>06 · Arrêts de nuit<small>À examiner</small></summary><p>§ 6 « Créer des arrêts de nuit. » Analyse en attente.</p></details>
+</section>
+<h2 id="situations">Ce que cela change</h2>
+<article><strong>Mon poste finit tard.</strong><p><a href="#m1">01</a> prévoit un retour le soir. L’heure de mon dernier trajet reste inconnue.</p></article>
+<article><strong>Mes horaires ont changé ce matin.</strong><p><a href="#m2">02</a> exige une inscription la veille. L’objectif partagé en <a href="#m1">01</a> ne résout pas ce cas.</p></article>
+<article><strong>J’ai du mal à payer le billet.</strong><p><a href="#m3">03</a> annonce une réduction. Qui peut la demander ?</p></article>
+<article><strong>Quels sujets restent ouverts ?</strong><p><a href="#m4">04</a> relève du logement. <a href="#m5">05</a> et <a href="#m6">06</a> attendent une lecture.</p></article>
+</main><footer><a href="lecture-visuelle.md">Lire la note de conception</a> · Aucune attribution politique.</footer></html>

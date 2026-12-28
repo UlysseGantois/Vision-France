@@ -1,0 +1,365 @@
+{
+  "legende": {
+    "P": "Précision à rechercher dans le paquet",
+    "S": "Silence ou tension à vérifier dans les sources consultées",
+    "V": "Limite du mécanisme historique à tester",
+    "L": "Inférence ou omission de lecture",
+    "T": "Défaut technique ou incohérence de forme"
+  },
+  "portee": "Diagnostic avant collecte. Les issues décrivent des tests, sans qualification. Voir le coffre pour les résultats et les limites.",
+  "mesures": {
+    "P05a0fa53dc-2": {
+      "causes": [
+        "P",
+        "S",
+        "L"
+      ],
+      "question": "Que reste-t-il sans les deux commandes, puis sans la réaffectation ?",
+      "issues": [
+        "Maintien explicite des deux côtés, tester séparément chaque commande et la coupe.",
+        "Financement lié ou silence, aucun poste autonome induit. Séparer prescription et exécution inconnue."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G01/P05a0fa53dc-2": {
+          "incident": null,
+          "axes": [
+            "retrait"
+          ],
+          "observation": "Les deux filières sont distinguées et aucune coupe autonome n'est présumée. Le retrait groupé reste à sens unique, car le « sort des économies » ne dit pas si chaque programme reste prescrit et exécutable sans réaffectation, même à titre d'inconnue."
+        }
+      }
+    },
+    "P8f1945a6f8-2": {
+      "causes": [
+        "S",
+        "V",
+        "L"
+      ],
+      "question": "Qui engage les fonds avant livraison et à quelles conditions ?",
+      "issues": [
+        "Garantie publique comparable, vérifier la même priorité et les autres critères du seul moyen.",
+        "Risque privé ou porteur non précisé, sacrifice commun à redémontrer ou inconnue localisée."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G01/P8f1945a6f8-2": {
+          "incident": null,
+          "axes": [
+            "domaine"
+          ],
+          "observation": "« Accélérer la construction des EPR2 » ne prouve ni l'exposition financière publique avant livraison ni la même priorité si les conditions d'engagement font défaut. La compression est calculée correctement, mais le sacrifice invoqué pour les trois quarts couverts n'est attesté que dans la variante."
+        }
+      }
+    },
+    "P6854b3ed6a-2": {
+      "causes": [
+        "P",
+        "V",
+        "L"
+      ],
+      "question": "Le refus du cocontractant arrête-t-il quand même les constructions dans chaque règle ?",
+      "issues": [
+        "Arrêt ferme des deux côtés, tester les conditions d’un écart de moyen.",
+        "Renégociation sans issue garantie, ne pas imputer l’arrêt au mécanisme historique."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G01/P6854b3ed6a-2": {
+          "incident": null,
+          "axes": [
+            "domaine"
+          ],
+          "observation": "Le plafond de 60 ans et la compression sont explicités, mais « Renégocier les six EPR2 » ne garantit pas l'abandon en cas de refus des cocontractants. L'identité de sacrifice nécessaire aux trois quarts sur l'arrêt du programme reste à démontrer."
+        }
+      }
+    },
+    "P7a510b2295-3": {
+      "causes": [
+        "P",
+        "S",
+        "L"
+      ],
+      "question": "La promulgation est-elle une condition procédurale ou une date de sélection des installations ?",
+      "issues": [
+        "Acte requis démontré, tester son refus sur chaque avantage.",
+        "Simple borne ou niveau indécidable, garder la condition temporelle et limiter R5."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G01/P7a510b2295-3": {
+          "incident": null,
+          "axes": [
+            "voie"
+          ],
+          "observation": "« Mises en service après la promulgation » délimite les installations visées. Ce repère ne démontre pas la conclusion procédurale selon laquelle le retrait « n'entre pas en vigueur » en cas de refus, même si le type de texte reste inconnu."
+        }
+      }
+    },
+    "Pd4405f2b56-4": {
+      "causes": [
+        "P",
+        "S",
+        "T",
+        "L"
+      ],
+      "question": "Que produit le retrait initial du mandat, puis le défaut d’accord ?",
+      "issues": [
+        "Veto ou extension de droit documentés, décrire le repli sans modifier le public initial.",
+        "Mandat sans règle de défaut, enregistrer la conséquence inconnue sans veto supposé."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G06/Pd4405f2b56-4": {
+          "incident": "Pd4405f2b56-4 · marqueur ou voies R5 manquants",
+          "axes": [
+            "voie"
+          ],
+          "observation": "« La négociation collective déterminerait l’extension » étaye un mandat distinct du passage direct. Le motif prête toutefois à une partie le pouvoir de bloquer l’extension sans preuve des règles de décision, alors que le chemin décrit l’absence d’accord collectif."
+        }
+      }
+    },
+    "Pb60e7d6c60-2": {
+      "causes": [
+        "P",
+        "S",
+        "T",
+        "L"
+      ],
+      "question": "Les contrôles valent-ils sans décision de sortie, ou seulement si les négociations existent et échouent ?",
+      "issues": [
+        "Contrôles autonomes attestés dès le départ, tester leur destination propre.",
+        "Mesure transitoire liée ou versions non raccordées, aucune autonomie inférée de la durée."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G18/Pb60e7d6c60-2": {
+          "incident": "Pb60e7d6c60-2 · conflit F1 à instruire",
+          "axes": [
+            "retrait"
+          ],
+          "observation": "Le retrait de la décision 1 est testé par « sans aboutissement de la sortie », ce qui laisse subsister les négociations. La pièce ne dit pas si les contrôles limités à leur durée restent applicables lorsque la décision de quitter Schengen est retirée dès le départ."
+        }
+      }
+    },
+    "P71c70af977-2": {
+      "causes": [
+        "S",
+        "L"
+      ],
+      "question": "Chaque revenu conserve-t-il sa garantie après suppression de l’autre ?",
+      "issues": [
+        "Deux obligations détachables, tester chacune avant compression.",
+        "Clause commune sans divisibilité établie, conserver son périmètre unique."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G06/P71c70af977-2": {
+          "incident": null,
+          "axes": [
+            "retrait"
+          ],
+          "observation": "La pièce étend « la même clause d’indexation » aux deux revenus. Les payeurs distincts invoqués ne prouvent pas que chaque obligation subsiste séparément à la suppression de l’autre, même si les deux parts ont la même destination."
+        }
+      }
+    },
+    "Pd4405f2b56-1": {
+      "causes": [
+        "P",
+        "S",
+        "L"
+      ],
+      "question": "Les 60 ans ouvrent-ils le même droit en deçà de quarante annuités ?",
+      "issues": [
+        "Ouverture propre établie, distinguer âge et taux plein si le retrait inverse tient.",
+        "Condition conjointe ou cas non fixé, ne pas déduire une décote par génération."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G06/Pd4405f2b56-1": {
+          "incident": null,
+          "axes": [
+            "domaine",
+            "retrait"
+          ],
+          "observation": "La formule « taux plein dès 60 ans pour quarante annuités » ne garantit pas séparément un départ à 60 ans sans cette durée ni un taux plein général à l’âge antérieur. La décote affirmée pour 40 ou 41 annuités suppose aussi une durée de référence par génération absente des extraits."
+        }
+      }
+    },
+    "Pe4b4ce0410-3": {
+      "causes": [
+        "P",
+        "S",
+        "L"
+      ],
+      "question": "Les cotisations resteraient-elles dues sans les prestations et à quelle affectation ?",
+      "issues": [
+        "Recette autonome maintenue, tester son propriétaire et les deux affectations.",
+        "Répartition liée ou maintien inconnu, ne pas attribuer toute la recette au seul minimum."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G06/Pe4b4ce0410-3": {
+          "incident": null,
+          "axes": [
+            "domaine",
+            "retrait"
+          ],
+          "observation": "Les « 24 points de cotisation à la répartition » ne sont pas expressément réservés au seul minimum et le sort des cotisations après retrait des prestations reste sans examen. Le cas à 1,1 SMIC suppose aussi une absence de crédit que le partage 24/3 ne démontre pas."
+        }
+      }
+    },
+    "P5ba579578a-2": {
+      "causes": [
+        "P",
+        "S",
+        "L"
+      ],
+      "question": "Quel support reçoit les versements exonérés sans ouverture du plan initial ?",
+      "issues": [
+        "Autre support prévu, tester un droit fiscal autonome.",
+        "Seul plan initial cité, ne pas recréer le plan après son retrait."
+      ],
+      "audit03": "S153584db316e",
+      "occurrences": {
+        "A06/P5ba579578a-2": {
+          "incident": null,
+          "axes": [
+            "retrait"
+          ],
+          "observation": "Le retrait de la décision 2 supprime aussi l’ouverture du plan à la naissance, alors que le raisonnement conserve « un plan ouvert sans dotation ». L’exonération n’a aucun autre support établi après retrait groupé, ce qui laisse son autonomie sans preuve malgré un calcul de compression exact."
+        }
+      }
+    },
+    "P6854b3ed6a-1": {
+      "causes": [
+        "T"
+      ],
+      "question": "Chaque décision documentée contribue-t-elle exactement une fois au calcul ?",
+      "issues": [
+        "Relation univoque, calcul déterministe et contrôle de compression.",
+        "Preuve ou destination manquante, rejet sans reconstitution. Aucune recherche documentaire utile."
+      ],
+      "audit03": "S9f3d8dba8f86",
+      "occurrences": {
+        "A01/P6854b3ed6a-1": {
+          "incident": "Une preuve par décision est requise avant arrondi",
+          "axes": [
+            "retrait"
+          ],
+          "observation": "La trace decisions ne porte que trois entrées pour quatre preuves et un calcul annoncé sur quatre décisions. Le retrait des autres prescriptions est documenté pour l’expérimentation « avant leur attribution », mais le calcul ne permet pas de retrouver les quatre décisions séparément."
+        }
+      }
+    },
+    "P71c70af977-4": {
+      "causes": [
+        "S",
+        "L"
+      ],
+      "question": "La pénibilité produit-elle un droit propre hors de la borne d’âge ?",
+      "issues": [
+        "Effet autonome actuel démontré, tester son périmètre séparément.",
+        "Modalité ouverte, ne pas transposer les seuils antérieurs."
+      ],
+      "audit03": "S677bf41e4553",
+      "occurrences": {
+        "G06/P71c70af977-4": {
+          "incident": null,
+          "axes": [
+            "retrait"
+          ],
+          "observation": "« Tenir compte de la pénibilité » ne précise aucun effet propre sur un droit ou une obligation. Le retrait des 60 ans laisse un dispositif que la lecture dit applicable seulement une fois ses modalités définies, sans établir son autonomie."
+        }
+      }
+    },
+    "P7a510b2295-1": {
+      "causes": [
+        "V",
+        "L"
+      ],
+      "question": "La variante tranche-t-elle la poursuite après 60 ans si l’autorité l’autorise ?",
+      "issues": [
+        "Priorité au même horizon démontrée, comparer les seuls moyens.",
+        "Dépendance au parc sans décision à cet horizon, rapprochement qualitatif sans trois quarts automatiques."
+      ],
+      "audit03": "Sbf6ed1bb0c13",
+      "occurrences": {
+        "G01/P7a510b2295-1": {
+          "incident": null,
+          "axes": [
+            "domaine"
+          ],
+          "observation": "Le refus de sûreté est traité, mais la dépendance de la production en 2037 au parc existant ne démontre pas une même priorité de prolongation jusqu'à 80 ans. Si l'autorité autorise la poursuite après 60 ans, la règle historique ne tranche pas cet horizon et les trois quarts restent sans fondement suffisant."
+        }
+      }
+    },
+    "Pacd2a02c40-1": {
+      "causes": [
+        "S",
+        "V",
+        "L"
+      ],
+      "question": "L’aide subsiste-t-elle sans hausse et la condition de taille et de besoin est-elle représentée ?",
+      "issues": [
+        "Droit autonome puis hypothèses aboutissant à des destinations distinctes, tester F2 sur ce seul point.",
+        "Lien non détachable ou même écart de cible dans les deux hypothèses, pas de fraction F2 fondée sur la seule forme."
+      ],
+      "audit03": "S05b838ff2970",
+      "occurrences": {
+        "A06/Pacd2a02c40-1": {
+          "incident": null,
+          "axes": [
+            "retrait"
+          ],
+          "observation": "Le minimum vaut bien pour un grand employeur sans aide. La mention « La condition salariale est évoquée séparément » ne démontre pas qu’une petite entreprise conserve une aide après retrait de la hausse, et le maintien du seul ciblage ne suffit pas à établir ce second droit."
+        },
+        "G06/Pacd2a02c40-1": {
+          "incident": null,
+          "axes": [
+            "domaine"
+          ],
+          "observation": "Le ciblage des « petites entreprises qui en ont besoin » demeure dans les deux lectures de l’aide. La proximité d’un allègement sur bas salaires avec la variante ne démontre pas que celle-ci reprend ces conditions de taille et de besoin, donc que les deux hypothèses changeraient la destination."
+        }
+      }
+    },
+    "Pe4b4ce0410-1": {
+      "causes": [
+        "S",
+        "L"
+      ],
+      "question": "Les indemnités progressives s’appliquent-elles sans le contrat unique ?",
+      "issues": [
+        "Régime applicable aux autres contrats, tester son autonomie.",
+        "Indemnités attachées aux nouveaux contrats, conserver comme attribut faute de preuve contraire."
+      ],
+      "audit03": "S3102b9f4aeb4",
+      "occurrences": {
+        "A06/Pe4b4ce0410-1": {
+          "incident": null,
+          "axes": [
+            "retrait"
+          ],
+          "observation": "La lecture limite les indemnités aux « salariés licenciés sous le nouveau régime » puis leur attribue un effet indépendant à forme de contrat constante. Rien ne démontre à qui la progression resterait applicable après retrait du contrat unique, dont elle peut être un attribut."
+        }
+      }
+    },
+    "P71688e9ef1-2": {
+      "causes": [
+        "T"
+      ],
+      "question": "La négation accompagnée d’un seul propriétaire valide déclare-t-elle un conflit ?",
+      "issues": [
+        "Déclaration positive ou propriétaires distincts, bloquer.",
+        "Négation seule, vérifier le propriétaire structuré sans détection lexicale."
+      ],
+      "audit03": null,
+      "occurrences": {
+        "G18/P71688e9ef1-2": {
+          "incident": "P71688e9ef1-2 · conflit F1 à instruire",
+          "axes": [],
+          "observation": "Le retrait immédiat modifie la participation au commandement alors que la sortie « par étapes » porte sur l’appartenance à l’Alliance. La chronologie ne préjuge pas des effets croisés d’un refus et les deux parts égales ont le même propriétaire."
+        }
+      }
+    }
+  }
+}

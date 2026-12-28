@@ -1,4 +1,4 @@
-# Synthèse des quatre programmes · 24 décembre 2026
+# Synthèse des quatre programmes · 25 décembre 2026
 
 ## Couche 1 · Quatre portraits de la France en 2037
 
@@ -59,16 +59,16 @@ En 2037, un salarié devrait pouvoir consacrer plus de temps à ses proches, une
 
 ## Couche 2 · Financement et conditions de réalisation
 
-Les [quatre programmes](scenarios-globaux.md) sélectionnent chacun 18 variantes. Le [registre](registre-financement.md) rapproche les 72 choix des manifestes et classe leurs conditions d’exécution. Le vote éventuel de contributions complémentaires reste une décision politique. Le calcul central exclut ces recettes.
+Les [quatre programmes](scenarios-globaux.md) sélectionnent chacun 18 variantes. Le [registre](registre-financement.md) rapproche les 72 choix des manifestes et classe leurs conditions d’exécution. Le vote éventuel de contributions complémentaires reste une décision politique. Le calcul central exclut ces recettes. Les [arbitrages complémentaires](scenarios-globaux.md#arbitrages-complémentaires-de-2029-à-2037) permettent de comparer pour chaque vision un vote dès 2028, son report et un choc de rendement et de taux. Les tableaux détaillent les charges et les besoins restant à couvrir jusqu’en 2037.
 
 **[Estimation ordre de grandeur]** La [ventilation](ventilation-programmes.json) conserve le test initial de dette à croissance commune. Les [comptes annuels](coherence-budgetaire.md) remplacent cette cible par le solde simulé après activité, refinancement et achats d’actifs. Les trajectoires restent conditionnelles à la capacité de réaliser les économies et de placer les emprunts.
 
 | Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 52,02 | 0,00 | 25,51 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
-| P2 | −14,05 | 0,00 | −3,09 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
-| P3 | 17,52 | 0,00 | 11,05 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
-| P4 | 4,95 | 0,00 | 5,56 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
+| P1 | 52,02 | 0,00 | 19,73 | 6,06 | 7,90 | 135,58 | 136,78 | 138,00 |
+| P2 | −14,05 | 0,00 | −2,75 | 5,65 | 6,52 | 133,81 | 134,99 | 136,20 |
+| P3 | 17,52 | 0,00 | 9,10 | 5,80 | 7,12 | 133,95 | 135,13 | 136,33 |
+| P4 | 4,95 | 0,00 | 5,45 | 5,66 | 6,84 | 133,65 | 134,82 | 136,02 |
 
 Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
 

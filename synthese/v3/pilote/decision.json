@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25",
+  "phase": "V3-0",
+  "go_humain_v3_0": true,
+  "prerequis": {
+    "head": "8df777d5694f7c22325f99b8e579e5d63e6178e3",
+    "preuve_v3_moins_1": "CURRENT_PHASE_DEV.md et HISTORIQUE.md, entrées V3-−1 du 25 décembre. Double contrôle Codex et Gemini attesté par les journaux, sans verbatim indépendant joint.",
+    "consolidation": "2a0a1a0ca3e8787b0ee492129cafe8613d028210",
+    "etat_initial": "Travaux de consolidation présents dans l’arbre. Aucun écart textuel avec le bundle vérifié hors fins de ligne. Git principal protégé.",
+    "verdicts": {"01": "SOLID", "12": "SOLID", "synthese": "SOLID", "contre_audit_final": "SOLID"},
+    "preuve_consolidation": "synthese/v3/contre-audit-consolidation.json",
+    "pieces_concordantes": 7,
+    "baseline_sha256_octets": "5218d762669dc8bae99ec7fac638a1d75c836ff578d26896b25e18171188e486"
+  },
+  "decision_anterieure": "decision-initiale.json",
+  "acces": {
+    "cli": "Google.AntigravityCLI 1.6.4, exécutable WinGet",
+    "verification_locale": ["agy --version", "agy models", "agy usage"],
+    "formel": "Codex gpt-6.3-astra high A et gemini-4-neon-high, trois paquets communs",
+    "exploratoire": "claude-sonnet-5-5-low, trois paquets communs. Aucun appel Opus.",
+    "scelles": "politique/v3/contre-audit/",
+    "incident_quota": false
+  },
+  "r4": {
+    "statut": "FAIL",
+    "motif": "Accord et kappa des étiquettes insuffisants, écart des masses excessif, deux biais hors seuil sur le pôle économique et un désaccord R1.",
+    "paires_conformes": 18,
+    "mesures": 60,
+    "accord_brut_pct": 80,
+    "kappa_cohen": 0.6238244514106583,
+    "r1": {"accord_brut_pct": 94.44444444444444, "kappa_cohen": 0.7692307692307693},
+    "mae_masses_pts": 19.833333333333332,
+    "biais_par_strate": "accord-neon.json#/par_strate",
+    "desaccords_bloquants": {"R1": ["P71688e9ef1"], "F3": [], "niveau2": ["P7a510b2295", "Peda1e0a9cb"]},
+    "rapport_formel": "accord-neon.json",
+    "rapports_exploratoires": ["accord-exploratoire.json", "accord-sonnet.json"],
+    "arbitrages": "arbitrages-agy.json",
+    "reprise": "Tiers aveugle sur tout le pilote. Valider les arbitrages humains et la proposition guide-reprise-propose.md, puis figer un nouveau lot documentaire symétrique et réévaluer les deux familles intégralement. Aucun recalcul rétroactif.",
+    "reevaluation_lancee": false
+  },
+  "arbitrages_humains": null,
+  "plan": "synthese/v3/plan-pilote-v3-1.json",
+  "plan_approuve": false,
+  "go_v3_1": false,
+  "validation_externe_ouverte": false
+}

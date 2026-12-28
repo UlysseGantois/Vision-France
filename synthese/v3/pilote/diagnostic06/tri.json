@@ -1,0 +1,60 @@
+{
+  "usage": "Questions de doctrine méthodologique. Ne vaut ni arbitrage individuel ni autorisation de lancement. Modifier seulement les choix et notes. Le rejeu ne lit ni ne remplace ce fichier.",
+  "prerequis": "Les arbitrages individuels critiques resteront soumis à un tiers aveugle indépendant puis à validation humaine. Voir obligations.json, sans réouvrir la validation historique .03.",
+  "decisions": [
+    {
+      "priorite": 1,
+      "regle": "Flux comparé en R1",
+      "question": "Pour déclarer un budget incompatible, faut-il démontrer qu’un versement précis disparaît ou suffit-il que les deux politiques aillent en sens opposé ?",
+      "extraits": [
+        ["Peda1e0a9cb-2", "La baisse annoncée de 40 centimes par litre concerne la fiscalité des carburants."],
+        ["Pb60e7d6c60-4", "Le texte vise le solde net et prévoit de le réaffecter à l’agriculture, à la santé et au pouvoir d’achat."],
+        ["P6854b3ed6a-2", "L’arrêt du programme EPR2 s’accompagne d’une fermeture progressive du parc existant."],
+        ["Pe6424d1c0c-1", "Faire passer les retraites de la répartition à la capitalisation"]
+      ],
+      "options": {
+        "A": "Exiger le même flux, le même périmètre et la même période. Faute de preuve maintenir le doute. Un prêt dédié à une commande expressément abandonnée peut, lui, être écarté pour cette commande.",
+        "B": "Écarter le bloc dès qu’une orientation s’y oppose. Le refus sera plus fréquent et pourra confondre deux taxes ou une recette brute avec un solde."
+      },
+      "recommandation": "A. Une baisse générale ne dit pas quelle taxe baisse. Un solde nul peut conserver recettes et dépenses. Examiner aussi régime cible et transition séparément. Zéro import dans les deux options.",
+      "impact": "Les deux divergences R1 de .05 et les trois de .03 puis deux de .04. Respecter les incertitudes déjà consignées.",
+      "choix": null,
+      "notes": ""
+    },
+    {
+      "priorite": 2,
+      "regle": "Seuil d’instruction d’une vision",
+      "question": "Une baisse d’impôt isolée suffit-elle à ouvrir une piste de vision si elle change qui gagne à consommer davantage ?",
+      "extraits": [
+        ["Peda1e0a9cb-2", "Réduire de 40 centimes par litre les taxes sur les carburants"],
+        ["P7a510b2295-2", "Les exploitants en place recevraient des autorisations de 70 ans. Des enchères de droits de production virtuels ouvriraient au moins 40 % des capacités à des tiers."],
+        ["Pd4405f2b56-3", "Le plancher serait égal au salaire minimum revalorisé pour une carrière complète."]
+      ],
+      "options": {
+        "A": "Retenir toute différence de résultat sur un cas concret. Davantage de pistes, avec risque de traiter chaque modification de barème comme une vision.",
+        "B": "Exiger en plus une règle de priorité qui survive au changement de paramètre et résiste à la meilleure combinaison des quatre visions. Garder les autres cas comme écarts d’instrument."
+      },
+      "recommandation": "B. Rechercher une règle générale de répartition de la charge entre usagers sans la prêter au texte. Le titre d’exploitation et le plancher ont une logique identifiable même si leur durée ou leur niveau change.",
+      "impact": "Même divergence binaire Peda1e0a9cb en .03, .04 et .05. Distincte de la suppression de l’ordre de mérite déjà différée. Aucun ajout décidé.",
+      "choix": null,
+      "notes": ""
+    },
+    {
+      "priorite": 3,
+      "regle": "Pouvoir de décider en Europe",
+      "question": "Pour étudier la marge de décision nationale, souhaitez-vous distinguer dès le départ l’exception négociée de la suspension décidée par le Parlement français ?",
+      "extraits": [
+        ["P6043c6b555-1", "Pour les règles de l’Union, le projet prévoit d’obtenir une dérogation au niveau européen."],
+        ["P71688e9ef1-1", "Le Parlement français voterait la suspension en attendant la révision des règles, si elle est indispensable à l’application du programme choisi par la majorité."]
+      ],
+      "options": {
+        "A": "Examiner séparément le consentement des partenaires et la primauté du mandat national. Tester les deux lorsque les partenaires refusent.",
+        "B": "Étudier une seule demande d’autonomie. Réduire les dossiers au risque de masquer qui garde la décision finale."
+      },
+      "recommandation": "A. Le refus d’un partenaire laisse les prescriptions différentes. Étudier l’exception par rapport à la négociation déjà présente dans Europe des nations. Garder la sortie et la primauté générale séparées, sans présumer l’effet juridique du vote.",
+      "impact": "Délimite le seul travail éditorial sur le thème 18. Le renvoi militaire et la comptabilité de l’UE ont leurs propres règles.",
+      "choix": null,
+      "notes": ""
+    }
+  ]
+}

@@ -252,6 +252,19 @@ def test_r1_controles_negatifs_obligatoires(actor, tid, mode, poids, hs):
         vp.verify_card(card_force, actor, inputs, schema)
 
 
+@pytest.mark.parametrize("referentiel", [None, []])
+def test_r1_aucun_import_integral_sans_referentiel(referentiel):
+    card = _base_card(tb_statut="integral_transferable")
+    amounts = copy.deepcopy(BUDGETS_SYNTH)
+    if referentiel is None:
+        del amounts["opt-a"]["_mecanismes"]
+    else:
+        amounts["opt-a"]["_mecanismes"] = referentiel
+    with pytest.raises(ValueError, match="Référentiel"):
+        vp.verify_alignment(card["rattachement_vision_france"], amounts)
+    assert vp.transferable_budget(card, amounts) is None
+
+
 def test_r1_controles_stricts_table_partielle_et_statut_indetermine():
     """Couvre Codex B1 : rejette variante non couverte, mécanisme absent du manifeste ou
     de mecanismes_couverts, double compte, hors_spectre avec transfert actif et fiche indéterminée."""
@@ -269,6 +282,19 @@ def test_r1_controles_stricts_table_partielle_et_statut_indetermine():
         "recettes": {"min": 0, "central": 1, "max": 2},
         "solde_net": {"min": -3, "central": -1, "max": 1},
     }
+
+    # Une autre variante peut citer le même mécanisme sans justifier le flux de opt-a.
+    card = _base_card(mode="hybride_pondere", poids=[
+        {"variante_id": "opt-a", "poids_pct": 25},
+        {"variante_id": "opt-b", "poids_pct": 75},
+    ], tb_statut="partiel_identifie", table=valid_table)
+    assert vp.transferable_budget(card, BUDGETS_SYNTH)["depenses"]["central"] == 2
+    amounts = copy.deepcopy(BUDGETS_SYNTH)
+    del amounts["opt-a"]["_mecanismes"]
+    amounts["opt-b"]["_mecanismes"].append("Mécanisme 1")
+    with pytest.raises(ValueError, match="introuvable dans le manifeste"):
+        vp.verify_alignment(card["rattachement_vision_france"], amounts)
+    assert vp.transferable_budget(card, amounts) is None
 
     # 1. Variante absente des ponderation_variantes -> rejeté
     t_uncov = copy.deepcopy(valid_table)
@@ -298,6 +324,7 @@ def test_r1_controles_stricts_table_partielle_et_statut_indetermine():
                        tb_statut="partiel_identifie", table=dup_table)
     with pytest.raises(ValueError, match="double compte"):
         vp.verify_card(c_dup, "rn", {"02-industrie-souverainete": BUDGETS_SYNTH}, schema)
+    assert vp.transferable_budget(c_dup, BUDGETS_SYNTH) is None
 
     # 4. Transfert actif sur fiche statut_qualification == indeterminee -> rejeté & budget None
     c_indet = _base_card(mode="unique", poids=[{"variante_id": "opt-a", "poids_pct": 100}], hs=0,

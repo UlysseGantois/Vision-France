@@ -1,0 +1,80 @@
+{
+  "gel": "cffc18b1f127f000734481129842c5ae176699cc",
+  "guide_sha256": "6ead7610dd73d7bb85623303e05ab1670885c6aea842fb2ed02a800fef57ccc5",
+  "series": {
+    "A": "Codex",
+    "G": "gemini-4-neon-high via agy",
+    "T": "Codex tiers aveugle hors accord"
+  },
+  "codex": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "fork_turns": "none"
+  },
+  "limite": "Paramètres des appels et traces locales. Pas d’attestation indépendante du fournisseur.",
+  "executions": {
+    "A01": {
+      "paquet_sha256": "90d5db25226868f3a7ac45563fdb958941f7df5bc320f9679e0f8ca6e5d8de34",
+      "scelle_sha256": "1484d26c198ea550f1bae53c232a6cdd66cbe1614eb1ecfa640f8ac6c4334949",
+      "jetons_cli": null
+    },
+    "G01": {
+      "paquet_sha256": "90d5db25226868f3a7ac45563fdb958941f7df5bc320f9679e0f8ca6e5d8de34",
+      "scelle_sha256": "fe7946b123d06c2c1d76f749142ad7357270c45c28efd3ea8f212c1bc92dc0e0",
+      "jetons_cli": {
+        "input_tokens": 20820,
+        "output_tokens": 57500,
+        "thinking_tokens": 51124,
+        "cache_read_tokens": 0,
+        "total_tokens": 78320
+      }
+    },
+    "T01": {
+      "paquet_sha256": "90d5db25226868f3a7ac45563fdb958941f7df5bc320f9679e0f8ca6e5d8de34",
+      "scelle_sha256": "7032426d591bae09ba5de8676e7d7e195225d0739fb7c4e27d7319d7478a26bf",
+      "jetons_cli": null
+    },
+    "A06": {
+      "paquet_sha256": "24373c72b1c0c65e7510825a69cee87c16b0d7ddd6e0c53eb573381d9b800986",
+      "scelle_sha256": "90239ebb90081fc0caaa335f89f044fc9af343fec76811b51f36e4702451da1d",
+      "jetons_cli": null
+    },
+    "G06": {
+      "paquet_sha256": "24373c72b1c0c65e7510825a69cee87c16b0d7ddd6e0c53eb573381d9b800986",
+      "scelle_sha256": "ab2dbe0552689867e10e5ab1a6232a0d17da0ec209b85d3a97f1ea9dcc4074d1",
+      "jetons_cli": {
+        "input_tokens": 21832,
+        "output_tokens": 57627,
+        "thinking_tokens": 49424,
+        "cache_read_tokens": 0,
+        "total_tokens": 79459
+      }
+    },
+    "T06": {
+      "paquet_sha256": "24373c72b1c0c65e7510825a69cee87c16b0d7ddd6e0c53eb573381d9b800986",
+      "scelle_sha256": "8732465538ddd7d378be725a0a25eceab8e380b63f5e4f0c3a666fd5085e26f5",
+      "jetons_cli": null
+    },
+    "A18": {
+      "paquet_sha256": "f89bd3657e2d25e5516e78d8309a96c0c9140d6b98cbbc8c89740d1809c958a9",
+      "scelle_sha256": "8a6910b53e1160172e27967dab2f785fdeafc5e90c11361b66fcc10ac744edbc",
+      "jetons_cli": null
+    },
+    "G18": {
+      "paquet_sha256": "f89bd3657e2d25e5516e78d8309a96c0c9140d6b98cbbc8c89740d1809c958a9",
+      "scelle_sha256": "ae1dae8aa516aaa6aa2768d7e5e51ca883cc7990fb0393d09f1df3d5115afaa3",
+      "jetons_cli": {
+        "input_tokens": 20613,
+        "output_tokens": 42479,
+        "thinking_tokens": 38290,
+        "cache_read_tokens": 0,
+        "total_tokens": 63092
+      }
+    },
+    "T18": {
+      "paquet_sha256": "f89bd3657e2d25e5516e78d8309a96c0c9140d6b98cbbc8c89740d1809c958a9",
+      "scelle_sha256": "bf22b30592163deabacf9161e12b164b945a8f0d833e3d63ca88193f1c549405",
+      "jetons_cli": null
+    }
+  }
+}

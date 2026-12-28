@@ -1384,6 +1384,53 @@ De 2033 à 2037, un maintien exact au régime central donnerait, pour les lignes
 
 **Assiettes et autorisations.** Tous les pivots prospectifs des sections 5 et 6 portent la convention **[Estimation ordre de grandeur]**. Avant le vote, une **microsimulation sur microdonnées administratives non publiques** est requise : extractions fiscales par produit, usage et remboursement, droits des ménages, données interrégimes et DSN pour l’exposition des emplois, comptages origine-destination pour les carburants et la recharge, compteurs de réseaux et relevés par bassin pour les autres usages. Une assiette reconstruite à partir d’un total national reste indicative. En parallèle, tout projet d’aide nouvelle relevant des articles 107 et 108 du TFUE est soumis à notification et à l’obligation de suspension de l’article 108, paragraphe 3, jusqu’à décision favorable, sauf fondement de dispense applicable et documenté. Le règlement général d’exemption par catégorie et les règles relatives aux services d’intérêt économique général exigent chacun la vérification de leurs conditions, plafonds et règles de cumul. Une qualification générale de « transition » ou de « service public » ne fournit pas de dispense. [TFUE, articles 107 et 108](https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2020-03-01?eliuri=eli%3Atreaty%3Atfeu_2016%3A2020-03-01&locale=fr)
 
+
+#### 5.1.1. Clarification des instruments partagés et de la ligne de référence commune
+
+**(a) Fait institutionnel commun.** EDF a annoncé en décembre 2026 une décision conditionnelle portant sur six EPR2 et la préparation d'une phase de huit réacteurs supplémentaires. L'autorisation du soutien européen, la garantie législative, les décisions de sûreté et les engagements contractuels conditionnent son exécution. Le scénario industriel vise une première mise en service après 2037. Les décisions préparatoires concernant la seconde phase laissent ouverte la décision d'investissement ultérieure. [EDF, décision conditionnelle du 10 décembre 2026](https://epr2-penly.edf.fr/actualites/40/decision-finale-dinvestissement-pour-les-six-premiers-reacteurs-du-programme-epr2)
+
+La ligne de référence commune retient les obligations juridiquement opposables à la date d'entrée en fonction, les contrats résiliables avec leur coût de sortie, les aides déjà attribuées et les moyens de production déjà rémunérés. Elle sépare quatre registres annuels, celui des investissements physiques, celui des dépenses et recettes publiques, celui des prêts et garanties, et celui des services effectivement livrés. Les quatre variantes attribuent zéro TWh aux EPR2 en 2032 et en 2037. Leurs décisions divergent sur le capital engagé aujourd'hui, la succession du parc après 2037 et le risque que chaque acteur accepte de porter.
+
+**(b) [Estimation ordre de grandeur] — Règles opérationnelles exclusives.** Les montants prospectifs et seuils de décision ci-dessous constituent des conventions de programme. Les quatre identifiants sont ceux du manifeste de référence.
+
+| Variante | Traitement des six premiers réacteurs | Décision postérieure et condition de déclenchement | Risque principalement assumé |
+|---|---|---|---|
+| A · `renouvellement-nucleaire-en-serie` | Maintien comme tête de série industrielle, avec coordination nationale des équipes, qualifications et commandes longues | Préparer une extension par paires, de huit à quatorze unités au total selon les revues A1–A3. Réserver un financement souverain supplémentaire de 4 Md€/an pendant cinq exercices si les contrats et débouchés sont établis | État, EDF et fournisseurs portent le risque de construction, de financement et de demande insuffisante |
+| B · `dividende-climatique` | Exécution des engagements initiaux sous leurs conditions, sans enveloppe souveraine supplémentaire de série | Aucune commande nouvelle automatique. Un besoin de puissance ou d'énergie constaté déclenche une comparaison ouverte des offres, avec coût de fourniture ferme, délai, carbone et couverture du risque de prix | Les producteurs supportent davantage le risque commercial. Les usagers supportent le prix carbone et leur propre capacité d'adaptation |
+| C · `contrats-flexibilite` | Inventaire, suspension des engagements discrétionnaires supplémentaires et négociation de la résiliation ou de la reconversion des marchés | Aucun renouvellement nucléaire programmatique. Le retrait d'une unité encore autorisée exige des remplacements raccordés, une réserve éprouvée et un bilan horaire européen. Les arrêts de sûreté s'imposent immédiatement | Opérateurs et pouvoirs publics supportent les dédits, les coûts échoués, les risques de retard de réseau et la disponibilité du secours |
+| D · `chaleur-collective-et-eau` | Maintien des engagements initiaux compatibles avec la sûreté et les ressources des sites, sans relance centralisée supplémentaire | Instruction locale de chaque projet ultérieur après bilan saisonnier d'eau, rejets thermiques, besoins de chaleur et alternatives territoriales. Aucune réservation nationale de série supplémentaire | Collectivités, bassins et opérateurs assument les risques de ressource, d'abonnement, de concession et de continuité du service |
+
+**Épreuve de différenciation.** Si une nouvelle paire paraît industriellement mûre alors que la demande électrique observée reste stagnante, A peut préserver la capacité industrielle sous réserve des débouchés contractuels exigés en A3. B reporte la commande jusqu'à démonstration du besoin et à la comparaison concurrentielle. C exclut cette paire de son parc successeur. D examine d'abord la compatibilité hydrique et les solutions thermiques du territoire. Si le site échoue au test d'étiage, D écarte l'implantation même lorsque le coût électrique national paraît favorable. Ces règles permettent d'identifier la variante à partir d'une décision réelle.
+
+**A4 et C4 — Deux usages distincts de l'accise gaz.** La collecte peut emprunter les mêmes circuits fiscaux. Les taux, les dépenses mises en regard et les contrôles financiers diffèrent.
+
+| Contrôle | A4 | C4 |
+|---|---|---|
+| Taux additionnel central | 2 €/MWh | 1 €/MWh |
+| Assiette équivalente centrale | 200 TWh | 200 TWh |
+| Produit annuel simulé | 0,400 Md€ | 0,200 Md€ |
+| Objet économique à contrôler | Participation au coût public d'une capacité industrielle et de la sécurisation du financement | Participation au coût public des réseaux et des services de flexibilité nécessaires à la majorité renouvelable |
+| Indicateur d'exécution | Coût public de bonification, encours additionnel, qualifications et contrats industriels | Ouvrages réceptionnés, capacité ouverte, MW fermes et subventions déduites des coûts tarifaires |
+| Si la majoration est refusée | Solde partiel de −1,200 Md€/an | Solde partiel de −3,110 Md€/an hors C1 |
+| Charge directe pour 12 MWh de gaz | 24 €/an | 12 €/an |
+
+A4 et C4 demeurent des recettes publiques différentielles soumises au vote. Le rapprochement analytique avec une dépense ne crée aucune affectation légale automatique. En C, pour un ouvrage de réseau de 100 M€ subventionné à 50 %, la récupération tarifaire des coûts d'investissement doit partir des 50 M€ restant effectivement à financer, sous réserve des règles de rémunération applicables. En A, le même contrôle porte sur l'absence de double bonification du prêt initial et du concours de série. Aucun produit du VNU déjà redistribué aux consommateurs n'est réaffecté au financement des réacteurs.
+
+**B4 et C3 — Deux services de flexibilité distincts.** Le premier est centré sur l'adaptation volontaire de la demande à un signal de prix et la protection des usagers captifs. Le second organise une obligation de remplacement de capacité dans un système de production différent. La disponibilité doit être contrôlée par point de livraison, durée et énergie.
+
+| Paramètre contractuel | B4 | C3 |
+|---|---|---|
+| Objet principal | Réduction volontaire et temporaire de soutirage, avec maintien d'une offre prévisible accessible | Réserve de court et long terme, stockage, renforcement des réseaux et couverture du retrait nucléaire |
+| Achat court central | 3 000 MW × 40 000 €/MW/an = 0,120 Md€ | 6 000 MW × 60 000 €/MW/an = 0,360 Md€ |
+| Achat long initial | Aucun achat long dans le compte central | 2 000 MW × 100 000 €/MW/an = 0,200 Md€ |
+| Investissements associés dans la variante | B3, 0,200 Md€ de comptage et pilotage sur sites publics | 0,400 Md€ de stockages thermiques et 2,000 Md€ de transfert en capital aux réseaux |
+| Mesure de livraison | Soutirage évité relativement à une référence corrigée, durée, reprise et service maintenu | Même contrôle de soutirage, complété par puissance ferme, stock disponible, énergie livrable pendant plusieurs jours et disponibilité simultanée |
+| Conséquence d'un échec | Révision du contrat, pénalité et maintien de l'offre prévisible | Pénalité, acquisition de remplacement et report des retraits programmatiques insuffisamment couverts |
+
+Un site de 10 MW capable d'interrompre une charge pendant deux heures fournit 20 MWh de réduction temporaire. Si 15 MWh sont repris ensuite, le gain énergétique net atteint 5 MWh. Ce site peut satisfaire une obligation B4 de deux heures. Il ne fournit pas, avec ce seul engagement, une réserve de 10 MW pendant 120 heures, laquelle exigerait 1 200 MWh avant pertes. En C, une batterie de 10 GW pendant quatre heures ne peut être créditée pour plus de 40 GWh sans nouvelle recharge. Une même puissance déjà affectée à une obligation de capacité simultanée est retranchée du volume offert, sauf démonstration de la compatibilité physique des deux prestations. Les régimes spécifiques de soutien à la flexibilité non fossile doivent notamment respecter leurs conditions d'investissement, de sélection et d'activation. [Règlement européen 2024/1747, dispositions relatives à la flexibilité](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ%3AL_202401747#page=23)
+
+**(c) Arbitrage normatif et lecture budgétaire.** A privilégie la continuité d'une industrie de construction nationale. B privilégie la liberté d'adaptation sous contrainte carbone et la redistribution individuelle. C engage une transformation du parc qui rend la capacité de remplacement décisive. D subordonne davantage l'investissement aux services thermiques locaux et à la ressource hydrique. Ces quatre règles restent exclusives même si les modalités de collecte fiscale, les compteurs ou certains fournisseurs sont communs. Les comptes centraux conservent respectivement −0,800 / −1,400 / −2,910 / −1,600 Md€2026/an. Les corrections de périmètre, coûts additionnels de fiabilité, risques de sortie et financements de substitution sont présentés séparément aux §§ 6.1.1 à 6.1.3. Aucune dépendance bloquante du manifeste n'est modifiée.
+
 ### 5.2. Variante 1 (`renouvellement-nucleaire-en-serie`) — Renouveler en série le parc nucléaire
 
 La France accepte de prendre une décision industrielle de plusieurs décennies avant de connaître toute sa demande future. La commande de série permet à un fournisseur d’investir dans un atelier et à un salarié de se former à un métier dont le débouché dépasse un chantier. Cet effet dépend d’une conception suffisamment stabilisée pour que l’expérience de la première paire profite à la suivante. Jusqu’en 2037, l’objectif de 380 TWh nucléaires repose entièrement sur le parc existant, Flamanville 3 compris. La disponibilité des équipes de maintenance, l’état des installations et l’autorisation de sûreté conditionnent cette cible. Les mises en service éoliennes et solaires demeurent nécessaires durant la construction.
@@ -1609,6 +1656,490 @@ Au centre de C, les apports de `2,40 + 2,00 + 13,23 = 17,63 Md€` financent les
 | Risque écologique à suivre | Déchets par catégorie, entreposage, refroidissement | Déplacement d’émissions à l’import et baisse de consommation subie | Sols, habitats, usages maritimes et émissions du secours | Débits écologiques, rejets thermiques et pression forestière |
 
 Pour l’eau, le calcul `débit × 86 400 secondes × 31 jours` donne à Gien environ 1 272 millions de m³ en janvier et 238 millions en août à partir des moyennes interannuelles. Ces volumes transitent à la station. Le volume attribuable dans un sous-bassin exige un bilan des stocks, obligations écologiques et aval, prises simultanées, restitutions utilisables et températures. Les volumes saisonniers attribuables et les pertes de puissance correspondantes manquent pour A à D. Pour les emprises et dépendances industrielles, les inventaires communs doivent mesurer hectares artificialisés, habitats affectés, origine des équipements, concentration des fournisseurs, stock disponible et délai de remplacement. Sans ces données, une préférence pour l’autonomie industrielle, la biodiversité ou la résilience hydrique ne peut être convertie honnêtement en note numérique. [HydroPortail, Gien–Vieux Pont](https://hydro.eaufrance.fr/stationhydro/K418001010/synthese)
+
+
+#### 6.1.1. Réconciliation complète des bilans énergétiques par usage et par saison, et tests horaires à fiabilité égale
+
+**(a) Faits établis et périmètre.** RTE mesure 451 TWh de consommation électrique métropolitaine corrigée en 2025. Ce périmètre comprend les pertes de transport et de distribution et exclut le pompage hydraulique. Les 1 499 TWh du bilan énergétique 2024 concernent la consommation finale énergétique observée de toutes les énergies. Les deux références diffèrent donc par l'année, la correction climatique et le périmètre. Le bilan prévisionnel de RTE distingue notamment industrie, transports, résidentiel, tertiaire, centres de données et hydrogène. Sa trajectoire rapide atteint 580 TWh en 2035. [RTE, consommation 2025 et conventions de bilan](https://analysesetdonnees.rte-france.com/bilan-electrique-2025/consommation) · [SDES, bilan énergétique 2024](https://www.statistiques.developpement-durable.gouv.fr/media/8959/download?inline=#page=2) · [RTE, bilan prévisionnel 2025, pp. 32–35](https://assets.rte-france.com/prod/public/2025-12/2025-12-23-bilan-previsionnel-2025-consommation.pdf#page=32)
+
+**(b) [Estimation ordre de grandeur] — Conversion physique des usages.** Les objectifs du tableau précédent restent fixés à 2037. Le jalon 2035 est calculé séparément. Pour chaque usage, on conserve le service utile rendu. Une chaudière de rendement 0,90 remplacée par une PAC de coefficient de performance saisonnier 3 requiert `0,90 / 3 = 0,30` TWh électrique par TWh de combustible. Pour les véhicules légers et poids lourds convertibles, le rapport des consommations à trajet et charge identiques est supposé égal à 3,2. Pour les procédés directement électrifiables, le rapport combustible/électricité est fixé à 1,1. L'électrolyse fournit `0,65 × électricité absorbée` en énergie chimique d'hydrogène, hors compression et transport. Ces paramètres représentent des hypothèses techniques de portefeuille.
+
+| Combustible remplacé puis électricité appelée, TWh/an en 2037 | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Chauffage résidentiel-tertiaire, combustible | 28,00 | 42,00 | 42,00 | 28,00 |
+| Mobilité VL et PL, combustible | 39,68 | 59,52 | 85,12 | 65,28 |
+| Procédés industriels, combustible | 12,32 | 18,48 | 22,88 | 16,72 |
+| **Combustible directement remplacé** | **80,00** | **120,00** | **150,00** | **110,00** |
+| PAC, combustible × 0,30 | 8,40 | 12,60 | 12,60 | 8,40 |
+| Recharge VL et PL, combustible / 3,2 | 12,40 | 18,60 | 26,60 | 20,40 |
+| Procédés, combustible / 1,1 | 11,20 | 16,80 | 20,80 | 15,20 |
+| **Électricité de substitution directe** | **32,00** | **48,00** | **60,00** | **44,00** |
+| **Économie de conversion** | **48,00** | **72,00** | **90,00** | **66,00** |
+
+Le coefficient agrégé de 0,4 est retrouvé par construction avec ces portefeuilles sectoriels. Il cesse d'être une hypothèse technologique uniforme. Ce calage n'établit pas l'unicité de la répartition. Avec un COP de 2,5 au lieu de 3, l'appel annuel supplémentaire atteint `0,90 × combustible chauffage × (1/2,5 − 1/3)`, soit 1,68 / 2,52 / 2,52 / 1,68 TWh. Avec un rapport de motorisation de 2,5 au lieu de 3,2, la hausse supplémentaire atteint 3,472 / 5,208 / 7,448 / 5,712 TWh. Le dimensionnement des réseaux doit supporter ces sensibilités.
+
+**[Estimation ordre de grandeur] — Affectation intégrale des quatre écarts.** Les nouveaux débouchés industriels couvrent des volumes de production supplémentaires, distincts des procédés existants convertis ci-dessus. L'hydrogène est affecté ici aux usages industriels nouveaux ou non énergétiques. Aucun combustible évité supplémentaire ne lui est crédité. Les centres de données sont isolés du tertiaire courant.
+
+| Variation supplémentaire depuis 2025, TWh/an en 2037 | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Production industrielle supplémentaire | 40 | 20 | 8 | 24 |
+| Électrolyse, consommation électrique | 40 | 20 | 12 | 26 |
+| Centres de données supplémentaires | 17 | 10 | 5 | 13 |
+| Autres usages résidentiels et tertiaires, variation nette | 0 | 0 | −16 | 0 |
+| Pertes de réseau supplémentaires | 10 | 6 | 5 | 7 |
+| **Total des écarts antérieurement inexpliqués** | **107** | **56** | **14** | **70** |
+| Hydrogène produit à 65 %, pour mémoire | 26,00 | 13,00 | 7,80 | 16,90 |
+| **Contrôle, 451 + substitutions + écarts** | **590** | **555** | **525** | **565** |
+
+Une traduction industrielle vérifiable consiste à retenir 4 000 heures équivalentes par an pour les électrolyseurs. Les puissances nécessaires sont alors `TWh × 1 000 / 4 000`, soit 10 / 5 / 3 / 6,5 GW. Pour les centres de données à 7 500 heures équivalentes, les augmentations de puissance atteignent 2,267 / 1,333 / 0,667 / 1,733 GW. Pour les débouchés industriels à 5 000 heures, elles atteignent 8 / 4 / 1,6 / 4,8 GW. Le portefeuille de A exige donc des contrats de consommation particulièrement importants. Chez C, obtenir −16 TWh sur 210 TWh d'autres usages suppose une réduction nette de 7,62 %, après croissance et effets de rebond.
+
+**[Estimation ordre de grandeur] — Bouclage par usage et par échéance.** La colonne 2025 répartit conventionnellement les 451 TWh entre usages. Seul le total est une observation RTE. Les deux premières lignes et les centres de données donnent ensemble 275 TWh, à rapprocher des `456 × 34 % + 233 × 56 % = 285,52 TWh` issus des parts arrondies du SDES. Les 10,52 TWh d'écart signalent notamment le besoin d'harmoniser les périmètres et les affectations du secteur tertiaire. [SDES, consommation par secteur, édition 2026](https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/7-consommation-finale-denergie-par-secteur)
+
+| Usage électrique, TWh/an | Base simulée 2025 | A 2037 | B 2037 | C 2037 | D 2037 |
+|---|---:|---:|---:|---:|---:|
+| Chauffage résidentiel-tertiaire, PAC comprises | 60 | 68,40 | 72,60 | 72,60 | 68,40 |
+| Autres usages résidentiels-tertiaires hors centres dédiés | 210 | 210 | 210 | 194 | 210 |
+| Transports électriques, dont VL et PL | 15 | 27,40 | 33,60 | 41,60 | 35,40 |
+| Industrie directe, procédés compris | 100 | 151,20 | 136,80 | 128,80 | 139,20 |
+| Électrolyse | 0 | 40 | 20 | 12 | 26 |
+| Centres de données dédiés | 5 | 22 | 15 | 10 | 18 |
+| Agriculture, autres usages et secteur énergétique hors pompage | 30 | 30 | 30 | 30 | 30 |
+| Pertes de transport et distribution | 31 | 41 | 37 | 36 | 38 |
+| **Demande intérieure au périmètre retenu** | **451** | **590** | **555** | **525** | **565** |
+| Pompage et recharge de stockage hors demande, convention commune | — | 8 | 8 | 8 | 8 |
+| Restitution électrique du stockage à 80 % | — | 6,40 | 6,40 | 6,40 | 6,40 |
+| **Production nécessaire avant échanges, écrêtement et secours extérieur** | — | **591,60** | **556,60** | **526,60** | **566,60** |
+
+Le pompage et la recharge sont suivis dans un compte séparé. La perte de cycle vaut `8 − 6,4 = 1,6 TWh`. Toute charge déjà incluse dans un compteur de consommation finale doit être retirée de cette convention de stockage avant consolidation. Les 8 TWh correspondent à une hypothèse agrégée incluant les installations existantes. Leur réalisation exige des relevés de charge et de restitution par installation.
+
+Pour le jalon intermédiaire, `E(2035,u) = E(2025,u) + 10/12 × [E(2037,u) − E(2025,u)]` pour chaque usage `u`. La présentation arrondit les lignes au centième. Les totaux utilisent les fractions exactes.
+
+| Demande électrique 2035, TWh/an | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Chauffage résidentiel-tertiaire | 67,00 | 70,50 | 70,50 | 67,00 |
+| Autres usages résidentiels-tertiaires | 210,00 | 210,00 | 196,67 | 210,00 |
+| Transports électriques | 25,33 | 30,50 | 37,17 | 32,00 |
+| Industrie directe | 142,67 | 130,67 | 124,00 | 132,67 |
+| Électrolyse | 33,33 | 16,67 | 10,00 | 21,67 |
+| Centres de données | 19,17 | 13,33 | 9,17 | 15,83 |
+| Agriculture et autres usages | 30,00 | 30,00 | 30,00 | 30,00 |
+| Pertes réseau | 39,33 | 36,00 | 35,17 | 36,83 |
+| **Total exact avant arrondi** | **3 401/6** | **1 613/3** | **1 538/3** | **546** |
+| **Total arrondi** | **566,83** | **537,67** | **512,67** | **546,00** |
+| Variante de calendrier accéléré, objectifs 2037 atteints dès 2035 | 590 | 555 | 525 | 565 |
+
+**[Estimation ordre de grandeur] — Saisonnalité.** Deux demi-années conventionnelles de 4 380 heures permettent un premier contrôle énergétique. La saison froide absorbe 80 % du chauffage, 55 % des transports, 60 % des pertes et 50 % de chacun des autres usages. Pour une demande `Q`, un chauffage `H`, des transports `V` et des pertes `P`, la consommation froide vaut `0,50Q + 0,30H + 0,05V + 0,10P`. La consommation chaude est le complément à Q.
+
+| Énergie intérieure, TWh | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Saison froide 2035 | 308,717 | 295,108 | 282,858 | 298,383 |
+| Saison chaude 2035 | 258,117 | 242,558 | 229,808 | 247,617 |
+| Saison froide 2037 | 320,99 | 304,66 | 289,96 | 308,59 |
+| Saison chaude 2037 | 269,01 | 250,34 | 235,04 | 256,41 |
+| **Total 2037** | **590** | **555** | **525** | **565** |
+
+À titre de contrôle de périmètre, la trajectoire finale tous usages de la matrice se retrouve par `1 499 − combustible remplacé + électricité de substitution − économies complémentaires`. Cela donne 1 371 / 1 287 / 1 229 / 1 333 TWh. Pour conserver simultanément ces objectifs et les nouveaux usages électriques finaux, les économies complémentaires doivent être comprises en variation nette. Les nouveaux usages industriels et numériques, augmentés de la variation des autres usages tertiaires, représentent +57 / +30 / −3 / +37 TWh. Les économies brutes correspondantes doivent donc atteindre `économies complémentaires + variation précédente`, soit 137 / 170 / 177 / 137 TWh, sous convention d'hydrogène hors consommation finale énergétique et hors autres variations de périmètre. Si l'hydrogène est vendu comme énergie finale, intégrer sa livraison et retrancher uniquement le combustible effectivement évité. Le passage à une base climatique commune exige également de corriger les 1 499 TWh initiaux. Cette exigence interdit d'interpréter le bouclage algébrique comme une prévision indépendante.
+
+**[Estimation ordre de grandeur] — Chroniques horaires européennes stylisées et reproductibles.** L'année synthétique de 8 760 heures comporte une séquence hivernale anticyclonique de 120 heures, une séquence estivale de canicule et sécheresse de 48 heures et 8 592 heures ordinaires supposées couvertes. Le modèle représente la France et une zone voisine agrégée. Il reproduit les puissances du tableau précédent. Les probabilités de disponibilité étrangère et nucléaire sont des paramètres de stress. Aucune fréquence météorologique observée ne leur est attribuée.
+
+Pour chaque variante, `p` est la pointe propre, `b` la batterie, `e` l'effacement et `L` le manque à la pointe répétée. En GW, `L = p − nucléaire − 13 − 10 − 0,05 × (éolien terrestre + maritime)`. La marge d'été `m` reprend la convention du tableau précédent.
+
+| Paramètre de calcul | A | B | C | D |
+|---|---:|---:|---:|---:|
+| p | 95 | 92 | 85 | 94 |
+| b / e | 4 / 3 | 5 / 4 | 10 / 6 | 5 / 3 |
+| L | 17,80 | 17,40 | 21,60 | 18,65 |
+| m | 4,40 | 3,20 | −4,20 | 3,20 |
+| Stock initial utilisable des batteries, 4b en GWh | 16 | 20 | 40 | 20 |
+| Rebond sur les vingt heures suivant le premier effacement, e/5 en GW | 0,60 | 0,80 | 1,20 | 0,60 |
+
+Le profil hivernal comprend quatre heures de pointe par jour, dont 19 heures. Le premier jour, les batteries et effacements interviennent pendant quatre heures, puis les usages reportés reprennent intégralement sur vingt heures. Le stock de batterie n'est pas reconstitué pendant les cinq jours. Le manque horaire brut `d`, avant importation et réserve longue, suit les blocs ci-dessous. Le choc nucléaire `j` ne touche que les douze dernières heures de pointe.
+
+| Bloc chronologique | Durée | d en GW |
+|---|---:|---|
+| Premier jour, quatre heures de pointe | 4 h | L − b − e |
+| Premier jour, vingt autres heures avec rebond | 20 h | L − 20 + e/5 |
+| Deuxième jour, pointe | 4 h | L |
+| Jours 2 à 5, heures creuses | 80 h | L − 20 |
+| Jours 3 à 5, pointes répétées | 12 h | L + j |
+| Été, quatre heures critiques par jour | 8 h | −m |
+| Été, autres heures avec baisse de charge nette de 9 GW | 40 h | −m − 9 |
+
+L'hydraulique hivernale exige ici `13 × 120 = 1 560 GWh` disponibles et l'hydraulique estivale `7 × 48 = 336 GWh`. Le thermique de base exige `10 × 168 = 1 680 GWh`. Ces volumes doivent être réservés à l'intérieur des productions annuelles correspondantes. Le contrôle par réservoir et par centrale reste indispensable. Chaque GW hydraulique indisponible pendant les 120 heures ajoute jusqu'à 120 GWh de besoin avant mobilisation des marges. La recharge ultérieure des batteries requiert `4b / 0,8`, soit 20 / 25 / 50 / 25 GWh, compris dans le compte annuel de stockage.
+
+Les trois états européens mutuellement exclusifs sont `80 % avec import disponible de 4 GW et j = 0`, `10 % avec import nul et j = 0`, `10 % avec import nul et j = 10 GW`. Dans chacun, `I = min(import disponible, max(0,d))`, `R = min(capacité longue ferme, max(0,d − I))` et `U = max(0,d − I − R)`. Pour chaque bloc de durée `h` et probabilité `π`, `LOLE = Σ π × h × indicatrice(U > 0)` et `ENS = Σ π × h × U`. Une puissance en GW multipliée par une heure donne un GWh. Les réserves longues sont supposées démarrables et approvisionnées sur toute la durée requise.
+
+| Résultat annuel simulé | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Réserve longue explicitement inscrite au compte de conception, GW | 0 | 0 | 2 | 0 |
+| LOLE avant complément, h/an | 20,00 | 20,00 | 22,40 | 20,00 |
+| ENS avant complément, GWh/an | 276,00 | 260,00 | 284,00 | 289,00 |
+| **Réserve longue totale pour le test commun, GW** | **17,80** | **17,40** | **21,60** | **18,65** |
+| Complément au-delà du compte de conception, GW | 17,80 | 17,40 | 19,60 | 18,65 |
+| Dont complément de C après son achat supplémentaire de 10 GW | — | — | **9,60** | — |
+| **LOLE après complément, h/an** | **1,20** | **1,20** | **1,20** | **1,20** |
+| **ENS après complément, GWh/an** | **12,00** | **12,00** | **12,00** | **12,00** |
+| Importations de secours attendues, GWh/an | 64,00 | 64,00 | 236,80 | 64,00 |
+| Activation longue attendue, GWh/an | 264,00 | 248,00 | 348,80 | 277,00 |
+| Énergie longue maximale à livrer dans un état sans import, GWh | 328,00 | 312,00 | 585,60 | 341,00 |
+
+**Contrôle manuel de C.** Avec 12 GW longs au total, les seize pointes postérieures au premier jour restent déficitaires. Le calcul pondéré donne 16 h/an et 114,40 GWh/an. Après l'achat des 9,60 GW manquants, seule persiste la perte simultanée de 10 GW nucléaires pendant douze heures dans l'état de probabilité 10 %. D'où `LOLE = 0,10 × 12 = 1,20 h/an` et `ENS = 0,10 × 12 × 10 = 12 GWh/an`. Au même niveau d'équipement, une probabilité de choc supérieure à 25 % ferait dépasser le seuil de 3 h/an retenu pour cette comparaison. Une indisponibilité totale des importations dans tous les états augmenterait les activations longues, sans modifier la LOLE finale sous hypothèse de réserve intégralement ferme. Le besoin énergétique maximal de C correspond à environ `585,6 / 21,6 = 27,11 heures` équivalentes à pleine puissance. Une réserve commercialisée pour quatre heures échouerait à ce test.
+
+**[Estimation ordre de grandeur] — Émissions marginales et coût complet du périmètre électrique modélisé.** Les moyens de secours constituent une convention commune de comparaison. L'importation marginale est valorisée à 100 €/MWh et 300 gCO₂/kWh, la réserve activée à 150 €/MWh et 400 gCO₂/kWh. Ces facteurs directs hypothétiques doivent être remplacés par ceux du dernier moyen effectivement appelé, y compris à l'étranger. Le facteur moyen du secours vaut `(300I + 400R)/(I + R)`. Le facteur marginal d'un kWh supplémentaire est 300 si une importation reste disponible, 400 si la réserve intérieure assure le supplément. Il est indéfini en défaillance. La moyenne marginale ci-dessous porte sur les heures de tension effectivement servies, pondérées par leur probabilité. Les émissions du secours en kilotonnes valent `(300I + 400R)/1 000` avec I et R en GWh.
+
+La comparaison économique annualise les coûts de production, de réseau et de disponibilité. Les prix de production supposés incluent capital, exploitation et combustible à l'intérieur de chaque filière. En utilisant les TWh de la matrice, `K₀ = [65 × nucléaire + 75 × éolien + 60 × solaire + 55 × hydraulique + 95 × bioénergies + 120 × thermique fossile + 40 × demande]/1 000`, en Md€2026/an. Le dernier terme couvre les réseaux. Les 65 €/MWh nucléaires constituent une extrapolation de scénario pour le parc historique. Aucune production EPR2 n'est valorisée avant 2038.
+
+Le coût court vaut `Kc = 0,04b + tarif × e`, avec tarif de 0,06 Md€/GW/an pour C et 0,04 pour A, B et D. Le coût long vaut `Kl = 0,10L`, soit 100 000 €/MW/an. Le coût variable de secours vaut `Kv = (100I + 150R)/1 000 000` avec les énergies en GWh. Les rémunérations de capacité et d'effacement déjà inscrites dans les budgets sont comprises dans ces coûts. Le modèle écarte toute seconde addition des CAPEX annuels de la matrice, des subventions, du principal des prêts et des taxes. Il suppose aussi que les coûts de stockage sont couverts par la rémunération courte. L'insuffisance éventuelle de celle-ci apparaît dans la sensibilité de coût.
+
+| Indicateur à fiabilité identique dans le modèle | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Facteur marginal des heures de tension servies, gCO₂/kWh | 400,0 | 400,0 | 336,9 | 400,0 |
+| Facteur moyen de l'énergie de secours, gCO₂/kWh | 380,5 | 379,5 | 359,6 | 381,2 |
+| Émissions directes du secours, ktCO₂/an | 124,80 | 118,40 | 210,56 | 130,00 |
+| K₀, production et réseaux, Md€/an | 66,2900 | 64,5200 | 62,7900 | 64,7925 |
+| Kc, flexibilité courte, Md€/an | 0,2800 | 0,3600 | 0,7600 | 0,3200 |
+| Kl, capacité longue totale, Md€/an | 1,7800 | 1,7400 | 2,1600 | 1,8650 |
+| Kv, activation et import, Md€/an | 0,0460 | 0,0436 | 0,0760 | 0,04795 |
+| **Coût électrique modélisé, Md€/an** | **68,3960** | **66,6636** | **65,7860** | **67,02545** |
+| **Coût par MWh demandé** | **115,93 €** | **120,11 €** | **125,31 €** | **118,63 €** |
+| Coût total avec réserve longue à 80 000 / 150 000 €/MW/an, Md€/an | 68,040 / 69,286 | 66,316 / 67,534 | 65,354 / 66,866 | 66,652 / 67,958 |
+
+Pour C, les 126,8 heures de tension servies en espérance comprennent 80 heures à importation marginale et 46,8 heures à réserve marginale. Le calcul donne `(80 × 300 + 46,8 × 400)/126,8 = 336,91 gCO₂/kWh`. Le coût de sa réserve longue se décompose exactement en `2 × 0,10 + 10 × 0,10 + 9,60 × 0,10 = 2,160 Md€/an`. Le dernier achat représente 0,960 Md€/an au centre, avec 0,768 / 1,440 Md€/an aux deux prix extrêmes.
+
+Le bilan annuel complémentaire s'écrit `exportations nettes hors importations de secours + écrêtement = production initiale − demande − 1,6 + (I + R + ENS)/1 000`, si la réserve longue produit de l'électricité additionnelle et si le choc nucléaire attendu de 12 GWh est déduit de la production initiale. Après cette déduction, les volumes à exporter ou écrêter atteignent 52,728 / 81,712 / 101,9856 / 70,241 TWh. Avec une limite hypothétique d'exportation de 40 TWh hors secours, les écrêtements correspondants seraient 12,728 / 41,712 / 61,9856 / 30,241 TWh. Aucune recette d'exportation garantie ne finance le programme.
+
+**[Estimation ordre de grandeur] — Contrôle à demande de pointe identique.** Fixer toutes les pointes à 95 GW revient à remplacer L par `L + 95 − p` durant l'hiver, en conservant les profils et le même choc. Les capacités longues deviennent 17,80 / 20,40 / 31,60 / 19,65 GW. Le coût fixe supplémentaire par rapport aux pointes propres atteint 0 / 0,30 / 1,00 / 0,10 Md€/an. Avec réintégration des activations et importations correspondantes, les coûts modélisés atteignent 68,396 / 66,979 / 66,957 / 67,129 Md€/an. Pour C, l'écart de 10 GW avec A doit être démontré indépendamment des 6 GW d'effacement court. Un portefeuille illustratif associe 3 GW de chauffage évités à 1,5 million de logements économisant 2 kW, 3 GW de recharge décalée structurellement à un million de véhicules de 3 kW et 4 GW de procédés organisés hors pointe à 400 sites de 10 MW. Ces trois catégories doivent être retirées du registre des effacements mobilisables à la même heure.
+
+**(c) Arbitrage et limite de preuve.** Le test impose une fiabilité identique aux quatre architectures dans les états simulés et rend visible le coût de leurs engagements manquants. Il ne constitue pas une estimation officielle de la LOLE française. L'hypothèse de couverture des 8 592 heures ordinaires, les prix annualisés, l'approvisionnement des réserves, le couplage des pays voisins et la disponibilité hydraulique restent à éprouver sur plusieurs années de chroniques horaires synchronisées. Le coût complet de la transition au-delà du périmètre électrique modélisé exige encore les équipements chez les usagers, les dépenses de construction sans production avant 2038, les coûts échoués, le démantèlement et les dommages des interruptions. Pour une valeur conventionnelle de l'énergie non servie de 15 000 €/MWh, les 12 GWh résiduels représentent `12 × 15 000 / 1 000 000 = 0,180 Md€/an` dans chaque variante. Le choix de cette valeur et de la sécurité recherchée relève de l'arbitrage collectif.
+
+#### 6.1.2. Compte différentiel consolidé 2027–2037 (EPR2, prêts, garanties, indemnités C1 et capacité)
+
+**(a) Référence commune documentée.** Le 10 décembre 2026, EDF a annoncé une décision conditionnelle concernant six EPR2, sur un devis de 72,8 Md€2020. Le prêt du Fonds d'épargne porté par la Caisse des dépôts représente 60 % du devis, garanti et bonifié par l'État, avec un taux de 0 % pendant la construction puis de 3 % en exploitation. L'autorisation européenne et la garantie législative conditionnent le montage. EDF prépare parallèlement une décision concernant huit réacteurs supplémentaires, avec une échéance visée en 2030. Le dossier conserve une première production en 2038 au plus tôt. [EDF, décision d'investissement et phases du programme, décembre 2026](https://epr2-penly.edf.fr/actualites/40/decision-finale-dinvestissement-pour-les-six-premiers-reacteurs-du-programme-epr2)
+
+Le référentiel différentiel retenu ici suppose, pour tester les écarts entre variantes, que les conditions de financement des six premiers réacteurs sont satisfaites et que leur exécution continue sans nouvelle décision politique. Une seconde branche de calcul doit être ouverte si ces conditions échouent. Dans cette branche, les concours à autoriser sont réévalués pour A, B et D, tandis que les indemnités de C dépendent des engagements demeurés opposables.
+
+**[Estimation ordre de grandeur] — Séparation des concours initiaux et additionnels.** Sur le devis de référence, `72,8 × 60 % = 43,68 Md€2020` de prêt et `72,8 × 40 % = 29,12 Md€2020` de financement complémentaire. Les deux montants restent exprimés en euros 2020. La tranche annuelle de 7,50 Md€2026 est une hypothèse de décaissement physique de la matrice. Elle ne constitue pas une conversion monétaire du devis. La fraction de 60 % lui est appliquée à titre illustratif.
+
+| Flux annuel central 2032, Md€2026 | Référence | A | B | C | D |
+|---|---:|---:|---:|---:|---:|
+| CAPEX des six premiers EPR2 | 7,50 | 7,50 | 7,50 | 0 après sortie effective | 7,50 |
+| Tirage Fonds d'épargne, 60 % | 4,50 | 4,50 | 4,50 | 0 après sortie effective | 4,50 |
+| Financement EDF et partenaires, 40 % | 3,00 | 3,00 | 3,00 | 0 après sortie effective | 3,00 |
+| Subvention directe au CAPEX des six, hypothèse | 0 | 0 | 0 | 0 | 0 |
+| **Écart de CAPEX initial par rapport à la référence** | — | **0** | **0** | **−7,50** | **0** |
+| Prêt souverain additionnel de série | 0 | 4,00 | 0 | 0 | 0 |
+| Transfert additionnel de bonification de série | 0 | 0,60 | 0 | 0 | 0 |
+| Nouveaux actifs publics de formation et essais | 0 | 0,50 | 0 | 0 | 0 |
+
+La sortie de C est représentée dans ce tableau par un arrêt complet en 2032. Les travaux engagés avant la résiliation et les indemnités sont suivis séparément. Les 7,50 Md€ évités relèvent principalement du compte d'investissement des opérateurs. Leur disparition ne procure pas 7,50 Md€ de recettes aux administrations publiques.
+
+**Choix industriel propre à A.** A traite les six unités comme tête de série. Une première extension à huit unités au total, puis éventuellement à quatorze, relève d'une décision supplémentaire par paire. La phase annoncée par EDF porte sur huit unités supplémentaires possibles. La réservation de capacités industrielles, les composants à délai long, les études de sites et la sécurisation du taux justifient une enveloppe de financement distincte. Un tirage illustratif de 4 Md€ couvre `1,50 Md€ de commandes anticipées + 1,00 Md€ d'outillage industriel + 0,75 Md€ d'études et qualifications + 0,75 Md€ d'avances récupérables`. Le décaissement reste conditionné à des contrats identifiés, à la capacité de remboursement et aux autorisations nécessaires. Ces montants constituent une ventilation de conception.
+
+**Rapprochement explicite du financement de A.** La matrice historique finance 17,10 Md€ d'actifs par `0,50 de capital budgétaire + 4,00 de prêts nouveaux + 6,50 d'opérateurs + 6,10 de privé`. Le prêt additionnel ne peut simultanément financer les six réacteurs et une autre série. Pour isoler strictement les emplois, le tableau suivant conserve le périmètre publié et explicite le besoin brut de financement élargi.
+
+| Emplois et ressources 2032 de A, Md€2026 | Périmètre publié | Périmètre élargi sous tirage intégral |
+|---|---:|---:|
+| Actifs couverts par la matrice | 17,10 | 17,10 |
+| Emplois affectés à l'extension, hors actifs de la matrice | 0 | 4,00 |
+| **Total des emplois** | **17,10** | **21,10** |
+| Apport budgétaire d'investissement | 0,50 | 0,50 |
+| Financement opérateurs, Fonds d'épargne compris | 6,50 | 10,50 |
+| Privé et concessionnaires | 6,10 | 6,10 |
+| Principal du prêt souverain | 4,00 | 4,00 |
+| **Total des ressources** | **17,10** | **21,10** |
+
+Les 10,50 Md€ du périmètre élargi couvrent les 7,50 Md€ initiaux et 3 Md€ de réseaux. Il faut donc sécuriser 4 Md€ de ressources additionnelles chez les opérateurs par rapport à la ventilation publiée si les prêts sont intégralement fléchés sur la série suivante. La fraction des avances correspondant à de véritables actifs durables est à distinguer du besoin en fonds de roulement. Les 21,10 Md€ représentent des emplois financiers bruts élargis. Le montant des investissements couverts du manifeste demeure 17,10 Md€. En l'absence de financement complémentaire, le tirage consacré à l'extension doit être réduit ou le calendrier industriel décalé.
+
+**(b) [Estimation ordre de grandeur] — Réconciliation exacte du compte SEC de conception.** Tous les flux ci-dessous sont en Md€2026/an au régime central 2032. La convention de signe reste celle du manifeste. Les transferts en capital figurent dans les dépenses des APU et ne sont ajoutés qu'une fois au financement des actifs.
+
+| Ligne de passage | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Fonctionnement administratif et territorial | 0,100 | 0,080 | 0,150 | 0,100 |
+| Achats de flexibilité courte | 0 | 0,120 | 0,360 | 0 |
+| Achat initial de capacité longue | 0 | 0 | 0,200 | 0 |
+| Investissement public direct | 0,500 | 0,200 | 0,400 | 0,900 |
+| Transfert en capital aux opérateurs | 0 | 0 | 2,000 | 1,200 |
+| Bonification additionnelle | 0,600 | 0 | 0 | 0 |
+| Dividende climatique | 0 | 3,600 | 0 | 0 |
+| **Dépenses centrales du manifeste** | **1,200** | **4,000** | **3,110** | **2,200** |
+| Produit brut des prélèvements supplémentaires | 0,400 | 4,000 | 0,200 | 0,600 |
+| Remboursements sectoriels | 0 | −0,400 | 0 | 0 |
+| Allégement de l'accise électrique | 0 | −1,000 | 0 | 0 |
+| **Recettes centrales du manifeste** | **0,400** | **2,600** | **0,200** | **0,600** |
+| **Solde SEC partiel de conception** | **−0,800** | **−1,400** | **−2,910** | **−1,600** |
+| Principal supplémentaire des prêts financiers | 4,000 | 0 | 0 | 0 |
+| Garantie additionnelle illustrative, plafond de stock | 5,000 | 0 | 0 | 0 |
+| Investissement total couvert, tous financeurs | 17,100 | 19,330 | 17,630 | 21,490 |
+
+Un prêt effectivement recouvrable est traité comme opération financière. La bonification versée, l'aide en capital et l'abandon de créance suivent leur nature propre. Une garantie individuelle constitue en principe une exposition conditionnelle. Le traitement change notamment lorsque le remboursement est improbable ou lorsque l'État reprend une dette. Les garanties standardisées appellent un traitement spécifique. Le classement du véhicule, du Fonds d'épargne et des bénéficiaires doit être établi avant consolidation. [Eurostat, SEC 2010, chapitre 20, notamment §§ 20.121 et 20.241–20.259](https://ec.europa.eu/eurostat/esa2010/chapter/view/20/)
+
+**[Estimation ordre de grandeur] — Chronologie commune.** Posons `f(2027) = 0`, puis `f = 0,2 / 0,4 / 0,6 / 0,8 / 1` entre 2028 et 2032 et `f = 1` de 2033 à 2037. Ainsi `Σf = 8`. Ce calendrier s'applique aux flux répétables et aux décaissements physiques de la tranche initiale dans le scénario de référence. Les prêts additionnels de A suivent cinq tirages de 4 Md€ en début d'exercice entre 2028 et 2032, sans remboursement jusqu'en 2037, ni nouveaux tirages après 2032.
+
+| Exercice | f | CAPEX initial de référence | Tirage initial à 60 % | Encours initial cumulé | Encours additionnel A | Bonification A à 3 % |
+|---|---:|---:|---:|---:|---:|---:|
+| 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2028 | 0,2 | 1,50 | 0,90 | 0,90 | 4 | 0,12 |
+| 2029 | 0,4 | 3,00 | 1,80 | 2,70 | 8 | 0,24 |
+| 2030 | 0,6 | 4,50 | 2,70 | 5,40 | 12 | 0,36 |
+| 2031 | 0,8 | 6,00 | 3,60 | 9,00 | 16 | 0,48 |
+| 2032 | 1 | 7,50 | 4,50 | 13,50 | 20 | 0,60 |
+| 2033 | 1 | 7,50 | 4,50 | 18,00 | 20 | 0,60 |
+| 2034 | 1 | 7,50 | 4,50 | 22,50 | 20 | 0,60 |
+| 2035 | 1 | 7,50 | 4,50 | 27,00 | 20 | 0,60 |
+| 2036 | 1 | 7,50 | 4,50 | 31,50 | 20 | 0,60 |
+| 2037 | 1 | 7,50 | 4,50 | 36,00 | 20 | 0,60 |
+| **Cumul des flux ou stock final** | **8** | **60,00** | **36,00** | **36,00** | **20,00** | **4,80** |
+
+Sur cette convention, le besoin EDF et partenaires de la tranche initiale vaut `60 − 36 = 24 Md€2026`. Le rapprochement du stock simulé de 36 Md€2026 avec les 43,68 Md€2020 annoncés exige un indice de prix et l'échéancier restant après 2037. Pour A, la rémunération additionnelle est `3 % × encours additionnel`. La somme des encours annuels additionnels vaut 160 Md€-années. Le coût cumulé de bonification atteint donc 4,80 Md€, dont 1,80 avant fin 2032. Si le prêteur initial bénéficiait déjà de l'intégralité de cette bonification sur le même objet, le solde différentiel annuel propre à A serait −0,20 Md€. La convention centrale maintient 0,60 Md€ sur un objet distinct.
+
+| Compte de conception cumulé, Md€2026 | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Dépenses 2027–2032 | 3,60 | 12,00 | 9,33 | 6,60 |
+| Recettes 2027–2032 | 1,20 | 7,80 | 0,60 | 1,80 |
+| Solde 2027–2032 | −2,40 | −4,20 | −8,73 | −4,80 |
+| Solde 2033–2037 | −4,00 | −7,00 | −14,55 | −8,00 |
+| **Solde cumulé 2027–2037** | **−6,40** | **−11,20** | **−23,28** | **−12,80** |
+
+La fraction de bonification initiale éventuellement évitée en C vaut `taux effectivement pris en charge × encours initial évité`. À 3 % et en supposant une sortie avant les premiers tirages, le coût de référence évité atteindrait 0,405 Md€ en 2032 et `3 % × (0,9 + 2,7 + 5,4 + 9 + 13,5 + 18 + 22,5 + 27 + 31,5 + 36) = 4,995 Md€` sur la période. Ce calcul exige que la convention de bonification publique corresponde effectivement au différentiel économique retenu. Les recettes du VNU et les paiements du contrat pour différence avant production sont fixés à zéro dans les quatre comptes.
+
+**[Estimation ordre de grandeur] — C1, résiliation, coûts échoués et réorientation.** Le registre de sortie distingue les marchés restant à exécuter, les prestations déjà réglées, les actifs revendables, les travaux poursuivis pendant la négociation, les reconversions et le débiteur des indemnités. Pour un portefeuille fictif de 10 Md€ résiliables, les scénarios suivants donnent des coûts ponctuels en Md€2026.
+
+| Poste | Bas | Central | Haut |
+|---|---:|---:|---:|
+| Indemnité, 10 × 10 / 20 / 30 % | 1,00 | 2,00 | 3,00 |
+| Dépenses passées immobilisées | 1,00 | 1,50 | 2,00 |
+| Valeur réutilisable ou cessible | −0,75 | −0,50 | −0,25 |
+| Dépréciation nette des actifs passés | 0,25 | 1,00 | 1,75 |
+| Travaux futurs de sécurisation et reconversion sans réemploi | 0,25 | 0,50 | 1,00 |
+| **Charge économique totale de sortie** | **1,50** | **3,50** | **5,75** |
+| Part publique hypothétique de l'indemnité | 0 % | 50 % | 100 % |
+| **Transfert public ponctuel simulé au titre de C1** | **0** | **1,00** | **3,00** |
+
+Au centre, EDF et les autres opérateurs hors APU absorbent 1 Md€ d'indemnité, 1 Md€ de dépréciation et 0,50 Md€ de travaux. L'État apporte 1 Md€ en 2029 sous hypothèse de transfert sans contrepartie financière récupérable. La dépense passée ne redevient pas un décaissement futur. Si l'État reprend également les travaux de sécurisation, ajouter 0,50 Md€ au compte public central. Une recapitalisation ultérieure couvrant la même perte ne doit pas être additionnée à une prise en charge déjà enregistrée. Ces scénarios ne préjugent d'aucune clause contractuelle réelle.
+
+**[Estimation ordre de grandeur] — D3, additionnalité des subventions.** L'ADEME indique un budget du Fonds Chaleur de 0,800 Md€ en 2026, couvrant plusieurs catégories de projets. Les 1,200 Md€ de D3 correspondent à `40 % × 3 Md€` de travaux. Pour chaque opération, le montant réellement additionnel vaut `max(0, subvention D3 brute − Fonds Chaleur portant sur les mêmes dépenses − MaPrimeRénov' portant sur les mêmes dépenses − autres concours substituables)`. Le rapprochement utilise l'identifiant du bénéficiaire, l'adresse, le lot, les factures, la date d'engagement et le périmètre de service. Une rénovation d'enveloppe et une conduite de distribution distinctes restent deux opérations. [ADEME, Fonds Chaleur 2025 et budget 2026](https://www.ademe.fr/presse/communique-national/bilan-du-fonds-chaleur-2025-1200-projets-aides-pour-sortir-des-energies-fossiles/)
+
+| Recouvrement simulé en 2032, Md€/an | Aucun | Intermédiaire | Fort |
+|---|---:|---:|---:|
+| Fonds Chaleur sur les mêmes dépenses | 0 | 0,30 | 0,65 |
+| MaPrimeRénov' sur les mêmes dépenses | 0 | 0,10 | 0,15 |
+| D3 réellement additionnel, hors ouvrages hydriques | 1,20 | 0,80 | 0,40 |
+| Solde différentiel D avant capacité et dette | −1,60 | −1,20 | −0,80 |
+
+La branche intermédiaire conserve 1,20 Md€ de soutien total aux projets, dont 0,40 Md€ déjà financé. Elle suppose un recouvrement de `0,30/0,80 = 37,5 %` du budget annuel de référence du Fonds Chaleur et 0,10 Md€ de dépenses communes avec MaPrimeRénov'. Ce dernier montant est un paramètre de stress sans attribution statistique. Si la politique exige 1,20 Md€ strictement additionnels, les crédits existants doivent financer d'autres lots et l'on revient au solde du manifeste.
+
+**[Estimation ordre de grandeur] — Mécanisme de capacité, disponibilité et risque de cumul.** Le registre associe à chaque MW son identifiant, la puissance ferme, la durée, le stock, la recharge, l'obligation de disponibilité et les rémunérations existantes. Pour une obligation homogène, le coût supplémentaire vaut `MW × max(0, prix contractuel cible − rémunération existante imputable au même service)`. Une batterie déjà engagée simultanément ailleurs doit d'abord être retranchée des MW disponibles. Les soutiens à la flexibilité non fossile nécessitent un examen distinct de leur éligibilité et des obligations de concurrence. [Règlement européen 2024/1747, articles relatifs aux régimes de flexibilité](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ%3AL_202401747#page=23)
+
+| Disponibilité longue supplémentaire, prix central de 100 000 €/MW/an | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Puissance totale du test, GW | 17,80 | 17,40 | 21,60 | 18,65 |
+| Puissance déjà payée dans le manifeste, GW | 0 | 0 | 2 | 0 |
+| Puissance supplémentaire, GW | 17,80 | 17,40 | 19,60 | 18,65 |
+| Coût additionnel sans recouvrement, Md€/an | 1,780 | 1,740 | 1,960 | 1,865 |
+| Rémunération existante illustrative de 20 000 €/MW/an | 0,356 | 0,348 | 0,392 | 0,373 |
+| Coût additionnel après ce recouvrement, Md€/an | 1,424 | 1,392 | 1,568 | 1,492 |
+| **Solde de conception si achat public intégral sans recouvrement** | **−2,580** | **−3,140** | **−4,870** | **−3,465** |
+
+Le passage de C se contrôle par `−2,910 − 1,000 − 0,960 = −4,870 Md€/an`. Les 0,200 Md€ des 2 GW initiaux figurent déjà dans les 3,110 Md€ de dépenses. En B, les 3 GW d'effacement public de B4 constituent une partie des 4 GW courts mobilisés à la première pointe. Le GW restant est à contractualiser hors budget central. Les obligations courtes de A et D ainsi que les batteries des quatre variantes sont supposées financées par les opérateurs dans le scénario ci-dessous. Les activations sont également facturées aux acheteurs d'énergie. Une prise en charge publique imposerait d'ajouter respectivement 0,0460 / 0,0436 / 0,0760 / 0,04795 Md€/an de coûts variables du test précédent. Le financement des capacités par les fournisseurs reporte la charge sur les factures selon le mécanisme retenu. Son incidence SEC doit être établie à partir des flux effectifs et du classement des entités.
+
+**[Estimation ordre de grandeur] — Branche différentielle consolidée et dette.** Le scénario suivant cumule des hypothèses identifiables afin d'éprouver la soutenabilité. Il retient les achats publics longs sans recouvrement, leur montée en charge selon f, le transfert C1 central en 2029, la bonification initiale évitée en C et le recouvrement intermédiaire de D3. Les autres concours préexistants sont supposés nuls en différentiel. Cette convention est distincte du compte de conception sanctuarisé.
+
+| Passage annuel et cumulé, Md€2026 | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Solde du manifeste en 2032 | −0,800 | −1,400 | −2,910 | −1,600 |
+| Achat supplémentaire de capacité longue | −1,780 | −1,740 | −1,960 | −1,865 |
+| Bonification initiale évitée en 2032 | 0 | 0 | +0,405 | 0 |
+| Aides existantes substituées en 2032 | 0 | 0 | 0 | +0,400 |
+| **Solde différentiel illustratif 2032, hors intérêts** | **−2,580** | **−3,140** | **−4,465** | **−3,065** |
+| Solde cumulé du manifeste | −6,400 | −11,200 | −23,280 | −12,800 |
+| Complément de capacité × 8 | −14,240 | −13,920 | −15,680 | −14,920 |
+| Bonification initiale évitée cumulée | 0 | 0 | +4,995 | 0 |
+| Règlement public ponctuel C1 | 0 | 0 | −1,000 | 0 |
+| Substitutions de crédits D3 × 8 | 0 | 0 | 0 | +3,200 |
+| **Solde différentiel cumulé 2027–2037 avant intérêts** | **−20,640** | **−25,120** | **−34,965** | **−24,520** |
+| Principal souverain additionnel non remboursé | 20,000 | 0 | 0 | 0 |
+| **Besoin brut de financement cumulé avant intérêts** | **40,640** | **25,120** | **34,965** | **24,520** |
+
+Pour un encours souverain additionnel `Dₜ`, une variation de taux de `x` points de base coûte `Dₜ × x / 10 000` par an sous refinancement intégral. Le calcul suivant utilise l'encours final équivalent, hors capitalisation des intérêts, sans inflation et sans amortissement. Il fournit une sensibilité de régime. Pour les OAT à taux fixe, l'effet réel dépend des émissions nouvelles et du calendrier de refinancement.
+
+| Sensibilité annuelle sur encours final, Md€2026 | A | B | C | D |
+|---|---:|---:|---:|---:|
+| +50 points de base | 0,2032 | 0,1256 | 0,174825 | 0,1226 |
+| +100 points de base | 0,4064 | 0,2512 | 0,34965 | 0,2452 |
+| Dont +100 points sur les seuls 20 Md€ de prêts additionnels | 0,2000 | 0 | 0 | 0 |
+
+Le coût de portage initial de 3 % sur les 20 Md€ de A est déjà représenté par 0,60 Md€ de bonification dans le compte de conception. Le service de dette consolidé doit déduire les intérêts reçus des emprunteurs et éliminer toute compensation interne déjà enregistrée. Les 0,20 Md€ sous choc de 100 points représentent seulement le surcoût supplémentaire si la protection du taux est maintenue et si l'État en supporte le risque. Le risque du Fonds d'épargne initial doit être suivi séparément, sans assimiler son encours à de la dette souveraine émise directement.
+
+**Garanties.** Le plafond additionnel de A vaut `10 Md€ de dette privée distincte × 50 % = 5 Md€`. Un stress économique de probabilité de défaut de 2 % et de perte en cas de défaut de 50 % donne `5 × 0,02 × 0,50 = 0,050 Md€` de perte attendue sur la période de risque considérée. À 10 % et 80 %, la perte atteint 0,400 Md€. Un appel intégral atteint 5 Md€. Ces scénarios ne constituent ni une charge annuelle certaine ni une inscription automatique au déficit. Une prime de garantie perçue doit être rapprochée du risque couvert et des conditions de marché. Le plafond de la garantie initiale du Fonds d'épargne ne s'ajoute à celui de 5 Md€ qu'après vérification de l'absence de dette commune.
+
+**(c) Arbitrage normatif.** A accepte un engagement industriel et financier supplémentaire avant production. B privilégie le financement des consommateurs et laisse les commandes suivantes à l'épreuve du marché. C accepte la charge de sortie et le financement de réserves longues, avec un risque de facture élevé à demande inchangée. D accepte de transférer une part des moyens nationaux vers les ouvrages territoriaux. L'arbitrage budgétaire doit comparer les soldes de conception identiques au manifeste, la branche différentielle documentée et les charges supportées hors APU. Les additionner créerait un double compte. La consolidation définitive avec `12-fiscalite-finances-publiques` exige l'échéancier signé des prêts, le registre des garanties, les clauses C1, les engagements d'aide par lot et les rémunérations de capacité par installation.
+
+#### 6.1.3. Assiettes fiscales mobilisables (A4, B1, C4, D4), microsimulation distributive et bilans hydriques par sous-bassin
+
+**(a) Faits établis et données manquantes.** Le SDES estime en 2025 corrigé du climat une consommation résidentielle de 456 TWh, dont 24 % de gaz et 34 % d'électricité, et une consommation tertiaire de 233 TWh, dont 26 % de gaz et 56 % d'électricité. Ces parts donnent respectivement 170,02 TWh de gaz et 285,52 TWh d'électricité sur les deux secteurs. La composante carbone historique a servi à la construction de tarifs d'accise. Son montant ne mesure pas uniformément la charge fiscale actuelle de chaque tonne. [SDES, consommation finale par secteur, 2026](https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/7-consommation-finale-denergie-par-secteur) · [Ministère chargé de l'énergie, guide fiscal 2026, pp. 7–8](https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies%202026.pdf)
+
+Les volumes fiscaux mobilisables exigent des déclarations par produit, usage, tarif, exonération et remboursement. Les données sectorielles publiques permettent de vérifier une échelle économique. Elles ne permettent pas d'identifier tous les redevables. Les calculs suivants constituent un scénario de mobilisation des assiettes, dont chaque déduction est visible. Les exonérations, l'élasticité de consommation et les volumes administrativement déclarés restent à établir avant inscription en loi de finances.
+
+**(b) [Estimation ordre de grandeur] — A4 et C4, majorations différentielles du gaz.** Les chiffres sont des TWh annuels équivalents sur une convention calorifique harmonisée. Pour passer des consommations physiques aux déclarations, chaque quantité devra être convertie sur la même base de facturation, notamment entre PCI et PCS.
+
+| Construction de l'assiette gaz 2032 | TWh/an | Formule ou statut |
+|---|---:|---|
+| Résidentiel de référence | 109,44 | 456 × 24 % |
+| Tertiaire de référence | 60,58 | 233 × 26 % |
+| Industrie et autres usages potentiellement concernés | 79,98 | Hypothèse de portefeuille |
+| **Volume potentiel** | **250,00** | 109,44 + 60,58 + 79,98 |
+| Usages hors champ ou exonérés | −20,00 | Hypothèse réglementaire |
+| Tarifs spécifiques et remboursements équivalents | −10,00 | Hypothèse fiscale |
+| Conversion des équipements et baisse de consommation avant 2032 | −20,00 | Hypothèse comportementale |
+| **Assiette nette équivalente A4 ou C4** | **200,00** | 250 − 20 − 10 − 20 |
+
+A4 donne `(250 − 20 − 10 − 20) × 2 / 1 000 = 0,400 Md€/an`. C4 donne la moitié, soit 0,200 Md€/an. Ces deux accises appartiennent à des politiques exclusives. La même assiette ne finance pas cumulativement A et C. Une baisse supplémentaire de 10 TWh réduit les produits de 0,020 et 0,010 Md€. L'érosion de l'accise historique se calcule séparément par `Σ variation des MWh × tarif antérieur effectivement acquitté`. Elle ne peut être déduite avec précision d'un taux moyen national.
+
+**[Estimation ordre de grandeur] — B1 et B2, barème national et dividende.** Pour chaque catégorie `i`, le supplément simulé vaut `sᵢ = max(0, cible carbone − composante nationale reconnueᵢ − prix de quota imputableᵢ)`. Dans le scénario central homogène, `105 − 44,6 − 20,4 = 40 €/t`. La déduction de 44,6 €/t constitue ici une hypothèse de calibration. Le barème effectif doit utiliser un historique et un traitement opposables par produit. Les catégories déjà couvertes par l'ETS1 et celles relevant de l'ETS2 doivent être identifiées distinctement.
+
+| Combustible ou catégorie | Volume candidat, TWh | Facteur conventionnel, tCO₂/MWh | Émissions candidates, Mt |
+|---|---:|---:|---:|
+| Gaz combustible | 120 | 0,20 | 24 |
+| Fioul des bâtiments et usages diffus | 40 | 0,25 | 10 |
+| Carburants routiers | 304 | 0,25 | 76 |
+| **Total avant exclusions** | **464** | — | **110** |
+| Usages hors champ ou déjà couverts, après rapprochement des déclarations | — | — | −6 |
+| Érosion comportementale avant liquidation | — | — | −4 |
+| **Assiette brute liquidée** | — | — | **100** |
+| Remboursements sectoriels équivalents | — | — | −10 |
+| **Assiette équivalente distribuable** | — | — | **90** |
+
+Les facteurs de conversion et l'affectation des 464 TWh sont des hypothèses de calcul. Une tonne remboursée reste identifiée dans l'assiette brute. Pour l'électricité, le portefeuille éligible part de `456 × 0,34 + 233 × 0,56 = 285,52 TWh`. En retranchant 45,52 TWh de catégories hors champ, 25 TWh déjà à tarif spécifique et 15 TWh d'ajustement de périmètre et de consommation, il reste 200 TWh. L'éligibilité des consommateurs doit être vérifiée par contrat et catégorie de puissance.
+
+| Passage fiscal B, Md€/an | Calcul | Résultat |
+|---|---|---:|
+| Produit carbone candidat | 110 × 40 / 1 000 | 4,400 |
+| Exclusions et érosion | −10 × 40 / 1 000 | −0,400 |
+| Produit brut liquidé | 100 × 40 / 1 000 | 4,000 |
+| Remboursements | −10 × 40 / 1 000 | −0,400 |
+| **Produit disponible pour B2** | 90 × 40 / 1 000 | **3,600** |
+| Allégement électrique | −200 × 5 / 1 000 | −1,000 |
+| **Recettes nettes B1** | 3,600 − 1,000 | **2,600** |
+| **Dépenses B2, B3 et B4** | 3,600 + 0,080 + 0,200 + 0,120 | **4,000** |
+| **Solde B** | 2,600 − 4,000 | **−1,400** |
+
+Le calcul général est `recettes B1 = Σ tonnesᵢ × sᵢ − remboursements − allégement électrique`. Le dividende est égal au premier terme diminué des remboursements. Pour un volume taxable de 100 Mt et un supplément effectif moyen de 30 €/t après variation des quotas, il tombe à `100 × 0,90 × 30 / 1 000 = 2,700 Md€`, soit 39,71 € par droit sur 68 millions. Un barème juridiquement différencié doit retrouver le produit par somme des lignes. La compensation forfaitaire de 0,400 Md€ décrite en B demeure un scénario alternatif à classement budgétaire différent.
+
+**[Estimation ordre de grandeur] — D4, assiette hydrique saisonnière.** Le code de l'environnement organise une redevance principalement calculée sur le volume prélevé. D4 propose une assiette supplémentaire de consommation nette saisonnière. Le législateur doit définir le fait générateur, les redevables, les restitutions admissibles, les exemptions essentielles et le tarif. L'autorisation environnementale du prélèvement demeure indépendante du paiement. [Code de l'environnement, L. 213-10-9, version 2026](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006195231) · [CJUE, Weser, 2015](https://curia.europa.eu/jcms/upload/docs/application/pdf/2015-07/cp150074fr.pdf)
+
+Pour un usage `u`, un sous-bassin `b` et une saison `s`, le volume net vaut `Nᵤᵦₛ = max(0, prélèvement − restitution admissible)`. La restitution admissible est celle qui revient au milieu concerné dans la période utile, avec température et qualité compatibles avec les obligations aval. Le volume taxable vaut `Tᵤᵦₛ = max(0, Nᵤᵦₛ − volume essentiel protégé − volume exclu ou non contrôlable)`. Le scénario central applique 0,40 €/m³ en période estivale et zéro supplément en hiver. L'assiette nationale illustrée ci-dessous atteint 1 500 Mm³ après exclusions, soit `1 500 × 0,40 / 1 000 = 0,600 Md€/an`.
+
+**[Estimation ordre de grandeur] — Dégradation indépendante de 25 % des assiettes.** Le stress porte sur l'assiette du nouveau prélèvement. Les coûts fixes et les allégements déjà promis sont maintenus. Les remboursements de B restent proportionnels à 10 % du produit brut. Les dépenses de B2 suivent automatiquement le produit encaissé.
+
+| Indicateur central puis dégradé | A4 | B1 + B2 | C4 | D4 |
+|---|---:|---:|---:|---:|
+| Assiette centrale | 200 TWh | 100 Mt | 200 TWh | 1 500 Mm³ |
+| Assiette après −25 % | 150 TWh | 75 Mt | 150 TWh | 1 125 Mm³ |
+| Recettes nettes centrales, Md€ | 0,400 | 2,600 | 0,200 | 0,600 |
+| Recettes nettes dégradées, Md€ | 0,300 | 1,700 | 0,150 | 0,450 |
+| Dépenses après ajustement, Md€ | 1,200 | 3,100 | 3,110 | 2,200 |
+| **Solde dégradé, Md€** | **−0,900** | **−1,400** | **−2,960** | **−1,750** |
+| **Financement de remplacement pour préserver le solde central** | **0,100** | **0** | **0,050** | **0,150** |
+| Dividende B par droit après ajustement | — | 39,71 € | — | — |
+
+En B, `75 × 40 / 1 000 − 7,5 × 40 / 1 000 − 1 = 1,700 Md€`. Le dividende baisse de 0,900 Md€, ramenant les dépenses à 3,100 Md€. Le choix de maintenir le dividende initial malgré la baisse d'assiette coûterait 0,900 Md€ de plus et porterait le solde à −2,300 Md€. Cette dernière branche déroge explicitement à la règle de B2.
+
+**Financement de remplacement proposé.** La garantie de continuité relève du budget général et de `12-fiscalite-finances-publiques`. Une ressource illustrative sur une assiette électrique distincte et vérifiée de 250 TWh demanderait `besoin en Md€ × 1 000 / 250`, soit 0,40 €/MWh pour A, 0,20 €/MWh pour C et 0,60 €/MWh pour D. Le maintien exceptionnel du dividende de B imposerait 3,60 €/MWh sur cette même assiette. Sur 4 MWh, les charges annuelles correspondantes sont 1,60 / 14,40 / 0,80 / 2,40 € dans l'ordre A/B/C/D. Le choix recommandé pour D est une garantie nationale des ouvrages hydriques indépendante des recettes d'étiage. L'alternative électrique dégrade le signal d'électrification. En l'absence de vote de remplacement, les déficits dégradés demeurent intégralement visibles.
+
+**[Estimation ordre de grandeur] — Microsimulation distributive annuelle sur douze ménages types.** La simulation croise quatre groupes de déciles et trois localisations. Tous les ménages disposent de deux droits à B2. Le ménage rural utilise une voiture et une chaudière au fioul, le périurbain combine mobilité contrainte et chauffage mixte, l'urbain dense dispose d'alternatives de transport. Les profils décrivent des situations possibles à l'intérieur de chaque groupe. Ils ne constituent pas des moyennes issues de données fiscales individuelles.
+
+Soient `G` les MWh de gaz soumis à la majoration, `T` les tonnes taxées tous combustibles confondus, `E` les MWh électriques éligibles et `W` les m³ estivaux nets taxables après protection des besoins essentiels. Les effets monétaires directs avant TVA et répercussion indirecte valent `A = −2G`, `B = 2 × 52,94 + 5E − 40T`, `C = −G`, `D = −0,40W`. Le signe positif indique un gain de revenu disponible. Les avantages futurs de raccordement, les économies de combustible après investissement et les recettes d'effacement ne sont pas attribués forfaitairement aux ménages.
+
+| Déciles | Localisation | G | T | E | W | A €/an | B €/an | C €/an | D €/an |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| D1–D2 | Rural, voiture et fioul | 0 | 3 | 4 | 0 | 0 | +5,88 | 0 | 0 |
+| D1–D2 | Périurbain dépendant | 2 | 2 | 3 | 0 | −4 | +40,88 | −2 | 0 |
+| D1–D2 | Urbain dense | 1 | 0,5 | 2 | 0 | −2 | +95,88 | −1 | 0 |
+| D3–D5 | Rural, voiture et fioul | 0 | 4 | 5 | 4 | 0 | −29,12 | 0 | −1,60 |
+| D3–D5 | Périurbain dépendant | 3 | 3 | 4 | 3 | −6 | +5,88 | −3 | −1,20 |
+| D3–D5 | Urbain dense | 2 | 1 | 3 | 2 | −4 | +80,88 | −2 | −0,80 |
+| D6–D8 | Rural, voiture et fioul | 0 | 5 | 6 | 12 | 0 | −64,12 | 0 | −4,80 |
+| D6–D8 | Périurbain dépendant | 5 | 4 | 5 | 9 | −10 | −29,12 | −5 | −3,60 |
+| D6–D8 | Urbain dense | 4 | 1,5 | 4 | 6 | −8 | +65,88 | −4 | −2,40 |
+| D9–D10 | Rural, voiture et fioul | 0 | 7 | 8 | 24 | 0 | −134,12 | 0 | −9,60 |
+| D9–D10 | Périurbain dépendant | 7 | 6 | 7 | 18 | −14 | −99,12 | −7 | −7,20 |
+| D9–D10 | Urbain dense | 6 | 2,5 | 6 | 12 | −12 | +35,88 | −6 | −4,80 |
+
+**Contrôle de cohérence micro-macro.** La population synthétique comporte 34 millions de ménages à deux droits, répartis selon les poids de déciles 20 / 30 / 30 / 20 % et les poids territoriaux hypothétiques 15 / 25 / 60 %. Pour toute variable X, `volume national ménages = 34 millions × Σ poids du groupe × poids territorial × X`. Les sommes donnent 100,98 TWh de gaz, 82,96 Mt taxées, 144,50 TWh électriques éligibles et 208,08 Mm³ nets d'eau taxable. Les utilisateurs professionnels et autres redevables complètent les assiettes centrales.
+
+| Réconciliation nationale fictive | Ménages | Autres redevables | Total |
+|---|---:|---:|---:|
+| Gaz A4/C4, TWh | 100,98 | 99,02 | 200,00 |
+| Carbone brut B1, Mt | 82,96 | 17,04 | 100,00 |
+| Remboursements B1, Mt équivalentes | 0 | 10,00 | 10,00 |
+| Électricité allégée B1, TWh | 144,50 | 55,50 | 200,00 |
+| Eau D4, Mm³ nets taxables | 208,08 | 1 291,92 | 1 500,00 |
+
+Le transfert net direct aux ménages de B vaut `3,600 + 144,50 × 5 / 1 000 − 82,96 × 40 / 1 000 = 1,0041 Md€/an`, soit 29,53 €/ménage en moyenne avant arrondi des droits. Les autres redevables acquittent `17,04 × 40 / 1 000 − 0,400 − 55,50 × 5 / 1 000 = 0,0041 Md€` nets. Le gain total des usagers atteint donc 1 Md€, exactement l'allégement électrique financé par le budget. Les 0,400 Md€ restants du déficit de B couvrent administration, pilotage des bâtiments et effacement. Pour A et C, la charge directe simulée des ménages vaut respectivement 0,20196 et 0,10098 Md€. Pour D, elle vaut `208,08 × 0,40 / 1 000 = 0,083232 Md€`.
+
+**Distribution et risques.** Avec deux droits et 4 MWh éligibles, le seuil de gain de B vaut `(105,88 + 20)/40 = 3,147 tonnes`. Dans le scénario dégradé, à exposition individuelle inchangée, le dividende arrondi de deux personnes tombe à 79,42 €. Chaque cellule B perd alors 26,46 €. Le ménage rural D1–D2 passe de +5,88 à −20,58 €, avant adaptation. Une réduction nationale des émissions peut donc pénaliser les ménages qui n'ont pas pu convertir leurs équipements. Un droit non versé supprime 52,94 € supplémentaires au scénario central.
+
+Pour tester la répercussion des coûts professionnels, une hypothèse de transmission de 50 % d'une charge nette professionnelle `F` répartie également sur 34 millions de ménages ajoute `0,50 × F × 1 000 / 34` euros par ménage lorsque F est exprimé en Md€. Pour D, la charge professionnelle de `1 291,92 × 0,40 / 1 000 = 0,516768 Md€` induit ainsi 7,60 €/ménage supplémentaires, avant différenciation par panier alimentaire et consommation industrielle. L'incidence dépend du pouvoir de marché et des possibilités de substitution. Une simulation administrative doit aussi distinguer locataires et propriétaires, nombre réel de droits, chauffage collectif, motorisation, distance domicile-travail et non-recours.
+
+**[Estimation ordre de grandeur] — Bilans hydriques saisonniers de D.** Les quatre ensembles géographiques demandés sont des grands bassins hydrographiques. Chaque ligne représente l'agrégation hypothétique de sous-bassins instrumentés. Les tableaux ne leur attribuent aucun volume observé supplémentaire. La station de Gien fournit seulement un contrôle d'ordre de grandeur du transit. Avec 31 jours, `475 × 86 400 × 31 / 10⁶ = 1 272,24 Mm³` en janvier et `88,9 × 86 400 × 31 / 10⁶ = 238,10496 Mm³` en août. La disponibilité locale dépend des usages et obligations situés en amont et en aval. [HydroPortail, station de Gien–Vieux Pont, synthèse hydrologique](https://hydro.eaufrance.fr/stationhydro/K418001010/synthese)
+
+Pour chaque sous-bassin et saison, la ressource nette mobilisable est définie par `M = apports naturels + déstockage autorisé + transferts entrants − réserves écologiques − obligations aval − recharge obligatoire des retenues − autres usages déjà réservés`. Les apports excluent les restitutions des trois usages simulés afin de ne pas les compter deux fois. Les coefficients de consommation nette supposés sont 80 % pour l'agriculture, 5 % pour le refroidissement et 20 % pour l'eau potable distribuée. Pour des prélèvements bruts `Aᵦ, Rᵦ, Pᵦ`, le besoin net vaut `N = 0,80Aᵦ + 0,05Rᵦ + 0,20Pᵦ`. En refroidissement, le coefficient doit être remplacé par une mesure propre à chaque circuit. Une restitution trop chaude peut rendre un prélèvement irréalisable avant même l'épuisement du volume net.
+
+Les périodes retenues sont avril–septembre pour l'été et octobre–mars pour l'hiver. Les colonnes d'apports et d'obligations représentent des paramètres de bilan agrégés, en Mm³ par saison dans une année type. Le volume mobilisable est leur différence. Les prélèvements des trois usages sont bruts.
+
+| Bassin, été | Apports et déstockage | Réserves et obligations | M mobilisable | Agriculture | Refroidissement | Eau potable | N net | Marge M − N |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Loire-Bretagne | 1 200 | 720 | 480 | 400 | 700 | 400 | 435 | 45 |
+| Rhône-Méditerranée | 1 600 | 1 120 | 480 | 350 | 1 100 | 450 | 425 | 55 |
+| Seine-Normandie | 1 000 | 700 | 300 | 150 | 500 | 550 | 255 | 45 |
+| Adour-Garonne | 1 100 | 550 | 550 | 600 | 100 | 200 | 525 | 25 |
+| **Total été** | **4 900** | **3 090** | **1 810** | **1 500** | **2 400** | **1 600** | **1 640** | **170** |
+
+| Bassin, hiver | Apports et déstockage | Réserves et obligations | M mobilisable | Agriculture | Refroidissement | Eau potable | N net | Marge M − N |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Loire-Bretagne | 2 000 | 1 640 | 360 | 100 | 900 | 450 | 215 | 145 |
+| Rhône-Méditerranée | 2 500 | 2 050 | 450 | 150 | 1 300 | 500 | 285 | 165 |
+| Seine-Normandie | 1 700 | 1 400 | 300 | 50 | 700 | 600 | 195 | 105 |
+| Adour-Garonne | 1 300 | 1 040 | 260 | 100 | 100 | 250 | 135 | 125 |
+| **Total hiver** | **7 500** | **6 130** | **1 370** | **400** | **3 000** | **1 800** | **830** | **540** |
+
+Au total annuel, les sous-bassins simulés disposent de 3 180 Mm³ nets mobilisables pour les usages retenus et consomment 2 470 Mm³ nets. Le solde théorique de 710 Mm³ ne se transfère ni automatiquement entre saisons ni entre bassins. Le scénario suppose des obligations hivernales de recharge et de débit aval élevées. Toute retenue nouvelle doit réintégrer son remplissage, ses pertes d'évaporation et son effet sur les débits de transit.
+
+| Passage du bilan estival à D4, Mm³ sauf recette | Loire-Bretagne | Rhône-Méditerranée | Seine-Normandie | Adour-Garonne | Total |
+|---|---:|---:|---:|---:|---:|
+| Agriculture nette | 320 | 280 | 120 | 480 | 1 200 |
+| Refroidissement net | 35 | 55 | 25 | 5 | 120 |
+| Eau potable nette | 80 | 90 | 110 | 40 | 320 |
+| Usages protégés et volumes non contrôlables | −35 | −40 | −25 | −40 | −140 |
+| **Volume estival taxable** | **400** | **385** | **230** | **485** | **1 500** |
+| **Recette à 0,40 €/m³, Md€** | **0,160** | **0,154** | **0,092** | **0,194** | **0,600** |
+
+Pour assurer la cohérence avec la microsimulation, les 140 Mm³ exclus comprennent 111,92 Mm³ d'eau potable nette protégée et 28,08 Mm³ d'autres consommations exclues ou non mesurables. Une ventilation compatible par bassin des volumes protégés d'eau potable est 28 / 32 / 22 / 29,92 Mm³. Les exclusions professionnelles complémentaires valent 7 / 8 / 3 / 10,08 Mm³. Les volumes restant imposables sont donc 208,08 Mm³ pour les ménages et 1 291,92 Mm³ pour les autres usagers.
+
+**Sécheresse et arbitrage physique.** Une baisse de 20 % de M en été, après maintien des obligations écologiques et aval, laisse 384 / 384 / 240 / 440 Mm³. Les déficits nets locaux atteignent `max(0,N − 0,80M)`, soit 51 / 41 / 15 / 85 Mm³, pour un total de 192 Mm³. Si ces restrictions frappent exclusivement l'irrigation, elles requièrent une baisse brute de `192 / 0,80 = 240 Mm³`, soit 16 % des prélèvements agricoles simulés. Si les volumes ainsi supprimés étaient intégralement taxables, la recette tomberait à `(1 500 − 192) × 0,40 / 1 000 = 0,5232 Md€` et le solde D à −1,6768 Md€. Le stress fiscal de −25 % est plus sévère et couvre également les défauts de mesure et les exonérations supplémentaires.
+
+Pour relier eau et puissance, soit un site thermique consommant hypothétiquement 2 m³ nets par MWh électrique. Une restriction de 1 Mm³ interdit `1 000 000 / 2 = 500 000 MWh`, soit 500 GWh si aucune autre ressource n'est disponible. Sur 500 heures critiques, cela représente 1 GW moyen indisponible. Une perte additionnelle de 4 GW de refroidissement simultanée à la pointe estivale ferait passer les marges A/B/C/D de +4,40 / +3,20 / −4,20 / +3,20 à +0,40 / −0,80 / −8,20 / −0,80 GW avant réserve. Les limites thermiques instantanées des rejets nécessitent un contrôle distinct des volumes saisonniers.
+
+**Gouvernance proposée des projets de territoire pour la gestion de l'eau (PTGE).** Les porteurs de bassin publient avant chaque campagne les apports, retenues, débits réservés, températures, droits aval et plafonds par usage. Les exploitants transmettent des relevés mensuels, puis quotidiens en période de tension. Une restitution est rattachée au point géographique, à l'heure et à la qualité du rejet. Les autorités compétentes arrêtent les restrictions selon les règles applicables. Le scénario politique protège d'abord les obligations écologiques et l'eau potable essentielle, puis répartit les restrictions entre irrigation et refroidissement selon les services menacés et les solutions de remplacement disponibles. Les 90 ouvrages de D3 font l'objet d'un bilan avant et après travaux. Un projet ne peut comptabiliser à la fois le volume stocké, le volume distribué et la consommation nette évitée comme trois gains indépendants.
+
+**[Estimation ordre de grandeur] — C, capacité de raccordement et délai industriel.** Le SDES indique fin 2025 24,1 GW terrestres et 2 GW maritimes. RTE mesure 30,4 GW solaires métropolitains et des progressions annuelles de 0,9 GW terrestres, 0,4 GW maritimes et 5,9 GW solaires. Les différences de périmètre éolien entre les deux séries doivent être conservées dans le contrôle de départ. Le point d'étape de RTE indique, pour les raccordements nécessitant de nouveaux ouvrages et sur l'ensemble des usagers concernés, environ trois ans et demi entre proposition engageante et convention, puis une année jusqu'à la mise à disposition. [SDES, éolien 2026](https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energies-renouvelables/fr/13-eolien) · [RTE, production 2025](https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production) · [RTE, point d'étape réseau 2025, p. 22](https://assets.rte-france.com/prod/public/2025-03/2025-03-point-etape-sddr-2019.pdf#page=22)
+
+| Capacité de C | Terre | Mer | Solaire | Total |
+|---|---:|---:|---:|---:|
+| Parc de départ retenu, GW | 24,1 | 2,0 | 30,4 | 56,5 |
+| Cible 2037, GW | 52,0 | 16,0 | 110,0 | 178,0 |
+| Ajout net nécessaire, GW | 27,9 | 14,0 | 79,6 | 121,5 |
+| **Cadence nette moyenne sur douze ans, GW/an** | **2,325** | **1,167** | **6,633** | **10,125** |
+| Cadence RTE 2025, GW/an | 0,9 | 0,4 | 5,9 | 7,2 |
+| Multiplicateur de cadence | 2,58 | 2,92 | 1,12 | 1,41 |
+| File simultanée à instruire sur 4,5 ans, GW | 10,463 | 5,250 | 29,850 | 45,563 |
+| Capacité brute à programmer avec 20 % d'échec, GW/an | 2,906 | 1,458 | 8,292 | 12,656 |
+
+La file illustrative vaut `cadence nette × 4,5`. La capacité à programmer vaut `cadence nette / 0,80`, avant remplacements des parcs retirés. Une file de projets ne garantit aucune puissance raccordée. À 4 Md€/an de réseaux, le ratio d'investissement est `4 / 10,125 = 0,395 Md€/GW net`, soit environ 395 €/kW, sous hypothèse extrême d'affectation intégrale aux nouveaux parcs. Si 40 % des investissements servent au renouvellement et aux autres usages, le ratio disponible tombe à `2,4 / 10,125 = 0,237 Md€/GW`. Le coût réel dépend de la distance, de la mutualisation, de la tension et des renforcements amont. Les puissances de raccordement de parcs ne s'additionnent pas directement à la capacité ferme de transport interrégional.
+
+Un retard de deux années pendant lesquelles les ajouts resteraient aux cadences RTE 2025 laisserait dix années pour installer `(27,9 − 2 × 0,9)/10 = 2,61 GW/an` terrestres, `(14 − 2 × 0,4)/10 = 1,32 GW/an` maritimes et `(79,6 − 2 × 5,9)/10 = 6,78 GW/an` solaires. Si les deux années perdues ne sont jamais rattrapées, la production annuelle manquante à l'horizon cible vaut `2 × [(2,325 − 0,9) × 2 + (14/12 − 0,4) × 3,5 + (79,6/12 − 5,9) × 1,2] = 12,827 TWh` environ. Elle doit être retranchée des 628 TWh théoriques et des 362 TWh renouvelables. Les retraits programmatiques de C sont alors différés jusqu'à vérification du remplacement, sous réserve des arrêts imposés par la sûreté.
+
+**(c) Arbitrages et conditions de décision.** A4 et C4 concentrent une charge sur les consommateurs de gaz captifs. B protège davantage les ménages peu fossiles, tout en laissant subsister des pertes importantes à revenu identique selon le lieu de résidence. D rend financièrement visibles les usages consommant de l'eau en période critique, avec un conflit direct entre autonomie agricole, disponibilité électrique et protection des milieux. Les assiettes simulées doivent être rapprochées des déclarations fiscales et des compteurs avant tout engagement irréversible. L'absence de mesure suffisante dans un bassin ramène sa recette D4 à zéro et déclenche la garantie nationale prévue. Pour C, la décision de fermeture reste liée à la puissance effectivement livrée après réception des ouvrages et à l'essai de la réserve longue.
 
 ### 6.2. Interdépendances intersectorielles
 

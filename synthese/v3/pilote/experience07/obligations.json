@@ -1,0 +1,2576 @@
+{
+  "donnees": {
+    "fiches": {
+      "F01": {
+        "candidatures": {
+          "AE": "Le retour au droit commun des projets renouvelables dérogatoires et la réaffectation des économies à plusieurs usages nucléaires privilégient ces usages aux dépens des projets bénéficiant d’exceptions. La série nucléaire et la majoration de l’accise sur le gaz ne retirent aucune dérogation à un projet renouvelable même rentable. Le déploiement de petits réacteurs ouvre aussi une filière distincte des six EPR2. L’offre de contrats de trois à cinq ans aux entreprises leur donne un horizon contractuel que les engagements industriels préalables à une réservation de capacité ne garantissent pas. Le prix et son porteur de risque restent inconnus.",
+          "AR": "Le retour des projets renouvelables dérogatoires au droit commun et l’affectation des économies à plusieurs usages nucléaires privilégient les bénéficiaires nucléaires aux dépens des projets avantagés. La bonification du prêt et la majoration de l’accise sur le gaz ne retirent pas les avantages d’un projet dérogatoire. Le déploiement de petits réacteurs ouvre aussi une filière distincte de la série de six EPR2. Les contrats d’entreprise ne précisent pas qui supporterait le risque de prix.",
+          "GE": "Deux règles autonomes établies et irréductibles figurent dans M02 : (1) le retour au droit commun (prix du marché et règles d’urbanisme) des projets renouvelables dérogatoires, et (2) le déploiement de petits réacteurs aux côtés des EPR financé par ces économies réaffectées. Bénéficiaires : filière nucléaire (EPR, petits réacteurs, prolongation, déchets) et budget public. Perdants : porteurs de projets renouvelables bénéficiant de prix ou de règles d’urbanisme dérogatoires. Contrainte et sacrifice : abandon des régimes dérogatoires d’accélération ENR au profit du redéploiement nucléaire diversifié (sans clé de répartition chiffrée). Meilleure combinaison existante : renouvellement-nucleaire-en-serie (6 EPR2 financés par accise gaz ou budget général, sans petits réacteurs ni suppression des dérogations ENR) ; aucune combinaison coexistante des variantes n’impose ce retour au droit commun (contrats-flexibilite s’y oppose sur les contrats longs ENR et les EPR2). Cas décisifs : un projet ENR sollicitant une dérogation d’urbanisme ou de prix est renvoyé au droit commun par F01, et un programme de petits réacteurs est lancé par F01, contrairement à toute variante existante. M03 reste trop incomplet (prix et lien UE inconnus) pour fonder à lui seul une règle décisive.",
+          "GR": "Deux règles autonomes établies et irréductibles ressortent de M02, non réfutées par M01 ni M03. 1) Retour au droit commun des projets renouvelables dérogeant aux prix du marché ou aux règles d’urbanisme : bénéficiaires = budget public et usages nucléaires bénéficiaires des économies ; perdants = porteurs de projets renouvelables dérogatoires ; contrainte = suppression des régimes dérogatoires de prix et d’urbanisme ; sacrifice = soutien public et facilités d’implantation des ENR ; meilleure combinaison existante = renouvellement-nucleaire-en-serie + dividende-climatique ; cas différent = un projet ENR sollicitant une dérogation tarifaire ou d’urbanisme se la voit refuser et revient au droit commun. 2) Déploiement immédiat de petits réacteurs (SMR) : bénéficiaires = filière des petits réacteurs ; perdants = financeurs/projets ENR dont les économies sont réaffectées ; contrainte = financement non ventilé ; sacrifice = report des nouveaux projets après la série engagée ; meilleure combinaison existante = renouvellement-nucleaire-en-serie + dividende-climatique (qui ne lancent pas de SMR et conditionnent l’après-série aux besoins observés) ; cas différent = lancement de petits réacteurs dès à présent. M01 et M03 restent trop incomplets (conditions et prix inconnus) pour fonder seuls une règle distincte."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M01": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [
+                "instrument"
+              ],
+              "Gemini": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "R": [
+                "label",
+                "q",
+                "parts",
+                "instrument"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "multiple",
+              "alternative": "multiple",
+              "avis": [
+                "M",
+                "M"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "multiple",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "R"
+                ],
+                "G": [
+                  "R",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          },
+          "M02": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "instrument"
+              ],
+              "E": [
+                "q",
+                "parts",
+                "nb"
+              ],
+              "Gemini": [
+                "q",
+                "parts",
+                "instrument",
+                "nb"
+              ],
+              "R": [
+                "nb"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                false
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "D",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "E",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "compression",
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F02": {
+        "candidatures": {
+          "AE": "La sortie des fossiles et le tout renouvelable imposent aux producteurs non renouvelables une échéance que la majorité renouvelable électrique de 2037 laisse ouverte. L’arrêt des EPR2 et le plafond de 60 ans avec sortie en 2060 contraignent même un réacteur durablement apte, là où le retrait conditionné au remplacement peut attendre. La gratuité des besoins essentiels pour tous les ménages et le tarif au coût pour les publics désignés protègent aussi un ménage qui consomme peu sans dépendre du produit carbone, au prix de recettes tarifaires à couvrir par un payeur inconnu. Le pôle associant EDF et les coopératives et la reprise d’Engie transfèrent à l’État le contrôle jusque-là détenu par les propriétaires, ce qu’aucune combinaison de contrats et de pouvoirs territoriaux ne réalise. Les objectifs maritimes et l’expérimentation publique avant attribution ajoutent des obligations de planification et d’étude absentes de la seule coordination des raccordements.",
+          "AR": "La sortie intégrale des fossiles puis le renouvelable intégral contraignent les autres producteurs au-delà de la majorité électrique de 2037. L’arrêt des EPR2 et les échéances de fermeture font céder la poursuite du nucléaire même techniquement possible. La renégociation et le remplacement vérifié ne garantissent pas ces échéances. Le tarif au coût protège aussi les entreprises et collectivités, la gratuité essentielle bénéficie à tous les ménages aux dépens de recettes tarifaires, payeur final inconnu. L’offre prévisible et le dividende ne garantissent ni ce prix ni une tranche gratuite. La reprise d’Engie par l’État et l’association d’EDF et des coopératives déplacent la propriété et le pouvoir d’organisation que les contrats de flexibilité laissent ouverts.",
+          "GE": "Quatre règles autonomes établies et irréductibles émergent dans F02 : (1) M05 impose un plafond strict de 60 ans par réacteur et une sortie du nucléaire en 2060 même si des réacteurs restent techniquement aptes, sans condition de disponibilité vérifiée du remplacement (bénéficiaires : sortie définitive du risque nucléaire ; perdants : exploitant et usagers exposés en cas de remplacement non raccordé ; contraire à contrats-flexibilite qui subordonne chaque fermeture au remplacement vérifié) ; (2) M04 fixe la sortie des fossiles avant/en 2050 et 100 % d’ENR au plus tard en 2060 avec 45 GW d’éolien en mer et 5 GW d’hydrolien en 2050, au-delà des 57,6 % en 2037 de contrats-flexibilite ; (3) M06 rétablit des tarifs réglementés fondés sur les coûts de production pour particuliers, entreprises, collectivités et bailleurs sociaux, avec première quantité gratuite pour les besoins essentiels de tous les ménages (bénéficiaires : ménages et usagers ; perdants : fournisseurs de marché et financeurs non précisés de la tranche gratuite) ; (4) M07 crée un pôle public de l’énergie avec EDF et les coopératives locales et renationalise Engie (bénéficiaires : puissance publique, EDF, coopératives ; perdants : actionnaires privés d’Engie). Aucune combinaison coexistante des quatre variantes ne reproduit ces règles, qui décident autrement sur une centrale apte à 60 ans sans remplacement prêt, sur une facture de besoins essentiels gratuite et sur la propriété publique d’Engie.",
+          "GR": "Plusieurs règles autonomes établies et irréductibles coexistent de manière cohérente dans F02 sans se réfuter. 1) Fermeture des réacteurs existants au plus tard à 60 ans et sortie du nucléaire en 2060 même s’ils sont techniquement aptes (M05) : bénéficiaire = sortie garantie du nucléaire ; perdant = exploitant nucléaire et sécurité d’approvisionnement si le remplacement manque ; contrainte = plafond impératif de 60 ans ; sacrifice = maintien conditionné au remplacement vérifié (contrats-flexibilite) et capacité nucléaire apte ; cas différent = un réacteur de 60 ans sûr ferme même sans remplacement raccordé. 2) Trajectoire 100 % ENR au plus tard en 2060, sortie des fossiles (avant 2050/2050), 45 GW éolien mer + 5 GW hydrolien en 2050 et expérimentation d’études de viabilité des sites par l’État avant attribution (M04) : bénéficiaires = filières ENR et candidats déchargés des études préalables ; perdants = filières fossiles/nucléaire et budget public pour les études ; contrainte = calendrier impératif et prise en charge publique préalable ; sacrifice = mix partiel 57,6 % en 2037 ou signal-prix libre. 3) Tarifs réglementés fondés sur les coûts de production pour tous les acteurs avec première quantité gratuite pour les besoins essentiels de tous les ménages (M06) : bénéficiaires = ménages (socle gratuit) et consommateurs au coût ; perdants = fournisseurs de marché et financeurs non désignés ; contrainte = tarification administrée et gratuité universelle ; sacrifice = prix de marché et signal-prix marginal. 4) Pôle public de l’énergie avec EDF, coopératives locales et renationalisation d’Engie (M07) : bénéficiaire = maîtrise publique/coopérative ; perdants = actionnaires privés d’Engie et opérateurs concurrents ; contrainte = rachat d’Engie ; sacrifice = concurrence capitalistique. Meilleure combinaison existante : contrats-flexibilite + chaleur-collective-et-eau, qui ne couvre aucune de ces quatre règles."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [
+            "r1"
+          ],
+          "Gemini": [],
+          "R": [
+            "r1"
+          ]
+        },
+        "mesures": {
+          "M04": {
+            "avis": [
+              {
+                "AE": "R",
+                "AR": "E",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "q",
+                "parts"
+              ],
+              "E": [
+                "nb"
+              ],
+              "Gemini": [
+                "nb"
+              ],
+              "R": [
+                "q",
+                "parts",
+                "nb"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "R"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "compression",
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          },
+          "M05": {
+            "avis": [
+              {
+                "AE": "R",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "E",
+                "AR": "E",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "instrument"
+              ],
+              "E": [
+                "label",
+                "q",
+                "parts",
+                "instrument"
+              ],
+              "Gemini": [],
+              "R": [
+                "label",
+                "q",
+                "parts"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "D",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "V",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "compression",
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "compression",
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "R",
+          "E",
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F03": {
+        "candidatures": {
+          "AE": "Les exploitants hydroélectriques en place reçoivent un titre de 70 ans tandis que des tiers accèdent par enchères à au moins 40 % des capacités. Les adjudications transfrontalières et la coordination de l’eau ne confèrent ni ce titre ni cet accès, même si un tiers demande à exploiter directement un ouvrage. La suspension des nouveaux appels d’offres jusqu’à hausse de demande, le traitement des procédures sans attributaire et le retrait des avantages photovoltaïques après promulgation privilégient les engagements antérieurs et la viabilité autonome aux dépens des nouveaux projets aidés, avec maintien des soutiens spécifiques outre-mer. Le calendrier territorial des parcs ne produit pas ce tri. La fixation initiale de 80 ans sous contrôle de sûreté engage en outre une trajectoire que la seule conservation des unités aptes ne fixe pas.",
+          "AR": "Les exploitants hydroélectriques en place obtiennent la continuité du titre pendant 70 ans, les tiers accèdent par enchères à au moins 40 % des capacités aux dépens de l’exclusivité commerciale des premiers. L’ouverture des adjudications transfrontalières ne garantit aucun de ces deux droits. La suspension des appels d’offres jusqu’à hausse de la demande, le sort des procédures sans attributaire et le retrait des avantages des nouvelles installations privilégient les engagements acquis et les projets autonomes aux dépens des nouveaux bénéficiaires, avec maintien des soutiens spécifiques outre-mer. Le calendrier territorial des parcs ne produit pas ce tri. L’objectif nucléaire demeure conditionné à la sûreté.",
+          "GE": "Trois règles autonomes établies et irréductibles figurent dans F03 : (1) M09 remplace les concessions hydroélectriques par des autorisations de 70 ans pour les exploitants actuels et ouvre au moins 40 % des capacités à des tiers par enchères de droits virtuels (bénéficiaires : exploitants en place pour le titre de 70 ans et tiers acheteurs pour l’accès commercial ; perdants : concurrents écartés de l’exploitation physique et exploitants en place perdant l’exclusivité commerciale sur au moins 40 % ; aucune variante n’aborde le régime hydroélectrique, cas décisif : échéance d’une concession) ; (2) M08 fixe dès le départ un horizon de 80 ans pour le parc nucléaire existant sous contrôle décennal et avis de l’autorité de sûreté après 60 ans, au-delà de l’horizon 2037 de renouvellement-nucleaire-en-serie et sans équivalent planifié dans dividende-climatique ; (3) M10 instaure un moratoire sur les nouveaux appels d’offres PV et éoliens en mer jusqu’à nette hausse de la demande et retire les avantages fiscaux/tarifaires aux nouvelles installations solaires métropolitaines non autonomes tout en maintenant engagements antérieurs et soutiens outre-mer (bénéficiaires : budget public et outre-mer protégé ; perdants : nouveaux projets PV/éoliens en mer dépendant d’aides en demande stagnante). Aucune combinaison coexistante des quatre variantes ne reproduit ces trois règles.",
+          "GR": "Deux ensembles de règles autonomes établies et irréductibles ressortent de F03, sans contradiction avec M08. 1) Remplacement des concessions hydroélectriques par des autorisations de 70 ans pour les exploitants actuels assorti d’enchères de droits de production virtuels ouvrant au moins 40 % des capacités à des tiers (M09) : bénéficiaires = exploitants en place (stabilité du titre physique 70 ans) et tiers acheteurs (accès commercial à 40 %) ; perdants = candidats concurrents à l’exploitation physique et exploitants en place sur l’exclusivité commerciale ; contrainte = attribution sans mise en concurrence physique mais ouverture virtuelle minimale de 40 % ; sacrifice = concurrence sur le titre physique vs exclusivité commerciale ; meilleure combinaison existante = dividende-climatique + chaleur-collective-et-eau (aucune règle sur l’hydroélectricité) ; cas différent = à l’échéance d’une concession, l’exploitant reçoit une autorisation de 70 ans et met aux enchères 40 % de droits virtuels. 2) Suspension des nouveaux appels d’offres PV et éoliens en mer jusqu’à nette hausse de la demande, déclaration d’infructuosité des appels d’offres sans attributaire et retrait des avantages fiscaux et tarifaires pour les nouvelles installations solaires tout en honorant les engagements antérieurs, en autorisant les projets autonomes et en maintenant l’outre-mer (M10) : bénéficiaires = budget public, projets autonomes et outre-mer ; perdants = nouveaux projets métropolitains PV/éolien en mer subventionnés et candidats d’AO sans attributaire ; contrainte = seuil de hausse nette de la demande ; sacrifice = déploiement ENR soutenu par contrats publics (contrats-flexibilite) ; cas différent = un appel d’offres PV sans attributaire est déclaré infructueux et un projet solaire métropolitain non autonome perd tout avantage fiscal ou tarifaire."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M08": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "E",
+                "GE": "R",
+                "GR": "E"
+              },
+              {
+                "AE": "R",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "E": [],
+              "Gemini": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "R": [
+                "q",
+                "parts"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "multiple",
+              "alternative": "multiple",
+              "avis": [
+                "M",
+                "M"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "multiple",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "R"
+                ],
+                "G": [
+                  "R",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle"
+              ],
+              "AR": [
+                "condition_residuelle"
+              ],
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle"
+              ]
+            }
+          },
+          "M09": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [
+                "instrument"
+              ],
+              "R": [
+                "instrument"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "abstention",
+              "alternative": "abstention",
+              "avis": [
+                "A",
+                "A"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "abstention",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F04": {
+        "candidatures": {
+          "AE": "Le lancement de huit unités en plus des six engage une nouvelle tranche au profit de la filière de construction. La série initiale peut être entièrement engagée sans cette tranche, tandis que le dividende attend les besoins observés et la chaleur collective examine les projets site par site. Les risques financiers de la tranche restent sans payeur établi. Le renforcement du prix carbone à la frontière privilégie les industries qui réduisent leurs émissions face aux concurrents qui ne les réduisent pas. L’articulation du barème national avec les quotas ne garantit pas cette protection à la frontière. Le plan des deux filières locales ne suffit pas à établir une règle supplémentaire de livraison ou d’aide.",
+          "AR": "L’engagement d’une tranche supplémentaire réserve des constructions au-delà de la série existante. L’examen ultérieur selon les besoins ou par site ne commande pas ces huit unités. La tarification à la frontière privilégie les industries qui réduisent leurs émissions face aux concurrents qui ne les réduisent pas. La coordination des quotas et du supplément national ne garantit pas cette protection à l’importation. L’association des collectivités et agriculteurs ne détermine pas les droits de livraison de chaleur.",
+          "GE": "M13 établit une règle autonome et irréductible absente des quatre variantes : renforcer la tarification du carbone aux frontières européennes pour protéger les industries qui réduisent leurs émissions face aux concurrents qui ne les réduisent pas. Bénéficiaires : industries européennes engagées dans la décarbonation. Perdants : concurrents extérieurs carbonés et acheteurs de biens importés carbonés. Contrainte et sacrifice : recours à une tarification commerciale aux frontières de l’UE renchérissant les importations carbonées pour prévenir la concurrence déloyale. Meilleure combinaison existante : dividende-climatique (barème national, ETS1/ETS2 et remboursements sectoriels internes) ne comporte aucun ajustement carbone aux frontières ; aucune combinaison coexistante des variantes ne protège l’industrie par tarification frontalière. Cas décisif : face à un concurrent extra-européen non décarboné, M13 taxe le carbone à la frontière européenne là où dividende-climatique n’agit que par barème interne et remboursements sectoriels. M11 (lancement immédiat de huit EPR supplémentaires portant le total à quatorze, sans condition de besoins observés ni examen site par site) diverge en volume et calendrier mais reste muet sur ses modalités, et M12 est muet sur la mise en œuvre et le financement (insuffisants seuls).",
+          "GR": "Deux règles distinctes ressortent de F04 sans contradiction interne, tandis que M12 reste trop indéterminé (mise en œuvre et financement absents). 1) Lancement dès à présent de huit EPR en complément des six déjà prévus, soit quatorze au total (M11) : bénéficiaire = filière nucléaire et capacité pilotable à long terme ; perdant = financeurs/budget exposés à un engagement massif supplémentaire avant livraison ; contrainte = engagement immédiat au-delà de la série de six ; sacrifice = réversibilité et conditionnement des commandes post-série aux besoins observés (dividende-climatique) ou à l’examen site par site (chaleur-collective-et-eau) ; meilleure combinaison existante = renouvellement-nucleaire-en-serie + dividende-climatique ; cas différent = F04 engage huit nouveaux EPR supplémentaires sans attendre le retour d’expérience de la série de six. 2) Renforcement de la tarification carbone aux frontières européennes pour protéger les industries qui décarbonent face aux concurrents qui ne réduisent pas leurs émissions (M13, bien que sans taux ni modalités précisés) : bénéficiaires = industries décarbonantes ; perdants = importateurs et concurrents hors UE fortement émetteurs ; contrainte = décision à l’échelle européenne ; sacrifice = coût des importations carbonées ; meilleure combinaison existante = dividende-climatique (qui coordonne le barème national avec ETS1/ETS2 sans mécanisme frontalier renforcé) ; cas différent = hausse de la protection tarifaire carbone aux frontières face aux importations non décarbonées."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M11": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "E"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          },
+          "M12": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "distinct",
+              "alternative": "distinct",
+              "avis": [
+                "?",
+                "N"
+              ],
+              "bascule": [
+                true,
+                true
+              ],
+              "direct": "abstention",
+              "infere": [
+                true,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "R",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F05": {
+        "candidatures": {
+          "AE": "Le monopole de production et de distribution réserve ces activités à EDF aux dépens des autres opérateurs. La sortie du système européen de fixation du prix et la garantie nationale réglementée et contractuelle privilégient les usagers au tarif annoncé même si le coût dépasse ce prix, avec porteur de perte inconnu. Une offre prévisible et des adjudications ouvertes ne confèrent ni exclusivité à EDF ni garantie nationale. Le remplacement accéléré par EPR2 et petits réacteurs modulaires français réserve aussi une place à une filière que les six EPR2 seuls peuvent laisser entièrement de côté. La suppression des aides à l’installation ne fournit pas à elle seule de règle de remplacement.",
+          "AR": "L’exclusivité de production et de distribution au profit d’EDF écarte les producteurs et distributeurs concurrents. La sortie de la fixation européenne et la garantie nationale de prix protègent les acheteurs, débiteur du différentiel inconnu. L’offre prévisible et les contrats longs avec adjudications ouvertes ne garantissent ni cette exclusivité ni ce tarif en cas de hausse. Le remplacement par un programme associant EPR2 et petits réacteurs français réserve aussi une place à une filière absente de la série de six. Le retrait des aides à l’installation ne fixe pas seul de règle de remplacement.",
+          "GE": "Deux règles autonomes établies et irréductibles émergent dans F05 : (1) M14 impose la sortie du mécanisme européen de fixation des prix, le rétablissement du monopole de production et de distribution d’EDF et un tarif national réglementé garanti contractuellement à 110 €/MWh (bénéficiaires : consommateurs d’électricité et EDF ; perdants : producteurs/fournisseurs concurrents évincés et financeurs non précisés d’un écart éventuel de coût ; contrainte et sacrifice : rupture avec le marché européen de l’électricité et la concurrence pour garantir un tarif national administré ; aucune variante ni combinaison coexistante n’adopte ce régime, toutes opérant dans le cadre européen ; cas décisif : prix européen supérieur à 110 €/MWh ou accès d’un producteur concurrent) ; (2) M15 associe l’accélération des EPR2 au déploiement de petits réacteurs modulaires français pour remplacer les centrales en fin de vie (bénéficiaires : filière nucléaire française EPR2 et SMR ; perdants : concurrents étrangers et filières alternatives ; aucune variante ne prévoit de SMR français ni d’accélération sans conditions de poursuite). M16 constitue une suppression d’aides sans règle de remplacement et ne fonde pas à elle seule une règle de niveau 2.",
+          "GR": "Deux règles autonomes établies et irréductibles ressortent de F05 sans contradiction interne (M16 seul étant une suppression d’aides sans règle de remplacement sur les ENR). 1) Sortie du mécanisme européen de fixation des prix de l’électricité, rétablissement du monopole de production et de distribution d’EDF et garantie contractuelle/réglementée d’un tarif national à 110 €/MWh visant une division par deux du prix dès la première année (M14) : bénéficiaires = consommateurs nationaux et EDF (monopole) ; perdants = producteurs/fournisseurs concurrents, marché européen intégré et EDF/État en cas de coût supérieur à 110 €/MWh ; contrainte = monopole légal de production/distribution, sortie du mécanisme UE et plafond tarifaire garanti ; sacrifice = concurrence électrique et règles du marché européen ; meilleure combinaison existante = renouvellement-nucleaire-en-serie + dividende-climatique (qui restent dans le cadre européen et sans monopole EDF ni tarif garanti à 110 €/MWh) ; cas différent = prix de gros européen supérieur à 110 €/MWh où F05 applique le tarif national garanti sous monopole EDF. 2) Déploiement de petits réacteurs modulaires français pour remplacer les centrales en fin de vie (M15) : bénéficiaire = filière SMR française ; perdants = concurrents non français et financeurs non désignés ; contrainte = origine nationale (« français ») et lancement de SMR ; sacrifice = neutralité d’origine/contrôle européen des aides et report après la série engagée ; cas différent = choix d’un SMR français face à un projet étranger ou au report après la série EPR2."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M15": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [
+                "q",
+                "parts",
+                "nb"
+              ],
+              "R": [
+                "q",
+                "parts",
+                "nb"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "D",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "E"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F06": {
+        "candidatures": {
+          "AE": "La réduction des taxes par litre de carburant donne aux acheteurs un allégement lié au volume acheté aux dépens des recettes fiscales. Même avec une baisse de l’accise électrique et un dividende indépendant de la consommation future, un litre supplémentaire n’ouvre pas dans la référence ce droit à réduction des taxes sur les carburants. La différence porte sur l’assiette et le lien à la consommation. La suppression électrique seule, l’arrêt des soutiens dont le critère de défaillance reste ouvert et le retrait de l’ordre de mérite sans règle de remplacement ne suffisent pas à établir d’autres visions autonomes.",
+          "GR": "Une règle fiscale autonome établie et irréductible justifie true dans F06 : la réduction de 40 centimes par litre des taxes sur les carburants (M18). Bénéficiaires : consommateurs de carburants ; perdants : recettes budgétaires publiques et signal-prix carbone sur les fossiles ; contrainte : baisse uniforme de 40 c/L ; sacrifice : incitation fiscale à la sortie des carburants fossiles et recettes publiques ; meilleure combinaison existante : dividende-climatique (qui augmente au contraire le prix du carbone sur les produits fossiles) et renouvellement-nucleaire-en-serie / contrats-flexibilite (qui majorent l’accise gaz) ; cas différent : face au coût des carburants, F06 réduit directement les taxes sur les carburants fossiles de 40 c/L là où aucune variante ne baisse la fiscalité fossile. Aucune décision voisine de F06 ne réfute M18. En revanche, M20 (suppression de l’ordre de mérite expressément sans règle de remplacement), M19 (suppression d’aides sans règle de remplacement et avec contradiction ouverte sur « défaillantes ») et M17 (suppression d’accise sans financement de remplacement, dans le prolongement de la baisse d’accise électrique de dividende-climatique) ne suffisent pas à eux seuls à fonder une règle de niveau 2."
+        },
+        "ecarts": {
+          "Codex": [
+            "niveau2"
+          ],
+          "E": [
+            "niveau2"
+          ],
+          "Gemini": [
+            "r1",
+            "niveau2"
+          ],
+          "R": [
+            "r1",
+            "niveau2"
+          ]
+        },
+        "mesures": {
+          "M19": {
+            "avis": [
+              {
+                "AE": "R",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "E",
+                "AR": "V",
+                "GE": "R",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "instrument"
+              ],
+              "E": [
+                "instrument"
+              ],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                true,
+                false
+              ],
+              "admis": "abstention",
+              "alternative": "abstention",
+              "avis": [
+                "A",
+                "A"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "abstention",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          }
+        },
+        "tiers": [
+          "R",
+          "E",
+          "Codex",
+          "Gemini",
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F07": {
+        "candidatures": {
+          "AE": "Le report fixe avec durée de 45 ans fait supporter aux futurs retraités l’effort visant à préserver cotisations et pensions, avec protection des carrières longues et de la mauvaise santé. La règle démographique de vie-active-prolongee ne commande aucun report sans gain de longévité et sa cotisation supplémentaire ne reproduit pas ce choix. Le mandat de négocier les critères de pénibilité donne aussi aux partenaires sociaux un rôle distinct du recours individuel prévu par cette variante. Enfin, la dotation publique individuelle au premier emploi bénéficie à chaque Français aux frais de l’État, même sans cotisation professionnelle préalable. Ni le complément collectif ni le crédit remboursable limité à la cotisation acquittée ne procurent ce capital initial.",
+          "AR": "Fixer 65 ans et 45 ans de cotisation pour préserver cotisations et pensions impose aux actifs non protégés une prolongation même sans gain de longévité. La règle démographique et ses dérogations ne reproduisent pas ce choix. Doter chaque Français de 500 € publics au premier emploi ouvre aussi un droit individuel aux dépens de l’État indépendamment de la cotisation professionnelle et du crédit remboursable. L’obligation de financer le complément collectif reste inconnue.",
+          "GE": "Deux règles autonomes établies et irréductibles coexistent : (1) M21 relève de façon fixe l’âge à 65 ans et la durée à 45 ans en moins de dix ans pour protéger les actifs contre toute hausse de cotisation et les retraités contre une baisse de pension, aux dépens des actifs travaillant plus longtemps (hors mauvaise santé, carrières longues et pénibilité à négocier) ; meilleure combinaison existante : vie-active-prolongee, qui n’indexe l’âge que sur deux tiers des gains d’espérance de vie plafonnés à 12 mois, n’allonge pas la durée à 45 ans et lève 2 % de cotisation ; cas discriminant : si l’espérance de vie stagne ou pour un actif entré à 22 ans, M21 impose 65 ans et 45 annuités sans hausse de cotisation alors que vie-active-prolongee maintient l’âge et la durée tout en prélevant 2 %. (2) M23 ouvre un PER individuel à chaque Français doté de 500 € par l’État au premier emploi (bénéficiaires : primo-entrants, y compris hors salariat couvert ; perdant : budget de l’État et épargnants exposés au risque de marché) ; meilleure combinaison : vie-active-prolongee (cotisations sur paie sans dotation publique initiale) ; cas discriminant : un primo-entrant reçoit immédiatement 500 € de capital public dès le premier emploi sous M23. M22 reste trop incomplète (obligation, taux et répartition inconnus) pour fonder seule une règle N2. M21, M22 et M23 portent sur des piliers distincts et ne se réfutent pas.",
+          "GR": "Deux règles autonomes irréductibles. 1) M21: report ferme de l’âge à 65 ans et de la durée de cotisation à 45 ans en moins de dix ans pour équilibrer la répartition sans hausse des cotisations ni baisse des pensions (bénéficiaires: actifs évitant une hausse de cotisations, retraités actuels, personnes en mauvaise santé et carrières longues protégées; perdants: assurés en bonne santé hors carrières longues devant travailler jusqu’à 65 ans/45 ans; contrainte: relèvement fixe; sacrifice: durée de travail allongée; meilleure combinaison: vie-active-prolongee dont l’âge dépend de l’espérance de vie et qui prélève +2 % sans allonger la durée; cas frontière: si l’espérance de vie stagne, vie-active-prolongee laisse l’âge inchangé et la durée à 43 ans tout en prélevant +2 %, tandis que M21 porte l’âge à 65 ans et la durée à 45 ans sans hausse de cotisations). 2) M23: dotation publique de 500 € versée par l’État au premier emploi sur un plan d’épargne retraite individuel ouvert à chaque Français (bénéficiaires: primo-actifs français; perdants: budget de l’État/contribuables; meilleure combinaison: vie-active-prolongee qui passe par une cotisation sur la paie; cas frontière: versement de 500 € par l’État dès le premier emploi absent des variantes). M22 et M23 ne réfutent pas M21; M22 reste lacunaire sur ses paramètres et ne fonde pas à elle seule niveau2."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [
+            "r1"
+          ],
+          "R": [
+            "r1"
+          ]
+        },
+        "mesures": {
+          "M21": {
+            "avis": [
+              {
+                "AE": "R",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "nb"
+              ],
+              "E": [
+                "nb"
+              ],
+              "Gemini": [
+                "r5",
+                "nb"
+              ],
+              "R": [
+                "r5"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "distinct",
+              "alternative": "unique",
+              "avis": [
+                "N",
+                "N"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "E"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle",
+                "mixte"
+              ]
+            }
+          },
+          "M22": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "R"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          }
+        },
+        "tiers": [
+          "R",
+          "Gemini",
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F08": {
+        "candidatures": {
+          "AE": "Le calcul universel sur la durée avec décote et surcote laisse partir sans plancher d’âge, au prix d’une pension modulée. Les deux variantes d’âge conservent une borne pour celui qui veut partir plus tôt. Le plan dès la naissance et l’avantage aux ascendants privilégient une accumulation familiale précoce au prix d’une dotation et de recettes fiscales abandonnées, même avant tout emploi. L’orientation vers l’innovation française privilégie ces entreprises dans l’allocation de l’épargne sans quota établi. La gestion professionnelle diversifiée ne leur réserve pas cette priorité. Enfin le partage obligatoire par moitié protège une disponibilité immédiate tout en imposant aux salariés une immobilisation même s’ils souhaitent tout percevoir. La cotisation sur la paie ne reproduit ni cette assiette ni ce choix.",
+          "AR": "La durée cotisée avec décote et surcote remplace le verrou d’âge pour tous, au bénéfice notamment d’une carrière précoce et au risque d’une pension réduite pour une carrière courte. Les deux variantes d’âge conservent un seuil. La dotation à la naissance, les abondements familiaux fiscalement favorisés et le blocage jusqu’à la retraite privilégient l’épargne précoce et l’innovation française, notamment l’IA souveraine, au prix de liquidité et de recettes fiscales, sans quota établi. La gestion professionnelle diversifiée et son crédit salarial ne donnent pas ces droits à un enfant sans emploi. L’affectation obligatoire de la moitié de la participation et de l’intéressement sacrifie la disponibilité immédiate des salariés sur cette fraction, même sans hausse de paie. Aucune combinaison ne l’impose.",
+          "GE": "Trois règles autonomes établies et irréductibles coexistent : (1) M24 supprime tout âge légal au profit de la seule durée cotisée avec décote/surcote (bénéficiaires : carrières précoces atteignant leur durée tôt ; perdants : carrières tardives ou hachées subissant décote ou départ tardif ; meilleure combinaison : retraite-soixante-deux-ans ou vie-active-prolongee, qui maintiennent toutes deux un âge légal ; cas discriminant : un actif ayant commencé à 17 ans part à taux plein avant 62 ans sans dérogation spécifique sous M24). (2) M25 crée un plan de capitalisation ouvert par l’État à chaque naissance avec 1 000 € et abondements familiaux avantagés fiscalement, orienté vers l’innovation française/IA souveraine (bénéficiaires : nouveau-nés et entreprises innovantes françaises ; perdants : budget public, épargnants exposés au risque d’innovation et familles sans capacité d’épargne ; meilleure combinaison : vie-active-prolongee, fondée sur la paie et la gestion diversifiée sans dotation à la naissance ni fléchage industriel ; cas discriminant : un nouveau-né reçoit 1 000 € publics investis dans l’innovation dès la naissance sous M25). (3) M26 bloque obligatoirement 50 % de l’intéressement et de la participation sur des PER (bénéficiaires : futurs retraités épargnants ; perdants : salariés privés de liquidité immédiate sur la moitié de ces primes ; meilleure combinaison : vie-active-prolongee, qui lève une cotisation sur paie sans bloquer l’épargne salariale ; cas discriminant : un salarié souhaitant percevoir 100 % de sa participation en numéraire est bloqué à 50 % sous M26). Ces trois règles portent sur des assiettes distinctes et coexistent sans se réfuter.",
+          "GR": "Trois règles autonomes irréductibles. 1) M24: suppression de l’âge légal de départ et calcul universel fondé sur la durée cotisée avec décote et surcote (bénéficiaires: assurés atteignant tôt la durée requise ou acceptant une décote; perdants: carrières courtes subissant la décote sans seuil d’âge; meilleure combinaison: retraite-soixante-deux-ans ou vie-active-prolongee, qui reposent toutes deux sur un âge légal; cas frontière: un assuré ayant sa durée avant 62 ans liquide à taux plein sous M24, non dans les variantes). 2) M25: capitalisation dès la naissance dotée de 1 000 € par l’État, abondable par la famille avec avantage fiscal et orientée vers l’innovation française/IA souveraine (bénéficiaires: nouveau-nés, familles épargnantes, entreprises innovantes; perdants: finances publiques et ménages sans capacité d’abondement; meilleure combinaison: vie-active-prolongee fondée sur une cotisation professionnelle sur la paie à gestion diversifiée par défaut; cas frontière: dotation publique à la naissance et abondement familial défiscalisé absents des variantes). 3) M26: affectation obligatoire de 50 % de l’intéressement et de la participation à des PER (bénéficiaires: salariés constituant une épargne longue; perdants: salariés privés de la liquidité immédiate de cette moitié; meilleure combinaison: vie-active-prolongee; cas frontière: blocage obligatoire de 50 % de l’épargne salariale absent des variantes). Les trois règles coexistent sans se réfuter."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {},
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F09": {
+        "candidatures": {
+          "AE": "Le minimum salarial directement imposé engage les employeurs même sans évolution des allègements. La clause commune fait porter aux débiteurs de salaires et pensions la hausse des prix, y compris hors transition professionnelle. Le plancher de pension protège les petites pensions aux dépens du financeur inconnu même si leur calcul ordinaire donne moins. Ni la garantie temporaire de continuite-emploi-salaire ni les droits pour soins de retraite-soixante-deux-ans n’assurent ces protections. L’écart d’âge seul et l’effet indéterminé de la pénibilité ne fondent pas une règle supplémentaire.",
+          "AR": "Un minimum salarial brut imposé protège les bas salaires aux dépens des employeurs même sans modification des allègements. L’indexation commune protège salariés et pensionnés en cas d’inflation aux dépens des débiteurs, y compris hors transition professionnelle. Le plancher de pension au SMIC privilégie les faibles pensions même si l’indexation seule les laisse sous ce niveau, conditions de carrière inconnues. L’ouverture à 60 ans donne accès à la retraite avant le plancher général de 62 ans, au prix d’une prise en charge plus précoce. Ni les dérogations d’exposition ni la garantie temporaire de revenu ne reproduisent ces règles.",
+          "GE": "Quatre règles autonomes établies et irréductibles coexistent : (1) M27 relève le Smic légal à 2 200 € bruts (bénéficiaires : salariés au Smic ; perdants : employeurs supportant la hausse du plancher salarial ; meilleure combinaison : continuite-emploi-salaire, qui agit sur les allègements et la mobilité sans relever le Smic légal ; cas discriminant : un employeur verse 2 200 € bruts au Smic sous M27, non sous continuite-emploi-salaire). (2) M28 indexe automatiquement salaires et pensions sur l’inflation (bénéficiaires : salariés et retraités protégés contre l’érosion monétaire ; perdants : employeurs et régimes de retraite face au risque de boucle prix-salaires ; aucune variante n’institue d’indexation automatique des salaires ou des pensions ; cas discriminant : en cas d’inflation de 4 %, un salaire supérieur au Smic est automatiquement revalorisé de 4 % sous M28). (3) M29 fixe un plancher de pension au niveau du Smic (bénéficiaires : retraités à faibles droits ; perdants : financeurs de la solidarité au-delà de la proportionnalité ; meilleure combinaison : retraite-soixante-deux-ans, sans plancher au Smic ; cas discriminant : un retraité à carrière complète dont la pension proportionnelle reste sous le Smic est porté au Smic sous M29). (4) M30 ouvre les droits à la retraite à 60 ans (bénéficiaires : assurés de 60-61 ans ; perdants : cotisants/régimes et offre de travail ; meilleure combinaison : retraite-soixante-deux-ans, plafonnée par un plancher à 62 ans ; cas discriminant : un assuré de 60 ans liquide sa retraite sous M30, non sous retraite-soixante-deux-ans ; le volet pénibilité reste trop indéterminé pour fonder seul une règle N2). Ces règles sont compatibles entre elles.",
+          "GR": "Quatre règles autonomes irréductibles. 1) M28: indexation automatique des salaires et des pensions sur l’inflation (bénéficiaires: salariés et retraités; perdants: employeurs et caisses de retraite; contrainte: revalorisation automatique; sacrifice: rigidité des coûts salariaux et budgétaires; meilleure combinaison: continuite-emploi-salaire + retraite-soixante-deux-ans, qui n’indexent ni les salaires ni les pensions; cas frontière: en période d’inflation, un salarié au-dessus du SMIC voit son salaire automatiquement indexé sous M28, non dans les variantes). 2) M29: plancher de pension au niveau du SMIC (bénéficiaires: petites pensions; perdants: financeurs de la répartition au détriment de la stricte proportionnalité; meilleure combinaison: retraite-soixante-deux-ans sans plancher de pension; cas frontière: un retraité sous le SMIC atteint le SMIC sous M29, non dans les variantes). 3) M30: ouverture générale des droits à la retraite à 60 ans (bénéficiaires: assurés de 60 à 61 ans; perdants: financeurs et employeurs; meilleure combinaison: retraite-soixante-deux-ans plafonnée à un plancher de 62 ans; cas frontière: un assuré de 60 ans liquide sa retraite sous M30, exclu sous retraite-soixante-deux-ans). 4) M27: relèvement réglementaire direct du SMIC à 2 200 € bruts (bénéficiaires: salariés au SMIC; perdants: employeurs; meilleure combinaison: continuite-emploi-salaire qui agit sur les allègements sans relever le SMIC légal; cas frontière: salaire brut minimal imposé à 2 200 € sous M27). Aucune mesure de la fiche ne réfute ces règles."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M28": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                true,
+                false
+              ],
+              "admis": "abstention",
+              "alternative": "abstention",
+              "avis": [
+                "A",
+                "A"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "abstention",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          },
+          "M30": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [
+                "q",
+                "parts",
+                "instrument",
+                "nb"
+              ],
+              "Gemini": [
+                "instrument"
+              ],
+              "R": [
+                "q",
+                "parts",
+                "nb"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "R"
+                ],
+                "G": [
+                  "R",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "GE": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F10": {
+        "candidatures": {
+          "AE": "Le minimum net accompagné d’une aide ciblée fait porter la hausse aux employeurs et prévoit un soutien public aux petites entreprises en difficulté. Conditionner les aides à des engagements salariaux prive de l’aide une entreprise qui refuse de s’engager, sans certitude sur l’aide au minimum. Ni les allègements de continuite-emploi-salaire ni l’aide liée au temps libéré de semaine-trente-deux-heures ne reproduisent ce critère. Le droit des salariés à un supplément au moins égal aux dividendes contraint la distribution même sans réduction du temps de travail. Un prélèvement sur les distributions ne crée pas cette créance. L’abrogation de l’accélération du calendrier n’établit pas à elle seule une nouvelle règle durable de durée.",
+          "AR": "Le minimum net accompagné d’une aide publique aux petites entreprises en difficulté privilégie les bas salaires et cible la prise en charge collective selon le besoin. La condition de hausse salariale prive d’aides l’entreprise sans engagement, son application à cette aide précise reste inconnue. Les allègements et l’aide pour temps libéré ne reproduisent aucun de ces critères. Chaque euro distribué déclenche aussi un supplément salarial au moins égal à la charge de l’entreprise, même sans réorganisation du travail. Le prélèvement sur distributions ne garantit pas cette créance. L’ouverture à 62 ans dès janvier 2026 et le retour au calendrier antérieur de durée protègent les générations touchées par l’accélération, contrairement aux paliers ultérieurs et à la réduction uniforme de quatre trimestres.",
+          "GE": "Trois règles autonomes établies et irréductibles coexistent : (1) M31 porte le Smic à 1 700 € nets avec aide publique ciblée aux petites entreprises qui en ont besoin (bénéficiaires : salariés au Smic et petites entreprises fragiles ; perdants : contribuables finançant l’aide et grandes entreprises non aidées ; meilleure combinaison : continuite-emploi-salaire, sans hausse du Smic légal à 1 700 € nets ni aide ciblée aux TPE ; cas discriminant : une grande entreprise paie immédiatement le Smic à 1 700 € nets sous M31). (2) M32 subordonne les aides publiques aux entreprises à des engagements de hausse salariale (bénéficiaires : salariés d’entreprises aidées ; perdants : entreprises refusant des hausses salariales privées d’aides ; aucune variante ne conditionne l’ensemble des aides publiques aux engagements salariaux ; cas discriminant : une entreprise percevant une aide publique générale sans hausse salariale la perd sous M32). (3) M33 impose au moins 1 € supplémentaire aux salariés par euro de dividendes versé (bénéficiaires : salariés des sociétés distributrices ; perdants : actionnaires dont le coût de distribution double ou qui réduisent les dividendes ; meilleure combinaison : semaine-trente-deux-heures, qui prélève seulement 2 % sur les distributions nettes aux personnes physiques ; cas discriminant : pour 10 M€ de dividendes, l’entreprise verse au moins 10 M€ supplémentaires aux salariés sous M33). M34 rejoint le cœur de retraite-soixante-deux-ans (retour à 62 ans et allègement de la durée, avec calendrier 2026 et calibrage distincts). M31, M32, M33 et M34 peuvent coexister sans se réfuter (l’application de M32 à l’aide M31 reste seulement non précisée).",
+          "GR": "Trois règles autonomes irréductibles. 1) M32: subordonner les aides publiques aux entreprises à des engagements de hausse salariale (bénéficiaires: salariés des entreprises aidées; perdants: entreprises ne s’engageant pas sur les salaires; contrainte: conditionnalité salariale générale; meilleure combinaison: continuite-emploi-salaire + semaine-trente-deux-heures dont l’aide est conditionnée au temps libéré et non aux hausses salariales; cas frontière: une entreprise aidée qui gèle ses salaires perd son aide sous M32, non dans les variantes). 2) M33: attribuer aux salariés au moins 1 € supplémentaire par euro de dividendes versé (bénéficiaires: salariés des sociétés versant des dividendes; perdants: actionnaires; contrainte: parité minimale dividendes/supplément salarial; meilleure combinaison: semaine-trente-deux-heures qui prélève 2 % fiscalement sur les distributions sans droit direct des salariés; cas frontière: pour 1 M€ de dividendes, au moins 1 M€ va directement aux salariés sous M33, contre 2 % de prélèvement fiscal seulement sous semaine-trente-deux-heures). 3) M31: hausse réglementaire du SMIC à 1 700 € nets accompagnée d’une aide ciblée aux petites entreprises (bénéficiaires: salariés au SMIC et petites entreprises éligibles; perdants: employeurs non aidés et budget public; meilleure combinaison: continuite-emploi-salaire qui n’augmente pas le SMIC légal). M34 ne réfute aucune de ces règles."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M34": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [
+                "label",
+                "q",
+                "parts",
+                "nb"
+              ],
+              "Gemini": [
+                "q",
+                "parts",
+                "nb"
+              ],
+              "R": [
+                "label",
+                "q",
+                "parts"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "unique",
+              "alternative": "unique",
+              "avis": [
+                "D",
+                "D"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "unique",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": true,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": true,
+              "strict": true
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F11": {
+        "candidatures": {
+          "AE": "Le taux plein dès 60 ans sous condition de quarante annuités protège la carrière déjà longue au prix d’une liquidation plus précoce. La suppression de la décote protège aussi celui qui manque de durée, indépendamment de ce seuil. La pension au moins égale au SMIC revalorisé pour carrière complète fait primer le plancher sur les droits calculés, aux frais d’un payeur inconnu. La réduction de quatre trimestres et les droits pour soins de retraite-soixante-deux-ans ne garantissent ni absence de décote ni plancher. Le passage ciblé à 32 heures privilégie les métiers pénibles ou nocturnes et confie l’extension à la négociation. Même combinés, les paliers généraux de semaine-trente-deux-heures et la protection des exposés de vie-active-prolongee ne laissent pas la généralisation dépendre de cette négociation.",
+          "AR": "Le taux plein dès 60 ans avec quarante annuités avantage les carrières précoces avant le seuil général de 62 ans et engage les régimes plus tôt. La suppression de la décote protège les carrières insuffisantes contre cette minoration, même après une réduction de la durée exigée. Le plancher au SMIC revalorisé protège les carrières complètes à faibles droits aux dépens des régimes. Aucune combinaison des règles d’ouverture, de durée et de soins ne garantit ces résultats. Les 32 heures ciblées donnent priorité aux métiers pénibles ou de nuit et laissent à la négociation collective le pouvoir d’étendre le bénéfice aux autres. En cas de désaccord, le calendrier général imposé et le mandat territorial des petites entreprises ne reproduisent pas cette répartition du pouvoir.",
+          "GE": "Quatre règles autonomes établies et irréductibles coexistent : (1) M35 (second volet) ramène la retraite à taux plein à 60 ans avec 40 annuités sur un mandat (bénéficiaires : assurés de 60-61 ans et carrières de 40-42 annuités ; perdants : financeurs des retraites et offre de travail ; meilleure combinaison : retraite-soixante-deux-ans, plafonnée par un plancher à 62 ans et une réduction limitée à 4 trimestres ; cas discriminant : un assuré de 60 ans totalisant 40 annuités liquide à taux plein sous M35, non sous retraite-soixante-deux-ans). (2) M36 supprime la décote sur les pensions (bénéficiaires : carrières incomplètes liquidant avant le taux plein ; perdants : régimes et cotisants ; meilleure combinaison : retraite-soixante-deux-ans, qui conserve la règle de taux/proratisation sans supprimer la décote ; cas discriminant : un retraité à 62 ans manquant 8 trimestres échappe à la décote sous M36). (3) M37 fixe la pension minimale pour une carrière complète au niveau du SMIC revalorisé, distinct du minimum vieillesse (bénéficiaires : retraités modestes à carrière complète ; perdants : cotisants/budget finançant ce plancher solidaire ; meilleure combinaison : retraite-soixante-deux-ans, sans plancher au SMIC ; cas discriminant : un retraité à carrière complète au Smic dont la pension proportionnelle reste sous le Smic est porté au SMIC revalorisé sous M37). (4) M38 cible les 32 heures sur les métiers pénibles ou de nuit et confie leur généralisation à la négociation collective (bénéficiaires : salariés pénibles/de nuit et partenaires sociaux maîtres de l’extension ; perdants : salariés hors métiers pénibles en cas d’échec de négociation et employeurs des secteurs exposés ; meilleure combinaison : semaine-trente-deux-heures, qui impose une référence légale générale 34/33/32 h ; cas discriminant : sans accord de branche, un salarié de bureau n’obtient pas les 32 h sous M38, contrairement à semaine-trente-deux-heures). Les quatre mesures coexistent sans se réfuter.",
+          "GR": "Quatre règles autonomes irréductibles. 1) M35: retour progressif à la retraite à 60 ans à taux plein avec 40 annuités après abrogation immédiate des 64 ans (bénéficiaires: assurés dès 60 ans et carrières de 40 annuités; perdants: financeurs de la répartition; meilleure combinaison: retraite-soixante-deux-ans plafonnée à 62 ans et -4 trimestres; cas frontière: un assuré de 60 ans avec 40 annuités part à taux plein sous M35, exclu sous retraite-soixante-deux-ans). 2) M36: suppression de la décote sur les pensions (bénéficiaires: carrières incomplètes liquidant sans pénalité permanente; perdants: financeurs des régimes; meilleure combinaison: retraite-soixante-deux-ans qui conserve la décote; cas frontière: un assuré liquidant avec trimestres manquants échappe à la décote sous M36). 3) M37: pension minimale pour une carrière complète au niveau du SMIC revalorisé, distincte du minimum vieillesse (bénéficiaires: retraités à carrière complète et faibles cotisations; perdants: financeurs au détriment de la stricte proportionnalité; meilleure combinaison: retraite-soixante-deux-ans sans plancher au SMIC; cas frontière: un retraité à carrière complète sous le SMIC revalorisé voit sa pension portée à ce niveau sous M37). 4) M38: 32 heures ciblées sur les métiers pénibles ou de nuit et généralisation confiée à la négociation collective (bénéficiaires: salariés exposés et branches non pénibles gardant le contrôle par négociation; perdants: salariés hors métiers pénibles si la négociation échoue; meilleure combinaison: semaine-trente-deux-heures imposant légalement 32 heures à tous; cas frontière: en cas de refus patronal dans une branche non pénible, ses salariés restent au-dessus de 32 heures sous M38 contre 32 heures légales sous semaine-trente-deux-heures). Les mesures coexistent sans se réfuter."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M35": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "R",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "R",
+                "GE": "E",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "q",
+                "parts"
+              ],
+              "E": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "Gemini": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "R": [
+                "q",
+                "parts"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                false
+              ],
+              "admis": "distinct",
+              "alternative": "unique",
+              "avis": [
+                "N",
+                "N"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "R"
+                ],
+                "G": [
+                  "E",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          },
+          "M37": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "V"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "abstention",
+              "alternative": "abstention",
+              "avis": [
+                "A",
+                "A"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "abstention",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          },
+          "M38": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "r5"
+              ],
+              "E": [
+                "instrument"
+              ],
+              "Gemini": [
+                "instrument"
+              ],
+              "R": [
+                "r5"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "E"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle",
+                "mixte"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "condition_residuelle",
+                "mixte"
+              ],
+              "GR": [
+                "condition_residuelle",
+                "mixte"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F12": {
+        "candidatures": {
+          "AE": "Le cumul entre 62 et 67 ans permet au retraité en emploi de conserver deux revenus et l’indexation protège aussi le retraité sans emploi contre l’inflation, à la charge de débiteurs non précisés. Avancer ou prolonger la vie active ne crée aucun de ces droits. La dotation publique bloquée dès la naissance privilégie le futur retraité français avant toute cotisation, au prix d’une immobilisation et d’un effort initial dont le payeur précis est inconnu. La réduction dégressive des cotisations salariales privilégie le net au minimum au prix de recettes abandonnées. L’exonération annuelle plafonnée récompense les heures au-delà de 1 607 pour un temps plein. Aucun assemblage du crédit sur cotisation professionnelle, des allègements de continuite-emploi-salaire et des paliers de semaine-trente-deux-heures ne donne ces droits au salarié qui travaille une heure supplémentaire admissible.",
+          "AR": "Permettre de cumuler emploi et retraite entre 62 et 67 ans et réindexer les pensions protège séparément le retraité qui travaille et celui qui subit l’inflation, au prix de versements que l’ouverture seule ne garantit pas. Le fonds public attribue dès la naissance un capital bloqué aux nouveaux Français concernés, indépendamment de leur emploi, en mobilisant des ressources avant la retraite. Le crédit professionnel ne couvre pas ce cas. Réduire dégressivement les cotisations salariales pour atteindre le SMIC net et exonérer jusqu’à 300 heures au-delà de 1 607 heures pour un temps plein privilégient le revenu disponible aux dépens des recettes. Les allègements généraux et les 32 heures ne donnent pas cette exonération au salarié franchissant le seuil.",
+          "GE": "Quatre règles autonomes établies et irréductibles coexistent : (1) M39 rétablit le cumul emploi-retraite entre 62 et 67 ans et réindexe les pensions sur l’inflation (bénéficiaires : retraités actifs de 62-67 ans et ensemble des pensionnés ; perdants : régimes/contribuables supportant le coût de l’indexation et du cumul ; aucune variante ne prescrit ces deux droits ; cas discriminant : un retraité de 64 ans cumulant un emploi et tout pensionné en année inflationniste bénéficient de droits absents des variantes). (2) M40 dote chaque nouveau-né français de 10 000 € dans un fonds public de capitalisation bloqué jusqu’à la retraite (bénéficiaires : enfants de nationalité française dès la naissance ; perdants : contribuables et nouveau-nés non français exclus par le critère de nationalité ; meilleure combinaison : vie-active-prolongee, fondée sur la paie sans critère de nationalité ni dotation publique à la naissance ; cas discriminant : un nouveau-né français reçoit 10 000 € publics dès la naissance, pas un enfant étranger résident). (3) M41 porte le SMIC net à 1 600 €/mois par réduction dégressive des cotisations salariales (bénéficiaires : salariés modestes gagnant en revenu net sans hausse du coût brut employeur ; perdants : comptes sociaux/contribuables ; meilleure combinaison : continuite-emploi-salaire, qui révise les allègements employeurs sans baisser les cotisations salariales pour fixer le SMIC net ; cas discriminant : le SMIC net atteint 1 600 € par baisse de cotisations salariales sous M41). (4) M42 exonère de cotisations salariales jusqu’à 300 heures supplémentaires au-delà de 1 607 h pour un temps plein (bénéficiaires : salariés à temps plein travaillant davantage ; perdants : comptes sociaux/contribuables et temps partiels exclus ; opposé à semaine-trente-deux-heures et absent des autres variantes ; cas discriminant : un temps plein travaillant 1 800 h est exonéré de cotisations salariales sur 193 h sous M42). Les quatre mesures portent sur des leviers compatibles et ne se réfutent pas.",
+          "GR": "Quatre règles autonomes irréductibles. 1) M40: dotation publique initiale de 10 000 € par nouveau-né français dans un fonds public de capitalisation bloqué jusqu’à la retraite (bénéficiaires: nouveau-nés français; perdants: budget public, nouveau-nés étrangers résidents exclus par le critère de nationalité et bénéficiaires soumis à l’aléa du rendement; meilleure combinaison: vie-active-prolongee financée par 2 % sur la paie active; cas frontière: capital public de 10 000 € attribué dès la naissance sur critère de nationalité absent des variantes). 2) M41: relèvement du SMIC net à 1 600 € par baisse dégressive des cotisations salariales (bénéficiaires: salariés au SMIC et employeurs sans hausse du brut; perdants: régimes sociaux/finances publiques; meilleure combinaison: continuite-emploi-salaire agissant sur les allègements employeurs au-dessus du SMIC; cas frontière: hausse du net au SMIC financée par baisse des cotisations salariales sous M41). 3) M42: exonération de cotisations salariales jusqu’à 300 heures supplémentaires au-delà de 1 607 heures annuelles (bénéficiaires: temps pleins effectuant des heures supplémentaires; perdants: régimes sociaux et temps partiels exclus; meilleure combinaison: semaine-trente-deux-heures qui réduit au contraire le temps de travail et sanctionne le recours régulier aux heures supplémentaires; cas frontière: exonération salariale sur 193 heures pour un salarié à 1 800 h/an sous M42). 4) M39: rétablissement du cumul emploi-retraite entre 62 et 67 ans et réindexation des pensions sur l’inflation (bénéficiaires: retraités actifs 62–67 ans et pensionnés; perdants: caisses de retraite; meilleure combinaison: vie-active-prolongee sans cumul dès 62 ans ni indexation des pensions; cas frontière: un retraité de 63 ans cumule pension et emploi sous M39). Les mesures coexistent sans se réfuter."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {},
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F13": {
+        "candidatures": {
+          "AE": "Pour les nouveaux emplois, le contrat unique retire le choix entre CDI et CDD et rend progressives les indemnités de licenciement. La mutualisation des CDI et le bonus-malus de continuite-emploi-salaire laissent subsister ce choix à l’embauche. Le minimum inconditionnel dès 65 ans protège même une personne sans carrière suffisante aux frais de la répartition. Les droits pour soins et la règle démographique ne le garantissent pas. La capitalisation obligatoire assortie du choix individuel du dispositif impose un effort aux salariés et employeurs tout en laissant l’affilié décider de la destination de ses cotisations. La gestion par défaut de vie-active-prolongee ne garantit pas ce pouvoir à celui qui refuse le dispositif proposé. Le régime mixte voisin ne précise pas ces droits. Les seules différences de seuil ou de taux ne fondent pas la candidature.",
+          "AR": "Le contrat unique ferme aux employeurs le choix entre CDI et CDD pour les nouveaux emplois et donne aux salariés des indemnités progressives. Le bonus-malus laisse subsister ce choix. Fixer 65 ans et 43 ans et demi de cotisation impose des seuils indépendants des gains de longévité, même si ceux-ci sont nuls. Le minimum inconditionnel par répartition protège dès 65 ans une personne sans carrière suffisante aux dépens du régime. La capitalisation obligatoire financée par salariés et employeurs réserve à chacun le choix de son dispositif individuel. La gestion professionnelle par défaut et les droits pour soins ne garantissent ensemble ni ce minimum sans condition ni cette liberté d’affectation des cotisations obligatoires.",
+          "GE": "Trois règles autonomes établies et irréductibles coexistent : (1) M43 remplace CDI et CDD par un contrat de travail unique à droits et indemnités de licenciement progressifs pour les nouveaux emplois (bénéficiaires : entrants précaires acquérant des droits progressifs et employeurs libérés du seuil CDI/CDD ; perdants : nouveaux embauchés perdant la protection immédiate d’un CDI classique ; meilleure combinaison : continuite-emploi-salaire, qui conserve CDI et CDD en y ajoutant bonus-malus et CDI mutualisés ; cas discriminant : un salarié nouvellement embauché relève d’un contrat unique à indemnités progressives sous M43, non d’un CDI ou CDD). (2) M44 porte de façon fixe l’âge légal à 65 ans et la durée de cotisation à 43 ans et demi (bénéficiaires : équilibre financier/cotisants ; perdants : assurés travaillant jusqu’à 65 ans et 43,5 annuités sans indexation démographique ni dérogation précisée ; meilleure combinaison : vie-active-prolongee, indexée sur la seule hausse d’espérance de vie sans allongement à 43,5 ans ; cas discriminant : en cas de stagnation de l’espérance de vie, M44 impose néanmoins 65 ans et 43,5 annuités). (3) M45 instaure un minimum de pension par répartition inconditionnel dès 65 ans et une capitalisation obligatoire de 3 points (face à 24 points répartition) investie sur un dispositif individuel choisi par chacun (bénéficiaires : toute personne de 65 ans quel que soit son passé contributif, et épargnants libres de leur support ; perdants : cotisants finançant le minimum inconditionnel, personnes de moins de 65 ans et affiliés exposés au risque individuel sans crédit remboursable bas salaires ni plafond de frais ; meilleure combinaison : vie-active-prolongee, sans minimum inconditionnel à 65 ans et avec gestion professionnelle encadrée à 0,35 % de frais et crédit bas salaires ; cas discriminant : une personne de 65 ans sans carrière cotisée perçoit le minimum par répartition sous M45 et chaque cotisant choisit librement son support individuel pour les 3 points obligatoires). M43, M44 et M45 sont conçues pour coexister (le relèvement à 65 ans étant présenté comme préalable à la réforme d’ensemble) sans se réfuter.",
+          "GR": "Deux blocs de règles autonomes irréductibles. 1) M43: remplacement des CDI et CDD par un contrat de travail unique à droits et indemnités de licenciement progressifs pour les nouveaux emplois (bénéficiaires: employeurs gagnant en flexibilité initiale et anciens CDD accédant à une progression continue; perdants: nouveaux embauchés privés du statut protecteur immédiat du CDI; meilleure combinaison: continuite-emploi-salaire qui conserve CDI et CDD avec bonus-malus et garantie de revenu; cas frontière: un nouvel embauché sur poste pérenne n’accède plus au CDI sous M43). 2) M44 et M45: relèvement ferme à 65 ans et 43,5 ans de cotisation combiné à un minimum inconditionnel par répartition dès 65 ans (24 points) et à une capitalisation obligatoire (3 points salariés/employeurs) investie sur un dispositif individuel librement choisi par chacun (bénéficiaires: personnes sans carrière complète à 65 ans grâce au minimum inconditionnel et épargnants choisissant leur support; perdants: assurés avant 65 ans, cotisants finançant le minimum inconditionnel et bas salaires cotisant à la capitalisation sans crédit remboursable ni plafond de frais de 0,35 %; meilleure combinaison: vie-active-prolongee avec âge indexé sur l’espérance de vie, 2 % additionnels avec crédit remboursable <= 1,6 SMIC, gestion professionnelle par défaut plafonnée à 0,35 % et sans minimum inconditionnel à 65 ans; cas frontière: à 65 ans, une personne sans carrière complète perçoit un minimum inconditionnel sous M45 et un salarié au SMIC cotise à un support individuel choisi sans crédit remboursable). Les mesures coexistent sans se réfuter."
+        },
+        "ecarts": {
+          "Codex": [
+            "masses"
+          ],
+          "E": [
+            "masses"
+          ],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M43": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                true,
+                false
+              ],
+              "admis": "abstention",
+              "alternative": "abstention",
+              "avis": [
+                "A",
+                "A"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "abstention",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "E",
+                  "R"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {}
+          },
+          "M44": {
+            "avis": [
+              {
+                "AE": "E",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "E",
+                "AR": "V",
+                "GE": "R",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "q",
+                "parts",
+                "instrument",
+                "nb"
+              ],
+              "E": [
+                "q",
+                "parts",
+                "instrument",
+                "nb"
+              ],
+              "Gemini": [
+                "nb"
+              ],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                false,
+                true
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "E"
+                ],
+                "G": [
+                  "R",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "compression",
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          },
+          "M45": {
+            "avis": [
+              {
+                "AE": "R",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "E",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "r5",
+                "nb"
+              ],
+              "E": [
+                "r5",
+                "nb"
+              ],
+              "Gemini": [
+                "instrument"
+              ],
+              "R": [
+                "instrument"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "E"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle",
+                "mixte"
+              ],
+              "AR": [
+                "condition_residuelle",
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "condition_residuelle",
+                "inconnu_multiple"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F14": {
+        "candidatures": {
+          "AE": "Le remplacement de la répartition par la capitalisation privilégie la constitution d’un capital pour les futurs retraités au prix de l’abandon du mode de financement par répartition en régime cible. La charge de transition et le porteur du risque restent inconnus. Même combinée aux droits de retraite-soixante-deux-ans, la diversification de vie-active-prolongee conserve une logique de complément et ne décide pas ce remplacement. La seule suppression de la CSG sur l’activité ne définit pas de règle de substitution.",
+          "AR": "Substituer la capitalisation à la répartition fait dépendre le financement cible des pensions de l’épargne accumulée et déplace sur les affiliés le risque attaché aux placements. La retraite professionnelle diversifie les pensions par une contribution additionnelle et la variante à 62 ans conserve la répartition. Leur combinaison ne remplace pas le financement courant des pensions, notamment pour les cohortes dépourvues de capital accumulé. Leur prise en charge transitoire reste inconnue. La suppression isolée de la CSG d’activité ne définit pas de règle de remplacement.",
+          "GE": "Deux règles autonomes établies et irréductibles coexistent : (1) M46 fait passer l’ensemble du système de retraite de la répartition à la capitalisation (bénéficiaires : épargnants misant sur le rendement du capital et la propriété individuelle des droits ; perdants : générations ou contribuables supportant la transition des droits acquis et futurs retraités exposés intégralement au risque de marché sans pilier de répartition ; meilleure combinaison : vie-active-prolongee, qui se limite à diversifier les pensions en ajoutant 2 % de capitalisation sans remplacer la répartition ; cas discriminant : l’intégralité des droits futurs d’un actif repose sur la capitalisation sous M46, non sous vie-active-prolongee). (2) M47 supprime la CSG sur les revenus d’activité tout en la distinguant des autres prélèvements (bénéficiaires : actifs salariés et non salariés dont le revenu net augmente ; perdants : protection sociale et finances publiques privées de cette ressource ; aucune des quatre variantes ne supprime la CSG sur les revenus d’activité ; cas discriminant : tout travailleur cesse d’acquitter la CSG sur ses revenus du travail sous M47). M46 et M47 ne se réfutent pas mutuellement (la tension sur le financement de la transition reste une inconnue budgétaire et non une impossibilité logique).",
+          "GR": "Une règle autonome irréductible établie dans M46: bascule globale du système de retraites de la répartition vers la capitalisation (bénéficiaires: actifs/épargnants exposés au rendement du capital si les marchés surperforment la masse salariale; perdants: actifs et futurs retraités exposés intégralement au risque de marché et au double financement de la transition, avec disparition de la solidarité intergénérationnelle par répartition; contrainte: substitution de principe à la répartition; meilleure combinaison existante: vie-active-prolongee qui conserve la répartition comme socle principal avec une capitalisation professionnelle complémentaire de 2 %; cas frontière: en régime cible, un actif finance l’intégralité de sa pension future par capitalisation sous M46 alors que toutes les variantes maintiennent la répartition comme régime principal). Limite: le calendrier et le financement de la transition ne sont pas détaillés. M47 (suppression de la CSG sur les revenus d’activité) est une suppression sans règle de remplacement et ne fonde pas à elle seule niveau2; elle ne réfute pas M46."
+        },
+        "ecarts": {
+          "Codex": [
+            "r1"
+          ],
+          "E": [],
+          "Gemini": [
+            "r1"
+          ],
+          "R": []
+        },
+        "mesures": {},
+        "tiers": [
+          "Codex",
+          "Gemini",
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F15": {
+        "candidatures": {
+          "AE": "La demande d’une exception française négociée aux règles communes existantes d’asile et d’immigration privilégie la latitude française aux dépens de l’uniformité recherchée par les autres participants. Même réunis, le consentement aux engagements nouveaux et la latitude sur les fonds de cohésion d’europe-des-nations ne prescrivent pas cette exception lorsque la règle migratoire existe déjà. La négociation européenne demeure nécessaire, sans solution établie en cas de refus. La réciprocité demandée à la Chine ne tranche pas le sort des achats en cas de refus. L’appréciation favorable du commandement intégré ne vaut pas engagement de maintien.",
+          "AR": "La dérogation négociée soustrairait la France aux règles communes d’asile et d’immigration visées, au prix d’une moindre uniformité pour les partenaires. Même combinés, le consentement aux obligations nouvelles et la latitude de gestion des fonds d’europe-des-nations ne prescrivent pas cette exemption de règles existantes. Une règle déjà applicable distingue les deux choix. La réciprocité commerciale reste insuffisamment définie et l’appréciation du commandement intégré ne vaut pas engagement.",
+          "GE": "Une règle candidate autonome, établie et irréductible dans le thème 18 ressort de M48 : obtenir par négociation au niveau européen une dérogation nationale de type danois soustrayant la France à des règles communes existantes de l'UE (asile et immigration), en écartant comme insuffisante une révision unilatérale de la Constitution française. Bénéficiaire : l'État français recouvrant sa maîtrise normative nationale sans quitter l'UE. Perdant : l'application uniforme des règles communes de l'UE et les partenaires européens devant concéder une exemption asymétrique. Contrainte : accord requis au niveau européen (procédure de négociation laissée ouverte). Sacrifice : renoncement à la voie unilatérale nationale et acceptation d'une différenciation négociée ou d'un blocage européen. Meilleure combinaison existante : europe-des-nations (consentement national pour les nouvelles obligations et latitude négociée dans les fonds de cohésion dans le respect des compétences existantes ou après révision négociée). Cas où M48 décide autrement : face à une règle commune déjà en vigueur en asile et immigration, aucune variante ni combinaison compatible ne prévoit un opt-out individuel à la danoise. Les mesures voisines ne réfutent pas cette règle : M49 porte sur l'OTAN (thème 03, sans engagement formel) et M50 sur la Chine (sans critère de réciprocité ni réponse au refus, donc silence insuffisant pour fonder une seconde règle niveau 2).",
+          "GR": "M48 établit une règle autonome irréductible dans le thème 18 : négocier au niveau européen une dérogation nationale (modèle danois) aux règles communes existantes de l'UE en matière d'asile et d'immigration, en écartant la seule révision constitutionnelle nationale jugée insuffisante. Bénéficiaire : l'État français retrouvant une marge nationale sur l'asile et l'immigration. Perdants : l'uniformité du droit commun européen et les partenaires exposés à des concessions ou à une différenciation accrue, ainsi que les publics relevant des règles communes. Contrainte : accord négocié au niveau européen. Sacrifice : renoncement à la participation aux règles communes d'asile et d'immigration et coût diplomatique de la négociation, tout en refusant la rupture unilatérale. Meilleure combinaison existante : europe-des-nations associée à autonomie-strategique-multipolaire. Cas discriminant : face à une règle commune existante de l'UE en matière d'asile et d'immigration que la France conteste, europe-des-nations reste dans le respect des compétences européennes existantes (ne négociant de latitude que sur les fonds de cohésion), alors que M48 vise une dérogation spécifique soustrayant la France à ces règles communes. Ni M49 (OTAN, thème 03-defense-armee, sans engagement formel) ni M50 (règle incomplète sans critère ni réponse au refus) ne réfutent cette différence ni ne fondent eux-mêmes une règle niveau 2."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {
+          "M48": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "R",
+                "GR": "R"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                false,
+                true
+              ],
+              "admis": "unique",
+              "alternative": "distinct",
+              "avis": [
+                "I",
+                "I"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "E"
+                ],
+                "G": [
+                  "R",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                true
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle"
+              ],
+              "AR": [
+                "condition_residuelle"
+              ],
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle"
+              ]
+            }
+          },
+          "M50": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "E",
+                "GE": "R",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "E",
+                "GE": "V",
+                "GR": "E"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "E": [],
+              "Gemini": [
+                "label",
+                "q",
+                "parts"
+              ],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "distinct",
+              "alternative": "multiple",
+              "avis": [
+                "M",
+                "M"
+              ],
+              "bascule": [
+                true,
+                true
+              ],
+              "direct": "abstention",
+              "infere": [
+                true,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "R"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                true,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F16": {
+        "candidatures": {},
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [],
+          "R": []
+        },
+        "mesures": {},
+        "tiers": []
+      },
+      "F17": {
+        "candidatures": {
+          "AE": "Lorsque l’application du programme majoritaire exige d’écarter une règle européenne existante, le Parlement français pourrait en voter la suspension avant révision. La majorité nationale gagne la faculté d’agir aux dépens de la continuité de la règle commune pour les partenaires. Le consentement aux obligations nouvelles d’europe-des-nations, même associé à la liberté diplomatique d’autonomie-strategique-multipolaire dans les compétences nationales, ne permet pas cette suspension en attendant une révision. Les décisions militaires voisines ne modifient pas cet arbitrage.",
+          "AR": "La majorité française pourrait faire suspendre par le Parlement une règle européenne indispensable à écarter pour appliquer son programme, au prix de l’application commune pour les partenaires. Le consentement national d’europe-des-nations et la liberté diplomatique sous obligations d’autonomie-strategique-multipolaire ne permettent pas cette suspension parlementaire d’une règle existante avant révision. Si la révision tarde, la différence demeure. Les choix relatifs à l’OTAN et aux interventions militaires relèvent de la défense.",
+          "GE": "Une règle candidate autonome, établie et irréductible dans le thème 18 ressort de M54 : autoriser le Parlement français à voter unilatéralement la suspension de certaines règles de l'Union européenne en attendant leur révision lorsqu'elle est indispensable à l'application du programme choisi par la majorité. Bénéficiaire : la majorité parlementaire française et les bénéficiaires de son programme national. Perdant : la primauté et l'application uniforme du droit de l'UE ainsi que les partenaires européens comptant sur les engagements communs. Contrainte : vote du Parlement français et caractère indispensable à l'application du programme majoritaire. Sacrifice : rupture unilatérale temporaire du droit européen existant, exposant la France à des contentieux ou sanctions, pour faire prévaloir le mandat majoritaire sans attendre l'accord européen. Meilleure combinaison existante : europe-des-nations (consentement national et contrôle parlementaire) associée à autonomie-strategique-multipolaire. Cas où M54 décide autrement : face à une règle européenne existante bloquant une mesure du programme majoritaire et non encore révisée, toutes les variantes existantes respectent les compétences européennes en vigueur jusqu'à révision négociée, alors que M54 fait voter la suspension unilatérale par le Parlement français. Les mesures voisines M55 (OTAN) et M56 (interventions militaires sous mandat ONU) relèvent du thème 03-defense-armee et ne réfutent pas M54.",
+          "GR": "Deux règles autonomes irréductibles dans le thème 18 justifient true (M55 relevant de 03-defense-armee). 1) M54 : suspension unilatérale par vote du Parlement français de certaines règles de l'UE en attendant leur révision lorsqu'elle est indispensable au programme de la majorité. Bénéficiaire : la majorité parlementaire nationale exécutant son programme. Perdants : l'application uniforme du droit de l'UE et les partenaires européens (ainsi que la France exposée à des sanctions ou contentieux). Contrainte : vote du Parlement français et caractère indispensable au programme. Sacrifice : rupture unilatérale temporaire du droit européen avant révision négociée. Meilleure combinaison existante : europe-des-nations et autonomie-strategique-multipolaire. Cas discriminant : en conflit entre une règle UE existante et le programme majoritaire sans révision encore obtenue, europe-des-nations respecte les compétences européennes existantes jusqu'à révision négociée alors que M54 suspend immédiatement la règle. 2) M56 : subordination sans exception de toute intervention militaire française à un mandat explicite de l'ONU. Bénéficiaire : légalité multilatérale onusienne et États protégés d'une intervention sans mandat ONU. Perdants : liberté d'action militaire française et alliés ou populations sollicitant une intervention en cas de blocage onusien. Contrainte : mandat clair des Nations unies pour toute intervention. Sacrifice : renoncement à toute intervention unilatérale ou en coalition en cas de veto ou d'absence de mandat ONU. Meilleure combinaison existante : autonomie-strategique-multipolaire et europe-puissance. Cas discriminant : crise sans mandat ONU où autonomie-strategique-multipolaire conserve la liberté d'appréciation nationale et où europe-puissance ne traite que d'un mandat diplomatique et de sanctions civiles, alors que M56 interdit toute intervention militaire. Aucune décision voisine de F17 ne réfute M54 ou M56."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [],
+          "Gemini": [
+            "masses"
+          ],
+          "R": [
+            "masses"
+          ]
+        },
+        "mesures": {
+          "M54": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "distinct",
+              "alternative": "unique",
+              "avis": [
+                "N",
+                "N"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [
+                "A"
+              ],
+              "par_lecteur": {
+                "A": [
+                  "E",
+                  "E"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle"
+              ],
+              "AR": [
+                "condition_residuelle"
+              ],
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle"
+              ]
+            }
+          },
+          "M55": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "E",
+                "GE": "R",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [],
+              "R": []
+            },
+            "proximite": {
+              "abus": [
+                true,
+                false
+              ],
+              "admis": "renvoi",
+              "alternative": "distinct",
+              "avis": [
+                "N",
+                "D"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "renvoi",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "inconnu_multiple"
+              ],
+              "AR": [
+                "inconnu_multiple"
+              ],
+              "GE": [
+                "inconnu_multiple"
+              ],
+              "GR": [
+                "inconnu_multiple"
+              ]
+            }
+          },
+          "M56": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "E"
+              },
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "V",
+                "GR": "R"
+              }
+            ],
+            "ecarts": {
+              "Codex": [],
+              "E": [],
+              "Gemini": [
+                "label",
+                "q",
+                "parts",
+                "renvois"
+              ],
+              "R": [
+                "label",
+                "q",
+                "parts",
+                "renvois"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                false,
+                false
+              ],
+              "admis": "renvoi",
+              "alternative": "distinct",
+              "avis": [
+                "N",
+                "D"
+              ],
+              "bascule": [
+                false,
+                true
+              ],
+              "direct": "renvoi",
+              "infere": [
+                false,
+                true
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "V",
+                  "V"
+                ],
+                "G": [
+                  "V",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle"
+              ],
+              "AR": [
+                "condition_residuelle"
+              ],
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      },
+      "F18": {
+        "candidatures": {
+          "AE": "Deux règles se distinguent. La consultation nationale après un an place devant les électeurs l’appartenance à l’Union et un traité de coopération négocié, aux dépens de la reconduction sans consultation du cadre existant. Les conventions volontaires d’europe-des-nations ne prescrivent pas ce réexamen conjoint. La primauté constitutionnelle du droit français sur toute norme européenne tranche séparément un conflit existant au profit de la règle nationale, au détriment de l’uniformité européenne. Même combinées, la latitude négociée et la liberté diplomatique dans les compétences nationales ne donnent pas cette priorité générale. La consultation sur l’appartenance ne démontre pas que la primauté dépend de son résultat. La disparition du solde net est présentée comme conséquence de la sortie, sans règle autonome de perception établie après retrait des réaffectations. Schengen et les contrôles relèvent de l’immigration.",
+          "AR": "Deux règles distinctes dépassent la combinaison du consentement national et des conventions volontaires d’europe-des-nations. Les électeurs français sont saisis conjointement de la sortie et du traité négocié durant un an, au prix de la liberté des gouvernants de dissocier ces objets dans la consultation. La primauté constitutionnelle française générale ferait aussi céder une norme européenne déjà applicable en cas de conflit, au bénéfice du décideur national et aux dépens de l’uniformité commune. Le consentement aux engagements futurs ne produit aucun de ces deux effets. La suppression du solde net ne précise pas la règle de financement de remplacement.",
+          "GE": "Deux règles candidates autonomes, établies et irréductibles dans le thème 18 ressortent de F18. 1) M57 : soumettre conjointement à référendum la sortie de l'Union européenne et un nouveau traité de coopération négocié pendant un moratoire d'un an. Bénéficiaire : les électeurs français et l'État recouvrant pleine souveraineté hors UE avec coopération contractuelle. Perdant : l'appartenance à l'UE, le marché unique intégré et les bénéficiaires de fonds ou droits européens. Contrainte : moratoire d'un an de négociation et validation par référendum. Sacrifice : perte de l'appartenance à l'UE et risque d'échec de la négociation du traité de coopération. Meilleure combinaison existante : europe-des-nations (consentement national et conventions volontaires), mais qui maintient l'appartenance à l'UE. Cas où M57 décide autrement : sur le maintien dans l'UE, toutes les variantes restent membres tandis que M57 organise la sortie soumise à référendum. 2) M59 : inscrire dans la Constitution par référendum la primauté du droit français sur toute norme européenne. Bénéficiaire : le droit et le législateur nationaux. Perdant : la primauté du droit de l'UE et les acteurs invoquant les normes européennes. Contrainte : référendum constitutionnel. Sacrifice : incompatibilité directe avec l'ordre juridique européen. Meilleure combinaison existante : europe-des-nations (qui agit dans le respect des compétences existantes ou après révision négociée). Cas où M59 décide autrement : en cas de conflit entre loi française et norme européenne en vigueur, toutes les variantes respectent les engagements européens alors que M59 fait primer le droit national. Coexistence : M59 régit la hiérarchie des normes en parallèle de la consultation sur l'appartenance (M57), M60 traduit la conséquence budgétaire de la sortie et M58 touche Schengen/frontières (thème 17) sans réfuter M57 ni M59.",
+          "GR": "Deux règles autonomes irréductibles dans le thème 18 justifient true (M58 relevant prioritairement de 17-immigration-integration pour Schengen et frontières, et M60 étant présentée comme conséquence budgétaire de M57). 1) M57 : soumettre conjointement à référendum la sortie de l'UE et un nouveau traité de coopération négocié pendant un moratoire d'un an. Bénéficiaire : souveraineté nationale et corps électoral tranchant l'appartenance à l'UE. Perdants : acteurs bénéficiant du marché unique, des politiques communes et de l'intégration institutionnelle européenne. Contrainte : négociation d'un traité pendant un moratoire d'un an puis ratification référendaire conjointe. Sacrifice : sortie de l'UE et risque de rupture économique ou d'échec de négociation du traité. Meilleure combinaison existante : europe-des-nations et autonomie-strategique-multipolaire. Cas discriminant : sortie de l'UE et remplacement par un traité externe soumis au peuple, alors qu'europe-des-nations maintient l'appartenance à l'UE. 2) M59 : inscrire par référendum dans la Constitution la primauté du droit français sur toute norme européenne. Bénéficiaire : ordre juridique national. Perdants : primauté et application uniforme du droit de l'UE. Contrainte : révision constitutionnelle par référendum. Sacrifice : rupture juridique avec la primauté du droit de l'UE. Meilleure combinaison existante : europe-des-nations. Cas discriminant : conflit entre norme nationale et norme européenne existante, tranché au profit du droit français par M59 alors qu'europe-des-nations respecte les compétences européennes existantes jusqu'à révision négociée. M57 et M59 coexistent sans se réfuter."
+        },
+        "ecarts": {
+          "Codex": [],
+          "E": [
+            "r1"
+          ],
+          "Gemini": [],
+          "R": [
+            "r1"
+          ]
+        },
+        "mesures": {
+          "M57": {
+            "avis": [
+              {
+                "AE": "V",
+                "AR": "V",
+                "GE": "E",
+                "GR": "E"
+              },
+              {
+                "AE": "R",
+                "AR": "V",
+                "GE": "V",
+                "GR": "V"
+              }
+            ],
+            "ecarts": {
+              "Codex": [
+                "instrument"
+              ],
+              "E": [
+                "r5",
+                "instrument"
+              ],
+              "Gemini": [],
+              "R": [
+                "r5"
+              ]
+            },
+            "proximite": {
+              "abus": [
+                true,
+                true
+              ],
+              "admis": "distinct",
+              "alternative": "distinct",
+              "avis": [
+                "N",
+                "N"
+              ],
+              "bascule": [
+                false,
+                false
+              ],
+              "direct": "distinct",
+              "infere": [
+                false,
+                false
+              ],
+              "meme_erreur_signalee": [],
+              "par_lecteur": {
+                "A": [
+                  "R",
+                  "E"
+                ],
+                "G": [
+                  "E",
+                  "V"
+                ]
+              },
+              "preuves": [
+                [],
+                []
+              ],
+              "rapprochement_admis_controle": false,
+              "retrait": [
+                false,
+                false
+              ],
+              "stable": false,
+              "strict": false
+            },
+            "revues": {
+              "AE": [
+                "condition_residuelle"
+              ],
+              "AR": [
+                "condition_residuelle"
+              ],
+              "GE": [
+                "condition_residuelle"
+              ],
+              "GR": [
+                "condition_residuelle"
+              ]
+            }
+          }
+        },
+        "tiers": [
+          "R",
+          "E",
+          "contrôler chaque règle et soumettre les litiges même en cas de double oui"
+        ]
+      }
+    },
+    "historique": "../diagnostic06/obligations.json",
+    "regle": "Revue intégrale des écarts. Tiers aveugle indépendant puis validation humaine pour tout litige F3, R1 ou candidature, même sous deux oui. Aucun lecteur ne tranche son propre cas. Les comparaisons entre guides sont des sensibilités, sans arbitrage officiel. Aucun dossier soldé."
+  },
+  "go_v3_1": false,
+  "publication": false,
+  "transfert": false,
+  "usage": "diagnostic interne",
+  "version": "07"
+}

@@ -1,0 +1,31 @@
+{
+  "debut": "2026-12-28T13:00:26.269978+00:00",
+  "lot": "testA",
+  "guide": "fc597aa7978dab1ffa3f2bdc93bbf529c3f6a9a854b350c62992102c8aaaa4ec",
+  "paquet": "09024b18797a589b3ae06616538e68fddf5676517994e6808b5087459b5bab2b",
+  "demande": "gpt-6.3-astra",
+  "entree": "0a9ea9636455cd66c1cbd427184394fc3c8edd7dc2a72a8587068dbbd187b030",
+  "options": [
+    "exec",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--skip-git-repo-check",
+    "--no-subagents",
+    "--web-search",
+    "disabled",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--model",
+    "gpt-6.3-astra",
+    "--effort",
+    "high",
+    "-"
+  ],
+  "session": "vf-testA-rg001eky",
+  "fin": "2026-12-28T13:00:27.218230+00:00",
+  "code": 1,
+  "flux": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "incident": "<class 'IndexError'>"
+}

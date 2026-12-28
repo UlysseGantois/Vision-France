@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "reprise": "a51d66d82d86ed4cfc659467f1ba5d1515139f7c",
+  "base": "8df777d5694f7c22325f99b8e579e5d63e6178e3",
+  "bundle": "Visions-France-V3-0-experience07.bundle",
+  "perimetre": {"fiches_R1": 18, "mesures": 27, "fiches_completes": 2, "lectures": 12, "avis_fond_secondaires_Claude": 12, "avis_fond_secondaires_Gemini": 15, "limites": ["M08","M38"]},
+  "tests": {"pytest": 585, "web": 30, "build": true, "build_cf": true},
+  "codes_retour": {
+    "validate_manifests": 0, "validate_politique": 0, "check_synthese": 0, "passage_budgetaire": 0,
+    "simulate_macro_trajectories": 0, "macro_tables": 0, "v30_campagne03": 0, "v30_lecture04": 0,
+    "v30_bilan04": 0, "v30_verifier05": 0, "v30_diagnostic06_verifier": 0, "v30_experience07_verifier": 0
+  },
+  "reference": ".02 FAIL, .03 à .05 suspendues. Diagnostic avant arbitrage.",
+  "validation_externe_ouverte": false,
+  "publication": false,
+  "transfert": false,
+  "go_v3_1": false
+}

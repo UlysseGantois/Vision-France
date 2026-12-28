@@ -1661,7 +1661,7 @@ Les références ci-dessous sont celles du modèle macroéconomique fourni. Les 
 
 ## Simulation annuelle des quatre programmes
 
-[Estimation ordre de grandeur] Le compte civil applique les profils des sections 1.5 à 4.5 des scénarios. Les barèmes nationaux supplémentaires restent nuls. Les actifs additionnels financés par dette et les intérêts retirés de la dépense primaire sont distincts du test H à périmètre constant.
+[Estimation ordre de grandeur] Le compte civil additionne les 18 échéanciers propres à chaque programme. Les trois barèmes nationaux supplémentaires restent nuls au centre. Les votes complémentaires sont simulés séparément. Le test H à périmètre constant conserve ses propres hypothèses.
 
 Même base que la ventilation, soit 1 787 Md€ en 2027 pour le test, contre 1 786 dans le cadrage documentaire. Le taux marginal est de 4,656 %. Les paramètres de refinancement et de contrôle européen sont des sensibilités reprises du modèle antérieur. Les bornes des recettes sont celles des manifestes après corrections SEC. Les économies structurelles varient selon les bornes de dépenses, les autres dépenses restent au centre.
 
@@ -1669,10 +1669,10 @@ La ventilation F/I/T publiée prévaut sur les décompositions indicatives des n
 
 | Programme | Besoin civil | Financement direct | Retour sur prélèvements | Déficit 2029 | Déficit 2032 | Dette 2032 | +50 pb | +100 pb |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 52,02 | 0,00 | 25,51 | 6,20 | 7,70 | 135,02 | 136,22 | 137,44 |
-| P2 | −14,05 | 0,00 | −3,09 | 5,63 | 6,53 | 133,81 | 134,99 | 136,19 |
-| P3 | 17,52 | 0,00 | 11,05 | 5,79 | 7,05 | 133,59 | 134,77 | 135,97 |
-| P4 | 4,95 | 0,00 | 5,56 | 5,71 | 6,84 | 133,66 | 134,84 | 136,04 |
+| P1 | 52,02 | 0,00 | 19,73 | 6,06 | 7,90 | 135,58 | 136,78 | 138,00 |
+| P2 | −14,05 | 0,00 | −2,75 | 5,65 | 6,52 | 133,81 | 134,99 | 136,20 |
+| P3 | 17,52 | 0,00 | 9,10 | 5,80 | 7,12 | 133,95 | 135,13 | 136,33 |
+| P4 | 4,95 | 0,00 | 5,45 | 5,66 | 6,84 | 133,65 | 134,82 | 136,02 |
 
 Trois premières colonnes chiffrées en Md€ 2026 pour 2032. Le besoin civil comprend les pertes et les dépenses primaires, après revue des bases. Le financement direct couvre seulement les trois instruments nationaux supplémentaires, ici nuls. Les cinq dernières colonnes donnent des pourcentages du PIB. Les deux chocs de taux concernent uniquement la dette de 2032 dans ce tableau.
 
@@ -1692,35 +1692,35 @@ Montants en Md€ courants et taux en %. Le calcul prudent écarte les nouvelles
 
 | Programme · année | Dépenses primaires | Δ recettes discrétionnaires | Croissance nette | Tous produits | Plafond | Écart annuel | Cumul |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| P1 · 2028 | 1790,28 | −0,01 | 5,38 | 4,87 | 1,2 | 71,00 | 62,00 |
-| P1 · 2029 | 1856,93 | −0,01 | 3,72 | 3,32 | 1,1 | 46,97 | 108,97 |
-| P1 · 2030 | 1925,70 | −0,01 | 3,70 | 3,31 | indicatif 1,1 | — | — |
-| P1 · 2031 | 1996,68 | −0,01 | 3,69 | 3,30 | indicatif 1,1 | — | — |
-| P1 · 2032 | 2069,92 | −0,01 | 3,67 | 3,29 | — | — | — |
-| P2 · 2028 | 1748,37 | −1,77 | 3,02 | 2,89 | 1,2 | 30,85 | 21,85 |
-| P2 · 2029 | 1799,31 | −1,81 | 3,02 | 2,89 | 1,1 | 33,52 | 55,37 |
-| P2 · 2030 | 1851,77 | −1,84 | 3,02 | 2,89 | indicatif 1,1 | — | — |
-| P2 · 2031 | 1905,80 | −1,62 | 3,01 | 2,88 | indicatif 1,1 | — | — |
-| P2 · 2032 | 1961,44 | 1,65 | 2,83 | 2,71 | — | — | — |
-| P3 · 2028 | 1759,05 | −0,21 | 3,55 | 3,23 | 1,2 | 39,97 | 30,97 |
-| P3 · 2029 | 1821,11 | −0,21 | 3,54 | 3,23 | 1,1 | 42,92 | 73,89 |
-| P3 · 2030 | 1885,12 | −0,22 | 3,53 | 3,22 | indicatif 1,1 | — | — |
-| P3 · 2031 | 1951,16 | −0,22 | 3,51 | 3,21 | indicatif 1,1 | — | — |
-| P3 · 2032 | 2019,28 | −0,23 | 3,50 | 3,20 | — | — | — |
-| P4 · 2028 | 1758,30 | 0,00 | 3,50 | 3,08 | 1,2 | 39,01 | 30,01 |
-| P4 · 2029 | 1819,49 | 0,00 | 3,48 | 3,07 | 1,1 | 41,85 | 71,86 |
-| P4 · 2030 | 1882,61 | 0,00 | 3,47 | 3,07 | indicatif 1,1 | — | — |
-| P4 · 2031 | 1947,71 | 0,00 | 3,46 | 3,06 | indicatif 1,1 | — | — |
-| P4 · 2032 | 2014,86 | 0,00 | 3,45 | 3,06 | — | — | — |
+| P1 · 2028 | 1780,14 | −0,00 | 4,78 | 4,59 | 1,2 | 60,86 | 51,86 |
+| P1 · 2029 | 1842,13 | −0,01 | 3,48 | 3,16 | 1,1 | 42,41 | 94,27 |
+| P1 · 2030 | 1918,80 | −0,01 | 4,16 | 3,55 | indicatif 1,1 | — | — |
+| P1 · 2031 | 1996,80 | −0,02 | 4,07 | 3,49 | indicatif 1,1 | — | — |
+| P1 · 2032 | 2069,92 | −0,02 | 3,66 | 3,29 | — | — | — |
+| P2 · 2028 | 1752,39 | −0,84 | 3,20 | 3,08 | 1,2 | 33,94 | 24,94 |
+| P2 · 2029 | 1803,13 | −1,50 | 2,98 | 2,87 | 1,1 | 32,97 | 57,91 |
+| P2 · 2030 | 1854,86 | −1,53 | 2,95 | 2,81 | indicatif 1,1 | — | — |
+| P2 · 2031 | 1907,61 | −1,56 | 2,93 | 2,80 | indicatif 1,1 | — | — |
+| P2 · 2032 | 1961,44 | −0,07 | 2,83 | 2,70 | — | — | — |
+| P3 · 2028 | 1755,31 | −0,21 | 3,33 | 3,17 | 1,2 | 36,23 | 27,23 |
+| P3 · 2029 | 1826,76 | −0,21 | 4,08 | 3,17 | 1,1 | 52,36 | 79,59 |
+| P3 · 2030 | 1889,56 | −0,22 | 3,45 | 3,29 | indicatif 1,1 | — | — |
+| P3 · 2031 | 1954,16 | −0,22 | 3,43 | 3,27 | indicatif 1,1 | — | — |
+| P3 · 2032 | 2019,28 | −0,23 | 3,34 | 3,19 | — | — | — |
+| P4 · 2028 | 1759,40 | 0,00 | 3,56 | 3,16 | 1,2 | 40,11 | 31,11 |
+| P4 · 2029 | 1817,01 | 0,00 | 3,27 | 2,87 | 1,1 | 38,25 | 69,37 |
+| P4 · 2030 | 1883,43 | 0,00 | 3,66 | 3,26 | indicatif 1,1 | — | — |
+| P4 · 2031 | 1946,83 | 0,00 | 3,37 | 2,97 | indicatif 1,1 | — | — |
+| P4 · 2032 | 2014,86 | 0,00 | 3,49 | 3,10 | — | — | — |
 
 ### Dette en 2032 selon les rendements et les multiplicateurs, en % du PIB
 
 | Programme | Témoin | Sans couverture | Central | Rendements hauts | Bas et +100 pb | Aucun produit sectoriel | Réponse 75 % | Réponse 125 % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| P1 | 134,09 | 135,02 | 135,02 | 134,95 | 137,53 | 138,80 | 136,49 | 133,56 |
-| P2 | 134,09 | 133,81 | 133,81 | 133,26 | 136,72 | 137,51 | 133,69 | 133,93 |
-| P3 | 134,09 | 133,59 | 133,59 | 133,24 | 136,50 | 136,80 | 134,15 | 133,04 |
-| P4 | 134,09 | 133,66 | 133,66 | 133,06 | 136,48 | 137,29 | 133,95 | 133,37 |
+| P1 | 134,09 | 135,58 | 135,58 | 135,52 | 138,09 | 139,02 | 136,79 | 134,39 |
+| P2 | 134,09 | 133,81 | 133,81 | 133,31 | 136,70 | 137,58 | 133,75 | 133,87 |
+| P3 | 134,09 | 133,95 | 133,95 | 133,50 | 137,02 | 137,71 | 134,38 | 133,51 |
+| P4 | 134,09 | 133,65 | 133,65 | 133,01 | 136,46 | 137,34 | 133,94 | 133,36 |
 
 ### Sensibilité à l’indexation de la TVA supplémentaire
 
@@ -1728,10 +1728,26 @@ Les deux calculs coïncident en l’absence de hausse nationale supplémentaire.
 
 | Choix | PIB avec choc initial | PIB après indexation | Retour initial | Retour après indexation | Dette centrale | Dette après indexation |
 |---|---:|---:|---:|---:|---:|---:|
-| P1 | 57,461 | 57,461 | 25,513 | 25,513 | 135,017 | 135,017 |
-| P2 | −6,967 | −6,967 | −3,094 | −3,094 | 133,810 | 133,810 |
-| P3 | 24,882 | 24,882 | 11,047 | 11,047 | 133,591 | 133,591 |
-| P4 | 12,525 | 12,525 | 5,561 | 5,561 | 133,660 | 133,660 |
+| P1 | 44,439 | 44,439 | 19,731 | 19,731 | 135,582 | 135,582 |
+| P2 | −6,189 | −6,189 | −2,748 | −2,748 | 133,812 | 133,812 |
+| P3 | 20,500 | 20,500 | 9,102 | 9,102 | 133,947 | 133,947 |
+| P4 | 12,285 | 12,285 | 5,454 | 5,454 | 133,645 | 133,645 |
+
+### Effet des neutralisations sur la demande intérieure
+
+**[Estimation ordre de grandeur]** Écart en 2032 entre le chemin central et un calcul qui réintroduirait la seule ligne indiquée dans la demande, à budget direct identique. PIB et retour sur prélèvements en Md€ 2026, dette en Md€ courants et en points de PIB. Les effets sur les ratios ne s’additionnent pas.
+
+| Flux isolé | Montant écarté en 2032 | Δ PIB | Δ prélèvements | Δ dette | Δ points |
+|---|---:|---:|---:|---:|---:|
+| P1-03 · Mutualisation militaire | 0,600 | −0,447 | −0,198 | 0,432 | 0,030 |
+| P1-05 · Terrains | 1,500 | −1,847 | −0,820 | 2,740 | 0,151 |
+| P1-08 · Soins déjà couverts | 26,400 | 0,000 | 0,000 | 0,000 | 0,000 |
+| P1-18 · Appel européen | 3,802 | −2,832 | −1,258 | 2,740 | 0,192 |
+| P2-18 · Dons extérieurs | 2,000 | −1,483 | −0,658 | 1,534 | 0,104 |
+| P3-12 · TVA sur achats publics | 4,200 | −0,800 | −0,355 | 3,699 | 0,134 |
+| P3-18 · Convergence européenne | 0,800 | −0,605 | −0,269 | 0,643 | 0,043 |
+
+Le calcul ne présume aucun retour en commandes françaises des contributions et dons extérieurs. Dans P3-18, la moitié des transferts finance l’accompagnement en France. Acheter un terrain existant ne crée pas de production. Pour P1-08, la baisse des primes privées compense exactement les remboursements de soins existants retirés des transferts. La variation nette de cette correction symétrique est donc nulle. Pour P3-12, la TVA sur les achats publics est retirée à la fois des achats réels et des prélèvements sur les ménages.
 
 ### Défaut de collecte, taux majoré de 100 pb et surcoût de 10 %
 
@@ -1739,10 +1755,10 @@ Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pert
 
 | Programme | Surcoût 2028 à 2032 | Marge directe minimale | Déficit 2032, % PIB | Dette 2032, % PIB | Coût d’intérêts additionnel en 2032 |
 |---|---:|---:|---:|---:|---:|
-| P1 | 2,388 / 3,185 / 3,982 / 4,779 / 5,577 | −93,028 | 9,53 | 139,45 | 1,176 |
-| P2 | 0,376 / 0,752 / 1,128 / 1,504 / 1,880 | −34,919 | 8,40 | 137,70 | 0,320 |
-| P3 | 0,615 / 1,231 / 1,846 / 2,462 / 3,077 | −42,945 | 8,49 | 137,11 | 0,524 |
-| P4 | 0,469 / 0,937 / 1,406 / 1,875 / 2,343 | −40,896 | 8,51 | 137,52 | 0,399 |
+| P1 | 2,767 / 3,000 / 3,395 / 3,755 / 4,009 | −91,461 | 9,66 | 139,59 | 1,031 |
+| P2 | 0,605 / 1,141 / 1,619 / 2,071 / 2,484 | −38,523 | 8,48 | 137,84 | 0,456 |
+| P3 | 0,326 / 1,122 / 1,605 / 2,079 / 2,451 | −42,318 | 8,61 | 137,96 | 0,432 |
+| P4 | 0,750 / 0,973 / 1,691 / 1,968 / 2,584 | −43,137 | 8,56 | 137,60 | 0,456 |
 
 ### P1 · Investir et protéger ensemble en Europe
 
@@ -1750,29 +1766,29 @@ Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pert
 
 | Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 30,14 | −30,14 | −21,02 | −9,12 | −6,62 | −16,52 | 90,04 | 32,43 |
-| 2029 | 35,61 | −35,61 | −18,29 | −17,32 | 0,41 | −16,62 | 107,81 | 70,48 |
-| 2030 | 41,08 | −41,08 | −15,52 | −25,56 | 8,88 | −20,47 | 128,23 | 98,58 |
-| 2031 | 46,55 | −46,55 | −11,73 | −34,82 | 18,25 | −25,29 | 149,97 | 118,96 |
-| 2032 | 52,02 | −52,02 | −8,47 | −43,55 | 27,39 | −30,78 | 173,65 | 139,59 |
+| 2028 | 25,67 | −25,67 | −21,02 | −4,65 | −12,86 | −10,47 | 83,64 | 22,02 |
+| 2029 | 28,23 | −28,23 | −18,29 | −9,94 | −3,97 | −11,83 | 102,93 | 78,63 |
+| 2030 | 37,68 | −37,68 | −15,52 | −22,16 | 10,39 | −21,30 | 129,48 | 104,99 |
+| 2031 | 46,49 | −46,49 | −11,73 | −34,76 | 23,56 | −29,86 | 155,40 | 125,04 |
+| 2032 | 52,02 | −52,02 | −8,47 | −43,55 | 33,97 | −36,47 | 180,51 | 148,69 |
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3127,44 | 3256,98 | 1703,03 | 1890,79 | −81,28 | 106,47 | −187,75 | −5,76 | 4005,94 | 123,00 |
-| 2029 | 3172,19 | 3369,66 | 1767,92 | 1976,82 | −82,87 | 126,04 | −208,90 | −6,20 | 4215,02 | 125,09 |
-| 2030 | 3209,02 | 3476,96 | 1830,92 | 2063,46 | −88,45 | 144,09 | −232,54 | −6,69 | 4447,82 | 127,92 |
-| 2031 | 3244,38 | 3585,56 | 1895,05 | 2152,58 | −95,12 | 162,42 | −257,54 | −7,18 | 4705,71 | 131,24 |
-| 2032 | 3279,05 | 3696,36 | 1960,69 | 2245,23 | −102,51 | 182,03 | −284,54 | −7,70 | 4990,70 | 135,02 |
+| 2028 | 3130,67 | 3260,35 | 1699,05 | 1880,50 | −75,13 | 106,32 | −181,45 | −5,57 | 3999,65 | 122,68 |
+| 2029 | 3165,48 | 3362,53 | 1757,80 | 1961,61 | −78,19 | 125,62 | −203,81 | −6,06 | 4203,63 | 125,01 |
+| 2030 | 3198,43 | 3465,48 | 1822,61 | 2056,05 | −89,86 | 143,58 | −233,44 | −6,74 | 4437,33 | 128,04 |
+| 2031 | 3233,17 | 3573,18 | 1889,75 | 2152,34 | −100,54 | 162,05 | −262,59 | −7,35 | 4700,27 | 131,54 |
+| 2032 | 3266,02 | 3681,68 | 1954,17 | 2245,13 | −109,03 | 181,93 | −290,96 | −7,90 | 4991,68 | 135,58 |
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,47 | 108,40 | 110,33 | 5,76 | 5,82 | 5,88 | 123,00 | 123,05 | 123,11 |
-| 2029 | 126,04 | 131,56 | 137,13 | 6,20 | 6,36 | 6,53 | 125,09 | 125,31 | 125,53 |
-| 2030 | 144,09 | 152,90 | 161,84 | 6,69 | 6,94 | 7,20 | 127,92 | 128,39 | 128,86 |
-| 2031 | 162,42 | 174,62 | 187,05 | 7,18 | 7,52 | 7,87 | 131,24 | 132,03 | 132,84 |
-| 2032 | 182,03 | 197,93 | 214,24 | 7,70 | 8,13 | 8,57 | 135,02 | 136,22 | 137,44 |
+| 2028 | 106,32 | 108,23 | 110,15 | 5,57 | 5,62 | 5,68 | 122,68 | 122,73 | 122,79 |
+| 2029 | 125,62 | 131,10 | 136,62 | 6,06 | 6,22 | 6,39 | 125,01 | 125,23 | 125,45 |
+| 2030 | 143,58 | 152,33 | 161,21 | 6,74 | 6,99 | 7,24 | 128,04 | 128,51 | 128,98 |
+| 2031 | 162,05 | 174,20 | 186,58 | 7,35 | 7,69 | 8,04 | 131,54 | 132,33 | 133,14 |
+| 2032 | 181,93 | 197,81 | 214,09 | 7,90 | 8,33 | 8,78 | 135,58 | 136,78 | 138,00 |
 
 ### P2 · Liberté de produire, autorité de l’État
 
@@ -1780,29 +1796,29 @@ Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pert
 
 | Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | −2,13 | 2,13 | 10,56 | −8,43 | 8,05 | 2,26 | 71,46 | 53,44 |
-| 2029 | −4,26 | 4,26 | 20,52 | −16,26 | 22,35 | 3,99 | 87,39 | 69,75 |
-| 2030 | −6,39 | 6,39 | 31,16 | −24,77 | 35,04 | 5,59 | 101,73 | 82,80 |
-| 2031 | −8,76 | 8,76 | 42,17 | −33,42 | 47,10 | 7,40 | 115,79 | 94,86 |
-| 2032 | −14,05 | 14,05 | 56,11 | −42,06 | 59,77 | 11,64 | 128,01 | 106,41 |
+| 2028 | 1,05 | −1,05 | 10,56 | −11,61 | 9,89 | 0,28 | 73,44 | 51,93 |
+| 2029 | −1,42 | 1,42 | 20,52 | −19,11 | 22,81 | 3,28 | 87,98 | 67,53 |
+| 2030 | −4,91 | 4,91 | 31,16 | −26,25 | 34,40 | 6,01 | 101,13 | 83,04 |
+| 2031 | −8,62 | 8,62 | 42,17 | −33,55 | 46,25 | 8,14 | 114,90 | 97,40 |
+| 2032 | −14,05 | 14,05 | 56,11 | −42,06 | 59,44 | 11,93 | 127,66 | 108,10 |
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3096,10 | 3224,34 | 1680,24 | 1848,44 | −62,16 | 106,03 | −168,19 | −5,22 | 3987,13 | 123,66 |
-| 2029 | 3125,95 | 3320,54 | 1730,85 | 1917,85 | −62,32 | 124,69 | −187,00 | −5,63 | 4175,84 | 125,76 |
-| 2030 | 3155,74 | 3419,22 | 1782,80 | 1987,10 | −62,65 | 141,66 | −204,31 | −5,98 | 4382,74 | 128,18 |
-| 2031 | 3185,70 | 3520,71 | 1836,50 | 2057,91 | −62,78 | 158,62 | −221,41 | −6,29 | 4607,69 | 130,87 |
-| 2032 | 3214,62 | 3623,73 | 1894,45 | 2131,17 | −60,28 | 176,45 | −236,72 | −6,53 | 4848,92 | 133,81 |
+| 2028 | 3098,91 | 3227,27 | 1682,25 | 1852,51 | −64,18 | 106,08 | −170,26 | −5,28 | 3989,20 | 123,61 |
+| 2029 | 3131,01 | 3325,91 | 1734,03 | 1921,79 | −62,96 | 124,80 | −187,76 | −5,65 | 4178,65 | 125,64 |
+| 2030 | 3160,28 | 3424,14 | 1786,46 | 1990,31 | −62,07 | 141,78 | −203,85 | −5,95 | 4385,11 | 128,06 |
+| 2031 | 3187,85 | 3523,10 | 1839,22 | 2059,81 | −61,87 | 158,72 | −220,59 | −6,26 | 4609,24 | 130,83 |
+| 2032 | 3215,40 | 3624,61 | 1894,84 | 2131,24 | −59,89 | 176,51 | −236,40 | −6,52 | 4850,14 | 133,81 |
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,03 | 107,91 | 109,80 | 5,22 | 5,27 | 5,33 | 123,66 | 123,72 | 123,77 |
-| 2029 | 124,69 | 130,06 | 135,47 | 5,63 | 5,79 | 5,96 | 125,76 | 125,98 | 126,20 |
-| 2030 | 141,66 | 150,19 | 158,85 | 5,98 | 6,22 | 6,48 | 128,18 | 128,64 | 129,11 |
-| 2031 | 158,62 | 170,38 | 182,36 | 6,29 | 6,62 | 6,96 | 130,87 | 131,66 | 132,45 |
-| 2032 | 176,45 | 191,69 | 207,31 | 6,53 | 6,95 | 7,38 | 133,81 | 134,99 | 136,19 |
+| 2028 | 106,08 | 107,96 | 109,85 | 5,28 | 5,33 | 5,39 | 123,61 | 123,67 | 123,73 |
+| 2029 | 124,80 | 130,18 | 135,61 | 5,65 | 5,81 | 5,97 | 125,64 | 125,86 | 126,08 |
+| 2030 | 141,78 | 150,33 | 159,00 | 5,95 | 6,20 | 6,46 | 128,06 | 128,53 | 128,99 |
+| 2031 | 158,72 | 170,48 | 182,47 | 6,26 | 6,60 | 6,94 | 130,83 | 131,61 | 132,41 |
+| 2032 | 176,51 | 191,76 | 207,40 | 6,52 | 6,94 | 7,37 | 133,81 | 134,99 | 136,20 |
 
 ### P3 · Changer de métier sans quitter son territoire
 
@@ -1810,29 +1826,29 @@ Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pert
 
 | Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 3,50 | −3,50 | 5,60 | −9,11 | 5,78 | −0,73 | 74,39 | 48,01 |
-| 2029 | 7,01 | −7,01 | 11,14 | −18,14 | 17,80 | −1,67 | 92,99 | 64,89 |
-| 2030 | 10,51 | −10,51 | 16,33 | −26,84 | 27,40 | −3,07 | 110,48 | 80,79 |
-| 2031 | 14,01 | −14,01 | 21,84 | −35,85 | 36,72 | −4,88 | 128,51 | 96,48 |
-| 2032 | 17,52 | −17,52 | 28,32 | −45,84 | 47,29 | −7,10 | 148,06 | 113,17 |
+| 2028 | 2,40 | −2,40 | 5,60 | −8,00 | 6,13 | −0,93 | 74,69 | 51,94 |
+| 2029 | 4,86 | −4,86 | 11,14 | −16,00 | 18,11 | −1,71 | 93,19 | 67,48 |
+| 2030 | 9,62 | −9,62 | 16,33 | −25,95 | 28,92 | −4,33 | 112,01 | 81,86 |
+| 2031 | 14,24 | −14,24 | 21,84 | −36,08 | 39,04 | −6,98 | 130,97 | 97,54 |
+| 2032 | 17,52 | −17,52 | 28,32 | −45,84 | 49,69 | −9,26 | 150,64 | 116,05 |
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3102,17 | 3230,66 | 1687,87 | 1859,18 | −65,22 | 106,09 | −171,31 | −5,30 | 3989,42 | 123,49 |
-| 2029 | 3139,02 | 3334,42 | 1746,84 | 1939,86 | −68,13 | 124,89 | −193,02 | −5,79 | 4182,44 | 125,43 |
-| 2030 | 3175,27 | 3440,38 | 1807,23 | 2020,92 | −71,57 | 142,13 | −213,70 | −6,21 | 4396,13 | 127,78 |
-| 2031 | 3211,08 | 3548,77 | 1869,15 | 2104,12 | −75,49 | 159,48 | −234,97 | −6,62 | 4631,11 | 130,50 |
-| 2032 | 3246,47 | 3659,63 | 1932,63 | 2190,48 | −79,93 | 177,92 | −257,85 | −7,05 | 4888,96 | 133,59 |
+| 2028 | 3099,24 | 3227,61 | 1683,92 | 1855,43 | −65,43 | 106,09 | −171,52 | −5,31 | 3989,63 | 123,61 |
+| 2029 | 3134,11 | 3329,21 | 1752,46 | 1945,52 | −68,16 | 124,90 | −193,07 | −5,80 | 4182,69 | 125,64 |
+| 2030 | 3170,51 | 3435,23 | 1810,34 | 2025,40 | −72,89 | 142,17 | −215,06 | −6,26 | 4397,76 | 128,02 |
+| 2031 | 3207,13 | 3544,40 | 1869,96 | 2107,25 | −77,69 | 159,61 | −237,30 | −6,69 | 4635,05 | 130,77 |
+| 2032 | 3242,08 | 3654,69 | 1930,44 | 2190,72 | −82,12 | 178,16 | −260,28 | −7,12 | 4895,34 | 133,95 |
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,09 | 107,97 | 109,86 | 5,30 | 5,36 | 5,42 | 123,49 | 123,54 | 123,60 |
-| 2029 | 124,89 | 130,29 | 135,73 | 5,79 | 5,95 | 6,11 | 125,43 | 125,65 | 125,87 |
-| 2030 | 142,13 | 150,71 | 159,42 | 6,21 | 6,46 | 6,71 | 127,78 | 128,24 | 128,71 |
-| 2031 | 159,48 | 171,33 | 183,41 | 6,62 | 6,96 | 7,30 | 130,50 | 131,28 | 132,07 |
-| 2032 | 177,92 | 193,34 | 209,14 | 7,05 | 7,47 | 7,90 | 133,59 | 134,77 | 135,97 |
+| 2028 | 106,09 | 107,97 | 109,87 | 5,31 | 5,37 | 5,43 | 123,61 | 123,67 | 123,73 |
+| 2029 | 124,90 | 130,30 | 135,74 | 5,80 | 5,96 | 6,12 | 125,64 | 125,85 | 126,08 |
+| 2030 | 142,17 | 150,76 | 159,47 | 6,26 | 6,51 | 6,76 | 128,02 | 128,48 | 128,95 |
+| 2031 | 159,61 | 171,48 | 183,57 | 6,69 | 7,03 | 7,37 | 130,77 | 131,55 | 132,35 |
+| 2032 | 178,16 | 193,60 | 209,43 | 7,12 | 7,54 | 7,98 | 133,95 | 135,13 | 136,33 |
 
 ### P4 · Partager le temps et préserver les lieux de vie
 
@@ -1840,29 +1856,29 @@ Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pert
 
 | Année | Besoin civil | Marge directe | H initial | Marge moins H | Écart à la cible recalculé | Plus-value de solde | Écart à 3 % | Écart stabilisant |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | 1,05 | −1,05 | 7,77 | −8,82 | 6,56 | 0,77 | 72,90 | 49,77 |
-| 2029 | 2,02 | −2,02 | 14,89 | −16,91 | 19,04 | 1,18 | 90,12 | 66,60 |
-| 2030 | 3,00 | −3,00 | 22,33 | −25,33 | 29,72 | 1,22 | 106,09 | 81,43 |
-| 2031 | 3,97 | −3,97 | 30,42 | −34,39 | 40,40 | 1,00 | 122,35 | 95,72 |
-| 2032 | 4,95 | −4,95 | 38,21 | −43,16 | 50,99 | 0,53 | 139,88 | 110,81 |
+| 2028 | 2,26 | −2,26 | 7,77 | −10,03 | 6,78 | 0,45 | 73,17 | 47,55 |
+| 2029 | −0,16 | 0,16 | 14,89 | −14,72 | 17,48 | 2,81 | 88,43 | 69,25 |
+| 2030 | 3,91 | −3,91 | 22,33 | −26,24 | 30,37 | 0,54 | 106,80 | 79,82 |
+| 2031 | 3,28 | −3,28 | 30,42 | −33,70 | 40,16 | 1,30 | 122,06 | 97,43 |
+| 2032 | 4,95 | −4,95 | 38,21 | −43,16 | 51,07 | 0,46 | 139,96 | 109,79 |
 
 | Exercice | PIB réel | PIB courant | Recettes | Dépenses | Primaire | Intérêts | Solde | Solde / PIB | Dette | Dette / PIB |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 3065,23 | 3129,60 | 1630,52 | 1787,00 | −62,59 | 93,89 | −156,48 | −5,00 | 3818,11 | 122,00 |
-| 2028 | 3099,96 | 3228,36 | 1688,65 | 1858,40 | −63,69 | 106,06 | −169,75 | −5,26 | 3988,38 | 123,54 |
-| 2029 | 3134,01 | 3329,10 | 1748,15 | 1938,15 | −65,20 | 124,80 | −189,99 | −5,71 | 4179,44 | 125,54 |
-| 2030 | 3167,57 | 3432,05 | 1809,15 | 2018,20 | −67,13 | 141,92 | −209,05 | −6,09 | 4390,11 | 127,92 |
-| 2031 | 3200,94 | 3537,56 | 1871,82 | 2100,30 | −69,38 | 159,10 | −228,48 | −6,46 | 4620,79 | 130,62 |
-| 2032 | 3234,11 | 3645,70 | 1936,21 | 2185,46 | −71,94 | 177,31 | −249,25 | −6,84 | 4872,86 | 133,66 |
+| 2028 | 3101,98 | 3230,46 | 1689,42 | 1859,51 | −64,01 | 106,07 | −170,08 | −5,27 | 3988,71 | 123,47 |
+| 2029 | 3132,70 | 3327,71 | 1747,37 | 1935,64 | −63,49 | 124,77 | −188,26 | −5,66 | 4178,04 | 125,55 |
+| 2030 | 3168,00 | 3432,51 | 1809,19 | 2018,97 | −67,91 | 141,87 | −209,78 | −6,11 | 4389,45 | 127,88 |
+| 2031 | 3199,95 | 3536,46 | 1871,22 | 2099,38 | −69,09 | 159,06 | −228,15 | −6,45 | 4619,81 | 130,63 |
+| 2032 | 3233,87 | 3645,43 | 1936,08 | 2185,41 | −72,06 | 177,26 | −249,33 | −6,84 | 4871,95 | 133,65 |
 
 | Année | Intérêts 0 | Int. +50 | Int. +100 | Déficit 0 | Déf. +50 | Déf. +100 | Dette 0 | Dette +50 | Dette +100 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | 93,89 | 93,89 | 93,89 | 5,00 | 5,00 | 5,00 | 122,00 | 122,00 | 122,00 |
-| 2028 | 106,06 | 107,94 | 109,83 | 5,26 | 5,32 | 5,37 | 123,54 | 123,60 | 123,66 |
-| 2029 | 124,80 | 130,18 | 135,61 | 5,71 | 5,87 | 6,03 | 125,54 | 125,76 | 125,98 |
-| 2030 | 141,92 | 150,48 | 159,16 | 6,09 | 6,34 | 6,59 | 127,92 | 128,38 | 128,84 |
-| 2031 | 159,10 | 170,91 | 182,95 | 6,46 | 6,79 | 7,13 | 130,62 | 131,40 | 132,19 |
-| 2032 | 177,31 | 192,65 | 208,38 | 6,84 | 7,26 | 7,69 | 133,66 | 134,84 | 136,04 |
+| 2028 | 106,07 | 107,95 | 109,84 | 5,27 | 5,32 | 5,38 | 123,47 | 123,53 | 123,59 |
+| 2029 | 124,77 | 130,15 | 135,58 | 5,66 | 5,82 | 5,98 | 125,55 | 125,77 | 125,99 |
+| 2030 | 141,87 | 150,42 | 159,10 | 6,11 | 6,36 | 6,61 | 127,88 | 128,34 | 128,81 |
+| 2031 | 159,06 | 170,86 | 182,90 | 6,45 | 6,79 | 7,13 | 130,63 | 131,41 | 132,21 |
+| 2032 | 177,26 | 192,60 | 208,32 | 6,84 | 7,26 | 7,69 | 133,65 | 134,82 | 136,02 |
 
 ## Annexe de rapprochement des quatre programmes
 
@@ -1876,25 +1892,25 @@ F désigne le fonctionnement, I les investissements publics et T les transferts.
 
 | Thème ou correction | F | I | T | D | R | Justification |
 |---|---:|---:|---:|---:|---:|---|
-| 01 · Majorité renouvelable et contrats de flexibilité | 0,933 | 1,088 | 1,089 | 3,11 | 0,2 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 150 programmes × 1 M€ = 0,15 et de 6 000 MW × 60 000 € + 2 000 MW × 100 000 € = 0,56. Investissement direct de … |
+| 01 · Majorité renouvelable et contrats de flexibilité | 0,71 | 0,4 | 2 | 3,11 | 0,2 | La coordination et les achats de flexibilité représentent 0,15 + 0,56 Md€. Les 40 stockages publics coûtent 0,40 Md€ et les subventions en capital aux réseaux atteignent 2,00 Md€. |
 | 02 · Souveraineté industrielle européenne | 0,205 | 2,025 | 1,415 | 3,645 | 0,15 | Exploitation, actifs publics et soutiens. Aucun encours de garantie en recette. |
-| 03 · Spécialisation européenne et soutien réciproque | 0,99 | 1,155 | 1,155 | 3,3 | 2 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément du socle 2030 prolongé, avant intérêts et économies nationales constatées. Pour 4 / 6 / 8 lots de chaque nature, calculer les services à 0,2… |
+| 03 · Spécialisation européenne et soutien réciproque | 1,5 | 1,2 | 0,6 | 3,3 | 2 | Les six lots de chaque nature représentent 1,50 Md€ de prestations, 1,20 Md€ d’actifs sous contrôle français et 0,60 Md€ de transferts sans contrepartie directe. |
 | 04 · Électrifier les kilomètres automobiles contraints | 0,035 | 0,1 | 0,44 | 0,575 | −0,0549 | Exploitation et instruction, 2 000 points de recharge, aides aux véhicules et bornes privées. |
-| 05 · Service public foncier et coopératif | 1,195 | 1,394 | 1,393 | 3,982 | 0,493 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031, offices consolidés dans les administrations publiques. Investissement foncier de 30 000 × 50 000 € = 1,500. Transferts de 30 000 × 48 000 € pou… |
-| 06 · Retraite à 62 ans financée par la répartition | 2,575 | 3,004 | 3,0038 | 8,5828 | 11,0733 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Transferts de 718 000 × 6 mois × 1 600 € + 400 000 × 3 000 € + 200 000 × 1 200 €, soit 8,3328 Md€. Fonctionnement de 3 000… |
+| 05 · Service public foncier et coopératif | 0,258 | 1,5 | 2,224 | 3,982 | 0,493 | Les agents, les places accompagnées et les intérêts représentent 0,090 + 0,150 + 0,018 Md€. Les acquisitions foncières atteignent 1,500 Md€ et les aides au bâti et au logement 1,440 + 0,784 Md€. |
+| 06 · Retraite à 62 ans financée par la répartition | 0,15 | 0,1 | 8,3328 | 8,5828 | 11,0733 | Les pensions anticipées et les droits supplémentaires représentent 6,8928 + 1,2000 + 0,2400 = 8,3328 Md€. Les 3 000 agents de gestion coûtent 0,15 Md€ et les 100 lots informatiques des caisses 0,10 Md€. |
 | 07 · Des filières scientifiques nationales | 0,2535 | 0,735 | 0,12 | 1,1085 | 0 | Ateliers et exploitation des plateformes, équipements et R&D capitalisable. Transferts de bourses de mobilité. |
-| 08 · Grande Sécurité sociale | 8,64 | 10,08 | 10,08 | 28,8 | 20,6 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, panier large. Transferts de soins existants de 32 × 50 / 70 / 90 % + 20 × 10 / 20 / 30 %, soit 18,00 / 26,40 / 34,80. Recours nouveaux de 10 / 30 / 60 mil… |
+| 08 · Grande Sécurité sociale | 0,7 | 0,2 | 27,9 | 28,8 | 20,6 | Les 8 000 ETP et la gestion coûtent 0,70 Md€, les 20 lots informatiques 0,20 Md€. Les remboursements de soins existants de 26,40 Md€ et les 30 millions de recours nouveaux à 50 € représentent 27,90 Md€ de transferts. |
 | 09 · Présenter au juge une sanction immédiatement réalisable | 0,108 | 0 | 0 | 0,108 | 0 | Enquêtes, accompagnement, locations et hébergement individualisable, sans transfert monétaire. |
 | 10 · Recours de proximité et contrôle indépendant | 0,072 | 0,0024 | 0 | 0,0744 | 0 | Instructions, permanences et suivi, 40 lots d’équipement. |
 | 11 · Monopole public du cannabis régulé | 0,405 | 0,06 | 0 | 0,465 | 0,036 | Prévention et préparation licite. Aucune ouverture commerciale en 2032. |
-| 12 · Investissement public et règle d'or temporaire | 8,862 | 10,339 | 10,339 | 29,54 | 0 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026 en 2032, dernière des cinq tranches 2028-2032. Les travaux représentent 300/500/700 lots équivalents multipliés par 0,05 Md€, soit 15/25/3… |
-| 13 · Garantir un accès effectif à un repas sain | 0,309 | 0,36 | 0,361 | 1,03 | 0,325 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 150 millions de repas additionnels en régie × 5 € = 0,750. Investissement public de 200 opérations × 1 M€ = 0,200. Transferts en nature … |
-| 14 · Souveraineté industrielle numérique européenne | 0,504 | 0,588 | 0,588 | 1,68 | 0,52 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Volumes bas, central et haut respectivement. Fonctionnement de 6/10/14 blocs × 20 M€ + 40/60/80 équipes × 2 M€ + 50… |
+| 12 · Investissement public et règle d'or temporaire | 4,54 | 25 | 0 | 29,54 | 0 | Les 500 lots de travaux à 50 M€ représentent 25,00 Md€ d’investissement. L’ingénierie et l’entretien de 1,25 Md€ sont regroupés avec les 3,29 Md€ d’intérêts en charges courantes par convention de ventilation à trois postes, les intérêts restant distincts de la consommation publique au sens SEC. |
+| 13 · Garantir un accès effectif à un repas sain | 0,75 | 0,2 | 0,08 | 1,03 | 0,325 | Les 150 millions de repas produits en régie à 5 € coûtent 0,750 Md€, les 200 opérations d’équipement 0,200 Md€. Les 20 millions de repas achetés à 4 € constituent 0,080 Md€ de transferts en nature. |
+| 14 · Souveraineté industrielle numérique européenne | 0,4 | 0,98 | 0,3 | 1,68 | 0,52 | L’exploitation des blocs, les équipes et les groupements représentent 0,400 Md€. Les acquisitions initiales de 0,680 Md€ et les renouvellements de 0,300 Md€ constituent l’investissement, les 60 conventions de R&D subventionnées représentant 0,300 Md€ de transferts. |
 | 15 · Financer la création et le travail jusqu’à la diffusion | 0,003 | 0,004 | 0,0262 | 0,0332 | 0,0332 | Services, lots techniques, 121 projets audiovisuels et dix autres projets. |
 | 16 · Parlement de coalition | 0,045 | 0,004 | 0 | 0,049 | 0 | Moyens parlementaires et scrutin de 2032, quatre modules techniques. |
-| 17 · Protection européenne et accueil en France | 0,154 | 0,18 | 0,18 | 0,514 | −0,006 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Fonctionnement de 0,300 pour 8 000 lits × 20 000 €, 15 000 personnes × 6 000 € de services, 5 000 ménages × 6 000 € d’intermédiation… |
-| 18 · Europe puissance — Partager la décision, les ressources et les capacités | 1,231 | 1,436 | 1,435 | 4,102 | 0 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026 pour les administrations publiques françaises en 2032. Fonctionnement national : 250/500/750 ETPT × 200 000 € = 0,050/0,100/0,150. Investissement… |
-| **Total consolidé** | 26,5195 | 32,5544 | 31,625 | 90,6989 | 35,3696 | Après corrections |
+| 17 · Protection européenne et accueil en France | 0,3 | 0,154 | 0,06 | 0,514 | −0,006 | Les lits, services, dépenses d’intermédiation et agents coûtent 0,160 + 0,090 + 0,030 + 0,020 Md€. Les réhabilitations, créations de places et logements publics représentent 0,154 Md€ et les 15 000 aides uniques à 4 000 € représentent 0,060 Md€. |
+| 18 · Europe puissance — Partager la décision, les ressources et les capacités | 0,1 | 0,2 | 3,802 | 4,102 | 0 | Les 500 ETPT nationaux coûtent 0,100 Md€ et les quatre lots français 0,200 Md€. La contribution française à l’appel RNB européen représente 16 % de 23,7656 Md€, soit 3,802 Md€ après arrondi, sans réintégration des actifs européens. |
+| **Total consolidé** | 10,5345 | 32,8644 | 47,3 | 90,6989 | 35,3696 | Après corrections |
 
 Besoin sectoriel de 55,3293 et besoin de trésorerie de 55,3293 avant couverture. Le passage à la borne défavorable augmente le besoin de 44,0099. Le stress de taux porte séparément sur le refinancement national.
 
@@ -1906,33 +1922,33 @@ Besoin sectoriel de 55,3293 et besoin de trésorerie de 55,3293 avant couverture
 | 2031 | 3189,69 | 6,62 | −11,73 | 0 | 0 | 132,45 | 130,32 | 9,82 |
 | 2032 | 3221,58 | 6,86 | −8,47 | 0 | 0 | 135,43 | 133,03 | 12,38 |
 
-Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour solidarites-et-puissance-europeennes (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 27,387 / 56,187 / 76,286 Md€ selon les trois calibrages. La variation centrale des importations atteint 8,713 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
+Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour solidarites-et-puissance-europeennes (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 21,763 / 49,650 / 71,084 Md€ selon les trois calibrages. La variation centrale des importations atteint 9,058 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
 
 ### Liberté de produire, autorité de l’État
 
 | Thème ou correction | F | I | T | D | R | Justification |
 |---|---:|---:|---:|---:|---:|---|
-| 01 · Renouvellement nucléaire en série | 0,36 | 0,42 | 0,42 | 1,2 | 0,4 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 100 expertises × 1 M€ = 0,10. Investissement de 50 lots × 10 M€ = 0,50. Transfert de bonification de 20 Md€ × 3… |
+| 01 · Renouvellement nucléaire en série | 0,1 | 0,5 | 0,6 | 1,2 | 0,4 | Les 100 expertises coûtent 0,10 Md€, les 50 lots de formation et d’essais représentent 0,50 Md€ et la bonification des prêts atteint 0,60 Md€. |
 | 02 · Compétitivité horizontale et capital productif | 0,1 | 0 | 6 | 6,1 | 2,17 | Coûts de gestion et enveloppe brute avant reclassement de la C3S. |
-| 03 · Autonomie nationale en haute intensité | 3,48 | 4,06 | 4,06 | 11,6 | 5 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément du socle 2030 prolongé, avant intérêts. Fonctionnement de 2,50 / 3,50 / 4,50 pour 15 000 / 20 000 / 25 000 emplois nets à 100 000 € et 10 / … |
+| 03 · Autonomie nationale en haute intensité | 3,5 | 8 | 0,1 | 11,6 | 5 | Les 20 000 emplois et 15 millions d’heures externes coûtent 3,50 Md€. Les 12 tranches d’équipements de 6,00 Md€ et la constitution nette de stocks de 2,00 Md€ sont regroupées en investissement au sens large, auxquels s’ajoutent 0,10 Md€ d’aides aux foyers. |
 | 04 · Tarifer la route aux lieux et heures de saturation | 0,3409 | 0,01 | 0,2 | 0,5509 | 0,66 | Perception, contrôle et bus, 50 sites, 500 000 aides de mobilité. |
-| 05 · Choc d’offre autour des gares et fiscalité du sol | 0,282 | 0,329 | 0,329 | 0,94 | 0,8 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031. Convention du dossier en dépenses larges et ressources incluant les économies. Fonctionnement de 0,340 pour 2 500 postes × 100 000 € et 6 000 p… |
-| 06 · Vie active prolongée et retraite professionnelle | 0,615 | 0,718 | 0,717 | 2,05 | 0 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Transferts de 4,5 millions × 200 € de crédit remboursable et 50 000 × 10 000 € d’adaptations privées. Investissement de 50… |
+| 05 · Choc d’offre autour des gares et fiscalité du sol | 0,34 | 0,3 | 0,3 | 0,94 | 0,8 | Les 2 500 postes et 6 000 places accompagnées coûtent 0,340 Md€, les équipements des quartiers de gare 0,300 Md€ et les compléments aux 500 000 ménages 0,300 Md€. Les économies restent comptabilisées en ressources conformément au manifeste. |
+| 06 · Vie active prolongée et retraite professionnelle | 0,15 | 0,5 | 1,4 | 2,05 | 0 | Les 3 000 agents coûtent 0,15 Md€ et l’adaptation des 50 000 postes publics 0,50 Md€. Le crédit remboursable et les aides aux adaptations privées représentent 0,90 + 0,50 Md€ de transferts. |
 | 07 · Un choix régulé et des contrats locaux | 0,31 | 0,09 | 0,02 | 0,42 | 0 | Contrats et gestion de l’affectation, recherche capitalisable et appui à la mobilité. |
-| 08 · Réseau hospitalier d’État | 1,26 | 1,47 | 1,47 | 4,2 | 2,5 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Variations annuelles consolidées en Md€ constants 2026 en 2032, hors intérêts et transition. Fonctionnement de 2,00 / 3,00 / 4,00 pour 20 000 / 30 000 / 40 000 ETP à 80 000 €, plus 0,20 / 0… |
+| 08 · Réseau hospitalier d’État | 3 | 1 | 0,2 | 4,2 | 2,5 | Les 30 000 ETP, le transport et la disponibilité pharmaceutique coûtent 2,40 + 0,30 + 0,30 Md€. Les 50 opérations hospitalières représentent 1,00 Md€ et le million de sorties accompagnées à 200 € représente 0,20 Md€. |
 | 09 · Exécuter les décisions pénales et garantir des places utilisables | 0,186 | 0,225 | 0 | 0,411 | 0 | Exploitation et formation, travaux de 600 équivalents-places. |
 | 10 · Enquêtes patrimoniales nationales | 0,134 | 0,004 | 0 | 0,138 | 0 | Équipes et exploitation, quatre lots. Installation des cohortes suivie à part. |
 | 11 · Dissuasion patrimoniale ciblée | 0,433 | 0,14 | 0 | 0,573 | −0,015 | Effectifs et équipements. Aucune vente de cannabis. |
-| 12 · Consolidation structurelle de la dépense | −14 | 0 | −21 | −35 | 0 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels de dépenses finales des APU au tendanciel en Md€ constants 2026, horizon 2032. Scénarios d'effort faible, central et fort : achats, assiette de 120 Md€ multipliée par 2,5/5/7… |
-| 13 · Faire payer les dommages et laisser le choix des techniques | 0,321 | 0,374 | 0,375 | 1,07 | 0,4 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, avant financement général. Fonctionnement de 900 ETP × 100 000 € = 0,090. Transferts en capital de 1 800 projets × 100 000 € = 0,180. Transferts courants … |
-| 14 · Diffusion productive de l’IA dans les PME | 0,12 | 0,14 | 0,14 | 0,4 | 0 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Fonctionnement de 40/60/80 centres × 2 M€ + 10/20/30 évaluations × 1 M€. Investissement de 5/10/15 lots neufs et au… |
+| 12 · Consolidation structurelle de la dépense | −9,6 | 0,6 | −26 | −35 | 0 | Dossier 12 §5.2.1. Achats et missions −12, transition +2,40 de fonctionnement et +0,60 de systèmes. Les retraits de 28,20 moins 2,20 de substitution réduisent les transferts de 26. |
+| 13 · Faire payer les dommages et laisser le choix des techniques | 0,09 | 0 | 0,98 | 1,07 | 0,4 | Les 900 ETP coûtent 0,090 Md€. Les subventions en capital aux 1 800 projets de matériel collectif et les forfaits aux 80 000 exploitations représentent 0,180 + 0,800 Md€ de transferts, sans acquisition publique directe. |
+| 14 · Diffusion productive de l’IA dans les PME | 0,14 | 0,02 | 0,24 | 0,4 | 0 | Les 60 centres et 20 évaluations coûtent 0,140 Md€, les acquisitions et renouvellements 0,010 + 0,010 Md€. Les crédits payables aux PME et les compensations de formation représentent 0,200 + 0,040 Md€ de transferts. |
 | 15 · Prolonger le travail à l’année dans les destinations | 0,02 | 0,02 | 0,015 | 0,055 | 0,045 | 80 bassins, dont 60 pour les aides de lancement hors APU. |
 | 16 · Garantie nationale de service | 0,20625 | 0,04 | 0 | 0,24625 | 0 | Sites et instruction, 800 équipements hors interfaces initiales. |
-| 17 · Maîtrise nationale des admissions et des séjours | 0,078 | 0,091 | 0,091 | 0,26 | −0,29 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Fonctionnement de 0,180 pour 1 800 postes à 75 000 €, 5 000 opérations à 5 000 € et 100 000 vérifications à 200 €. Investissement de… |
-| 18 · Autonomie stratégique multipolaire — Préserver la liberté diplomatique française et celle des partenaires | 1,116 | 1,302 | 1,302 | 3,72 | 1,317 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032. Fonctionnement diplomatique : 300/600/900 ETPT × 200 000 € = 0,060/0,120/0,180. Fonctionnement industriel : 10/20/30 fonction… |
+| 17 · Maîtrise nationale des admissions et des séjours | 0,18 | 0,04 | 0,04 | 0,26 | −0,29 | Les 1 800 postes, opérations et vérifications coûtent 0,135 + 0,025 + 0,020 Md€. L’équipement de 80 sites représente 0,040 Md€ et les aides individuelles complétées par l’appui européen 0,010 + 0,030 Md€ de transferts. |
+| 18 · Autonomie stratégique multipolaire — Préserver la liberté diplomatique française et celle des partenaires | 1,12 | 0,6 | 2 | 3,72 | 1,317 | Les 600 ETPT diplomatiques et les 20 prestations de disponibilité industrielle coûtent 0,120 + 1,000 Md€. Les douze tranches de plateformes françaises représentent 0,600 Md€ et les vingt tranches de dons aux partenaires 2,000 Md€. |
 | SEC01 | 0 | 0 | −6,97 | −6,97 | −6,97 | [Estimation ordre de grandeur] Reclassement à solde inchangé. Le fonctionnement central de 0,10 reste en dépense. Les pertes de C3S et de PEA de 5,40 + 0,60 = 6,00 deviennent des moindres recettes. La réduction de CIR pa |
 | SEC02 | 0 | 0 | −0,8 | −0,8 | −0,8 | Le manifeste classe les économies parmi les ressources. En 2031, la surtaxe temporaire est éteinte. Les 0,80 Md€ centraux correspondent à 1,2 million × 250 € + 50 000 × 10 000 € d’allocations et de primes évitées. Reclas |
-| **Total consolidé** | −4,63785 | 9,433 | −13,631 | −8,83585 | 5,217 | Après corrections |
+| **Total consolidé** | 0,75015 | 12,089 | −21,675 | −8,83585 | 5,217 | Après corrections |
 
 Besoin sectoriel de −14,05285 et besoin de trésorerie de −14,05285 avant couverture. Le passage à la borne défavorable augmente le besoin de 28,65725. Le stress de taux porte séparément sur le refinancement national.
 
@@ -1944,32 +1960,32 @@ Besoin sectoriel de −14,05285 et besoin de trésorerie de −14,05285 avant co
 | 2031 | 3189,69 | 4,81 | 42,17 | 0 | 0 | 127,01 | 130,32 | 9,82 |
 | 2032 | 3221,58 | 4,67 | 56,11 | 0 | 0 | 127,96 | 133,03 | 12,38 |
 
-Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour liberte-de-produire-etat-regalien (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de −0,751 / −3,335 / −7,626 Md€ selon les trois calibrages. La variation centrale des importations atteint −0,839 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
+Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour liberte-de-produire-etat-regalien (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 1,995 / 0,436 / −4,151 Md€ selon les trois calibrages. La variation centrale des importations atteint −0,734 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
 
 ### Changer de métier sans quitter son territoire
 
 | Thème ou correction | F | I | T | D | R | Justification |
 |---|---:|---:|---:|---:|---:|---|
-| 01 · Dividende climatique | 1,2 | 1,4 | 1,4 | 4 | 2,6 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Produit brut de 100 Mt × 40 €/t = 4,00. Remboursements de 10 Mt × 40 €/t = 0,40. Baisse d’accise de 200 TWh × 5 €/MWh = 1,00. Rec… |
+| 01 · Dividende climatique | 0,2 | 0,2 | 3,6 | 4 | 2,6 | La gestion et les achats d’effacement coûtent 0,20 Md€, l’équipement des 2 000 sites publics 0,20 Md€ et le dividende versé aux habitants 3,60 Md€. |
 | 02 · Pôles industriels, transfert et compétences | 0,8405 | 5,1875 | 0 | 6,028 | 0,3 | Ingénierie et équipements des pôles. Le gage sur l’apprentissage est rapproché séparément. |
-| 03 · Projection limitée et réserve volontaire | 0,458 | 0,534 | 0,533 | 1,525 | 1 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, en supplément du socle 2030 prolongé, avant intérêts. Fonctionnement de 20 000 / 30 000 / 40 000 professionnels × 10 000 € et 0,50 / 0,75 / 1 million de j… |
+| 03 · Projection limitée et réserve volontaire | 0,45 | 1 | 0,075 | 1,525 | 1 | Les primes professionnelles et les journées de réserve coûtent 0,450 Md€, les cinq tranches d’équipements 1,000 Md€ et les 375 000 journées de remplacement civil indemnisées 0,075 Md€. |
 | 04 · Garantir un aller-retour vers les services essentiels | 0,975 | 0,12 | 0,16 | 1,255 | 0 | Cars, courses et centrales, 400 pôles, droits consommés. |
-| 05 · Subsidiarité incitative et stabilité des aides | 0,447 | 0,522 | 0,522 | 1,491 | 0,8 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031. Fonctionnement de 800 postes × 100 000 € et 6 000 places × 10 000 €, soit 0,140. Investissement de 50 000 livraisons × 12 500 € et 200 friches … |
-| 06 · Continuité de revenu entre deux emplois et progression salariale | 1,86 | 2,17 | 2,17 | 6,2 | 2,8 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Fonctionnement de 800 000 places × 3 500 € et 8 000 postes × 50 000 €, soit 3,20 Md€. Investissement de 200 lots × 1 M€. T… |
+| 05 · Subsidiarité incitative et stabilité des aides | 0,14 | 0,825 | 0,526 | 1,491 | 0,8 | Les postes et l’intermédiation coûtent 0,140 Md€, les équipements communaux et les friches 0,625 + 0,200 Md€. Les primes de rénovation de 0,400 Md€ et l’avantage fiscal Jeanbrun de 0,126 Md€ sont regroupés en transferts selon la convention de dépenses larges. |
+| 06 · Continuité de revenu entre deux emplois et progression salariale | 3,2 | 0,2 | 2,8 | 6,2 | 2,8 | Les 800 000 places de formation et 8 000 agents représentent 2,80 + 0,40 Md€, les 200 lots d’équipements 0,20 Md€. La garantie de transition de cinq mois à 700 € pour 800 000 personnes atteint 2,80 Md€. |
 | 07 · Une garantie territoriale de parcours | 0,5744 | 0,1 | 0 | 0,6744 | 0 | Encadrement, accès aux sites et équipements des parcours territoriaux. |
-| 08 · Responsabilité territoriale de l’accès aux soins | 0,96 | 1,12 | 1,12 | 3,2 | 2 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 0,90 / 1,80 / 2,70 pour 10 000 / 20 000 / 30 000 ETP × 75 000 € et 150 / 300 / 450 programmes × 1 M€ hors personnel déjà compté. Investi… |
+| 08 · Responsabilité territoriale de l’accès aux soins | 1,8 | 0,4 | 1 | 3,2 | 2 | Les 20 000 ETP et les 300 programmes coûtent 1,50 + 0,30 Md€, les 200 centres aménagés 0,40 Md€. Les séances libérales et les forfaits hors centres représentent 0,40 + 0,60 Md€ de transferts. |
 | 09 · Assurer la continuité éducative et le relais après la détention | 0,078 | 0 | 0,006 | 0,084 | 0 | Prestations éducatives, référents et permanences, aides monétaires. |
 | 10 · Prévention par bassin de vie | 0,096 | 0,02 | 0,01 | 0,126 | 0 | Équipes, aménagements, projets associatifs hors APU. Concours de l’État neutralisé. |
 | 11 · Dépénalisation sanitaire intégrale | 1,096 | 0,15 | 0,2 | 1,446 | 1,549 | Soins, infrastructure et transferts sanitaires. |
-| 12 · Bascule fiscale de la production vers la consommation | 3,66 | 4,27 | 4,27 | 12,2 | 12,448 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026, horizon 2032. TVA mécanique par scénario : 750 × 2 % ; 800 × 3 % + 40 × 13 % ; 900 × 4 % + 50 × 14 %, soit 15/29,2/43 Md€. Les coefficien… |
-| 13 · Transmettre des fermes de producteurs autonomes | 0,21 | 0,245 | 0,245 | 0,7 | 0,0276 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Scénario corrigé après audit en Md€ constants 2026 par an en 2032. Fonctionnement de 800 ETP × 100 000 € = 0,080 et remplacement de 25 000 personnes × 10 jours × 200 € = 0,050. Transferts e… |
-| 14 · Accès effectif aux droits et réparation des erreurs | 0,101 | 0,118 | 0,117 | 0,336 | 0,156 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Fonctionnement de 2 000/3 000/4 000 ETP × 60 000 € + 200/300/400 implantations × 0,1 M€. Investissement de 8/10/14 … |
+| 12 · Bascule fiscale de la production vers la consommation | 3,55 | 1,15 | 7,5 | 12,2 | 12,448 | Le surcoût des achats publics de 4,20 Md€ se répartit entre 3,15 Md€ de fonctionnement et 1,05 Md€ d’investissement, complétés par 0,40 Md€ de gestion et 0,10 Md€ d’informatique. Les compensations à 12,5 millions de ménages équivalents atteignent 7,50 Md€. |
+| 13 · Transmettre des fermes de producteurs autonomes | 0,13 | 0,14 | 0,43 | 0,7 | 0,0276 | Les 800 ETP et les remplacements coûtent 0,080 + 0,050 Md€, les acquisitions nettes de 20 000 hectares 0,140 Md€. Les aides aux ateliers et aux 25 000 bénéficiaires représentent 0,180 + 0,250 Md€ de transferts. |
+| 14 · Accès effectif aux droits et réparation des erreurs | 0,21 | 0,056 | 0,07 | 0,336 | 0,156 | Les 3 000 ETP et les 300 implantations représentent 0,210 Md€, les dix lots neufs et quatre remplacements 0,056 Md€. Les prestations supplémentaires versées à 35 000 bénéficiaires à 2 000 € atteignent 0,070 Md€. |
 | 15 · Garantir un accès effectif aux œuvres et aux services | 0,1248 | 0,105 | 0,03 | 0,2598 | 0,2582 | Accès et ingénierie, 175 opérations, 600 conventions de diffusion. |
 | 16 · Bassins de vie responsables | 0,068 | 0,04 | 0 | 0,108 | 0 | Service et harmonisation, 200 bassins. Salaires transférés à périmètre constant. |
-| 17 · Sortie du travail irrégulier | 0,048 | 0,056 | 0,056 | 0,16 | 0,24 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Hypothèse de 40 000, 50 000 ou 60 000 admissions annuelles avec réforme contre 30 000 à champ identique sans réforme. Le stock centr… |
-| 18 · Europe ouverte — Ouvrir le marché et préparer l'élargissement | 0,84 | 0,98 | 0,98 | 2,8 | 0,897 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032 après cinq exercices de déploiement. Fonctionnement : 10/20/30 équipes × 0,010 = 0,100/0,200/0,300. Investissement productif :… |
+| 17 · Sortie du travail irrégulier | 0,07 | 0,01 | 0,08 | 0,16 | 0,24 | Les instructions, les 500 postes et les accompagnements coûtent 0,010 + 0,040 + 0,020 Md€. Les 50 sites aménagés représentent 0,010 Md€ et les prestations versées à 80 000 personnes à 1 000 € représentent 0,080 Md€. |
+| 18 · Europe ouverte — Ouvrir le marché et préparer l'élargissement | 0,2 | 1 | 1,6 | 2,8 | 0,897 | Les 20 équipes transfrontalières coûtent 0,200 Md€ et les dix tranches d’investissement 1,000 Md€. L’accompagnement des 80 000 travailleurs et la contribution européenne de convergence représentent chacun 0,800 Md€ de transferts. |
 | SEC03 | 0 | 0 | −0,126 | −0,126 | −0,126 | [Estimation ordre de grandeur] La perte de recettes Jeanbrun de 3 × 30 000 × 1 400 € = 0,126 Md€ est inscrite dans les dépenses larges. S15 décrit une déduction fiscale. Déplacer cette perte vers les recettes conformémen |
-| **Total consolidé** | 13,6367 | 17,1375 | 11,693 | 42,4672 | 24,9498 | Après corrections |
+| **Total consolidé** | 13,8027 | 10,7035 | 17,961 | 42,4672 | 24,9498 | Après corrections |
 
 Besoin sectoriel de 17,5174 et besoin de trésorerie de 17,5174 avant couverture. Le passage à la borne défavorable augmente le besoin de 32,78082. Le stress de taux porte séparément sur le refinancement national.
 
@@ -1981,33 +1997,33 @@ Besoin sectoriel de 17,5174 et besoin de trésorerie de 17,5174 avant couverture
 | 2031 | 3189,69 | 5,48 | 21,84 | 0 | 0 | 128,58 | 130,32 | 9,82 |
 | 2032 | 3221,58 | 5,59 | 28,32 | 0 | 0 | 130,40 | 133,03 | 12,38 |
 
-Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour bassins-emploi-et-securite-des-parcours (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 12,651 / 23,870 / 30,182 Md€ selon les trois calibrages. La variation centrale des importations atteint 3,200 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
+Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour bassins-emploi-et-securite-des-parcours (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 10,728 / 20,285 / 26,225 Md€ selon les trois calibrages. La variation centrale des importations atteint 2,682 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
 
 ### Partager le temps et préserver les lieux de vie
 
 | Thème ou correction | F | I | T | D | R | Justification |
 |---|---:|---:|---:|---:|---:|---|
-| 01 · Chaleur collective et partage de l’eau | 0,66 | 0,77 | 0,77 | 2,2 | 0,6 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Compte public partiel en Md€ constants 2026 par an en 2032. Fonctionnement de 100 conventions × 1 M€ = 0,10. Investissement direct de 90 ouvrages hydriques × 10 M€ = 0,90. Transfert en capi… |
+| 01 · Chaleur collective et partage de l’eau | 0,1 | 0,9 | 1,2 | 2,2 | 0,6 | Les 100 conventions mobilisent 0,10 Md€, les 90 ouvrages hydriques publics 0,90 Md€ et les subventions couvrant 40 % des travaux de chaleur 1,20 Md€. |
 | 02 · Maîtrise nationale des capacités essentielles | 0,17 | 0,15 | 4,43 | 4,75 | 1,25 | Conduite, investissement et interventions. Les 2,5 d’achats d’actifs sont suivis hors solde. |
-| 03 · Mobilisation territoriale obligatoire et sélective | 0,882 | 1,029 | 1,029 | 2,94 | 1,5 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032, au-delà du socle 2030 prolongé, avant intérêts. Promotions de 40 000 / 60 000 / 80 000 personnes × 10 mois × 1 500 €, plus 4 000 / 6 000 / 8 000 cadres ne… |
+| 03 · Mobilisation territoriale obligatoire et sélective | 1,62 | 1,2 | 0,12 | 2,94 | 1,5 | Les incorporations, l’encadrement et les rappels représentent respectivement 0,90, 0,60 et 0,12 Md€. Les six tranches d’accueil coûtent 1,20 Md€ et les aides de transition aux 60 000 incorporés 0,12 Md€. |
 | 04 · Fiabiliser le rail existant avant d’étendre le réseau | 0,36 | 1,05 | 0,06 | 1,47 | 0 | Trains, cars et équipes, voies et tranches de travaux, terminaux hors APU. |
-| 05 · Sobriété foncière et réallocation du parc existant | 0,552 | 0,644 | 0,644 | 1,84 | 0,365 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels en Md€ constants 2026 en 2031. Fonctionnement de 12 000 places × 10 000 € et 1 000 postes × 100 000 €, soit 0,220. Transferts et pertes fiscales de 2 000 conversions × 50 000… |
-| 06 · Semaine de 32 heures et maîtrise des horaires | 4,185 | 4,882 | 4,883 | 13,95 | 4,7 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écart annuel consolidé en 2032, Md€ constants 2026 avant intérêts. Fonctionnement de 12,15 pour 240 000 relèves et 3 000 postes de contrôle à 50 000 € chacun. Investissement de 0,60 pour 3 … |
+| 05 · Sobriété foncière et réallocation du parc existant | 0,22 | 0 | 1,62 | 1,84 | 0,365 | Les places d’intermédiation et les agents coûtent 0,220 Md€, sans investissement public direct. Les aides aux conversions, copropriétés et déménagements ainsi que la réduction de droits représentent 0,100 + 1,200 + 0,140 + 0,180 Md€ en dépenses larges. |
+| 06 · Semaine de 32 heures et maîtrise des horaires | 12,15 | 0,6 | 1,2 | 13,95 | 4,7 | Les 240 000 postes de relève et 3 000 postes de contrôle à 50 000 € représentent 12,15 Md€. Les 3 000 projets d’équipement coûtent 0,60 Md€ et les aides de 10 000 € versées à 120 000 établissements 1,20 Md€. |
 | 07 · Un socle garanti dès le primaire | 0,7632 | 0,25 | 0 | 1,0132 | 0 | Accompagnement, primes et tutorat, locaux du premier degré et équipements des petites unités de recherche. |
-| 08 · Autonomie choisie | 1,836 | 2,142 | 2,142 | 6,12 | 3,9 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 0,30 / 0,60 / 0,90 pour 5 000 / 10 000 / 15 000 ETP de coordination × 60 000 €. Investissement de 0,20 / 0,40 / 0,60 pour 100 / 200 / 30… |
+| 08 · Autonomie choisie | 0,6 | 0,4 | 5,12 | 6,12 | 3,9 | Les 10 000 ETP de coordination coûtent 0,60 Md€ et les 200 équipements publics 0,40 Md€. Les prestations à domicile, les journées de répit et les aides aux adaptations des logements représentent 4,48 + 0,40 + 0,24 Md€ de transferts. |
 | 09 · Traiter les affaires anciennes en préservant le recours de proximité | 0,045 | 0,006 | 0,003 | 0,054 | 0 | Équipes, aménagements, prise en charge des trajets. |
 | 10 · Présence nationale ciblée | 0,212 | 0,016 | 0 | 0,228 | 0 | Présence, relève et exploitation, 400 véhicules. |
 | 11 · Autoculture et associations à but non lucratif | 0,45 | 0,06 | 0,1 | 0,61 | 0,816 | Suivi, équipements et transferts, hors produit des clubs. |
-| 12 · Justice fiscale du capital et des transmissions | 0 | 0 | 0 | 0 | 20 | [Estimation ordre de grandeur] Écarts annuels au tendanciel en Md€ constants 2026, horizon 2032. Les révisions de l'abattement sur pensions, du pacte Dutreil et de l'épargne salariale procurent 2/4/6 Md€ de recettes supp… |
-| 13 · Rendre opposables les limites physiques de chaque bassin | 0,267 | 0,312 | 0,311 | 0,89 | 0,15 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Md€ constants 2026 par an en 2032. Fonctionnement de 900 ETP × 100 000 € = 0,090. Investissement public de 200 opérations × 1 M€ = 0,200. Transferts de 60 000 contrats actifs × 10 000 € = 0… |
-| 14 · Régulation démocratique des plateformes et libertés numériques | 0,026 | 0,03 | 0,029 | 0,085 | 0,03 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Alternative exclusive, Md€ constants 2026 par an en 2032, avant intérêts. Fonctionnement de 150/250/350 postes × 100 000 € + 50/100/150 audits × 0,2 M€ + 4/8/12 panels et contrats × 1 M€. I… |
+| 12 · Justice fiscale du capital et des transmissions | 1,6 | 0,4 | −2 | 0 | 20 | Dossier 12 §5.5. Le registre et le contrôle coûtent 2, répartis à 80 % en fonctionnement et 20 % en investissement. Deux crédits payables réduits de 1 chacun compensent ces charges. |
+| 13 · Rendre opposables les limites physiques de chaque bassin | 0,09 | 0,2 | 0,6 | 0,89 | 0,15 | Les 900 ETP coûtent 0,090 Md€, les 200 opérations publiques de comptage et de restauration 0,200 Md€ et les 60 000 contrats de reconversion à 10 000 € représentent 0,600 Md€. |
+| 14 · Régulation démocratique des plateformes et libertés numériques | 0,053 | 0,012 | 0,02 | 0,085 | 0,03 | Les 250 postes, 100 audits et huit panels ou contrats coûtent 0,025 + 0,020 + 0,008 Md€. Les quatre lots neufs ou remplacés représentent 0,012 Md€ et l’accompagnement de 20 000 dossiers 0,020 Md€ de transferts. |
 | 15 · Protéger le logement permanent et les usages quotidiens | 0,03 | 0,024 | 0,006 | 0,06 | 0,054 | Gestion de destination et missions générales, investissement et aides de 60 bassins. |
 | 16 · Pactes territoriaux soumis au vote | 0,0135 | 0,004 | 0,005 | 0,0225 | 0 | 20 pactes, instruction, investissement et 20 000 aides, hors équipements sectoriels. |
-| 17 · Priorité aux compétences des résidents | 0,216 | 0,252 | 0,252 | 0,72 | 0,04 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Écarts annuels consolidés en Md€ constants 2026 en 2032. Fonctionnement de 0,450 pour 100 000 parcours × 250 h × 12 €, 25 000 parents × 200 h × 10 €, 100 sites × 0,30 M€ de locaux et 100 00… |
-| 18 · Europe des nations — Garantir le consentement national et coopérer par contrat | 0,528 | 0,616 | 0,616 | 1,76 | 0,359 | [Ventilation mixte calibrée] [Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032. Fonctionnement : 10/20/30 sites ou équipes × 0,020 = 0,200/0,400/0,600, entretien du parc livré compris. Investissement produ… |
+| 17 · Priorité aux compétences des résidents | 0,45 | 0,04 | 0,23 | 0,72 | 0,04 | Les parcours de formation, la garde, les locaux et les évaluations coûtent 0,300 + 0,050 + 0,030 + 0,070 Md€. L’aménagement des 100 sites représente 0,040 Md€ et les aides individuelles aux 100 000 participants 0,230 Md€. |
+| 18 · Europe des nations — Garantir le consentement national et coopérer par contrat | 0,4 | 1,2 | 0,16 | 1,76 | 0,359 | Les 20 sites ou équipes, entretien compris, coûtent 0,400 Md€, les douze tranches de matériels 1,200 Md€ et le crédit payable 0,800 × 25 % × 80 % = 0,160 Md€. |
 | SEC04 | 0 | 0 | −0,18 | −0,18 | −0,18 | [Estimation ordre de grandeur] La perte de droits de mutation de 6 × 3 % = 0,180 Md€ est inscrite dans les dépenses larges. La déplacer vers les moindres recettes et maintenir cette fraction identifiable dans les trois c |
 | SEC05 | 0 | 0 | 0,02 | 0,02 | 0,02 | [Estimation ordre de grandeur] Le calcul de recettes du manifeste déduit le coût de 20 000 tutorats × 1 000 € = 0,020 Md€. Sous la convention d’une aide ou prestation de tutorat payée sur fonds publics, rétablir simultan |
-| **Total consolidé** | 11,1957 | 12,237 | 15,12 | 38,5527 | 33,604 | Après corrections |
+| **Total consolidé** | 19,3267 | 6,512 | 12,714 | 38,5527 | 33,604 | Après corrections |
 
 Besoin sectoriel de 4,9487 et besoin de trésorerie de 4,9487 avant couverture. Le passage à la borne défavorable augmente le besoin de 26,3783. Le stress de taux porte séparément sur le refinancement national.
 
@@ -2019,4 +2035,4 @@ Besoin sectoriel de 4,9487 et besoin de trésorerie de 4,9487 avant couverture. 
 | 2031 | 3189,69 | 5,20 | 30,42 | 0 | 0 | 127,93 | 130,32 | 9,82 |
 | 2032 | 3221,58 | 5,26 | 38,21 | 0 | 0 | 129,44 | 133,03 | 12,38 |
 
-Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour temps-partage-et-resilience-territoriale (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 8,480 / 14,028 / 15,618 Md€ selon les trois calibrages. La variation centrale des importations atteint 1,349 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.
+Montants F / I / T exclus de l’impulsion intérieure de première année, 0 / 0 / 0. Flux hors demande initiale à 0 par convention conservatrice pour temps-partage-et-resilience-territoriale (Phase -1 Étape 2 différentielle). L’effet sur l’activité est de 9,625 / 14,191 / 14,791 Md€ selon les trois calibrages. La variation centrale des importations atteint 0,728 Md€. Ces sensibilités précèdent les mesures de couverture et ne sont pas des recettes acquises.

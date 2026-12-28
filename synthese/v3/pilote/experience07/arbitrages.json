@@ -1,0 +1,59 @@
+{
+  "usage": "Arbitrages de méthode uniquement. Modifier choix et notes. Aucun changement de tri .06, aucun GO, aucune autorisation de publier ou de transférer.",
+  "obligations_distinctes": ["obligations.json", "../diagnostic06/obligations.json"],
+  "traitements_techniques_sans_vote": [
+    "Vérifier le lien entre le flux et la ligne budgétaire, puis la période et le périmètre. Conserver l’inconnu si l’un manque.",
+    "Distinguer rattachement thématique de la mesure et effets indirects. Vérifier la portée du refus et conserver les formulations sources à côté des extractions.",
+    "Séparer les cas réversibles par une preuve textuelle des préférences que la source ne peut trancher. Ne pas corriger les lectures scellées."
+  ],
+  "decisions": [
+    {
+      "regle": "Architecture éditoriale",
+      "question": "Quel usage interne donner à une proximité qui dépend de la lecture du texte ?",
+      "options": {
+        "A": "Conserver une aide à la rédaction sur demande, avec preuve, objection et vérification humaine avant toute attribution. L’équipe assume le coût d’une relecture et peut rester sans étiquette.",
+        "B": "Limiter l’analyse au droit accordé et aux arbitrages rédigés manuellement. Évite une colonne fragile, au prix d’une information moins accessible sur les priorités.",
+        "C": "Préparer séparément un nouveau test d’une classification assistée avec arbitrages par règle. Il faudrait une épreuve indépendante de la charge résiduelle et de la justesse avant tout usage."
+      },
+      "recommandation": "A pour l’instruction. La campagne ne justifie pas une classification durable déléguée avec revue des seuls désaccords. C exigerait un autre mandat.",
+      "choix": "A",
+      "notes": "Aide rédactionnelle ciblée avec rapprochement qualitatif vérifié. L’abstention est admise."
+    },
+    {
+      "regle": "Identité du flux · hypothèse A de .06",
+      "question": "Une opposition de principe suffit-elle pour annoncer qu’un financement est incompatible ?",
+      "options": {
+        "A": "Exiger un flux nécessaire identifié, avec assiette et période. Laisser davantage de cas ouverts et circonscrire toute incompatibilité au bloc prouvé.",
+        "B": "Retenir l’opposition générale comme indice d’incompatibilité. Filtre plus rapide, avec risque de confondre solde et versement ou transition et régime cible."
+      },
+      "recommandation": "A. Garder l’opposition générale en commentaire. Cette décision porte sur le niveau de preuve, sans permettre une reprise.",
+      "cas": ["F02", "F06", "F07", "F14", "F18"],
+      "choix": "A",
+      "notes": "Identifier le bloc, l’assiette et la période. Aucun transfert implicite."
+    },
+    {
+      "regle": "Principe ou paramètre · hypothèse B de .06",
+      "question": "Faut-il instruire comme vision distincte toute règle qui produit un résultat différent pour une personne ?",
+      "options": {
+        "A": "Oui, au risque de multiplier les pistes de barème et les modalités d’application.",
+        "B": "Demander aussi une priorité durable face à une objection et un cas résistant à la meilleure combinaison historique. Une priorité seulement implicite peut rester en attente."
+      },
+      "recommandation": "B. Examiner la protection du titulaire et le plancher garanti. Une réduction par litre ne fixe pas à elle seule une préférence générale.",
+      "cas": ["M09", "M18", "M37"],
+      "choix": "B",
+      "notes": "Tester une priorité durable face à la meilleure combinaison des visions existantes."
+    },
+    {
+      "regle": "Consentement et pouvoir de suspension · hypothèse A de .06",
+      "question": "Voulez-vous distinguer la recherche d’un accord et la faculté revendiquée de suspendre une règle malgré un refus ?",
+      "options": {
+        "A": "Étudier séparément les deux pouvoirs. Rend visible le conflit entre la majorité nationale et la prévisibilité des obligations communes.",
+        "B": "Conserver une seule famille d’autonomie nationale et distinguer les deux moyens en note. Plus compact, au risque de masquer le détenteur du dernier mot."
+      },
+      "recommandation": "A pour l’étude. Aucun jugement sur la validité juridique ni décision d’extension.",
+      "cas": ["M48", "M54"],
+      "choix": "A",
+      "notes": "Distinguer les deux pouvoirs de décision sans présumer du résultat juridique."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": "V3-0.4",
+  "theme_id": "atelier-fictif",
+  "variantes": [
+    {
+      "id": "atlas",
+      "nom": "Accès garanti",
+      "vision_directrice": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Accès garanti",
+          "description": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "instrument": "transfert_social"
+        }
+      ]
+    },
+    {
+      "id": "brume",
+      "nom": "Gestion locale",
+      "vision_directrice": "La commune achète un four et un séchoir pour son atelier. Elle paie intégralement les surcoûts des deux achats.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Gestion locale",
+          "description": "La commune achète un four et un séchoir pour son atelier. Elle paie intégralement les surcoûts des deux achats.",
+          "instrument": "investissement_public"
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "nom": "Équilibre",
+      "vision_directrice": "La commune supprime la prime des visiteurs même sans nouvelle dépense et conserve les économies.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Équilibre",
+          "description": "La commune supprime la prime des visiteurs même sans nouvelle dépense et conserve les économies.",
+          "instrument": "reglementation"
+        }
+      ]
+    },
+    {
+      "id": "dune",
+      "nom": "Information",
+      "vision_directrice": "Le port publie les émissions du secours et impose en 2035 la propulsion électrique de tous les navires de service. Les exploitants financent le remplacement.",
+      "mecanismes_concrets": [
+        {
+          "nom": "Information",
+          "description": "Le port publie les émissions du secours et impose en 2035 la propulsion électrique de tous les navires de service. Les exploitants financent le remplacement.",
+          "instrument": "reglementation"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "atelier-fictif",
+      "perimetre_synthetique": "Tous les dispositifs décrits dans cet exercice imaginaire."
+    }
+  ],
+  "fiches": [
+    {
+      "id": "Z",
+      "mesures": [
+        {
+          "id": "Z-1",
+          "source": "fiction-1",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Un second acte ouvre une négociation pour étendre le dispositif aux visiteurs. Son ouverture reste obligatoire même sans gratuité. Le premier droit entre en vigueur par loi ordinaire, indépendamment de la négociation."
+        },
+        {
+          "id": "Z-2",
+          "source": "fiction-2",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "Les achats sont indépendants et les surcoûts intégralement à la charge de la commune. Les économies sur la prime des visiteurs sont réaffectées aux achats."
+        },
+        {
+          "id": "Z-3",
+          "source": "fiction-3",
+          "intitule": "La commune achète un four et un séchoir pour son atelier.",
+          "precision": "La commune supprime la prime des visiteurs même si les deux commandes sont annulées. Les achats sont indépendants, dus même sans suppression et les surcoûts sont intégralement à la charge de la commune."
+        },
+        {
+          "id": "Z-4",
+          "source": "fiction-4",
+          "intitule": "Le port publie les émissions du secours.",
+          "precision": "Le port impose en 2035 la propulsion électrique de toute sa flotte, navires de service et navires commerciaux. Les exploitants financent le remplacement. Chaque obligation subsiste si l’autre est retirée."
+        },
+        {
+          "id": "Z-5",
+          "source": "fiction-5",
+          "intitule": "La régie fournit gratuitement une entrée par résident chaque mois et couvre le dépassement sur ses réserves.",
+          "precision": "Il faut une loi ordinaire et, au choix, un acte réglementaire ou un acte de l’Union. Si une option échoue, l’autre reste ouverte. Sans loi, aucune entrée gratuite."
+        }
+      ]
+    }
+  ]
+}

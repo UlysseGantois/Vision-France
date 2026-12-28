@@ -1,0 +1,381 @@
+{
+  "donnees": {
+    "editions": {
+      "02": {
+        "fiches": 18,
+        "gel_sha256": "1ede031eb88e77b35b7779b934462c48104f843415877a14c959f80550d37d9e",
+        "guide_sha256": "6ead7610dd73d7bb85623303e05ab1670885c6aea842fb2ed02a800fef57ccc5",
+        "lots": {
+          "A01": {
+            "fiches": 6,
+            "fork_turns": "none",
+            "mesures": 20,
+            "modele": "gpt-6.3-astra/high",
+            "reponse_sha256": "1484d26c198ea550f1bae53c232a6cdd66cbe1614eb1ecfa640f8ac6c4334949"
+          },
+          "A06": {
+            "fiches": 8,
+            "fork_turns": "none",
+            "mesures": 27,
+            "modele": "gpt-6.3-astra/high",
+            "reponse_sha256": "90239ebb90081fc0caaa335f89f044fc9af343fec76811b51f36e4702451da1d"
+          },
+          "A18": {
+            "fiches": 4,
+            "fork_turns": "none",
+            "mesures": 13,
+            "modele": "gpt-6.3-astra/high",
+            "reponse_sha256": "8a6910b53e1160172e27967dab2f785fdeafc5e90c11361b66fcc10ac744edbc"
+          },
+          "G01": {
+            "fiches": 6,
+            "mesures": 20,
+            "modele": "gemini-4-neon-high",
+            "prompt_sha256": "e5a850ab4b1e9c92f5c65bc3fc8e0ecbd3f7649d10eb820770bca5496c7ad9e9",
+            "reponse_sha256": "fe7946b123d06c2c1d76f749142ad7357270c45c28efd3ea8f212c1bc92dc0e0",
+            "tours": 1,
+            "trace_sha256": "5429157b31c11b6e28396519a90f29b328adc0a1308f004dbf2095f78ed61c14"
+          },
+          "G06": {
+            "fiches": 8,
+            "mesures": 27,
+            "modele": "gemini-4-neon-high",
+            "prompt_sha256": "a566ecb9daf1d30ba5e515cd012d0618a4779404ec900d7bf2d333da9893dad2",
+            "reponse_sha256": "ab2dbe0552689867e10e5ab1a6232a0d17da0ec209b85d3a97f1ea9dcc4074d1",
+            "tours": 1,
+            "trace_sha256": "a85b6240ddd62c867c3ab63109de036f793442fa29f76bf886eb7917a8021772"
+          },
+          "G18": {
+            "fiches": 4,
+            "mesures": 13,
+            "modele": "gemini-4-neon-high",
+            "prompt_sha256": "9a1e3807db759a9a337be72b17dc19d8eb18a254ed75cb721f6399fd5d24f5c6",
+            "reponse_sha256": "ae1dae8aa516aaa6aa2768d7e5e51ca883cc7990fb0393d09f1df3d5115afaa3",
+            "tours": 1,
+            "trace_sha256": "02caacb5299c5725f59347175fa4c27b1ff2e22584ece9324d6359b0c8314bf4"
+          }
+        },
+        "mesures": 60,
+        "paquets_sha256": {
+          "01": "90d5db25226868f3a7ac45563fdb958941f7df5bc320f9679e0f8ca6e5d8de34",
+          "06": "24373c72b1c0c65e7510825a69cee87c16b0d7ddd6e0c53eb573381d9b800986",
+          "18": "f89bd3657e2d25e5516e78d8309a96c0c9140d6b98cbbc8c89740d1809c958a9"
+        },
+        "sources": 60
+      },
+      "03": {
+        "fiches": 18,
+        "gel_sha256": "c676fd1f606a2a4be4c5a096a7bfb7da2abbbe11ed6cf4e43974f0aeb4fb9d94",
+        "guide_sha256": "0958d59bb096ce469e216370fe845830d0bd123eb63b9f1cf5223a2b8f3ee4de",
+        "lots": {
+          "A01": {
+            "fiches": 6,
+            "fork_turns": "none",
+            "mesures": 20,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "c609f8",
+            "reponse_sha256": "b2f2941d7000fc71eb0d439e8aad194a0774d408ddcdb4b87b6777f1aa9e0a5c",
+            "trace_sha256": "f69a51c683089ae275d4cad36698803ee0173ce17d85b964b80c29c0c0650ca7"
+          },
+          "A06": {
+            "fiches": 8,
+            "fork_turns": "none",
+            "mesures": 27,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "b194dc",
+            "reponse_sha256": "b82570f188dc4e5f29ae827121d72457bef59f218a0c7cb31621f007bb3eb7c8",
+            "trace_sha256": "5860145c105138aa9879e69c99c377c209b0131ab2232443afe06a84de82166d"
+          },
+          "A18": {
+            "fiches": 4,
+            "fork_turns": "none",
+            "mesures": 13,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "f715a4",
+            "reponse_sha256": "d21fc1ef96dbed666b1a9fcce4e9a0a5819ebedb6527c1d453ef8ad62e140b44",
+            "trace_sha256": "16844c33dffa327e7859aa5917270017f26ddfea7f3c055d0912b33e64c3a23c"
+          },
+          "G01": {
+            "conversation_id": "ed492d92-308c-4851-a586-ffc4e4c79c25",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "fiches": 6,
+            "mesures": 20,
+            "modele": "gemini-4-neon-high",
+            "reponse_sha256": "d3229805d6087eb587e0f0664e7710f8a2e09a6365b425b13a89364ca3a6b654",
+            "stdin_sha256": "f165e154f7512fc43443a5008aaa81328892c135f25a8272b862def05181d2cd",
+            "tours": 1,
+            "trace_sha256": "6c35771c9c246f3d7d0c1c2d285fc085865c832dbc316b67fdcfdf7f06c99149"
+          },
+          "G06": {
+            "conversation_id": "4b26a26d-bdc1-4ca4-965d-eaec1df9a66d",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "fiches": 8,
+            "mesures": 27,
+            "modele": "gemini-4-neon-high",
+            "reponse_sha256": "cbe5d51e30933e17f94a2b709cb33957abaf49bfa726506655192a77c3e66821",
+            "stdin_sha256": "e59ebe36e2d8aeaa462ec62bc45f7adf4200acb5b446b7d2582f185bbfafb71d",
+            "tours": 1,
+            "trace_sha256": "11ffe6527949ccc0d12d4cdfbe70465ea55ceb9ca51679f6322c2c2b3ef3df2c"
+          },
+          "G18": {
+            "conversation_id": "d50f26b1-34a1-4ccb-b524-0014730ed80e",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "fiches": 4,
+            "mesures": 13,
+            "modele": "gemini-4-neon-high",
+            "reponse_sha256": "382b57071c535da402feeec02955aa254ff1b835ff865afd4c262a1d36f2261a",
+            "stdin_sha256": "39fcdf3f49963e1952b337f370a02a4fa4b63b75199d6a38f04627cd5853dab1",
+            "tours": 1,
+            "trace_sha256": "f14b1d8c38fb2f6bc4e98305a9c1f24069bba89e563ae985123fbc498e27085e"
+          }
+        },
+        "mesures": 60,
+        "paquets_sha256": {
+          "01": "ba9c9366b48d92ef78f20d3347b7c787274996cc9ea67f6eba72d910bf385303",
+          "06": "c1f14a758a03fd0938f644ce431a9fee0a595258a258321042b1aaed0b553b0e",
+          "18": "61b9c71b1197a7a804f16476a29166825cd3d497199a372db68b1f52098c9e55"
+        },
+        "sources": 60
+      },
+      "04": {
+        "fiches": 18,
+        "gel_sha256": "04a8957fed5c611d2d6363bc78a6cd04917f431dcf547303af539d341773b021",
+        "guide_sha256": "1b6de3ffcb892d83ba5e4ef8affa97b266def4f26b1cbc72fee38cac2952ec32",
+        "lots": {
+          "A01": {
+            "agent": "/root/cedre",
+            "fiches": 6,
+            "fork_turns": "none",
+            "mesures": 20,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "db27afed029143d6989b1ef641396cf0",
+            "reponse_sha256": "d4b512087780c15caacad5569595921f9f2cb58588ba3611b5e4c537b8003426",
+            "trace_sha256": "fb77cc00089180ed049db2e436c0f517ce5f4334a3a9678410902f2855d702d8"
+          },
+          "A06": {
+            "agent": "/root/azur",
+            "fiches": 8,
+            "fork_turns": "none",
+            "mesures": 27,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "a8fb92440d3e46948dc413fb7fd66768",
+            "reponse_sha256": "f7b3d84ba6ba019e6a76492ab477c4f514f1071e46f825bff266d4fc339a768a",
+            "trace_sha256": "f42b8315752b3ec927086ccc722c10855ba6666f5b6ab06c035f8af006154fc3"
+          },
+          "A18": {
+            "agent": "/root/orme",
+            "fiches": 4,
+            "fork_turns": "none",
+            "mesures": 13,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "4893864aac934cfbbaa25c7ed67d23bd",
+            "reponse_sha256": "08ea9de5e368c6649a8b80de54f9d5d34bbc4794c56026f84fc169db87e0dbf5",
+            "trace_sha256": "de09581e3659956e8b0abfd28896843a69708111ffec76d0c913ca2aeaa44138"
+          },
+          "G01": {
+            "conversation_id": "726b74cc-dec5-47fb-b433-12f2a2e3a5e5",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "evenements_sha256": "62e42daf4494f415654ad6e11225edf9f429730a58fd3b84f3ec14d0880388d7",
+            "fiches": 6,
+            "mesures": 20,
+            "modele": "gemini-4-neon-high",
+            "reponse_sha256": "2627b8543ed18b11faf844a89ccbb61129fdc6fa94ae17be4bb695c0f72e36c2",
+            "tours": 1,
+            "trace_sha256": "4f835a35038f605077876e7fe22c5da0ea494ba2b772750d6cab9cfd56e3ec11"
+          },
+          "G06": {
+            "conversation_id": "a3337eb7-d0c7-464a-b854-d3f56b22b167",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "evenements_sha256": "332e1ac5f279e8ab6ffe032e1a302963ae414111219284dbc20933e2d42324e7",
+            "fiches": 8,
+            "mesures": 27,
+            "modele": "gemini-4-neon-high",
+            "reponse_sha256": "7eba448dfebe36c792f44c71b295419f5fd0a627e73290b51a0da0e224318c26",
+            "tours": 1,
+            "trace_sha256": "4652ca3afd5e378bd9dfabac098def2aff126b90a38765c7a4fc7c24cd58e032"
+          },
+          "G18": {
+            "conversation_id": "405e17df-c826-4e80-b7fc-f908897f7fcb",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "evenements_sha256": "205f893a1b4eb7ed1d9c0394af138481c779bff3ccae64bea15fbe75baa047dd",
+            "fiches": 4,
+            "mesures": 13,
+            "modele": "gemini-4-neon-high",
+            "reponse_sha256": "2fff730fa6a1d6d0c186da3aff0196c8ee1653b846c06a9255f6b244ac025f34",
+            "tours": 1,
+            "trace_sha256": "664f653d7d01fbf01a36ed7e75fb715852093de55360b22b8b2cc930b3a25046"
+          }
+        },
+        "mesures": 60,
+        "paquets_sha256": {
+          "01": "35442557e601303f709eb692cee2ebbdd68e36e3a57d52b194a5fb1feaa30ccf",
+          "06": "b8281670d2c66e83d104ac9dbba0060fab5a57744b2c80ff5a2ab4635ca11feb",
+          "18": "9fe4b00b46a0e90344a1ace54982fbca76cbaf7988373f2da0de03b7787ee878"
+        },
+        "sources": 60
+      },
+      "05": {
+        "fiches": 18,
+        "gel_sha256": "eae8de7a7afe28b1ab4e433379a680f3955b3ea1acfad68ec42bac0750c42763",
+        "guide_sha256": "19229bb1c6f78cb6527f9cc173768c660d090b269c95fbbc8093b57264b047b0",
+        "lots": {
+          "A01": {
+            "agent": "/root/tilleul",
+            "appel_sha256": "09c0aefae540fb60dc8092804c9a716ceadb4e1f6d9c697f78411fbb4d1f74a6",
+            "fiches": 6,
+            "fork_turns": "none",
+            "mesures": 20,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "5b429d97253d4b3f8c077db79b61cadd",
+            "reponse_sha256": "986146a0b0597c23b1b58c34ea5049e583097cb9c8fa6bae1c8d120e2cd791e8",
+            "trace_sha256": "8b5d6e7359a21e68953852baae189bc53aab68f98d90d8412a69229cb32fb5bd"
+          },
+          "A06": {
+            "agent": "/root/nacre",
+            "appel_sha256": "92df0ea4f063f3341ef815bd690ce077ff1144713a5db161d6bf70a1096fcac6",
+            "fiches": 8,
+            "fork_turns": "none",
+            "mesures": 27,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "dfb1684bf9ff4981b8d5c24cc41ab17a",
+            "reponse_sha256": "a875bf8450411fe9acde6a82120efbd9d9542de88c61c6e5d8e36103d06b1878",
+            "trace_sha256": "56f1beb64650462f0f2263a251465c26cd2a3f350d832fe56ce71d679f3a0ff3"
+          },
+          "A18": {
+            "agent": "/root/frene",
+            "appel_sha256": "a5bfb3c38fc6e4b8cd037f977368bdb208c8730843e81846dcbb6ccc2e2ca69d",
+            "fiches": 4,
+            "fork_turns": "none",
+            "mesures": 13,
+            "modele": "gpt-6.3-astra/high",
+            "repertoire": "6dbf73329d7b43faaee1a80e439951d3",
+            "reponse_sha256": "ddfdf2d01b9682f2146b839b7b15db53c6b52635357728aaebddc366926ae5bd",
+            "trace_sha256": "b9a5f2f704b285616050df53a1a9ad2b857b52842331b327700f8d6ff4f5004b"
+          },
+          "G01": {
+            "appel_sha256": "8254cf4c42f4562cf6b5a0fa751aa95431d54b5856d040da3971418a673ee528",
+            "conversation_id": "4c5892bf-f2ed-4312-b877-fe5ee87aef2b",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "evenements_sha256": "25cc14c5b9f5f41625b7f8082a1872d52a64746a8edc370c72af403c24dbdd24",
+            "fiches": 6,
+            "mesures": 20,
+            "modele": "gemini-4-neon-high",
+            "repertoire": "5e911a7245d9402dae418c12624a7ede",
+            "reponse_sha256": "65bd700840d73ea67cde66b931c6964f489cbd3780500d20f7d02e7bb266bd63",
+            "tours": 1,
+            "trace_sha256": "57f1f89dd1b93933a866de585c1b96a6596feb504191755426449f9f35f4e9dc"
+          },
+          "G06": {
+            "appel_sha256": "ede69ff1bb6c255c76990009257e0633d20ad1896b052e6c6bc9443e0082c84a",
+            "conversation_id": "71159245-8ef3-4f9f-a9f9-2c5d052bcfe6",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "evenements_sha256": "5d6da9b9c5c82d76572f5757706a0f55e695c030f03006a674761e4180db52fe",
+            "fiches": 8,
+            "mesures": 27,
+            "modele": "gemini-4-neon-high",
+            "repertoire": "59688987e0eb416399675996128f0a78",
+            "reponse_sha256": "6fb8357c8e844c3d705a90e6c5d9669a007b2ec2e15d4a19c615ef5176977e8e",
+            "tours": 1,
+            "trace_sha256": "72cf7a18989a9dd58189090176ad3195bb46b6b25c6abb27829fa35f3602cf47"
+          },
+          "G18": {
+            "appel_sha256": "757a834799340f3d681b14a43b48d8f4c420dd274db72eab2c65060de2b0fa02",
+            "conversation_id": "1db547ec-b410-43a3-aec1-77180309f079",
+            "etapes": [
+              "agent_response",
+              "user_input"
+            ],
+            "evenements_sha256": "025203675df5c8acdf839b3600b6f5b4448ae158bd623e08eff327eaf77fe01d",
+            "fiches": 4,
+            "mesures": 13,
+            "modele": "gemini-4-neon-high",
+            "repertoire": "a435670a6ada4024848e5284d0843dc6",
+            "reponse_sha256": "ac975d0d5ccf309df472515ec7e94fa708fa5ef80ea896a410af324cdbe9f25c",
+            "tours": 1,
+            "trace_sha256": "4a3d5f09b96478eff5699b5e6402811335d221283e04e287adfca67db7482677"
+          }
+        },
+        "mesures": 60,
+        "paquets_sha256": {
+          "01": "5ab2c3c028022007ef96b006b1543dec7ced14ce81160e9a0c989546dae57779",
+          "06": "dce71a0ef368a5e9b2aa631cea85369e49a3becc7877fc3cd624f7af1a9d2317",
+          "18": "7f77d938e503bd43ecf2df39756df83fff9b1fdba19e35713e8605be44e04114"
+        },
+        "sources": 60
+      }
+    },
+    "incidents": {
+      "forme04": {
+        "A01/P6854b3ed6a-1": "Une preuve par décision est requise avant arrondi",
+        "G06/Pd4405f2b56-4": "Pd4405f2b56-4 · marqueur ou voies R5 manquants",
+        "G18/P71688e9ef1-2": "P71688e9ef1-2 · conflit F1 à instruire",
+        "G18/Pb60e7d6c60-2": "Pb60e7d6c60-2 · conflit F1 à instruire"
+      },
+      "homonymie05": {
+        "agent": "/root/tilleul",
+        "avis04_sha256": "b5aada8dff12000fc50c9e57d2f48113d95da0351f227eeb9cb80b5b022f4bf1",
+        "incident_sha256": "4d246eccad412cbadade5fa24a36ef00e11f3500d0dcd62548ae46ad070269a6",
+        "limite": "La revue .04 conserve un nom de tâche sans identifiant de session fournisseur. Le répertoire .05 est distinct des répertoires connus et fork_turns vaut none. Aucune contamination démontrée. L’indépendance complète reste invérifiable.",
+        "lot": "A01",
+        "qualification": "Alerte administrative. Le filtre historique maintient la suspension.",
+        "repertoire05": "5b429d97253d4b3f8c077db79b61cadd",
+        "revues04": [
+          "A18/P6043c6b555-1",
+          "A18/P71688e9ef1-1",
+          "A18/P71688e9ef1-2",
+          "A18/P71688e9ef1-3",
+          "A18/Pb60e7d6c60-1",
+          "A18/Pb60e7d6c60-2",
+          "A18/Pb60e7d6c60-3"
+        ],
+        "sensibilite": "Isoler A01 .05 et les paires correspondantes en cas de doute. Les avis .04 concernés sont postérieurs aux lectures .04."
+      },
+      "transmission04": {
+        "constat": "Réponse vide et compteur nul. La nouvelle conversation fournit la seule réponse archivée. La consommation réelle du premier appel reste inconnue.",
+        "conversation_ecartee": "b1924fae-d6ac-40d7-a8d8-d50d82e03999",
+        "conversation_retenue": "a3337eb7-d0c7-464a-b854-d3f56b22b167",
+        "empreinte_evenements_ecartes": "551b3e45043dd8f203b75fdb3489a9ca0775163f36b7223ae6582074f849025d",
+        "lot": "G06",
+        "raison": "print_timeout"
+      }
+    },
+    "limites": [
+      "Les sources et unités sont vérifiées dans les archives locales du pilote. La conformité des extraits au programme complet dépend du contrôle documentaire.",
+      ".02 conserve les scellés JSON, les paramètres Codex et les réponses Gemini avec consigne reconstituée. Les identifiants de conversation et les journaux Codex manquent.",
+      ".03 à .05 conservent les conversations Gemini et les répertoires Codex. Ces derniers documentent le dépôt local et la déclaration fork_turns, sans attestation du fournisseur.",
+      "Les traces Gemini .03 et .04 résument les étapes. Seule .05 permet de redécoder les flux archivés et de les confronter aux réponses brutes.",
+      "Les 24 réponses couvrent les identifiants attendus. La recevabilité de chaque champ et de chaque masse relève du contrôle de calculabilité."
+    ],
+    "publication_autorisee": false,
+    "retrospectif": true,
+    "sources_sha256": "b31e9439d00c34f30b2ee3fd96292ed22ae68819e52119b1d93a879034f0f864"
+  },
+  "go_v3_1": false,
+  "publication": false,
+  "usage": "diagnostic_interne_retro",
+  "version": "V3-0.6"
+}

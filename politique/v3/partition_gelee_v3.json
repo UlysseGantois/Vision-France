@@ -1,0 +1,2177 @@
+{
+  "seed": "visions-france-v3-r4-seed-20261225",
+  "n_fiches": 180,
+  "n_clusters": 176,
+  "targets": {
+    "validation_externe_gelee": 45,
+    "cas_temoins": 27,
+    "decouverte": 108
+  },
+  "counts": {
+    "validation_externe_gelee": 45,
+    "cas_temoins": 27,
+    "decouverte": 108
+  },
+  "assignments": {
+    "01-energie-climat::dlf": "decouverte",
+    "01-energie-climat::horizons": "decouverte",
+    "01-energie-climat::lfi": "decouverte",
+    "01-energie-climat::lr": "decouverte",
+    "01-energie-climat::nouvelle-energie": "decouverte",
+    "01-energie-climat::pcf": "validation_externe_gelee",
+    "01-energie-climat::ps": "validation_externe_gelee",
+    "01-energie-climat::reconquete": "decouverte",
+    "01-energie-climat::renaissance": "validation_externe_gelee",
+    "01-energie-climat::rn": "cas_temoins",
+    "02-industrie-souverainete::dlf": "decouverte",
+    "02-industrie-souverainete::horizons": "validation_externe_gelee",
+    "02-industrie-souverainete::lfi": "decouverte",
+    "02-industrie-souverainete::lr": "decouverte",
+    "02-industrie-souverainete::nouvelle-energie": "cas_temoins",
+    "02-industrie-souverainete::pcf": "decouverte",
+    "02-industrie-souverainete::ps": "validation_externe_gelee",
+    "02-industrie-souverainete::reconquete": "cas_temoins",
+    "02-industrie-souverainete::renaissance": "decouverte",
+    "02-industrie-souverainete::rn": "validation_externe_gelee",
+    "03-defense-armee::dlf": "decouverte",
+    "03-defense-armee::horizons": "decouverte",
+    "03-defense-armee::lfi": "decouverte",
+    "03-defense-armee::lr": "decouverte",
+    "03-defense-armee::nouvelle-energie": "decouverte",
+    "03-defense-armee::pcf": "decouverte",
+    "03-defense-armee::ps": "decouverte",
+    "03-defense-armee::reconquete": "validation_externe_gelee",
+    "03-defense-armee::renaissance": "decouverte",
+    "03-defense-armee::rn": "validation_externe_gelee",
+    "04-transports-mobilites::dlf": "cas_temoins",
+    "04-transports-mobilites::horizons": "cas_temoins",
+    "04-transports-mobilites::lfi": "decouverte",
+    "04-transports-mobilites::lr": "cas_temoins",
+    "04-transports-mobilites::nouvelle-energie": "cas_temoins",
+    "04-transports-mobilites::pcf": "validation_externe_gelee",
+    "04-transports-mobilites::ps": "decouverte",
+    "04-transports-mobilites::reconquete": "cas_temoins",
+    "04-transports-mobilites::renaissance": "decouverte",
+    "04-transports-mobilites::rn": "cas_temoins",
+    "05-logement-urbanisme::dlf": "decouverte",
+    "05-logement-urbanisme::horizons": "validation_externe_gelee",
+    "05-logement-urbanisme::lfi": "decouverte",
+    "05-logement-urbanisme::lr": "cas_temoins",
+    "05-logement-urbanisme::nouvelle-energie": "decouverte",
+    "05-logement-urbanisme::pcf": "decouverte",
+    "05-logement-urbanisme::ps": "validation_externe_gelee",
+    "05-logement-urbanisme::reconquete": "decouverte",
+    "05-logement-urbanisme::renaissance": "validation_externe_gelee",
+    "05-logement-urbanisme::rn": "validation_externe_gelee",
+    "06-travail-retraites::dlf": "decouverte",
+    "06-travail-retraites::horizons": "decouverte",
+    "06-travail-retraites::lfi": "decouverte",
+    "06-travail-retraites::lr": "cas_temoins",
+    "06-travail-retraites::nouvelle-energie": "decouverte",
+    "06-travail-retraites::pcf": "decouverte",
+    "06-travail-retraites::ps": "decouverte",
+    "06-travail-retraites::reconquete": "decouverte",
+    "06-travail-retraites::renaissance": "decouverte",
+    "06-travail-retraites::rn": "cas_temoins",
+    "07-education-recherche::dlf": "decouverte",
+    "07-education-recherche::horizons": "cas_temoins",
+    "07-education-recherche::lfi": "decouverte",
+    "07-education-recherche::lr": "decouverte",
+    "07-education-recherche::nouvelle-energie": "decouverte",
+    "07-education-recherche::pcf": "decouverte",
+    "07-education-recherche::ps": "decouverte",
+    "07-education-recherche::reconquete": "decouverte",
+    "07-education-recherche::renaissance": "decouverte",
+    "07-education-recherche::rn": "validation_externe_gelee",
+    "08-sante-autonomie::dlf": "cas_temoins",
+    "08-sante-autonomie::horizons": "decouverte",
+    "08-sante-autonomie::lfi": "validation_externe_gelee",
+    "08-sante-autonomie::lr": "validation_externe_gelee",
+    "08-sante-autonomie::nouvelle-energie": "decouverte",
+    "08-sante-autonomie::pcf": "decouverte",
+    "08-sante-autonomie::ps": "decouverte",
+    "08-sante-autonomie::reconquete": "decouverte",
+    "08-sante-autonomie::renaissance": "decouverte",
+    "08-sante-autonomie::rn": "decouverte",
+    "09-justice-prisons::dlf": "decouverte",
+    "09-justice-prisons::horizons": "decouverte",
+    "09-justice-prisons::lfi": "validation_externe_gelee",
+    "09-justice-prisons::lr": "decouverte",
+    "09-justice-prisons::nouvelle-energie": "validation_externe_gelee",
+    "09-justice-prisons::pcf": "cas_temoins",
+    "09-justice-prisons::ps": "decouverte",
+    "09-justice-prisons::reconquete": "decouverte",
+    "09-justice-prisons::renaissance": "decouverte",
+    "09-justice-prisons::rn": "validation_externe_gelee",
+    "10-securite-maintien-ordre::dlf": "cas_temoins",
+    "10-securite-maintien-ordre::horizons": "decouverte",
+    "10-securite-maintien-ordre::lfi": "validation_externe_gelee",
+    "10-securite-maintien-ordre::lr": "decouverte",
+    "10-securite-maintien-ordre::nouvelle-energie": "decouverte",
+    "10-securite-maintien-ordre::pcf": "validation_externe_gelee",
+    "10-securite-maintien-ordre::ps": "validation_externe_gelee",
+    "10-securite-maintien-ordre::reconquete": "decouverte",
+    "10-securite-maintien-ordre::renaissance": "cas_temoins",
+    "10-securite-maintien-ordre::rn": "validation_externe_gelee",
+    "11-drogues-addictions::dlf": "decouverte",
+    "11-drogues-addictions::horizons": "decouverte",
+    "11-drogues-addictions::lfi": "decouverte",
+    "11-drogues-addictions::lr": "decouverte",
+    "11-drogues-addictions::nouvelle-energie": "cas_temoins",
+    "11-drogues-addictions::pcf": "decouverte",
+    "11-drogues-addictions::ps": "decouverte",
+    "11-drogues-addictions::reconquete": "decouverte",
+    "11-drogues-addictions::renaissance": "decouverte",
+    "11-drogues-addictions::rn": "decouverte",
+    "12-fiscalite-finances-publiques::dlf": "validation_externe_gelee",
+    "12-fiscalite-finances-publiques::horizons": "decouverte",
+    "12-fiscalite-finances-publiques::lfi": "decouverte",
+    "12-fiscalite-finances-publiques::lr": "decouverte",
+    "12-fiscalite-finances-publiques::nouvelle-energie": "decouverte",
+    "12-fiscalite-finances-publiques::pcf": "decouverte",
+    "12-fiscalite-finances-publiques::ps": "validation_externe_gelee",
+    "12-fiscalite-finances-publiques::reconquete": "validation_externe_gelee",
+    "12-fiscalite-finances-publiques::renaissance": "cas_temoins",
+    "12-fiscalite-finances-publiques::rn": "cas_temoins",
+    "13-agriculture-alimentation::dlf": "decouverte",
+    "13-agriculture-alimentation::horizons": "decouverte",
+    "13-agriculture-alimentation::lfi": "decouverte",
+    "13-agriculture-alimentation::lr": "cas_temoins",
+    "13-agriculture-alimentation::nouvelle-energie": "decouverte",
+    "13-agriculture-alimentation::pcf": "decouverte",
+    "13-agriculture-alimentation::ps": "validation_externe_gelee",
+    "13-agriculture-alimentation::reconquete": "decouverte",
+    "13-agriculture-alimentation::renaissance": "decouverte",
+    "13-agriculture-alimentation::rn": "decouverte",
+    "14-numerique-ia::dlf": "decouverte",
+    "14-numerique-ia::horizons": "decouverte",
+    "14-numerique-ia::lfi": "cas_temoins",
+    "14-numerique-ia::lr": "decouverte",
+    "14-numerique-ia::nouvelle-energie": "validation_externe_gelee",
+    "14-numerique-ia::pcf": "decouverte",
+    "14-numerique-ia::ps": "decouverte",
+    "14-numerique-ia::reconquete": "decouverte",
+    "14-numerique-ia::renaissance": "decouverte",
+    "14-numerique-ia::rn": "validation_externe_gelee",
+    "15-culture-tourisme-amenagement::dlf": "decouverte",
+    "15-culture-tourisme-amenagement::horizons": "decouverte",
+    "15-culture-tourisme-amenagement::lfi": "decouverte",
+    "15-culture-tourisme-amenagement::lr": "decouverte",
+    "15-culture-tourisme-amenagement::nouvelle-energie": "decouverte",
+    "15-culture-tourisme-amenagement::pcf": "validation_externe_gelee",
+    "15-culture-tourisme-amenagement::ps": "decouverte",
+    "15-culture-tourisme-amenagement::reconquete": "cas_temoins",
+    "15-culture-tourisme-amenagement::renaissance": "validation_externe_gelee",
+    "15-culture-tourisme-amenagement::rn": "validation_externe_gelee",
+    "16-institutions-decentralisation::dlf": "decouverte",
+    "16-institutions-decentralisation::horizons": "decouverte",
+    "16-institutions-decentralisation::lfi": "decouverte",
+    "16-institutions-decentralisation::lr": "validation_externe_gelee",
+    "16-institutions-decentralisation::nouvelle-energie": "decouverte",
+    "16-institutions-decentralisation::pcf": "validation_externe_gelee",
+    "16-institutions-decentralisation::ps": "decouverte",
+    "16-institutions-decentralisation::reconquete": "decouverte",
+    "16-institutions-decentralisation::renaissance": "decouverte",
+    "16-institutions-decentralisation::rn": "validation_externe_gelee",
+    "17-immigration-integration::dlf": "cas_temoins",
+    "17-immigration-integration::horizons": "decouverte",
+    "17-immigration-integration::lfi": "validation_externe_gelee",
+    "17-immigration-integration::lr": "validation_externe_gelee",
+    "17-immigration-integration::nouvelle-energie": "cas_temoins",
+    "17-immigration-integration::pcf": "validation_externe_gelee",
+    "17-immigration-integration::ps": "validation_externe_gelee",
+    "17-immigration-integration::reconquete": "decouverte",
+    "17-immigration-integration::renaissance": "validation_externe_gelee",
+    "17-immigration-integration::rn": "validation_externe_gelee",
+    "18-europe-politique-etrangere::dlf": "decouverte",
+    "18-europe-politique-etrangere::horizons": "cas_temoins",
+    "18-europe-politique-etrangere::lfi": "decouverte",
+    "18-europe-politique-etrangere::lr": "validation_externe_gelee",
+    "18-europe-politique-etrangere::nouvelle-energie": "decouverte",
+    "18-europe-politique-etrangere::pcf": "decouverte",
+    "18-europe-politique-etrangere::ps": "cas_temoins",
+    "18-europe-politique-etrangere::reconquete": "validation_externe_gelee",
+    "18-europe-politique-etrangere::renaissance": "validation_externe_gelee",
+    "18-europe-politique-etrangere::rn": "validation_externe_gelee"
+  },
+  "cluster_assignments": {
+    "01-energie-climat::dlf": "decouverte",
+    "01-energie-climat::horizons": "decouverte",
+    "01-energie-climat::lfi": "decouverte",
+    "01-energie-climat::lr": "decouverte",
+    "01-energie-climat::nouvelle-energie": "decouverte",
+    "01-energie-climat::pcf": "validation_externe_gelee",
+    "01-energie-climat::ps": "validation_externe_gelee",
+    "01-energie-climat::reconquete": "decouverte",
+    "01-energie-climat::renaissance": "validation_externe_gelee",
+    "01-energie-climat::rn": "cas_temoins",
+    "02-industrie-souverainete::dlf": "decouverte",
+    "02-industrie-souverainete::horizons": "validation_externe_gelee",
+    "02-industrie-souverainete::lfi": "decouverte",
+    "02-industrie-souverainete::lr": "decouverte",
+    "02-industrie-souverainete::nouvelle-energie": "cas_temoins",
+    "02-industrie-souverainete::pcf": "decouverte",
+    "02-industrie-souverainete::ps": "validation_externe_gelee",
+    "02-industrie-souverainete::reconquete": "cas_temoins",
+    "02-industrie-souverainete::renaissance": "decouverte",
+    "02-industrie-souverainete::rn": "validation_externe_gelee",
+    "03-defense-armee::dlf": "decouverte",
+    "03-defense-armee::horizons": "decouverte",
+    "03-defense-armee::lfi": "decouverte",
+    "03-defense-armee::lr": "decouverte",
+    "03-defense-armee::nouvelle-energie": "decouverte",
+    "03-defense-armee::pcf": "decouverte",
+    "03-defense-armee::ps": "decouverte",
+    "03-defense-armee::reconquete": "validation_externe_gelee",
+    "03-defense-armee::renaissance": "decouverte",
+    "03-defense-armee::rn": "validation_externe_gelee",
+    "04-transports-mobilites::dlf": "cas_temoins",
+    "04-transports-mobilites::horizons": "cas_temoins",
+    "04-transports-mobilites::lfi": "decouverte",
+    "04-transports-mobilites::pcf": "validation_externe_gelee",
+    "04-transports-mobilites::ps": "decouverte",
+    "04-transports-mobilites::reconquete": "cas_temoins",
+    "04-transports-mobilites::renaissance": "decouverte",
+    "05-logement-urbanisme::dlf": "decouverte",
+    "05-logement-urbanisme::horizons": "validation_externe_gelee",
+    "05-logement-urbanisme::lfi": "decouverte",
+    "05-logement-urbanisme::lr": "cas_temoins",
+    "05-logement-urbanisme::nouvelle-energie": "decouverte",
+    "05-logement-urbanisme::pcf": "decouverte",
+    "05-logement-urbanisme::ps": "validation_externe_gelee",
+    "05-logement-urbanisme::reconquete": "decouverte",
+    "05-logement-urbanisme::renaissance": "validation_externe_gelee",
+    "05-logement-urbanisme::rn": "validation_externe_gelee",
+    "06-travail-retraites::dlf": "decouverte",
+    "06-travail-retraites::horizons": "decouverte",
+    "06-travail-retraites::lfi": "decouverte",
+    "06-travail-retraites::lr": "cas_temoins",
+    "06-travail-retraites::nouvelle-energie": "decouverte",
+    "06-travail-retraites::pcf": "decouverte",
+    "06-travail-retraites::ps": "decouverte",
+    "06-travail-retraites::reconquete": "decouverte",
+    "06-travail-retraites::renaissance": "decouverte",
+    "06-travail-retraites::rn": "cas_temoins",
+    "07-education-recherche::dlf": "decouverte",
+    "07-education-recherche::horizons": "cas_temoins",
+    "07-education-recherche::lfi": "decouverte",
+    "07-education-recherche::lr": "decouverte",
+    "07-education-recherche::nouvelle-energie": "decouverte",
+    "07-education-recherche::pcf": "decouverte",
+    "07-education-recherche::ps": "decouverte",
+    "07-education-recherche::reconquete": "decouverte",
+    "07-education-recherche::renaissance": "decouverte",
+    "07-education-recherche::rn": "validation_externe_gelee",
+    "08-sante-autonomie::dlf": "cas_temoins",
+    "08-sante-autonomie::horizons": "decouverte",
+    "08-sante-autonomie::lfi": "validation_externe_gelee",
+    "08-sante-autonomie::lr": "validation_externe_gelee",
+    "08-sante-autonomie::nouvelle-energie": "decouverte",
+    "08-sante-autonomie::pcf": "decouverte",
+    "08-sante-autonomie::ps": "decouverte",
+    "08-sante-autonomie::reconquete": "decouverte",
+    "08-sante-autonomie::renaissance": "decouverte",
+    "08-sante-autonomie::rn": "decouverte",
+    "09-justice-prisons::dlf": "decouverte",
+    "09-justice-prisons::horizons": "decouverte",
+    "09-justice-prisons::lfi": "validation_externe_gelee",
+    "09-justice-prisons::lr": "decouverte",
+    "09-justice-prisons::nouvelle-energie": "validation_externe_gelee",
+    "09-justice-prisons::pcf": "cas_temoins",
+    "09-justice-prisons::ps": "decouverte",
+    "09-justice-prisons::renaissance": "decouverte",
+    "09-justice-prisons::rn": "validation_externe_gelee",
+    "10-securite-maintien-ordre::dlf": "cas_temoins",
+    "10-securite-maintien-ordre::horizons": "decouverte",
+    "10-securite-maintien-ordre::lfi": "validation_externe_gelee",
+    "10-securite-maintien-ordre::lr": "decouverte",
+    "10-securite-maintien-ordre::nouvelle-energie": "decouverte",
+    "10-securite-maintien-ordre::pcf": "validation_externe_gelee",
+    "10-securite-maintien-ordre::ps": "validation_externe_gelee",
+    "10-securite-maintien-ordre::reconquete": "decouverte",
+    "10-securite-maintien-ordre::renaissance": "cas_temoins",
+    "10-securite-maintien-ordre::rn": "validation_externe_gelee",
+    "11-drogues-addictions::dlf": "decouverte",
+    "11-drogues-addictions::horizons": "decouverte",
+    "11-drogues-addictions::lfi": "decouverte",
+    "11-drogues-addictions::lr": "decouverte",
+    "11-drogues-addictions::nouvelle-energie": "cas_temoins",
+    "11-drogues-addictions::pcf": "decouverte",
+    "11-drogues-addictions::ps": "decouverte",
+    "11-drogues-addictions::reconquete": "decouverte",
+    "11-drogues-addictions::renaissance": "decouverte",
+    "11-drogues-addictions::rn": "decouverte",
+    "12-fiscalite-finances-publiques::dlf": "validation_externe_gelee",
+    "12-fiscalite-finances-publiques::horizons": "decouverte",
+    "12-fiscalite-finances-publiques::lfi": "decouverte",
+    "12-fiscalite-finances-publiques::lr": "decouverte",
+    "12-fiscalite-finances-publiques::nouvelle-energie": "decouverte",
+    "12-fiscalite-finances-publiques::pcf": "decouverte",
+    "12-fiscalite-finances-publiques::ps": "validation_externe_gelee",
+    "12-fiscalite-finances-publiques::reconquete": "validation_externe_gelee",
+    "12-fiscalite-finances-publiques::renaissance": "cas_temoins",
+    "12-fiscalite-finances-publiques::rn": "cas_temoins",
+    "13-agriculture-alimentation::dlf": "decouverte",
+    "13-agriculture-alimentation::horizons": "decouverte",
+    "13-agriculture-alimentation::lfi": "decouverte",
+    "13-agriculture-alimentation::lr": "cas_temoins",
+    "13-agriculture-alimentation::nouvelle-energie": "decouverte",
+    "13-agriculture-alimentation::pcf": "decouverte",
+    "13-agriculture-alimentation::ps": "validation_externe_gelee",
+    "13-agriculture-alimentation::reconquete": "decouverte",
+    "13-agriculture-alimentation::renaissance": "decouverte",
+    "13-agriculture-alimentation::rn": "decouverte",
+    "14-numerique-ia::dlf": "decouverte",
+    "14-numerique-ia::horizons": "decouverte",
+    "14-numerique-ia::lfi": "cas_temoins",
+    "14-numerique-ia::lr": "decouverte",
+    "14-numerique-ia::nouvelle-energie": "validation_externe_gelee",
+    "14-numerique-ia::pcf": "decouverte",
+    "14-numerique-ia::ps": "decouverte",
+    "14-numerique-ia::reconquete": "decouverte",
+    "14-numerique-ia::renaissance": "decouverte",
+    "14-numerique-ia::rn": "validation_externe_gelee",
+    "15-culture-tourisme-amenagement::dlf": "decouverte",
+    "15-culture-tourisme-amenagement::horizons": "decouverte",
+    "15-culture-tourisme-amenagement::lfi": "decouverte",
+    "15-culture-tourisme-amenagement::lr": "decouverte",
+    "15-culture-tourisme-amenagement::nouvelle-energie": "decouverte",
+    "15-culture-tourisme-amenagement::pcf": "validation_externe_gelee",
+    "15-culture-tourisme-amenagement::ps": "decouverte",
+    "15-culture-tourisme-amenagement::reconquete": "cas_temoins",
+    "15-culture-tourisme-amenagement::renaissance": "validation_externe_gelee",
+    "15-culture-tourisme-amenagement::rn": "validation_externe_gelee",
+    "16-institutions-decentralisation::dlf": "decouverte",
+    "16-institutions-decentralisation::horizons": "decouverte",
+    "16-institutions-decentralisation::lfi": "decouverte",
+    "16-institutions-decentralisation::lr": "validation_externe_gelee",
+    "16-institutions-decentralisation::nouvelle-energie": "decouverte",
+    "16-institutions-decentralisation::pcf": "validation_externe_gelee",
+    "16-institutions-decentralisation::ps": "decouverte",
+    "16-institutions-decentralisation::reconquete": "decouverte",
+    "16-institutions-decentralisation::renaissance": "decouverte",
+    "16-institutions-decentralisation::rn": "validation_externe_gelee",
+    "17-immigration-integration::dlf": "cas_temoins",
+    "17-immigration-integration::horizons": "decouverte",
+    "17-immigration-integration::lfi": "validation_externe_gelee",
+    "17-immigration-integration::lr": "validation_externe_gelee",
+    "17-immigration-integration::nouvelle-energie": "cas_temoins",
+    "17-immigration-integration::pcf": "validation_externe_gelee",
+    "17-immigration-integration::ps": "validation_externe_gelee",
+    "17-immigration-integration::reconquete": "decouverte",
+    "17-immigration-integration::renaissance": "validation_externe_gelee",
+    "17-immigration-integration::rn": "validation_externe_gelee",
+    "18-europe-politique-etrangere::dlf": "decouverte",
+    "18-europe-politique-etrangere::horizons": "cas_temoins",
+    "18-europe-politique-etrangere::lfi": "decouverte",
+    "18-europe-politique-etrangere::lr": "validation_externe_gelee",
+    "18-europe-politique-etrangere::nouvelle-energie": "decouverte",
+    "18-europe-politique-etrangere::pcf": "decouverte",
+    "18-europe-politique-etrangere::ps": "cas_temoins",
+    "18-europe-politique-etrangere::reconquete": "validation_externe_gelee",
+    "18-europe-politique-etrangere::renaissance": "validation_externe_gelee",
+    "18-europe-politique-etrangere::rn": "validation_externe_gelee"
+  },
+  "clusters": [
+    {
+      "cluster_key": "01-energie-climat::dlf",
+      "members": [
+        "01-energie-climat::dlf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "9b344ec2b1d2cf4359c9fe36a8f4f3b1efbb7a8c86da148181778ef6076a618f",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::horizons",
+      "members": [
+        "01-energie-climat::horizons"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "caa5dc6e8dd72b2cdb0656d68283fe64e5b980027dbc79a29c98617fe8ce5a65",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::lfi",
+      "members": [
+        "01-energie-climat::lfi"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "7eb7c19d9a21f1fc5ba6951f336d1222dacec6d728afca11814f809efd74de96",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::lr",
+      "members": [
+        "01-energie-climat::lr"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "dd23ffd350916a5699312399b5c9a58aff9b9ed7c21a317307f42fde98248a47",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::nouvelle-energie",
+      "members": [
+        "01-energie-climat::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "62464dac64d4ef8ccdc02142fb4dbf3918c39e407d3a4b472f9ebb90bb093ad0",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::pcf",
+      "members": [
+        "01-energie-climat::pcf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|votes_declaratif",
+      "rank_hash": "315d9a798667e6c4e2715d4c4fe907fc9aaae0ccf98fa37884b38025b7f118dd",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::ps",
+      "members": [
+        "01-energie-climat::ps"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|votes_declaratif",
+      "rank_hash": "3b78f0e6b40e093d7e49569d0be56acfbbbfdaff834ded9813b7051b785fff4f",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::reconquete",
+      "members": [
+        "01-energie-climat::reconquete"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "b1d5f2730ab3434f8b44027ff4f26ce8d6c96107746d32c4a6e52cc6454e9697",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::renaissance",
+      "members": [
+        "01-energie-climat::renaissance"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "2ad8e3bb432068b0a2f55ea5a96c3eb1d408720ca9223e2bc13d5df8e0197d8f",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "01-energie-climat::rn",
+      "members": [
+        "01-energie-climat::rn"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|votes_declaratif",
+      "rank_hash": "c3a4ec4491d1ddd8ad5285adb430d44faf27208e429fb5021ca53abfeb227e79",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::dlf",
+      "members": [
+        "02-industrie-souverainete::dlf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "b4609778b48c860d5af7e37a79a752df9ade36b6c057b22eb5dbc6a5d361b1aa",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::horizons",
+      "members": [
+        "02-industrie-souverainete::horizons"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "070ef44bac3d79cedac7adfad45cfc03525c0c7b611c13ff89f940929784780e",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::lfi",
+      "members": [
+        "02-industrie-souverainete::lfi"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "3382c34175ad84d24ad9b384aec233d27fe0a141a83ad2db2ce4b69ebf99afdd",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::lr",
+      "members": [
+        "02-industrie-souverainete::lr"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "9f1ca0c3076f47647991da39cb12ba38dc64c2a36743031fdba948a43384d6ab",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::nouvelle-energie",
+      "members": [
+        "02-industrie-souverainete::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "b6873435f29ad5ae078b1d570c8c181ba21681d7fda9bfbfa691dabe1993e155",
+      "mandatory_witness": true
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::pcf",
+      "members": [
+        "02-industrie-souverainete::pcf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "b93549f4275d41aea51905f5643d02cfd25fdb02fca510a6acf312c49c66600e",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::ps",
+      "members": [
+        "02-industrie-souverainete::ps"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "0140d5c3ead952b6e861c62a473625a9099b48d21bff172673d7c52fe5aad58f",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::reconquete",
+      "members": [
+        "02-industrie-souverainete::reconquete"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|votes_declaratif",
+      "rank_hash": "46097fb6f3b1ecc91b2cb7547affc4b66ea96b08960ed1c6ca6e88474bdd3b2d",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::renaissance",
+      "members": [
+        "02-industrie-souverainete::renaissance"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "34023afcea112d72c2301fed9ee84f246a0fe2b49b1838ad2462b0264843da43",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "02-industrie-souverainete::rn",
+      "members": [
+        "02-industrie-souverainete::rn"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|votes_declaratif",
+      "rank_hash": "01a047c2a6c9ceab4177b5e828fa15d9571e57a4615626ce7fe999c0a15e93a6",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::dlf",
+      "members": [
+        "03-defense-armee::dlf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "243f3d3403d40480f6ee1e2abf00414c839653c80094dd463bdef50bd046b847",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::horizons",
+      "members": [
+        "03-defense-armee::horizons"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "636178312af8a7a5bad36e61e646d7991077efbfb7e022e922a26d58c169aea2",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::lfi",
+      "members": [
+        "03-defense-armee::lfi"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "39f63696c1644ef16d9294c06d52c9a019a10bd24640d548f4991e035b72f7bc",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::lr",
+      "members": [
+        "03-defense-armee::lr"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "4e03eb1586c9822eb65b8b7f0c5113322fcb67e985fd109e1fbe7de7ac51816c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::nouvelle-energie",
+      "members": [
+        "03-defense-armee::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "dda0d0d03040b2a70b1713a3cb70bd02f060c3d3bb70e482a800fcb79979bb6a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::pcf",
+      "members": [
+        "03-defense-armee::pcf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "e0aefd0e8ae27d273ac685d08a84723c7249624cefd658d95006ded6c392f632",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::ps",
+      "members": [
+        "03-defense-armee::ps"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "b757f99f6d16aa042aa1d4fdd4a6ab5285ecdcfd7b8bb2755dfb2d2cd0aa41b1",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::reconquete",
+      "members": [
+        "03-defense-armee::reconquete"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|votes_declaratif",
+      "rank_hash": "7ec062efa9d5a96eec6d4ce4f0aa50dd8b604a86369d4ce76c565b6c72b68833",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::renaissance",
+      "members": [
+        "03-defense-armee::renaissance"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "e98861007d6ed47d6fa5cfabc22691ed903d6eac71ac34e92e5623b2beb0042e",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "03-defense-armee::rn",
+      "members": [
+        "03-defense-armee::rn"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|votes_declaratif",
+      "rank_hash": "0aed31533305f421f2a6db3dfc0e9c11a5edd7d0fcfe575a690e2631d2daf066",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::dlf",
+      "members": [
+        "04-transports-mobilites::dlf",
+        "04-transports-mobilites::lr",
+        "04-transports-mobilites::nouvelle-energie",
+        "04-transports-mobilites::rn"
+      ],
+      "size": 4,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "302641fa7e6da8ef65c3a9c2735d1542a98c0410b6548afb25ef09dea3f97419",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::horizons",
+      "members": [
+        "04-transports-mobilites::horizons"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "21ce33309ae5e244f06de7ec293ff7ea19670969848b3dffb291a5e8076eaefc",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::lfi",
+      "members": [
+        "04-transports-mobilites::lfi"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "bc231a68b6ba685cf380e1d15e7aba9ab95e13f0a6a5f0f524f4d68ede178071",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::pcf",
+      "members": [
+        "04-transports-mobilites::pcf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "149970a6b56f2b7dfd8b29b0edb45be3e25bb858e38743a153b571e490dc88be",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::ps",
+      "members": [
+        "04-transports-mobilites::ps"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "d1dac67c825e8bf8b088d294e2ec1e3b6e79a6e0dfe428ec97a44227c9df7786",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::reconquete",
+      "members": [
+        "04-transports-mobilites::reconquete"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "32404ab896938c5f9fd0d480c8b86fbfc3e58c81ead808fca6ef58775301c571",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "04-transports-mobilites::renaissance",
+      "members": [
+        "04-transports-mobilites::renaissance"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "9a1988ffa3ad57a4a0f8439948d32a0fe7ef9f103db35e83b0aaddb873fe1979",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::dlf",
+      "members": [
+        "05-logement-urbanisme::dlf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "b2dea6dafa3884bdd8b82ea4f6c64cd067b79b0cf8c2c1be901e6d22b05ef331",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::horizons",
+      "members": [
+        "05-logement-urbanisme::horizons"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "10f1c97a88ccaf49cdf05126313e305c6c4b8b3443a317120ad3ad4359952bb7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::lfi",
+      "members": [
+        "05-logement-urbanisme::lfi"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "b862dd294cc2ede3bf621c11cdbe716457d11299761230570b24f237d26bb97a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::lr",
+      "members": [
+        "05-logement-urbanisme::lr"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "70a7e158eb4776eabe1974d7bc814b576419351a84b8f09319a7e6a2d5653a78",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::nouvelle-energie",
+      "members": [
+        "05-logement-urbanisme::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "cf22a636c56e59e012304f1330b04041f97d86d64a1a40fb0291671b5a62a641",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::pcf",
+      "members": [
+        "05-logement-urbanisme::pcf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "b319e6dbea18a62a524b8a67af8a1c78bceee57f4242203984ba046906b42c1e",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::ps",
+      "members": [
+        "05-logement-urbanisme::ps"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "088ec626659db2517ce67be5f16f1e36cde43b5d942b757de9ce35e3035c1f5b",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::reconquete",
+      "members": [
+        "05-logement-urbanisme::reconquete"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "f372a2450a5bcbca08763948b20eb2c41741ff1e800236965c5bcf24bdcd7307",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::renaissance",
+      "members": [
+        "05-logement-urbanisme::renaissance"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "09bbc30097696b4510230d16cc2d2ea823745e9e1f278d6c6016053ea71ed214",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "05-logement-urbanisme::rn",
+      "members": [
+        "05-logement-urbanisme::rn"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2024_legislatives",
+      "rank_hash": "c5d65e5f5a745770e2cd0bac572a0c8973319a06c21bf1e7a4d727bc9ac5f3d9",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::dlf",
+      "members": [
+        "06-travail-retraites::dlf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "eefadbee4ab90ef0831e0c17359f2a757225aae6be63d75cccba92c2fa56b6b1",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::horizons",
+      "members": [
+        "06-travail-retraites::horizons"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "7039712e39c57e09c642f34ce7587ca9605616c6f0bfed5846ba044205b9d29c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::lfi",
+      "members": [
+        "06-travail-retraites::lfi"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "91dc179716df170e8f3fc78ca81cd8a1ad59df0dc0156876ed5bbb48f6565c10",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::lr",
+      "members": [
+        "06-travail-retraites::lr"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "212a8603e4ef298d53543c4734baa528106185f087cb4da291985dd98ad8c1e9",
+      "mandatory_witness": true
+    },
+    {
+      "cluster_key": "06-travail-retraites::nouvelle-energie",
+      "members": [
+        "06-travail-retraites::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "cf84fc0cdf40fd20911bd0b696a0222ad1f2309d9a72a590b0520831ad4daced",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::pcf",
+      "members": [
+        "06-travail-retraites::pcf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "b844a46be26110642cc8cee68e2e2028ecf5844792e2a0c3d860c151104c63eb",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::ps",
+      "members": [
+        "06-travail-retraites::ps"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "7b6d4cb2c510697209699bf8a1663cc0a894bd49df5102f4e114a7837092cb67",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::reconquete",
+      "members": [
+        "06-travail-retraites::reconquete"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "901e78f1040dbd16360a585164ec00cc792f0d6efc3f53b2c988b20ed5e1f3b7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::renaissance",
+      "members": [
+        "06-travail-retraites::renaissance"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "8f852642054e882c457b576ab323424895dc82748415992eeee589a1d2cccdde",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "06-travail-retraites::rn",
+      "members": [
+        "06-travail-retraites::rn"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "be7f2be94d7b0f5b9401059443653c12abe5ee475a32b723b192708537328e42",
+      "mandatory_witness": true
+    },
+    {
+      "cluster_key": "07-education-recherche::dlf",
+      "members": [
+        "07-education-recherche::dlf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "c3306146f7bc4bd65962d081f94b34a59128b7757726d4af378407fc402797fd",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::horizons",
+      "members": [
+        "07-education-recherche::horizons"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "2324fbed0e1d9bc9d005d227eaf8cd476d5aa9cfa0f8b86d77851f780e1af95a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::lfi",
+      "members": [
+        "07-education-recherche::lfi"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "671f997a1c096d2ac910768c7b7e4ca34d9bee257a7276ab9f909d7d8eedff8b",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::lr",
+      "members": [
+        "07-education-recherche::lr"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "ef0cf725e6a70eb7ee41270743dd57718b00fc7f076201891eb0c7a09b522339",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::nouvelle-energie",
+      "members": [
+        "07-education-recherche::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "c32e7cafe54a041aa1621f64d88da19e013e952c064aaedc898235cb3a3aa0ac",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::pcf",
+      "members": [
+        "07-education-recherche::pcf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "f019001fedb36733c015450f697827c6d13d04949d92431b300cdc2c50e02943",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::ps",
+      "members": [
+        "07-education-recherche::ps"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "c79a6cb2c12f06aa67d8cec080ff96621ce8c159a117a17c03f9048785ccd1ca",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::reconquete",
+      "members": [
+        "07-education-recherche::reconquete"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "525f53ef180148cc854045db8bf726dbc1f45bb5089080f3c3da48741c89ee44",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::renaissance",
+      "members": [
+        "07-education-recherche::renaissance"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "d608cd86bc86b269a8ba81c2d9adc8539cf529f573750169df84932176a346b7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "07-education-recherche::rn",
+      "members": [
+        "07-education-recherche::rn"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2024_legislatives",
+      "rank_hash": "7ba820408eb53b5f9e44a29a58b0bb920c05cc504d89674a6d330c62ccf337d7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::dlf",
+      "members": [
+        "08-sante-autonomie::dlf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "3a50774eb5650b14709283d5812523c559e3dedcff235a08b8d2a42bcd73a669",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::horizons",
+      "members": [
+        "08-sante-autonomie::horizons"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "d81d079a43ab324b4ba13a8cbbb2104e75d71bd4dbb454a182e4d9ffb3ea35ba",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::lfi",
+      "members": [
+        "08-sante-autonomie::lfi"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "0a7deca9807ef5414b448c32d354c2fce198af382022f7ec4707295aa40304d0",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::lr",
+      "members": [
+        "08-sante-autonomie::lr"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "11ff096f726eff0bedbf8dbf11f19a29904151f47a66928e50b6663f2321df78",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::nouvelle-energie",
+      "members": [
+        "08-sante-autonomie::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "c358977b45f44ace5bc65e22db5d2d7e211864e00df48c11eda4f8b069325476",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::pcf",
+      "members": [
+        "08-sante-autonomie::pcf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "db94a5863f88409d69d34276c88c639416c909917204eedfeea633c7d22557ef",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::ps",
+      "members": [
+        "08-sante-autonomie::ps"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "7345687e443edf705266ed25695534a9c59044e0ab42591d620e938f1f54b058",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::reconquete",
+      "members": [
+        "08-sante-autonomie::reconquete"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "fda683b43bfd71677da7c50425ee8ccaf67d0dcd15aa0a0c35b7d1c4250e7ac5",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::renaissance",
+      "members": [
+        "08-sante-autonomie::renaissance"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "f89182ba5e6e4ec39986ca2ff224e7456f8c0e6edf019c0903d8cb6918b3b445",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "08-sante-autonomie::rn",
+      "members": [
+        "08-sante-autonomie::rn"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "5ac7077614064218c98e1b0e79bf0cb5c77db11d5a45edb0347b7ab1c4e4b7f7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::dlf",
+      "members": [
+        "09-justice-prisons::dlf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "a094f47ca81ff8a728b9759c6b7dd0ffde76c8ec673cf7e19ce6da37ead6ca7b",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::horizons",
+      "members": [
+        "09-justice-prisons::horizons",
+        "09-justice-prisons::reconquete"
+      ],
+      "size": 2,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "f89b4334b7fdfbd8f2dcb0f9c1114b5e69a6a08fb91a8b2a3bedb556ddd9f7ee",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::lfi",
+      "members": [
+        "09-justice-prisons::lfi"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "0c3aa21dc40698e5f048673c9cd29c0541025b18367a6501912834e21a591881",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::lr",
+      "members": [
+        "09-justice-prisons::lr"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "9bcc895165d194e6afeb6cac687939b0797352b2618f1ef698cc258f9155eece",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::nouvelle-energie",
+      "members": [
+        "09-justice-prisons::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "00fe0bfe72054ae26ee79bf2a8d47b1e0918f7ee028c8f2c7e1f4f0b73826643",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::pcf",
+      "members": [
+        "09-justice-prisons::pcf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|votes_declaratif",
+      "rank_hash": "bea5ea2535dcb1dfe3c3ff719b6746735e92e9c451f2d9d46e8deef74836b3c4",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::ps",
+      "members": [
+        "09-justice-prisons::ps"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "bc3c05df835c4e2f28f14d27e4b722d48585253f0387b1d7dc6afeff5fa1c0d7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::renaissance",
+      "members": [
+        "09-justice-prisons::renaissance"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "882f9eb28de1673e7b69480244cb9553c0d1a8f211a74c34b68ffc1c0f7ccaae",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "09-justice-prisons::rn",
+      "members": [
+        "09-justice-prisons::rn"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2024_legislatives",
+      "rank_hash": "6f0b8a89bba5658f02994f5147de28e6e3fa761e7679e50a2702a9e0ce1347a9",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::dlf",
+      "members": [
+        "10-securite-maintien-ordre::dlf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "1bc320b815c9d82492816a474046b2cd474b4eca5707065ea56097d238b67725",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::horizons",
+      "members": [
+        "10-securite-maintien-ordre::horizons"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "24f3e9c6b9479de33205ec1ba40f8a733ea99a9565a30a69a5bef6e462d30e99",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::lfi",
+      "members": [
+        "10-securite-maintien-ordre::lfi"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hybride_pondere|2027",
+      "rank_hash": "c1f27f67ccf96f5c9a659c75307459a8fa56c917d8d1064d62526faf8e4c2d53",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::lr",
+      "members": [
+        "10-securite-maintien-ordre::lr"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "3345af9eff69f7ead5d0157024cbb5dbc48a8f15e246787f22c500ff36bc446c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::nouvelle-energie",
+      "members": [
+        "10-securite-maintien-ordre::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "7a47ae1df2376d698e90e38c07a9c42882119d8138098f07021d30a13c9cf5a7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::pcf",
+      "members": [
+        "10-securite-maintien-ordre::pcf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "12e7128c77f67f70533f49d3c5dd14cab7dba648ed13108eb215e1bb4023e9ef",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::ps",
+      "members": [
+        "10-securite-maintien-ordre::ps"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hybride_pondere|2027",
+      "rank_hash": "4772b60e56f151db936be6f4daf1268aa93ec88ff90d111dcfa5397e48b8b55f",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::reconquete",
+      "members": [
+        "10-securite-maintien-ordre::reconquete"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "c3777f0e39eb2763192d3795b30cf1a53bf98de9fd6078af49db9cb01809f644",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::renaissance",
+      "members": [
+        "10-securite-maintien-ordre::renaissance"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "141b5573200f5a560d5cd9d1fbea3af9c9560f37407c903e0c87bb7cd322a5b6",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "10-securite-maintien-ordre::rn",
+      "members": [
+        "10-securite-maintien-ordre::rn"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2024_legislatives",
+      "rank_hash": "b88097fd88e1f816d69767472fd30470ad69a9db3a58de000e569cb3e8b33956",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::dlf",
+      "members": [
+        "11-drogues-addictions::dlf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "f323bea8eadbe78d305a6e68699675f39f27d6350e2a328e5e3080cc9cb8399d",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::horizons",
+      "members": [
+        "11-drogues-addictions::horizons"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "7a565f117b611c4a77081f9de8b4852396a07382f1c292746fc9f7d91525590b",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::lfi",
+      "members": [
+        "11-drogues-addictions::lfi"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "6f99799c9b2dc11a60fdeac319e02cf945d246604ba8c335028f3520c7bb373e",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::lr",
+      "members": [
+        "11-drogues-addictions::lr"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "8eb5d2d63f3e061a1fe79fd775ce8cde986a2f759f936f47f2b4b37ae9c6d976",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::nouvelle-energie",
+      "members": [
+        "11-drogues-addictions::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "34a562803d586c2274802df80c132b6890f2b0b957ed0365d3178f370555693b",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::pcf",
+      "members": [
+        "11-drogues-addictions::pcf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "cde63cafc20a3c7e126a7437daa593d0f4dc51c6cd5dadab6cd94f577294b8e9",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::ps",
+      "members": [
+        "11-drogues-addictions::ps"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "e2da1ed61e7f8e046d1eb330511af7e1d9cb88f93cb994f7f6ec8424b44fa36b",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::reconquete",
+      "members": [
+        "11-drogues-addictions::reconquete"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "cee1b09aa115284344874dce4d7ba1ad9b760c1b8eb73524c046d7acbd27eb57",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::renaissance",
+      "members": [
+        "11-drogues-addictions::renaissance"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "4b30a0abc67a01f6f4dd647b2ed4e3fc7072826f1433daf27c7cc84eaacf210e",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "11-drogues-addictions::rn",
+      "members": [
+        "11-drogues-addictions::rn"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "6633c732af75ab4a56041db95508a3369a50fab9c40529fa2e30c7dd23b04864",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::dlf",
+      "members": [
+        "12-fiscalite-finances-publiques::dlf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "035402a0a3c403627b2c3eabd3560f66555c737d8fcaec5292b3db19d4ae07a4",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::horizons",
+      "members": [
+        "12-fiscalite-finances-publiques::horizons"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "a8971c278347b9cc901463a4ebac06416ab04db48ddd3ba516d15345b755d8d4",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::lfi",
+      "members": [
+        "12-fiscalite-finances-publiques::lfi"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "5c521ef9778266567d8523fb3b4424c119879ac3b028ce8d6b4867beb36bd761",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::lr",
+      "members": [
+        "12-fiscalite-finances-publiques::lr"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "3b75919b86196106424ac9b68285c65f45c806015c107d6ea48ebe18fb673070",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::nouvelle-energie",
+      "members": [
+        "12-fiscalite-finances-publiques::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "a7981bae36ce5339380d8cb63ce71226108869e2d1a47fa43213540df37fb061",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::pcf",
+      "members": [
+        "12-fiscalite-finances-publiques::pcf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "bddb27313402e675920b5f26d142e10c425375ca4f91988af223711bbe895d44",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::ps",
+      "members": [
+        "12-fiscalite-finances-publiques::ps"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "49e81e924f2f28f7bc85e38821af21b3a5aed43479e41e2763ebb34151949f6a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::reconquete",
+      "members": [
+        "12-fiscalite-finances-publiques::reconquete"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "0613365c6bc2fd9f0a42347b85bc4509a213c927663c1d33174ca4d2879e5954",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::renaissance",
+      "members": [
+        "12-fiscalite-finances-publiques::renaissance"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "2e31406e0bba820ec4f151d845f2c970f55dd39f28700e2ad29362f549b42144",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "12-fiscalite-finances-publiques::rn",
+      "members": [
+        "12-fiscalite-finances-publiques::rn"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "4ac0d0c754d20eb7b7b4a3839f12d2e099adfbe4681731d0a586040d655d87ae",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::dlf",
+      "members": [
+        "13-agriculture-alimentation::dlf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "ea7f08a0de39436807acd5cf78d0e3d7b8b3d5fdd680f91c5d5f4719f02f5add",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::horizons",
+      "members": [
+        "13-agriculture-alimentation::horizons"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "e9269687f5ea3e9634073df055acde4ea1b0672750ab2d7d2f6f78e3e064780a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::lfi",
+      "members": [
+        "13-agriculture-alimentation::lfi"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "7dd11b9465a95ebb3d7a7610ea01435f37fd2fd98c478201aafec057bfeb6f3c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::lr",
+      "members": [
+        "13-agriculture-alimentation::lr"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "0fc7d185f3d1a76012fb98c0edaaed977adabf5ac72a50ebf383d2b08fbaa589",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::nouvelle-energie",
+      "members": [
+        "13-agriculture-alimentation::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "d0e6fb371edf3ded7154c0c71e80d224259e88921b8f69e025ad35ad2ed004e4",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::pcf",
+      "members": [
+        "13-agriculture-alimentation::pcf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "ffb62188bff1ca9564e89f2337647c028b93f39853873bb4e4f57c1d1b90c2c2",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::ps",
+      "members": [
+        "13-agriculture-alimentation::ps"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "27771bc8903bbe52293389970f25a7a139c89bcc76ba95ac60ccdd416be78b8c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::reconquete",
+      "members": [
+        "13-agriculture-alimentation::reconquete"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "d5a827db0bfce63dda7ad2351ae3f3ffa18cbd2403d7eb78fd98976ed5babf17",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::renaissance",
+      "members": [
+        "13-agriculture-alimentation::renaissance"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "4d3568f01da0338cff68df2d9611738da87d9c198342d5dae2ad7aa21d89db81",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "13-agriculture-alimentation::rn",
+      "members": [
+        "13-agriculture-alimentation::rn"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|votes_declaratif",
+      "rank_hash": "fab791feb547909c635040f656174f006882084c47e0e02215133a243f73e525",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::dlf",
+      "members": [
+        "14-numerique-ia::dlf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "56663642c920a62b3638078a3fb5dcdf7c95ea1cafc75fb7fef8666fe0306003",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::horizons",
+      "members": [
+        "14-numerique-ia::horizons"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hybride_pondere|2027",
+      "rank_hash": "fa78131b431efad7e932a4a37a95ae24b5cf54ab3651a96d9d0f66c7af7d9189",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::lfi",
+      "members": [
+        "14-numerique-ia::lfi"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "7a536a8341256adf5faa4fa77f865a3b2b7615b8a1e7a66404895989f91f80ff",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::lr",
+      "members": [
+        "14-numerique-ia::lr"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "853f106c2e698f36928bcd82633fad5e603285caba08fa7ec121f60da0245024",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::nouvelle-energie",
+      "members": [
+        "14-numerique-ia::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "6cbb3294d4ff0452a444e413c152c2f485fc484f3a04076d01d6e62a4451d6f7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::pcf",
+      "members": [
+        "14-numerique-ia::pcf"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|votes_declaratif",
+      "rank_hash": "ee792decb0d7eaeafbf799c15b94bacc38e63d28e8e190badae494908d7bf2ec",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::ps",
+      "members": [
+        "14-numerique-ia::ps"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "f75b365d1d6680a4e529e300e655bef7cb48cc45f6c71f3495dc780e832b9f30",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::reconquete",
+      "members": [
+        "14-numerique-ia::reconquete"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|2027",
+      "rank_hash": "e5ab5be441cc619229f1edae01db687722b9f58f848d712a9ea82da95af21e86",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::renaissance",
+      "members": [
+        "14-numerique-ia::renaissance"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|unique|2027",
+      "rank_hash": "b492bcdff84acd91d115f068a3ad41a8254e638b30ed1612a94c16953f5889c2",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "14-numerique-ia::rn",
+      "members": [
+        "14-numerique-ia::rn"
+      ],
+      "size": 1,
+      "strate": "Économie, travail et finances|hors_spectre|votes_declaratif",
+      "rank_hash": "bd9718657d0e1d7843ef24bf5dfd1aa5236c2e4b3b04a507e18cbad746d86066",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::dlf",
+      "members": [
+        "15-culture-tourisme-amenagement::dlf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "52a0cb92ef226e0ebbaf379e999938f6f1872265fe27879224f03fb1ef9d60e9",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::horizons",
+      "members": [
+        "15-culture-tourisme-amenagement::horizons"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "55594c0d8deb75c4080ceb2ea971ded5eccb4da98d287bb2a7b9bfa1459b8607",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::lfi",
+      "members": [
+        "15-culture-tourisme-amenagement::lfi"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "eac3285a3d1c5fd8d3a1903a3d9cc318303792df5e544b40e66a05da8e6e68af",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::lr",
+      "members": [
+        "15-culture-tourisme-amenagement::lr"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "ef222ba5b981b986ae1fbe47211191fc577ea2c8cd39c3c32ba37649dcabafe7",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::nouvelle-energie",
+      "members": [
+        "15-culture-tourisme-amenagement::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|2027",
+      "rank_hash": "fbd9c65f1f960be783865ad8c977125acd29529d3ac44b59a424a00965f69e77",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::pcf",
+      "members": [
+        "15-culture-tourisme-amenagement::pcf"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|2027",
+      "rank_hash": "1aec90f86176ebfe67ec8579d8185bf593e17f384eaf08009fa673735834aa31",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::ps",
+      "members": [
+        "15-culture-tourisme-amenagement::ps"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "745ae40759227c62a1397e29eb431813ccdc424c2b0575a2628388d3ad16f521",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::reconquete",
+      "members": [
+        "15-culture-tourisme-amenagement::reconquete"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hors_spectre|votes_declaratif",
+      "rank_hash": "2772a1c384ae600b07b00a0a05a62f12577c90df0a4ca3e8315e14333eff8c67",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::renaissance",
+      "members": [
+        "15-culture-tourisme-amenagement::renaissance"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|hybride_pondere|2027",
+      "rank_hash": "2a9dee01418195aee95516195d889a6f185c801f7e5ce577f6334f743b4fd5e3",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "15-culture-tourisme-amenagement::rn",
+      "members": [
+        "15-culture-tourisme-amenagement::rn"
+      ],
+      "size": 1,
+      "strate": "Services publics et vie quotidienne|unique|votes_declaratif",
+      "rank_hash": "5727da6b69b5f5b881cc3dc2552f6cfe2d833d226f299144a76574c06fdd3000",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::dlf",
+      "members": [
+        "16-institutions-decentralisation::dlf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "57a89c79c0785e43705f9fe62fac8da36654f4f34c364c7ff55b938103b046ec",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::horizons",
+      "members": [
+        "16-institutions-decentralisation::horizons"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "c478099b7e9b92d9daa42f2321d8bad50fd6315f75f2402fbe6f4f6f4d25c584",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::lfi",
+      "members": [
+        "16-institutions-decentralisation::lfi"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "c56e6d81e3676547a3f1f5f4a046f073b9faa08accc9269c7229e9d01fed4e31",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::lr",
+      "members": [
+        "16-institutions-decentralisation::lr"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "17acf8f5c0d7e3326dfea72326c5675a476607e666f1dfe27aa8c027f3a5b4c9",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::nouvelle-energie",
+      "members": [
+        "16-institutions-decentralisation::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "f7f089c9e71106557e0fe7837ae8ac176678d70fc3ebf6473bda35a86fb0348a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::pcf",
+      "members": [
+        "16-institutions-decentralisation::pcf"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|votes_declaratif",
+      "rank_hash": "5bdb7514dfb7a30bafa92fcc5950cee5cf8ec86a83f583a7f5d671a59e17198f",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::ps",
+      "members": [
+        "16-institutions-decentralisation::ps"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "6bfae6f13eca559fefb476f832c20cfdb73a0438910195f20614dbb87d97dff6",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::reconquete",
+      "members": [
+        "16-institutions-decentralisation::reconquete"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2027",
+      "rank_hash": "92e618af6491ad99f075785fff87d482ab942fd381ddc25f54a81e4db49e8a0a",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::renaissance",
+      "members": [
+        "16-institutions-decentralisation::renaissance"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|unique|2027",
+      "rank_hash": "40b7a85cbadbdcb34b66ffd4d3a22456e30564ad9cef2da0ea68f67ef0d940fa",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "16-institutions-decentralisation::rn",
+      "members": [
+        "16-institutions-decentralisation::rn"
+      ],
+      "size": 1,
+      "strate": "État, justice et sécurité|hors_spectre|2024_legislatives",
+      "rank_hash": "69f0d597ab9817b3247c584c92d52a5c18bb2a0cd470da32075718c3ede70858",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::dlf",
+      "members": [
+        "17-immigration-integration::dlf"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "27bc908cbd8056c1e3e7ab65234a4e75be3aff5cca8810532693a456e3855ffe",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::horizons",
+      "members": [
+        "17-immigration-integration::horizons"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|unique|2027",
+      "rank_hash": "e8a5e93a38dbb345303db73bcc295a355c3caa1a44b2cee151a0fb5de2d72cad",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::lfi",
+      "members": [
+        "17-immigration-integration::lfi"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hybride_pondere|2027",
+      "rank_hash": "9e53d7aa637d3b6d30f86974aa8e3075fa562428a013d19a2311918fa1286b62",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::lr",
+      "members": [
+        "17-immigration-integration::lr"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "2731597d9a64b22f3f7fd15d8e78bf9a41225602e485107365b5828e5ca2561c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::nouvelle-energie",
+      "members": [
+        "17-immigration-integration::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|unique|2027",
+      "rank_hash": "defa97959b4990ec011b313d5e9b67a218770b82d85da051e6183b742e0cbb19",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::pcf",
+      "members": [
+        "17-immigration-integration::pcf"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hybride_pondere|votes_declaratif",
+      "rank_hash": "ccb3d8abec0a7a9bd787b0b554efebbea0d7b0713eb9b8cd641e659de0fae428",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::ps",
+      "members": [
+        "17-immigration-integration::ps"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hybride_pondere|2027",
+      "rank_hash": "07870bea96fa376678ddb4e63fa0de0c108a58b376820ae5b3b01ab41ac84691",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::reconquete",
+      "members": [
+        "17-immigration-integration::reconquete"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "56889ec0956fc8c2420e523f2c7e9824fc8251813fc38ea2dc844420a78684ba",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::renaissance",
+      "members": [
+        "17-immigration-integration::renaissance"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|unique|2027",
+      "rank_hash": "008a4b79a09d2bd91654dc5addd7aecc93e656955786fce8035574d4bd2c2397",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "17-immigration-integration::rn",
+      "members": [
+        "17-immigration-integration::rn"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2024_legislatives",
+      "rank_hash": "71e0c21a5f25749c8296e187c157dedf33ecf90de9fd1d365b04b6dcd79970c8",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::dlf",
+      "members": [
+        "18-europe-politique-etrangere::dlf"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|unique|2027",
+      "rank_hash": "e4a9b98cb4437775f1391bf62f3287d8b7390799784bea94fb02006a8570fa40",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::horizons",
+      "members": [
+        "18-europe-politique-etrangere::horizons"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "2cdb6e15810bd7785a244a0d4c9ca131f6bc7af3dc17ba7197ec9a6c1169bd98",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::lfi",
+      "members": [
+        "18-europe-politique-etrangere::lfi"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "686eb13b71a38fd19f28e43df8821090f77ab8d25337725b330a1b11ac1a6023",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::lr",
+      "members": [
+        "18-europe-politique-etrangere::lr"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "2047b09b49a2c2307487ade9f373aea1cd7c7c7b8cdf820971e273ba97a586e5",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::nouvelle-energie",
+      "members": [
+        "18-europe-politique-etrangere::nouvelle-energie"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "dc1f6596fd65da9630c39f571f746a421a5617e4d3983b0187cdd3716ccca824",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::pcf",
+      "members": [
+        "18-europe-politique-etrangere::pcf"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "3f8427e2f0a84f1f17fcd382b148729f37dbd8896e6b1aa50a16c3c6a386722c",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::ps",
+      "members": [
+        "18-europe-politique-etrangere::ps"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|unique|2027",
+      "rank_hash": "7a6c5ae99d6dc5296cf9e08f789adc012d7ab42e1eaeea9e53e6c3e510913669",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::reconquete",
+      "members": [
+        "18-europe-politique-etrangere::reconquete"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2027",
+      "rank_hash": "0c869f8f4765376c6cd32d49cc95fd160e83f4ffc51a5553d7a366ac252c03f6",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::renaissance",
+      "members": [
+        "18-europe-politique-etrangere::renaissance"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|unique|2027",
+      "rank_hash": "356e2912fbd89b8dc6eb47e6473fcf223dbe8d83966b99284d4781c388f60d21",
+      "mandatory_witness": false
+    },
+    {
+      "cluster_key": "18-europe-politique-etrangere::rn",
+      "members": [
+        "18-europe-politique-etrangere::rn"
+      ],
+      "size": 1,
+      "strate": "Europe et frontières|hors_spectre|2024_legislatives",
+      "rank_hash": "959c4cbdd6ce2a08a34507c1582e20bb6b527d8229c933b2ecc635efe79bd572",
+      "mandatory_witness": false
+    }
+  ],
+  "partition_sha256": "d22d1a4e6807938ffa56ecb7464da8e44ab5c931f4b9fdfdc435c74879632628",
+  "gel": {
+    "date": "2026-12-25",
+    "head": "8df777d5694f7c22325f99b8e579e5d63e6178e3",
+    "consolidation": "2a0a1a0ca3e8787b0ee492129cafe8613d028210",
+    "sha256_octets": {
+      "politique/alignements/dlf.json": "9c7d84437be82a9367c55b4e07b81b0d0edda933e2adbe263c71dea8a5a37827",
+      "politique/alignements/horizons.json": "5004d3fa6eb4b9563f2a77939392f286bf77261c6cdd725e2ce5752d9688c1f2",
+      "politique/alignements/lfi.json": "b6a8e8281545b2e0d44b19699b6f2cc3235eee7b72110e09f3589c014bd89620",
+      "politique/alignements/lr.json": "fae684b67271cb18d14c5a4e35b6316e4d7e9d4b356cca638b14786fcd9b6ae3",
+      "politique/alignements/nouvelle-energie.json": "04c8c3ca61dcaf9f9725eec9fc02aa9864fba1b0bb8bb87fd892eaf8c2d43817",
+      "politique/alignements/pcf.json": "a1b4b21b2b5ae97d2afb356a29badc46f88d721689f455cef1cdc28a30dbfffc",
+      "politique/alignements/ps.json": "98ffe060dc1dbb969f142e0db10693e885bfc57acd66d81bf5141fa86888577d",
+      "politique/alignements/reconquete.json": "1102ec1ae1398d10af8a590d2c24f974bcac60a9a2e35396ffd395f08ea93741",
+      "politique/alignements/renaissance.json": "f0be55fa4e5afc9d09b8ed9cf857ce761c0f67700398cafc9078b3c45aa90144",
+      "politique/alignements/rn.json": "2b9eacc7ebfe474ee7a2b419a3ec5e7856014cbf4093f97bdab80f5571b4e42c",
+      "politique/protocole_v3.json": "4278b58b91c2ac63775a176e60b87aeb9a5c4290d5d17398a42f0b0e2734c531",
+      "scripts/partition_r4.py": "5ded6531a67e017d44531df61383b49c1acb263fda544762b624c50071689540",
+      "synthese/v3/baseline_ref.json": "5218d762669dc8bae99ec7fac638a1d75c836ff578d26896b25e18171188e486"
+    },
+    "sha256_lf": {
+      "politique/alignements/dlf.json": "e40fa120f84f6fb4143f73d24f2a565930f9dc5c5995a11114c18daa2deb0edb",
+      "politique/alignements/horizons.json": "d6785561a25e1cf845844d1129e9218dfa977635290feb93995a6b2fe03ea6b6",
+      "politique/alignements/lfi.json": "5216a8cdb8589b08e8ec0680557e2c0b43eb10600553558c4b245a62b66f8a98",
+      "politique/alignements/lr.json": "ce2e6b8e6fd75e29a05e326881804421864b30aad17b7d867f9b9b9ae3ffca90",
+      "politique/alignements/nouvelle-energie.json": "06fbc1bd931f2b1df619146115026e8e35246793d61a73d35a17dc847c9f5527",
+      "politique/alignements/pcf.json": "3855a9707e86c32c4bc1b4c539af15593ab61792f9e15f858fa9d2019a3973ca",
+      "politique/alignements/ps.json": "0dff7004d51d674669ced313d4650e14ed7f6e1a1ec3122444ab85ff35473aab",
+      "politique/alignements/reconquete.json": "e4600578ed960555512f5c2727315ae08bfa9225fad552caac79d7dc4acfe6ec",
+      "politique/alignements/renaissance.json": "7eeb52af3d3145a1796f1f437450623a693900885233761d43cab84143f5b3a6",
+      "politique/alignements/rn.json": "293af515667d93512a7781b6767eaded32e91a095c9f7496b6216c7dac1e1f70",
+      "politique/protocole_v3.json": "4278b58b91c2ac63775a176e60b87aeb9a5c4290d5d17398a42f0b0e2734c531",
+      "scripts/partition_r4.py": "5ded6531a67e017d44531df61383b49c1acb263fda544762b624c50071689540",
+      "synthese/v3/baseline_ref.json": "ed0b7f996c292f3a6d31f6c9d892e4f3dd71cc465e2994d2071f6be7930a4e3e"
+    }
+  }
+}

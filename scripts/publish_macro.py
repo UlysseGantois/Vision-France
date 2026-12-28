@@ -5,6 +5,8 @@ from tempfile import TemporaryDirectory
 from pathlib import Path
 
 import check_synthese as checks
+import arbitrages_macro as arbitrages
+import replis_macro as replis
 import macro_tables as tables
 import passage_budgetaire as bridge
 import simulate_macro_trajectories as sim
@@ -44,7 +46,8 @@ def section(model, programs, *, detailed):
                   "### Dette en 2032 selon les rendements et les multiplicateurs, en % du PIB",
                   tables.risk_table(programs), "### Sensibilité à l’indexation de la TVA supplémentaire",
                   "Les deux calculs coïncident en l’absence de hausse nationale supplémentaire.",
-                  tables.vat_test(programs), "### Défaut de collecte, taux majoré de 100 pb et surcoût de 10 %",
+                  tables.vat_test(programs), tables.neutralisations(programs),
+                  "### Défaut de collecte, taux majoré de 100 pb et surcoût de 10 %",
                   "Le surcoût porte sur le fonctionnement et l’investissement engagés. Les pertes fiscales "
                   "demeurent, les produits et les économies disparaissent. Montants en Md€ 2026, "
                   "sauf les intérêts en euros courants et les ratios en %.", tables.cost_test(programs)]
@@ -58,6 +61,9 @@ def section(model, programs, *, detailed):
                       tables.civil_bridge(x), tables.paths_table(x), tables.stress_table(x)]
         else:
             lines += [tables.program_tables(p), tables.critical_table(p)]
+    if not detailed:
+        lines.append(arbitrages.rendre(model["simulation"]["arbitrages_complementaires"]))
+        lines.append(replis.rendre(model["simulation"]["replis_complementaires"]))
     return "\n\n".join(lines)
 
 
@@ -76,6 +82,9 @@ def publish():
 
     data = loads(encode_json(data).decode())
     programs = data["programmes"]
+    model["simulation"]["arbitrages_complementaires"] = arbitrages.calculer(programs, model)
+    model["simulation"]["replis_complementaires"] = replis.calculer(
+        model["simulation"]["arbitrages_complementaires"], model)
 
     def intro(name, marker):
         body = (OUT / name).read_text(encoding="utf-8-sig")
@@ -91,7 +100,12 @@ def publish():
                         section(model, programs, detailed=False), checks.annex(data)])
     note = "\n\n".join([intro(checks.COHERENCE, bridge.ANNEX), section(model, programs, detailed=True),
                         bridge.annexe(audit, model, data, inputs)])
-    outputs = {sim.M: encode_json(model), sim.S: encode_json(data),
+    resume = (OUT / "_resume.md").read_text(encoding="utf-8-sig")
+    head, sep, tail = resume.partition("| Programme | Besoin civil")
+    _, marker, rest = tail.partition("| Programme | critique_an1")
+    require(sep and marker, "Comparaison absente du résumé")
+    resume = head + tables.headline(programs) + "\n\n" + marker + rest
+    outputs = {sim.M: encode_json(model), sim.S: encode_json(data), "_resume.md": resume.encode(),
                checks.BOOK: (book.rstrip() + "\n").encode(),
                checks.COHERENCE: (note.rstrip() + "\n").encode(),
                tables.REGISTER: tables.register(audit, model, programs).encode()}

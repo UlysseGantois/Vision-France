@@ -119,6 +119,11 @@ function Guide() {
       <p>Pour chaque vision, examinez les instruments proposés, les personnes concernées, puis la réponse aux objections. Chaque&nbsp;<Glossary term="Ordre de grandeur">ordre de grandeur</Glossary> dépend d’hypothèses que vous pouvez vérifier dans le dossier complet et ses sources.</p>
       <a href="#themes">Parcourir les dossiers</a>
     </details>
+    <h2>Comment comparer une proposition politique aux variantes ?</h2>
+    <p><b>Pilote V3 en cours d’évaluation.</b> Les fiches publiées restent inchangées. Le pilote donne plus de poids au choix politique qu’à l’instrument utilisé pour le mettre en œuvre. Un objectif général commun, comme « améliorer le logement », ne suffit pas.</p>
+    <p>Pour une mesure simple, si les sources établissent que la cible, la priorité et l’arbitrage politique sont identiques et que seul l’instrument diffère, la proximité doctrinale vaut <b>75 % (trois quarts)</b>. Les 25 % restants correspondent à la différence de moyen. On les classe « hors spectre » uniquement s’il est établi qu’aucune variante ne couvre cet instrument.</p>
+    <p><b>Exemple fictif.</b> Une variante et une proposition réservent l’aide à la rénovation aux ménages modestes et donnent la priorité aux logements les plus énergivores. Seul le moyen change, de la prime au crédit d’impôt.</p>
+    <p>Plusieurs variantes peuvent se combiner. Si les sources ne précisent pas le moyen, cette part reste indéterminée. La proximité doctrinale n’entraîne aucun transfert budgétaire automatique. Deux chiffrages indépendants peuvent aussi être proches malgré des choix politiques opposés.</p>
   </div>
 }
 

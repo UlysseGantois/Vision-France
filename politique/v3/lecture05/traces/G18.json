@@ -1,0 +1,29 @@
+{
+  "contexte": "1db547ec-b410-43a3-aec1-77180309f079",
+  "modele": "gemini-4-neon-high",
+  "resultat": {
+    "conversation_id": "1db547ec-b410-43a3-aec1-77180309f079",
+    "status": "SUCCESS",
+    "duration_seconds": 396.6903819,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 26202,
+      "output_tokens": 61004,
+      "thinking_tokens": 50440,
+      "cache_read_tokens": 0,
+      "total_tokens": 87206
+    }
+  },
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "evenements_sha256": "025203675df5c8acdf839b3600b6f5b4448ae158bd623e08eff327eaf77fe01d",
+  "code": 0,
+  "lot": "G18",
+  "appel_sha256": "757a834799340f3d681b14a43b48d8f4c420dd274db72eab2c65060de2b0fa02",
+  "gel_sha256": "eae8de7a7afe28b1ab4e433379a680f3955b3ea1acfad68ec42bac0750c42763",
+  "guide_sha256": "19229bb1c6f78cb6527f9cc173768c660d090b269c95fbbc8093b57264b047b0",
+  "paquet_sha256": "7f77d938e503bd43ecf2df39756df83fff9b1fdba19e35713e8605be44e04114",
+  "brut_sha256": "ac975d0d5ccf309df472515ec7e94fa708fa5ef80ea896a410af324cdbe9f25c"
+}

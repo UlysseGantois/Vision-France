@@ -216,7 +216,7 @@ def test_priority_and_bridge_perimeter(inputs):
 @pytest.mark.parametrize("change, message", [
     ("depense", "écart de dépenses"), ("recette", "écart de recettes"),
     ("source", "assiette ou preuve"), ("deux_fois", "recette répétée"),
-    ("publication", "Trajectoires du modèle")])
+    ("dividende", "dividende annuel"), ("publication", "Trajectoires du modèle")])
 def test_corrupt_inputs_rejected(module, inputs, change, message):
     audit, model, programs, bridge = inputs
     model = deepcopy(model)
@@ -229,6 +229,8 @@ def test_corrupt_inputs_rejected(module, inputs, change, message):
         config["assiettes"][0]["sources"] = ["source-inconnue"]
     elif change == "deux_fois":
         config["assiettes"].append(config["assiettes"][0])
+    elif change == "dividende":
+        config["depenses_civiles"]["P3-01"]["transferts"][0] += 1
     else:
         config["trajectoires"].clear()
     with pytest.raises(ValueError, match=message):
@@ -247,27 +249,81 @@ def test_every_spending_category_matches_bridge(module, inputs, runs):
         near(end["besoin"], totals[pid]["besoin"] - policy["interets_inclus_2032"])
 
 
-def test_p2_consolidation_and_industry_peak(runs):
+def test_p2_consolidation_and_industry_peak(inputs, runs):
     rows = runs["P2"]["ressources"]
     savings = [x for x in rows if x["cle"] == "P2-12"]
     assert {x["poste"] for x in savings} == {"fonctionnement", "transferts"}
     assert all(x["nature"] == "economie" for x in savings)
-    assert [sum(x[k][-1] for x in savings) for k in ("min", "net", "max")] == [20, 35, 50]
+    costs = inputs[1]["simulation"]["depenses_civiles"]
+    transition = sum(costs["P2-12"][k][-1] for k in ("fonctionnement", "investissement"))
+    assert [sum(x[k][-1] for x in savings) - transition for k in ("min", "net", "max")] == [20, 35, 50]
     industry = [x for x in rows if x["cle"] == "P2-02"]
-    for j, need in enumerate(["1.465", "2.93", "4.395", "5.63", "3.93"]):
-        near(D(".1") * (j + 1) / 5 - sum(x["net"][j] for x in industry), D(need))
+    for j, need in enumerate(["1.58", "2.93", "4.28", "5.63", "3.93"]):
+        gross = sum(costs["P2-02"][k][j] for k in ("fonctionnement", "investissement", "transferts"))
+        near(gross - sum(x["net"][j] for x in industry), D(need))
     assert runs["P2"]["comptes_sectoriels"][-1]["besoin"] < 0
     assert runs["P2"]["sans_produits_sectoriels"][-1]["besoin_sectoriel"] > 0
 
 
-def test_published_primary_profiles(runs):
-    for j in range(5):
-        share = D(j + 1) / 5
-        pension = D("1.75986") + D(".18266") * j
-        near(runs["P1"]["comptes_sectoriels"][j]["besoin"],
-             D("26.25") + share * (D("55.3293") - D("29.54") - D(".018") + D("2.4905")) - pension)
-        near(runs["P4"]["comptes_sectoriels"][j]["besoin"],
-             share * (D("4.9487") - D("9.25")) + D("1.91") + D("1.835") * j)
+@pytest.mark.parametrize("key,balances", [
+    ("P1-06", "1.26914 2.07428 2.32942 2.51256 2.49050"),
+    ("P2-06", "-.41 -.82 -1.23 -1.64 -2.05"),
+    ("P3-06", "-.68 -1.36 -2.04 -2.72 -3.4"),
+    ("P4-06", "-3.45 -2.9 -6.35 -5.8 -9.25"),
+    ("P1-12", "-26.25 -26.25 -26.25 -26.25 -26.25"),
+    ("P2-12", "3 10 19 28 35"),
+    ("P3-12", "-.5 .248 .248 .248 .248"),
+    ("P4-12", "2.25 6.65 11.05 15.5 20"),
+])
+def test_published_primary_profiles(module, inputs, runs, key, balances):
+    # Soldes directs des dossiers 06 et 12, hors préparation 2027 et intérêts.
+    code = key[:2]
+    costs = inputs[1]["simulation"]["depenses_civiles"]
+    ledger = runs[code]["ressources"]
+    for j, expected in enumerate(map(D, balances.split())):
+        def net(k):
+            return (sum(x["net"][j] for x in ledger if x["cle"] == k)
+                    - sum(costs[k][kind][j] for kind in module.KINDS))
+        near(net(key), expected)
+        near(sum(net(k) for k in costs if k.startswith(code + "-")),
+             -runs[code]["comptes_sectoriels"][j]["besoin"])
+
+
+def test_dates_de_perception_et_promotions(inputs, runs):
+    costs = inputs[1]["simulation"]["depenses_civiles"]
+    for key in ("P2-04", "P2-13"):
+        recette, = [x for x in runs["P2"]["ressources"] if x["cle"] == key]
+        assert recette["net"][:2] == costs[key]["transferts"][:2] == [0, 0]
+    corps = costs["P4-03"]
+    assert corps["transferts"][:2] == [0, 0]
+    for j, (effectif, jours) in enumerate([(30000, 0), (48000, 30000*5),
+                                            (60000, 54000*8 + 24000*7)], 2):
+        assert corps["transferts"][j] * 10**9 == 2000 * effectif
+        assert corps["fonctionnement"][j] * 10**9 == 25000 * effectif + 200 * jours
+
+
+def test_neutralisations_sans_changement_de_budget_direct(runs):
+    effets = {k: v for r in runs.values() for k, v in r["neutralisations_2032"].items()}
+    assert set(effets) == {"P1-03", "P1-05", "P1-08", "P1-18", "P2-18", "P3-12", "P3-18"}
+    for k, effet in effets.items():
+        if k == "P1-08":
+            assert effet["montant"] == D("26.4")
+            assert effet["pib_reel"] == effet["retour_po"] == effet["dette"] == 0
+        else:
+            assert effet["pib_reel"] < 0 and effet["retour_po"] < 0 and effet["dette"] > 0
+    assert effets["P1-18"]["montant"] == D("3.802")
+    assert effets["P3-18"]["montant"] == D(".8")
+
+
+def test_tva_interne_exclue_meme_si_le_produit_net_est_inferieur(module, inputs):
+    _, model, _, bridge = inputs
+    q = model["simulation"]
+    pid, = [k for k, v in q["baremes"].items() if v["code"] == "P3"]
+    lignes = [r for r in module.sector_ledger(q, "P3") if r["cle"] == "P3-12"]
+    rows = module.sector_budget(q, "P3", lignes, bridge["programmes"][pid], "min")
+    assert rows[-1]["recettes"] == D("3.5")
+    assert rows[-1]["tva_achats_publics"] == D("4.2")
+    assert rows[0]["tva_achats_publics"] == 0
 
 
 def test_extra_vat_is_only_a_sensitivity(module, inputs, runs):

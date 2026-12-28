@@ -198,24 +198,24 @@ F, I et T désignent les montants primaires en 2032 avant économies, sans les i
 
 | Choix | F 2032 | I 2032 | T 2032 | 2028 | 2029 | 2030 | 2031 | 2032 | Hypothèse civile |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| P1-01 | 0,933 | 1,088 | 1,089 | 0,62200 | 1,24400 | 1,86600 | 2,48800 | 3,11000 | Ventilation nette × t/5. |
-| P1-02 | 0,205 | 2,025 | 1,415 | 0,72900 | 1,45800 | 2,18700 | 2,91600 | 3,64500 | Ventilation nette × t/5. |
-| P1-03 | 0,99 | 1,155 | 1,155 | 0,66000 | 1,32000 | 1,98000 | 2,64000 | 3,30000 | Ventilation nette × t/5. |
-| P1-04 | 0,035 | 0,1 | 0,44 | 0,11500 | 0,23000 | 0,34500 | 0,46000 | 0,57500 | Ventilation nette × t/5. |
-| P1-05 | 1,177 | 1,394 | 1,393 | 0,79280 | 1,58560 | 2,37840 | 3,17120 | 3,96400 | Intérêts exclus du fonctionnement, 0,018 × t/5 (offices). |
-| P1-06 | 2,575 | 3,004 | 3,0038 | 1,71656 | 3,43312 | 5,14968 | 6,86624 | 8,58280 | Solde L(t) de 1,75986 à 2,4905 par pas de 0,18266. Écart au prorata porté sur les recettes (§ 1.5). |
-| P1-07 | 0,2535 | 0,735 | 0,12 | 0,22170 | 0,44340 | 0,66510 | 0,88680 | 1,10850 | Ventilation nette × t/5. |
-| P1-08 | 8,64 | 10,08 | 10,08 | 5,76000 | 11,52000 | 17,28000 | 23,04000 | 28,80000 | Ventilation nette × t/5. |
-| P1-09 | 0,108 | 0 | 0 | 0,02160 | 0,04320 | 0,06480 | 0,08640 | 0,10800 | Ventilation nette × t/5. |
-| P1-10 | 0,072 | 0,0024 | 0 | 0,01488 | 0,02976 | 0,04464 | 0,05952 | 0,07440 | Ventilation nette × t/5. |
-| P1-11 | 0,405 | 0,06 | 0 | 0,09300 | 0,18600 | 0,27900 | 0,37200 | 0,46500 | Ventilation nette × t/5. |
-| P1-12 | 5,572 | 10,339 | 10,339 | 26,25000 | 26,25000 | 26,25000 | 26,25000 | 26,25000 | Intérêts exclus du fonctionnement, 3,29 par an. Tranche primaire constante de 26,25. |
-| P1-13 | 0,309 | 0,36 | 0,361 | 0,20600 | 0,41200 | 0,61800 | 0,82400 | 1,03000 | Ventilation nette × t/5. |
-| P1-14 | 0,504 | 0,588 | 0,588 | 0,33600 | 0,67200 | 1,00800 | 1,34400 | 1,68000 | Ventilation nette × t/5. |
-| P1-15 | 0,003 | 0,004 | 0,0262 | 0,00664 | 0,01328 | 0,01992 | 0,02656 | 0,03320 | Ventilation nette × t/5. |
-| P1-16 | 0,045 | 0,004 | 0 | 0,00980 | 0,01960 | 0,02940 | 0,03920 | 0,04900 | Ventilation nette × t/5. |
-| P1-17 | 0,154 | 0,18 | 0,18 | 0,10280 | 0,20560 | 0,30840 | 0,41120 | 0,51400 | Ventilation nette × t/5. |
-| P1-18 | 1,231 | 1,436 | 1,435 | 0,82040 | 1,64080 | 2,46120 | 3,28160 | 4,10200 | Ventilation nette × t/5. |
+| P1-01 | 0,71 | 0,4 | 2 | 0,06750 | 0,40650 | 1,47500 | 2,45600 | 3,11000 | [Estimation ordre de grandeur] Les études de raccordement et les négociations précèdent les travaux et les paiements des contrats de flexibilité autorisés. |
+| P1-02 | 0,205 | 2,025 | 1,415 | 0,18660 | 0,79040 | 1,94840 | 2,99510 | 3,64500 | Instruction des projets et préparation des marchés dès 2028. Les lignes pilotes suivent les commandes industrielles et les aides interviennent après sécurisation européenne et vérification des investissements. |
+| P1-03 | 1,5 | 1,2 | 0,6 | 0,19200 | 0,52800 | 1,56600 | 2,55600 | 3,30000 | Négociation des accords de disponibilité et exercices préparatoires en 2028–2029. Les contributions mutualisées commencent en 2030 sous réserve des accords et des premières capacités vérifiées. |
+| P1-04 | 0,035 | 0,1 | 0,44 | 0,19340 | 0,28880 | 0,38420 | 0,47960 | 0,57500 | Deux mille bornes par an. Gestion par cinquièmes et exploitation selon le stock moyen de bornes. |
+| P1-05 | 0,24 | 1,5 | 2,224 | 0,15600 | 0,80460 | 1,98180 | 3,21800 | 3,96400 | Constitution des offices puis acquisitions foncières et opérations conventionnées, avec versements conditionnés à la production vérifiée. Conserver séparément les intérêts de 0,018 Md€ × t/5 et contrôler l’écart de calendrier. |
+| P1-06 | 0,15 | 0,1 | 8,3328 | 1,05400 | 2,51200 | 4,43000 | 6,42000 | 8,58280 | Dossier 06 §5.3. Les personnes-mois avancés atteignent 0,5 / 1,2 / 2,2 / 3,2 / 4,308 millions. Les pensions avancées, rehaussées et les droits familiaux sont des transferts. |
+| P1-07 | 0,2535 | 0,735 | 0,12 | 0,10580 | 0,31990 | 0,63730 | 0,91830 | 1,10850 | Les bourses démarrent à la rentrée 2028 après sélection. Les ateliers progressent par promotions et les plateformes instrumentales après passation des marchés et installation des équipements. |
+| P1-08 | 0,7 | 0,2 | 27,9 | 0,11000 | 3,66800 | 13,95500 | 23,64200 | 28,80000 | Définition du panier et préparation informatique en 2028, puis migration pilote des remboursements en 2029. La généralisation suppose la validation juridique, la continuité des paiements et la conversion coordonnée des primes. |
+| P1-09 | 0,108 | 0 | 0 | 0,01080 | 0,03240 | 0,05940 | 0,08640 | 0,10800 | Les permanences des SPIP progressent avec les concours et les formations. Le tutorat, la surveillance électronique et l’hébergement suivent les capacités conventionnées effectivement disponibles. |
+| P1-10 | 0,072 | 0,0024 | 0 | 0,01130 | 0,02720 | 0,04510 | 0,06350 | 0,07440 | Après habilitation législative, sécurisation des pièces et ouverture de permanences pilotes. Le recrutement des instructeurs et les conventions de formation déterminent l’extension territoriale. |
+| P1-11 | 0,405 | 0,06 | 0 | 0,03480 | 0,07890 | 0,17190 | 0,31440 | 0,46500 | Préparation juridique, recherche autorisée et capacités sanitaires sur les cinq exercices. Aucun produit commercial du cannabis avant levée de D070. La recette centrale reste celle des jeux nette des amendes perdues. |
+| P1-12 | 1,25 | 25 | 0 | 26,25000 | 26,25000 | 26,25000 | 26,25000 | 26,25000 | Exception de programmation explicite conservant une tranche primaire annuelle de 26,25 Md€ et 3,29 Md€ d’intérêts séparés. Cette hypothèse exige dès 2028 un portefeuille suffisant de projets autorisés et exécutables, avec suivi distinct des écarts de décaissement. |
+| P1-13 | 0,75 | 0,2 | 0,08 | 0,15250 | 0,40800 | 0,67550 | 0,88350 | 1,03000 | La tarification sociale peut commencer dans les structures existantes après conventionnement. Les nouvelles dessertes et les extensions de cuisines suivent les recrutements, les marchés et les travaux. |
+| P1-14 | 0,4 | 0,98 | 0,3 | 0,15360 | 0,46140 | 0,99700 | 1,42440 | 1,68000 | Les commandes de calcul sont fractionnées selon les capacités disponibles et les essais de reprise. Les paiements mutualisés européens suivent les accords de commande et la maintenance augmente avec le parc réceptionné. |
+| P1-15 | 0,003 | 0,004 | 0,0262 | 0,00300 | 0,01150 | 0,02220 | 0,02960 | 0,03320 | Création du registre et premiers appels à projets en 2028. Les aides progressent selon les conventions de création et les engagements de diffusion, tandis que les ateliers nécessitent des aménagements. |
+| P1-16 | 0,045 | 0,004 | 0 | 0,00230 | 0,00720 | 0,02430 | 0,03900 | 0,04900 | Préparation constitutionnelle et simulations électorales en 2028–2029. Les nouvelles procédures et leurs financements supposent une révision adoptée et des textes d’application opérationnels à partir de 2030. |
+| P1-17 | 0,3 | 0,154 | 0,06 | 0,05130 | 0,14650 | 0,29170 | 0,42330 | 0,51400 | Les garanties individuelles et la contractualisation territoriale précèdent les nouvelles admissions. Les versements augmentent avec les places ouvertes, les logements de sortie mobilisés et les engagements européens applicables. |
+| P1-18 | 0,1 | 0,2 | 3,802 | 0,00900 | 0,03500 | 1,64480 | 3,07650 | 4,10200 | Négociations et études communes en 2028–2029. Les contributions nouvelles et les acquisitions mutualisées supposent l’entrée en vigueur des autorisations européennes et nationales, retenue conventionnellement en 2030. |
 
 ### Rendements et pertes par année
 
@@ -229,10 +229,10 @@ Chaque profil donne le rendement net direct 2028 à 2032, avant retour global de
 | P1.04 · Majorité renouvelable et contrats de flexibilité · recette | Recette | 0,2 | 0,200000 | 0,160000 | 0,200000 | 0,240000 | 0,04000 / 0,08000 / 0,12000 / 0,16000 / 0,20000 |
 | P1.05 · Souveraineté industrielle européenne · recette | Recette | 0,15 | 0,150000 | 0,075000 | 0,150000 | 0,255000 | 0,03000 / 0,06000 / 0,09000 / 0,12000 / 0,15000 |
 | P1.06 · Spécialisation européenne et soutien réciproque · recette | Recette | 2 | 2,000000 | 2,000000 | 2,000000 | 2,000000 | 0,40000 / 0,80000 / 1,20000 / 1,60000 / 2,00000 |
-| P1.07 · Électrifier les kilomètres automobiles contraints · perte | Moindre recette | −0,0549 | −0,054900 | −0,082300 | −0,054900 | −0,027400 | −0,01098 / −0,02196 / −0,03294 / −0,04392 / −0,05490 |
+| P1.07 · Électrifier les kilomètres automobiles contraints · perte | Moindre recette | −0,0549 | −0,054900 | −0,082300 | −0,054900 | −0,027400 | −0,00220 / −0,00878 / −0,01976 / −0,03514 / −0,05490 |
 | P1.08 · Service public foncier et coopératif · recette | Recette | 0,493 | 0,493000 | 0,369000 | 0,493000 | 0,617000 | 0,09860 / 0,19720 / 0,29580 / 0,39440 / 0,49300 |
-| P1.09 · Retraite à 62 ans financée par la répartition · recette | Recette | 11,0733 | 11,073300 | 9,415200 | 11,073300 | 12,153800 | 3,47642 / 5,37564 / 7,27486 / 9,17408 / 11,07330 |
-| P1.10 · Grande Sécurité sociale · recette | Recette | 20,6 | 20,600000 | 20,600000 | 20,600000 | 20,600000 | 4,12000 / 8,24000 / 12,36000 / 16,48000 / 20,60000 |
+| P1.09 · Retraite à 62 ans financée par la répartition · recette | Recette | 11,0733 | 11,073300 | 9,415200 | 11,073300 | 12,153800 | 2,32314 / 4,58628 / 6,75942 / 8,93256 / 11,07330 |
+| P1.10 · Grande Sécurité sociale · recette | Recette | 20,6 | 20,600000 | 20,600000 | 20,600000 | 20,600000 | 0,00000 / 2,47200 / 9,88800 / 16,89200 / 20,60000 |
 | P1.11 · Monopole public du cannabis régulé · recette | Recette | 0,036 | 0,036000 | 0,008000 | 0,036000 | 0,064000 | 0,00720 / 0,01440 / 0,02160 / 0,02880 / 0,03600 |
 | P1.12 · Garantir un accès effectif à un repas sain · recette | Recette | 0,325 | 0,325000 | 0,150000 | 0,325000 | 0,550000 | 0,06500 / 0,13000 / 0,19500 / 0,26000 / 0,32500 |
 | P1.13 · Souveraineté industrielle numérique européenne · recette | Recette | 0,52 | 0,520000 | 0,410000 | 0,520000 | 0,630000 | 0,10400 / 0,20800 / 0,31200 / 0,41600 / 0,52000 |
@@ -311,9 +311,9 @@ Sources S09.
 
 #### P1.07 · P1-04 · Électrifier les kilomètres automobiles contraints · perte
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+Perte d’accise proportionnelle aux cohortes moyennes de 0,1 / 0,4 / 0,9 / 1,6 / 2,5.
 
-Bornes en Md€ 2026 de −0,082300 / −0,054900 / −0,027400. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de −0,082300 / −0,054900 / −0,027400. Profil annuel de 0,040000 / 0,160000 / 0,360000 / 0,640000 / 1,000000.
 
 Budget de kilometres-electrifies.
 
@@ -335,9 +335,9 @@ Sources S09.
 
 #### P1.09 · P1-06 · Retraite à 62 ans financée par la répartition · recette
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+784,38 × 0,003 × t + 0,12 × t moins 0,30 par million de personnes-mois avancés, t de 1 à 5.
 
-Bornes en Md€ 2026 de 9,415200 / 11,073300 / 12,153800. Profil annuel de 0,313946 / 0,485460 / 0,656973 / 0,828487 / 1,000000.
+Bornes en Md€ 2026 de 9,415200 / 11,073300 / 12,153800. Profil annuel de 0,209797 / 0,414175 / 0,610425 / 0,806676 / 1,000000.
 
 Budget de retraite-soixante-deux-ans.
 
@@ -347,9 +347,9 @@ Sources S09.
 
 #### P1.10 · P1-08 · Grande Sécurité sociale · recette
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+La conversion des primes suit les remboursements migrés de P1-08. Sans migration, aucune recette correspondante.
 
-Bornes en Md€ 2026 de 20,600000 / 20,600000 / 20,600000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 20,600000 / 20,600000 / 20,600000. Profil annuel de 0,000000 / 0,120000 / 0,480000 / 0,820000 / 1,000000.
 
 Budget de grande-securite-sociale.
 
@@ -479,24 +479,24 @@ F, I et T désignent les montants primaires en 2032 avant économies, sans les i
 
 | Choix | F 2032 | I 2032 | T 2032 | 2028 | 2029 | 2030 | 2031 | 2032 | Hypothèse civile |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| P2-01 | 0,36 | 0,42 | 0,42 | 0,24000 | 0,48000 | 0,72000 | 0,96000 | 1,20000 | Ventilation nette × t/5. |
-| P2-02 | 0,1 | 0 | 0 | 0,02000 | 0,04000 | 0,06000 | 0,08000 | 0,10000 | F et économie CIR × t/5. Perte nette égale à C(t) + 0,87 × t/5 (§ 2.5). |
-| P2-03 | 3,48 | 4,06 | 4,06 | 2,32000 | 4,64000 | 6,96000 | 9,28000 | 11,60000 | Ventilation nette × t/5. |
-| P2-04 | 0,3409 | 0,01 | 0,2 | 0,11018 | 0,22036 | 0,33054 | 0,44072 | 0,55090 | Ventilation nette × t/5. |
-| P2-05 | 0,282 | 0,329 | 0,329 | 0,18800 | 0,37600 | 0,56400 | 0,75200 | 0,94000 | Ventilation nette × t/5. |
-| P2-06 | 0,615 | 0,718 | 0,717 | 0,41000 | 0,82000 | 1,23000 | 1,64000 | 2,05000 | Ventilation nette × t/5. |
-| P2-07 | 0,31 | 0,09 | 0,02 | 0,08400 | 0,16800 | 0,25200 | 0,33600 | 0,42000 | Ventilation nette × t/5. |
-| P2-08 | 1,26 | 1,47 | 1,47 | 0,84000 | 1,68000 | 2,52000 | 3,36000 | 4,20000 | Ventilation nette × t/5. |
-| P2-09 | 0,186 | 0,225 | 0 | 0,08220 | 0,16440 | 0,24660 | 0,32880 | 0,41100 | Ventilation nette × t/5. |
-| P2-10 | 0,134 | 0,004 | 0 | 0,02760 | 0,05520 | 0,08280 | 0,11040 | 0,13800 | Ventilation nette × t/5. |
-| P2-11 | 0,433 | 0,14 | 0 | 0,11460 | 0,22920 | 0,34380 | 0,45840 | 0,57300 | Ventilation nette × t/5. |
-| P2-12 | 0 | 0 | 0 | 0,00000 | 0,00000 | 0,00000 | 0,00000 | 0,00000 | Ventilation nette × t/5. |
-| P2-13 | 0,321 | 0,374 | 0,375 | 0,21400 | 0,42800 | 0,64200 | 0,85600 | 1,07000 | Ventilation nette × t/5. |
-| P2-14 | 0,12 | 0,14 | 0,14 | 0,08000 | 0,16000 | 0,24000 | 0,32000 | 0,40000 | Ventilation nette × t/5. |
-| P2-15 | 0,02 | 0,02 | 0,015 | 0,01100 | 0,02200 | 0,03300 | 0,04400 | 0,05500 | Ventilation nette × t/5. |
-| P2-16 | 0,20625 | 0,04 | 0 | 0,04925 | 0,09850 | 0,14775 | 0,19700 | 0,24625 | Ventilation nette × t/5. |
-| P2-17 | 0,078 | 0,091 | 0,091 | 0,05200 | 0,10400 | 0,15600 | 0,20800 | 0,26000 | Ventilation nette × t/5. |
-| P2-18 | 1,116 | 1,302 | 1,302 | 0,74400 | 1,48800 | 2,23200 | 2,97600 | 3,72000 | Ventilation nette × t/5. |
+| P2-01 | 0,1 | 0,5 | 0,6 | 0,04500 | 0,19100 | 0,53500 | 0,92400 | 1,20000 | Les revues indépendantes, la formation et les essais précèdent les commandes de série. Les décaissements industriels suivent les autorisations, les jalons de chantier et la validation du partage des risques, sans supposer de mise en service des réacteurs en 2032. |
+| P2-02 | 0,1 | 0 | 0 | 1,80000 | 1,80000 | 1,80000 | 1,80000 | 0,10000 | Dossier 02. Gestion de 0,10 par an, crédit de robotisation de 1,70 jusqu’en 2031 inclus puis extinction. La moindre dépense de CIR figure au registre. |
+| P2-03 | 3,5 | 8 | 0,1 | 2,32000 | 4,64000 | 6,96000 | 9,28000 | 11,60000 | Le vote du contrat opérationnel ouvre les recrutements et les premières commandes de réparation et de stocks. Les équipements lourds sont payés par jalons industriels et après réception indépendante. Le calendrier sectoriel suppose cinq tranches annuelles égales, sous ces conditions. |
+| P2-04 | 0,3409 | 0,01 | 0,2 | 0,13000 | 0,18400 | 0,42545 | 0,49972 | 0,55090 | Installation des dispositifs de collecte, démarrage des bus express et facturation à blanc en 2028–2029. Les compensations commencent avec la perception effective, supposée en 2030 après validation des alternatives. |
+| P2-05 | 0,34 | 0,3 | 0,3 | 0,21800 | 0,50000 | 0,73020 | 0,87120 | 0,94000 | Les protections locatives et les aides ciblées peuvent être activées après le vote législatif. Les équipements des quartiers de gare suivent les modifications d’urbanisme, les permis et les chantiers. |
+| P2-06 | 0,15 | 0,5 | 1,4 | 0,41000 | 0,82000 | 1,23000 | 1,64000 | 2,05000 | Cinq paliers d’adaptation et de portabilité selon le dossier 06 §5.4. Aucun gain démographique avant 2033. |
+| P2-07 | 0,31 | 0,09 | 0,02 | 0,05680 | 0,16050 | 0,28030 | 0,36700 | 0,42000 | Développement et expérimentation du système d’affectation avant extension par rentrées scolaires. Les dotations pondérées suivent les inscriptions constatées et la signature des contrats locaux. |
+| P2-08 | 3 | 1 | 0,2 | 0,84000 | 1,68000 | 2,52000 | 3,36000 | 4,20000 | Les contrats de garde progressent selon les qualifications disponibles et les recrutements. Les travaux hospitaliers suivent les marchés, puis les conversions de sites sont conditionnées aux épreuves nocturnes concluantes. Le calendrier sectoriel suppose cinq tranches annuelles égales, sous ces conditions. |
+| P2-09 | 0,186 | 0,225 | 0 | 0,02840 | 0,08370 | 0,19730 | 0,31500 | 0,41100 | Les équipes judiciaires et pénitentiaires nécessitent concours et formation. Les extensions suivent les études et les marchés, avec ouverture des crédits d’exploitation et de formation selon les places réellement utilisables. |
+| P2-10 | 0,134 | 0,004 | 0 | 0,01400 | 0,04200 | 0,07670 | 0,11090 | 0,13800 | Constitution progressive du vivier de spécialistes après sélection et habilitation. Les espaces documentaires équipent les premières équipes avant l’extension des conventions d’expertise et d’entraide transfrontière. |
+| P2-11 | 0,433 | 0,14 | 0 | 0,07030 | 0,19790 | 0,34380 | 0,47840 | 0,57300 | Les conventions sanitaires et scolaires démarrent après vote des crédits. Le renforcement des contrôles portuaires et des enquêtes patrimoniales dépend des formations spécialisées et des livraisons d’équipements. |
+| P2-12 | 2,4 | 0,6 | 0 | 2,00000 | 3,00000 | 3,00000 | 3,00000 | 3,00000 | Dossier 12 §5.2.1. La transformation coûte 2 puis 3 par an, à 80 % en fonctionnement. Les économies inscrites séparément donnent 3 / 10 / 19 / 28 / 35 nets. |
+| P2-13 | 0,09 | 0 | 0,98 | 0,02250 | 0,04950 | 0,55750 | 0,81780 | 1,07000 | Préparation et déclaration à blanc en 2028–2029. À partir de 2030, les aides suivent le déploiement des prélèvements sous réserve de D078 et de compatibilité européenne. |
+| P2-14 | 0,14 | 0,02 | 0,24 | 0,03540 | 0,11800 | 0,24300 | 0,34760 | 0,40000 | Les centres techniques ouvrent d’abord des démonstrateurs sectoriels. Le crédit payable progresse après validation des protocoles sociaux, réalisation des intégrations et contrôle des dépenses éligibles. |
+| P2-15 | 0,02 | 0,02 | 0,015 | 0,00480 | 0,01600 | 0,03110 | 0,04590 | 0,05500 | Les premières saisons servent au diagnostic et à la contractualisation. Les travaux de réemploi suivent les autorisations, tandis que les aides dépendent des engagements vérifiables en matière d’emploi annuel et de ressources hydriques. |
+| P2-16 | 0,20625 | 0,04 | 0 | 0,04510 | 0,11280 | 0,17640 | 0,22360 | 0,24625 | La dotation d’éloignement est mobilisable dès la première loi de finances. L’accès partagé aux dossiers et la garantie de reprise progressent avec les habilitations informatiques et la formation des instructeurs. |
+| P2-17 | 0,18 | 0,04 | 0,04 | 0,02280 | 0,07400 | 0,14300 | 0,21120 | 0,26000 | Renforcement préfectoral par cohortes et équipement progressif des guichets. Les dépenses liées aux dispositifs européens et consulaires suivent les accords applicables et les capacités de traitement constatées. |
+| P2-18 | 1,12 | 0,6 | 2 | 0,16000 | 0,68600 | 1,74600 | 2,88800 | 3,72000 | La constitution des équipes diplomatiques précède les accords industriels. Les plateformes de qualification avancent par marchés successifs et les soutiens contractuels supposent une substitution industrielle démontrée. |
 
 ### Rendements et pertes par année
 
@@ -508,19 +508,19 @@ Chaque profil donne le rendement net direct 2028 à 2032, avant retour global de
 | P2.02 · TVA au taux normal | Recette | hors secteur | 0,000000 | 0,000000 | 0,000000 | 0,000000 | 0,00000 / 0,00000 / 0,00000 / 0,00000 / 0,00000 |
 | P2.03 · Revalorisation des pensions de base | Moindre dépense | hors secteur | 0,000000 | 0,000000 | 0,000000 | 0,000000 | 0,00000 / 0,00000 / 0,00000 / 0,00000 / 0,00000 |
 | P2.04 · Renouvellement nucléaire en série · recette | Recette | 0,4 | 0,400000 | 0,320000 | 0,400000 | 0,480000 | 0,08000 / 0,16000 / 0,24000 / 0,32000 / 0,40000 |
-| P2.05 · Compétitivité horizontale et capital productif · transferts | Moindre dépense | 0,97 | 0,970000 | 0,970000 | 0,970000 | 0,970000 | 0,19400 / 0,38800 / 0,58200 / 0,77600 / 0,97000 |
-| P2.06 · Compétitivité horizontale et capital productif · perte | Moindre recette | −4,8 | −4,800000 | −6,170000 | −4,800000 | −2,870000 | −1,63900 / −3,27800 / −4,91700 / −6,32600 / −4,80000 |
+| P2.05 · Compétitivité horizontale et capital productif · transferts | Moindre dépense | 0,97 | 0,970000 | 0,970000 | 0,970000 | 0,970000 | 0,97000 / 0,97000 / 0,97000 / 0,97000 / 0,97000 |
+| P2.06 · Compétitivité horizontale et capital productif · perte | Moindre recette | −4,8 | −4,800000 | −6,170000 | −4,800000 | −2,870000 | −0,75000 / −2,10000 / −3,45000 / −4,80000 / −4,80000 |
 | P2.07 · Autonomie nationale en haute intensité · recette | Recette | 5 | 5,000000 | 5,000000 | 5,000000 | 5,000000 | 1,00000 / 2,00000 / 3,00000 / 4,00000 / 5,00000 |
-| P2.08 · Tarifer la route aux lieux et heures de saturation · recette | Recette | 0,66 | 0,660000 | 0,360000 | 0,660000 | 0,980000 | 0,13200 / 0,26400 / 0,39600 / 0,52800 / 0,66000 |
+| P2.08 · Tarifer la route aux lieux et heures de saturation · recette | Recette | 0,66 | 0,660000 | 0,360000 | 0,660000 | 0,980000 | 0,00000 / 0,00000 / 0,33000 / 0,52800 / 0,66000 |
 | P2.09 · Choc d’offre autour des gares et fiscalité du sol · transferts | Moindre dépense | 0,8 | 0,800000 | 0,800000 | 0,800000 | 0,800000 | 0,16000 / 0,32000 / 0,48000 / 0,64000 / 0,80000 |
 | P2.10 · Choc d’offre autour des gares et fiscalité du sol · recette | Recette | 0 | 0,000000 | 0,000000 | 0,000000 | 0,600000 | 0,00000 / 0,00000 / 0,00000 / 0,00000 / 0,00000 |
 | P2.11 · Choc d’offre autour des gares et fiscalité du sol · perte | Moindre recette | 0 | 0,000000 | −0,600000 | 0,000000 | 0,000000 | 0,00000 / 0,00000 / 0,00000 / 0,00000 / 0,00000 |
 | P2.12 · Réseau hospitalier d’État · recette | Recette | 2,5 | 2,500000 | 2,500000 | 2,500000 | 2,500000 | 0,50000 / 1,00000 / 1,50000 / 2,00000 / 2,50000 |
 | P2.13 · Dissuasion patrimoniale ciblée · recette | Recette | 0 | 0,000000 | 0,000000 | 0,000000 | 0,010000 | 0,00000 / 0,00000 / 0,00000 / 0,00000 / 0,00000 |
 | P2.14 · Dissuasion patrimoniale ciblée · perte | Moindre recette | −0,015 | −0,015000 | −0,040000 | −0,015000 | 0,000000 | −0,00300 / −0,00600 / −0,00900 / −0,01200 / −0,01500 |
-| P2.15 · Consolidation structurelle de la dépense · fonctionnement | Moindre dépense | 14 | 14,000000 | 8,000000 | 14,000000 | 20,000000 | 2,80000 / 5,60000 / 8,40000 / 11,20000 / 14,00000 |
-| P2.16 · Consolidation structurelle de la dépense · transferts | Moindre dépense | 21 | 21,000000 | 12,000000 | 21,000000 | 30,000000 | 4,20000 / 8,40000 / 12,60000 / 16,80000 / 21,00000 |
-| P2.17 · Faire payer les dommages et laisser le choix des techniques · recette | Recette | 0,4 | 0,400000 | 0,180000 | 0,400000 | 0,600000 | 0,08000 / 0,16000 / 0,24000 / 0,32000 / 0,40000 |
+| P2.15 · Consolidation structurelle de la dépense · fonctionnement | Moindre dépense | 12 | 12,000000 | 8,000000 | 12,000000 | 17,000000 | 3,00000 / 5,00000 / 7,00000 / 10,00000 / 12,00000 |
+| P2.16 · Consolidation structurelle de la dépense · transferts | Moindre dépense | 26 | 26,000000 | 15,000000 | 26,000000 | 36,000000 | 2,00000 / 8,00000 / 15,00000 / 21,00000 / 26,00000 |
+| P2.17 · Faire payer les dommages et laisser le choix des techniques · recette | Recette | 0,4 | 0,400000 | 0,180000 | 0,400000 | 0,600000 | 0,00000 / 0,00000 / 0,20000 / 0,30000 / 0,40000 |
 | P2.18 · Prolonger le travail à l’année dans les destinations · recette | Recette | 0,045 | 0,045000 | 0,030000 | 0,045000 | 0,060000 | 0,00900 / 0,01800 / 0,02700 / 0,03600 / 0,04500 |
 | P2.19 · Maîtrise nationale des admissions et des séjours · perte | Moindre recette | −0,29 | −0,290000 | −0,440000 | −0,290000 | −0,140000 | −0,05800 / −0,11600 / −0,17400 / −0,23200 / −0,29000 |
 | P2.20 · Autonomie stratégique multipolaire — Préserver la liberté diplomatique française et celle des partenaires · recette | Recette | 1,317 | 1,317000 | 0,659000 | 1,317000 | 1,976000 | 0,26340 / 0,52680 / 0,79020 / 1,05360 / 1,31700 |
@@ -573,9 +573,9 @@ Sources S09.
 
 #### P2.05 · P2-02 · Compétitivité horizontale et capital productif · transferts
 
-Économie isolée de la dépense brute selon la ventilation nette.
+Les deux restrictions de CIR libèrent 0,57 + 0,40 dès 2028 après SEC01.
 
-Bornes en Md€ 2026 de 0,970000 / 0,970000 / 0,970000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 0,970000 / 0,970000 / 0,970000. Profil annuel de 1,000000 / 1,000000 / 1,000000 / 1,000000 / 1,000000.
 
 Budget de comp-horizontale après SEC01.
 
@@ -585,9 +585,9 @@ Sources S09.
 
 #### P2.06 · P2-02 · Compétitivité horizontale et capital productif · perte
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+Perte de C3S par quarts de 5,40 jusqu’en 2031, plus 0,60 de pertes et moins 1,20 de cotisations dès le premier exercice.
 
-Bornes en Md€ 2026 de −6,170000 / −4,800000 / −2,870000. Profil annuel de 0,341458 / 0,682917 / 1,024375 / 1,317917 / 1,000000.
+Bornes en Md€ 2026 de −6,170000 / −4,800000 / −2,870000. Profil annuel de 0,156250 / 0,437500 / 0,718750 / 1,000000 / 1,000000.
 
 Budget de comp-horizontale après SEC01.
 
@@ -609,9 +609,9 @@ Sources S09.
 
 #### P2.08 · P2-04 · Tarifer la route aux lieux et heures de saturation · recette
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+Péages après mise en service des alternatives et facturation à blanc. Même profil que les compensations.
 
-Bornes en Md€ 2026 de 0,360000 / 0,660000 / 0,980000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 0,360000 / 0,660000 / 0,980000. Profil annuel de 0,000000 / 0,000000 / 0,500000 / 0,800000 / 1,000000.
 
 Budget de route-tarifee.
 
@@ -693,9 +693,9 @@ Sources S09.
 
 #### P2.15 · P2-12 · Consolidation structurelle de la dépense · fonctionnement
 
-Économie isolée de la dépense brute selon la ventilation nette.
+Achats et missions économisent 3 / 5 / 7 / 10 / 12. À coûts centraux constants, la borne basse équivalente vaut 7 + (3 − 2) pour préserver le solde de 20.
 
-Bornes en Md€ 2026 de 8,000000 / 14,000000 / 20,000000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 8,000000 / 12,000000 / 17,000000. Profil annuel de 0,250000 / 0,416667 / 0,583333 / 0,833333 / 1,000000.
 
 Budget de consolidation-structurelle-depense.
 
@@ -705,9 +705,9 @@ Sources S09.
 
 #### P2.16 · P2-12 · Consolidation structurelle de la dépense · transferts
 
-Économie isolée de la dépense brute selon la ventilation nette.
+Conventions et prestations après substitutions, 2 / 8 / 15 / 21 / 26 selon les échéances du dossier 12 §5.2.1.
 
-Bornes en Md€ 2026 de 12,000000 / 21,000000 / 30,000000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 15,000000 / 26,000000 / 36,000000. Profil annuel de 0,076923 / 0,307692 / 0,576923 / 0,807692 / 1,000000.
 
 Budget de consolidation-structurelle-depense.
 
@@ -717,9 +717,9 @@ Sources S09.
 
 #### P2.17 · P2-13 · Faire payer les dommages et laisser le choix des techniques · recette
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+Après déclaration à blanc et vérification des deux assiettes, première perception en 2030 à mi-rendement, puis trois quarts et plein régime.
 
-Bornes en Md€ 2026 de 0,180000 / 0,400000 / 0,600000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 0,180000 / 0,400000 / 0,600000. Profil annuel de 0,000000 / 0,000000 / 0,500000 / 0,750000 / 1,000000.
 
 Budget de fiscalite-environnementale-agricole.
 
@@ -826,24 +826,24 @@ F, I et T désignent les montants primaires en 2032 avant économies, sans les i
 
 | Choix | F 2032 | I 2032 | T 2032 | 2028 | 2029 | 2030 | 2031 | 2032 | Hypothèse civile |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| P3-01 | 1,2 | 1,4 | 1,4 | 0,80000 | 1,60000 | 2,40000 | 3,20000 | 4,00000 | Ventilation nette × t/5. |
-| P3-02 | 0,8405 | 5,1875 | 0 | 1,20560 | 2,41120 | 3,61680 | 4,82240 | 6,02800 | Ventilation nette × t/5. |
-| P3-03 | 0,458 | 0,534 | 0,533 | 0,30500 | 0,61000 | 0,91500 | 1,22000 | 1,52500 | Ventilation nette × t/5. |
-| P3-04 | 0,975 | 0,12 | 0,16 | 0,25100 | 0,50200 | 0,75300 | 1,00400 | 1,25500 | Ventilation nette × t/5. |
-| P3-05 | 0,447 | 0,522 | 0,396 | 0,27300 | 0,54600 | 0,81900 | 1,09200 | 1,36500 | Ventilation nette × t/5. |
-| P3-06 | 1,86 | 2,17 | 2,17 | 1,24000 | 2,48000 | 3,72000 | 4,96000 | 6,20000 | Ventilation nette × t/5. |
-| P3-07 | 0,5744 | 0,1 | 0 | 0,13488 | 0,26976 | 0,40464 | 0,53952 | 0,67440 | Ventilation nette × t/5. |
-| P3-08 | 0,96 | 1,12 | 1,12 | 0,64000 | 1,28000 | 1,92000 | 2,56000 | 3,20000 | Ventilation nette × t/5. |
-| P3-09 | 0,078 | 0 | 0,006 | 0,01680 | 0,03360 | 0,05040 | 0,06720 | 0,08400 | Ventilation nette × t/5. |
-| P3-10 | 0,096 | 0,02 | 0,01 | 0,02520 | 0,05040 | 0,07560 | 0,10080 | 0,12600 | Ventilation nette × t/5. |
-| P3-11 | 1,096 | 0,15 | 0,2 | 0,28920 | 0,57840 | 0,86760 | 1,15680 | 1,44600 | Ventilation nette × t/5. |
-| P3-12 | 3,66 | 4,27 | 4,27 | 2,44000 | 4,88000 | 7,32000 | 9,76000 | 12,20000 | Ventilation nette × t/5. |
-| P3-13 | 0,21 | 0,245 | 0,245 | 0,14000 | 0,28000 | 0,42000 | 0,56000 | 0,70000 | Ventilation nette × t/5. |
-| P3-14 | 0,101 | 0,118 | 0,117 | 0,06720 | 0,13440 | 0,20160 | 0,26880 | 0,33600 | Ventilation nette × t/5. |
-| P3-15 | 0,1248 | 0,105 | 0,03 | 0,05196 | 0,10392 | 0,15588 | 0,20784 | 0,25980 | Ventilation nette × t/5. |
-| P3-16 | 0,068 | 0,04 | 0 | 0,02160 | 0,04320 | 0,06480 | 0,08640 | 0,10800 | Ventilation nette × t/5. |
-| P3-17 | 0,048 | 0,056 | 0,056 | 0,03200 | 0,06400 | 0,09600 | 0,12800 | 0,16000 | Ventilation nette × t/5. |
-| P3-18 | 0,84 | 0,98 | 0,98 | 0,56000 | 1,12000 | 1,68000 | 2,24000 | 2,80000 | Ventilation nette × t/5. |
+| P3-01 | 0,2 | 0,2 | 3,6 | 0,81000 | 1,65000 | 2,47000 | 3,25000 | 4,00000 | Les acomptes du dividende accompagnent dès 2028 les composantes du barème carbone juridiquement applicables. Le comptage des bâtiments et les capacités d’effacement suivent les marchés et les installations. |
+| P3-02 | 0,8405 | 5,1875 | 0 | 0,48920 | 1,47750 | 3,14010 | 4,86440 | 6,02800 | Sélection des bassins et instruction des friches en 2028–2029. Les travaux nécessitent diagnostics et autorisations, puis les soutiens aux consortiums et à l’alternance suivent les contrats et les promotions ouvertes. |
+| P3-03 | 0,45 | 1 | 0,075 | 0,30500 | 0,61000 | 0,91500 | 1,22000 | 1,52500 | Les réservistes sont recrutés et formés par spécialité. Les indemnisations suivent les jours de disponibilité conventionnés et les dépenses de logement progressent avec les capacités aménagées. Le calendrier sectoriel suppose cinq tranches annuelles égales, sous ces conditions. |
+| P3-04 | 0,975 | 0,12 | 0,16 | 0,27500 | 0,53000 | 0,78500 | 1,02000 | 1,25500 | Les premières dessertes mobilisent les opérateurs disponibles et la réservation téléphonique. Les compensations tarifaires suivent les services ouverts, tandis que les pôles accessibles nécessitent des travaux. |
+| P3-05 | 0,14 | 0,825 | 0,4 | 0,17050 | 0,49750 | 0,88420 | 1,19290 | 1,36500 | Les dispositifs existants permettent une instruction précoce des aides à la rénovation. La dotation aux communes progresse avec les constructions constatées et les investissements suivent les chantiers engagés. |
+| P3-06 | 3,2 | 0,2 | 2,8 | 1,24000 | 2,48000 | 3,72000 | 4,96000 | 6,20000 | Dossier 06 §5.5. Chaque cohorte de 160 000 bénéficiaires supplémentaires mobilise un cinquième des enveloppes publiques et écarts de barème. |
+| P3-07 | 0,5744 | 0,1 | 0 | 0,06940 | 0,20730 | 0,38090 | 0,54750 | 0,67440 | Les conventions de bassin permettent de financer rapidement les premières aides après rupture d’apprentissage. Les équipes mobiles et les ateliers progressent par rentrées scolaires, recrutements et livraisons. |
+| P3-08 | 1,8 | 0,4 | 1 | 0,64000 | 1,28000 | 1,92000 | 2,56000 | 3,20000 | Les premières dotations territoriales sont réparties après la LFSS et la contractualisation des bassins. Les centres salariés et les extensions de capacité dépendent de la disponibilité des professionnels et des locaux. Le calendrier sectoriel suppose cinq tranches annuelles égales, sous ces conditions. |
+| P3-09 | 0,078 | 0 | 0,006 | 0,00900 | 0,02640 | 0,04770 | 0,06810 | 0,08400 | Les aides individuelles commencent avec les premières sorties accompagnées. Les référents sont recrutés par cohortes et les accueils intensifs se développent selon les conventions et les places équipées. |
+| P3-10 | 0,096 | 0,02 | 0,01 | 0,01460 | 0,04210 | 0,07680 | 0,10700 | 0,12600 | Les conventions territoriales ouvrent progressivement la péréquation et les recrutements de médiateurs. Les aménagements préventifs suivent les diagnostics locaux, les marchés et les réceptions de travaux. |
+| P3-11 | 1,096 | 0,15 | 0,2 | 0,13160 | 0,43920 | 0,81820 | 1,19670 | 1,44600 | Les commissions, les soins spécialisés et les capacités de logement sont préparés avant la bascule nationale. L’extension des aides suppose la sécurisation juridique et une offre sanitaire effectivement accessible. |
+| P3-12 | 3,55 | 1,15 | 7,5 | 0,50000 | 12,20000 | 12,20000 | 12,20000 | 12,20000 | Dossier 12 §5.1.1. Paramétrage en 2028 puis bascule en 2029 après D073 et D074. Les compensations et le prélèvement commencent ensemble. Neutraliser les 4,20 de TVA sur achats publics des deux côtés pour la demande réelle. |
+| P3-13 | 0,13 | 0,14 | 0,43 | 0,03070 | 0,14890 | 0,34850 | 0,56670 | 0,70000 | Les contrats de transmission et les mandats de producteurs sont préparés avant les premières reprises. La redistribution agricole dépend des autorisations européennes et les ateliers suivent les investissements collectifs. |
+| P3-14 | 0,21 | 0,056 | 0,07 | 0,07980 | 0,17500 | 0,25410 | 0,30800 | 0,33600 | La gratuité du dépôt peut être financée rapidement après le vote des crédits. Les corrections informatiques sont prioritaires en début de période et les responsables de parcours sont habilités par vagues. |
+| P3-15 | 0,1248 | 0,105 | 0,03 | 0,01460 | 0,04800 | 0,13370 | 0,20840 | 0,25980 | Les diagnostics d’accessibilité et les travaux déjà autorisables précèdent la garantie nationale. Les nouveaux droits et financements conditionnels supposent l’aboutissement de la procédure constitutionnelle et de ses textes d’application. |
+| P3-16 | 0,068 | 0,04 | 0 | 0,02020 | 0,05190 | 0,07960 | 0,09920 | 0,10800 | Évaluation préalable des charges et déploiement du dossier partagé dans les premiers bassins volontaires. Les compensations suivent les votes fiscaux et la prise en charge effective des services délégués. |
+| P3-17 | 0,07 | 0,01 | 0,08 | 0,02100 | 0,05690 | 0,09850 | 0,13430 | 0,16000 | Après ouverture législative de la procédure, sécurisation des guichets et des dossiers confidentiels. L’instruction et les contrôles progressent avec les effectifs formés et les conventions d’accompagnement. |
+| P3-18 | 0,2 | 1 | 1,6 | 0,07600 | 0,39000 | 1,30000 | 2,18800 | 2,80000 | Les négociations d’accès au marché et les équipes de reconnaissance des qualifications précèdent l’ouverture élargie. Les investissements transfrontaliers et les aides de reconversion dépendent des accords et des projets approuvés. |
 
 ### Rendements et pertes par année
 
@@ -863,7 +863,7 @@ Chaque profil donne le rendement net direct 2028 à 2032, avant retour global de
 | P3.10 · Continuité de revenu entre deux emplois et progression salariale · perte | Moindre recette | 0 | 0,000000 | −0,600000 | 0,000000 | 0,000000 | 0,00000 / 0,00000 / 0,00000 / 0,00000 / 0,00000 |
 | P3.11 · Responsabilité territoriale de l’accès aux soins · recette | Recette | 2 | 2,000000 | 2,000000 | 2,000000 | 2,000000 | 0,40000 / 0,80000 / 1,20000 / 1,60000 / 2,00000 |
 | P3.12 · Dépénalisation sanitaire intégrale · recette | Recette | 1,549 | 1,549000 | 0,663000 | 1,549000 | 2,563000 | 0,30980 / 0,61960 / 0,92940 / 1,23920 / 1,54900 |
-| P3.13 · Bascule fiscale de la production vers la consommation · recette | Recette | 12,448 | 12,448000 | 3,500000 | 12,448000 | 17,850000 | 2,48960 / 4,97920 / 7,46880 / 9,95840 / 12,44800 |
+| P3.13 · Bascule fiscale de la production vers la consommation · recette | Recette | 12,448 | 12,448000 | 3,500000 | 12,448000 | 17,850000 | 0,00000 / 12,44800 / 12,44800 / 12,44800 / 12,44800 |
 | P3.14 · Transmettre des fermes de producteurs autonomes · recette | Recette | 0,0276 | 0,027600 | 0,006320 | 0,027600 | 0,050880 | 0,00552 / 0,01104 / 0,01656 / 0,02208 / 0,02760 |
 | P3.15 · Accès effectif aux droits et réparation des erreurs · recette | Recette | 0,156 | 0,156000 | 0,000000 | 0,156000 | 0,156000 | 0,03120 / 0,06240 / 0,09360 / 0,12480 / 0,15600 |
 | P3.16 · Garantir un accès effectif aux œuvres et aux services · recette | Recette | 0,2582 | 0,258200 | 0,198560 | 0,258200 | 0,317840 | 0,05164 / 0,10328 / 0,15492 / 0,20656 / 0,25820 |
@@ -1014,9 +1014,9 @@ Sources S09.
 
 #### P3.13 · P3-12 · Bascule fiscale de la production vers la consommation · recette
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+Dès 2029, 27,448 de TVA après comportements moins 15 de baisses productives, sous réserve de compensation simultanée.
 
-Bornes en Md€ 2026 de 3,500000 / 12,448000 / 17,850000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 3,500000 / 12,448000 / 17,850000. Profil annuel de 0,000000 / 1,000000 / 1,000000 / 1,000000 / 1,000000.
 
 Budget de bascule-production-consommation.
 
@@ -1148,24 +1148,24 @@ F, I et T désignent les montants primaires en 2032 avant économies, sans les i
 
 | Choix | F 2032 | I 2032 | T 2032 | 2028 | 2029 | 2030 | 2031 | 2032 | Hypothèse civile |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| P4-01 | 0,66 | 0,77 | 0,77 | 0,44000 | 0,88000 | 1,32000 | 1,76000 | 2,20000 | Ventilation nette × t/5. |
-| P4-02 | 0,17 | 0,15 | 4,43 | 0,95000 | 1,90000 | 2,85000 | 3,80000 | 4,75000 | Ventilation nette × t/5. |
-| P4-03 | 0,882 | 1,029 | 1,029 | 0,58800 | 1,17600 | 1,76400 | 2,35200 | 2,94000 | Ventilation nette × t/5. |
-| P4-04 | 0,36 | 1,05 | 0,06 | 0,29400 | 0,58800 | 0,88200 | 1,17600 | 1,47000 | Ventilation nette × t/5. |
-| P4-05 | 0,552 | 0,644 | 0,464 | 0,33200 | 0,66400 | 0,99600 | 1,32800 | 1,66000 | Ventilation nette × t/5. |
-| P4-06 | 4,185 | 4,882 | 4,883 | 2,85000 | 5,62500 | 8,40000 | 11,17500 | 13,95000 | Transferts ajustés pour H(t) = 1,91 + 1,835 × (t − 1) (§ 4.5). |
-| P4-07 | 0,7632 | 0,25 | 0 | 0,20264 | 0,40528 | 0,60792 | 0,81056 | 1,01320 | Ventilation nette × t/5. |
-| P4-08 | 1,836 | 2,142 | 2,142 | 1,22400 | 2,44800 | 3,67200 | 4,89600 | 6,12000 | Ventilation nette × t/5. |
-| P4-09 | 0,045 | 0,006 | 0,003 | 0,01080 | 0,02160 | 0,03240 | 0,04320 | 0,05400 | Ventilation nette × t/5. |
-| P4-10 | 0,212 | 0,016 | 0 | 0,04560 | 0,09120 | 0,13680 | 0,18240 | 0,22800 | Ventilation nette × t/5. |
-| P4-11 | 0,45 | 0,06 | 0,1 | 0,12200 | 0,24400 | 0,36600 | 0,48800 | 0,61000 | Ventilation nette × t/5. |
-| P4-12 | 0 | 0 | 0 | 0,00000 | 0,00000 | 0,00000 | 0,00000 | 0,00000 | Ventilation nette × t/5. |
-| P4-13 | 0,267 | 0,312 | 0,311 | 0,17800 | 0,35600 | 0,53400 | 0,71200 | 0,89000 | Ventilation nette × t/5. |
-| P4-14 | 0,026 | 0,03 | 0,029 | 0,01700 | 0,03400 | 0,05100 | 0,06800 | 0,08500 | Ventilation nette × t/5. |
-| P4-15 | 0,03 | 0,024 | 0,006 | 0,01200 | 0,02400 | 0,03600 | 0,04800 | 0,06000 | Ventilation nette × t/5. |
-| P4-16 | 0,0135 | 0,004 | 0,005 | 0,00450 | 0,00900 | 0,01350 | 0,01800 | 0,02250 | Ventilation nette × t/5. |
-| P4-17 | 0,216 | 0,252 | 0,272 | 0,14800 | 0,29600 | 0,44400 | 0,59200 | 0,74000 | Ventilation nette × t/5. |
-| P4-18 | 0,528 | 0,616 | 0,616 | 0,35200 | 0,70400 | 1,05600 | 1,40800 | 1,76000 | Ventilation nette × t/5. |
+| P4-01 | 0,1 | 0,9 | 1,2 | 0,08700 | 0,40700 | 1,09500 | 1,75900 | 2,20000 | Plans intercommunaux, bilans hydriques et études de raccordement en 2028–2029. Les ouvrages suivent les autorisations et les aides sont versées selon les livraisons de chaleur et les réalisations vérifiées. |
+| P4-02 | 0,17 | 0,15 | 4,43 | 0,03240 | 0,53490 | 2,17630 | 3,80640 | 4,75000 | Constitution du fonds et examen industriel des opérations avant les engagements financiers. Les soutiens à la continuité et les contrats carbone dépendent des acquisitions réalisées, des autorisations européennes et des capacités vérifiées. |
+| P4-03 | 1,62 | 1,2 | 0,12 | 0,26100 | 0,73440 | 1,71000 | 2,40600 | 2,94000 | Préparation et accueil seuls en 2028–2029. À partir de 2030, 30 / 48 / 60 milliers d’appelés à 15 000 €, un cadre à 100 000 € pour dix, plus 2 000 € de transfert par appelé. Rappels de 0 / 150 000 / 600 000 jours à 200 € selon le §4.5. |
+| P4-04 | 0,36 | 1,05 | 0,06 | 0,27000 | 0,56800 | 0,86600 | 1,16800 | 1,47000 | La préparation des plages de travaux et les renouvellements déjà instruits permettent un démarrage en 2028. Les goulets et raccordements complexes suivent les marchés, avec compensation des dessertes conventionnées effectivement assurées. |
+| P4-05 | 0,22 | 0 | 1,44 | 0,47600 | 0,96960 | 1,38900 | 1,57040 | 1,66000 | Les contrôles de vacance et les aides à la mobilité démarrent après adoption législative. La conversion des bureaux et le traitement des copropriétés dégradées exigent diagnostics, relogements et travaux successifs. |
+| P4-06 | 12,15 | 0,6 | 1,2 | 4,39000 | 4,78000 | 9,17000 | 9,56000 | 13,95000 | Dossier 06 §5.2. Les relèves de 80 / 80 / 160 / 160 / 240 milliers d’ETP coûtent 50 000 € par poste. Les autres flux progressent par cinquièmes. |
+| P4-07 | 0,7632 | 0,25 | 0 | 0,11630 | 0,32900 | 0,59480 | 0,83560 | 1,01320 | Les primes de fidélisation peuvent être activées dès la première rentrée par voie réglementaire. Le tutorat intensif progresse avec les enseignants formés et les salles aménagées pendant les périodes de travaux scolaires. |
+| P4-08 | 0,6 | 0,4 | 5,12 | 1,22400 | 2,44800 | 3,67200 | 4,89600 | 6,12000 | Les droits individuels peuvent être ouverts après la LFSS et l’évaluation départementale des besoins. Les services de relève et les places de répit suivent les recrutements, les autorisations et les travaux d’adaptation. Le calendrier sectoriel suppose cinq tranches annuelles égales, sous ces conditions. |
+| P4-09 | 0,045 | 0,006 | 0,003 | 0,00630 | 0,01800 | 0,03160 | 0,04430 | 0,05400 | Les aides au déplacement et les premiers guichets démarrent sur les territoires sélectionnés. Les équipes spécialisées et les audiences foraines progressent avec les magistrats, greffiers et locaux disponibles. |
+| P4-10 | 0,212 | 0,016 | 0 | 0,03260 | 0,08190 | 0,14340 | 0,19490 | 0,22800 | Les redéploiements réglementaires et les premières commandes de véhicules commencent en 2028. La relève permanente progresse avec la formation des personnels civils et policiers et la livraison du parc mobile. |
+| P4-11 | 0,45 | 0,06 | 0,1 | 0,04900 | 0,13400 | 0,30800 | 0,48580 | 0,61000 | Les contrats de prévention et de soins peuvent précéder l’expérimentation associative. Le contrôle des associations et des lots se développe après sécurisation juridique, agrément des structures et disponibilité des capacités d’analyse. |
+| P4-12 | 1,6 | 0,4 | 0 | 2,00000 | 2,00000 | 2,00000 | 2,00000 | 2,00000 | Gestion et registre coûtent 2 dès 2028. Les économies sur crédits payables progressent par cinquièmes et les transmissions démarrent en 2029, dossier 12 §5.1.1. |
+| P4-13 | 0,09 | 0,2 | 0,6 | 0,03800 | 0,19500 | 0,45750 | 0,73280 | 0,89000 | Les bilans hydrologiques et l’instrumentation précèdent les plafonds opposables par sous-bassin. Les contrats de reconversion suivent les premières autorisations saisonnières et la validation européenne des soutiens. |
+| P4-14 | 0,053 | 0,012 | 0,02 | 0,00920 | 0,02800 | 0,05190 | 0,07250 | 0,08500 | Les équipes de contrôle et les environnements d’accès sécurisé sont constitués progressivement. Les soutiens aux chercheurs et aux recours dépendent des habilitations, des conventions et de la coordination avec les autorités européennes. |
+| P4-15 | 0,03 | 0,024 | 0,006 | 0,00760 | 0,01980 | 0,03690 | 0,05100 | 0,06000 | Les premières campagnes saisonnières servent à instruire les autorisations et à mesurer les reports de fréquentation. Les travaux et soutiens territoriaux progressent après identification des points de saturation et adoption des décisions locales. |
+| P4-16 | 0,0135 | 0,004 | 0,005 | 0,00100 | 0,00300 | 0,01030 | 0,01720 | 0,02250 | Habilitation nationale, préparation des dossiers publics et organisation des consultations en 2028–2029. Les transferts conditionnels débutent en 2030 sous réserve des votes territoriaux et des autorisations européennes nécessaires. |
+| P4-17 | 0,45 | 0,04 | 0,25 | 0,08400 | 0,23300 | 0,44050 | 0,62150 | 0,74000 | Diagnostic des besoins et contractualisation territoriale avant ouverture des nouvelles formations. Les équipements suivent les travaux des centres et les aides au tutorat sont versées après vérification des places additionnelles et de leur éligibilité. |
+| P4-18 | 0,4 | 1,2 | 0,16 | 0,14400 | 0,44400 | 0,96800 | 1,43680 | 1,76000 | Les exercices nationaux et la préparation des conventions peuvent commencer dès 2028. Les acquisitions de protection civile suivent les marchés, tandis que les contributions contractuelles et crédits de qualification dépendent des accords et autorisations applicables. |
 
 ### Rendements et pertes par année
 
@@ -1183,12 +1183,13 @@ Chaque profil donne le rendement net direct 2028 à 2032, avant retour global de
 | P4.08 · Semaine de 32 heures et maîtrise des horaires · recette | Recette | 4,7 | 4,700000 | 4,300000 | 4,700000 | 5,000000 | 0,94000 / 1,88000 / 2,82000 / 3,76000 / 4,70000 |
 | P4.09 · Autonomie choisie · recette | Recette | 3,9 | 3,900000 | 3,900000 | 3,900000 | 3,900000 | 0,78000 / 1,56000 / 2,34000 / 3,12000 / 3,90000 |
 | P4.10 · Autoculture et associations à but non lucratif · recette | Recette | 0,816 | 0,816000 | 0,620000 | 0,816000 | 0,994000 | 0,16320 / 0,32640 / 0,48960 / 0,65280 / 0,81600 |
-| P4.11 · Justice fiscale du capital et des transmissions · recette | Recette | 20 | 20,000000 | 10,000000 | 20,000000 | 34,000000 | 4,00000 / 8,00000 / 12,00000 / 16,00000 / 20,00000 |
-| P4.12 · Rendre opposables les limites physiques de chaque bassin · recette | Recette | 0,15 | 0,150000 | 0,060000 | 0,150000 | 0,240000 | 0,03000 / 0,06000 / 0,09000 / 0,12000 / 0,15000 |
-| P4.13 · Régulation démocratique des plateformes et libertés numériques · recette | Recette | 0,03 | 0,030000 | 0,020000 | 0,030000 | 0,040000 | 0,00600 / 0,01200 / 0,01800 / 0,02400 / 0,03000 |
-| P4.14 · Protéger le logement permanent et les usages quotidiens · recette | Recette | 0,054 | 0,054000 | 0,036000 | 0,054000 | 0,072000 | 0,01080 / 0,02160 / 0,03240 / 0,04320 / 0,05400 |
-| P4.15 · Priorité aux compétences des résidents · recette | Recette | 0,06 | 0,060000 | 0,050000 | 0,060000 | 0,070000 | 0,01200 / 0,02400 / 0,03600 / 0,04800 / 0,06000 |
-| P4.16 · Europe des nations — Garantir le consentement national et coopérer par contrat · recette | Recette | 0,359 | 0,359000 | 0,179000 | 0,359000 | 0,538000 | 0,07180 / 0,14360 / 0,21540 / 0,28720 / 0,35900 |
+| P4.11 · Justice fiscale du capital et des transmissions · recette | Recette | 20 | 20,000000 | 10,000000 | 20,000000 | 34,000000 | 3,85000 / 7,85000 / 11,85000 / 15,90000 / 20,00000 |
+| P4.12 · Réduction des deux crédits payables | Moindre dépense | 2 | 2,000000 | 2,000000 | 2,000000 | 3,000000 | 0,40000 / 0,80000 / 1,20000 / 1,60000 / 2,00000 |
+| P4.13 · Rendre opposables les limites physiques de chaque bassin · recette | Recette | 0,15 | 0,150000 | 0,060000 | 0,150000 | 0,240000 | 0,03000 / 0,06000 / 0,09000 / 0,12000 / 0,15000 |
+| P4.14 · Régulation démocratique des plateformes et libertés numériques · recette | Recette | 0,03 | 0,030000 | 0,020000 | 0,030000 | 0,040000 | 0,00600 / 0,01200 / 0,01800 / 0,02400 / 0,03000 |
+| P4.15 · Protéger le logement permanent et les usages quotidiens · recette | Recette | 0,054 | 0,054000 | 0,036000 | 0,054000 | 0,072000 | 0,01080 / 0,02160 / 0,03240 / 0,04320 / 0,05400 |
+| P4.16 · Priorité aux compétences des résidents · recette | Recette | 0,06 | 0,060000 | 0,050000 | 0,060000 | 0,070000 | 0,01200 / 0,02400 / 0,03600 / 0,04800 / 0,06000 |
+| P4.17 · Europe des nations — Garantir le consentement national et coopérer par contrat · recette | Recette | 0,359 | 0,359000 | 0,179000 | 0,359000 | 0,538000 | 0,07180 / 0,14360 / 0,21540 / 0,28720 / 0,35900 |
 
 ### Hypothèses et preuve requise avant vote
 
@@ -1310,9 +1311,9 @@ Sources S09.
 
 #### P4.11 · P4-12 · Justice fiscale du capital et des transmissions · recette
 
-Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
+19,25 × t/5 + transmissions de 0 / 0,15 / 0,30 / 0,50 / 0,75, sous réserve de D077.
 
-Bornes en Md€ 2026 de 10,000000 / 20,000000 / 34,000000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+Bornes en Md€ 2026 de 10,000000 / 20,000000 / 34,000000. Profil annuel de 0,192500 / 0,392500 / 0,592500 / 0,795000 / 1,000000.
 
 Budget de justice-fiscale-capital-transmissions.
 
@@ -1320,7 +1321,19 @@ Budget de justice-fiscale-capital-transmissions.
 
 Sources S09.
 
-#### P4.12 · P4-13 · Rendre opposables les limites physiques de chaque bassin · recette
+#### P4.12 · P4-12 · Réduction des deux crédits payables
+
+Deux économies de 1 par cinquièmes. À coût central de gestion constant, la borne basse équivalente inclut 1 de coût évité, ce qui conserve 10 / 20 / 35 de solde terminal.
+
+Bornes en Md€ 2026 de 2,000000 / 2,000000 / 3,000000. Profil annuel de 0,200000 / 0,400000 / 0,600000 / 0,800000 / 1,000000.
+
+Budget de justice-fiscale-capital-transmissions.
+
+**Décision.** D077. Mettre en place le registre prospectif des transmissions et tester les appariements fiscaux, notariaux et sociétaires avec rectification contradictoire. Liquider les prélèvements sur les distributions après prise en compte du financement des 32 heures. Écarter tout produit dépendant d’un registre incomplet.
+
+Sources S09.
+
+#### P4.13 · P4-13 · Rendre opposables les limites physiques de chaque bassin · recette
 
 Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
 
@@ -1332,7 +1345,7 @@ Budget de plafonds-ecologiques-par-bassin.
 
 Sources S09.
 
-#### P4.13 · P4-14 · Régulation démocratique des plateformes et libertés numériques · recette
+#### P4.14 · P4-14 · Régulation démocratique des plateformes et libertés numériques · recette
 
 Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
 
@@ -1344,7 +1357,7 @@ Budget de regulation-democratique-des-plateformes.
 
 Sources S09.
 
-#### P4.14 · P4-15 · Protéger le logement permanent et les usages quotidiens · recette
+#### P4.15 · P4-15 · Protéger le logement permanent et les usages quotidiens · recette
 
 Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
 
@@ -1356,7 +1369,7 @@ Budget de priorite-usages-residents.
 
 Sources S09.
 
-#### P4.15 · P4-17 · Priorité aux compétences des résidents · recette
+#### P4.16 · P4-17 · Priorité aux compétences des résidents · recette
 
 Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
 
@@ -1368,7 +1381,7 @@ Budget de priorite-aux-competences-des-residents après SEC05.
 
 Sources S09.
 
-#### P4.16 · P4-18 · Europe des nations — Garantir le consentement national et coopérer par contrat · recette
+#### P4.17 · P4-18 · Europe des nations — Garantir le consentement national et coopérer par contrat · recette
 
 Recettes nettes du manifeste corrigées × profil. Séparation des deux signes si la fourchette traverse zéro.
 

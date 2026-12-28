@@ -1,0 +1,43 @@
+{
+  "debut": "2026-12-28T13:58:59.464854+00:00",
+  "lot": "Clecture01",
+  "guide": "b7f33d3e26cd4da09eba9d4bec890cd98c3c685fa39df0616af9129778615ab2",
+  "paquet": "47dde1c9d12edd49491585b04fd498f2c1f6fbf93deef0b8388e676705c4b525",
+  "demande": "claude-opus-5-5-high",
+  "entree": "a67475b47fcc5e72af0088139f7fe2eae26ff6df82864e24f53c511e2d126c8b",
+  "options": [
+    "--no-server",
+    "--disable-slash-commands",
+    "--model",
+    "claude-opus-5-5-high",
+    "--input-format",
+    "stream-json",
+    "--output-format",
+    "stream-json"
+  ],
+  "session": "vf-4i385_vu",
+  "fin": "2026-12-28T14:00:30.085041+00:00",
+  "code": 0,
+  "flux": "8e80fb854bc8d54dedbc9b01186c326733ce22046562a4b4f69e6fb4794e0fb4",
+  "contexte": "7f840825-d4e4-4ea7-b733-8ccf91c3eb3c",
+  "modele": "claude-opus-5-5-high",
+  "resultat": {
+    "conversation_id": "7f840825-d4e4-4ea7-b733-8ccf91c3eb3c",
+    "status": "SUCCESS",
+    "duration_seconds": 87.4318184,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 23343,
+      "output_tokens": 10163,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 9874,
+      "total_tokens": 33506
+    }
+  },
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "evenements_sha256": "8e80fb854bc8d54dedbc9b01186c326733ce22046562a4b4f69e6fb4794e0fb4",
+  "brut": "0b3017bf54fd2e02c609858c912d2234a8f8749fa768291422dda5efce1d2e69"
+}

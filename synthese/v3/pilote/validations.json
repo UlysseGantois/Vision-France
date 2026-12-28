@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-25",
+  "commandes": {
+    "uv run --no-sync python scripts/validate_manifests.py --strict-all --strict-urls": {
+      "code": 0,
+      "sortie": [
+        "Résumé : 18/18 thème(s) valide(s), 0 en échec."
+      ]
+    },
+    "uv run --no-sync python scripts/validate_politique.py --full": {
+      "code": 0,
+      "sortie": [
+        "10 acteurs · 180 fiches · 207 URL distinctes",
+        "PASS"
+      ]
+    },
+    "uv run --no-sync python scripts/check_synthese.py": {
+      "code": 0,
+      "sortie": [
+        "OK : 4 programmes de 18 thèmes, compatibilité, budgets et URL contrôlés."
+      ]
+    },
+    "uv run --no-sync python scripts/passage_budgetaire.py": {
+      "code": 0,
+      "sortie": [
+        "OK · Ventilation, corrections et échéanciers des quatre programmes rapprochés."
+      ]
+    },
+    "uv run --no-sync python scripts/simulate_macro_trajectories.py": {
+      "code": 0,
+      "sortie": [
+        "solidarites-et-puissance-europeennes · dette 2032 en % du PIB (central, +50, +100 pb) 135,58 / 136,78 / 138,00",
+        "liberte-de-produire-etat-regalien · dette 2032 en % du PIB (central, +50, +100 pb) 133,81 / 134,99 / 136,20",
+        "bassins-emploi-et-securite-des-parcours · dette 2032 en % du PIB (central, +50, +100 pb) 133,95 / 135,13 / 136,33",
+        "temps-partage-et-resilience-territoriale · dette 2032 en % du PIB (central, +50, +100 pb) 133,65 / 134,82 / 136,02"
+      ]
+    },
+    "uv run --no-sync python scripts/aggregate_audit.py": {
+      "code": 0,
+      "sortie": [
+        "18 évaluations agrégées · SOLID · liens accessibles, thèmes 72,4 %, ensemble 72,4 %"
+      ]
+    },
+    "uv run --no-sync npm.cmd --prefix web test": {
+      "code": 0,
+      "sortie": [
+        "ℹ tests 30",
+        "ℹ pass 30",
+        "ℹ fail 0",
+        "ℹ skipped 0"
+      ]
+    },
+    "uv run --no-sync npm.cmd --prefix web run build": {
+      "code": 0,
+      "sortie": [
+        "✓ 62 modules transformed.",
+        "dist/assets/index-BybBCqW2.css   66.03 kB │ gzip:  14.57 kB",
+        "dist/assets/index-DnzlzvRX.js   369.03 kB │ gzip: 105.92 kB",
+        "✓ built in 1.68s"
+      ]
+    },
+    "uv run --no-sync npm.cmd --prefix web run build:cf": {
+      "code": 0,
+      "sortie": [
+        "✓ 62 modules transformed.",
+        "dist/assets/index-BybBCqW2.css   66.03 kB │ gzip:  14.57 kB",
+        "dist/assets/index-DnzlzvRX.js   369.03 kB │ gzip: 105.92 kB",
+        "✓ built in 1.73s"
+      ]
+    },
+    "uv run --no-sync pytest -q -p no:cacheprovider --basetemp .uv-cache/v30-<UUID>": {
+      "code": 0,
+      "sortie": [
+        "313 passed in 68.44s (0:01:08)"
+      ]
+    }
+  },
+  "environnement": "Windows PowerShell, UV_CACHE_DIR ? la racine dans .uv-cache. Git Bash dans PATH pour le build Cloudflare local. Aucun d?ploiement.",
+  "incident": "Premier pytest avec 309 r?ussites et trois erreurs de configuration, acc?s refus? au dossier pytest-of-ulysse. Apr?s ajout du contr?le documentaire, relance int?grale avec dossier de travail unique et cache pytest d?sactiv?.",
+  "limites": "Le contr?le strict des URL des manifestes et la validation politique ne constituent pas une nouvelle campagne HTTP du corpus. Les 30 URL du pilote ont fait l?objet d?une v?rification distincte. Avertissement npm global-ignore-file lors du build Cloudflare.",
+  "audit_sha256_inchanges": {
+    "audit-qualite.json": "66af1ee7cbbf93ccde3827d34ac6df49d9b81712792d6b14346c0d9b8e2fd92b",
+    "rapport-audit.md": "27a8dd90711762908740a7ba48223d8fe298cb4d8820167d78c58fd17b74396d"
+  }
+}
