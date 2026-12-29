@@ -1,0 +1,120 @@
+{
+  "unite": "Md€ 2026 par an, 2032. Formules en euros divisées par 10^9, sur exercice réel.",
+  "voies": [
+    "initiative",
+    "faculte"
+  ],
+  "regle": "Une seule occurrence par bénéficiaire, acte, payeur et exercice. Scénarios alternatifs. Chiffrage et transfert inconnus.",
+  "lignes": [
+    {
+      "id": "instruction",
+      "nature": "fonctionnement",
+      "payeur": "État et assemblée",
+      "formule": "dossiers × heures supplémentaires × coût horaire chargé",
+      "condition": "engagé dès les auditions, conserver le réalisé",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "négociation",
+      "nature": "fonctionnement",
+      "payeur": "État",
+      "formule": "missions × coût complet hors équipes déjà financées",
+      "condition": "conserver missions engagées même sans accord",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "contrôle",
+      "nature": "fonctionnement",
+      "payeur": "services et juridictions",
+      "formule": "recours × charge marginale hors instruction initiale",
+      "condition": "selon actes, litiges survivant à échéance",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "registre",
+      "nature": "investissement",
+      "payeur": "État",
+      "formule": "modules nouveaux réceptionnés × coût unitaire",
+      "condition": "uniquement si investissement décidé, conserver le livré",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "aide",
+      "nature": "transfert",
+      "payeur": "État",
+      "formule": "dossiers admissibles × aide nette des aides identiques",
+      "condition": "bloqué dans le cas initial, faculté sous base effective et crédits. Isoler tout paiement irrégulier constaté",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "reprise",
+      "nature": "recouvrement",
+      "payeur": "payeur initial",
+      "formule": "principal effectivement récupéré + intérêts recouvrés",
+      "condition": "seulement après paiement et titre de récupération, rapprocher du transfert en brut, sans recette anticipée",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "personnel",
+      "nature": "fonctionnement",
+      "payeur": "employeur public",
+      "formule": "jours effectivement remplacés × coût chargé additionnel",
+      "condition": "maintenir droits et engagements, aucun gain salarial imputé à un jour supprimé",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "réparation",
+      "nature": "transfert",
+      "payeur": "personne publique responsable",
+      "formule": "décisions exécutoires × indemnité moyenne hors droits déjà rétablis",
+      "condition": "subsiste après extinction si responsabilité reconnue",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "sanction",
+      "nature": "transfert",
+      "payeur": "État",
+      "formule": "forfait prononcé + jours dus × astreinte journalière",
+      "condition": "seulement sur décision applicable, distincte des réparations",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    },
+    {
+      "id": "couverture",
+      "nature": "financement",
+      "payeur": "budget du payeur",
+      "formule": "crédits nouveaux + redéploiements identifiés nets des emplois abandonnés",
+      "condition": "aucun arbitrage de financement, ne pas compter un redéploiement en recette",
+      "constant": null,
+      "realise": null,
+      "repli": null,
+      "transfert_budgetaire": null
+    }
+  ]
+}

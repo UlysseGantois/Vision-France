@@ -261,3 +261,36 @@ Reprise de `93b4420` sur base `8df777d`. Livraison dans le bundle `Visions-Franc
 V3-0 close et plan [V3-1](synthese/v3/PLAN_V3-1.md) approuvé. Six décisions de méthode. La question de la dernière chance est reformulée sans préférence imposée.
 Europe puis retraites et énergie. Profil `evaluateur-aveugle` et Neon sur contexte commun. Aucun changement de catalogue ni ouverture des 45 fiches externes.
 V3-1a reste non lancée, en attente d’une instruction distincte en nouvelle session.
+
+### 28 décembre 2026 · V3-1a · Livraison pilote Europe
+
+Depuis `0d7b04e`, bundle `Visions-France-V3-1a.bundle`. 6 cartes, 15 paires, 11 témoins et 8 lectures scellées. Jury SOLID en lecture, A_RENFORCER en activation.
+18 manifestes, 30 tests web, builds locaux et clavier 320/390/1440 réussis. R4 .02 inchangé, fiches externes fermées. Pas de publication ni V3-1b. Nouvelle décision humaine requise.
+
+### 28 décembre 2026 · Clôture V3-1a
+
+Le porteur valide [les deux arbitrages](synthese/v3/ARBITRAGES_V3-1a.md). Le guide compare à égalité les trois conduites après refus. La lecture par questions indépendantes montre le sacrifice, conserve l’accès aux visions et sépare compatibilité et simulation par ensembles complets.
+Le [mandat V3-1b](synthese/v3/PROMPT_V3-1b.md) ouvre l’examen symétrique de toutes les variantes. Trois à six variantes, guide ou recomposition sont envisageables. Le catalogue et P1–P4 restent gelés jusqu’à arbitrage après livraison. GO en attente. Aucun lancement, publication ni test externe. Bundle `Visions-France-V3-1a-cloture.bundle`.
+
+### 28 décembre 2026 · Remise pilote V3-1b
+
+Bundle cumulatif `Visions-France-V3-1b.bundle`, sur la clôture V3-1a `d11c7da`. Thèmes 06 puis 01 instruits hors catalogue. 8 avis CLI Codex/Neon, 6 cartes et 15 paires par lecture, 72 choix inchangés.
+629 tests Python, 30 tests web et deux builds réussis. Quatre visions proposées par thème. Deux arbitrages 06 ouverts.
+Remise pour arbitrage. Aucun changement de catalogue, activation ni passage en V3-2.
+
+### 29 décembre 2026 · Jalon de méthode V3-1c
+
+V3-1b livrée dans `ad1fc7a`. Deux arbitrages du thème 06 restent ouverts.
+Nouvelle méthode et mandat de test préparés hors catalogue pour 06, avec contrôle 01. Test en attente.
+Relecture V1 légère recommandée après essai. Aucun arbitrage de fond ni GO V3-2.
+Bundle `Visions-France-V3-methode.bundle`.
+
+### 29 décembre 2026 · Jalon V3-1c validé
+
+Jalon bundle `6344367`, après `5dd38b0`. Thèmes 06 puis 01, étape 0. 12 avis scellés Codex et Neon High, 21 cartes par thème, 18 manifestes.
+35 tests ciblés, tsc et Vite hors site validés. Restent à décider la place du plancher de pension, le traitement du reclassement infructueux, la portée de la maîtrise des barrages et la relecture des 16 autres thèmes.
+Aucun changement de catalogue ni V3-2. Bundle cumulatif `Visions-France-V3-1c.bundle`.
+
+### 29 décembre 2026 · Préparation V3-0C
+
+Après la livraison V3-1c (`3d0aecc`), le porteur approuve [les mises en situation](synthese/v3/PROMPT_V3-0C.md). Compléter 06 et 01 puis enchaîner les seize autres thèmes si aucun blocage, en commençant par 04, 08 et 16. Deux cas visés par thème et un troisième seulement sur justification. Campagne à lancer. Point humain avant V3-2. Bundle `Visions-France-V3-0C-preparation.bundle`.

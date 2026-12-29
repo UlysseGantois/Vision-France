@@ -1,0 +1,46 @@
+{
+  "date_go": "2026-12-28",
+  "portee": "Décisions éditoriales uniquement. Préférence citoyenne libre.",
+  "activation": false,
+  "publication": false,
+  "go_1b": false,
+  "decisions": [
+    {
+      "id": "REFUS",
+      "question": "Quelle place donner au dernier mot après refus dans la représentation européenne ?",
+      "options": {
+        "guide": "Conserver les entrées et ajouter une question transversale avec deux voies distinctes et un repère de droit constant. Aucun budget de plus.",
+        "vision": "Poursuivre la conception d’une vision complète avec branches explicites, sans confondre initiative et clause. Exiger une conduite précise, les conséquences pour les tiers et un chiffrage avant activation.",
+        "deux": "Instruire deux visions complètes. Justifier séparément leur autonomie hors du seul refus, leurs mécanismes et leurs financements.",
+        "reserve": "Conserver la seule note de limite. Le visiteur risque de confondre veto futur et contestation d’une règle existante."
+      },
+      "recommandation": "guide",
+      "motif": "Perte de choix réelle au retrait, conduite individuelle et champ de l’exception encore ouverts. Un signal sans tentative d’exécution ne permet pas de promettre le résultat.",
+      "preuves": [
+        "comparaison.md",
+        "pieces/conception.md",
+        "avis/codex/cap/lecture.md",
+        "avis/neon/cap/lecture.md"
+      ],
+      "choix": null
+    },
+    {
+      "id": "DECOUPAGE",
+      "question": "Quelles décisions rendre lisibles séparément à l’intérieur des visions ?",
+      "options": {
+        "questions": "Séparer en lecture mandat, élargissement, secours, consentement et substitution. Conserver coûts et conditions liés aux blocs d’origine.",
+        "groupes": "Distinguer surtout la réserve et le mandat. Maintenir le verrou d’adhésion avec la gouvernance en explicitant la convention.",
+        "ensembles": "Garder le parcours par ensembles entiers avec renvois vers les exceptions. Les combinaisons sont moins visibles."
+      },
+      "recommandation": "questions",
+      "motif": "Les mêmes citoyens peuvent accepter la priorité au sinistre le plus grave sans souhaiter une délégation diplomatique. Un même parc reste indisponible pour deux départs simultanés.",
+      "preuves": [
+        "comparaison.md",
+        "tables.json",
+        "pieces/comptes.md",
+        "demonstrateur.html"
+      ],
+      "choix": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+﻿# Migration à blanc et retour arrière
+
+[Plan commun et références de code](../../IMPACTS_V3-1.md) · [Familles et scénarios](annexe.md) · [Décisions ouvertes](arbitrages.json)
+
+## Trois opérations à distinguer
+
+| Action éventuelle | Entrées et sorties du catalogue | Traitement |
+|---|---|---|
+| Comparer six cartes dans le laboratoire | 0 et 0 | Conserver les quatre clés existantes. Identifiants de travail initiative et faculte limités au prototype. Aucune sélection importable. |
+| Créer une vision de priorité nationale avec deux modalités explicites | 1 et 0 | 73 visions, un thème à cinq. Soumettre séparément le choix du déclencheur et l’étendue des exceptions. Un seul bouton indifférencié rendrait le mandat ambigu. |
+| Créer deux visions séparées | 2 et 0 | 74 visions, un thème à six. Chacune doit justifier une vision extérieure complète, ses mécanismes et un budget autonome. Cela utiliserait une des deux places de sixième. |
+| Remplacer une vision par deux après scission | 2 et 1 | Le solde arithmétique masque une sortie. Décider du sort des exceptions et des choix liés, réviser la charte auparavant, conserver la clé archivée. |
+| Fusionner deux visions sous une nouvelle clé | 1 et 2 | Trois restantes sans autre opération. Incompatible avec le minimum actuel et la conservation des historiques. Toute reprise d’un droit doit être explicite. |
+
+Ces comptes partent de 72 pour chaque exemple isolé. Le plafond de neuf ajouts, sept thèmes étendus, deux sixièmes et 81 au total ne démontre ni l’utilité ni la faisabilité d’une entrée. La charte §§ 4 et 6, les validations et le plan d’extension publiable doivent évoluer ensemble si le porteur autorise une dérogation. Aucune des opérations simulées n’est exécutée.
+
+## Contrat de reprise proposé
+
+1. **Référence.** Conserver la version du catalogue, les clés, les empreintes des dossiers et les 72 choix de scénario avec conditions et ajustements. L’index [après démasquage](tables.json) donne la correspondance des pseudonymes et les sources. Les quatre clés publiées du thème 18 restent leurs propres successeurs. Aucun successeur automatique pour une hypothèse. Si une clé sort, archiver l’ancien texte, les droits maintenus ou perdus, coûts, recours, date et motif. Une fusion reçoit une clé neuve. Un ancien panier reste affichable à l’identique.
+2. **Lecture.** Enregistrer séparément les questions, domaines, périodes, autorités et actes. Ne pas confondre absence de choix, refus, lacune ou incompatibilité. Une combinaison est exploratoire jusqu’à validation de chaque conflit sur la même ressource au même instant. Avant tout remplacement, expliquer la perte, demander confirmation et permettre annulation. Aucun changement de programme par navigation.
+3. **Calcul.** Le panier actuel retient au plus une variante entière par thème. Un futur panier doit référencer des mécanismes versionnés et leurs conditions. Revoir Python, TypeScript, ventilation, solveur, graphe et corrections qui supposent des thèmes différents. Réconcilier un socle commun une seule fois puis les seuls coûts marginaux prouvés. Clé de rapprochement par actif ou prestation, population, assiette, période, payeur et périmètre. Sur trois options, vérifier l’union des lignes et réappliquer chaque correction une seule fois, sans addition des trois paires. Contrôler SEC01–SEC05 et DC01–DC02, bornes croisées, recettes, soldes et ventilation. Un poids doctrinal ne finance rien.
+4. **Dépendances.** Conserver D001–D113 et leurs clés métier. Proposer D114 et suivantes pour les nouveaux liens après examen des [comptes](pieces/comptes.json) dans les deux sens. Tester tout ajout contre toutes les dépendances actives, avec témoin de sélection complète. Distinguer compatibilité structurelle, faisabilité conditionnelle, impossibilité conjointe des conditions et impossibilité démontrée. Un accord inconnu ne suffit pas à prouver une impossibilité.
+5. **Recette avant activation.** Sur copie, tester permutations et cardinalités 3, 4, 5, 6 et 7, anciens exports, sélection vide, partielle, concurrente, triple, repli et restauration. Comparer les moteurs, toutes les alertes, ajustements, dépenses civiles et résultats publiés des 72 choix par identifiant. Un nouvel entrant ne crée aucun échéancier P1–P4. Contrôler les lecteurs, Panorama, Boussole, exports, compilateurs, archives et anciennes projections avant réemploi. Réexaminer toute attribution après autorisation. Geler la conception, exiger un jury SOLID puis un GO séparé pour le test réservé. Déclasser en diagnostic tout cas qui guide une correction.
+6. **Retour.** Ne basculer le pointeur de version qu’après sauvegarde vérifiée et rapprochement des écarts. Référence orpheline, coût non rapproché, perte de droits inexpliquée ou dérive d’un scénario bloquent la bascule. Restaurer alors ensemble le pointeur, les données, le moteur et les paniers de référence. Isoler les nouveaux choix sans les réinterpréter. Rejouer les contrôles d’identité avant réouverture.
+
+Les tests du pilote portent sur la conservation de la référence et l’exploration hors site. La migration effective, la conversion des paniers, la qualification politique et l’essai de retour d’un nouveau moteur restent à faire si une évolution est autorisée.

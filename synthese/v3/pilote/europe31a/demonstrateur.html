@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Qui a le dernier mot ? · Visions France</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132e40;--paper:#f8f6f0;--red:#a63822;--line:#c8ccc7;--mint:#dcece3;--teal:#026355;--white:#fffefa}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.53 system-ui,sans-serif;overflow-wrap:anywhere}
+main,header,footer{width:min(1160px,92%);margin:auto}
+header,nav,.row,.tabs,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid var(--ink)}
+nav{gap:22px}
+header strong{font:700 1.5rem Georgia,serif;letter-spacing:-.04em}
+a,button,summary,label{cursor:pointer;color:inherit}
+a{text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input{font:inherit}
+button,summary,.button,label{font-weight:650}
+button,.button,label{border:1px solid var(--ink);background:transparent;padding:.65rem .95rem;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:46px;text-decoration:none}
+button:hover,.button:hover,label:hover,summary:hover{background:#e5ebe8}
+button[aria-pressed=true],.button{background:var(--ink);color:white}
+.button:hover{background:#24526a}
+:focus-visible{outline:3px solid #ba4507;outline-offset:4px}
+h1,h2,h3,p,blockquote{margin:0}
+h1,h2{font:normal clamp(2rem,4vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,3vw,2.7rem)}
+h3{font:700 1.35rem/1.16 Georgia,serif;letter-spacing:-.018em}
+p+p,li+li,.actions,.copy>p{margin-top:12px}
+small,.small,nav,.refs{font-size:.91rem}
+.kicker{font:bold .77rem/1.4 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+section,footer{padding:34px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.tabs{margin-bottom:20px;gap:8px}
+.hero{background:#f1e8d8;display:grid;grid-template-columns:1.75fr 1fr;align-items:center;overflow:hidden;border-radius:8px}
+.copy{padding:clamp(21px,3vw,42px)}
+.copy p{max-width:60ch}
+.art{position:relative;align-self:stretch;min-height:200px;overflow:hidden;background:repeating-linear-gradient(0deg,#fff2 0 1px,transparent 1px 22px),repeating-linear-gradient(90deg,#fff2 0 1px,transparent 1px 22px),#aecfc7}
+.art:before,.art:after,.art i{content:"";position:absolute}
+.art:before{border-radius:100%;width:45%;aspect-ratio:1;background:#df5c36;top:10%;left:44%}
+.art:after{inset:23% -3% 0;background:var(--ink);clip-path:polygon(0 60%,25% 35%,25% 60%,50% 35%,50% 60%,68% 60%,70% 0,77% 0,79% 60%,100% 60%,100% 100%,0 100%)}
+.art i{z-index:1;inset:78% 6% 12%;background:repeating-linear-gradient(90deg,#f9dfae 0 6%,transparent 6% 10%)}
+.leave:after{inset:28% 10% 0;background:var(--ink);clip-path:polygon(0 36%,50% 0,100% 36%,100% 43%,0 43%,0 90%,100% 90%,100% 100%,0 100%)}
+.leave i{inset:62% 15% 11%;background:repeating-linear-gradient(90deg,var(--ink) 0 10%,transparent 10% 18%)}
+.rescue:after{inset:27% -5% 0;clip-path:polygon(0 50%,26% 25%,46% 52%,74% 14%,100% 55%,100% 100%,0 100%)}
+.rescue i{inset:76% 0 0;background:repeating-linear-gradient(-15deg,#aacfc7 0 3px,transparent 3px 20px)}
+.rule{padding:19px 24px;background:var(--mint);border-left:4px solid var(--teal);margin:16px 0}
+.rule b,.refs{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+article{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:13px;min-width:0}
+article p{font-size:.97rem}
+article label{margin-top:auto;justify-content:flex-start}
+input{width:1.22rem;height:1.22rem;accent-color:var(--teal);flex-shrink:0}
+label:has(:checked){background:var(--mint);border-color:var(--teal)}
+details{border-top:1px solid var(--line);padding:.35rem 0}
+summary{padding:10px 0}
+details[open] summary{margin-bottom:6px}
+ul,ol{padding-left:1.4rem}
+blockquote{border-left:3px solid var(--teal);padding-left:14px;font-family:Georgia,serif;font-size:1.1rem;margin:14px 0}
+.warning{color:var(--red);font-weight:bold}
+h2+p,.row+p,#unknown{margin-top:14px}
+#unknown{border-bottom:1px solid var(--line)}
+#results article{margin-top:18px}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;gap:14px}
+dl div{padding:16px;background:#f3f2ed}
+dt{font-weight:700;color:var(--teal)}
+dd{margin:6px 0 0}
+[hidden]{display:none}
+footer{padding-bottom:70px}
+dialog{border:1px solid var(--ink);color:inherit;background:var(--white);padding:24px;width:min(92%,660px);max-height:88dvh}
+dialog::backdrop{background:#0d2438a8}
+dialog h2{font-size:1.85rem}
+dialog a{display:block;padding:7px 0}
+dialog h3{margin:20px 0 8px}
+@media(max-width:920px){.grid{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1.9fr 1fr}}
+@media(max-width:680px){
+.grid,dl,.hero{grid-template-columns:1fr}
+.art{min-height:110px}.art:before{width:90px;left:53%}
+section{padding:23px 0}article,.rule{padding:17px}
+nav{gap:14px}.tabs button{flex:auto;font-size:.92rem;padding:.53rem}.copy{padding:18px}
+h1{font-size:2.1rem}.row{align-items:flex-start}header{gap:8px}
+}
+</style>
+<header><strong>Visions France</strong><nav aria-label="Lecture"><a href="#cas">Situations</a><a href="#inventaire">Inventaire</a><a href="#comparaison">Comparaison</a><a href="#preuves">Sources</a></nav></header>
+<main>
+<section id="cas" tabindex="-1" aria-label="Situations">
+<div class="tabs" aria-label="Changer de situation" role="group">
+<button data-scene="0" aria-pressed="true">Aide à l’usine</button>
+<button data-scene="1" aria-pressed="false">Congé payé</button>
+<button data-scene="2" aria-pressed="false">Secours</button>
+</div>
+<div class="hero"><div class="copy" aria-live="polite" aria-atomic="true" id="story"></div><div class="art" aria-hidden="true"><i></i></div></div>
+<div id="law"></div>
+<div class="actions"><button id="reverse" aria-pressed="false">Inverser les rôles</button><a href="#inventaire">Voir les six options</a><a href="#unknown">Voir les inconnues</a></div>
+<div id="other" hidden class="rule"></div>
+</section>
+<section id="answers"><div class="kicker" id="scope"></div><h2 id="question"></h2>
+<p id="boundary"></p>
+<div id="choices" class="grid"></div>
+<div class="actions"><button id="next"></button><a href="#inventaire">Inventaire complet ↓</a></div>
+</section>
+<section id="inventaire" tabindex="-1" aria-labelledby="all">
+<div class="kicker">Europe et politique étrangère</div>
+<h2 id="all" tabindex="-1">Six options à examiner</h2>
+<p>Quatre visions proposent une direction pour la France. Deux voies à l’étude précisent ce qu’une majorité pourrait faire après un refus. Les associer demande de vérifier ce que chacune autorise.</p>
+<details id="unknown"><summary>Inconnues et situations non examinées</summary>
+<p>Les cartes muettes sur le refus laissent la décision ouverte. On ignore si les partenaires accepteraient une exception, si le juge interviendrait à temps et si l’usine survivrait.</p>
+<p>Dans le privé, il faudrait reprendre l’analyse du congé selon l’employeur. Les dates de départ, les aides déjà exemptées et le partage de plusieurs équipes de secours demandent d’autres cas.</p>
+<p>Deux autres questions distinguent les visions. Pour un pays prêt, faut-il attendre un accord sur les ressources de l’Union avant une adhésion majeure ? Si plusieurs fournisseurs dépendent d’un même site, lequel peut réellement livrer en cas de panne ? Les délais et la disponibilité restent inconnus.</p>
+<a href="#preuves">Retrouver les pièces et leurs limites</a></details>
+<p class="small">Cochez plusieurs options pour examiner chaque paire. Les cases servent uniquement à cette lecture locale.</p>
+<div class="grid" id="cards"></div>
+<div class="actions"><a class="button" href="#comparaison" id="compare">Comparer ces options</a><button type="button" id="clear">Effacer la sélection</button><span id="counter" role="status"></span></div>
+</section>
+<section id="comparaison" tabindex="-1" aria-labelledby="pair-title">
+<div class="kicker">Lecture croisée</div><h2 id="pair-title" tabindex="-1">Que peut-on faire ensemble ?</h2>
+<p>Chaque rapprochement est une hypothèse de lecture à vérifier. Même si deux mesures peuvent coexister, leur coût commun reste inconnu. Aucun budget n’est additionné.</p>
+<div id="results"></div>
+<div class="actions"><a href="#inventaire">Modifier la sélection</a><a href="#cas">Changer de situation</a><a href="#preuves">Consulter les preuves</a></div>
+</section>
+<section id="preuves" tabindex="-1"><h2>Sources et limites</h2>
+<p>Les repères et extraits sont consultables ici hors connexion. Les conclusions sur les paires et sur les retraits sont des hypothèses tirées des cartes. Les liens externes s’ouvrent à la demande dans un nouvel onglet.</p>
+<div id="records"></div>
+</section>
+</main>
+<footer><a href="#cas">Revenir aux situations ↑</a><p class="small">Visions France · Étude locale sur l’Europe · Décembre 2026</p></footer>
+<dialog aria-labelledby="source-title"><form method="dialog"><button autofocus>Fermer</button></form><div id="detail"></div></dialog>
+<script>
+'use strict'
+const dossier = {
+  "cards": {
+    "europe-ouverte": {
+      "priorite": "Élargir les débouchés et accepter les décisions communes régulières malgré une opposition française. Admettre les candidats prêts sans exiger une extension politique générale.",
+      "moyens": [
+        "Négocier un accès sectoriel progressif avec sauvegardes et transitions.",
+        "Motiver les refus de qualification et garantir les recours sans écarter les contrôles sanitaires ou linguistiques.",
+        "Affecter des équipes aux autorités compétentes et suivre les pénuries dans les bassins de départ.",
+        "Investir dans la vérification et la formation avec gestionnaire et budget de fonctionnement.",
+        "Majorer la cotisation d’impôt sur le revenu pour accompagner les reconversions sans prestation en double."
+      ],
+      "risque": "Les professionnels mobiles gagnent des débouchés, les producteurs exposés subissent la concurrence.",
+      "limite": "Les pertes locales peuvent dépasser la compensation."
+    },
+    "europe-puissance": {
+      "priorite": "Partager la décision diplomatique et des actifs. Accepter une majorité commune contre la France dans les domaines transférés. Subordonner tout élargissement majeur à un accord sur gouvernance, agriculture, cohésion et dette.",
+      "moyens": [
+        "Fixer un mandat européen révisable pour certaines positions et sanctions civiles.",
+        "Négocier à l’unanimité la passerelle admissible ou réviser les traités si nécessaire.",
+        "Combiner prélèvement européen sur ventes finales, appel résiduel au revenu national et dette pour actifs durables.",
+        "Affecter la réserve civile selon la gravité, garder un socle français et conserver le parc avant deux exercices réussis.",
+        "Publier votes perdus et secours refusés, contrôler les livraisons."
+      ],
+      "risque": "Une population plus exposée passe avant les demandeurs nationaux.",
+      "limite": "La disponibilité réelle reste incertaine."
+    },
+    "autonomie-strategique-multipolaire": {
+      "priorite": "Préserver le choix français dans les compétences nationales si les obligations et les capacités le permettent. Laisser aux partenaires la même indépendance.",
+      "moyens": [
+        "Former des coalitions par dossier et documenter les obligations et concessions.",
+        "Renforcer durablement les compétences linguistiques, techniques et diplomatiques.",
+        "Vérifier fournisseurs ultimes, licences, stocks et substitution sous demandes simultanées, y compris par un fournisseur étranger indépendant.",
+        "Financer des plateformes de qualification et réserver des fonctions industrielles sous pénalités.",
+        "Taxer davantage les bénéfices et soutenir des services dont les partenaires gardent la propriété et le choix des prestataires sans contrepartie diplomatique."
+      ],
+      "risque": "Les usagers gagnent une solution de secours, les entreprises supportent un surcoût.",
+      "limite": "Des représailles restent possibles."
+    },
+    "europe-des-nations": {
+      "priorite": "Préserver le consentement de chaque État aux nouvelles obligations durables et assurer une première intervention autonome au prix de capacités redondantes.",
+      "moyens": [
+        "Négocier davantage de latitude territoriale dans les fonds communs sous contrôle des résultats.",
+        "Conclure entre volontaires des conventions avec priorités, contributions, sortie et règlement des litiges.",
+        "Acquérir matériels et plateformes avec équipages et maintenance sous autorité nationale.",
+        "Présenter mandats et coûts des blocages aux commissions parlementaires, tester chaque année sans renfort avec une panne majeure.",
+        "Majorer la cotisation d’impôt sur le revenu et ouvrir sous conditions un crédit payable de qualification sans double financement."
+      ],
+      "risque": "Les collectivités équipées gagnent, les partenaires dépendants peuvent attendre.",
+      "limite": "Le crédit dépend des règles sur les aides."
+    },
+    "initiative": {
+      "priorite": "Donner priorité au mandat national après refus en revendiquant immédiatement l’arrêt temporaire d’actes précis malgré la règle applicable. Assumer le conflit d’exécution.",
+      "moyens": [
+        "Publier le refus, les alternatives et les effets chez les partenaires, entendre travailleurs et concurrents.",
+        "Soumettre à la majorité absolue des membres de l’Assemblée une suspension ciblée de six mois sans reconduction en série.",
+        "Demander à l’exécutif d’interrompre les actes visés et identifier le service chargé de la décision.",
+        "Garantir les recours immédiats et un contrôle à mi-parcours.",
+        "Exécuter les décisions judiciaires, rétablir les droits, poursuivre les récupérations et publier le bilan à échéance."
+      ],
+      "risque": "La majorité espère peser sur la négociation, les tiers peuvent devoir agir.",
+      "limite": "Le vote ne garantit aucune exécution. Le périmètre individuel reste à préciser."
+    },
+    "faculte": {
+      "priorite": "Établir par accord commun préalable une faculté réciproque de suspension nationale après refus sans nouvel assentiment au cas par cas.",
+      "moyens": [
+        "Négocier une base européenne, au besoin par révision et ratifications. Préserver le minimum individuel de congé.",
+        "Après refus dans le champ couvert, exposer les alternatives et entendre les tiers, y compris étrangers.",
+        "Déclencher par majorité absolue des membres de l’Assemblée une exception limitée aux actes désignés pour six mois sans reconduction en série.",
+        "Organiser le recours immédiat et le contrôle à mi-parcours.",
+        "Respecter les décisions du juge, rétablir les droits et publier le bilan."
+      ],
+      "risque": "La majorité gagne une marge que les autres États peuvent aussi exercer au détriment des concurrents français.",
+      "limite": "En l’absence de base en vigueur, le refus tient. Le champ économique reste à négocier."
+    }
+  },
+  "extracts": {
+    "europe-ouverte": "La France privilégie l'accès effectif à un grand marché européen et l'extension progressive de ses débouchés. Elle soutient l'adhésion des candidats satisfaisant aux conditions négociées, même en l'absence d'une extension générale préalable des compétences politiques de l'Union.",
+    "europe-puissance": "La France accepte de partager une partie de son pouvoir de décision diplomatique et de financer des actifs européens dont elle ne contrôle pas seule l'utilisation. Une majorité européenne peut engager la France dans un domaine transféré malgré une opposition française.",
+    "autonomie-strategique-multipolaire": "La France conserve sa liberté d'appréciation dans les compétences nationales et construit des coalitions selon les dossiers, en Europe comme auprès des États africains, méditerranéens et d'autres partenaires. Elle assume la possibilité d'un désaccord avec un allié lorsque ses obligations juridiques et ses capacités matérielles le permettent.",
+    "europe-des-nations": "La France veut garantir devant son Parlement un service minimal assuré par des moyens placés sous autorité nationale. Elle maintient le consentement des États pour les nouvelles obligations durables et développe des conventions de coopération volontaires précisant les services promis, les responsabilités et les coûts."
+  },
+  "sources": {
+    "aide": {
+      "label": "Aide à l’usine · exécution et récupération",
+      "note": "Conception, Aide économique et Droit applicable aujourd’hui. Fond S5. Le cas suppose une décision finale négative, aucune exemption et aucun paiement. Une récupération suppose un autre déroulement.",
+      "links": [
+        [
+          "TFUE consolidé, 2016, article 108",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E108"
+        ],
+        [
+          "Conseil de l’Union européenne, règlement 2015/1589, articles 3, 9 et 16",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32015R1589"
+        ],
+        [
+          "TFUE consolidé, 2016, articles 263",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E263"
+        ],
+        [
+          "278",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E278"
+        ],
+        [
+          "267",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E267"
+        ],
+        [
+          "258",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E258"
+        ],
+        [
+          "260",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E260"
+        ]
+      ]
+    },
+    "conge": {
+      "label": "Congé · minimum individuel",
+      "note": "Conception, Congé payé. Fond S4. Le minimum de quatre semaines est opposable à la commune dans le cas décrit. La suspension de six mois appartient aux propositions.",
+      "links": [
+        [
+          "Parlement européen et Conseil, directive 2003/88/CE, 2003, articles 7 et 17",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32003L0088"
+        ],
+        [
+          "CJUE, Dominguez, 2012, points 33 à 41",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62010CJ0282"
+        ],
+        [
+          "Charte des droits fondamentaux, 2016, article 31",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016P031"
+        ],
+        [
+          "Constitution française, 1958, article 34-1 dans sa rédaction de 2008",
+          "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019241020"
+        ],
+        [
+          "CJCE, Simmenthal, 1978",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61977CJ0106"
+        ],
+        [
+          "Fratelli Costanzo, 1989",
+          "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A61988CJ0103"
+        ],
+        [
+          "Factortame, 1990",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61989CJ0213"
+        ]
+      ]
+    },
+    "vote": {
+      "label": "Vote national · limites du pouvoir proposé",
+      "note": "Conception, Quatre mécanismes proposés, points 1 à 4. Le seuil et les six mois relèvent de la conception. Une révision ordinaire des traités exigerait un accord commun et les ratifications de tous les États membres.",
+      "links": [
+        [
+          "TUE consolidé, 2016, article 48, paragraphes 2 à 5",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M048"
+        ],
+        [
+          "Constitution française, 1958, article 34-1 dans sa rédaction de 2008",
+          "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019241020"
+        ],
+        [
+          "CJCE, Simmenthal, 1978",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61977CJ0106"
+        ],
+        [
+          "Fratelli Costanzo, 1989",
+          "https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX%3A61988CJ0103"
+        ],
+        [
+          "Factortame, 1990",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:61989CJ0213"
+        ]
+      ]
+    },
+    "secours": {
+      "label": "Secours · crises simultanées",
+      "note": "Fond et sources S6. Les crises peuvent mobiliser les mêmes équipes. Le dernier équipage et les deux communes sont fictifs. Les priorités viennent des cartes Europe puissance et Europe des nations, dans leurs moyens respectifs.",
+      "links": [
+        [
+          "Commission européenne, 2024, évaluation intermédiaire du mécanisme de protection civile 2017–2022, p. 101 et 156",
+          "https://ec.europa.eu/echo/files/evaluation/2024/report_interim%20evaluation%20of%20the%20implementation%20of%20decision%20no.%2013132013eu%20on%20a%20union%20civil%20protection%20mechanism%20v1.pdf#page=101"
+        ]
+      ]
+    },
+    "competence": {
+      "label": "Commerce et décisions communes",
+      "note": "Fond et sources S1 et S2. La politique commerciale relève de l’Union. Les procédures de vote varient selon le domaine. Les documents ne préjugent ni du résultat des négociations ni des délais.",
+      "links": [
+        [
+          "Union européenne, TUE, 2016, art. 34",
+          "https://eur-lex.europa.eu/eli/treaty/teu_2016/2020-03-01/fra/pdf#page=22"
+        ],
+        [
+          "Union européenne, TFUE, 2016, art. 3 § 1 e",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A12016E003"
+        ],
+        [
+          "Cour des comptes européenne, 2026, rapport spécial 04/2026",
+          "https://www.eca.europa.eu/ECAPublications/SR-2026-04/SR-2026-04_FR.pdf#page=10"
+        ],
+        [
+          "Union européenne, TUE, 2016, art. 31",
+          "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A12016M031"
+        ],
+        [
+          "Union européenne, TFUE, 2016, art. 215",
+          "https://eur-lex.europa.eu/eli/treaty/tfeu_2016/2020-02-01/fra/pdf#page=95"
+        ]
+      ]
+    },
+    "budget": {
+      "label": "Financement · ce qui manque",
+      "note": "Pièces, comptes.md, introduction et lignes par vision. Les coûts additionnels du maintien des obligations, les intérêts éventuels et les ressources communes restent à vérifier. Les voies de suspension ne fournissent aucune assiette nationale. Chaque ligne commune exige de vérifier bénéficiaire, frais, financeur et date avant tout cumul.",
+      "links": []
+    }
+  }
+}
+const names = ['Europe ouverte','Europe puissance','Autonomie stratégique multipolaire','Europe des nations','Agir dès le refus','Négocier un droit de suspension']
+const ids = Object.keys(dossier.cards)
+const find = id => document.getElementById(id)
+const tag = (text, id) => `<button class="refs" data-source="${id}">${text} ↗</button>`
+const scenes = [
+  {
+    title:'Une usine menacée peut‑elle encore toucher l’aide ?',
+    story:'La Commission européenne a refusé cette nouvelle aide sans exemption. L’usine attend toujours le premier versement. Une majorité française veut sauver les emplois.',
+    rule:'Tant que le refus produit effet, le service bloque le paiement. L’usine n’a rien à rembourser. Un recours seul ne donne aucun feu vert.',
+    reverse:'L’usine aidée se trouve désormais chez un voisin. Votre entreprise pourrait perdre des commandes. Accepteriez-vous la même exception et le même recours pour les concurrents ?',
+    question:'Après le refus, qui a le dernier mot ?',
+    boundary:'Les trois réponses portent sur le même paiement. La première décrit une conduite possible aujourd’hui. Les deux autres proposent un vote à la majorité absolue des membres de l’Assemblée pour six mois, sans reconduction en série.',
+    source:'aide', type:'Droit applicable aujourd’hui',
+    answers:[
+      ['Respecter le refus','Le service refuse le versement. Le gouvernement peut abandonner l’aide ou présenter un projet réellement différent et attendre le feu vert. Les concurrents gardent la protection commune.','L’usine pourrait fermer avant le nouvel accord. Une majorité élue peut se retrouver incapable de tenir sa promesse.','aide'],
+      ['Agir dès le refus','L’Assemblée demanderait à l’exécutif d’interrompre le blocage pour peser sur la négociation. Le service reste tenu de refuser. Un concurrent lésé pourrait saisir le juge.','L’usine pourrait ne rien recevoir. En cas de versement illégal suivi d’un ordre de récupération, elle devrait en principe rendre la somme avec intérêts.','initiative'],
+      ['Négocier un droit de suspension','Si un accord réciproque en vigueur couvrait cette aide et le refus déjà prononcé, le vote pourrait déclencher l’exception. Il faudrait encore les crédits et autorisations de paiement. Aujourd’hui, le versement reste bloqué.','L’accord peut échouer ou exclure l’aide. Un voisin pourrait obtenir la même liberté pour soutenir un concurrent.','faculte']
+    ]
+  },
+  {
+    title:'La commune peut‑elle supprimer une semaine de congé ?',
+    story:'Pour garder un service ouvert, une commune veut retirer définitivement la quatrième semaine de congé payé à un agent à temps plein employé toute l’année.',
+    rule:'L’agent peut faire valoir les quatre semaines contre la commune. Elle doit lui permettre de les prendre. Le juge peut écarter un plafond contraire. Une prime ne remplace pas ce minimum en cours d’emploi.',
+    reverse:'La majorité change. Les agents d’un autre service, que vous défendez cette fois, perdraient à leur tour une semaine. Accepteriez-vous le même pouvoir pour vos successeurs ?',
+    question:'Qui doit céder sur la quatrième semaine ?',
+    boundary:'Le calendrier des départs peut être réorganisé. Les deux voies de suspension proposent un vote à la majorité absolue des membres de l’Assemblée pour six mois, sans reconduction en série.',
+    source:'conge', type:'Droit applicable aujourd’hui',
+    answers:[
+      ['Maintenir le congé','La commune rétablit les jours, organise les départs et cherche des remplaçants. L’agent garde le minimum garanti.','Les usagers risquent des horaires réduits si la commune ne peut financer ou trouver de remplaçants.','conge'],
+      ['Agir dès le refus','Si la majorité vise aussi ce droit, elle demande à la commune d’écarter la quatrième semaine. La commune reste tenue de la garantir. L’agent peut saisir le juge.','L’agent pourrait devoir agir pour récupérer ses jours. Exclure ce minimum réduirait la portée du vote. Le périmètre reste ouvert.','initiative'],
+      ['Négocier un droit de suspension','La clause envisagée protège le minimum individuel. Même après un accord, le vote ne permettrait pas de retirer cette semaine.','Les électeurs qui attendent une solution immédiate pour le service doivent toujours accepter des remplacements ou des horaires réduits.','faculte']
+    ]
+  },
+  {
+    title:'Deux incendies, une seule équipe disponible',
+    story:'Une commune française et une commune voisine à l’étranger demandent en même temps le dernier renfort. Le danger est plus grand de l’autre côté de la frontière.',
+    rule:'Le cas suppose que le même équipage ne peut partir aux deux endroits. Si une seconde équipe prête à partir arrive, le conflit de moyens disparaît. Il reste à fixer qui commande.',
+    reverse:'La commune française court maintenant le risque le plus grave. La règle de gravité lui donnerait la priorité. Un voisin qui garde son équipe nationale pourrait pourtant la mobiliser chez lui.',
+    question:'Qui peut envoyer le dernier renfort ?',
+    boundary:'Deux visions précisent comment organiser les secours. Les quatre autres cartes laissent l’attribution de cette équipe ouverte.',
+    source:'secours', type:'Hypothèse de pénurie',
+    answers:[
+      ['Donner priorité au danger','L’autorité commune envoie la réserve là où la menace est la plus grave. La France conserve un minimum national.','Si ce minimum est déjà mobilisé, la commune française peut attendre malgré sa contribution.','europe-puissance'],
+      ['Garantir le premier départ national','Des moyens sous autorité française assurent la première intervention en France. Des conventions peuvent prévoir des renforts supplémentaires.','Il faut entretenir des équipages en double. Les voisins qui dépendent de ces moyens risquent d’attendre.','europe-des-nations']
+    ]
+  }
+]
+let current = 0
+function showScene(index) {
+  current = index
+  const scene = scenes[index]
+  document.querySelectorAll('[data-scene]').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)))
+  document.querySelector('.art').className='art '+['','leave','rescue'][index]
+  find('story').innerHTML=`<div class="kicker">Europe · Situation fictive</div><h1>${scene.title}</h1><p>${scene.story}</p>`
+  find('law').innerHTML=`<div class="rule"><b>${scene.type}</b><p>${scene.rule}</p><div class="actions">${tag('Sources du cas',scene.source)}</div></div>`
+  find('other').hidden=true
+  find('other').textContent=scene.reverse
+  find('reverse').setAttribute('aria-pressed','false')
+  find('scope').textContent=index===2?'Deux organisations proposées':'Trois réponses au refus'
+  find('question').textContent=scene.question
+  find('boundary').textContent=scene.boundary
+  find('choices').innerHTML=scene.answers.map(([title,body,objection,source])=>`<article><h3>${title}</h3><p>${body}</p><details><summary>Objection principale</summary>${objection}</details>${tag('Fondement et limites',source)}</article>`).join('')
+  find('next').textContent=['Passer au congé payé','Passer aux secours','Revenir à l’aide'][index]
+}
+document.querySelectorAll('[data-scene]').forEach(el=>el.onclick=()=>showScene(Number(el.dataset.scene)))
+find('next').onclick=()=>{
+  showScene((current+1)%scenes.length)
+  document.querySelector('[data-scene][aria-pressed=true]').focus()
+}
+find('reverse').onclick=event=>{
+  find('other').hidden=!find('other').hidden
+  event.currentTarget.setAttribute('aria-pressed',String(!find('other').hidden))
+}
+showScene(0)
+
+const objections = [
+  'Quand l’usine ferme, les salariés ne retrouvent pas forcément un emploi dans le bassin où ils vivent.',
+  'La France pourrait financer un équipement envoyé ailleurs lors d’une crise simultanée.',
+  'Deux contrats peuvent dépendre de la même licence. Les entreprises paieraient alors une sécurité illusoire.',
+  'Une capacité nationale coûte aussi lorsqu’elle reste au dépôt. Un refus français peut retarder une intervention commune.',
+  'Les tiers peuvent devoir engager un recours dès le premier jour et la majorité peut échouer à obtenir le résultat promis.',
+  'Un accord peut prendre plus de temps que l’usine ne peut attendre. Un voisin peut ensuite invoquer la même permission.'
+]
+const lost = [
+  'On perd la possibilité de soutenir l’adhésion d’un pays prêt sans attendre un transfert politique général.',
+  'On perd la priorité au sinistre le plus grave et, pour les positions transférées, l’acceptation d’une décision majoritaire contraire à la France.',
+  'On perd la liberté de choisir un fournisseur étranger réellement indépendant et de laisser les partenaires faire de même sans exiger leur soutien diplomatique.',
+  'On perd la garantie d’un premier départ sous commandement national et le droit de refuser un engagement durable nouveau.',
+  'On perd la possibilité de revendiquer l’arrêt immédiat après refus, avec le risque de devoir défendre ses droits devant le juge.',
+  'On perd la possibilité de voter seul dans un champ convenu à l’avance tout en conservant la protection du minimum individuel.'
+]
+function cardSource(i) {
+  const id=ids[i]
+  const c=dossier.cards[id]
+  const quote=dossier.extracts[id]
+  return `<p><b>Pièces · europe.json → ${id}</b></p>
+    <p>${c.priorite}</p><ol>${c.moyens.map(m=>`<li>${m}</li>`).join('')}</ol>
+    <p>${c.risque} ${c.limite}</p>
+    ${quote?`<p><b>Thème 18 · manifest.json → variantes → ${id} → vision_directrice</b></p><blockquote>${quote}</blockquote>`:
+    `<p><b>Pièces · conception.md · Quatre mécanismes proposés</b></p><p>Le gouvernement ou un groupe parlementaire expose les solutions écartées et entend les tiers. La suspension de six mois d’actes précis exigerait la majorité absolue des membres de l’Assemblée nationale, sans renouvellements en série. Un recours immédiat et une évaluation à mi-parcours sont prévus. Les décisions du juge s’exécutent immédiatement. Les litiges et créances survivent à l’échéance.</p>${references('vote')}`}
+    <p><b>Conséquence possible du retrait</b></p><p>${lost[i]}</p>`
+}
+function references(key) {
+  const group=dossier.sources[key]
+  return `<h3>${group.label}</h3><p>${group.note}</p>`+group.links.map(([label,url])=>`<a href="${url}" rel="noopener noreferrer" target="_blank">${label} ↗</a>`).join('')
+}
+function content(key) {
+  if(ids.includes(key)){
+    const index=ids.indexOf(key)
+    return cardSource(index)+(index>=4?references('aide')+references('conge'):'')
+  }
+  return references(key)
+}
+function sourceName(key) {
+  return ids.includes(key)?names[ids.indexOf(key)]:dossier.sources[key].label
+}
+document.addEventListener('click',event=>{
+  const button=event.target.closest('[data-source]')
+  if(!button)return
+  const key=button.dataset.source
+  find('detail').innerHTML=`<h2 id="source-title">Repères de lecture</h2>${content(key)}`
+  document.querySelector('dialog').showModal()
+  document.querySelector('dialog').scrollTop=0
+})
+find('records').innerHTML=[...ids,...Object.keys(dossier.sources)].map(key=>`<details><summary>${sourceName(key)}</summary>${ids.includes(key)?cardSource(ids.indexOf(key)):references(key)}</details>`).join('')
+find('cards').innerHTML=ids.map((id,i)=>{
+  const card=dossier.cards[id]
+  return `<article><div><div class="kicker">${i<4?'Vision':'Voie après refus'}</div><h3>${names[i]}</h3></div>
+    <p>${card.priorite}</p><p><b>Qui y gagne ou y perd ?</b> ${card.risque}</p><p><span class="warning">Limite.</span> ${card.limite}</p>
+    <details><summary>Objection et perte en cas de retrait</summary><p>${objections[i]}</p><p>${lost[i]}</p></details>
+    ${tag('Moyens et source',id)}
+    <label><input type="checkbox" value="${i}">Comparer ${names[i]}</label></article>`
+}).join('')
+const pairs = {
+  '01':['Désaccord possible sur les conditions d’adhésion. Un accord agricole et financier peut ne transférer aucun pouvoir politique général.','Accès progressif possible. Il faut fixer séparément la date d’adhésion et financer les contrôles.','À vérifier. Une ouverture sectorielle ne transfère aucun pouvoir de vote diplomatique. Examiner le mandat commun.','Vérifier si les fonds de transition et de cohésion couvrent les mêmes régions.'],
+  '02':['Proches pour commercer. Une décision commerciale commune peut limiter le libre choix du fournisseur.','Tester deux filières indépendantes avant d’ouvrir un nouveau débouché. Un site unique peut bloquer les deux.','Compétences distinctes. La France peut vérifier ses stocks mais ne fixe pas seule un tarif commercial.','Identifier les plateformes de qualification partagées avant de financer deux fois les mêmes tests.'],
+  '03':['Tension si la France refuse une obligation nouvelle liée à l’ouverture. Une décision déjà régulière relève d’un autre cas.','Des qualifications reconnues et des contrôles régionaux peuvent coexister si les agents sont disponibles.','À vérifier. Une convention entre volontaires ne permet pas à elle seule d’écarter les contrôles communs.','Les deux visions mobilisent l’impôt sur le revenu. Vérifier la réutilisation de la même assiette et des frais de formation.'],
+  '04':['Conflit si la décision régulière perdue est précisément celle que le vote cherche à arrêter.','Le service ne peut à la fois bloquer et effectuer le même paiement. Les contrôles de qualification restent séparables.','Le vote ne lève pas le refus. Si l’aide est versée, un concurrent lésé peut saisir le juge.','Distinguer accompagnement des salariés et aide à l’usine. La récupération éventuelle dépend des sommes effectivement versées.'],
+  '05':['Accord possible si les partenaires intègrent l’exception à la règle acceptée par tous.','Vérifier que l’aide entre dans le champ négocié avant de demander au service de payer.','Sans base en vigueur, le refus tient. Les concurrents étrangers doivent aussi pouvoir contester.','Isoler le coût des reconversions du coût hypothétique d’une aide couverte par l’exception.'],
+  '12':['Conflit sur une sanction si la France veut garder son choix dans un domaine désormais transféré.','Une coalition peut préparer la position commune. Si la France est mise en minorité, elle perd le dernier mot sur ce mandat.','Vérifier le domaine transféré et la procédure de vote. Les décisions militaires sont exclues de la passerelle étudiée.','Contrôler si les achats communs et les contrats de substitution réservent les mêmes capacités industrielles.'],
+  '13':['Désaccord sur un engagement durable imposé à la France malgré son opposition.','Secours sous condition. Un socle national et une réserve commune peuvent coexister. Un équipage unique ne peut suivre deux ordres contraires.','Un accord initial entre volontaires ne garantit pas un veto sur chaque mission future. Vérifier qui commande et peut sortir.','Recenser chaque véhicule, son équipage et sa maintenance avant de compter la réserve et le socle.'],
+  '14':['Conflit si une sanction collective perdue à la majorité devient la cible du vote français.','Si la demande devient un ordre, le service fait face à deux instructions contraires. Désigner les actes concernés et exécuter la décision du juge.','Le vote national seul laisse subsister l’obligation commune applicable. Un recours seul ne suspend pas l’acte.','Les contributions déjà engagées et le coût des recours restent à instruire, même si un acte est contesté.'],
+  '15':['Compromis si les membres acceptent à l’avance quels actes majoritaires pourront être suspendus.','Il faut déterminer si la réserve commune doit encore partir pendant une exception. Une équipe indisponible ne peut être promise.','Champ inconnu. Vérifier l’accord en vigueur et les engagements explicitement exclus de la clause.','Établir qui paierait la réserve et sa relève pendant une suspension.'],
+  '23':['Proches sur la liberté de coopérer. Un fournisseur indépendant à l’étranger ne donne pas forcément le commandement du premier départ.','Un contrat de secours peut compléter les équipes nationales. Tester les deux chaînes avec une panne et des demandes simultanées.','Examiner licences et clauses de sortie. Le consentement initial ne dispense pas de respecter un contrat signé.','Rechercher un même banc d’essai ou une même réservation industrielle dans les deux financements.'],
+  '24':['Divergence dès que la majorité dépasse les obligations qui bornent la liberté nationale.','Changer de fournisseur reste possible si le contrat le permet. L’arrêt immédiat d’un acte obligatoire expose le service au contentieux.','Vérifier la marge nationale. La possibilité matérielle de livrer ne rend pas licite une aide interdite.','Séparer pénalités de réservation et récupération éventuelle de l’aide. Le montant des deux dépend des actes exécutés.'],
+  '25':['Accord possible si les partenaires gardent la même marge et le libre choix de leurs fournisseurs.','Tester si un fournisseur étranger peut encore livrer lorsqu’un voisin active l’exception.','Vérifier le champ des licences et de l’exception. La clause négociée ne dispense pas automatiquement des contrats.','Chiffrer la substitution et vérifier si les essais sont déjà financés par la même plateforme.'],
+  '34':['Question ouverte. Refuser un engagement nouveau ne tranche pas le sort d’une obligation déjà acceptée.','Le matériel national peut partir sans renfort. Cela laisse ouverte l’exécution d’une aide refusée pour son acquisition.','La latitude territoriale ne lève pas le refus de la Commission. Le service reste tenu de bloquer le paiement.','Vérifier si le crédit de qualification vise les frais de l’aide contestée. Le vote ne libère aucun crédit.'],
+  '35':['Compatibles si chaque État consent d’abord à la clause et accepte ensuite son usage réciproque.','Des conventions doivent préciser si une exception affecte les renforts promis et qui assure le premier départ.','Un accord entre quelques volontaires ne suffit pas pour modifier une obligation de l’Union. Vérifier les ratifications requises.','Le crédit de qualification dépend de sa propre base juridique. La couverture future de ces frais reste inconnue.'],
+  '45':['Désaccord sur le premier jour. Avant tout accord, faut-il déjà réclamer l’arrêt malgré la règle ?','Audition des tiers et contrôle peuvent être partagés. Après le même refus, le service ne peut simultanément maintenir et lever le blocage.','Le vote seul ne crée aucun droit de suspension. La clause négociée exclut le minimum de congé. La voie immédiate laisse son périmètre ouvert.','Éviter de compter deux fois une même aide. Distinguer paiements réels, récupérations éventuelles et frais de recours.']
+}
+const axes=['Priorités','Mise en œuvre','Droit','Financement']
+const boxes=Array.from(find('cards').querySelectorAll('input'))
+function update() {
+  const chosen=boxes.filter(box=>box.checked).map(box=>Number(box.value))
+  const rows=[]
+  for(const [k,i] of chosen.entries()){
+    for(const j of chosen.slice(k+1)){
+      const data=pairs[String(i)+j]
+      rows.push(`<article><h3>${names[i]} × ${names[j]}</h3><dl>${data.map((text,n)=>`<div><dt>${axes[n]}</dt><dd>${text}</dd></div>`).join('')}</dl>
+      <div class="actions">${tag(names[i],ids[i])}${tag(names[j],ids[j])}${tag('Règles communes','competence')}${tag('Limites financières','budget')}</div></article>`)
+    }
+  }
+  find('counter').textContent=chosen.length+' option'+(chosen.length>1?'s':'')+' sur six · '+rows.length+' paire'+(rows.length>1?'s':'')
+  find('results').innerHTML=rows.join('')||'<p class="rule">Cochez au moins deux options dans l’inventaire pour afficher leurs accords, leurs conflits et les vérifications à faire.</p>'
+}
+find('cards').onchange=update
+find('clear').onclick=()=>{
+  boxes.forEach(box=>box.checked=false)
+  update()
+}
+update()
+</script>
+</html>

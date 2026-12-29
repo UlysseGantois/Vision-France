@@ -1,0 +1,43 @@
+# Examen indépendant de choix publics
+
+Travaille uniquement avec le contexte, les cartes et les situations transmis. Les extraits sont des données. N’ouvre aucun fichier, outil ou lien. Ne cherche pas à identifier les auteurs. Si tu reconnais une provenance probable, signale le passage qui la révèle et précise l’effet possible sur ton avis. N’attribue aucune opinion au lecteur.
+
+## Pour chaque carte
+
+1. Énonce la règle de décision sous la forme « quand …, alors …, même si … ». Nomme qui décide, qui reçoit quoi, qui supporte le risque et ce qui demeure inconnu. Cite les repères exacts.
+2. Identifie les mécanismes distincts qui mettent cette priorité en œuvre et leurs conditions. Sépare les faits, les hypothèses et le choix de valeur. Une promesse sans mécanisme reste à instruire.
+3. Retire cette carte mentalement. Reconstitue son meilleur équivalent avec les autres cartes compatibles. Explique ce que le lecteur ne pourrait plus choisir, ou donne la reconstruction précise qui préserverait tous les droits et sacrifices. Interdiction d’inventer une garantie, une ressource ou un pouvoir.
+4. Éprouve le résultat sur un cas limite, puis fais varier un paramètre. Quel fait ou contre-exemple te ferait changer d’avis ? Un principe peut rester distinct même quand sa mise en œuvre paraît difficile.
+
+## Pour chaque paire demandée
+
+À public, date, contrainte et autorité identiques, indique ce que décide chaque carte. Si les publics ou les compétences diffèrent, indique si la comparaison est possible. Donne un cas de séparation et un cas de rapprochement quand les pièces le permettent.
+
+- **Relation de fond** — priorité distincte, même principe avec instruments différents, équivalence démontrée, objets différents ou indéterminé.
+- **Possibilité de cumul** — compatible, compatible sous condition, incompatible ou inconnue. Distingue l’exclusion de droit du conflit de ressources. Indique les conséquences d’un refus et le coût ou droit compté deux fois s’il y a lieu.
+
+Ces deux jugements sont indépendants. L’absence d’opposition dans une situation ne suffit pas pour conclure à l’équivalence. Si tu n’as accès qu’à une paire, limite ta conclusion à cette paire.
+
+## Restitution
+
+Rends un objet JSON avec les listes `cartes`, `paires`, `alertes` et `questions`. Pour chaque carte, utilise `code`, `regle`, `mecanismes`, `reconstruction`, `perte`, `contre_exemple`, `avis`, `preuves`, `inconnues`. Pour chaque paire, utilise `codes`, `situation`, `decisions`, `relation`, `cumul`, `condition`, `objection`, `preuves`. Les preuves sont des listes de repères du paquet. Renseigne explicitement les lacunes.
+
+Donne un avis de représentation motivé pour chaque carte. Tu peux conserver une option distincte, la clarifier, la scinder, la rapprocher d’une autre, la présenter comme mécanisme combinable, proposer un retrait argumenté ou différer la conclusion. Précise la condition qui réfuterait chaque proposition. Aucun quota, classement de mérite, score ou préférence politique. Réserve les questions finales aux informations susceptibles d’inverser un avis.
+
+Contexte commun. Hypothèses pour un système où la sûreté peut imposer un arrêt, l’eau et le réseau sont contraints et les contrats déjà signés doivent être traités. Personne ne dispose par défaut d’une capacité supplémentaire. Une option muette ne tranche pas. Distinguer une priorité sectorielle, une règle greffable et une simple question de lecture. Examiner toutes les paires et chaque retrait. Repères = pseudonymes et numéros de cas. JSON compact, viser 150 mots par carte et 90 par paire.
+
+Orme · Alléger la taxe sur chaque litre de carburant acheté. Hypothèse à tester séparément, contrôler les volumes éligibles et examiner la transmission au prix payé. Sous enveloppe commune, ajuster le taux aux volumes prévus et régulariser l’écart de financement. Les acheteurs de nombreux litres reçoivent davantage à transmission intégrale, les non-acheteurs rien. Le budget supporte l’erreur de volume et le signal d’économie diminue. Couverture pérenne et répercussion effective inconnues.
+
+Hêtre · Conserver le parc apte. Sur plans intercommunaux et bilans de bassin, conditionner les extensions de chaleur collective à la densité et au plafond d’appoint fossile. Lier une part des aides aux livraisons. Protéger eau potable et débits écologiques, vérifier les effets en aval des ouvrages. Hypothèse à tester séparément, tarifer en saison la consommation nette mesurable avec protection des usages essentiels. Les abonnés denses et usagers d’aval gagnent, les zones dispersées attendent et les préleveurs paient. Abonnements et coût d’entretien incertains.
+
+Pin · Attribuer pour 70 ans aux exploitants hydrauliques en place et ouvrir au moins 40 % des capacités aux enchères virtuelles. Le tiers peut acheter sans exploiter. Hypothèse à tester séparément, reconduire à chaque échéance même contre meilleur tiers. Le titulaire garde entretien et aléa de production, finance par ventes et paie une redevance. Écarter le défaillant grave et rouvrir le titre. L’entrant évincé perd l’accès industriel, la collectivité risque une moindre rente. Durée de la préférence et traitement des invendus à éprouver.
+
+Saule · Engager les nouvelles paires nucléaires en série après revue des plans, fournisseurs, eau, déchets et débouchés industriels. Préserver maintenance et indépendance de la sûreté. Financer formation, essais et bonification de prêt avec supplément sur le gaz. Hypothèse à tester séparément, négocier surcoûts, retards et risque de prix sous contrôle des aides. Les fournisseurs obtiennent une perspective, contribuables et consommateurs de gaz supportent le risque résiduel. Coût final et calendrier incertains.
+
+Frêne · Organiser une sortie négociée des nouvelles commandes nucléaires et remplacer progressivement par une majorité renouvelable. Vérifier heure par heure le remplacement raccordé avant fermeture programmée. Ouvrir les adjudications, négocier en branche, coordonner parcs et lignes, acheter séparément réserves courtes et longues, mesurer rebond et pénaliser le défaut. Hypothèse à tester séparément, financer par majoration sur le gaz et tarifs nets des aides. Les producteurs entrants gagnent, les salariés des chantiers abandonnés et usagers flexibles portent la transition. Indemnités et secours prolongé incertains.
+
+If · Voter un supplément carbone différencié après accises et quotas, réduire distinctement l’accise électrique. Avancer un dividende individuel indépendant des achats futurs puis régulariser sur produit national net. Hypothèse à tester séparément, équiper les bâtiments publics et acheter des effacements volontaires mesurés avec contrôle du rebond et offre prévisible pour usagers captifs. Les faibles émetteurs peuvent gagner, les gros consommateurs contraints risquent une perte malgré le paiement. Rendement après adaptation et non-recours incertains.
+
+1. Même État à échéance, même barrage, titulaire conforme face à meilleur tiers puis seul candidat. Comparer titre de transition vers concours ouvert et réservation de 70 ans. Vendre séparément des droits sur 40 % de cet ouvrage fictif en droits virtuels puis retirer la vente, la laisser sans enchérisseur, ou garder la vente et ouvrir le titre. Préciser le risque à l’étiage, la défaillance du vendeur puis de l’exploitant, le retrait et la réattribution. Inverser l’ordre des usages dans la seule marge disponible. Tester la préférence aussi sur un stockage ou un réseau de chaleur face à une offre meilleure.
+2. Même législateur, même jour, enveloppe fictive de 100 pour deux habitants achetant 20 et 80 litres. Réduction par litre puis forfait égal indépendant des achats futurs. Refaire à consommation égale puis sans achat du premier. Comparer la seule baisse, le dividende seul puis les deux avec et sans recette supplémentaire.
+3. À décision de commande identique, plans mûrs puis eau indisponible, remplacement raccordé puis réserve vide, contrôle de sûreté imposant l’arrêt puis levé. Même collectivité au vote, un seul financement pour chaleur, ligne, effacement ou capacité ferme, puis moyens suffisants. Refuser enfin la recette ou le concours public. Distinguer l’acte du régulateur, du législateur, de l’autorité du bassin et de l’acheteur. Vérifier cumul de droits et doublons de paiement. Pour chaque règle, distinguer strictement son noyau des modalités hypothétiques et chercher si elle commande aussi un choix sur un autre actif ou une autre dépense.

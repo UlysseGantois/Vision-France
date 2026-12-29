@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qui doit la différence ? · Travail et retraites</title>
+<style>
+  :root { color-scheme:light; --papier:#faf9f5; --encre:#14233c; --action:#174bbe; --filet:#d4dae2; --second:#506078 }
+  @media (prefers-color-scheme:dark) {
+    :root { color-scheme:dark; --papier:#111a29; --encre:#f3f4f6; --action:#96bbff; --filet:#394860; --second:#b7c4d7 }
+  }
+  * { box-sizing:border-box }
+  body { margin:auto; padding:16px clamp(16px,4vw,48px) 64px; max-width:1280px; background:var(--papier);
+         color:var(--encre); font:1rem/1.55 system-ui,sans-serif; overflow-wrap:anywhere }
+  header, nav, .choix { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center }
+  header { justify-content:space-between; border-bottom:1px solid var(--encre) }
+  header strong { font: bold 1.4rem Georgia,serif }
+  h1,h2,h3,p { max-width:68ch; margin:.6em 0 }
+  h1,h2,h3 { font-family:Georgia,serif; line-height:1.16 }
+  h1 { font-size:clamp(2rem,4vw,3.2rem) }
+  h2 { font-size:1.8rem }
+  h3 { font-size:1.45rem }
+  p { font:1.15rem/1.65 Georgia,serif }
+  small { font-size:.9rem; color:var(--second) }
+  a,button,label { display:inline-flex; align-items:center; min-height:44px; cursor:pointer; color:var(--action) }
+  a { text-underline-offset:4px }
+  button { font:inherit; text-align:left; background:transparent; padding:8px 12px; border:1px solid var(--action) }
+  button[aria-pressed=true] { color:var(--papier); background:var(--action) }
+  :focus-visible, [tabindex="-1"]:focus { outline:3px solid var(--action); outline-offset:3px }
+  .saut:not(:focus) { position:absolute; left:-10000px }
+  .grille { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 36px }
+  section, article, footer { border-top:1px solid var(--filet); margin-top:24px; padding-top:12px }
+  article { margin-top:12px }
+  #lecture { border-left:4px solid var(--action); padding-left:16px; margin-top:18px }
+  fieldset { border:0; margin:0; padding:0; min-width:0 }
+  label { gap:12px }
+  input { width:20px; height:20px; flex:none; accent-color:var(--action) }
+  @media (max-width:760px) {
+    .grille { grid-template-columns:1fr }
+    p { font-size:1.08rem }
+    .choix button { width:100% }
+  }
+</style>
+<a href="#cas" class="saut">Aller au cas</a>
+<header><strong>Visions France</strong><small>06 · Travail et retraites · Essai hors site</small>
+  <nav aria-label="Lecture"><a href="#inventaire">Inventaire des visions</a><a href="#methode">Méthode et sources</a></nav>
+</header>
+<main>
+  <h1 id="cas" tabindex="-1">Qui doit la différence ?</h1>
+  <p>Une salariée a déjà fait calculer ses deux retraites. Sa carrière est complète, son taux plein acquis. Les caisses lui versent 60 et 39 par mois, minima acquis compris. Elle reçoit donc <strong>99 pour un seuil envisagé de 100</strong>.</p>
+  <small>Exemple fictif en unités mensuelles brutes. Les quatre projets du catalogue et les hypothèses étudiées ici décrivent des choix politiques. Ce guide ne crée aucun droit ni flux financier.</small>
+  <h2>Que peut-elle demander à sa caisse ?</h2>
+  <div class="choix" id="situations" role="group" aria-label="Examiner un cas">
+    <button>99, 100 ou 101</button><button>Deux régimes et des soins</button><button>Un autre âge</button>
+    <button>Un reclassement échoue</button><button>La dernière place</button><button>Une seule dépense possible</button>
+  </div>
+  <div id="lecture" aria-live="polite" aria-atomic="true">
+    <h3>Les deux caisses ont déjà ouvert ses droits</h3>
+    <p>Elle conserve les 99. Aucune des quatre visions ne désigne une caisse tenue d’ajouter exactement l’unité manquante. Pour comparer une moyenne et une garantie personnelle, ouvrez le cas « 99, 100 ou 101 ».</p>
+  </div>
+  <nav aria-label="Après le cas"><a href="#inventaire">Voir les quatre visions</a><a href="#methode">Vérifier le raisonnement</a></nav>
+
+  <section aria-labelledby="inventaire">
+    <h2 id="inventaire" tabindex="-1">Inventaire des quatre visions du catalogue</h2>
+    <nav id="entrees" class="grille" aria-label="Entrée directe par vision">
+      <a href="#temps">Semaine de 32 heures et maîtrise des horaires</a>
+      <a href="#depart">Retraite à 62 ans financée par la répartition</a>
+      <a href="#poste">Vie active prolongée et retraite professionnelle</a>
+      <a href="#revenu">Continuité de revenu entre deux emplois et progression salariale</a>
+    </nav>
+    <div class="grille" id="visions">
+      <article id="temps" tabindex="-1">
+        <h3>Semaine de 32 heures et maîtrise des horaires</h3>
+        <p><strong>Les salariés gagnent du temps. Les cotisants et les entreprises à faible marge en supportent le coût.</strong> Sans relève, les équipes risquent une charge accrue et les usagers une fermeture.</p>
+        <p>Réduire l’horaire par paliers, maintenir le salaire mensuel au minimum salarial et négocier au-dessus. Prévenir les équipes, laisser aux temps partiels le choix des heures ou de la quotité et reprendre l’aide si les heures supplémentaires remplacent régulièrement les heures libérées.</p>
+        <p><strong>Conditions.</strong> Vérifier les plannings et les remplaçants qualifiés par service. Financer les équipements et les relèves sur la paie privée et les distributions avec une couverture du besoin résiduel. Suivre heures réelles et salaire.</p>
+        <a href="conception.md#les-quatre-choix-du-thème-06">Examiner l’objection sur les horaires</a>
+      </article>
+      <article id="depart" tabindex="-1">
+        <h3>Retraite à 62 ans financée par la répartition</h3>
+        <p><strong>Les assurés partent plus tôt. Les actifs et employeurs cotisent davantage.</strong> L’équipe peut perdre une compétence avant la relève et une carrière courte garder une petite pension.</p>
+        <p>Avancer par paliers l’ouverture jusqu’à 62 ans, préserver les exceptions plus favorables et réduire de quatre trimestres la durée requise au taux plein. Reconnaître jusqu’à huit trimestres de soins après déduction des périodes déjà validées.</p>
+        <p><strong>Conditions.</strong> Justifier les soins et rapprocher les périodes. Prélever sur la paie et les fractions supérieures de pensions et de revenus du capital. Vérifier la recette après départs, puis distinguer date, taux et montant.</p>
+        <a href="conception.md#les-quatre-choix-du-thème-06">Examiner l’objection sur la pension</a>
+      </article>
+      <article id="poste" tabindex="-1">
+        <h3>Vie active prolongée et retraite professionnelle</h3>
+        <p><strong>Les salariés qui gardent leur poste accumulent des droits. Les autres risquent des mois sans salaire ni pension.</strong> Actifs et employeurs cotisent davantage. Les affiliés assument le risque de placement.</p>
+        <p>Reporter l’ouverture selon deux tiers des gains positifs de longévité avec préavis et plafonds. Maintenir les dérogations, adapter les postes et instruire le reclassement. Partager la cotisation professionnelle, rendre l’épargne portable et plafonner les frais.</p>
+        <p><strong>Conditions.</strong> Documenter les expositions, mobiliser la médecine du travail et financer les équipements et le crédit dégressif aux bas salaires avant les économies. Vérifier le salaire conservé et les droits nets de frais.</p>
+        <a href="conception.md#les-quatre-choix-du-thème-06">Examiner l’objection sur le reclassement</a>
+      </article>
+      <article id="revenu" tabindex="-1">
+        <h3>Continuité de revenu entre deux emplois et progression salariale</h3>
+        <p><strong>Les personnes en transition gagnent des mois de revenu. Les employeurs qui multiplient les ruptures et ceux qui perdent des allègements paient davantage.</strong> Ils pourraient sélectionner plus strictement à l’embauche.</p>
+        <p>Réviser les allègements autour des promotions, moduler les contributions selon les ruptures et mutualiser des contrats à jours payés garantis. Après rupture ou reconversion admise, compléter les ressources selon le salaire antérieur dans des limites fixées, cinq mois sur douze au plus.</p>
+        <p><strong>Conditions.</strong> Vérifier les prestations déjà versées et les formations disponibles. Financer sur la paie privée et mesurer le salaire de reprise. Les derniers mois de recherche peuvent rester à découvert.</p>
+        <a href="conception.md#les-quatre-choix-du-thème-06">Examiner l’objection sur la reprise</a>
+      </article>
+    </div>
+    <a href="#inventaire">Revenir à l’inventaire</a>
+  </section>
+  <section aria-labelledby="cumul">
+    <h2 id="cumul" tabindex="-1">Quelles décisions peuvent coexister ?</h2>
+    <fieldset>
+      <legend>Comparer deux visions ou plus. La sélection reste sur cette page.</legend>
+      <div class="grille">
+        <label><input type="checkbox" value="temps">Semaine de 32 heures</label>
+        <label><input type="checkbox" value="depart">Retraite à 62 ans</label>
+        <label><input type="checkbox" value="poste">Vie active prolongée</label>
+        <label><input type="checkbox" value="revenu">Continuité de revenu</label>
+      </div>
+    </fieldset>
+    <p id="statut" role="status">Aucune vision sélectionnée.</p>
+    <button id="comparer">Comparer ces visions</button>
+    <button id="effacer">Effacer la comparaison</button>
+    <h3 id="conditions" tabindex="-1">Conditions avant toute simulation</h3>
+    <div id="paires"></div>
+    <p><strong>Simulation réservée aux ensembles complets et réconciliés.</strong> Fixer une règle par génération et dérogation, vérifier les bénéficiaires, les mois et les paies communes, les compétences disponibles et le financement de chaque engagement. Aucune combinaison de cet essai n’a franchi ces contrôles.</p>
+    <p>Le guide ne change ni panier, ni droits, ni flux. Aucun montant de programme ne découle de la comparaison.</p>
+    <a href="#inventaire">Retour à l’inventaire</a>
+  </section>
+</main>
+<footer>
+  <h2 id="methode" tabindex="-1">Méthode et sources</h2>
+  <p>Les exemples isolent une décision à la fois. La garantie, son rang de financement et le départ après échec du reclassement sont des hypothèses de conception hors catalogue. Le traitement des périodes assimilées, la recette nécessaire et le retour effectif à l’emploi restent à instruire.</p>
+  <nav aria-label="Pièces locales">
+    <a href="conception.md">Conception, objections et sources datées</a>
+    <a href="cas.txt">Cas fictifs et limites</a>
+    <a href="comptes.md">Comptes et dépendances par vision</a>
+    <a href="../../../../themes/06-travail-retraites/manifest.json">Catalogue du thème 06</a>
+    <a href="#inventaire">Retrouver l’inventaire</a>
+  </nav>
+</footer>
+<script>
+  const situations = [
+    ['Une moyenne de 100 peut laisser une pension à 99',
+     'Avec deux pensions individuelles de 99 et 101, la moyenne atteint 100. Ce seul objectif laisse la première personne à 99. Un minimum de ressources du ménage, comme le minimum vieillesse, demande aussi de connaître la situation du couple et les autres ressources.',
+     'Hypothèse individuelle hors catalogue. À carrière complète et taux plein, la caisse coordinatrice additionne les pensions personnelles obligatoires, minima acquis compris. À 99, 100 et 101, elle verse respectivement 1, 0 et 0. Le complément vaut la différence positive avec 100. Sous le seuil, chaque unité de pension gagnée réduit le complément d’autant.'],
+    ['Deux régimes, une seule différence',
+     'Hypothèse hors catalogue. À durée complète, 60 + 39 et une pension unique de 99 donnent le même complément de 1. La caisse coordinatrice confirme les deux lignes, paie une seule fois et notifie le calcul. La salariée peut demander rectification avec pièces, puis saisir l’instance de recours indiquée.',
+     'Rapprocher les fractions de carrière sans compter deux fois une période commune. Si un trimestre manque, la personne reste exclue. Si un trimestre de soins validé comble ce manque, elle entre dans la garantie. Si ce trimestre figure déjà au relevé, elle ne le gagne pas une seconde fois.'],
+    ['À pension identique, la première date peut changer',
+     'Même assurée sans dérogation, durée complète dans les deux projets. À 62 ans au terme des paliers, la voie du départ avancé permet de liquider. Si la règle de longévité impose un âge supérieur, la caisse attend. Une hausse de longévité peut décaler la date dans les limites prévues. Une stabilité sans gain sur la référence ne produit aucun report supplémentaire.',
+     'À garantie identique, une fois les droits ouverts à 99, le complément hypothétique vaut 1 dans les deux calendriers. Avant ouverture, il ne finance aucun mois d’attente. Une dérogation commune peut aligner les dates. À date inchangée, retirer la garantie laisse 99.'],
+    ['Sans offre, qui peut autoriser le départ ?',
+     'Après formation, la salariée reste sous tous les seuils. Dans la vision de vie active prolongée, l’employeur examine sous trois mois adaptation, reclassement ou départ dérogatoire avant rupture pour inaptitude, sauf urgence médicale. Même après échec du reclassement, la caisse ne peut lui accorder la liquidation sur ce seul motif. Une transition admise peut couvrir une partie de la recherche.',
+     'Hypothèse distincte hors catalogue. Après reconversion pour raison de santé et recherche contradictoire sans offre compatible, la caisse ouvrirait sur demande un départ anticipé. Avec une offre adaptée, elle notifierait un refus contestable. Les affiliés mutualiseraient des mois de pension supplémentaires. Durée, montant et financement restent ouverts.'],
+    ['Qui reçoit la dernière place de formation ?',
+     'Deux personnes admissibles ont besoin du même formateur au même moment. L’une doit apprendre un autre métier après une rupture, l’autre pourrait ainsi tenir un poste adapté. Si la première entre, la seconde risque de perdre son poste. Si la seconde entre, la première peut épuiser sa garantie de revenu en attendant.',
+     'Le responsable de la formation doit fixer un ordre d’accès. Les projets laissent cet ordre ouvert. Avec deux places réellement encadrées, les deux peuvent entrer. La caisse doit encore vérifier séparément l’âge et les dérogations de chacune.'],
+    ['Quand une seule dépense tient dans le budget',
+     'Deux hypothèses hors catalogue paient 1 cette année. L’année suivante, le seuil augmente et le Parlement veut aussi accorder un trimestre nouveau. Un complément ajouté au calendrier laisse ouvert le rang des dépenses nouvelles. La priorité durable réserve la recette sur la paie aux écarts et à la réserve avant la bonification. Les actifs paient et le futur bénéficiaire du trimestre attend.',
+     'Avec assez de moyens, financer les deux. Si le prélèvement est refusé ou insuffisant avant extension, suspendre l’extension non financée. Maintenir les droits ouverts. En cas de manque après ouverture, utiliser la réserve, publier la créance, suivre les retards et saisir le financeur. La personne déjà admise risque d’attendre son paiement.']
+  ]
+  const boutons = document.querySelectorAll('#situations button')
+  boutons.forEach((bouton, i) => {
+    bouton.setAttribute('aria-pressed', 'false')
+    bouton.addEventListener('click', () => {
+      for (const autre of boutons) autre.setAttribute('aria-pressed', String(autre === bouton))
+      const lignes = situations[i].map((texte, index) => {
+        const ligne = document.createElement(index ? 'p' : 'h3')
+        ligne.textContent = texte
+        return ligne
+      })
+      document.querySelector('#lecture').replaceChildren(...lignes)
+    })
+  })
+
+  const relations = {
+    'temps-depart': 'Cumul sous condition de relève. Une équipe qui perd un senior doit aussi couvrir les heures libérées. Vérifier les gardes pourvues et la paie restante après les départs.',
+    'temps-poste': 'Cumul sous condition de maintien. Adapter le poste aux nouveaux horaires et vérifier que les heures supplémentaires ne reprennent pas le temps libéré. Financer séparément la retraite professionnelle.',
+    'temps-revenu': 'Cumul sous condition de personnel. Un contrat mutualisé peut assurer la relève si les jours garantis correspondent aux gardes. Vérifier qualifications et cumul des prélèvements sur la même paie.',
+    'depart-poste': 'Conflit de calendrier si les dates divergent pour la même génération sans dérogation. Même avec assez de moyens, il faut une seule date. Une exception commune peut lever ce conflit pour la personne concernée. Revoir la durée de cotisation et le temps disponible pour épargner.',
+    'depart-revenu': 'Cumul à vérifier mois par mois. Définir la fin du revenu de transition à la liquidation, rapprocher les prestations et réviser la paie disponible après les départs.',
+    'poste-revenu': 'Cumul sous condition de places et de dates. Distinguer maintien sur poste et reconversion après rupture. Vérifier la disponibilité des formateurs, les mois couverts et les contributions additionnelles.'
+  }
+  const cases = [...document.querySelectorAll('input')]
+  const resultats = document.querySelector('#paires')
+  const statut = document.querySelector('#statut')
+  const selection = () => cases.filter(caseChoisie => caseChoisie.checked)
+  function actualiser() {
+    resultats.replaceChildren()
+    const nombre = selection().length
+    statut.textContent = ['Aucune vision sélectionnée.', 'Choisissez encore une vision.'][nombre]
+      ?? nombre + ' visions à comparer.'
+  }
+  for (const caseChoisie of cases) caseChoisie.addEventListener('change', actualiser)
+  document.querySelector('#effacer').addEventListener('click', () => {
+    for (const caseChoisie of cases) caseChoisie.checked = false
+    actualiser()
+    cases[0].focus()
+  })
+  document.querySelector('#comparer').addEventListener('click', () => {
+    const choix = selection()
+    if (choix.length < 2) {
+      statut.textContent = 'Sélectionnez au moins deux visions pour les comparer.'
+      cases.find(c => !c.checked).focus()
+      return
+    }
+    resultats.replaceChildren()
+    for (const [i, a] of choix.entries()) {
+      for (const b of choix.slice(i+1)) {
+        const paire = document.createElement('article')
+        const titre = document.createElement('h3')
+        titre.textContent = a.labels[0].innerText + ' et ' + b.labels[0].innerText
+        const condition = document.createElement('p')
+        condition.textContent = relations[a.value + '-' + b.value]
+        paire.append(titre, condition)
+        resultats.append(paire)
+      }
+    }
+    statut.textContent = resultats.childElementCount === 1 ? 'Une paire examinée.'
+      : resultats.childElementCount + ' paires examinées.'
+    document.querySelector('#conditions').focus()
+  })
+  function destination() {
+    const cible = document.getElementById(location.hash.slice(1))
+    if (cible) cible.focus()
+  }
+  window.addEventListener('hashchange', destination)
+  destination()
+</script>
+</html>

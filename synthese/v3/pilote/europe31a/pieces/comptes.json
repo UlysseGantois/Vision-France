@@ -1,0 +1,802 @@
+{
+  "theme_id": "18-europe-politique-etrangere",
+  "sources": [
+    "themes/18-europe-politique-etrangere/manifest.json",
+    "themes/18-europe-politique-etrangere/dossier.md",
+    "synthese/registre-dependances.json"
+  ],
+  "unite": "[Estimation ordre de grandeur] Md€ constants 2026 additionnels par an en 2032, cinq ans après 2027.",
+  "bornes": [
+    "min",
+    "central",
+    "max"
+  ],
+  "convention": "Hypothèses internes conditionnelles. Solde français = recettes − dépenses avant couverture. Arrondi au millième après calcul.",
+  "inconditionnel": "Obligations antérieures et préparatifs conservés. Surcoût 2027 et engagements irrévocables non isolés.",
+  "cout_preparation": null,
+  "solde_droit_constant": null,
+  "solde_refus_global": null,
+  "transfert_budgetaire": null,
+  "visions": [
+    {
+      "id": "europe-ouverte",
+      "nom": "Europe ouverte — Ouvrir le marché et préparer l'élargissement",
+      "mecanismes": [
+        "Accès progressif au marché européen",
+        "Reconnaissance effective des qualifications",
+        "Équipes d'instruction transfrontalières",
+        "Investissements transfrontaliers ciblés",
+        "Contribution de solidarité et reconversion"
+      ],
+      "hypotheses": "[Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032 après cinq exercices de déploiement. Fonctionnement : 10/20/30 équipes × 0,010 = 0,100/0,200/0,300. Investissement productif : 5/10/15 tranches × 0,100 = 0,500/1,000/1,500. Transferts aux travailleurs : 40 000/80 000/120 000 bénéficiaires-années × 10 000 € = 0,400/0,800/1,200. Transferts européens de convergence : 2/5/8 Md€ × 16 % = 0,320/0,800/1,280. Recettes : assiette conventionnelle de cotisation IR égale à 92,6 × 1,02 × 0,95 = 89,7294 Md€, multipliée par 0,5/1/1,5 %. Le financement intégral du programme central nécessiterait une majoration totale d'environ 3,12 % de la cotisation IR. Les formalités et adaptations privées restent à mesurer. Une prolongation de l'accompagnement à deux années porterait les dépenses centrales stabilisées à 3,60 Md€. La trajectoire historique du PSR-UE appartient au scénario de référence. Le chiffrage nécessite une microsimulation fiscale, une mesure des cohortes et une identification des investissements.",
+      "lignes": [
+        {
+          "source": "dossier.md#L250",
+          "nature": "fonctionnement",
+          "formule": "Fonctionnement — 10 / 20 / 30 équipes × 0,010 Md€, instruction, contrôle et exploitation compris",
+          "montants": [
+            0.1,
+            0.2,
+            0.3
+          ],
+          "confiance": "Faible, charge par dossier à mesurer",
+          "condition": "Retards documentés et autorité compétente dotée en personnel.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Isoler les équipes nouvelles des services déjà financés.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L251",
+          "nature": "investissement",
+          "formule": "Investissement — 5 / 10 / 15 tranches réceptionnées × 0,100 Md€ de part française",
+          "montants": [
+            0.5,
+            1.0,
+            1.5
+          ],
+          "confiance": "Faible, projets à identifier",
+          "condition": "Convention, obstacle documenté, propriétaire, gestionnaire et réception.",
+          "refus_du_prerequis": "suspendu",
+          "controle_double_compte": "Seule la part française des tranches réceptionnées est retenue.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L252",
+          "nature": "transfert",
+          "formule": "Transferts aux travailleurs — 40 000 / 80 000 / 120 000 bénéficiaires-années × 10 000 €",
+          "montants": [
+            0.4,
+            0.8,
+            1.2
+          ],
+          "confiance": "Faible, pertes territoriales à simuler",
+          "condition": "Crédits distincts, perte établie, cohorte éligible sur un an.",
+          "refus_du_prerequis": "indéterminé",
+          "controle_double_compte": "Déduire les droits déjà financés en 06. Une seconde année change la cohorte.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L253",
+          "nature": "transfert_ue",
+          "formule": "Transfert UE — besoin de convergence financé par RNB de 2 / 5 / 8 Md€ × 16 %",
+          "montants": [
+            0.32,
+            0.8,
+            1.28
+          ],
+          "confiance": "Faible, accord requis",
+          "condition": "Accord sur la convergence et appel additionnel. Suspendre sans accord.",
+          "refus_du_prerequis": "suspendu",
+          "controle_double_compte": "Ni PSR historique ni baisse de PAC enregistrée comme économie nationale.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L255",
+          "nature": "recettes",
+          "formule": "Recettes SEC 2010 — 89,7294 × 0,5 / 1 / 1,5 %",
+          "montants": [
+            0.449,
+            0.897,
+            1.346
+          ],
+          "confiance": "Faible, microsimulation fiscale",
+          "condition": "Vote de la majoration de cotisation IR et simulation de rendement.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Une seule assiette avec 12. La couverture totale de 3,12 % remplace le taux central.",
+          "transfert_budgetaire": null
+        }
+      ],
+      "depenses": [
+        1.32,
+        2.8,
+        4.28
+      ],
+      "recettes": [
+        0.449,
+        0.897,
+        1.346
+      ],
+      "solde": [
+        -0.871,
+        -1.903,
+        -2.934
+      ],
+      "besoin_non_couvert": [
+        0.871,
+        1.903,
+        2.934
+      ],
+      "dependances_entrantes": [
+        {
+          "theme_cible": "06-travail-retraites",
+          "condition_requise": "Disposer de droits à reconversion, de capacités de formation, de données DSN exploitables et d'une inspection du travail capable de suivre les mobilités transfrontalières.",
+          "criticite": "forte",
+          "registre": []
+        },
+        {
+          "theme_cible": "08-sante-autonomie",
+          "condition_requise": "Mesurer les flux de professionnels de santé dans les deux sens et adapter l'offre de formation et les effectifs dans les bassins exposés aux pénuries.",
+          "criticite": "forte",
+          "registre": []
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Voter la majoration de cotisation IR après microsimulation et arbitrer le financement du besoin national résiduel central de 1,903 Md€ par an.",
+          "criticite": "bloquante",
+          "registre": [
+            "D107"
+          ]
+        },
+        {
+          "theme_cible": "13-agriculture-alimentation",
+          "condition_requise": "Évaluer les pertes de revenu liées aux nouvelles concurrences, définir les transitions agricoles et simuler la redistribution des aides de la PAC avant toute adhésion.",
+          "criticite": "forte",
+          "registre": []
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "L'élargissement du marché et la réduction des formalités permettent des économies d'échelle, une spécialisation accrue et de nouveaux débouchés industriels."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "Une concurrence renforcée et des obligations commerciales européennes peuvent fragiliser des capacités productives françaises exposées."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "La mobilité professionnelle et les échanges justifient des équipements et des services de transport transfrontaliers mieux coordonnés."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "tension",
+          "description": "Les perspectives d'adhésion modifient les mobilités légales futures et nécessitent une anticipation des besoins administratifs et d'intégration, en tenant compte des régimes applicables à chaque candidat."
+        }
+      ],
+      "hors_solde": "Formalités et reconversion privée à mesurer",
+      "repli": {
+        "source": [
+          259,
+          261,
+          263
+        ],
+        "decision": "Revoir le ciblage et la formation. Une autre répartition du besoin UE exige un nouvel accord.",
+        "solde": null
+      }
+    },
+    {
+      "id": "europe-puissance",
+      "nom": "Europe puissance — Partager la décision, les ressources et les capacités",
+      "mecanismes": [
+        "Mandat diplomatique européen délimité",
+        "Extension juridiquement encadrée des décisions majoritaires",
+        "Ressource européenne directe et emprunt d'investissement",
+        "Patrimoine européen et réserve civile commune",
+        "Contrôle des engagements et disponibilité des équipements"
+      ],
+      "hypotheses": "[Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026 pour les administrations publiques françaises en 2032. Fonctionnement national : 250/500/750 ETPT × 200 000 € = 0,050/0,100/0,150. Investissement national résiduel : 2/4/6 lots × 0,050 = 0,100/0,200/0,300. Le programme européen central comporte 24 Md€ d'investissements livrés, 13,50 Md€ de fonctionnement correspondant à 60 tranches moyennes exploitées × 0,225 et 0,30 Md€ d'intérêts sur 10 Md€ d'encours moyen à 3 % réel. Dépenses européennes : 18,90/37,80/56,70. Assiette indicative de la taxe directe : base contributive TVA reconstituée de 8 362 Md€ × 0,80 × 0,75 = 5 017,2 Md€ pour l'Union, dont 846,6 Md€ en France. Ces coefficients conventionnels nécessitent une validation par microdonnées. Produit européen aux taux de 0,1/0,2/0,3 % : 5,0172/10,0344/15,0516. Émission nette européenne : 2/4/6 Md€. Appel RNB résiduel : 11,8828/23,7656/35,6484, dont 16 % à la charge de la France, soit 1,901/3,802/5,704 après arrondi. Le prélèvement directement affecté à l'Union représente séparément 0,847/1,693/2,540 Md€ sur les achats consommés en France, hors solde SEC français. Si cette fiscalité directe échoue, un appel budgétaire TVA supplémentaire central de 0,12 point sur la base contributive entière remplace ce prélèvement et porte le besoin public français central à 5,796 Md€. La couverture intégrale du besoin national central du montage principal par l'IR requerrait une majoration indicative de cotisation de 4,57 %. Le patrimoine central est stabilisé à 72 tranches après 2032, pour 16,20 Md€ européens de fonctionnement annuel en année pleine, hors renouvellement. L'encours final de 12 Md€ implique 0,60 Md€ de remboursement annuel de principal à partir de 2033 sous hypothèse d'amortissement sur vingt ans. Les intérêts nationaux associés à une éventuelle couverture du reliquat par emprunt restent à arbitrer.",
+      "lignes": [
+        {
+          "source": "dossier.md#L321",
+          "nature": "fonctionnement",
+          "formule": "Fonctionnement — 250 / 500 / 750 ETPT × 200 000 €",
+          "montants": [
+            0.05,
+            0.1,
+            0.15
+          ],
+          "confiance": "Faible, coût complet hypothétique",
+          "condition": "Vote des emplois de négociation et de contrôle.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Déduire les moyens existants. Isoler les coûts de préparation.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L322",
+          "nature": "investissement",
+          "formule": "Investissement national résiduel — 2 / 4 / 6 lots × 0,050 Md€",
+          "montants": [
+            0.1,
+            0.2,
+            0.3
+          ],
+          "confiance": "Faible, tests nécessaires",
+          "condition": "Tests et réception des lots nationaux utilisables sans renfort.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Identifier les actifs français résiduels hors patrimoine commun et moyens du 03.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L323",
+          "nature": "transfert_ue",
+          "formule": "Transfert UE — 16 % × appel RNB de 11,8828 / 23,7656 / 35,6484",
+          "montants": [
+            1.901,
+            3.802,
+            5.704
+          ],
+          "confiance": "Faible, accords, rendement fiscal et parc conditionnels",
+          "condition": "Accords sur le patrimoine, la ressource, la dette et la clé d’appel. Suspendre le montage refusé.",
+          "refus_du_prerequis": "suspendu",
+          "controle_double_compte": "Imputer seulement la part nationale de l’appel net, sans ajouter les actifs UE.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L325",
+          "nature": "recettes",
+          "formule": "Recettes SEC 2010 — fiscalité du programme affectée directement à l’Union",
+          "montants": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "confiance": "Dépend du circuit juridique",
+          "condition": "Zéro explicite au seul compte national du programme principal. Taxe affectée à l’Union.",
+          "refus_du_prerequis": "indéterminé",
+          "controle_double_compte": "Exclure la taxe directe et l’émission du produit fiscal français.",
+          "transfert_budgetaire": null
+        }
+      ],
+      "depenses": [
+        2.051,
+        4.102,
+        6.154
+      ],
+      "recettes": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solde": [
+        -2.051,
+        -4.102,
+        -6.154
+      ],
+      "besoin_non_couvert": [
+        2.051,
+        4.102,
+        6.154
+      ],
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Établir les procédures de contrôle parlementaire, de ratification et de légitimation des transferts de compétences et des nouvelles obligations financières européennes.",
+          "criticite": "bloquante",
+          "registre": [
+            "D108"
+          ]
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Arbitrer une couverture nationale du besoin résiduel, reconstruire l'assiette du prélèvement européen envisagé et intégrer les engagements de dette dans une trajectoire budgétaire soutenable.",
+          "criticite": "bloquante",
+          "registre": [
+            "D109"
+          ]
+        },
+        {
+          "theme_cible": "01-energie-climat",
+          "condition_requise": "Disposer d'infrastructures énergétiques, de stocks et de capacités de continuité compatibles avec l'exploitation des équipements communs lors de crises corrélées.",
+          "criticite": "forte",
+          "registre": []
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "synergie",
+          "description": "Les commandes communes peuvent soutenir des volumes industriels plus importants, une standardisation des équipements et des chaînes de maintenance pérennes."
+        },
+        {
+          "theme_affecte": "02-industrie-souverainete",
+          "nature": "tension",
+          "description": "L'attribution européenne des commandes réduit la maîtrise française de leur localisation et peut favoriser la concentration industrielle."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "tension",
+          "description": "Le mandat diplomatique commun doit être articulé avec les compétences militaires conservées et les engagements transatlantiques afin de préserver la cohérence des décisions."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "La mutualisation des secours renforce le besoin de corridors logistiques, d'interopérabilité et de moyens de transport déployables rapidement entre États."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Les négociations sur les nouvelles ressources, l'élargissement et les dépenses communes peuvent modifier les enveloppes et les règles de répartition de la PAC."
+        }
+      ],
+      "hors_solde": "Taxe UE sur les achats éligibles en France de 0,847 / 1,693 / 2,540, pour une assiette indicative de 846,6 Md€",
+      "repli": {
+        "source": [
+          329,
+          420
+        ],
+        "decision": "Préserver le socle national. Sous accord distinct, substituer un appel TVA à la taxe directe et retirer la charge directe hors solde.",
+        "formule": "0,30 + 1 411 × 0,0012 + 16 % × (37,80 − 8 362 × 0,0012 − 4)",
+        "solde": [
+          null,
+          -5.796,
+          null
+        ]
+      }
+    },
+    {
+      "id": "autonomie-strategique-multipolaire",
+      "nom": "Autonomie stratégique multipolaire — Préserver la liberté diplomatique française et celle des partenaires",
+      "mecanismes": [
+        "Coalitions diplomatiques thématiques",
+        "Renforcement ciblé de l'expertise diplomatique",
+        "Obligation de démonstration de la substitution industrielle",
+        "Plateformes de qualification et réservation industrielle",
+        "Contribution sur les bénéfices et partenariats locaux"
+      ],
+      "hypotheses": "[Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032. Fonctionnement diplomatique : 300/600/900 ETPT × 200 000 € = 0,060/0,120/0,180. Fonctionnement industriel : 10/20/30 fonctions réservées × 0,050 Md€/an = 0,500/1,000/1,500. Investissement productif français : 6/12/18 tranches de plateformes × 0,050 = 0,300/0,600/0,900. Transferts aux partenaires : 10/20/30 tranches annuelles × 0,100 = 1,000/2,000/3,000. Les dons finançant des actifs étrangers sont comptabilisés en transferts pour la France, avec ventilation entre transferts courants et en capital selon les conventions. L'assiette fiscale conventionnelle est égale à 287 Md€ de bénéfices positifs imposables après imputation des pertes admises × 1,02 × 0,90 = 263,466 Md€, multipliée par 0,25/0,50/0,75 %. La réservation industrielle constitue une prestation annuelle de disponibilité au prix de marché, sous réserve de sa qualification juridique. Sans réservation, les dépenses centrales seraient de 2,72 Md€ et le besoin résiduel atteint 1,403 Md€. Couvrir entièrement le programme avec réservation par la contribution sur les bénéfices nécessiterait environ 1,41 point. Une contraction de 10 % de l'assiette réduit le rendement central d'environ 0,132 Md€. Les achats privés, licences, modifications de procédés, stocks et frais d'entretien ultérieurs restent à mesurer. Le chiffrage nécessite des offres industrielles, une microsimulation de l'IS et des conventions de partenariat précises.",
+      "lignes": [
+        {
+          "source": "dossier.md#L353",
+          "nature": "fonctionnement",
+          "formule": "Fonctionnement — 300 / 600 / 900 ETPT × 200 000 €",
+          "montants": [
+            0.06,
+            0.12,
+            0.18
+          ],
+          "confiance": "Faible, recrutement et affectation",
+          "condition": "Crédits, recrutement et affectation sur les postes prioritaires.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Vérifier que les emplois sont additionnels.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L354",
+          "nature": "fonctionnement",
+          "formule": "Fonctionnement — 10 / 20 / 30 fonctions réservées × 0,050 Md€/an",
+          "montants": [
+            0.5,
+            1.0,
+            1.5
+          ],
+          "confiance": "Faible, offres industrielles requises",
+          "condition": "Offres au prix de marché et capacité supplémentaire vérifiée. Différer si requalification.",
+          "refus_du_prerequis": "suspendu",
+          "controle_double_compte": "Écarter les capacités déjà rémunérées, notamment en 02 et 03.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L355",
+          "nature": "investissement",
+          "formule": "Investissement français — 6 / 12 / 18 tranches de plateformes × 0,050 Md€",
+          "montants": [
+            0.3,
+            0.6,
+            0.9
+          ],
+          "confiance": "Faible, réception à vérifier",
+          "condition": "Livraison et capacité de qualification des plateformes françaises.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Séparer actifs reçus, service de disponibilité et moyens du 02.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L356",
+          "nature": "transfert",
+          "formule": "Transferts partenaires — 10 / 20 / 30 tranches annuelles × 0,100 Md€",
+          "montants": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "confiance": "Faible, conventions et décisions locales",
+          "condition": "Accord du partenaire et convention contrôlable. Suspendre les nouvelles tranches refusées.",
+          "refus_du_prerequis": "suspendu",
+          "controle_double_compte": "Les dons pour actifs étrangers restent des transferts. Ventilation courant et capital inconnue.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L358",
+          "nature": "recettes",
+          "formule": "Recettes SEC 2010 — 263,466 × 0,25 / 0,50 / 0,75 %",
+          "montants": [
+            0.659,
+            1.317,
+            1.976
+          ],
+          "confiance": "Faible, microsimulation de l’IS",
+          "condition": "Vote sur bénéfices imposables après pertes et simulation du rendement.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Vérifier l’assiette avec 12. Le taux de pleine couverture de 1,41 point est alternatif.",
+          "transfert_budgetaire": null
+        }
+      ],
+      "depenses": [
+        1.86,
+        3.72,
+        5.58
+      ],
+      "recettes": [
+        0.659,
+        1.317,
+        1.976
+      ],
+      "solde": [
+        -1.201,
+        -2.403,
+        -3.604
+      ],
+      "besoin_non_couvert": [
+        1.201,
+        2.403,
+        3.604
+      ],
+      "dependances_entrantes": [
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Identifier les fonctions industrielles critiques, qualifier des fournisseurs alternatifs et contractualiser une capacité réellement disponible en cas de rupture simultanée.",
+          "criticite": "bloquante",
+          "registre": [
+            "D110"
+          ]
+        },
+        {
+          "theme_cible": "03-defense-armee",
+          "condition_requise": "Définir précisément les obligations d'alliance, les compétences nationales conservées et les capacités nécessaires pour soutenir une divergence diplomatique licite.",
+          "criticite": "forte",
+          "registre": []
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Valider l'assiette de contribution additionnelle sur les bénéfices, simuler ses effets comportementaux et arbitrer le financement du besoin résiduel de 2,403 Md€ annuels au centre.",
+          "criticite": "bloquante",
+          "registre": [
+            "D111"
+          ]
+        },
+        {
+          "theme_cible": "14-numerique-ia",
+          "condition_requise": "Établir pour les fonctions numériques essentielles les possibilités de réversibilité, les dépendances aux licences étrangères et les délais de migration vers des solutions de remplacement.",
+          "criticite": "forte",
+          "registre": []
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "La diversification des approvisionnements et les partenariats sur l'énergie peuvent renforcer la continuité des services et réduire l'exposition aux restrictions décidées par un fournisseur dominant."
+        },
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "tension",
+          "description": "Les fournisseurs de remplacement peuvent présenter des coûts énergétiques ou des intensités carbone plus élevés, nécessitant une évaluation des chaînes de valeur."
+        },
+        {
+          "theme_affecte": "08-sante-autonomie",
+          "nature": "synergie",
+          "description": "La qualification de fournisseurs alternatifs et la réservation de capacités industrielles peuvent renforcer la continuité des intrants et des services essentiels de santé."
+        },
+        {
+          "theme_affecte": "17-immigration-integration",
+          "nature": "synergie",
+          "description": "Des relations durables avec les partenaires africains et méditerranéens peuvent faciliter la coopération administrative sur les mobilités, dans le respect des engagements négociés et de leur autonomie politique."
+        }
+      ],
+      "hors_solde": "Adaptations privées et entretien étranger à mesurer",
+      "repli": {
+        "source": [
+          349,
+          362,
+          364
+        ],
+        "decision": "Sans réservation, maintenir par hypothèse les trois autres postes et la contribution. Un retrait du partenaire appelle une nouvelle instruction.",
+        "formule": "Dépenses hors réservation de 1,36 / 2,72 / 4,08. Recettes inchangées sous hypothèse de vote.",
+        "solde": [
+          -0.701,
+          -1.403,
+          -2.104
+        ]
+      }
+    },
+    {
+      "id": "europe-des-nations",
+      "nom": "Europe des nations — Garantir le consentement national et coopérer par contrat",
+      "mecanismes": [
+        "Latitude nationale et régionale dans les fonds de cohésion",
+        "Conventions de coopération entre États volontaires",
+        "Socle national de protection civile",
+        "Contrôle parlementaire et exercices autonomes",
+        "Contribution nationale et crédit payable de qualification"
+      ],
+      "hypotheses": "[Estimation ordre de grandeur] Montants additionnels en Md€ constants 2026, régime cible 2032. Fonctionnement : 10/20/30 sites ou équipes × 0,020 = 0,200/0,400/0,600, entretien du parc livré compris. Investissement productif : 6/12/18 tranches de matériels × 0,100 = 0,600/1,200/1,800. Transferts SEC au titre du crédit payable : frais éligibles de 0,40/0,80/1,20 Md€ × 25 % × 80 % de recours = 0,080/0,160/0,240. Recettes : assiette conventionnelle IR de 89,7294 Md€ = 92,6 × 1,02 × 0,95, multipliée par une majoration de cotisation de 0,2/0,4/0,6 %. Reste à charge privé des dossiers recourant au crédit : 0,40/0,80/1,20 × 80 % × 75 % = 0,240/0,480/0,720, hors non-recourants et frais exclus. Si le crédit payable ne peut être légalement instauré, une commande supplémentaire de 200 essais à 0,0008 Md€ chacun peut remplacer les 0,160 Md€ de transfert central par du fonctionnement, sous réserve d'un besoin public établi et d'un prix conforme au marché. Le parc central acquis entre 2028 et 2032 représente 3,60 Md€. Un entretien conventionnel de 5 % représente 0,18 Md€ par an, laissant 0,22 Md€ pour les autres charges de fonctionnement. Si celles-ci absorbent déjà 0,40 Md€, les dépenses centrales atteignent 1,94 Md€. Le financement intégral du programme retenu par l'IR demanderait une majoration totale indicative de 1,96 % de la cotisation. Les coûts dépendent des marchés de matériels, des exercices opérationnels, de la conformité des aides et de la microsimulation fiscale.",
+      "lignes": [
+        {
+          "source": "dossier.md#L386",
+          "nature": "fonctionnement",
+          "formule": "Fonctionnement — 10 / 20 / 30 sites ou équipes × 0,020 Md€, entretien, essais et exercices compris",
+          "montants": [
+            0.2,
+            0.4,
+            0.6
+          ],
+          "confiance": "Faible, coût du parc à inventorier",
+          "condition": "Crédits des sites, équipes, exercices et entretien du parc.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Entretien déjà inclus. Vérifier la capacité résiduelle après maintenance.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L387",
+          "nature": "investissement",
+          "formule": "Investissement — 6 / 12 / 18 tranches de matériels × 0,100 Md€",
+          "montants": [
+            0.6,
+            1.2,
+            1.8
+          ],
+          "confiance": "Faible, garantie physique à tester",
+          "condition": "Marchés et réception de matériels employables en autonomie.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Identifier les lots civils séparément des moyens du 03 et des plateformes du 02.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L388",
+          "nature": "transfert",
+          "formule": "Transfert SEC — crédit payable, frais éligibles de 0,40 / 0,80 / 1,20 × 25 % × recours de 80 %",
+          "montants": [
+            0.08,
+            0.16,
+            0.24
+          ],
+          "confiance": "Faible, additionnalité et autorisation",
+          "condition": "Base d’aide compatible et instruction des frais individuels. Différer en attente de décision.",
+          "refus_du_prerequis": "suspendu",
+          "controle_double_compte": "Exclure les essais publics déjà payés et le concours antérieur. Commande de repli exclusive.",
+          "transfert_budgetaire": null
+        },
+        {
+          "source": "dossier.md#L390",
+          "nature": "recettes",
+          "formule": "Recettes SEC 2010 — 89,7294 × 0,2 / 0,4 / 0,6 %",
+          "montants": [
+            0.179,
+            0.359,
+            0.538
+          ],
+          "confiance": "Faible, microsimulation de l’IR",
+          "condition": "Vote sur la cotisation d’IR et simulation de rendement.",
+          "refus_du_prerequis": "autonome",
+          "controle_double_compte": "Réconcilier avec 12. Le taux de couverture de 1,96 % remplace le taux proposé.",
+          "transfert_budgetaire": null
+        }
+      ],
+      "depenses": [
+        0.88,
+        1.76,
+        2.64
+      ],
+      "recettes": [
+        0.179,
+        0.359,
+        0.538
+      ],
+      "solde": [
+        -0.701,
+        -1.401,
+        -2.102
+      ],
+      "besoin_non_couvert": [
+        0.701,
+        1.401,
+        2.102
+      ],
+      "dependances_entrantes": [
+        {
+          "theme_cible": "16-institutions-decentralisation",
+          "condition_requise": "Clarifier les responsabilités entre État, collectivités et opérateurs publics pour la gestion des fonds territoriaux, le contrôle parlementaire et la propriété des moyens de secours.",
+          "criticite": "forte",
+          "registre": []
+        },
+        {
+          "theme_cible": "02-industrie-souverainete",
+          "condition_requise": "Disposer de fournisseurs qualifiés, de pièces de remplacement, d'équipes de maintenance et de plateformes d'essais permettant de garantir la disponibilité effective des équipements français.",
+          "criticite": "bloquante",
+          "registre": [
+            "D112"
+          ]
+        },
+        {
+          "theme_cible": "12-fiscalite-finances-publiques",
+          "condition_requise": "Voter la majoration de cotisation IR, instruire le crédit payable et assurer la couverture du besoin résiduel central de 1,401 Md€ annuels ainsi que des coûts de renouvellement futurs.",
+          "criticite": "bloquante",
+          "registre": [
+            "D113"
+          ]
+        }
+      ],
+      "effets_de_bord_sortants": [
+        {
+          "theme_affecte": "01-energie-climat",
+          "nature": "synergie",
+          "description": "La maîtrise nationale des équipements de continuité et les conventions énergétiques ciblées peuvent renforcer la réponse française aux crises affectant la production ou les réseaux."
+        },
+        {
+          "theme_affecte": "04-transports-mobilites",
+          "nature": "synergie",
+          "description": "Les exercices nationaux et les conventions transfrontalières encouragent le développement de capacités logistiques identifiées et mobilisables selon des engagements précis."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "synergie",
+          "description": "La constitution d'un socle civil autonome peut améliorer la résilience générale du territoire et la coordination nationale des moyens disponibles lors de crises majeures."
+        },
+        {
+          "theme_affecte": "03-defense-armee",
+          "nature": "tension",
+          "description": "Les acquisitions civiles et militaires peuvent se concurrencer sur certaines compétences industrielles, ressources de maintenance et capacités logistiques disponibles."
+        },
+        {
+          "theme_affecte": "13-agriculture-alimentation",
+          "nature": "tension",
+          "description": "Le maintien du consentement national sur les nouvelles obligations et les adhésions peut retarder des accords agricoles souhaités par la France ou certains de ses partenaires."
+        }
+      ],
+      "hors_solde": "Frais privés des recourants de 0,24 / 0,48 / 0,72",
+      "repli": {
+        "source": [
+          382,
+          394,
+          396
+        ],
+        "decision": "Si le crédit échoue, vérifier besoin public et prix avant commande. Sinon différer. Frais privés de repli inconnus.",
+        "formule": "200 × 0,0008 en fonctionnement remplacent 0,160 de transfert au centre, à majoration IR maintenue.",
+        "solde": [
+          null,
+          -1.401,
+          null
+        ]
+      }
+    }
+  ],
+  "dependances_autres_themes_vers_18": [
+    {
+      "id": "D003",
+      "theme_source": "01-energie-climat",
+      "variante": "renouvellement-nucleaire-en-serie",
+      "condition": "Obtenir la décision européenne requise sur le financement de la série."
+    },
+    {
+      "id": "D005",
+      "theme_source": "01-energie-climat",
+      "variante": "dividende-climatique",
+      "condition": "Articuler le supplément national avec les quotas et le calendrier européen applicable."
+    },
+    {
+      "id": "D009",
+      "theme_source": "02-industrie-souverainete",
+      "variante": "comp-horizontale",
+      "condition": "Confirmer le régime d’exemption des investissements et notifier les avantages sélectifs qui le nécessitent."
+    },
+    {
+      "id": "D013",
+      "theme_source": "02-industrie-souverainete",
+      "variante": "souverainete-ue",
+      "condition": "Obtenir les autorisations requises, négocier la coopération industrielle et vérifier les engagements internationaux de commande publique."
+    },
+    {
+      "id": "D016",
+      "theme_source": "02-industrie-souverainete",
+      "variante": "planification-nationale",
+      "condition": "Valider les aides, les conditions de localisation et les exigences de disponibilité avant toute prise de contrôle engageante."
+    },
+    {
+      "id": "D018",
+      "theme_source": "03-defense-armee",
+      "variante": "specialisation-europeenne",
+      "condition": "Obtenir des accords en vigueur sur les priorités de mise à disposition, les retraits et le second recours."
+    },
+    {
+      "id": "D027",
+      "theme_source": "04-transports-mobilites",
+      "variante": "kilometres-electrifies",
+      "condition": "Sécuriser la compatibilité des aides aux ménages et la base européenne applicable aux utilitaires après 2030."
+    },
+    {
+      "id": "D031",
+      "theme_source": "05-logement-urbanisme",
+      "variante": "service-public-foncier",
+      "condition": "Sécuriser le mandat de service public et notifier les aides qui dépassent les conditions d’exemption."
+    },
+    {
+      "id": "D070",
+      "theme_source": "11-drogues-addictions",
+      "variante": "monopole-public-cannabis-regule",
+      "condition": "Résoudre les contraintes internationales et européennes avant tout engagement commercial du monopole."
+    },
+    {
+      "id": "D071",
+      "theme_source": "11-drogues-addictions",
+      "variante": "voie-associative-subsidiarite",
+      "condition": "Établir la compatibilité de la culture individuelle puis de la production et de la remise associatives avec les engagements internationaux."
+    },
+    {
+      "id": "D074",
+      "theme_source": "12-fiscalite-finances-publiques",
+      "variante": "bascule-production-consommation",
+      "condition": "Sécuriser les catégories de TVA, les éventuelles aides d'État et la trajectoire européenne avant la mise en œuvre des modifications fiscales."
+    },
+    {
+      "id": "D076",
+      "theme_source": "12-fiscalite-finances-publiques",
+      "variante": "investissement-public-regle-or",
+      "condition": "Obtenir un cadre de financement compatible avec la trajectoire européenne applicable avant engagement des tranches supplémentaires."
+    },
+    {
+      "id": "D079",
+      "theme_source": "13-agriculture-alimentation",
+      "variante": "transmission-producteurs-autonomes",
+      "condition": "Obtenir l’accord européen sur la redistribution des paiements et sécuriser les aides aux ateliers."
+    },
+    {
+      "id": "D085",
+      "theme_source": "14-numerique-ia",
+      "variante": "souverainete-industrielle-numerique",
+      "condition": "Obtenir les engagements européens de capacité et sécuriser les régimes d’aide avant décaissement."
+    },
+    {
+      "id": "D086",
+      "theme_source": "14-numerique-ia",
+      "variante": "diffusion-productive-ia",
+      "condition": "Sécuriser un régime européen d’aide couvrant effectivement les versements de 2032."
+    },
+    {
+      "id": "D088",
+      "theme_source": "14-numerique-ia",
+      "variante": "regulation-democratique-des-plateformes",
+      "condition": "Assurer la coopération avec la Commission et les coordinateurs compétents pour les obligations transfrontalières et systémiques."
+    },
+    {
+      "id": "D092",
+      "theme_source": "15-culture-tourisme-amenagement",
+      "variante": "creation-travail-diffusion",
+      "condition": "Sécuriser le régime européen des aides et la contribution vidéo transfrontalière avant la première vague audiovisuelle."
+    },
+    {
+      "id": "D101",
+      "theme_source": "16-institutions-decentralisation",
+      "variante": "pactes-territoriaux-soumis-au-vote",
+      "condition": "Qualifier le statut européen de chaque territoire et obtenir l’exemption applicable ou l’autorisation requise avant l’octroi des aides."
+    },
+    {
+      "id": "D103",
+      "theme_source": "17-immigration-integration",
+      "variante": "protection-europeenne-et-accueil-en-france",
+      "condition": "Convenir avec les partenaires des personnes éligibles, du calendrier des transferts et du niveau de référence déjà financé."
+    }
+  ]
+}

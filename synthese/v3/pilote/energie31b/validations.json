@@ -1,0 +1,118 @@
+[
+  {
+    "commande": "uv run --no-sync python -m scripts.v30_diagnostic08",
+    "code": 0,
+    "empreinte": "097929ee2cd884bbedfc11724bf7ab25a0725b3f3334bcc353cb4eaa948e9636",
+    "fin": [
+      "{'themes': 18, 'paires': 108, 'retraits': 72, 'choix': 72, 'sessions_neon_archivees': 14}"
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python -m scripts.v31_rejeu",
+    "code": 0,
+    "empreinte": "5677889a7ba5132ac12854033bc9933b7609c58a3821b60925b85805af3fe3c9",
+    "fin": [
+      "8 lectures, 6 cartes Europe, 15 paires, 14 cartes témoins, 11 paires. Intégrité vérifiée."
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python scripts/validate_manifests.py --strict-all --strict-urls",
+    "code": 0,
+    "empreinte": "5dd72919f315c0ccc5a22c3ca93e2b891f2e98cd08b6f3a00247541c359de832",
+    "fin": [
+      "Résumé : 18/18 thème(s) valide(s), 0 en échec."
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python scripts/validate_politique.py --full",
+    "code": 0,
+    "empreinte": "214ef5e47a449e7d15958343151de410cb42216dc58f2bbf7b482032df7b2b02",
+    "fin": [
+      "15-culture-tourisme-amenagement · caractères hors bibliographie · dlf=968 horizons=1064 lfi=1236 lr=1114 nouvelle-energie=1129 pcf=971 ps=1137 reconquete=941 renaissance=1078 rn=1129",
+      "16-institutions-decentralisation · caractères hors bibliographie · dlf=1160 horizons=1093 lfi=1130 lr=1090 nouvelle-energie=1177 pcf=1221 ps=1195 reconquete=1114 renaissance=1078 rn=1013",
+      "17-immigration-integration · caractères hors bibliographie · dlf=1263 horizons=1336 lfi=1174 lr=1236 nouvelle-energie=1183 pcf=1239 ps=1199 reconquete=971 renaissance=1147 rn=1122",
+      "18-europe-politique-etrangere · caractères hors bibliographie · dlf=1109 horizons=1019 lfi=1127 lr=1357 nouvelle-energie=1052 pcf=956 ps=1273 reconquete=1079 renaissance=1181 rn=1224",
+      "10 acteurs · 180 fiches · 207 URL distinctes",
+      "PASS"
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python scripts/check_synthese.py",
+    "code": 0,
+    "empreinte": "9cf09b852ffafca89e822f525d74462c36c54e253190f781ba08b635c99518b4",
+    "fin": [
+      "OK : 4 programmes de 18 thèmes, compatibilité, budgets et URL contrôlés."
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python scripts/passage_budgetaire.py",
+    "code": 0,
+    "empreinte": "63ea09cf07f7e1126ee987a78b850f3a7236d07be5f701cd1ec8422b8d8d166d",
+    "fin": [
+      "OK · Ventilation, corrections et échéanciers des quatre programmes rapprochés."
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python scripts/simulate_macro_trajectories.py",
+    "code": 0,
+    "empreinte": "0354e9975ff3d3dc3d3dddd4f736706a8d4b068cdf08725dcc6b2d977e968e2a",
+    "fin": [
+      "solidarites-et-puissance-europeennes · dette 2032 en % du PIB (central, +50, +100 pb) 135,58 / 136,78 / 138,00",
+      "liberte-de-produire-etat-regalien · dette 2032 en % du PIB (central, +50, +100 pb) 133,81 / 134,99 / 136,20",
+      "bassins-emploi-et-securite-des-parcours · dette 2032 en % du PIB (central, +50, +100 pb) 133,95 / 135,13 / 136,33",
+      "temps-partage-et-resilience-territoriale · dette 2032 en % du PIB (central, +50, +100 pb) 133,65 / 134,82 / 136,02"
+    ]
+  },
+  {
+    "commande": "uv run --no-sync python -m pytest -q -p no:cacheprovider --basetemp TEMP",
+    "code": 0,
+    "empreinte": "f585090077e2c0a3c4c3982f21d3969cc7489e226ade2bfd818c67a815eb63b4",
+    "fin": [
+      "........................................................................ [ 57%]",
+      "........................................................................ [ 68%]",
+      "........................................................................ [ 80%]",
+      "........................................................................ [ 91%]",
+      ".....................................................                    [100%]",
+      "629 passed in 102.96s (0:01:42)"
+    ]
+  },
+  {
+    "commande": "uv run --no-sync npm.cmd --prefix web test",
+    "code": 0,
+    "empreinte": "608e24e44e8d353f14470a916ab72c0f238c9bf8c527bf4c471e0dacab96a4c2",
+    "fin": [
+      "ℹ pass 30",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 1028.1628"
+    ]
+  },
+  {
+    "commande": "uv run --no-sync npm.cmd --prefix web run build",
+    "code": 0,
+    "empreinte": "1eb6d14fb99dbcea5686833e4c57252edc3dc3482b95c02f40b21ceae113f77a",
+    "fin": [
+      "computing gzip size...",
+      "dist/index.html                   0.62 kB │ gzip:   0.38 kB",
+      "dist/assets/index-BybBCqW2.css   66.03 kB │ gzip:  14.57 kB",
+      "dist/assets/react-C20ZJiwl.js   221.16 kB │ gzip:  68.79 kB",
+      "dist/assets/index-BGOVwzXM.js   370.47 kB │ gzip: 106.44 kB",
+      "✓ built in 1.85s"
+    ]
+  },
+  {
+    "commande": "uv run --no-sync npm.cmd --prefix web run build:cf",
+    "code": 0,
+    "empreinte": "810581fb60c2a54e8df0502758fe4fd19fd39f09ed4c0838b34dc22a6487625b",
+    "fin": [
+      "✓ built in 1.46s",
+      "npm notice",
+      "npm notice New major version of npm available! 11.21.3 -> 12.2.3",
+      "npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3",
+      "npm notice To update run: npm install -g npm@12.2.3",
+      "npm notice"
+    ]
+  }
+]
