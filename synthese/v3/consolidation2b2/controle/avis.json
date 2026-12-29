@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "base": "a28071de5175aba94dd90de384f095c18fc22390",
+  "portee": "V3-2b.2, dernière passe hors catalogue, sans test de compréhension humaine.",
+  "chronologie_utc_locale": {
+    "paquets/aller.json": "2026-12-29T18:49:04.4016099Z",
+    "avis/aller.json": "2026-12-29T18:54:10.6513979Z",
+    "objections.txt": "2026-12-29T18:54:34.1229710Z",
+    "paquets/retour.json": "2026-12-29T18:54:35.0903665Z",
+    "avis/retour.json": "2026-12-29T19:00:15.8065170Z",
+    "cles.json": "2026-12-29T19:00:23.2772015Z",
+    "controle/jury.txt": "2026-12-29T19:02:37.4177138Z"
+  },
+  "protocole": {
+    "confrontations": 1,
+    "sessions": 4,
+    "ordre_cles": [
+      "32 heures",
+      "62 ans",
+      "prolongation",
+      "continuité",
+      "B personnel",
+      "F familial"
+    ],
+    "references": "Pour chaque famille et tour, appliquer dans cet ordre les pseudonymes de cles.json. Les repères S1 à S4 sont communs. Les montants S4 sont arrondis avant soustraction, les comptes publiés calculent avant arrondi.",
+    "premier": "Deux contextes vierges sur la grille et les cartes. F figure à même profondeur avec le même rang à titre de convention.",
+    "contradiction": "Deux nouveaux contextes vierges, même grille, mêmes cartes permutées, objections communes tirées des deux premiers avis scellés. Réexamen sans accès aux réponses initiales. Clés rendues après les deux retours scellés.",
+    "limites": [
+      "Pas de tiers horodateur. Les dates proviennent des dernières écritures du poste à la collecte, les traces datent les lancements. Les clés sont reproductibles par le préparateur.",
+      "La focalisation sur B est repérable par le devis S4, l'enveloppe S2 et cinq paires sur six. Contexte français reconnaissable. Aucune provenance ou décision fournie. L'asymétrie a été contestée au retour. Aucune inférence de mérite par disponibilité du devis.",
+      "Restent hors confrontation les quatre paires de F avec les historiques et les cinq paires entre historiques hors conflit d'âge. Aucun jugement exhaustif de compatibilité.",
+      "Les dossiers de calcul, les deux financements additionnels et les formulations pour lecteurs sont contrôlés séparément. Les évaluateurs ne testent pas la compréhension humaine."
+    ]
+  },
+  "quality_gate": {
+    "profil": "quality-gate",
+    "mode": "isolé, lecture seule. Compte rendu synthétique de l’orchestrateur.",
+    "avis": "Favorable au test de lecture après correction de deux points. Calculs, 108 soldes du JSON, symétrie des retraits, parité et quatre avis contrôlés.",
+    "suites": [
+      "Distinguer −31,197 sur la diagonale et −31,248 au pire croisement IR17.",
+      "Distinguer la tranche fictive à 120 millions du service national complet.",
+      "Règle miroir des formats, hypothèse sur le recours à l’ASPA et seuil de rétention IR22 précisés."
+    ]
+  },
+  "jury": {
+    "profil": "jury-editorial",
+    "mode": "nouveau contexte isolé, lecture seule du fichier controle/jury.txt, sans anciens avis ni justifications. Compte rendu synthétique de l’orchestrateur.",
+    "entree_sha256_lf": "a97af1cc1c90078a928b07a5c505ae8c1b9f667a9b85d9c4fa427f44ee56ffd0",
+    "critere": "Peut-on tester loyalement la compréhension du droit, du coût, des renoncements et des choix restants sans promettre financement ou faisabilité ?",
+    "avis": "Favorable au test après précisions communes. Le corps identique distingue le titre du contrôle, le seuil du minimum et le soutien au principe de l’accord sur le rang ou le financement.",
+    "suites": [
+      "Fourchette à plein recours et soldes au seul scénario central, fragilité à 22 %.",
+      "Précision sur les trimestres non encore accordés et distinction entre âge du droit et départ.",
+      "Hypothèses communes des cas, questions séparées sur le titre et l’accès, analyse des premières expositions avant relances et secondes lectures.",
+      "Exclusivité en dernier, aucune conclusion de navigation possible."
+    ],
+    "activation": "Recettes, effet sur les aides, résidence, crédits, versement et accès effectif restent à instruire.",
+    "limite": "Les précisions de rédaction suivent le jury. Aucune seconde lecture de jury, aucune validation gouvernementale."
+  },
+  "controles_session": {
+    "rejeu_precedent": "conception2b/rejeu.py avec référence, R5, contrôles 2a et 0C, sans appel de modèles",
+    "donnees": "18 manifestes, 72 variantes et 72 choix de P1 à P4, quatre arbitrages réservés intacts",
+    "pytest": "48 tests ciblés, modules test_v30_diagnostic08, test_v30_scenarios08, test_v31_evaluateur, test_v31_rejeu et seuls tests test_r5_* et test_manifest_schema_accepts_4_to_6_and_harmonized_id de test_v3_prerequis_r1_r5",
+    "web": "2 tests web/tests/state.test.mjs, TypeScript sans émission, Vite en sortie temporaire via API avec publicDir désactivé sur données générées existantes",
+    "exclus": "Pas de nouvelle découverte, de campagne intégrale, de contrôle partisan, de régénération, de simulation macro, de prototype, de publication ou de déploiement."
+  }
+}

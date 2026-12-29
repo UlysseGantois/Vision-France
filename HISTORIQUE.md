@@ -336,3 +336,9 @@ La [lecture citoyenne](synthese/v3/consolidation2a/README.md) conserve les 36 si
 ### 29 décembre 2026 · Clôture de l’étude V3-2b
 
 L’[étude hors catalogue](synthese/v3/conception2b/README.md) reconnaît une priorité d’autonomie. Le jury rend un avis `A_RENFORCER` et recommande provisoirement un instrument transversal. Le financement et la nécessité d’une cinquième option exclusive restent à établir. Le [bilan](synthese/v3/conception2b/bilan.md) consigne les quatre avis scellés, les contrôles et l’arrêt pour arbitrage humain. Jalon `3e42e8b` après `50e753b`, livraison cumulative `Visions-France-V3-2b.bundle` sur `e8c09ff`. Aucune activation ni ouverture de V3-2c.
+
+### 29 décembre 2026 · Dernière passe V3-2b.2
+
+Le [bilan du 06](synthese/v3/consolidation2b2/README.md) clôt V3-2b. Le jury est favorable au test de lecture sous réserve de précisions, intégrées aux deux textes. Financement et faisabilité restent ouverts.
+Les rejeux, les 108 soldes de test, les 18 manifestes, 48 tests Python ciblés, deux tests web, TypeScript et Vite ont été vérifiés. Les 72 variantes et 72 choix de P1–P4 sont intacts.
+Jalon `bb547d3` sur `a28071d` dans `Visions-France-V3-2b.2.bundle`. Arrêt pour arbitrage humain avant V3-2c, sans test humain ni activation.

@@ -2,7 +2,7 @@
 
 > **Branche** `feat/v3-extension-spectre` · **Base protégée** `8df777d` · **Livraison initiale V3-1a** `7a93153`
 >
-> **V3-2b livrée hors catalogue · jury A_RENFORCER · arrêt pour arbitrage humain.** Le jury reconnaît la priorité d’autonomie et recommande provisoirement un [instrument transversal](synthese/v3/conception2b/README.md). Nécessité d’une cinquième option exclusive et financement non établis. Aucun GO V3-2c ni activation.
+> **V3-2b.2 livrée hors catalogue · dernière passe V3-2b · arrêt pour arbitrage humain.** Le contrôle et le jury isolé sont favorables au test de lecture sous réserve de précisions, intégrées aux [deux textes](synthese/v3/consolidation2b2/lecture.md). Aucun test humain n’a eu lieu. Le financement et la faisabilité ne sont pas acquis. Aucun GO V3-2c, prototype ni activation.
 >
 > [Bilan V3-0C](synthese/v3/situations/bilan.md) livré dans `2475a3d` sur `e8c09ff`. Le porteur a lu les huit premiers thèmes et approuve le principe d’une cinquième vision en 06. Quatre autres arbitrages restent ouverts. Distinguer les priorités, la décision existante et le coût de la prévention. Aucune obligation de trancher chaque cas. Les 45 fiches réservées restent fermées.
 >
@@ -90,3 +90,5 @@
 - [x] **V3-2a · 29 décembre 2026** — [Sélection citoyenne](synthese/v3/consolidation2a/selection.md) livrée dans `63d9f83`. Les 36 entrées renvoient aux 98 questions. Rejeu strict de 0C et 2a réussi, sept scellés antérieurs et 72 choix et ajustements P1–P4 intacts. Les 18 manifestes, 37 tests Python ciblés, deux tests d’état web, TypeScript et Vite sur données existantes passent. Bundle cumulatif `Visions-France-V3-2a.bundle` depuis `e8c09ff` via `2475a3d` et `93531ca`.
 
 - [x] **V3-2b · Étude livrée le 29 décembre 2026** — [Bilan](synthese/v3/conception2b/bilan.md) et [jury A_RENFORCER](synthese/v3/conception2b/evaluation.md). Quatre avis scellés Codex et Gemini Neon High sur sept cartes et 21 paires chacun. Rejeu 0C, 2a, 2b et essai R5 réussis, 18 manifestes, 48 tests Python ciblés, deux tests web, TypeScript et Vite. Les 72 historiques et les 72 choix de P1–P4 restent intacts. Quatre décisions réservées, 45 fiches fermées. Arrêt pour arbitrage humain. Jalon `3e42e8b` après `50e753b`, livraison cumulative `Visions-France-V3-2b.bundle` sur `e8c09ff`.
+
+- [x] **V3-2b.2 · Dernière passe et clôture · 29 décembre 2026** — [Bilan](synthese/v3/consolidation2b2/README.md) du jalon `bb547d3` sur `a28071d`, livraison cumulative `Visions-France-V3-2b.2.bundle`. Codex et Gemini Neon High via agy, quatre avis scellés sur six cartes et six paires chacun, masquage partiel. Rejeux 0C, 2a, 2b et 2b.2 réussis, 108 soldes vérifiés, 18 manifestes, 48 tests Python ciblés, deux tests d’état web, TypeScript et Vite en temporaire sans régénération. Les 72 variantes et les 72 choix de P1–P4 restent intacts. Quatre arbitrages ouverts, 45 fiches fermées. Arrêt avant V3-2c.

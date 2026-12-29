@@ -261,6 +261,8 @@ Le contrôle strict se relance avec `uv run --no-sync python synthese/v3/situati
 
 **[V3-2a](synthese/v3/consolidation2a/README.md) · Validation locale du 29 décembre 2026.** La commande `uv run --no-sync python synthese/v3/consolidation2a/verifier.py` vérifie les liens locaux, le registre et les sept scellés antérieurs. Elle rejoue le contrôle strict V3-0C. Les contrôles séparés ont réussi pour les 18 manifestes, 37 tests Python ciblés et deux tests d’état web. TypeScript et Vite ont validé la compilation hors site sur les données existantes.
 
+**[V3-2b.2](synthese/v3/consolidation2b2/README.md) · Clôture locale du 29 décembre 2026.** La confrontation entre Codex et Gemini Neon High via `agy` a produit quatre avis scellés sous masquage partiel. Chaque avis porte sur six cartes et six paires. Le rejeu hors ligne `uv run --no-sync python -B synthese/v3/consolidation2b2/verifier.py` a réussi, y compris les contrôles V3-2b, V3-2a et V3-0C, les seuils et les 108 soldes. Les contrôles distincts ont réussi pour les 18 manifestes, 48 tests Python ciblés et deux tests d’état web. TypeScript a vérifié les types sans émission et Vite a compilé dans un répertoire temporaire sans données publiques ni régénération.
+
 Depuis la racine, utilisez Python 3.12 ou ultérieur, uv, Node.js 22.12 ou ultérieur et npm. Sur macOS ou Linux, remplacez `npm.cmd` par `npm`. Les versions Python sont définies dans [pyproject.toml](pyproject.toml) et `uv.lock`. L’ancien `requirements.txt` est incomplet.
 
 ```powershell
