@@ -1,0 +1,367 @@
+{
+  "theme": "04-transports-mobilites",
+  "situations": [
+    {
+      "id": "04.village",
+      "situation": "Des habitants d’un village renoncent à une formation en ville faute de voiture et de car après les cours. Même aidés, ils ne peuvent financer une voiture. D’autres, modestes, roulent beaucoup pour travailler sur des sites dispersés sans desserte. Ils peuvent passer à l’électrique avec une aide et disposent de prises. Les collectivités et le centre de formation ne peuvent financer ensemble qu’un projet cette année. Une navette sur réservation assurerait l’aller et le retour dès la rentrée. Une antenne dans le bourg accessible à pied offrirait les mêmes cours sur place à partir de la rentrée suivante. Une aide à la conversion irait aux travailleurs dès maintenant. Que financer ? Que changerait une ouverture immédiate de l’antenne ?",
+      "perte": "Sans le village disparaissent le non-acheteur empêché de partir et la différence entre aller-retour, proximité et conversion sous un budget unique.",
+      "questions": [
+        {
+          "id": "04.village.budget",
+          "question": "Quel projet reçoit le seul financement de cette année ?",
+          "decideur": "Les collectivités et le centre de formation dans le cas fictif",
+          "nature": "Priorité de dépense",
+          "reponses": [
+            {
+              "option": "Navette dès la rentrée",
+              "beneficiaire": "Habitants qui renoncent à la formation",
+              "sacrifice": "Les travailleurs conservent leurs dépenses de carburant et la collectivité doit entretenir la desserte."
+            },
+            {
+              "option": "Cours dans le bourg à la rentrée suivante",
+              "beneficiaire": "Futurs stagiaires qui pourront venir à pied",
+              "sacrifice": "Les candidats actuels perdent une rentrée et la conversion attend."
+            },
+            {
+              "option": "Conversion électrique immédiate",
+              "beneficiaire": "Travailleurs modestes dépendants de leur véhicule et solvables après aide",
+              "sacrifice": "Les habitants sans voiture ne peuvent toujours pas suivre les cours."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "rail-fiable": {
+              "statut": "Choix ouvert",
+              "motif": "Le car de substitution suppose un chantier. Ni le projet villageois ni la conversion ne reçoivent ici de priorité.",
+              "ligne": 167
+            },
+            "route-tarifee": {
+              "statut": "Choix ouvert",
+              "motif": "Le bus express prépare un péage. Aucun axe saturé ni classement des trois projets n’est donné.",
+              "ligne": 197
+            },
+            "acces-garanti": {
+              "statut": "Choix ouvert",
+              "motif": "Le retour est recherché. Aucun rang absolu face à la conversion ou à la relocalisation des cours n’est fixé.",
+              "ligne": 249
+            },
+            "kilometres-electrifies": {
+              "statut": "Choix ouvert",
+              "motif": "Les conditions de la prime déterminent les dossiers recevables. Elles ne départagent pas conversion, navette et antenne.",
+              "ligne": 283
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "04.village.protection",
+          "question": "Selon le projet retenu, quel service ou quelle aide les habitants peuvent-ils attendre ?",
+          "decideur": "Les collectivités et le centre de formation dans le cas fictif",
+          "nature": "Contenu des garanties et limites d’accès",
+          "reponses": [
+            {
+              "option": "Organiser aller, retour et secours sans smartphone",
+              "beneficiaire": "Usagers sans voiture, y compris si un retour réservé échoue",
+              "sacrifice": "La collectivité supporte des courses peu remplies et la permanence du service."
+            },
+            {
+              "option": "Aider à la conversion dans une enveloppe plafonnée après contrôle du véhicule, des ressources, de l’usage et des autres aides",
+              "beneficiaire": "Travailleurs éligibles capables de couvrir le reste à charge",
+              "sacrifice": "Les ménages refusés au crédit risquent de ne pas acheter et la collectivité paie la prime."
+            },
+            {
+              "option": "Rendre les cours accessibles à pied",
+              "beneficiaire": "Habitants proches du local",
+              "sacrifice": "Le service local seul ne couvre aucun trajet vers un stage extérieur."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "rail-fiable": {
+              "statut": "Choix ouvert",
+              "motif": "Les cars prévus pendant les travaux ne fixent ni le service permanent au village ni l’aide aux travailleurs.",
+              "ligne": 167
+            },
+            "route-tarifee": {
+              "statut": "Choix ouvert",
+              "motif": "Une compensation forfaitaire liée à la tarification ne crée ici ni prime de conversion ni secours au retour.",
+              "ligne": 196
+            },
+            "acces-garanti": {
+              "statut": "Prévu explicitement",
+              "motif": "Le transport groupable avec retour de secours concrétise l’aller et retour sans voiture. La réservation téléphonique complète ce service. Aucun droit individuel illimité n’est établi.",
+              "ligne": 254
+            },
+            "kilometres-electrifies": {
+              "statut": "Prévu explicitement",
+              "motif": "La prime de conversion ciblée et plafonnée est prévue après contrôles et déduction des aides déjà reçues. La solvabilité finale des candidats reste à vérifier.",
+              "ligne": 283
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "renaissance",
+              "auteur": "Ensemble pour la République, coalition législative incluant Renaissance",
+              "millesime": 2024,
+              "url": "https://doc.ensemble-2024.fr/programme-legislatives-24.pdf",
+              "repere": "Programme des législatives, p. 10, « Ensemble pour protéger l’environnement ! ». « Nous proposerons chaque année 100 000 véhicules électriques en leasing social »",
+              "public": "Français des classes moyennes et populaires.",
+              "condition": "Des travailleurs modestes peuvent utiliser un véhicule électrique avec une aide et disposent de prises.",
+              "decision": "Proposer une location sociale de véhicule électrique aux ménages visés, solution mobilisable pour les travailleurs du cas si le loyer est accessible.",
+              "portee": "rapprochement partiel",
+              "limite": "Le programme de coalition ne fixe pas ici de priorité liée au kilométrage professionnel ou à l’absence de desserte. Le loyer accessible aux travailleurs du cas reste inconnu."
+            }
+          ]
+        },
+        {
+          "id": "04.village.delai",
+          "question": "Si l’accès aux cours est retenu dès cette rentrée, comment le fournir ?",
+          "decideur": "Les collectivités et le centre de formation dans le cas fictif",
+          "nature": "Délai et équivalence entre transport et proximité",
+          "reponses": [
+            {
+              "option": "Assurer un aller-retour sur réservation dès cette rentrée",
+              "beneficiaire": "Stagiaires qui peuvent rejoindre la ville sans voiture",
+              "sacrifice": "La collectivité paie les courses et les stagiaires passent du temps en trajet."
+            },
+            {
+              "option": "Ouvrir les mêmes cours à pied si le local est disponible à temps",
+              "beneficiaire": "Stagiaires du bourg",
+              "sacrifice": "Pas de trajet garanti vers une autre destination. Le local et son personnel doivent être disponibles immédiatement."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "rail-fiable": {
+              "statut": "Choix ouvert",
+              "motif": "La priorité au réseau ferré existant ne distingue pas deux formes locales d’accès à la formation.",
+              "ligne": 160
+            },
+            "route-tarifee": {
+              "statut": "Choix ouvert",
+              "motif": "Ni le déplacement du cours ni le service à la demande ne sont ordonnés par la tarification des axes saturés.",
+              "ligne": 190
+            },
+            "acces-garanti": {
+              "statut": "Déduit de la philosophie",
+              "motif": "Si le service commence dès cette rentrée et que les cours restent en ville, la navette est la seule option proposée avec retour. Une antenne accessible à date égale annule cette déduction pour les cours seuls. Un stage extérieur rétablit la différence si la navette le dessert.",
+              "ligne": 249
+            },
+            "kilometres-electrifies": {
+              "statut": "Choix ouvert",
+              "motif": "Le crédit reste hors de portée des stagiaires même aidés. Le texte ne choisit pas entre les deux solutions sans achat.",
+              "ligne": 313
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "04.voie",
+      "situation": "Sur une ligne existante, des travaux s’achèvent plus tôt. Le gestionnaire confirme qu’un seul train supplémentaire peut circuler chaque soir en sécurité. Les deux opérateurs ont le matériel et le personnel. Un train régional réduirait l’attente de nombreux salariés qui ont déjà un car de retour. Un train du port éviterait de retarder des livraisons commerciales aux usines locales, sans risque de pénurie. Plus bruyant que le train régional, il suscite l’opposition du quartier déjà très exposé. Qui doit pouvoir décider et à qui attribuer le passage ? Que changerait un risque avéré de rupture d’approvisionnement de l’hôpital si le fret attendait ?",
+      "perte": "Sans la voie unique, le soutien aux échanges se confond avec la continuité vitale et le pouvoir technique avec le refus des riverains.",
+      "questions": [
+        {
+          "id": "04.voie.attribution",
+          "question": "Qui reçoit le passage disponible hors pénurie ?",
+          "decideur": "Autorité d’attribution à préciser, sous contrainte de sécurité vérifiée par le gestionnaire",
+          "nature": "Priorité d’exploitation en temps ordinaire",
+          "reponses": [
+            {
+              "option": "Faire circuler le train régional",
+              "beneficiaire": "Salariés qui attendraient le car et riverains moins exposés",
+              "sacrifice": "Les usines locales reçoivent leurs commandes en retard."
+            },
+            {
+              "option": "Faire circuler le train du port",
+              "beneficiaire": "Chargeurs et usines livrées à temps",
+              "sacrifice": "Les salariés attendent et le quartier subit plus de bruit."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "rail-fiable": {
+              "statut": "Choix ouvert",
+              "motif": "Navetteurs et chargeurs sont bénéficiaires des travaux. Aucune priorité horaire ne les départage sur une voie existante.",
+              "ligne": 184
+            },
+            "route-tarifee": {
+              "statut": "Choix ouvert",
+              "motif": "La taxe routière sur le fret n’attribue aucun créneau ferroviaire au port ou aux salariés.",
+              "ligne": 194
+            },
+            "acces-garanti": {
+              "statut": "Choix ouvert",
+              "motif": "Les salariés peuvent rentrer en car. Le gain de temps face au retard des usines reste à arbitrer.",
+              "ligne": 249
+            },
+            "kilometres-electrifies": {
+              "statut": "Choix ouvert",
+              "motif": "Aider les utilitaires ne fixe aucune préférence entre les deux trains.",
+              "ligne": 294
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "04.voie.refus",
+          "question": "Quel pouvoir donner au quartier une fois la sécurité technique vérifiée ?",
+          "decideur": "Autorité organisant les règles de décision, compétence finale à préciser",
+          "nature": "Gouvernance et nuisances",
+          "reponses": [
+            {
+              "option": "Consulter les habitants et laisser la décision finale à l’autorité d’attribution",
+              "beneficiaire": "Usagers et entreprises qui bénéficient de la circulation retenue",
+              "sacrifice": "Le quartier peut subir davantage de bruit malgré son opposition."
+            },
+            {
+              "option": "Permettre au quartier de refuser un surcroît important de bruit selon un seuil à fixer",
+              "beneficiaire": "Habitants déjà exposés",
+              "sacrifice": "Les expéditeurs risquent un retard et les nuisances peuvent être déplacées ailleurs."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "rail-fiable": {
+              "statut": "Choix ouvert",
+              "motif": "L’indépendance du gestionnaire est explicite. Elle ne précise ni seuil acoustique, ni veto, ni autorité politique d’arbitrage.",
+              "ligne": 168
+            },
+            "route-tarifee": {
+              "statut": "Choix ouvert",
+              "motif": "Suspendre localement la tarification en cas de report routier dangereux ne fixe aucun pouvoir de refus du fret ferroviaire.",
+              "ligne": 243
+            },
+            "acces-garanti": {
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle des suppressions de ligne et la publication des refus de courses ne donnent pas de règle sur le bruit du fret.",
+              "ligne": 273
+            },
+            "kilometres-electrifies": {
+              "statut": "Choix ouvert",
+              "motif": "Les bornes de recharge dans les zones délaissées ne déterminent aucun choix entre consultation et refus opposable.",
+              "ligne": 295
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "04.voie.hopital",
+          "question": "Une rupture de fourniture à l’hôpital doit-elle changer l’attribution ou primer sur un refus local ?",
+          "decideur": "Autorité d’attribution à préciser, sous contrainte de sécurité vérifiée par le gestionnaire",
+          "nature": "Continuité d’approvisionnement et exception éventuelle",
+          "reponses": [
+            {
+              "option": "Réserver le passage au fret essentiel en dernier recours, même si le quartier s’y oppose",
+              "beneficiaire": "Patients si aucune autre livraison sûre ne peut arriver à temps",
+              "sacrifice": "Salariés et riverains supportent attente et bruit. Le refus local perd sa portée dans cette urgence."
+            },
+            {
+              "option": "Maintenir le refus si le seuil de nuisance est atteint, même en cas d’urgence",
+              "beneficiaire": "Habitants exposés",
+              "sacrifice": "Sans secours à temps, le risque de rupture est supporté par les patients."
+            },
+            {
+              "option": "Garantir la livraison par une route sûre à temps si elle existe, puis réexaminer les deux trains",
+              "beneficiaire": "Patients et usagers de la voie libérée de la contrainte sanitaire",
+              "sacrifice": "Le transporteur doit assurer le détour et les riverains de la route peuvent subir le trafic."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "rail-fiable": {
+              "statut": "Choix ouvert",
+              "motif": "Le soutien aux terminaux ne réserve pas de passage sanitaire et ne règle pas le conflit avec un refus local.",
+              "ligne": 166
+            },
+            "route-tarifee": {
+              "statut": "Choix ouvert",
+              "motif": "Le prix routier ne garantit pas la disponibilité d’une livraison de secours et ne crée aucune priorité ferroviaire.",
+              "ligne": 194
+            },
+            "acces-garanti": {
+              "statut": "Choix ouvert",
+              "motif": "Le déplacement d’une personne vers des soins ne règle pas le transport des fournitures de l’hôpital.",
+              "ligne": 249
+            },
+            "kilometres-electrifies": {
+              "statut": "Choix ouvert",
+              "motif": "La conversion d’utilitaires ne garantit ni itinéraire de secours ni exception au refus des riverains.",
+              "ligne": 294
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "04.privation",
+      "motif": "Renvoi à 01.privation, hors sélection du thème énergie. Le village éprouve l’accès du non-acheteur sans répéter la comparaison entre remise par litre et versement individuel.",
+      "preuve": "../01-energie-climat/releve.json#L303"
+    },
+    {
+      "id": "04.contingent",
+      "motif": "Le crédit de courses épuisable laisse ouvert le rang des demandes et fait peser un risque sur le dernier retour.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L168"
+    },
+    {
+      "id": "04.pointe",
+      "motif": "Le prix de pointe exige un axe saturé et des solutions préalables absents des deux cas. Le conflit pour le conducteur du bus express reste visible au diagnostic.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L157"
+    },
+    {
+      "id": "04.maintenance",
+      "motif": "Le créneau supposé libre ne met pas à l’épreuve les horaires imposés tardivement aux équipes de chantier.",
+      "preuve": "avis/codex/A/lecture.md#L126"
+    },
+    {
+      "id": "04.territoire",
+      "motif": "La dernière liaison communale garde une valeur même quand chacun dispose d’une solution de secours. Cet enjeu demande un cas de fermeture.",
+      "preuve": "cle.md"
+    },
+    {
+      "id": "04.financement",
+      "motif": "La répartition des frais entre usagers et contribuables demanderait de maintenir le service identique.",
+      "preuve": "avis/codex/A/lecture.md#L59"
+    },
+    {
+      "id": "04.emissions",
+      "motif": "Aucun plafond d’émissions ne départage les projets de ces cas.",
+      "preuve": "avis/codex/A/lecture.md#L85"
+    }
+  ],
+  "synthese": {
+    "constat": "Une personne sans voiture peut renoncer à une formation sans jamais acheter de carburant. Un même train peut servir le commerce ou prévenir une rupture hospitalière.",
+    "couverture": "Retour de secours et aide à la conversion sont prévus. La fiabilité du rail et le prix de pointe ne départagent pas deux trains prêts.",
+    "perte": "Confondre aide et priorité masque le budget à trancher. Confondre sécurité et attribution efface la voix des riverains.",
+    "objection": "À date égale, un cours accessible à pied peut remplacer la navette pour ce seul trajet. Une livraison routière sûre à temps retire le motif sanitaire du fret.",
+    "suite": "Examiner les trajets hors du bourg, les refus et les risques de perte d’emploi, puis le seuil de bruit et l’autorité qui arbitrerait une urgence."
+  }
+}

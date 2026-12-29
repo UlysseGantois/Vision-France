@@ -1,0 +1,277 @@
+{
+  "theme": "13-agriculture-alimentation",
+  "situations": [
+    {
+      "id": "13.secheresse",
+      "situation": "En été, le dernier arrosage de deux fermes sauverait leur récolte. Même pour une seule, il entamerait le débit réservé au milieu. L’eau potable reste assurée. L’autorité du bassin peut exceptionnellement le permettre. Sans arrosage, la ferme de Lise, viable en année normale, risque de fermer. Celle de Marc peut continuer. Faut-il autoriser un prélèvement ? En cas de refus général, un fonds distinct peut secourir un seul des deux producteurs. À travail égal, Lise tire moins de sa ferme, mais le salaire de sa conjointe laisse à son foyer davantage de ressources qu’à celui de Marc, à charges égales. Qui aider ? Que changerait une garantie bancaire écartant seulement le risque de fermeture ?",
+      "perte": "Sans la garantie qui ne change que le risque de fermeture, aider Lise pour sauver sa ferme ou pour rémunérer son travail paraît identique. Le conflit entre débit et exception disparaît aussi.",
+      "questions": [
+        {
+          "id": "13.secheresse.debit",
+          "question": "Le risque de fermeture justifie-t-il d’entamer le débit réservé au milieu ?",
+          "decideur": "Autorité du bassin, supposée compétente dans le récit",
+          "nature": "Limite écologique et exception de sauvegarde",
+          "reponses": [
+            {
+              "option": "Refuser aux deux, même contre paiement",
+              "beneficiaire": "Milieu aquatique et riverains en aval",
+              "sacrifice": "Les deux fermes perdent leur récolte et Lise risque de fermer."
+            },
+            {
+              "option": "Permettre un dernier arrosage limité à Lise si sa ferme viable risque de fermer",
+              "beneficiaire": "Lise et les personnes dont le travail dépend de sa ferme",
+              "sacrifice": "Le milieu et les usagers en aval supportent le risque, tandis que Marc perd sa récolte. La garantie bancaire retire le motif de survie."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "fiscalite-environnementale-agricole": {
+              "statut": "Choix ouvert",
+              "motif": "La contribution sur les pesticides et les émissions animales ne fixe ni prix de l’eau ni pouvoir de déroger au débit.",
+              "ligne": 176
+            },
+            "transmission-producteurs-autonomes": {
+              "statut": "Choix ouvert",
+              "motif": "Défendre une installation viable ne dit pas si une ferme déjà établie peut entamer le débit du milieu.",
+              "ligne": 209
+            },
+            "plafonds-ecologiques-par-bassin": {
+              "statut": "Prévu explicitement",
+              "motif": "Les volumes autorisés sont calculés après les besoins du milieu. Payer ne permet aucun dépassement. Refus aux deux, même si une garantie écarte la fermeture.",
+              "ligne": 273
+            },
+            "service-public-territorial-des-repas": {
+              "statut": "Choix ouvert",
+              "motif": "Le service porte sur les convives. Aucune dépendance des repas envers la récolte de l’une des deux fermes n’est établie.",
+              "ligne": 300
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+              "repere": "Plan sur l’eau, protection des cours d’eau. « la protection stricte et inaliénable du débit minimum biologique »",
+              "public": "Autorités de bassin et usagers des cours d’eau, dont les deux fermes.",
+              "condition": "Un seul arrosage suffirait à entamer le débit réservé, si celui-ci correspond au minimum biologique nécessaire à la vie du cours d’eau.",
+              "decision": "Préserver ce minimum biologique sur chaque cours d’eau. Dans cette hypothèse, aucune des deux fermes ne pourrait obtenir le dernier arrosage.",
+              "portee": "rapprochement partiel",
+              "limite": "Le cas ne chiffre pas le minimum biologique. Si le débit réservé lui est supérieur, le passage ne règle pas la dérogation dans cet intervalle ni la distribution du secours."
+            }
+          ]
+        },
+        {
+          "id": "13.secheresse.secours",
+          "question": "Après un refus général, faut-il sauver la ferme, soutenir le revenu propre du travail ou aider le foyer le moins doté ?",
+          "decideur": "Gestionnaire du fonds distinct, dont le mandat reste à préciser",
+          "nature": "Finalité du secours et unité de référence",
+          "reponses": [
+            {
+              "option": "Aider Lise si la somme empêche sa fermeture",
+              "beneficiaire": "Lise et les personnes qui dépendent de la continuité de la ferme",
+              "sacrifice": "Marc attend. Une garantie bancaire écarte cette justification et laisse les autres critères en concurrence."
+            },
+            {
+              "option": "Aider Lise à travail égal si sa rémunération personnelle est la plus faible",
+              "beneficiaire": "Lise, même une fois la fermeture écartée",
+              "sacrifice": "Le foyer de Marc dispose de moins de ressources et reste sans secours. Il faut distinguer travail et capital."
+            },
+            {
+              "option": "Aider Marc selon les ressources familiales après charges",
+              "beneficiaire": "La famille de Marc, même si la ferme de Lise est garantie",
+              "sacrifice": "Lise reste tributaire du salaire de sa conjointe, dont le partage effectif est inconnu."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "fiscalite-environnementale-agricole": {
+              "statut": "Choix ouvert",
+              "motif": "Le forfait transitoire indépendant des achats ne désigne aucun bénéficiaire prioritaire pour ce secours exceptionnel.",
+              "ligne": 179
+            },
+            "transmission-producteurs-autonomes": {
+              "statut": "Choix ouvert",
+              "motif": "Distinguer travail et capital dans les contrats ne classe pas les demandes. La fermeture de Lise pourrait aussi bien permettre une reprise autonome qu’un agrandissement.",
+              "ligne": 213
+            },
+            "plafonds-ecologiques-par-bassin": {
+              "statut": "Choix ouvert",
+              "motif": "Le contrat de reconversion et le contrôle des pertes nettes ne désignent ni la ferme menacée ni la personne ou la famille à secourir.",
+              "ligne": 294
+            },
+            "service-public-territorial-des-repas": {
+              "statut": "Choix ouvert",
+              "motif": "Une desserte alimentaire ne détermine pas les critères d’un fonds de secours agricole.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "13.diner",
+      "situation": "Pour cet hiver, la commune peut financer soit des crédits d’achat utilisables toute la journée, soit une tournée du soir avec repas préparés à retirer ou à se faire livrer. Les parents qui travaillent le soir disposent d’une cuisine mais sont absents pendant la tournée. Les habitants sans cuisine peuvent la rejoindre. Au magasin, le crédit couvre les ingrédients d’un dîner, mais aucun plat prêt à manger. Les deux groupes sautent aussi souvent le dîner. Quel dispositif retenir ? Que changerait un comptoir accessible toute la journée proposant un repas complet au prix du crédit ?",
+      "perte": "Sans les deux empêchements puis le comptoir, on confond liberté de composer le menu, service disponible et repas réellement pris.",
+      "questions": [
+        {
+          "id": "13.diner.acces",
+          "question": "Le crédit d’achat ou la tournée du soir, quand chacun laisse un groupe sans solution ?",
+          "decideur": "Commune",
+          "nature": "Accès effectif et maîtrise de son alimentation",
+          "reponses": [
+            {
+              "option": "Financer le crédit utilisable toute la journée",
+              "beneficiaire": "Les parents qui travaillent le soir choisissent leurs ingrédients et peuvent cuisiner.",
+              "sacrifice": "Les habitants sans cuisine ne peuvent acheter de plat préparé à ce prix."
+            },
+            {
+              "option": "Financer le retrait ou la livraison de repas le soir",
+              "beneficiaire": "Les personnes sans cuisine obtiennent un dîner préparé.",
+              "sacrifice": "Les parents sont absents au passage. La commune finance l’équipe et les convives acceptent un menu et un créneau."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "fiscalite-environnementale-agricole": {
+              "statut": "Choix ouvert",
+              "motif": "Le libre choix des techniques par le producteur n’établit aucune priorité entre achat et repas livré aux convives.",
+              "ligne": 172
+            },
+            "transmission-producteurs-autonomes": {
+              "statut": "Choix ouvert",
+              "motif": "L’accès aux terres et aux ateliers peut modifier l’offre agricole, sans désigner les convives prioritaires ni la forme de l’aide.",
+              "ligne": 217
+            },
+            "plafonds-ecologiques-par-bassin": {
+              "statut": "Choix ouvert",
+              "motif": "Aucun lien de dépendance entre les volumes saisonniers et les deux solutions de dîner n’est établi.",
+              "ligne": 271
+            },
+            "service-public-territorial-des-repas": {
+              "statut": "Choix ouvert",
+              "motif": "La desserte avec retrait ou portage est prévue, mais l’absence des parents rend la tournée aussi inutilisable pour eux que les ingrédients pour les autres. Effectifs, repas sauvés et solutions de repli manquent.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "pcf",
+              "auteur": "Commission Agriculture Pêche Forêt du Parti communiste français",
+              "millesime": 2025,
+              "url": "https://po.pcf.fr/wp-content/uploads/sites/40/2025/10/TerreMer_2025-10.pdf",
+              "repere": "TerreMer, octobre 2025, « La commune », rubrique « Nos propositions ». « complémentaire du portage de repas à domicile et de la fourniture de paniers solidaires »",
+              "public": "Communes, centres communaux d’action sociale et associations assurant une aide alimentaire.",
+              "condition": "Des habitants ont besoin d’un repas préparé et d’autres peuvent cuisiner les produits reçus.",
+              "decision": "Associer la restauration collective publique au portage de repas et aux paniers solidaires. La livraison envisagée par le bourg figure parmi ces modes de distribution.",
+              "portee": "rapprochement partiel",
+              "limite": "Le panier diffère du crédit d’achat. La commission ne choisit pas entre les deux publics à budget contraint et ne précise pas les horaires de remise."
+            }
+          ]
+        },
+        {
+          "id": "13.diner.comptoir",
+          "question": "Un comptoir ouvert toute la journée au prix du crédit fait-il préférer le crédit à la tournée ?",
+          "decideur": "Commune",
+          "nature": "Effet d’une contrainte levée et comparaison à coût égal",
+          "reponses": [
+            {
+              "option": "Choisir le crédit si davantage de personnes prennent un dîner sain à coût égal",
+              "beneficiaire": "Les deux publics si le comptoir est accessible et dispose de repas en quantité suffisante.",
+              "sacrifice": "Chacun doit pouvoir faire le trajet. Les habitants sans cuisine restent dépendants de l’offre préparée."
+            },
+            {
+              "option": "Conserver la tournée si le comptoir est saturé ou inaccessible et que la livraison atteint mieux les convives",
+              "beneficiaire": "Les habitants sans cuisine qui dépendent du portage.",
+              "sacrifice": "Les parents absents restent exclus et les équipes doivent être financées."
+            },
+            {
+              "option": "À repas équivalents, départager les dispositifs selon la liberté de choisir ou le besoin de livraison",
+              "beneficiaire": "Les convives qui veulent composer leur dîner ou ceux qui ont besoin du portage, selon la priorité retenue.",
+              "sacrifice": "Il faut renoncer à une partie du choix alimentaire ou de la souplesse de déplacement."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "fiscalite-environnementale-agricole": {
+              "statut": "Choix ouvert",
+              "motif": "Suivre les substitutions importées ne tranche pas entre comptoir et portage à accès comparable.",
+              "ligne": 180
+            },
+            "transmission-producteurs-autonomes": {
+              "statut": "Choix ouvert",
+              "motif": "Aucune condition contractuelle des producteurs ne permet de classer ces deux modes de desserte dans le récit.",
+              "ligne": 213
+            },
+            "plafonds-ecologiques-par-bassin": {
+              "statut": "Choix ouvert",
+              "motif": "Le suivi des pressions déplacées hors bassin ne donne pas les effets des deux modes de desserte ni de règle pour les départager.",
+              "ligne": 296
+            },
+            "service-public-territorial-des-repas": {
+              "statut": "Déduit de la philosophie",
+              "motif": "Le texte demande de comparer l’aide d’achat à coût égal. Si les places, la qualité et l’accès sont vérifiés et si plus de personnes mangent sainement, le crédit avec comptoir sert mieux l’objectif que la tournée manquée par les parents. Une saturation ou un accès égal rouvre le choix, la livraison pouvant atteindre des personnes incapables de se déplacer.",
+              "ligne": 335
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "13.bail",
+      "motif": "L’accès à une location durable ne tranche pas l’indivisibilité du bail. La viabilité de la reprise dépend-elle de chaque parcelle ?",
+      "preuve": "../../pilote/diagnostic08/themes.md#L506"
+    },
+    {
+      "id": "13.contrat",
+      "motif": "La compensation publique ne fixe pas qui paie le complément de récolte lorsque le producteur et la cantine ont pris leurs précautions et qu’une substitution convient.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L508"
+    },
+    {
+      "id": "13.substitution",
+      "motif": "Comparer eau, émissions et effets sur les travailleurs des régions de production avant de remplacer le soja. Aucun remplacement n’est soumis au choix ici.",
+      "preuve": "avis/neon/A/lecture.md#L105"
+    },
+    {
+      "id": "13.cession",
+      "motif": "La libre vente, la fin des soutiens récurrents et le tarif de rareté ne sont pas éprouvés ensemble par le dernier arrosage.",
+      "preuve": "avis/neon/A/lecture.md#L94"
+    },
+    {
+      "id": "13.polluants",
+      "motif": "La persistance dans les nappes soulève une autre question de précaution. Les traces ne suffisent pas à établir le danger aux concentrations observées.",
+      "preuve": "avis/codex/A/lecture.md#L48"
+    }
+  ],
+  "synthese": {
+    "constat": "Le dernier arrosage, le secours agricole et le dîner manqué appellent des décisions distinctes.",
+    "couverture": "Le plafond interdit le dépassement. Le service compare les repas effectivement pris, sans classer deux empêchements équivalents. Le prix des dommages et les baux ne désignent pas le bénéficiaire du fonds.",
+    "perte": "La garantie bancaire sépare survie de la ferme, revenu propre et ressources du foyer. Le comptoir distingue choix du menu et accès au dîner.",
+    "objection": "La fermeture peut favoriser une reprise viable. Le comptoir peut être saturé ou inaccessible.",
+    "suite": "Préciser le mandat du secours et vérifier les repas pris à coût égal. Garder ouvertes les clauses du bail et du partage du manque de récolte."
+  }
+}

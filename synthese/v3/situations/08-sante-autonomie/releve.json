@@ -1,0 +1,387 @@
+{
+  "theme": "08-sante-autonomie",
+  "situations": [
+    {
+      "id": "08.rappel",
+      "situation": "Une équipe dispose d’une seule demi-journée. Dans les villages les moins desservis, de jeunes adultes ont signalé une souffrance psychique lors d’un premier entretien. Ils n’ont ni demandé ni refusé de rappel. L’équipe peut consacrer ce temps à leur proposer confidentiellement un deuxième contact ou recevoir en ville des patients déjà inscrits, chez qui elle prévoit d’éviter davantage de complications graves. Aucun danger immédiat n’est signalé. Où employer ce temps et à quelles conditions reprendre contact ? Que changerait une demande expresse de rappel des jeunes, à moyens inchangés ?",
+      "perte": "La promesse d’un deuxième contact pourrait être prise pour une permission de rappeler et une priorité sur les autres patients.",
+      "questions": [
+        {
+          "id": "08.rappel.suivi",
+          "question": "L’équipe doit-elle permettre un deuxième contact aux jeunes en souffrance ?",
+          "decideur": "Les responsables du bassin et les équipes qui organisent les consultations.",
+          "nature": "Garantie de continuité",
+          "reponses": [
+            {
+              "option": "Organiser une possibilité de deuxième contact.",
+              "beneficiaire": "Les jeunes dont l’entretien est resté sans suite.",
+              "sacrifice": "D’autres demandeurs disposent de moins de créneaux si les heures sont fixes."
+            },
+            {
+              "option": "Laisser le suivi dans la file commune, sans plage protégée.",
+              "beneficiaire": "Les autres patients dont la demande peut être examinée plus tôt.",
+              "sacrifice": "Les jeunes en difficulté risquent une interruption."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "La disponibilité nocturne pour les urgences ne précise pas la continuité après un entretien sans danger immédiat.",
+              "ligne": 183
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "Un contrat de créneaux au tarif couvert peut accueillir un deuxième rendez-vous sans le garantir à ce public.",
+              "ligne": 226
+            },
+            "responsabilite-territoriale": {
+              "statut": "Prévu explicitement",
+              "motif": "Un jeune en souffrance doit pouvoir obtenir un deuxième contact. Les plages dédiées prévues ligne 277 ne désignent pas cette demi-journée.",
+              "ligne": 271
+            },
+            "autonomie-choisie": {
+              "statut": "Choix ouvert",
+              "motif": "La coordination d’une sortie vers le domicile ne fixe pas le suivi des jeunes après cet entretien.",
+              "ligne": 310
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "08.rappel.accord",
+          "question": "Peut-on prendre l’initiative d’un rappel individuel en l’absence de demande ou de refus ?",
+          "decideur": "L’équipe pour l’initiative du contact, les jeunes pour leur réponse, dans un cadre à préciser.",
+          "nature": "Consentement à la prise de contact",
+          "reponses": [
+            {
+              "option": "Attendre une demande et informer sans nommer les personnes.",
+              "beneficiaire": "Les jeunes qui souhaitent garder l’initiative.",
+              "sacrifice": "Ceux qui peinent à reprendre contact peuvent rester sans suivi."
+            },
+            {
+              "option": "Si une rupture est établie, proposer confidentiellement un entretien que chacun peut refuser.",
+              "beneficiaire": "Les personnes perdues de vue qui accueilleraient cette aide.",
+              "sacrifice": "L’appel lui-même peut être intrusif et mobilise le temps des soignants."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "Le mandat des équipes de garde ne précise pas les conditions de contact hors urgence.",
+              "ligne": 187
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "Pouvoir joindre la caisse par téléphone ne l’autorise pas à décider de cette relance clinique.",
+              "ligne": 221
+            },
+            "responsabilite-territoriale": {
+              "statut": "Choix ouvert",
+              "motif": "Le financement du contact préventif peut servir une invitation ou un rappel demandé. Il manque la règle préalable et le silence ne prouve pas une rupture.",
+              "ligne": 283
+            },
+            "autonomie-choisie": {
+              "statut": "Choix ouvert",
+              "motif": "L’accord séparé concerne la personne qui aide au domicile. Sa transposition au rappel d’un jeune requiert une règle distincte.",
+              "ligne": 308
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "08.rappel.temps",
+          "question": "Même si les jeunes demandent un rappel, à qui va la seule demi-journée ?",
+          "decideur": "L’équipe, sous les règles de répartition arrêtées dans le bassin.",
+          "nature": "Priorité en cas de pénurie",
+          "reponses": [
+            {
+              "option": "Recevoir les patients inscrits en ville selon les complications évitables attendues.",
+              "beneficiaire": "Les patients urbains chez qui l’équipe pense pouvoir éviter davantage de complications graves.",
+              "sacrifice": "Les jeunes attendent et leurs risques peuvent être sous-estimés."
+            },
+            {
+              "option": "Consacrer ce temps à la reprise du suivi dans les villages.",
+              "beneficiaire": "Les jeunes des communes les moins desservies.",
+              "sacrifice": "Les patients urbains risquent davantage de complications en cas de report."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "Le délai jusqu’au traitement urgent ne départage pas deux emplois ambulatoires sans danger immédiat.",
+              "ligne": 183
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "Contractualiser des créneaux et relever les refus ne détermine pas quelle file passe devant.",
+              "ligne": 226
+            },
+            "responsabilite-territoriale": {
+              "statut": "Choix ouvert",
+              "motif": "Le suivi dédié justifierait les villages si ce créneau leur était réservé. Ni le dépistage ni la réservation précise ne sont établis. Servir la ville puis offrir un suivi demeure compatible, sans autre date acquise.",
+              "ligne": 277
+            },
+            "autonomie-choisie": {
+              "statut": "Choix ouvert",
+              "motif": "Le choix du lieu de vie ne classe pas deux groupes de patients ambulatoires.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "08.courses",
+      "situation": "Après une hospitalisation, Jeanne et Luc souhaitent rester chez eux. Leurs besoins d’aide aux courses sont jugés identiques. Une seule première visite est possible cette semaine. Jeanne attend depuis plus longtemps et accepte que sa fille fasse les courses si nécessaire. Celle-ci s’est proposée pour cette semaine au prix d’une journée de travail perdue. Luc n’a personne. Comment fixer les droits de chacun et à qui envoyer l’aide en premier ? Si la fille de Jeanne retire son accord, que change ce seul fait ?",
+      "perte": "Une évaluation équitable masquerait l’attente effective et le coût que supporte la fille quand elle sert de relais.",
+      "questions": [
+        {
+          "id": "08.courses.accord",
+          "question": "La présence d’une fille suffit-elle à la compter comme aide disponible ?",
+          "decideur": "L’évaluateur des besoins, Jeanne pour sa préférence et sa fille pour son propre accord.",
+          "nature": "Consentement de l’aidante et évaluation",
+          "reponses": [
+            {
+              "option": "Évaluer indépendamment les besoins et demander séparément l’accord de la fille.",
+              "beneficiaire": "Jeanne et sa fille, qui peut retirer son accord.",
+              "sacrifice": "Le service doit réexaminer les solutions quand le relais se retire."
+            },
+            {
+              "option": "Présumer la famille disponible tant qu’elle ne signale pas d’empêchement.",
+              "beneficiaire": "Les personnes isolées susceptibles d’être servies plus vite.",
+              "sacrifice": "La fille doit justifier son indisponibilité et Jeanne risque de dépendre d’une aide fictive."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "Mesurer le trajet des familles lors d’un transfert ne dit pas comment recueillir un accord pour les courses.",
+              "ligne": 193
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "Les garanties sur les soins nécessaires ne fixent pas la participation d’un proche aux tâches domestiques.",
+              "ligne": 220
+            },
+            "responsabilite-territoriale": {
+              "statut": "Choix ouvert",
+              "motif": "Les critères de répartition territoriale ne prescrivent pas la procédure individuelle d’accord.",
+              "ligne": 275
+            },
+            "autonomie-choisie": {
+              "statut": "Prévu explicitement",
+              "motif": "Une évaluation indépendante et le consentement séparé de l’aidant sont requis. La simple présence familiale est exclue comme condition implicite ligne 304.",
+              "ligne": 308
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "08.courses.droits",
+          "question": "À besoin égal, faut-il accorder le même plan initial malgré le relais accepté pour une semaine ?",
+          "decideur": "L’évaluateur indépendant et le département chargé de mettre le plan en œuvre.",
+          "nature": "Étendue du droit individuel",
+          "reponses": [
+            {
+              "option": "Fixer les mêmes droits au vu des seules difficultés fonctionnelles.",
+              "beneficiaire": "Jeanne conserve un soutien indépendant des choix de sa fille.",
+              "sacrifice": "Le service s’engage autant auprès des ménages déjà aidés, au risque de retarder les autres."
+            },
+            {
+              "option": "Adapter temporairement le plan au soutien réellement accepté et le revoir au retrait.",
+              "beneficiaire": "Les personnes sans relais qui ont besoin de toute l’aide disponible.",
+              "sacrifice": "La famille volontaire risque de supporter durablement une charge et doit pouvoir se retirer."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "Le financement de la réadaptation locale ne fixe pas les droits à une aide aux courses.",
+              "ligne": 189
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "L’égalité du panier de soins entre contrats de travail ne règle pas l’intensité du plan d’aide.",
+              "ligne": 216
+            },
+            "responsabilite-territoriale": {
+              "statut": "Choix ouvert",
+              "motif": "La pondération des fonds par territoire ne précise pas si le plan de Jeanne change avec un relais volontaire.",
+              "ligne": 275
+            },
+            "autonomie-choisie": {
+              "statut": "Choix ouvert",
+              "motif": "L’individualisation et le maintien des droits pendant une réévaluation ne fixent pas deux plans initiaux identiques. Il manque la règle applicable au relais consenti.",
+              "ligne": 308
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "08.courses.ordre",
+          "question": "Qui reçoit la première visite cette semaine, avec puis sans l’accord de la fille ?",
+          "decideur": "Le service chargé des tournées, sous la responsabilité du département dans la vision du libre choix du lieu de vie.",
+          "nature": "Ordre de passage à capacité fixe",
+          "reponses": [
+            {
+              "option": "Servir Luc tant que la fille peut et veut assurer les courses, puis réexaminer à son retrait.",
+              "beneficiaire": "Luc, seul sans soutien au départ.",
+              "sacrifice": "Jeanne attend et sa fille perd une journée de travail. Après retrait, ce critère ne départage plus."
+            },
+            {
+              "option": "Servir Jeanne au titre de l’ancienneté.",
+              "beneficiaire": "Jeanne, qui attend depuis plus longtemps, et sa fille.",
+              "sacrifice": "Luc reste sans relais cette semaine."
+            },
+            {
+              "option": "À isolement et besoin égaux après le retrait, tirer au sort.",
+              "beneficiaire": "Chacun conserve une chance égale de recevoir la visite.",
+              "sacrifice": "L’ancienneté de Jeanne ne donne aucun avantage et l’un des deux attendra."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle d’un transfert nocturne ne prescrit pas l’ordre des visites après le retour.",
+              "ligne": 188
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "Suivre les délais pour des soins couverts ne donne pas une priorité à l’ancienneté pour une visite d’aide.",
+              "ligne": 226
+            },
+            "responsabilite-territoriale": {
+              "statut": "Choix ouvert",
+              "motif": "Une enveloppe locale modulable ne donne priorité ni à l’isolement ni à l’ancienneté des demandes individuelles.",
+              "ligne": 275
+            },
+            "autonomie-choisie": {
+              "statut": "Choix ouvert",
+              "motif": "Le département est responsable jusqu’à la première visite. Le retrait du proche ne prouve aucune visite promise manquée et n’impose ni relève immédiate ni classement des foyers.",
+              "ligne": 309
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "08.courses.cout",
+          "question": "Si la fille fait les courses, qui assume son éventuelle perte de revenu ?",
+          "decideur": "Le décideur qui établirait et financerait une compensation, avec l’accord de la fille pour aider.",
+          "nature": "Répartition du coût de l’entraide",
+          "reponses": [
+            {
+              "option": "Laisser à la famille le coût éventuel du temps donné.",
+              "beneficiaire": "Les contributeurs qui ne financent pas de prestation nouvelle.",
+              "sacrifice": "La fille perd du temps de travail et peut subir une perte de salaire."
+            },
+            {
+              "option": "Indemniser la perte documentée par un financement collectif à définir.",
+              "beneficiaire": "La fille si sa rémunération est effectivement réduite.",
+              "sacrifice": "La collectivité finance la prestation et les proches doivent établir leur perte."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "avis/codex/C/lecture.md",
+            "avis/neon/C/lecture.md"
+          ],
+          "liens_visions": {
+            "reseau-hospitalier-etat": {
+              "statut": "Choix ouvert",
+              "motif": "Le plan pour le personnel hospitalier déplacé ne détermine pas une indemnité des proches.",
+              "ligne": 193
+            },
+            "grande-securite-sociale": {
+              "statut": "Choix ouvert",
+              "motif": "Couvrir les soins au tarif prévu ne compense pas une absence au travail pour les courses.",
+              "ligne": 220
+            },
+            "responsabilite-territoriale": {
+              "statut": "Choix ouvert",
+              "motif": "Le financement du service territorial ne prévoit pas qui supporte un revenu perdu par une aidante.",
+              "ligne": 278
+            },
+            "autonomie-choisie": {
+              "statut": "Choix ouvert",
+              "motif": "Le répit financé en nature ne constitue pas un remplacement de salaire. Il manque un payeur, des conditions et une assiette.",
+              "ligne": 325
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "08.medicaments",
+      "motif": "Panier commun et plafond selon le revenu peuvent coexister. Aucune dépense de médicament menaçant les besoins essentiels n’est établie ici.",
+      "preuve": "cle.md"
+    },
+    {
+      "id": "08.nuit",
+      "motif": "La réversibilité d’une conversion de site et le partage de nuits entre foyers supposent des gardes ou des visites déjà organisées.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L324"
+    },
+    {
+      "id": "08.entree",
+      "motif": "Partager un dernier créneau entre première entrée et continuité à urgence égale est une autre comparaison.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L320"
+    },
+    {
+      "id": "08.installation",
+      "motif": "L’installation des soignants et le conventionnement ne changent pas le temps disponible pendant cette demi-journée.",
+      "preuve": "cle.md"
+    },
+    {
+      "id": "08.capacite",
+      "motif": "Préserver les équipes par des limites d’admission, choisir un mode d’hospitalisation ou verser une aide à dépenser librement exigent des décisions de capacité ou de financement distinctes.",
+      "preuve": "cle.md"
+    }
+  ],
+  "synthese": {
+    "constat": "Demander un rappel ou accepter d’aider ne donne aucun rang dans la file.",
+    "couverture": "Le deuxième contact et l’accord séparé de l’aidant sont prévus. La garde et le paiement protègent d’autres besoins.",
+    "perte": "Sans les cas, le risque des patients qui attendent et le coût du travail familial restent invisibles.",
+    "objection": "Des droits reconnus peuvent laisser patienter indéfiniment les personnes sans suivi et les familles disponibles.",
+    "suite": "Vérifier la règle de rappel, le créneau réservé et le traitement d’un relais retiré avant la première visite."
+  }
+}

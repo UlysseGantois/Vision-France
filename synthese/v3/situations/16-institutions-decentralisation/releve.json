@@ -1,0 +1,385 @@
+{
+  "theme": "16-institutions-decentralisation",
+  "situations": [
+    {
+      "id": "16.budget",
+      "situation": "À la veille du nouvel exercice, une majorité de députés rejetterait le budget, sans vouloir renverser le gouvernement. Aucun vote final n’a eu lieu. Le texte permettrait de maintenir les guichets existants et d’étendre à de nouvelles démarches de l’État la reprise assistée des dossiers bloqués. Sans accord rapide, les guichets risquent de fermer. Quelle décision prendre sur le texte et sur l’extension ? Que change une autorisation provisoire qui garantit tout le service existant, mais exclut les missions nouvelles ?",
+      "perte": "On confondrait maintien du gouvernement, approbation du budget et capacité de reprendre les dossiers supplémentaires.",
+      "questions": [
+        {
+          "id": "16.budget.consentement",
+          "question": "Peut-on faire adopter le budget à l’Assemblée sans vote favorable des députés qui refusent de renverser le gouvernement ?",
+          "decideur": "Premier ministre et députés, selon la règle constitutionnelle retenue",
+          "nature": "Consentement au texte et continuité",
+          "reponses": [
+            {
+              "option": "Permettre l’engagement de responsabilité en cas de blocage",
+              "beneficiaire": "Usagers du service menacé et gouvernement",
+              "sacrifice": "Les opposants doivent risquer la chute du cabinet pour arrêter le texte."
+            },
+            {
+              "option": "Exclure cette procédure et reconduire le nécessaire si le budget manque",
+              "beneficiaire": "Députés opposés et usagers actuels",
+              "sacrifice": "Les nouveaux bénéficiaires attendent et le désaccord peut durer."
+            },
+            {
+              "option": "Chercher un accord séparé sur le maintien du service, si la procédure le permet",
+              "beneficiaire": "Usagers et députés prêts au compromis",
+              "sacrifice": "Aucune majorité ni date pour la suite ne sont garanties."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L190",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L229",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L259",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L293"
+          ],
+          "liens_visions": {
+            "garantie-nationale-de-service": {
+              "statut": "Choix ouvert",
+              "motif": "La responsabilité du ministre sur les démarches laisse ouvertes la négociation du texte et la procédure pour son adoption.",
+              "ligne": 190
+            },
+            "parlement-de-coalition": {
+              "statut": "Prévu explicitement",
+              "motif": "La révision supprime le recours au 49.3. La continuité provisoire après rejet ou défaut d’autorisation est prévue ligne 238. Aucun rejet n’a encore eu lieu.",
+              "ligne": 229
+            },
+            "bassins-de-vie-responsables": {
+              "statut": "Choix ouvert",
+              "motif": "L’organisation locale des permis ne décide ni de la censure ni de la procédure d’adoption du budget national.",
+              "ligne": 259
+            },
+            "pactes-territoriaux-soumis-au-vote": {
+              "statut": "Choix ouvert",
+              "motif": "Le choix des électeurs sur un acte local ne fixe aucune règle pour adopter le budget national.",
+              "ligne": 293
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/",
+              "repere": "L’Avenir en commun, partie 5, chapitre 1, « Abolir la monarchie présidentielle », alinéa sur la suppression des procédures de vote forcé dont le 49.3.",
+              "public": "Gouvernement et députés saisis du budget.",
+              "condition": "Une majorité rejetterait le texte sans souhaiter renverser le gouvernement.",
+              "decision": "Dans la réforme constitutionnelle proposée, supprimer la possibilité d’utiliser le 49.3 pour faire adopter le budget sans vote favorable.",
+              "portee": "rapprochement partiel",
+              "limite": "Le passage ne fixe pas la conduite à tenir avant cette réforme, la portée d’une autorisation provisoire ou le sort des missions nouvelles."
+            }
+          ]
+        },
+        {
+          "id": "16.budget.extension",
+          "question": "À quelles conditions étendre la reprise assistée à de nouvelles démarches lorsque le service existant est assuré ?",
+          "decideur": "Parlement pour les crédits, ministre et opérateurs pour la capacité de traitement",
+          "nature": "Périmètre du service et moyens",
+          "reponses": [
+            {
+              "option": "Financer l’extension au budget définitif avec des agents disponibles",
+              "beneficiaire": "Personnes dont le dossier reste bloqué",
+              "sacrifice": "Il faut dégager des crédits ou renoncer à d’autres tâches."
+            },
+            {
+              "option": "Différer les nouvelles missions sous le provisoire",
+              "beneficiaire": "Usagers des guichets actuels",
+              "sacrifice": "Les personnes exclues de la reprise peuvent perdre un accès urgent."
+            },
+            {
+              "option": "Réduire le périmètre si les équipes saturent ou financer des renforts avant extension",
+              "beneficiaire": "Personnes dont les dossiers sont déjà suivis",
+              "sacrifice": "Une partie des démarches reste en attente ou les financeurs paient davantage."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L202",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L238",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L265",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L328"
+          ],
+          "liens_visions": {
+            "garantie-nationale-de-service": {
+              "statut": "Prévu explicitement",
+              "motif": "Si les équipes saturent, réduire le périmètre ou financer une capacité supplémentaire avant extension. Les résultats exigés ligne 220 ne sont pas fournis. Le choix de ces démarches reste ouvert.",
+              "ligne": 202
+            },
+            "parlement-de-coalition": {
+              "statut": "Prévu explicitement",
+              "motif": "Le provisoire écarte les politiques facultatives nouvelles. Celui du cas exclut toute mission nouvelle. Le budget définitif et la qualification du service indispensable restent à débattre.",
+              "ligne": 238
+            },
+            "bassins-de-vie-responsables": {
+              "statut": "Choix ouvert",
+              "motif": "La reprise des archives des permis ne définit ni les démarches supplémentaires de l’État ni leurs effectifs.",
+              "ligne": 265
+            },
+            "pactes-territoriaux-soumis-au-vote": {
+              "statut": "Choix ouvert",
+              "motif": "La protection des besoins obligatoires du pacte ne classe pas la reprise étatique parmi ces besoins. Il manque la définition et le financement du service.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "16.guichet",
+      "situation": "Une commune engagée dans un accord territorial étudie un guichet mobile facultatif, de sa compétence, pour les habitants éloignés qui déposent un dossier d’urbanisme. Il coûte 6 % de ses recettes réelles de fonctionnement et suppose une hausse d’impôt. L’accueil en mairie reste assuré. Une pétition remplit toutes les conditions de soutien envisagées pour demander un vote sur l’équipement. Le conseil refuse de soumettre le projet aux électeurs. Qui peut imposer le scrutin ? Les communes partagent déjà les agents qui instruisent les permis. Qui signe si le maire détient encore ce pouvoir, puis s’il le délègue valablement au président du groupement ?",
+      "perte": "On perdrait le refus du conseil malgré la pétition et la différence entre autoriser la dépense, voter la hausse et signer le permis.",
+      "questions": [
+        {
+          "id": "16.guichet.scrutin",
+          "question": "Une pétition recevable peut-elle imposer le scrutin malgré le refus du conseil ?",
+          "decideur": "Conseil communal ou électeurs à l’initiative du vote selon les règles retenues",
+          "nature": "Pouvoir de déclenchement",
+          "reponses": [
+            {
+              "option": "Imposer le scrutin une fois les conditions de soutien et de recevabilité remplies",
+              "beneficiaire": "Signataires malgré le refus des élus",
+              "sacrifice": "Les non-électeurs restent sans voix dans le scrutin et le résultat peut léser une minorité."
+            },
+            {
+              "option": "Publier le coût complet et motiver le refus possible au-delà du seuil",
+              "beneficiaire": "Élus responsables et contribuables informés",
+              "sacrifice": "Les signataires peuvent rester sans vote."
+            },
+            {
+              "option": "Exiger une audition incluant les non-électeurs puis une réponse motivée",
+              "beneficiaire": "Usagers sans droit de vote",
+              "sacrifice": "La délibération prend du temps et peut aboutir à un refus."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L190",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L224",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L263",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L303"
+          ],
+          "liens_visions": {
+            "garantie-nationale-de-service": {
+              "statut": "Choix ouvert",
+              "motif": "Le maintien de l’architecture territoriale ne précise pas les suites d’une pétition. Audition ou consultation restent à instruire.",
+              "ligne": 190
+            },
+            "parlement-de-coalition": {
+              "statut": "Choix ouvert",
+              "motif": "Le mode d’élection des députés ne dit pas qui saisit les électeurs locaux.",
+              "ligne": 224
+            },
+            "bassins-de-vie-responsables": {
+              "statut": "Choix ouvert",
+              "motif": "Le vote fiscal du conseil ne vaut ni déclenchement populaire ni refus du scrutin d’équipement.",
+              "ligne": 263
+            },
+            "pactes-territoriaux-soumis-au-vote": {
+              "statut": "Prévu explicitement",
+              "motif": "À 6 %, le seuil proposé est franchi. Le dossier et le choix motivé de saisir ou non les électeurs sont requis. Le conseil conserve le refus.",
+              "ligne": 303
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "16.guichet.equipement",
+          "question": "Si le scrutin a lieu, les électeurs peuvent-ils refuser le guichet et que produit une participation insuffisante ?",
+          "decideur": "Électeurs saisis d’un acte local recevable et collectivité compétente",
+          "nature": "Décision sur l’acte facultatif",
+          "reponses": [
+            {
+              "option": "Adopter l’équipement si les conditions de majorité et de participation sont atteintes",
+              "beneficiaire": "Habitants éloignés",
+              "sacrifice": "La commune doit financer le projet et son entretien."
+            },
+            {
+              "option": "Refuser l’équipement",
+              "beneficiaire": "Contribuables qui évitent le surcoût prévu",
+              "sacrifice": "Les habitants éloignés conservent leurs déplacements."
+            },
+            {
+              "option": "En cas de participation insuffisante, ne pas tenir le projet pour adopté",
+              "beneficiaire": "Inscrits protégés contre une décision trop peu suivie",
+              "sacrifice": "Les usagers attendent malgré une possible majorité des votants."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L194",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L231",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L259",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L303"
+          ],
+          "liens_visions": {
+            "garantie-nationale-de-service": {
+              "statut": "Choix ouvert",
+              "motif": "L’éloignement compte pour une dotation, mais ne commande ni l’achat ni la portée du scrutin communal.",
+              "ligne": 194
+            },
+            "parlement-de-coalition": {
+              "statut": "Choix ouvert",
+              "motif": "Une audition territoriale annuelle ne règle pas l’effet d’un scrutin communal ni son quorum.",
+              "ligne": 231
+            },
+            "bassins-de-vie-responsables": {
+              "statut": "Choix ouvert",
+              "motif": "Conserver le dépôt en mairie laisse possible un complément mobile. Le pouvoir des électeurs sur cet achat reste indéfini.",
+              "ligne": 259
+            },
+            "pactes-territoriaux-soumis-au-vote": {
+              "statut": "Prévu explicitement",
+              "motif": "La majorité des suffrages exprimés et la participation d’au moins la moitié des inscrits conditionnent l’adoption. Le refus reste possible. Aucune issue de vote n’est prévue d’avance.",
+              "ligne": 303
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "16.guichet.impot",
+          "question": "Faut-il voter le projet avant la hausse ou attendre que son financement soit approuvé ?",
+          "decideur": "Conseil fiscalement compétent selon l’impôt et le service concernés",
+          "nature": "Consentement fiscal et incidence",
+          "reponses": [
+            {
+              "option": "Se prononcer sur le projet puis délibérer séparément sur la hausse après simulation",
+              "beneficiaire": "Contribuables informés de l’incidence individuelle",
+              "sacrifice": "Un refus peut laisser le véhicule sans financement."
+            },
+            {
+              "option": "Attendre un financement approuvé avant de soumettre l’achat au vote",
+              "beneficiaire": "Contribuables assurés de connaître le financement dès le vote du projet",
+              "sacrifice": "Les habitants éloignés attendent et le financement peut être débattu avant que le besoin soit reconnu."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L218",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L228",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L263",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L297"
+          ],
+          "liens_visions": {
+            "garantie-nationale-de-service": {
+              "statut": "Choix ouvert",
+              "motif": "Un accueil commun appelle une répartition du coût. Il manque l’impôt et la procédure de vote pour cet équipement.",
+              "ligne": 218
+            },
+            "parlement-de-coalition": {
+              "statut": "Choix ouvert",
+              "motif": "La trajectoire de coalition ne fixe ni le taux communal ni les modalités du vote fiscal local.",
+              "ligne": 228
+            },
+            "bassins-de-vie-responsables": {
+              "statut": "Choix ouvert",
+              "motif": "Le vote distinct après simulation vise le service additionnel du bassin. Les charges transférées ne couvrent pas ce supplément, ligne 271. Aucun rattachement du véhicule communal à ce service n’est établi.",
+              "ligne": 263
+            },
+            "pactes-territoriaux-soumis-au-vote": {
+              "statut": "Choix ouvert",
+              "motif": "Une modulation de fiscalité foncière est envisagée sous conditions. L’éligibilité, la base et la délibération propres au véhicule manquent. Le vote du projet ne suffit pas à les établir.",
+              "ligne": 297
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "16.guichet.signature",
+          "question": "Qui décide du permis si les agents sont partagés, puis si la compétence est valablement déléguée ?",
+          "decideur": "Maire compétent, puis président du groupement après délégation de la commune avec son accord",
+          "nature": "Attribution de la décision individuelle",
+          "reponses": [
+            {
+              "option": "Partager seulement les agents et conserver la décision au maire",
+              "beneficiaire": "Habitants qui peuvent demander des comptes au maire",
+              "sacrifice": "La responsabilité des agents et celle de la décision relèvent de niveaux différents."
+            },
+            {
+              "option": "Déléguer la compétence au groupement dont le président décide après avis du maire",
+              "beneficiaire": "Demandeurs qui identifient le responsable commun",
+              "sacrifice": "Le maire perd la décision et peut continuer à en porter le coût politique."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L200",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L255",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L269",
+            "../../../../themes/16-institutions-decentralisation/dossier.md#L298"
+          ],
+          "liens_visions": {
+            "garantie-nationale-de-service": {
+              "statut": "Choix ouvert",
+              "motif": "Le principe de compétence ne désigne pas le signataire d’un permis communal. Il manque une procédure territoriale dans cette vision.",
+              "ligne": 200
+            },
+            "parlement-de-coalition": {
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle des coûts de mise en œuvre ne précise ni la délégation du permis ni le rôle du maire.",
+              "ligne": 255
+            },
+            "bassins-de-vie-responsables": {
+              "statut": "Prévu explicitement",
+              "motif": "Le partage de l’instruction laisse signer le maire compétent. Après délégation valable, le président exerce la compétence et le maire donne son avis.",
+              "ligne": 269
+            },
+            "pactes-territoriaux-soumis-au-vote": {
+              "statut": "Choix ouvert",
+              "motif": "L’habilitation du pacte et la décision sur l’équipement ne décident pas de la délégation des permis.",
+              "ligne": 298
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "16.censure",
+      "motif": "Une majorité prête à censurer sans successeur pose une question distincte de l’opposition au budget.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L616"
+    },
+    {
+      "id": "16.creneau",
+      "motif": "La priorité entre commune privée d’accès et rendez-vous plus ancien suppose un véhicule déjà disponible.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L620"
+    },
+    {
+      "id": "16.electeurs",
+      "motif": "Le conflit entre ancrage local et poids des suffrages demanderait une répartition de sièges à effectif contraint.",
+      "preuve": "avis/codex/A/lecture.md#L13"
+    },
+    {
+      "id": "16.donnees",
+      "motif": "Le contrôle des échanges de pièces sensibles nécessite un cas transversal de consentement.",
+      "preuve": "avis/codex/A/lecture.md#L113"
+    },
+    {
+      "id": "16.statuts",
+      "motif": "Une adaptation outre-mer exige un examen propre au statut et aux préférences locales.",
+      "preuve": "avis/neon/A/lecture.md#L92"
+    },
+    {
+      "id": "16.assiette",
+      "motif": "Il faudrait comparer deux territoires aux bases fiscales inégales pour départager autonomie et redistribution.",
+      "preuve": "avis/neon/A/lecture.md#L68"
+    }
+  ],
+  "synthese": {
+    "constat": "Garder un gouvernement ne vaut pas approuver son budget. Demander un scrutin local ne suffit pas à l’obtenir.",
+    "couverture": "La coalition organise le provisoire, la garantie encadre la reprise, les bassins attribuent le permis et les pactes motivent le choix de consulter.",
+    "perte": "Sans conseil hostile, on ne voit plus qui peut imposer le vote. Le vote fiscal du bassin ne règle pas l’achat communal.",
+    "objection": "Si le maintien de l’existant laisse des droits inaccessibles, reporter toute extension peut prolonger une exclusion.",
+    "suite": "Examiner séparément le déclenchement populaire, l’audition des non-électeurs et le périmètre indispensable, sans présélection."
+  }
+}

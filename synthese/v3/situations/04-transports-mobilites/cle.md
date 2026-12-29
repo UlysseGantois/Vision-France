@@ -1,0 +1,25 @@
+# Transports et mobilités · clé de lecture réservée
+
+Le numéro suit l’ordre des lignes de [cartes.txt](cartes.txt), avant permutation. Les deux [situations](cas.txt) sont fictives. Les textes de découverte formulent des préférences possibles, sans établir de faits supplémentaires.
+
+| Ligne | Ancrage et portée |
+|---|---|
+| 1 | [Première possibilité de vivre normalement](avis/codex/A/lecture.md#L18), [absence de marge](avis/neon/A/lecture.md#L53). La priorité sur les usagers déjà servis vient de la première lecture. Voir ses proches et rapprocher un service permettent d’éprouver la différence avec la ligne 6. |
+| 2 | [kilometres-electrifies](../../../../themes/04-transports-mobilites/dossier.md#L277), [ciblage des ménages](../../../../themes/04-transports-mobilites/dossier.md#L283), [recharge et utilitaires](../../../../themes/04-transports-mobilites/dossier.md#L293), [crédit](../../../../themes/04-transports-mobilites/dossier.md#L313). Le contrôle du véhicule résume le score environnemental et la lutte contre le cumul. |
+| 3 | [Échanges et emplois](avis/neon/A/lecture.md#L86), y compris le cas de concurrence avec les voyageurs. La préférence pour les horaires de fret s’applique sans urgence d’approvisionnement. |
+| 4 | [rail-fiable](../../../../themes/04-transports-mobilites/dossier.md#L158), [travaux et exploitation](../../../../themes/04-transports-mobilites/dossier.md#L164), [contrôles](../../../../themes/04-transports-mobilites/dossier.md#L184). Aucun départage entre les clients du gestionnaire n’est ajouté. |
+| 5 | [Réduire les distances](avis/neon/A/lecture.md#L97). Les contrôles reprennent les motifs de révision. La proximité ne garantit aucun gain de distance mesuré. |
+| 6 | [acces-garanti](../../../../themes/04-transports-mobilites/dossier.md#L247), [cars, courses et réservation](../../../../themes/04-transports-mobilites/dossier.md#L253), [test et refus](../../../../themes/04-transports-mobilites/dossier.md#L273). Le transport régulier et le tarif social restent possibles. Aucune priorité budgétaire absolue ni droit individuel opposable ajouté. |
+| 7 | [Pouvoir des personnes exposées](avis/codex/A/lecture.md#L113). Le refus effectif est une proposition à confronter à la décision du gestionnaire. Le cas ne lui donne aucune force juridique préalable. |
+| 8 | [route-tarifee](../../../../themes/04-transports-mobilites/dossier.md#L188), [deux prélèvements et préalables](../../../../themes/04-transports-mobilites/dossier.md#L194), [suspension](../../../../themes/04-transports-mobilites/dossier.md#L243). La taxe kilométrique sur axes sélectionnés ne dépend pas du seul horaire de pointe. Aucune des situations ne suppose une autorisation de percevoir. |
+| 9 | [Continuité des approvisionnements](avis/codex/A/lecture.md#L100). La condition de risque explicite le motif de conserver une réserve. Le seul volume portuaire ne suffit pas. |
+| 10 | [Gain total](avis/codex/A/lecture.md#L44), [usage effectif des capacités](avis/neon/A/lecture.md#L64). La première lecture fournit le critère de choix, la seconde le contrôle opérationnel. Maximiser le nombre de trajets ne garantit pas le plus grand bénéfice collectif. |
+
+## Construction des situations
+
+- I reprend le [ménage absent des dépenses de carburant](avis/codex/A/lecture.md#L7) et la [tension entre éloignement et regroupement](avis/neon/A/lecture.md#L43). Le budget commun indivisible, les sites distincts, la solvabilité, les horaires et le délai d’ouverture sont inventés. Le bourg à pied transpose la proximité à la formation. L’antenne immédiate isole la question de la destination accessible de celle du délai. Les travailleurs ne sont pas desservis par la navette vers les cours. Une prise disponible ne vaut pas instruction complète du dossier d’aide.
+- II croise [flux lointains et quotidiens](avis/neon/A/lecture.md#L37), [pouvoir des riverains](avis/codex/A/lecture.md#L119) et [continuité](avis/codex/A/lecture.md#L110). La voie libérée, les moyens, le bruit, les usines et la desserte de retour sont supposés. La pénurie hospitalière change seulement la conséquence d’un retard. Le créneau est exploitable dans les deux versions. La question de son attribution reste distincte du pouvoir de refuser.
+
+## Différences conservées hors des deux décisions
+
+La [dernière liaison communale](avis/codex/A/lecture.md#L31) peut garder une valeur même lorsque chacun dispose déjà d’une solution. Le [financement selon les ressources ou l’usage](avis/codex/A/lecture.md#L59) et [l’autonomie locale](avis/neon/A/lecture.md#L75) demanderaient de tenir l’offre constante. Le [plafond d’émissions](avis/codex/A/lecture.md#L85) ne se confond ni avec la proximité ni avec la motorisation. Le [temps des équipes de maintenance](avis/codex/A/lecture.md#L126) reste une autre décision si la libération exige un changement d’horaires tardif. Aucun des cas ne départage les régimes de tarification routière, les dessertes aériennes ou les conditions d’un chantier. Ces omissions limitent le test de retrait.

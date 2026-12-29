@@ -1,0 +1,11 @@
+# Sources des constats sur les déplacements et le fret
+
+- Insee, 2026, [Les dépenses de carburant pèsent davantage sur le budget des ménages ruraux](https://www.insee.fr/fr/statistiques/9037833). L’étude des ménages propriétaires de voitures en 2021 rapproche distances, revenus, desserte et proximité des services. L’association territoriale ne mesure pas l’effet causal d’une nouvelle desserte.
+- Insee, 2026, [Privation matérielle et sociale en 2025](https://www.insee.fr/fr/statistiques/8967255), figure 4. L’enquête distingue les motifs financiers des autres motifs d’absence de voiture. Elle ne comptabilise pas les déplacements auxquels les personnes renoncent.
+- Service des données et études statistiques, 2026, [Parc automobile au 1er janvier 2026](https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026). Comparaison des motorisations du parc et des entrées neuves de 2025. Ces proportions ne mesurent pas les kilomètres parcourus.
+- Autorité de régulation des transports, 2026, [Observation du marché ferroviaire en 2024](https://www.autorite-transports.fr/actualites/le-marche-ferroviaire-francais-confirme-sa-dynamique-de-croissance-et-une-amelioration-de-la-qualite-de-service-mais-des-enjeux-dinvestissement-demeurent/?context=train). Recettes tarifaires des TER et réservations pour travaux non utilisées ni restituées. Un créneau disponible ne garantit pas la circulation effective d’un train.
+- Service des données et études statistiques, 2026, [Bilan annuel des transports en 2025](https://www.statistiques.developpement-durable.gouv.fr/bilan-annuel-des-transports-en-2025), parties 5 et 6, [répartition du fret terrestre](https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline=#page=138). Les évolutions portent sur 2024–2025. Les tonnes-kilomètres terrestres hors oléoducs, les tonnes portuaires et les passagers aériens relèvent de mesures distinctes.
+
+## Contrôle indépendant avant découverte
+
+L’examen séparé des omissions a conduit à rétablir les années de référence, l’unité du fret et la limite d’interprétation du créneau ferroviaire. Le périurbain et la gouvernance restent peu couverts. Aucun signal d’appartenance politique relevé.

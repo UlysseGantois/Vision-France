@@ -1,0 +1,13 @@
+# Sources et limites
+
+- Insee, 2026, [Tissu productif et approches sectorielles, section Agriculture](https://www.insee.fr/fr/statistiques/9080401?sommaire=8996963). L’analyse distingue les aides de la politique agricole commune, les résultats des exploitations en 2024 et les revenus des ménages en 2020. La part des subventions dans l’excédent d’exploitation varie avec les récoltes. Cet excédent diffère du revenu disponible du foyer.
+- Service statistique du ministère de l’Agriculture et Insee, 2024, [Un panorama de l’agriculture en France](https://www.insee.fr/fr/statistiques/7728901?sommaire=7728903). Les exploitants de 60 ans ou plus ont déclaré en 2020 leurs perspectives à trois ans. Les reprises effectives restent inconnues dans cette enquête.
+- SDES, 2024, [L’irrigation des surfaces agricoles, évolution entre 2010 et 2020](https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2024-02/datalab_essentiel_332_irrigation_fev2024.pdf). L’étude métropolitaine souligne le caractère local et saisonnier des tensions sur l’eau.
+- SDES, 2026, [Eaux superficielles et souterraines en France, état des connaissances en 2025](https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025?dossier=1028186&rubrique=44). Les mesures de 2021 à 2023 incluent des substances anciennes et leurs produits de dégradation. Elles ne datent pas les épandages.
+- SDES, 2026, [Émissions de gaz à effet de serre liées à l’agriculture](https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/15-emissions-de-ges-liees-a). L’inventaire national distingue la fermentation digestive des autres sources. Il ne chiffre pas les émissions de chaque élevage.
+- FranceAgriMer, 2026, [Fiche filière oléagineux](https://www.franceagrimer.fr/sites/default/files/2026-02/18_FICHE_FILIERE_OLEAGINEUX_2026.pdf#page=2). Les moyennes des campagnes 2020/21 à 2024/25 décrivent les échanges de tourteaux et leurs usages, sans détailler la ration de chaque troupeau.
+- Insee, 2022, [La crise sanitaire a accentué la précarité des bénéficiaires de l’aide alimentaire](https://www.insee.fr/fr/statistiques/6466177). Les profils observés fin 2021 dépendent du mode de distribution. L’enquête ne couvre pas les ménages en difficulté qui ne fréquentent pas ces structures.
+
+## Contrôle indépendant avant découverte
+
+Le contrôle séparé a rectifié le dénominateur des subventions et daté les publics aidés. Ces observations ne renseignent pas sur l’ensemble de la population ni sur la répartition de la valeur en aval. Aucune fuite repérée.

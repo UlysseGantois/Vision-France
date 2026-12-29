@@ -1,0 +1,386 @@
+{
+  "theme": "18-europe-politique-etrangere",
+  "situations": [
+    {
+      "id": "18.caisse",
+      "situation": "Une règle européenne oblige la caisse française à inscrire provisoirement une travailleuse frontalière éligible dès sa demande et à échanger aussitôt ses justificatifs nominatifs avec l’autre caisse. Elle a demandé l’inscription mais refuse cet échange. La France voulait attendre l’accord individuel avant tout échange, quitte à retarder l’inscription. Ses partenaires viennent de refuser cette exception. Que demande le gouvernement à la caisse aujourd’hui ? Si le service refuse une instruction contraire à la règle, qui répond du conflit et que reçoit la travailleuse ? Demain, supposons qu’un accord réciproque permette de différer la procédure uniquement pour une première inscription. Comparer une première demande et un renouvellement identique à ce détail près, puis inverser les pays. Ne prêter aucune conduite aux textes silencieux.",
+      "perte": "Sans ce cas, le consentement aux engagements futurs masquerait l’ordre donné après un refus, son exécution réelle et la différence entre ouverture et usage d’une exception.",
+      "questions": [
+        {
+          "id": "18.caisse.instruction",
+          "question": "Après le refus des partenaires, quelle instruction le gouvernement donne-t-il à la caisse et de quoi répond-il si elle résiste ?",
+          "decideur": "Le gouvernement donne une instruction et en répond devant les élus. La caisse accomplit ou refuse l’acte.",
+          "nature": "Conduite après refus sur une obligation existante",
+          "reponses": [
+            {
+              "option": "Appliquer la règle et renégocier son contenu, repère à droit inchangé sans attribution par défaut.",
+              "beneficiaire": "La travailleuse est inscrite si la caisse exécute la règle.",
+              "sacrifice": "Les pièces sont transmises malgré son opposition. Les électeurs attendent une réforme incertaine."
+            },
+            {
+              "option": "Appliquer la règle et rechercher une faculté réciproque pour l’avenir.",
+              "beneficiaire": "Les demandeurs conservent leur accès immédiat et pourraient disposer demain d’une exception.",
+              "sacrifice": "La transmission a lieu aujourd’hui. Le voisin obtient aussi la faculté de faire attendre des résidents français."
+            },
+            {
+              "option": "Ordonner publiquement de déroger immédiatement et rendre compte aux élus si le service refuse.",
+              "beneficiaire": "Les électeurs qui demandent la rupture voient le gouvernement porter le conflit.",
+              "sacrifice": "La travailleuse risque un retard et les tiers peuvent devoir défendre leurs droits. Le refus du service ne renseigne pas sur son acte individuel."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "europe-ouverte": {
+              "statut": "Choix ouvert",
+              "motif": "Appliquer une décision commerciale ne fixe pas l’ordre à une caisse. Ni renégociation ni conflit ne sont précisés ici.",
+              "ligne": 234
+            },
+            "europe-puissance": {
+              "statut": "Choix ouvert",
+              "motif": "Le mandat diplomatique civil ne couvre pas cette instruction sociale. La réaction après un refus dans ce domaine manque.",
+              "ligne": 271
+            },
+            "autonomie-strategique-multipolaire": {
+              "statut": "Choix ouvert",
+              "motif": "La coordination et les sanctions régulièrement adoptées ne précisent ni instruction sociale ni suite après résistance.",
+              "ligne": 347
+            },
+            "europe-des-nations": {
+              "statut": "Choix ouvert",
+              "motif": "Les obligations subsistent explicitement. Les deux lectures en déduisent le respect si cette règle relève de ces engagements. Même un ordre de conflit laisserait la règle en vigueur. L’instruction précise et la conduite de négociation restent inconnues.",
+              "ligne": 380
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "pcf",
+              "auteur": "Gauche unie pour le monde du travail, liste européenne conduite par Léon Deffontaines et soutenue par le Parti communiste français",
+              "millesime": 2024,
+              "url": "https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf",
+              "repere": "Reprenons la main en France et en Europe, scrutin du 9 juin 2024, p. 9. « la France doit se garder la possibilité de ne pas appliquer les règles »",
+              "public": "France et partenaires européens cherchant une solution commune sur un point précis.",
+              "condition": "La constitution d’une alliance pour faire émerger une autre solution se révèle impossible et la règle permet une régression sociale.",
+              "decision": "Chercher des partenaires européens pour faire évoluer la règle puis, en cas d’échec, conserver la possibilité de l’écarter si elle permet une régression sociale.",
+              "portee": "rapprochement partiel",
+              "limite": "Le refus de l’exception demandée ne démontre ni l’impossibilité de toute alliance ni la régression sociale. La liste ne précise pas qui donnerait l’instruction à la caisse, ce que recevrait la travailleuse ou le traitement du renouvellement."
+            }
+          ]
+        },
+        {
+          "id": "18.caisse.faculte",
+          "question": "Si le report devient permis pour une première inscription, faut-il attendre l’accord individuel avant de transmettre les pièces ?",
+          "decideur": "Chaque pays décide dans les limites de l’accord réciproque. La caisse applique la procédure retenue.",
+          "nature": "Accès aux droits et consentement aux échanges de données",
+          "reponses": [
+            {
+              "option": "Utiliser la faculté sur première demande, jamais sur renouvellement.",
+              "beneficiaire": "La personne qui refuse la transmission conserve la maîtrise de ses justificatifs à la première demande.",
+              "sacrifice": "Son inscription attend, y compris si un voisin exerce la faculté envers un résident français."
+            },
+            {
+              "option": "Inscrire et transmettre aussitôt même sur première demande.",
+              "beneficiaire": "Les demandeurs éligibles accèdent à la procédure sans délai.",
+              "sacrifice": "Le refus individuel reste sans effet sur la circulation des pièces."
+            },
+            {
+              "option": "Si une autorisation distincte le permet, inscrire tout de suite et différer uniquement la transmission.",
+              "beneficiaire": "La travailleuse conserve l’accès et le contrôle de ses données.",
+              "sacrifice": "Les caisses doivent pouvoir vérifier autrement les droits et assument les risques d’erreur. La faculté donnée ne suffit pas."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "europe-ouverte": {
+              "statut": "Choix ouvert",
+              "motif": "La procédure de reconnaissance des qualifications ne dit pas si la caisse utilisera la faculté ou inscrira sans délai.",
+              "ligne": 239
+            },
+            "europe-puissance": {
+              "statut": "Choix ouvert",
+              "motif": "Accepter une majorité dans un domaine transféré ne fixe pas l’usage d’une option laissée au pays.",
+              "ligne": 267
+            },
+            "autonomie-strategique-multipolaire": {
+              "statut": "Choix ouvert",
+              "motif": "La protection des informations commerciales des opérateurs ne fixe pas les garanties de la travailleuse.",
+              "ligne": 343
+            },
+            "europe-des-nations": {
+              "statut": "Choix ouvert",
+              "motif": "Des contrats volontaires peuvent encadrer la coopération. Il manque la règle nationale qui déclenche ou écarte le report.",
+              "ligne": 375
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "18.station",
+      "situation": "Une autorité partenaire étrangère maintient son accord pour que la France cofinance une station de dépollution. Une consultation représentative des riverains rejette le chantier à cause des nuisances. Une expertise indépendante établit qu’attendre causerait des dommages graves et irréversibles aux enfants d’un quartier minoritaire. Aucune autre solution ne les protégerait à temps. La France maintient-elle son financement ? Que change le retrait de l’accord de l’autorité, à vote local inchangé ? Si le chantier se fait, l’opérateur peut aussi réserver à ses frais un second fournisseur de pièces, plus cher et indépendant du premier. Sans lui, une rupture prolongée arrêterait la station. Qui accepte le surcoût ? Que reste-t-il de la protection si les deux dépendent de la même licence révocable ?",
+      "perte": "Sans ce cas, on confondrait vote local, retrait du partenaire, protection contre une panne et désignation de celui qui paie.",
+      "questions": [
+        {
+          "id": "18.station.riverains",
+          "question": "L’autorité partenaire consent. La France maintient-elle son financement malgré le rejet des riverains ?",
+          "decideur": "La France décide du cofinancement avec l’autorité partenaire. Les usagers expriment leurs priorités.",
+          "nature": "Effet du rejet local et protection des enfants",
+          "reponses": [
+            {
+              "option": "Suspendre après le rejet représentatif et retravailler le projet.",
+              "beneficiaire": "Les opposants au chantier peuvent en changer les conditions.",
+              "sacrifice": "Les enfants subissent un dommage irréversible pendant le retard. Des financeurs peuvent partir."
+            },
+            {
+              "option": "Maintenir sous contrôle indépendant en l’absence de solution aussi protectrice à temps.",
+              "beneficiaire": "Les enfants exposés du quartier minoritaire sont protégés.",
+              "sacrifice": "Les riverains subissent le chantier malgré leur vote. Un suivi doit être organisé en plus de l’expertise initiale."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "europe-ouverte": {
+              "statut": "Choix ouvert",
+              "motif": "L’équipement transfrontalier justifié par un obstacle documenté ne donne aucune règle pour arbitrer le rejet de cette station.",
+              "ligne": 241
+            },
+            "europe-puissance": {
+              "statut": "Choix ouvert",
+              "motif": "La règle d’emploi du parc civil en crise ne fixe pas la valeur d’un vote local sur une aide étrangère.",
+              "ligne": 274
+            },
+            "autonomie-strategique-multipolaire": {
+              "statut": "Choix ouvert",
+              "motif": "La convention donne accès aux choix techniques et organise la négociation. Elle ne prescrit ni suspension après un vote ni maintien au nom de la prévention.",
+              "ligne": 364
+            },
+            "europe-des-nations": {
+              "statut": "Choix ouvert",
+              "motif": "La continuité des secours sous autorité nationale ne détermine pas la place de cette consultation étrangère.",
+              "ligne": 370
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+              "repere": "L’Avenir en commun, chapitre 3 sur les coopérations internationales, mesure sur l’Agence française de développement. « décider de son allocation avec les sociétés civiles sur place »",
+              "public": "Agence française de développement et sociétés civiles du territoire bénéficiaire.",
+              "condition": "Si le financement passe par cette agence, les riverains consultés rejettent le projet et les enfants du quartier minoritaire sont exposés à un dommage irréversible.",
+              "decision": "Associer les sociétés civiles locales à la décision d’attribution de l’aide en visant le renforcement des droits humains. L’accord de la seule autorité partenaire laisse ouverte la participation des populations concernées.",
+              "portee": "rapprochement partiel",
+              "limite": "Le texte ne donne pas de droit de veto à la consultation représentative. Il ne tranche pas entre le rejet local et le dommage aux enfants, ni le sort du financement après retrait de l’accord de l’autorité."
+            }
+          ]
+        },
+        {
+          "id": "18.station.accord",
+          "question": "Si l’autorité partenaire se retire à vote local inchangé, que devient le projet ?",
+          "decideur": "L’autorité partenaire décide de son accord. La France décide de la suite de son offre.",
+          "nature": "Consentement du partenaire à l’aide",
+          "reponses": [
+            {
+              "option": "Respecter le retrait et mettre fin au projet en l’état.",
+              "beneficiaire": "Le partenaire garde le pouvoir de refuser.",
+              "sacrifice": "Les enfants restent exposés et les fournisseurs peuvent perdre le chantier."
+            },
+            {
+              "option": "Respecter le retrait mais proposer immédiatement une nouvelle convention avec les usagers.",
+              "beneficiaire": "Les habitants gardent une possibilité de protection et de révision du projet.",
+              "sacrifice": "Le délai subsiste. Les financeurs doivent renégocier sans assurance d’accord. Aucun pouvoir de passer outre n’est établi."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "europe-ouverte": {
+              "statut": "Choix ouvert",
+              "motif": "Le besoin d’un gestionnaire identifié pour les investissements frontaliers ne désigne pas qui peut retirer son accord à cette aide.",
+              "ligne": 241
+            },
+            "europe-puissance": {
+              "statut": "Choix ouvert",
+              "motif": "La publication des refus d’assistance ne précise pas les suites d’un retrait du partenaire étranger.",
+              "ligne": 275
+            },
+            "autonomie-strategique-multipolaire": {
+              "statut": "Prévu explicitement",
+              "motif": "Le partenaire peut modifier le projet ou retirer son accord. Continuer à l’identique sous cette convention est exclu. Abandon ou nouvelle offre restent à choisir.",
+              "ligne": 364
+            },
+            "europe-des-nations": {
+              "statut": "Choix ouvert",
+              "motif": "Les contrats entre volontaires doivent régler leur sortie. Aucune clause applicable à cette station ne tranche les suites du retrait.",
+              "ligne": 375
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "18.station.licence",
+          "question": "Quelle protection attendre du second fournisseur si les deux dépendent de la même licence révocable ?",
+          "decideur": "L’opérateur et les acheteurs vérifient les fournisseurs et les conditions de livraison.",
+          "nature": "Indépendance technique et juridique",
+          "reponses": [
+            {
+              "option": "Accepter une couverture limitée à la panne isolée et révéler la dépendance commune.",
+              "beneficiaire": "Les usagers gardent une solution si un seul fabricant tombe en panne.",
+              "sacrifice": "L’exploitant risque encore un arrêt si la licence est retirée aux deux."
+            },
+            {
+              "option": "Exiger une licence indépendante et tester la livraison avant d’annoncer une protection contre la révocation simultanée.",
+              "beneficiaire": "Les usagers et les acheteurs savent quel risque est réellement couvert.",
+              "sacrifice": "La recherche peut coûter davantage et échouer. Une licence distincte ne garantit pas la capacité physique."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "europe-ouverte": {
+              "statut": "Choix ouvert",
+              "motif": "La réciprocité commerciale par produit ne définit pas la preuve contre une défaillance simultanée.",
+              "ligne": 238
+            },
+            "europe-puissance": {
+              "statut": "Choix ouvert",
+              "motif": "Le gestionnaire de chaque actif commun doit prévoir les crises simultanées. La station et le contrôle de cette licence ne sont pas inclus explicitement.",
+              "ligne": 274
+            },
+            "autonomie-strategique-multipolaire": {
+              "statut": "Prévu explicitement",
+              "motif": "Le critère explicite de substitution pour les opérateurs couverts exige de documenter les licences et la capacité effective. Une licence commune ne garantit pas le remplacement face à sa révocation. L’inclusion de cette station et l’achat pour une panne isolée restent ouverts.",
+              "ligne": 343
+            },
+            "europe-des-nations": {
+              "statut": "Choix ouvert",
+              "motif": "Une pièce sous contrôle étranger peut immobiliser le parc national. Le texte ne donne pas le niveau de couverture demandé à la station étrangère.",
+              "ligne": 400
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "18.station.reservation",
+          "question": "L’exploitant doit-il payer lui-même pour réserver une seconde source indépendante de pièces ?",
+          "decideur": "L’exploitant choisit la réservation offerte. Une autre répartition exige l’accord du financeur.",
+          "nature": "Coût de la continuité et payeur contractuel",
+          "reponses": [
+            {
+              "option": "Réserver sur les fonds de l’exploitant.",
+              "beneficiaire": "Les usagers gagnent une solution contre une rupture prolongée si la livraison est garantie.",
+              "sacrifice": "L’exploitant supporte le prix même sans panne. Une répercussion sur les tarifs reste inconnue."
+            },
+            {
+              "option": "Ne pas payer la réservation.",
+              "beneficiaire": "L’exploitant conserve les ressources pour d’autres besoins.",
+              "sacrifice": "Une rupture prolongée peut arrêter la station au détriment des usagers."
+            },
+            {
+              "option": "Rechercher une prise en charge contractuelle distincte avant de réserver.",
+              "beneficiaire": "L’exploitant pourrait partager la charge de disponibilité.",
+              "sacrifice": "Aucun crédit n’est acquis. Un financeur doit accepter la dépense et vérifier que la capacité n’est pas déjà payée."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "europe-ouverte": {
+              "statut": "Choix ouvert",
+              "motif": "Identifier le coût après livraison d’un projet frontalier ne l’impute pas à l’exploitant de la station.",
+              "ligne": 241
+            },
+            "europe-puissance": {
+              "statut": "Choix ouvert",
+              "motif": "L’emprunt pour actifs durables ne fournit aucun financement à cette prestation de disponibilité.",
+              "ligne": 273
+            },
+            "autonomie-strategique-multipolaire": {
+              "statut": "Choix ouvert",
+              "motif": "Même si l’exploitant achète les pièces, une prestation publique peut déjà rémunérer leur disponibilité. Il manque une convention qui lui attribue la réservation et prouve sa nécessité en plus des achats privés.",
+              "ligne": 349
+            },
+            "europe-des-nations": {
+              "statut": "Choix ouvert",
+              "motif": "Financer du matériel utilisable sous autorité française ne désigne pas le payeur d’une réservation à l’étranger.",
+              "ligne": 376
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "18.mandat",
+      "motif": "Le mandat diplomatique et le consentement aux engagements nouveaux peuvent coûter un vote ou un accord voulu. Ces choix demeurent distincts du refus sur une obligation existante.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L685"
+    },
+    {
+      "id": "18.adhesion",
+      "motif": "La condition liant grand élargissement et gouvernance est conservée. Le conflit réel entre critères d’adhésion reste incertain.",
+      "preuve": "../../ARBITRAGES_V3-1a.md#L34"
+    },
+    {
+      "id": "18.secours",
+      "motif": "Deux demandes du même appareil obligent à choisir qui attend. Le choix du secours ne fixe pas le mandat diplomatique.",
+      "preuve": "../../ARBITRAGES_V3-1a.md#L28"
+    },
+    {
+      "id": "18.associations",
+      "motif": "Dossier commun, contrôle des versements et fichier nominatif des associations demanderaient des contraintes distinctes.",
+      "preuve": "cle.md"
+    },
+    {
+      "id": "18.taux",
+      "motif": "Ni financement par emprunt nouveau ni forte hausse des taux ne sont posés. Réserve financière et gel restent hors épreuve.",
+      "preuve": "avis/neon/A/lecture.md#L83"
+    },
+    {
+      "id": "18.commerce",
+      "motif": "L’accès aux débouchés et l’option du prix le plus bas dépassent le risque de panne de la station.",
+      "preuve": "avis/codex/A/lecture.md#L83"
+    },
+    {
+      "id": "18.communique",
+      "motif": "L’initiative diplomatique ne règle pas le poids de la demande nominative des familles dans le communiqué.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L696"
+    }
+  ],
+  "synthese": {
+    "constat": "Une obligation peut survivre au refus des partenaires sans que l’ordre donné à la caisse soit connu.",
+    "couverture": "La liberté du partenaire protège son retrait et le contrôle des licences précise la substitution, sans trancher le vote local ni le payeur.",
+    "perte": "Confondre instruction et résultat efface le conflit politique. Confondre concertation et veto efface le risque pour les enfants.",
+    "objection": "Un exploitant acheteur peut accepter le surcoût des pièces sans financer lui-même leur réservation.",
+    "suite": "Conserver les trois conduites du guide et les questions liées à leurs sacrifices. Aucun motif suffisant de réouverture. Vérifier la convention et la compréhension humaine."
+  }
+}

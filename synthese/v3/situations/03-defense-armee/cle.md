@@ -1,0 +1,24 @@
+# Défense · clé de lecture avant confrontation
+
+Les numéros désignent les lignes du fichier [cartes.txt](cartes.txt), avant permutation. Les deux lectures sont des propositions normatives sur le même [socle](faits.txt). Aucune ne fournit une règle de droit, une attribution ou une preuve de capacité.
+
+| Ligne | Passage décisif | Périmètre conservé et choix d’écriture |
+|---|---|---|
+| 1 | [Dossier, § 5.2, l. 212–219](../../../../themes/03-defense-armee/dossier.md#L212) et [l. 237–243](../../../../themes/03-defense-armee/dossier.md#L237) | Autonomie de la relève. La [liberté de décision](avis/codex/A/lecture.md#L11) et la [maîtrise nationale](avis/neon/A/lecture.md#L59) éclairent cette priorité. Le texte maintient des accords et admet la suspension d’une autre présence. Il ne garantit pas la priorité de toute demande française. |
+| 2 | [Réversibilité, l. 77–86](avis/codex/A/lecture.md#L77) et [usages civils et contrôle, l. 92–99](avis/neon/A/lecture.md#L92) | Association proposée pour l’épreuve. Fractionner les engagements rend la révision tangible. Un plafond civil et une faculté de sortie peuvent se choisir séparément. |
+| 3 | [Dossier, § 5.4, l. 279–287](../../../../themes/03-defense-armee/dossier.md#L279) et [l. 305–309](../../../../themes/03-defense-armee/dossier.md#L305) | Priorité ultramarine, volontariat, disponibilité vérifiée. Décoter une prévision ne donne pas en soi un droit de veto à l’employeur ni une règle de répartition entre personnes. |
+| 4 | [Préparation collective, l. 103–110](avis/neon/A/lecture.md#L103) et [maintien de capacités, l. 68–75](avis/codex/A/lecture.md#L68) | L’effort imposé aux employeurs et la permanence industrielle sont rapprochés. Une garantie de commande prise en charge par l’État peut aussi préserver l’industrie sans imposer de jours d’absence. Aucune obligation personnelle d’entrée dans la réserve n’en découle. |
+| 5 | [Dossier, § 5.3, l. 247–255](../../../../themes/03-defense-armee/dossier.md#L247) et [l. 271–275](../../../../themes/03-defense-armee/dossier.md#L271) | Mutualisation limitée aux fonctions négociées. Rapprochée de la [réciprocité](avis/codex/A/lecture.md#L20) et de la [solidarité](avis/neon/A/lecture.md#L81). Le partage de moyens n’emporte pas délégation générale de la décision d’engagement. |
+| 6 | [Dette envers les militaires, l. 44–51](avis/codex/A/lecture.md#L44) et [protection des parcours, l. 70–77](avis/neon/A/lecture.md#L70) | Réunion de deux protections. La première peut limiter un départ sans limiter les mutations. La carte ne pose aucune règle de tri médical. |
+| 7 | [Dossier, § 5.5, l. 313–321](../../../../themes/03-defense-armee/dossier.md#L313), [l. 337](../../../../themes/03-defense-armee/dossier.md#L337) et [l. 358–362](../../../../themes/03-defense-armee/dossier.md#L358) | Appel sélectif proposé, garanties et coût en encadrement. Le tirage des appelés ne régit pas le calendrier des réservistes volontaires. |
+| 8 | [Règle commune, l. 90–99](avis/codex/A/lecture.md#L90) | Le compte des périodes transpose aux réservistes la règle proposée pour les mutations. La comparabilité au regard des obligations civiles reste à examiner. |
+| 9 | [Pertes réelles, l. 101–110](avis/codex/A/lecture.md#L101) et [proches et collègues, l. 32–39](avis/neon/A/lecture.md#L32) | La prise en compte d’une fonction civile indispensable reste distincte d’une indemnité. Le critère de perte réelle pourrait aussi protéger un collègue souvent absent. |
+
+## Construction des [situations](cas.txt)
+
+- I reprend le conflit de décision [sur un moyen commun](avis/codex/A/lecture.md#L7) et le déplace au renouvellement d’un transport. Le secours de second rang déjà testé et le maintien de la mission principale isolent la concession exigée. Le changement de demande éprouve la protection de l’outre-mer. Nul accord existant ni date de disponibilité ne sont supposés établis.
+- II transpose le [conflit de répartition](avis/codex/A/lecture.md#L88) aux absences récurrentes et au service d’eau. Les prénoms, les qualifications, les possibilités d’absence et la pénurie sont fictifs. L’exercice distingue la répartition des tours, le recrutement de long terme et la disponibilité civile. Changer de recrutement ne fournit pas sur-le-champ une personne formée.
+
+## Hors des deux décisions
+
+La [continuité de la protection, la dette et l’égale valeur des vies](avis/codex/A/lecture.md#L31) divergeraient devant des besoins de secours concurrents. Le choix du bénéficiaire des soins demeure hors champ. Les [engagements industriels](avis/codex/A/lecture.md#L64), le [secret et le contrôle](avis/neon/A/lecture.md#L43), les obligations de protection des réseaux et le parcours des conjoints restent distincts des arbitrages testés. Les cartes en gardent certaines conséquences sans épuiser ces questions. Aucune comparaison financière ni appréciation de légalité dans ce paquet.

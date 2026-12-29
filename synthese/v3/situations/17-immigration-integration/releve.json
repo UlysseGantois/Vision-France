@@ -1,0 +1,352 @@
+{
+  "theme": "17-immigration-integration",
+  "situations": [
+    {
+      "id": "17.retour",
+      "situation": "Une décision de retour est définitive. Malgré la coopération de Sam, le consulat a mis quatre ans à fournir le document nécessaire. Sam aide désormais chaque jour un voisin dépendant et peut prouver par des virements et des plannings un travail dissimulé par son employeur. Le document arrive au moment où Sam demande un titre. Après les vérifications de protection et de recours, aucun autre obstacle au départ n’est identifié. Quelle règle donner à l’administration pour traiter cette demande et la décision antérieure avant le départ ? Que changerait la même entraide sans aucune activité rémunérée ?",
+      "perte": "Sans Sam, on confondrait la possibilité de produire des preuves de travail, le délai de départ et la reconnaissance de responsabilités acquises même sans emploi.",
+      "questions": [
+        {
+          "id": "17.retour.travail",
+          "question": "Sam peut-il présenter personnellement une demande de titre sur preuves de travail, sans l’accord de son employeur ?",
+          "decideur": "Le législateur définit la voie de demande et le service chargé du séjour examine les pièces.",
+          "nature": "Autonomie de la demande et preuve du travail",
+          "reponses": [
+            {
+              "option": "Recevoir une demande personnelle fondée sur des preuves concordantes.",
+              "beneficiaire": "Le salarié peut faire valoir son travail malgré le silence de son employeur.",
+              "sacrifice": "Le service doit vérifier les pièces et les candidats passés par le consulat peuvent contester cette différence."
+            },
+            {
+              "option": "S’en tenir aux voies ordinaires sans créer de demande autonome fondée sur le travail passé.",
+              "beneficiaire": "Les candidats suivant une procédure préalable conservent le même cadre de référence.",
+              "sacrifice": "Le salarié peut rester dépendant de l’employeur qui dissimule son activité."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "maitrise-nationale-des-admissions-et-des-sejours": {
+              "statut": "Choix ouvert",
+              "ligne": 195,
+              "motif": "L’examen par motif et le plafond des entrées depuis l’étranger ne disent pas si une activité sur place ouvre cette voie personnelle."
+            },
+            "protection-europeenne-et-accueil-en-france": {
+              "statut": "Choix ouvert",
+              "ligne": 232,
+              "motif": "Un entretien de protection ne détermine pas les preuves recevables pour un titre fondé sur le travail."
+            },
+            "sortie-du-travail-irregulier": {
+              "statut": "Prévu explicitement",
+              "ligne": 279,
+              "motif": "La présence antérieure et le travail vérifiable fondent une demande personnelle. Virements et plannings sont recevables et à examiner ensemble. Ni titre acquis ni départ différé du seul fait du dépôt."
+            },
+            "priorite-aux-competences-des-residents": {
+              "statut": "Choix ouvert",
+              "ligne": 318,
+              "motif": "La vérification des diplômes peut accompagner ou non une demande de séjour. Elle ne crée pas de voie de dépôt par le travail."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "dlf",
+              "auteur": "Debout la France",
+              "millesime": 2026,
+              "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf",
+              "repere": "Livret Immigration et assimilation, mars 2026, « Stopper la submersion migratoire », mesures 4 et 6. « supprimer la régularisation pour les étrangers en situation irrégulière »",
+              "public": "Personnes en séjour irrégulier demandant une régularisation.",
+              "condition": "Sam demande un titre alors que son retour est définitif. Le document attendu arrive après quatre ans de démarches.",
+              "decision": "Supprimer la régularisation des personnes en séjour irrégulier et accélérer les éloignements. Le texte écarte explicitement la régularisation fondée sur la vie privée et familiale.",
+              "portee": "rapprochement partiel",
+              "limite": "La proposition générale ne détaille pas le traitement des preuves de travail dissimulé. Elle ne précise ni l’ordre d’examen de la nouvelle demande et du retour ni l’effet du retard imputable au consulat."
+            }
+          ]
+        },
+        {
+          "id": "17.retour.sursis",
+          "question": "La nouvelle demande doit-elle différer le départ prévu par une décision définitive ?",
+          "decideur": "Le législateur précise les effets du dépôt et l’administration applique la règle sous contrôle juridique.",
+          "nature": "Calendrier et portée du dépôt",
+          "reponses": [
+            {
+              "option": "Attendre la décision sur la demande avant le départ.",
+              "beneficiaire": "Sam peut rester auprès du voisin et présenter ses arguments sur place.",
+              "sacrifice": "L’exécution est différée même si le titre est ensuite refusé."
+            },
+            {
+              "option": "Maintenir le départ après les garanties requises, sans report lié au seul dépôt.",
+              "beneficiaire": "Les personnes parties à temps voient appliquer la même exigence.",
+              "sacrifice": "Le voisin perd son aide quotidienne et Sam doit poursuivre ses démarches à distance si cela reste possible."
+            },
+            {
+              "option": "Prévoir un délai motivé pour organiser un relais, indépendamment de la décision sur le titre.",
+              "beneficiaire": "Le voisin dispose de temps pour trouver une aide.",
+              "sacrifice": "L’administration doit vérifier l’urgence. Sam peut devoir partir avant la réponse."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "maitrise-nationale-des-admissions-et-des-sejours": {
+              "statut": "Choix ouvert",
+              "ligne": 196,
+              "motif": "Suivre le dossier jusqu’à son issue et en vérifier le droit est prévu. Ce suivi peut accompagner aussi bien un sursis qu’un départ."
+            },
+            "protection-europeenne-et-accueil-en-france": {
+              "statut": "Choix ouvert",
+              "ligne": 232,
+              "motif": "Le réexamen des orientations familiales ou sanitaires ne règle pas l’effet d’une demande professionnelle sur une décision de retour."
+            },
+            "sortie-du-travail-irregulier": {
+              "statut": "Choix ouvert",
+              "ligne": 275,
+              "motif": "Une loi doit traiter le dépôt et le retour antérieur. Le texte ne choisit pas entre suspension, report individuel et exécution. La créance salariale reste examinable séparément."
+            },
+            "priorite-aux-competences-des-residents": {
+              "statut": "Choix ouvert",
+              "ligne": 315,
+              "motif": "Consigner un empêchement de formation ne dit pas si une demande de titre suspend le départ."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "17.retour.attaches",
+          "question": "Sans activité rémunérée, des responsabilités durables envers le voisin peuvent-elles justifier un titre malgré la décision antérieure ?",
+          "decideur": "Le législateur fixe les motifs de séjour et l’administration apprécie la situation individuelle.",
+          "nature": "Appartenance acquise et égalité devant la décision",
+          "reponses": [
+            {
+              "option": "Réexaminer et accorder un titre si les responsabilités et les liens durables le justifient.",
+              "beneficiaire": "Sam et le voisin conservent leurs liens quotidiens.",
+              "sacrifice": "Les personnes parties rapidement n’ont pas disposé du même temps pour établir ces liens."
+            },
+            {
+              "option": "Maintenir la décision malgré les liens constitués depuis, une fois les garanties vérifiées.",
+              "beneficiaire": "Les personnes ayant respecté la décision initiale voient son application maintenue.",
+              "sacrifice": "Même sans faute de Sam, le voisin peut se retrouver sans aide."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "maitrise-nationale-des-admissions-et-des-sejours": {
+              "statut": "Choix ouvert",
+              "ligne": 187,
+              "motif": "L’examen individuel ne fixe ni le poids d’une entraide de voisinage ni sa priorité sur l’exécution."
+            },
+            "protection-europeenne-et-accueil-en-france": {
+              "statut": "Choix ouvert",
+              "ligne": 269,
+              "motif": "Signaler des liens familiaux pour une orientation ne confère pas un titre pour entraide de voisinage et ne commande pas non plus le départ."
+            },
+            "sortie-du-travail-irregulier": {
+              "statut": "Choix ouvert",
+              "ligne": 279,
+              "motif": "Sans activité prouvée, la voie professionnelle manque. Le texte ne tranche pas entre reconnaissance autonome de l’entraide et maintien du retour."
+            },
+            "priorite-aux-competences-des-residents": {
+              "statut": "Choix ouvert",
+              "ligne": 309,
+              "motif": "Les besoins des résidents orientent les parcours, sans définir quels liens permettent de rester."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "17.accueil",
+      "situation": "Pour la prochaine arrivée programmée de familles protégées, une collectivité peut financer soit la rénovation de six logements dans un quartier populaire qui accueille déjà de nombreux ménages, soit quatre logements dans une commune aisée jusqu’ici peu sollicitée. Six familles attendent. Toutes souhaitent le premier lieu pour l’entraide de proches. Les deux sites disposent des écoles, soins, transports, gardes, cours et stages nécessaires pour les logements proposés. La réserve pour les arrivées spontanées reste intacte. Où proposer les logements et que faire des éventuelles arrivées sans place ? Reprendre le choix si les deux sites peuvent loger les six familles au même coût.",
+      "perte": "Sans ces deux sites, le partage de l’effort, les rencontres entre enfants et le souhait de rester près des proches pourraient se confondre avec le seul nombre de places.",
+      "questions": [
+        {
+          "id": "17.accueil.site",
+          "question": "Faut-il financer six logements près des proches ou quatre dans une commune moins sollicitée ?",
+          "decideur": "La collectivité choisit l’investissement en lien avec les communes d’accueil.",
+          "nature": "Affectation de logements sous contrainte de capacité",
+          "reponses": [
+            {
+              "option": "Rénover les six logements du quartier populaire.",
+              "beneficiaire": "Les six familles peuvent s’installer près de leurs proches.",
+              "sacrifice": "La commune déjà sollicitée continue d’assumer l’accueil et les ouvertures ailleurs sont différées."
+            },
+            {
+              "option": "Ouvrir les quatre logements dans la commune moins sollicitée.",
+              "beneficiaire": "Les habitants du premier quartier voient l’effort mieux partagé.",
+              "sacrifice": "Deux familles attendent une solution et les quatre autres perdent la proximité de leur réseau."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "maitrise-nationale-des-admissions-et-des-sejours": {
+              "statut": "Choix ouvert",
+              "ligne": 198,
+              "motif": "Privilégier un appui opérationnel européen ne départage pas deux communes pour une arrivée déjà programmée."
+            },
+            "protection-europeenne-et-accueil-en-france": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 225,
+              "motif": "Si la priorité aux personnes effectivement mises à l’abri vaut pour cette échéance, six installations servent mieux ce but que quatre. Le partage territorial peut justifier quatre places et un report, autorisé par le texte. Cette déduction tombe si une autre solution vérifiée accueille immédiatement les deux familles ou si les capacités s’égalisent."
+            },
+            "sortie-du-travail-irregulier": {
+              "statut": "Choix ouvert",
+              "ligne": 280,
+              "motif": "L’organisation de l’accueil confidentiel des travailleurs ne classe pas des investissements immobiliers entre communes."
+            },
+            "priorite-aux-competences-des-residents": {
+              "statut": "Choix ouvert",
+              "ligne": 341,
+              "motif": "Les deux lieux réunissent les conditions des parcours. La priorité aux compétences locales ne dit pas où proposer les logements."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "17.accueil.egalite",
+          "question": "À six logements et coût égal de chaque côté, qui doit primer entre le souhait des familles, le partage de l’accueil et les rencontres entre milieux ?",
+          "decideur": "La collectivité et les communes organisent les propositions de logement avec les familles.",
+          "nature": "Principe de localisation à capacité égale",
+          "reponses": [
+            {
+              "option": "Suivre le souhait des familles de vivre près de leurs proches.",
+              "beneficiaire": "Les familles gardent leur réseau d’entraide.",
+              "sacrifice": "La commune qui accueille déjà beaucoup de ménages continue d’assumer cet effort."
+            },
+            {
+              "option": "Proposer d’abord la commune la moins sollicitée.",
+              "beneficiaire": "Les communes qui ont déjà accueilli davantage voient leur charge partagée.",
+              "sacrifice": "Les familles s’éloignent de leurs proches sans garantie de rencontres."
+            },
+            {
+              "option": "Privilégier le site où la fréquentation des mêmes écoles et lieux entre milieux différents est vérifiée.",
+              "beneficiaire": "Les enfants et les habitants peuvent partager les mêmes institutions.",
+              "sacrifice": "Les familles peuvent perdre la proximité choisie et la commune retenue peut être déjà sollicitée."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "maitrise-nationale-des-admissions-et-des-sejours": {
+              "statut": "Choix ouvert",
+              "ligne": 198,
+              "motif": "La forme de solidarité proposée au niveau européen ne détermine pas la place du souhait familial dans le choix local."
+            },
+            "protection-europeenne-et-accueil-en-france": {
+              "statut": "Choix ouvert",
+              "ligne": 269,
+              "motif": "Recueillir les liens familiaux est prévu. Rien ne leur donne priorité sur la répartition à capacité égale. L’entraide décrite ne suffit pas à établir une séparation familiale."
+            },
+            "sortie-du-travail-irregulier": {
+              "statut": "Choix ouvert",
+              "ligne": 273,
+              "motif": "La liberté de changer d’employeur ne départage ni proximité des proches ni partage territorial."
+            },
+            "priorite-aux-competences-des-residents": {
+              "statut": "Choix ouvert",
+              "ligne": 316,
+              "motif": "La coordination des cours et des stages ne fixe pas de rang entre deux sites accessibles. Il manque une règle de localisation."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "17.accueil.calendrier",
+          "question": "Si seules quatre places sont vérifiées, peut-on maintenir les six arrivées programmées en utilisant la réserve spontanée ?",
+          "decideur": "L’autorité chargée des arrivées programmées vérifie avec les communes les capacités réellement disponibles.",
+          "nature": "Calendrier de l’accueil et protection des places réservées",
+          "reponses": [
+            {
+              "option": "Réviser les arrivées programmées, préserver la réserve et attendre une solution vérifiée pour les deux autres familles.",
+              "beneficiaire": "Les personnes arrivant spontanément conservent les moyens qui leur étaient réservés.",
+              "sacrifice": "Deux familles protégées peuvent attendre et il reste à décider lesquelles."
+            },
+            {
+              "option": "Maintenir le calendrier en réaffectant des places de la réserve si elles sont disponibles et adaptées.",
+              "beneficiaire": "Les six familles programmées peuvent arriver à la date prévue.",
+              "sacrifice": "Une arrivée spontanée peut trouver la capacité épuisée. Cette option contredit la garantie de réserve de la vision d’accueil."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "maitrise-nationale-des-admissions-et-des-sejours": {
+              "statut": "Choix ouvert",
+              "ligne": 198,
+              "motif": "L’appui opérationnel ne réserve pas de lits et ne règle pas le calendrier de ces arrivées."
+            },
+            "protection-europeenne-et-accueil-en-france": {
+              "statut": "Prévu explicitement",
+              "ligne": 234,
+              "motif": "Réviser la vague programmée si les capacités certifiées manquent et maintenir la réserve spontanée. Le choix des familles différées et le secours à celles déjà arrivées sans place demeurent ouverts."
+            },
+            "sortie-du-travail-irregulier": {
+              "statut": "Choix ouvert",
+              "ligne": 280,
+              "motif": "Le guichet des travailleurs ne décide pas quels moyens réserver à des arrivées spontanées."
+            },
+            "priorite-aux-competences-des-residents": {
+              "statut": "Choix ouvert",
+              "ligne": 341,
+              "motif": "Conditionner les sessions de formation aux services disponibles ne détermine pas la possibilité de réaffecter la réserve d’accueil."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "17.admission",
+      "motif": "La liberté d’installation, la vie familiale, le besoin économique et le plafond initial concernent une demande depuis l’étranger.",
+      "preuve": "avis/codex/A/lecture.md#L13"
+    },
+    {
+      "id": "17.continuite",
+      "motif": "Renouvellement bloqué, risques de filtrage et titre autonome après une rupture relèvent de décisions distinctes du retour ancien.",
+      "preuve": "avis/codex/A/lecture.md#L85"
+    },
+    {
+      "id": "17.langue",
+      "motif": "Les pratiques privées et l’accès multilingue ne se déduisent pas de la disponibilité de cours.",
+      "preuve": "avis/neon/A/lecture.md#L86"
+    },
+    {
+      "id": "17.guichet",
+      "motif": "Le dernier rendez-vous et les conditions de circulation des pièces restent hors de ces situations.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L628"
+    },
+    {
+      "id": "17.cours",
+      "motif": "La rareté du dernier cours adapté poserait une autre question entre autonomie quotidienne et formation professionnelle.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L660"
+    }
+  ],
+  "synthese": {
+    "constat": "Une demande de titre peut être examinée sans que son effet sur le départ soit fixé.",
+    "couverture": "Le suivi, la demande par le travail, le calendrier d’accueil et les parcours sont précisés. Les attaches sans emploi et le choix entre sites adaptés restent ouverts.",
+    "perte": "Sans ces cas, on confondrait l’entraide avec le travail et le nombre de logements avec leur localisation.",
+    "objection": "Un examen individuel pourrait déjà protéger les liens, mais rien ne dit quand ils priment sur un retour ou sur le partage de l’accueil.",
+    "suite": "Éprouver le poids des responsabilités acquises dans un second contexte et préciser qui tranche la localisation à capacité égale."
+  }
+}

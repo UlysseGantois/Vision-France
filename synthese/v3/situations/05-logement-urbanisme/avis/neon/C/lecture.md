@@ -1,0 +1,44 @@
+### Cadre de lecture et provenance
+
+**Indice de provenance** : le lexique (« métropole en 2023 », « printemps 2025 », maire, intercommunalité, bailleurs sociaux, contingent public, zone tendue) renvoie à un cadre institutionnel et statistique français contemporain, sans indice nominatif d’auteur.
+
+**Faits, hypothèses, préférences** :
+- *Faits* : ménages plus petits exigeant plus de logements ; emprise moindre en hauteur ; vacance plus forte en zone peu dense mais d’état incertain ; taux d’effort médian plus élevé dans le parc libre que social (2023) ; difficultés de financement d’isolation en copropriété ; sans-domicile incluant familles à l’hôtel, travailleurs et non-demandeurs (2025) ; données des cas I et II.
+- *Hypothèses* : budget intercommunal limité à une opération et vacants du bourg réellement habitables (I) ; pénurie d’un seul logement public, absence de danger dans le relogement de F1 et entraide avérée (II).
+- *Préférences* : autonomie communale contre droit près des gares ; accès aux emplois contre survie des bourgs ; urgence d’hébergement contre solidarités quotidiennes.
+
+---
+
+### Situation I : autorisation communale, puis financement (gare vs bourg)
+
+**Deux questions indépendantes** se cachent ici : **I-a** (qui décide du permis : veto esthétique du maire ou droit opposable du propriétaire ?) et **I-b** (comment allouer un budget intercommunal unique ?). Un droit à construire (`T2`) n’impose aucun financement public. Le propriétaire, la commune et l’intercommunalité décident selon la règle retenue ; les ménages candidats, l’école du bourg ou les voisins supportent l’attente et le risque. Si la contrainte budgétaire disparaissait, les deux sites seraient financés ; si la règle esthétique tombait sans subvention, la **réponse oubliée** consisterait à laisser le propriétaire financer la surélévation en privé (`T2`) et affecter l’aide publique unique au bourg (`T7`), au risque de loyers plus élevés dans le parc libre (fait 2023).
+
+**Objections et contre-exemples** : les deux projets réemployant du bâti existant, le réemploi seul ne départage pas I-b ; seule la proximité des emplois tranche (`T1`, `T6`). Si une liaison égalise les trajets (**I-b’**), l’avantage de la gare s’efface et laisse le choix ouvert (voire penche vers le bourg pour l’école). À l’inverse, si les vacants du bourg s’avéraient inhabitables (fait contextuel), `T7` renoncerait et la gare s’imposerait.
+
+### Situation II : logement familial unique (entraide locale vs hôtel)
+
+**Question départageante** : une commission publique doit-elle prioriser la privation de logement durable (F2 à l’hôtel) ou la préservation d’une entraide quotidienne et scolaire (F1 relogeable ailleurs) ? La commission décide ; la famille écartée supporte l’attente ou la perte de garde. Si la contrainte d’un logement unique ou de garde non substituable disparaissait, la **réponse oubliée** attribuerait le logement à F2 tout en aidant F1 à financer une garde, ou mobiliserait un logement associatif (`T3`) pour loger les deux.
+
+**Objections et contre-exemples** : si l’entraide et l’école survivent au départ (**II-b**), l’ancienneté locale seule ne justifie plus F1 (`T4`, `T8`) et toutes les cartes convergent vers F2. À l’inverse, si perdre la garde des grands-parents empêchait F1 de travailler et de payer son bail ailleurs, son repli deviendrait un danger matériel qui rendrait même `T5` ouvert.
+
+---
+
+### Analyse par carte (retrait, reconstruction, conduites)
+
+- **T1** · *Retrait* : perd la priorité générale anti-étalement et le neuf dense industriel ; *reconstruction* : `T2+T6+T7` couvrent l’existant mais laissent libre l’extension périurbaine (subie par les sols). *I-a* : **Choix ouvert** ; *I-b* : gare (**Prévu explicitement**, proximité emplois/services puisque les deux réemploient l’existant) ; *I-b’* : **Choix ouvert** ; *II* : **Choix ouvert**. *Sacrifice/limite* : maisons en extension réduites, risque de hausse des prix ; inopérant entre deux réemplois d’accès égal.
+- **T2** · *Retrait* : perd le droit opposable de surélever (400 m < 800 m, R+3, 33 % > 30 %) ; *reconstruction* : aucune (`T1`/`T6` n’ôtent pas le veto du maire, `T3` le maintient ; nouveaux venus et propriétaires bloqués). *I-a* : autoriser (**Prévu explicitement**) ; *I-b/I-b’* : **Choix ouvert** (droit ≠ financement) ; *II* : **Choix ouvert**. *Sacrifice/limite* : voisins perdent la maîtrise de la hauteur ; ne garantit ni financement ni abordabilité.
+- **T3** · *Retrait* : perd le veto communal incité (remboursement sur facture) et l’intermédiation associative ; *reconstruction* : aucune (les communes malthusiennes et les locataires via associations perdent l’outil). *I-a* : refus communal maintenu (**Prévu explicitement**) ; *I-b* : **Choix ouvert** (écarte les simples déplacements) ; *II* : **Choix ouvert** (piste associative latérale). *Sacrifice/limite* : candidats exclus des communes qui refusent ; risque d’impayé résiduel.
+- **T4** · *Retrait* : perd le foncier public loué durablement (quota 50 % > 5 000 m²) et l’interdiction formelle de l’ancienneté ; *reconstruction* : `T5` approche la neutralité en II-b mais sans outil foncier ni grille multi-besoins. *I* : **Choix ouvert** ; *II-a* : **Choix ouvert** (une grille de besoin peut intégrer la garde autant que l’hôtel sans primer l’ancienneté) ; *II-b* : F2 (**Déduit de la philosophie**, sous hypothèse qu’à entraide égale l’hôtel prime et l’ancienneté est exclue). *Sacrifice/limite* : fonds immobilisés, hiérarchie des besoins non tranchée.
+- **T5** · *Retrait* : perd la primauté absolue du sans-logement durable et l’aller-vers sans demande ; *reconstruction* : `T4` reste ouvert en II-a et n’organise pas l’aller-vers (familles à l’hôtel et sans-abri non-demandeurs perdants ; convergence en II-b pour des motifs distincts : gravité vs grille neutre). *I* : **Choix ouvert** ; *II-a/II-b* : F2 (**Prévu explicitement**, sauf danger pour F1). *Sacrifice/limite* : réseau de F1 sacrifié ; sensible à la notion de danger.
+- **T6** · *Retrait* : perd l’arbitrage budgétaire par accès comparé et réversible ; *reconstruction* : `T1+T2` choisissent la gare en I-b (motifs distincts : sols/droit vs trajets), mais ne réarbitrent pas quand une desserte égalise l’accès. *I-a* : **Choix ouvert** ; *I-b* : gare (**Prévu explicitement**) ; *I-b’* : **Choix ouvert**, voire bourg (**Déduit de la philosophie**, sous hypothèse que l’école sauvée améliore l’accès global à trajets égaux) ; *II* : **Choix ouvert**. *Sacrifice/limite* : bourg ou terrain libre sacrifié ; dépend de la pérennité de la liaison.
+- **T7** · *Retrait* : perd la priorité aux bourgs malgré des trajets plus longs ; *reconstruction* : aucune en I-b (`T6` ne rejoint le bourg qu’en I-b’, pour un motif différent : accès égalisé vs survie du bourg ; familles et école du bourg perdantes). *I-a* : **Choix ouvert** ; *I-b/I-b’* : bourg (**Prévu explicitement**). *Sacrifice/limite* : citadins loin des emplois ; caduc si vacants inutilisables ou école condamnée.
+- **T8** · *Retrait* : perd la priorité à l’entraide effective et le retour après travaux ; *reconstruction* : `T4` ne garantit pas F1 en II-a (F1 et ménages déplacés perdants). *I* : **Choix ouvert** ; *II-a* : F1 (**Prévu explicitement**) ; *II-b* : F1 exclu, F2 (**Déduit de la philosophie**, durée seule insuffisante). *Sacrifice/limite* : F2 reste à l’hôtel ; vérification de l’entraide délicate.
+
+---
+
+### Articulations, pertes de choix et preuve décisive
+
+- **Architecture** : *question transversale* = qui absorbe la rareté (sol, budget, logement) et qui arbitre ; *priorités durables* = accès réel (`T6`), sobriété (`T1`), autonomie locale (`T3`), urgence sociale (`T5`), vitalité des bourgs (`T7`), solidarités (`T8`), abordabilité pérenne (`T4`) ; *instruments particuliers* = surélévation de droit (`T2`), remboursement sur facture (`T3`), bail foncier public (`T4`), aller-vers (`T5`).
+- **Croisements** : une même priorité (loger près des emplois) passe par le droit (`T2`), le budget (`T6`) ou le réemploi (`T1`) ; un même moyen (réemploi du bâti) sert la sobriété (`T1`), la densification (`T2`) ou les bourgs (`T7`).
+- **Pertes de choix** : aucune carte ne défend l’ancienneté locale seule (écartée en II-b), l’esthétique urbaine hors patrimoine, le reste à charge d’isolation des copropriétaires modestes ou l’encadrement des loyers du parc libre.
+- **Objection la plus forte et preuve décisive** : classer `T4` comme **Choix ouvert** en II-a suppose qu’une grille de besoin puisse assimiler perte de garde et privation de logement, et séparer `T2` du financement en I-b suppose la viabilité privée de la surélévation. Une grille explicite de `T4` excluant la garde, un bilan montrant qu’aucune surélévation abordable n’est viable sans subvention, ou la preuve que perdre la garde ruinerait le bail de F1 modifieraient ces conclusions.

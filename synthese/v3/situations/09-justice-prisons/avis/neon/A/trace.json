@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29T12:52:20.998711+00:00",
+  "paquet": "0bc21eafc5be33b8c6622a0fb39a602c5eeb4268118cf21b11e4ccec36a85f95",
+  "modele": "gemini-4-neon-high",
+  "repertoire": "atelier-46zspsba",
+  "entree": "b3beb05b00e0d81ce9326dbd3bfa92653d56468164d5a04e01174ba14dfc1684",
+  "options": [
+    "--no-server",
+    "--disable-slash-commands",
+    "--model",
+    "gemini-4-neon-high",
+    "--input-format",
+    "stream-json",
+    "--output-format",
+    "stream-json"
+  ],
+  "contexte": "59e0caf0-4201-49ae-9ce8-1ebc373a5e51",
+  "resultat": {
+    "conversation_id": "59e0caf0-4201-49ae-9ce8-1ebc373a5e51",
+    "status": "SUCCESS",
+    "duration_seconds": 86.9521846,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 15259,
+      "output_tokens": 11939,
+      "thinking_tokens": 7879,
+      "cache_read_tokens": 0,
+      "total_tokens": 27198
+    }
+  },
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "evenements_sha256": "cb33fe9fd0fea45fbe2893849a76226023114635003f4ccf784d3b473903cc64",
+  "sortie": "74921511c022451efc15570aeb4f7163631a78b0d4289fa5c64e5115f3cf5e86"
+}

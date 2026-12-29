@@ -1,0 +1,32 @@
+Aucun indice manifeste ne révèle la provenance ou le statut des cartes. Les repères K désignent les textes fournis. Les faits de contexte éclairent les risques, sans fixer de priorité.
+
+### I. Protéger le premier mois, l’accès aux soins ou la capacité d’emprunt future ?
+
+Le Parlement décide aussi, séparément, de lancer ou de reporter la réforme. La TVA pèse proportionnellement davantage sur les revenus modestes. La fermeture impose à la famille un an sans centre accessible sans voiture. Réduire l’emprunt laisse les travaux renchérir. Sans la contrainte de financement, les deux protections pourraient se cumuler. Une consultation équivalente à pied supprime la perte d’accès, mais le surcoût demeure.
+
+### II. Qui mérite l’allègement et qui doit contribuer davantage ?
+
+Le législateur peut dissocier les deux votes. Les droits ordinaires varient avec la parenté. À enveloppe fixe, favoriser une personne prive les autres de tout ou partie de l’avantage. Sans cette limite, plusieurs motifs d’allègement pourraient coexister. La preuve de l’aide pose une question indépendante de sa valeur.
+
+### Conduites et test de retrait
+
+Chaque ligne indique ce que les autres cartes permettent de reconstruire et ce qui se perd.
+
+| Carte | Situation I | Situation II | Retrait, sacrifice et limite |
+|---|---|---|---|
+| **K9** | **Choix ouvert** entre les trois emplois. | **Prévu explicitement** dans son dispositif, maintien des droits ordinaires et supplément sur la seule fraction nouvelle dépassant le seuil, plafonné, pour la fille seule. **Choix ouvert** sur l’allègement voté séparément. | **K10** approche le cumul, sans reproduire le seuil, le plafond ni le départ du registre. La fille paie davantage. Un plafond déjà atteint annulerait ce supplément. |
+| **K3** | **Choix ouvert**. L’utilité de la baisse envisagée reste à établir. | **Prévu explicitement** pour l’égalité indépendamment de la parenté. **Choix ouvert** sur les autres critères et le supplément. Partage égal possible, renoncement si l’avantage reste sans utilité démontrée. | **K5 + K10** peuvent favoriser des non-descendants sans garantir l’égalité à situation identique. Les familles favorisées perdent. Une mesure utile peu étudiée risque aussi de disparaître. |
+| **K2** | **Choix ouvert** sur le premier euro. **Prévu explicitement** pour l’expertise du report et le financement futur. L’autre consultation laisse subsister l’enjeu patrimonial. | **Choix ouvert** sur les deux votes. | **K7 + K8** peuvent préserver le centre. Disparaît l’exigence de prévoir dès le vote entretien, intérêts et remboursement. Les contribuables supportent une mauvaise sélection. Aucun crédit supplémentaire disponible ici. |
+| **K7** | **Prévu explicitement** pour le vote des missions, la publicité des trajets et le refus de compter un simple report indispensable comme économie. **Choix ouvert** sur l’affectation, même avec dérogation. | **Choix ouvert** sur les deux votes. | **K2 + K8** couvrent coûts et accès. Manque le plafond pluriannuel assorti du vote des missions. Prestations et postes peuvent changer. Le paquet n’établit aucun dépassement local. |
+| **K4** | **Déduit de la philosophie** de verser d’abord l’aide si la retraitée ne peut régler l’essentiel et que la compensation y suffit. L’autre consultation renforce ce choix. | **Choix ouvert**. L’aide directe au neveu ne vaut pas allègement successoral. | **K6** reproduit le versement si la réforme démarre. Si elle attend et que la détresse persiste, cette justification disparaît. La famille perd l’accès aux soins, ce qui peut faire hésiter **K4** elle-même. |
+| **K1** | **Choix ouvert**. | **Prévu explicitement** pour la priorité à la fille aisée, même sans justificatifs de l’amie. **Choix ouvert** sur le supplément. | **K9** conserve la parenté dans les droits ordinaires sans accorder cette priorité nouvelle. L’amie et le neveu passent après la fille. Aucune difficulté de conservation d’un logement n’est établie. |
+| **K5** | **Choix ouvert**. | **Prévu explicitement** pour admettre l’amie aidante. **Déduit de la philosophie** de la privilégier si elle seule a aidé durablement. **Choix ouvert** sans justificatifs et sur le supplément. | **K3** écarte l’obstacle de parenté sans valoriser les soins apportés. Si le neveu a autant aidé, l’exclusivité tombe. Vérifier l’aide expose la vie privée et peut évincer l’amie. |
+| **K6** | **Prévu explicitement** pour la hausse de TVA avec baisse des impôts de production et compensation dès le premier mois. **Choix ouvert** entre lancer cet ensemble et attendre pour réparer. | **Choix ouvert**. | **K4** protège la trésorerie sans reproduire la réforme pour les établissements déficitaires ni son barème familial dégressif. Certains consommateurs perdent et le bailleur peut capter le gain. |
+| **K8** | **Déduit de la philosophie** de réparer et reporter la réforme si les travaux préservent les consultations. Avec accès équivalent à pied, **choix ouvert**. | **Choix ouvert**. | **K2 + K7** peuvent sauver le bâtiment sans assurer de rendez-vous. La retraitée attend. Un centre sans disponibilité réelle ferait tomber la déduction. |
+| **K10** | **Choix ouvert**. | **Prévu explicitement** pour privilégier le neveu et alourdir les héritages répétés. **Choix ouvert** sur le supplément exact de la fille. Une seule réception antérieure importante reste possible. | **K9 + K4** rapprochent cumul et soutien aux modestes sans réserver l’avantage successoral au démuni. L’aide de l’amie peut rester méconnue. Des reçus antérieurs importants du neveu imposeraient de réexaminer sa priorité. |
+
+### Perte de choix et objection
+
+La répartition des sacrifices traverse les deux situations. **K4 et K6** emploient le même versement pour protéger les dépenses essentielles ou accompagner une réforme. **K4 et K8** peuvent préserver l’accès aux soins par l’argent ou par l’offre, mais seul le second moyen répond ici à l’absence de consultation accessible. **K9 et K10** peuvent cumuler leurs motifs pour taxer la fille. Les priorités exclusives de **K1, K5 et K10** se concurrencent dans l’enveloppe donnée.
+
+L’objection la plus forte tient au partage réduit, qui pourrait servir les trois bénéficiaires. Il préserverait leur inclusion, tout en laissant entière la question des parts. Une règle commune d’attribution et de calcul reproduisant les mêmes droits après échange des fortunes, de la parenté ou du rôle d’aidant me ferait conclure à une moindre perte de choix.

@@ -1,0 +1,303 @@
+{
+  "theme": "03-defense-armee",
+  "situations": [
+    {
+      "id": "03.transport",
+      "situation": "Au renouvellement des contrats de transport, la France peut garder seule la décision sur un moyen français ou le mettre en commun en échange d’un accès réciproque. Un autre partenaire a montré lors d’un essai qu’il pouvait prendre le relais si le premier se retirait. L’accord donnerait à un allié prioritaire l’usage du moyen français alors qu’une mission extérieure française secondaire devrait attendre. L’engagement principal en Europe reste assuré. Quelle règle Paris doit-il accepter avant de signer ? Que changerait le remplacement de la demande secondaire par une urgence outre-mer qui ne pourrait être secourue autrement ?",
+      "perte": "Suspendre de sa propre initiative une mission secondaire et céder à un allié une priorité convenue peuvent produire la même attente. Sans ce cas, on confondrait aussi un essai de relais et la preuve d’une disponibilité simultanée.",
+      "questions": [
+        {
+          "id": "03.transport.priorite",
+          "question": "Accepter d’avance qu’un allié passe avant une mission française secondaire quand l’engagement principal reste assuré ?",
+          "decideur": "Gouvernement français lors de la négociation avec les partenaires.",
+          "nature": "Priorité d’usage et engagement réciproque",
+          "reponses": [
+            {
+              "option": "Garder la décision au cas par cas.",
+              "beneficiaire": "Paris conserve la maîtrise du calendrier français.",
+              "sacrifice": "L’allié perd une priorité prévisible et l’accès réciproque proposé peut être perdu."
+            },
+            {
+              "option": "Accepter une priorité alliée définie par accord.",
+              "beneficiaire": "L’allié obtient une garantie et la France un accès réciproque.",
+              "sacrifice": "Les personnes qui attendaient la mission secondaire patientent."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "autonomie-haute-intensite": {
+              "statut": "Choix ouvert",
+              "ligne": 219,
+              "motif": "La priorité française est annoncée, mais la présence secondaire est suspendable. Le périmètre des moyens réservés manque pour trancher entre suspension décidée à Paris et priorité convenue."
+            },
+            "specialisation-europeenne": {
+              "statut": "Prévu explicitement",
+              "ligne": 247,
+              "motif": "La réciprocité accepte expressément qu’un moyen français serve une priorité alliée avant une demande française secondaire. La signature dépend encore des garanties de recours."
+            },
+            "projection-reserve-volontaire": {
+              "statut": "Choix ouvert",
+              "ligne": 286,
+              "motif": "Organiser la reprise de responsabilités et limiter la durée d’un engagement permettent de négocier le partage ou de conserver la main sur ce transport."
+            },
+            "mobilisation-territoriale-obligatoire": {
+              "statut": "Choix ouvert",
+              "ligne": 320,
+              "motif": "La révision des engagements en fonction des encadrants ne précise pas si le transport est partagé ou réservé."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "03.transport.essai",
+          "question": "Un essai de relais après retrait suffit-il pour abandonner une garantie nationale de transport ?",
+          "decideur": "Gouvernement français lors de la négociation avec les partenaires.",
+          "nature": "Preuve de disponibilité et condition du renouvellement",
+          "reponses": [
+            {
+              "option": "Se contenter du relais observé avant de renoncer à la garantie propre.",
+              "beneficiaire": "Les partenaires peuvent engager plus tôt la mise en commun.",
+              "sacrifice": "La France assume le risque d’une double demande non éprouvée."
+            },
+            {
+              "option": "Conserver les contrats et tester deux demandes simultanées avec retrait du premier fournisseur.",
+              "beneficiaire": "Les bénéficiaires de la mission française et les partenaires connaissent mieux les limites de la promesse.",
+              "sacrifice": "Le renouvellement peut être retardé et la contribution promise réduite."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "autonomie-haute-intensite": {
+              "statut": "Choix ouvert",
+              "ligne": 216,
+              "motif": "Le contrôle simultané vise les équipes de relève. Le moyen secondaire peut être exclu de ce contrôle ou soumis à une garantie supplémentaire selon son affectation."
+            },
+            "specialisation-europeenne": {
+              "statut": "Prévu explicitement",
+              "ligne": 252,
+              "motif": "Éprouver ensemble le retrait du fournisseur principal et une double demande. Les contrats sont maintenus jusqu’à qualification du recours, et la contribution est réduite si ce recours est insuffisant."
+            },
+            "projection-reserve-volontaire": {
+              "statut": "Choix ouvert",
+              "ligne": 285,
+              "motif": "La reprise du service ultramarin est suivie. Un exercice de double demande ou une garantie nationale indépendante restent possibles pour ce moyen."
+            },
+            "mobilisation-territoriale-obligatoire": {
+              "statut": "Choix ouvert",
+              "ligne": 319,
+              "motif": "Les vérifications portent sur l’accueil des appelés. Aucune condition de substitution d’un partenaire de transport n’est fixée."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "03.transport.urgence",
+          "question": "Faut-il écarter ou renégocier l’accord inchangé si son application rend impossible le seul secours indispensable outre-mer ?",
+          "decideur": "Gouvernement français lors de la négociation avec les partenaires.",
+          "nature": "Conséquence contractuelle d’une priorité de secours",
+          "reponses": [
+            {
+              "option": "Exclure ce moyen du partage.",
+              "beneficiaire": "Les habitants conservent le secours à disposition.",
+              "sacrifice": "L’allié perd l’usage garanti du transport et Paris peut perdre la réciprocité."
+            },
+            {
+              "option": "Négocier une exception utilisable à temps avant de signer.",
+              "beneficiaire": "Les habitants restent protégés et les partenaires peuvent partager dans les autres cas.",
+              "sacrifice": "L’allié doit accepter de différer sa demande en cas d’urgence."
+            },
+            {
+              "option": "Maintenir la priorité alliée sans exception.",
+              "beneficiaire": "L’allié conserve l’assurance d’être servi.",
+              "sacrifice": "Le territoire reste privé du seul secours disponible."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "autonomie-haute-intensite": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 372,
+              "motif": "Si le transport est indispensable au secours ultramarin maintenu dans le scénario commun, revoir l’accord. Maintenir la priorité alliée préserverait la réciprocité mais empêcherait ce secours. Un autre transport disponible à temps lèverait cette contradiction."
+            },
+            "specialisation-europeenne": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 247,
+              "motif": "Si céder ce moyen supprime la capacité d’urgence conservée, ne pas signer en l’état. Le passage de l’allié vaut contre une demande secondaire et ne garantit plus le secours ici. Un recours effectif et simultané rendrait l’accord possible."
+            },
+            "projection-reserve-volontaire": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 279,
+              "motif": "Si cette urgence dépend du moyen unique, la priorité aux secours justifie de revoir le partage. Garder la promesse alliée au prix de l’abandon des secours contredirait la réduction même de l’engagement continental prévue pour les préserver. Une autre solution de secours ferait tomber cette déduction."
+            },
+            "mobilisation-territoriale-obligatoire": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 372,
+              "motif": "Si le moyen est indispensable au secours dont les professionnels conservent la charge, écarter un accord qui le neutralise. Privilégier l’allié laisserait ces professionnels sans moyen d’assurer cette mission. Un renfort capable de la remplir à temps rouvrirait le partage."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "03.reserve",
+      "situation": "Pour assurer chaque année un service de soutien sur le territoire, il manque une personne formée pendant une période de travail. Deux réservistes volontaires ont les mêmes qualifications. C’est le tour de Sam, seul à pouvoir maintenir un service d’eau local pendant cette période. Lou a déjà assuré plusieurs périodes et son employeur peut organiser son absence. Aucun remplacement civil de Sam n’est disponible, même financé. Quelle règle publique retenir pour pourvoir le poste et répartir les absences ? Si un remplacement de Sam devient possible sans autre changement, qui devrait partir ?",
+      "perte": "Le recrutement des volontaires et le coût de leurs remplacements masqueraient le choix entre continuité de l’eau, égalité des tours et maintien du poste militaire.",
+      "questions": [
+        {
+          "id": "03.reserve.disponibilite",
+          "question": "Que compter dans les disponibilités de la réserve si payer un remplacement de Sam ne permet pas de trouver quelqu’un ?",
+          "decideur": "L’autorité qui programme le soutien, avec l’employeur pour la vérification des absences.",
+          "nature": "Disponibilité réelle et coût civil",
+          "reponses": [
+            {
+              "option": "Maintenir la prévision en acceptant de perdre du service civil.",
+              "beneficiaire": "L’armée conserve la période demandée si Sam part.",
+              "sacrifice": "Les usagers de l’eau peuvent subir une interruption."
+            },
+            {
+              "option": "Réduire la disponibilité annoncée et vérifier séparément celle de Lou.",
+              "beneficiaire": "Les responsables et les employeurs disposent d’un engagement plus réaliste.",
+              "sacrifice": "Lou peut être sollicité de nouveau ou le poste différé."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "autonomie-haute-intensite": {
+              "statut": "Choix ouvert",
+              "ligne": 216,
+              "motif": "Éviter le double emploi d’un personnel de relève ne fixe pas le traitement d’une absence civile irremplaçable. La révision pourrait porter sur la période ou sur le poste."
+            },
+            "specialisation-europeenne": {
+              "statut": "Choix ouvert",
+              "ligne": 252,
+              "motif": "La réduction prévue après échec du recours entre pays ne règle pas le décompte d’une période de réserve. Le traitement des absences civiles manque."
+            },
+            "projection-reserve-volontaire": {
+              "statut": "Prévu explicitement",
+              "ligne": 305,
+              "motif": "Même si une indemnité est disponible, enregistrer la perte de service civil et réduire la disponibilité militaire annoncée faute de remplaçant. La disponibilité propre de Lou reste à examiner."
+            },
+            "mobilisation-territoriale-obligatoire": {
+              "statut": "Choix ouvert",
+              "ligne": 318,
+              "motif": "Le registre des appelés et de leurs rappels ne traite pas la prévision des absences des volontaires salariés. Le maintien ou la décote de la période reste à préciser."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "03.reserve.tour",
+          "question": "Qui solliciter cette fois, puis si Sam peut être remplacé ?",
+          "decideur": "Autorité chargée des affectations dans le cadre à préciser avec les employeurs et les réservistes. Le décideur individuel et les recours restent à fixer.",
+          "nature": "Répartition des absences et exception de continuité civile",
+          "reponses": [
+            {
+              "option": "Respecter le tour de Sam dans les deux cas.",
+              "beneficiaire": "Lou et ses collègues évitent une nouvelle charge.",
+              "sacrifice": "Sans remplacement de Sam, les usagers risquent une coupure."
+            },
+            {
+              "option": "Préserver l’eau puis appliquer le tour entre personnes disponibles, en sollicitant Lou puis Sam si un remplacement devient possible.",
+              "beneficiaire": "Les usagers restent servis et Sam reprend son tour dès que possible.",
+              "sacrifice": "Lou et ses collègues assument une période de plus dans le premier cas."
+            },
+            {
+              "option": "Comparer aussi les charges familiales avant chaque affectation.",
+              "beneficiaire": "Les foyers les plus exposés peuvent être protégés.",
+              "sacrifice": "Les intéressés doivent justifier des situations privées et l’ordre devient moins prévisible."
+            },
+            {
+              "option": "Différer le soutien si aucune absence n’est acceptable.",
+              "beneficiaire": "Les usagers et les deux foyers sont ménagés.",
+              "sacrifice": "Le poste militaire reste temporairement vacant."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "autonomie-haute-intensite": {
+              "statut": "Choix ouvert",
+              "ligne": 237,
+              "motif": "Le suivi des rotations et des absences familiales ne fixe pas l’ordre entre volontaires, même lorsque le remplacement civil devient possible."
+            },
+            "specialisation-europeenne": {
+              "statut": "Choix ouvert",
+              "ligne": 251,
+              "motif": "Les droits de rappel à négocier entre partenaires n’ordonnent pas les absences individuelles. Rotation et exception pour service essentiel restent possibles."
+            },
+            "projection-reserve-volontaire": {
+              "statut": "Choix ouvert",
+              "ligne": 284,
+              "motif": "Les conventions encadrent les absences sans nommer le volontaire. Réviser la disponibilité ne désigne pas Lou et indemniser un remplacement ne désigne pas Sam. Il manque la règle d’exception, de refus et d’ordre de passage."
+            },
+            "mobilisation-territoriale-obligatoire": {
+              "statut": "Choix ouvert",
+              "ligne": 317,
+              "motif": "Le tirage entre personnes comparables concerne l’appel sélectif. Il ne départage pas deux réservistes volontaires, avec ou sans remplacement civil."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "03.retour",
+      "motif": "Une date de retour opposable à l’employeur militaire et un recours contre sa prolongation restent distincts du choix entre deux volontaires.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L132"
+    },
+    {
+      "id": "03.secours",
+      "motif": "La priorité entre les personnes blessées et la garantie de soins avant tout départ exigeraient de préciser le rôle sanitaire du transport.",
+      "preuve": "avis/codex/A/lecture.md#L31"
+    },
+    {
+      "id": "03.industrie",
+      "motif": "Garantir des commandes ou ménager la liberté des élus futurs constitue un arbitrage industriel distinct de la priorité d’accès.",
+      "preuve": "avis/codex/A/lecture.md#L64"
+    },
+    {
+      "id": "03.entourage",
+      "motif": "Les mutations et la perte d’activité du conjoint posent une autre question de répartition familiale.",
+      "preuve": "avis/codex/A/lecture.md#L90"
+    },
+    {
+      "id": "03.reseaux",
+      "motif": "Les obligations de préparation des opérateurs et la protection des communications restent hors des deux pénuries retenues.",
+      "preuve": "avis/neon/A/lecture.md#L103"
+    },
+    {
+      "id": "03.dissuasion",
+      "motif": "La décision nucléaire nationale est commune aux quatre propositions et ne départage pas ces deux choix.",
+      "preuve": "../../../../themes/03-defense-armee/dossier.md#L377"
+    }
+  ],
+  "synthese": {
+    "constat": "Une mission française peut attendre sans qu’un allié dispose pour autant d’un droit de priorité.",
+    "couverture": "Le partage européen accepte cette priorité sous conditions. La réserve volontaire corrige les disponibilités. Aucune vision ne départage Sam et Lou.",
+    "perte": "Sans les deux scènes, garantie de secours et droit de rappel, volontariat et tour de service se confondent.",
+    "objection": "Vérifier la continuité civile avant la rotation peut concilier protection de l’eau et égalité des tours, au prix d’une absence de plus pour Lou.",
+    "suite": "Préciser le test de double demande, les exceptions au tour et le recours, en distinguant le retour promis aux professionnels."
+  }
+}

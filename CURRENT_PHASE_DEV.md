@@ -1,10 +1,10 @@
-# Visions France V3 · Préparation V3-0C · Philosophies en situation · 29 décembre 2026
+# Visions France V3 · Clôture de l’étude V3-2b · 29 décembre 2026
 
 > **Branche** `feat/v3-extension-spectre` · **Base protégée** `8df777d` · **Livraison initiale V3-1a** `7a93153`
 >
-> **[V3-0C · Philosophies en situation](synthese/v3/PROMPT_V3-0C.md)** approuvée, à lancer dans la prochaine session. [Méthode](synthese/v3/METHODE_PHILOSOPHIES.md) · [Grille neutre](synthese/v3/GRILLE_SITUATIONS.md) · [Essai livré](synthese/v3/pilote/essai31c/rapport.md) (`3d0aecc`).
+> **V3-2b livrée hors catalogue · jury A_RENFORCER · arrêt pour arbitrage humain.** Le jury reconnaît la priorité d’autonomie et recommande provisoirement un [instrument transversal](synthese/v3/conception2b/README.md). Nécessité d’une cinquième option exclusive et financement non établis. Aucun GO V3-2c ni activation.
 >
-> Compléter 06 puis 01. Enchaîner les seize autres thèmes sans GO intermédiaire si les contrôles passent, en commençant par 04, 08 et 16. Distinguer réponse explicite, déduction argumentée et choix ouvert. Les décisions sur la pension, le reclassement et les barrages restent ouvertes. Bilan humain obligatoire avant V3-2. Bundle `Visions-France-V3-0C-preparation.bundle`.
+> [Bilan V3-0C](synthese/v3/situations/bilan.md) livré dans `2475a3d` sur `e8c09ff`. Le porteur a lu les huit premiers thèmes et approuve le principe d’une cinquième vision en 06. Quatre autres arbitrages restent ouverts. Distinguer les priorités, la décision existante et le coût de la prévention. Aucune obligation de trancher chaque cas. Les 45 fiches réservées restent fermées.
 >
 > Les 18 thèmes restent SOLID après consolidation. Conserver le [suivi des neuf objections](synthese/v3/pilote/suivi-contre-audit.md), les quatre variantes historiques par thème et la séparation stricte entre proximité doctrinale et budget. La soutenabilité robuste reste à démontrer.
 
@@ -73,3 +73,20 @@
 - [x] **V3-1b · Remise pilote · 28 décembre 2026** — [Bilan commun](synthese/v3/pilote/energie31b/bilan-commun.md). Bundle cumulatif `Visions-France-V3-1b.bundle`, sur la clôture V3-1a `d11c7da`. Thèmes 06 puis 01 instruits hors catalogue. 8 avis CLI Codex/Neon, 6 cartes et 15 paires par lecture. 629 tests Python, 30 tests web et deux builds réussis. 72 choix inchangés. Quatre visions proposées par thème, deux arbitrages du thème 06 ouverts. Aucun changement de catalogue, aucune activation ni passage en V3-2.
 - [x] **V3-1c · Essai pilote · 29 décembre 2026** — Jalon bundle `6344367` après `5dd38b0`, [rapport](synthese/v3/pilote/essai31c/rapport.md). Thèmes 06 puis 01, étape 0, 12 avis scellés Codex et Neon High, 21 cartes par thème, 18 manifestes, 35 tests ciblés, tsc et Vite hors site validés. Le plancher de pension, le reclassement, la maîtrise des barrages et la relecture des 16 autres thèmes restent à trancher. Aucun changement de catalogue ni V3-2. Bundle cumulatif `Visions-France-V3-1c.bundle`.
 - [x] **Préparation V3-0C · 29 décembre 2026** — [Mandat](synthese/v3/PROMPT_V3-0C.md) prêt. Deux cas visés par thème, troisième justifié au maximum. La relecture des seize autres thèmes est approuvée. Aucun arbitrage de fond ni lancement de V3-2.
+- [x] **V3-0C · Pilotes et vague 1 · 29 décembre 2026** — Jalon bundle 4005511 (commit temporaire vérifié). Pilotes 06/01 et 04/08/16 contrôlés. Les 5 thèmes couvrent 20 visions, 30 questions et 26 lectures. Le contre-audit est favorable. Rapprochements publics encore en vérification. La vague 2 commence. Aucun arbitrage ni changement de catalogue. V3-2 reste en attente.
+
+- [x] **V3-0C · Vague 2 · 29 décembre 2026** — Jalon bundle 474f700 (commit temporaire vérifié). Thèmes 02/03/14, 17 questions nouvelles et 20 avis, dont deux complémentaires sur le socle de secours en défense. Le bilan atteint 8 thèmes, 32 visions, 47 questions, 46 avis vérifiés et sept rapprochements partiels sur textes publics. Aucune décision. Vague 3 en cours.
+
+- [x] **V3-0C · Vague 3 · 29 décembre 2026** — Jalon bundle 417904f (commit cumulatif intermédiaire vérifié). Thèmes 05/13/15, 15 questions et 18 avis nouveaux. Le bilan atteint 11 thèmes, 44 visions, 62 questions et 64 avis contrôlés. Aucun arbitrage ni changement de catalogue. La vague 4 commence.
+
+- [x] **V3-0C · Vague 4 · 29 décembre 2026** — Jalon bundle 8cbbc09 (commit cumulatif intermédiaire vérifié). Thèmes 07/09/10, 13 questions et 18 avis nouveaux. Le bilan atteint 14 thèmes, 56 visions, 75 questions et 82 avis contrôlés. Aucun arbitrage ni changement de catalogue. La vague 5 commence.
+
+- [x] **V3-0C · Vague 5 · 29 décembre 2026** — Jalon bundle 265f5c9 (commit cumulatif intermédiaire vérifié). Thèmes 11/12/17, 17 questions et 18 avis nouveaux. Le bilan atteint 17 thèmes, 68 visions, 92 questions et 100 avis contrôlés. Aucun arbitrage ni changement de catalogue. La vague 6 commence.
+
+- [x] **V3-0C · Vague 6 et clôture · 29 décembre 2026** — Jalon bundle e1abc43 (commit cumulatif intermédiaire vérifié). Europe, 6 questions et 6 avis nouveaux. Le bilan atteint 18 thèmes, 72 visions, 36 situations, 98 questions, 106 avis contrôlés et 23 rapprochements partiels. Aucun motif suffisant de rouvrir 1a. Arrêt pour arbitrage humain avant V3-2.
+
+- [x] **Relais V3-2 · 29 décembre 2026** — [Mandat de reprise](synthese/v3/PROMPT_V3-2.md) préparé. Exécution dans une nouvelle discussion. Bundle `Visions-France-V3-2-preparation.bundle`.
+
+- [x] **V3-2a · 29 décembre 2026** — [Sélection citoyenne](synthese/v3/consolidation2a/selection.md) livrée dans `63d9f83`. Les 36 entrées renvoient aux 98 questions. Rejeu strict de 0C et 2a réussi, sept scellés antérieurs et 72 choix et ajustements P1–P4 intacts. Les 18 manifestes, 37 tests Python ciblés, deux tests d’état web, TypeScript et Vite sur données existantes passent. Bundle cumulatif `Visions-France-V3-2a.bundle` depuis `e8c09ff` via `2475a3d` et `93531ca`.
+
+- [x] **V3-2b · Étude livrée le 29 décembre 2026** — [Bilan](synthese/v3/conception2b/bilan.md) et [jury A_RENFORCER](synthese/v3/conception2b/evaluation.md). Quatre avis scellés Codex et Gemini Neon High sur sept cartes et 21 paires chacun. Rejeu 0C, 2a, 2b et essai R5 réussis, 18 manifestes, 48 tests Python ciblés, deux tests web, TypeScript et Vite. Les 72 historiques et les 72 choix de P1–P4 restent intacts. Quatre décisions réservées, 45 fiches fermées. Arrêt pour arbitrage humain. Jalon `3e42e8b` après `50e753b`, livraison cumulative `Visions-France-V3-2b.bundle` sur `e8c09ff`.

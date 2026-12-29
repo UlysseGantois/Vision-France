@@ -294,3 +294,45 @@ Aucun changement de catalogue ni V3-2. Bundle cumulatif `Visions-France-V3-1c.bu
 ### 29 décembre 2026 · Préparation V3-0C
 
 Après la livraison V3-1c (`3d0aecc`), le porteur approuve [les mises en situation](synthese/v3/PROMPT_V3-0C.md). Compléter 06 et 01 puis enchaîner les seize autres thèmes si aucun blocage, en commençant par 04, 08 et 16. Deux cas visés par thème et un troisième seulement sur justification. Campagne à lancer. Point humain avant V3-2. Bundle `Visions-France-V3-0C-preparation.bundle`.
+
+### 29 décembre 2026 · Pilotes et vague 1 V3-0C
+
+Jalon bundle 4005511 (commit temporaire vérifié). Pilotes 06/01 et 04/08/16 contrôlés. Les 5 thèmes couvrent 20 visions, 30 questions et 26 lectures. Le contre-audit est favorable.
+Rapprochements publics encore en vérification. La vague 2 commence. Aucun arbitrage ni changement de catalogue. V3-2 reste en attente.
+
+### 29 décembre 2026 · Vague 2 V3-0C
+
+Jalon bundle 474f700 (commit temporaire vérifié). Thèmes 02/03/14, 17 questions nouvelles et 20 avis, dont deux complémentaires sur le socle de secours en défense.
+Le bilan atteint 8 thèmes, 32 visions, 47 questions, 46 avis vérifiés et sept rapprochements partiels sur textes publics. Aucune décision. Vague 3 en cours.
+
+### 29 décembre 2026 · Vague 3 V3-0C
+
+Jalon bundle 417904f (commit cumulatif intermédiaire vérifié). Thèmes 05/13/15, 15 questions et 18 avis nouveaux.
+Le bilan atteint 11 thèmes, 44 visions, 62 questions et 64 avis contrôlés. Aucun arbitrage ni changement de catalogue. La vague 4 commence.
+
+### 29 décembre 2026 · Vague 4 V3-0C
+
+Jalon bundle 8cbbc09 (commit cumulatif intermédiaire vérifié). Thèmes 07/09/10, 13 questions et 18 avis nouveaux.
+Le bilan atteint 14 thèmes, 56 visions, 75 questions et 82 avis contrôlés. Aucun arbitrage ni changement de catalogue. La vague 5 commence.
+
+### 29 décembre 2026 · Vague 5 V3-0C
+
+Jalon bundle 265f5c9 (commit cumulatif intermédiaire vérifié). Thèmes 11/12/17, 17 questions et 18 avis nouveaux.
+Le bilan atteint 17 thèmes, 68 visions, 92 questions et 100 avis contrôlés. Aucun arbitrage ni changement de catalogue. La vague 6 commence.
+
+### 29 décembre 2026 · Vague 6 et clôture V3-0C
+
+Jalon bundle e1abc43 (commit cumulatif intermédiaire vérifié). Europe, 6 questions et 6 avis nouveaux.
+Le bilan atteint 18 thèmes, 72 visions, 36 situations, 98 questions, 106 avis contrôlés et 23 rapprochements partiels. Aucun motif suffisant de rouvrir 1a. Arrêt pour arbitrage humain avant V3-2.
+
+### 29 décembre 2026 · Relais après V3-0C
+
+Retour du porteur sur les huit premiers thèmes et accord de principe pour une cinquième vision du 06. Le [mandat V3-2](synthese/v3/PROMPT_V3-2.md) distingue les choix politiques, les règles existantes et la prévention des pénuries. La nouvelle session commencera par la passe éditoriale 2a. Aucune activation. Bundle `Visions-France-V3-2-preparation.bundle`.
+
+### 29 décembre 2026 · Consolidation V3-2a
+
+La [lecture citoyenne](synthese/v3/consolidation2a/README.md) conserve les 36 situations, avec 62 questions en seconde lecture et les 392 statuts inchangés. Contrôles locaux réussis. Le [cahier du 06](synthese/v3/consolidation2a/cahier-06.md) prépare la cinquième vision approuvée dans son principe. Quatre décisions restent ouvertes. Arrêt avant V3-2b. Livraison `63d9f83` dans `Visions-France-V3-2a.bundle`.
+
+### 29 décembre 2026 · Clôture de l’étude V3-2b
+
+L’[étude hors catalogue](synthese/v3/conception2b/README.md) reconnaît une priorité d’autonomie. Le jury rend un avis `A_RENFORCER` et recommande provisoirement un instrument transversal. Le financement et la nécessité d’une cinquième option exclusive restent à établir. Le [bilan](synthese/v3/conception2b/bilan.md) consigne les quatre avis scellés, les contrôles et l’arrêt pour arbitrage humain. Jalon `3e42e8b` après `50e753b`, livraison cumulative `Visions-France-V3-2b.bundle` sur `e8c09ff`. Aucune activation ni ouverture de V3-2c.

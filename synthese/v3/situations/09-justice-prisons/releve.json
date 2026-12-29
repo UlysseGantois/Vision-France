@@ -1,0 +1,260 @@
+{
+  "theme": "09-justice-prisons",
+  "situations": [
+    {
+      "id": "09.audience",
+      "situation": "Le tribunal peut ajouter une seule audience familiale avant plusieurs mois. Les deux dossiers sont prêts et les parties peuvent répondre. Un partage ancien relève d’une série de litiges où les biens restent bloqués depuis des années. Une demande de pension récente concerne un foyer avec enfants qui risque de perdre son logement avant la prochaine audience. Aucune avance ne le protégerait à temps. À qui donner la date ? Si une aide provisoire garantissait le logement jusqu’à la prochaine audience, garderait-on le même ordre ?",
+      "perte": "Sans ce cas, le renfort des équipes chargées de séries anciennes semblerait garantir le rang individuel de chaque famille, même face à une perte évitable.",
+      "questions": [
+        {
+          "id": "09.audience.rang",
+          "question": "Quel dossier familial inscrire à la seule audience supplémentaire ?",
+          "decideur": "Le tribunal qui fixe la date dans la situation fictive.",
+          "nature": "Rang individuel et préjudice évitable.",
+          "reponses": [
+            {
+              "option": "Garder le partage ancien à son tour, même face à l’urgence.",
+              "beneficiaire": "Les parties dont les biens sont bloqués et les personnes qui prouvent difficilement leur détresse.",
+              "sacrifice": "Le foyer avec enfants risque de perdre son logement."
+            },
+            {
+              "option": "Donner la date à la demande de pension tant que le report menace le logement.",
+              "beneficiaire": "Le foyer exposé à une perte difficilement réparable.",
+              "sacrifice": "Le partage et la libre disposition des biens attendent plusieurs mois de plus."
+            },
+            {
+              "option": "Si les dommages sont aussi graves, tirer au sort entre les dossiers prêts.",
+              "beneficiaire": "Chaque famille a la même chance sans devoir accentuer sa détresse.",
+              "sacrifice": "L’ancienneté cesse de garantir un rang et le foyer perdant reste exposé."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "execution-penale": {
+              "ligne": 182,
+              "statut": "Choix ouvert",
+              "motif": "Des équipes préparent les audiences de prévenus détenus. Ni l’ancienneté du partage ni l’urgence de la pension ne sont classées."
+            },
+            "courtes-peines-milieu-ouvert": {
+              "ligne": 211,
+              "statut": "Choix ouvert",
+              "motif": "L’option préparée à l’audience concerne une peine courte. Le calendrier entre les deux familles reste à fixer."
+            },
+            "stocks-anciens-acces-local": {
+              "ligne": 244,
+              "statut": "Choix ouvert",
+              "motif": "La sélection de séries anciennes et la réponse des parties sont prévues. Faute de séance réservée à cette série, le tribunal peut avancer la pension ou maintenir le partage, y compris si une aide protège le logement."
+            },
+            "continuite-educative-sortie": {
+              "ligne": 271,
+              "statut": "Choix ouvert",
+              "motif": "La priorité aux rendez-vous après décision éducative ou libération laisse sans rang la pension et le partage."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "09.chambre",
+      "situation": "Un service peut attribuer une seule chambre pour quelques nuits. Pour une personne majeure jugée ce matin, elle rendrait possible une courte peine sous contrôle extérieur. Sa sœur refuse de l’héberger car elle devrait cesser de travailler. Une autre personne sort de prison ce soir et risque, sans cette chambre, de manquer la reprise de sa formation demain. Aucune autre adresse ne convient. À qui réserver la chambre ? Pour la première personne, même avec la chambre et un suivi immédiat, une menace grave et précise envers la victime subsisterait. La détention la réduirait davantage, mais une entrée de plus franchirait le seuil de conditions de vie que l’établissement s’est engagé à respecter. Aucune autre place n’est accessible. Quelle règle proposer au juge, distinctement de l’attribution de la chambre ? Supposer les deux modalités juridiquement envisageables avec la chambre. Refaire le choix si le suivi offrait à la victime la même protection que la détention.",
+      "perte": "Sans ce cas, on confondrait préparation du suivi, rang entre deux demandes et choix du juge. Le refus familial et la possibilité de rendre la chambre au sortant resteraient invisibles.",
+      "questions": [
+        {
+          "id": "09.chambre.preparation",
+          "question": "Quand la sœur refuse, que préparer avant la décision pour que le juge puisse envisager une courte peine dehors ?",
+          "decideur": "Le service chargé de l’enquête et de l’hébergement, en lien avec le juge.",
+          "nature": "Faisabilité au moment de statuer et charge imposée aux proches.",
+          "reponses": [
+            {
+              "option": "Rechercher dès l’audience une adresse indépendante compatible, vérifier la sécurité et préparer le contrôle.",
+              "beneficiaire": "La personne sans domicile adapté et la sœur qui garde son emploi.",
+              "sacrifice": "La réservation mobilise le service et peut immobiliser la seule chambre utile à la sortie."
+            },
+            {
+              "option": "Signaler qu’aucune adresse n’est disponible sans engager la chambre commune avant la décision.",
+              "beneficiaire": "La personne qui sort ce soir conserve une chance de reprendre sa formation.",
+              "sacrifice": "Le juge pourrait ne disposer d’aucune option extérieure et la sœur subir une pression pour revenir sur son refus."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "execution-penale": {
+              "ligne": 183,
+              "statut": "Choix ouvert",
+              "motif": "Le bureau suit la décision jusqu’au premier jour. Aucun ordre de réservation avant jugement ne découle de ce suivi."
+            },
+            "courtes-peines-milieu-ouvert": {
+              "ligne": 217,
+              "statut": "Prévu explicitement",
+              "motif": "L’enquête et la réservation d’un hébergement compatible sont prévues même sans domicile adapté. La sécurité des occupants est vérifiée hors de la présence du condamné. Le droit de refuser sans motif et la disponibilité de cette chambre ne sont pas garantis par ces moyens."
+            },
+            "stocks-anciens-acces-local": {
+              "ligne": 242,
+              "statut": "Choix ouvert",
+              "motif": "Le travail de préparation porte sur des séries civiles ou administratives. Réserver ou attendre avant jugement pénal reste à décider."
+            },
+            "continuite-educative-sortie": {
+              "ligne": 276,
+              "statut": "Choix ouvert",
+              "motif": "Le financement d’un hébergement bref vise le passage à la sortie. Il ne prescrit ni réservation préalable pour la personne jugée ni condition de refus de sa sœur."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "09.chambre.attribution",
+          "question": "Qui obtient la chambre commune si le suivi extérieur demeure envisageable et la formation reprend demain ?",
+          "decideur": "Le service d’hébergement qui connaît la disponibilité et peut se coordonner avec le juge.",
+          "nature": "Concurrence entre deux usages du même hébergement.",
+          "reponses": [
+            {
+              "option": "Réserver la chambre à la personne jugée ce matin.",
+              "beneficiaire": "La personne dont le suivi dépend du toit et la sœur qui ne peut l’offrir.",
+              "sacrifice": "La personne libérée risque de manquer la reprise de sa formation."
+            },
+            {
+              "option": "Attribuer la chambre à la personne qui sort ce soir.",
+              "beneficiaire": "La personne qui risque une rupture de formation dès sa libération.",
+              "sacrifice": "L’autre personne n’a plus d’adresse adaptée et le suivi envisagé devient impraticable."
+            },
+            {
+              "option": "Maintenir une réservation conditionnelle pendant l’examen judiciaire et la réattribuer immédiatement en cas de détention.",
+              "beneficiaire": "Le juge garde deux possibilités et le sortant peut récupérer la chambre.",
+              "sacrifice": "Le sortant risque de perdre sa solution si la réponse tarde. Le conflit subsiste si le juge retient le suivi."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "execution-penale": {
+              "ligne": 186,
+              "statut": "Choix ouvert",
+              "motif": "Le démarrage de la peine et la préparation d’un relais de formation coexistent. Aucun rang entre eux ni horaire de restitution ne figure dans le texte."
+            },
+            "courtes-peines-milieu-ouvert": {
+              "ligne": 217,
+              "statut": "Choix ouvert",
+              "motif": "Une place dédiée peut servir la peine extérieure. Le texte ne donne pas de préséance sur un sortant dans une file commune."
+            },
+            "stocks-anciens-acces-local": {
+              "ligne": 267,
+              "statut": "Choix ouvert",
+              "motif": "L’accès aux tribunaux et la situation carcérale laissée à la programmation de référence ne règlent pas l’ordre entre audience et sortie."
+            },
+            "continuite-educative-sortie": {
+              "ligne": 276,
+              "statut": "Choix ouvert",
+              "motif": "Réserver la séance de formation et couvrir une nuitée restant à charge ne garantit ni chambre disponible ni priorité sur une demande concurrente."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "09.chambre.seuil",
+          "question": "Si la chambre reste disponible, quelle règle proposer au juge quand la détention protège davantage mais dépasse le seuil local ?",
+          "decideur": "Le juge qui apprécie la modalité dans les hypothèses du cas.",
+          "nature": "Protection immédiate de la victime et limite aux conditions imposées en détention.",
+          "reponses": [
+            {
+              "option": "Maintenir le seuil et retenir le suivi extérieur si réalisable.",
+              "beneficiaire": "Les personnes déjà détenues, le nouvel arrivant et les agents.",
+              "sacrifice": "La victime reste davantage exposée si le suivi protège moins."
+            },
+            {
+              "option": "Si le danger est imminent et l’avantage protecteur établi, admettre temporairement le dépassement dans les limites du droit supposées ici.",
+              "beneficiaire": "La victime exposée à une menace imminente.",
+              "sacrifice": "Les détenus et les agents subissent la dégradation. À protection égale, cette justification tombe et le suivi exige toujours la chambre."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "execution-penale": {
+              "ligne": 205,
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle des conditions d’ouverture et la dignité ne qualifient pas le seuil fictif. Le début rapide peut concerner aussi bien une détention qu’un suivi."
+            },
+            "courtes-peines-milieu-ouvert": {
+              "ligne": 213,
+              "statut": "Choix ouvert",
+              "motif": "L’enquête rend le suivi envisageable. Il manque l’appréciation individuelle de faisabilité, la règle de seuil et les conditions juridiques précises de la peine. Le risque résiduel accepté ne tranche pas ce danger."
+            },
+            "stocks-anciens-acces-local": {
+              "ligne": 267,
+              "statut": "Choix ouvert",
+              "motif": "La programmation de référence ne fournit ici ni refus impératif d’entrée ni exception pour danger imminent."
+            },
+            "continuite-educative-sortie": {
+              "ligne": 277,
+              "statut": "Choix ouvert",
+              "motif": "L’accueil indépendant répond aux signalements. Il ne départage pas le suivi et la détention ni ne garantit une protection égale."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "dlf",
+              "auteur": "Debout la France",
+              "millesime": 2025,
+              "url": "https://www.debout-la-france.fr/wp-content/uploads/2025/11/Justice-2025_10-31_Livret.pdf",
+              "repere": "Livret Justice, p. 3, « Appliquer la loi », mesure 1. « Poser comme principe, sauf cas exceptionnels, le mandat de dépôt à l’audience de jugement »",
+              "public": "Personnes condamnées à une peine de prison ferme, y compris de courte durée.",
+              "condition": "Le tribunal vient de prononcer une peine ferme. Une chambre permettrait de l’exécuter sous contrôle extérieur.",
+              "decision": "Faire du mandat de dépôt à l’audience la règle pour les condamnations à une peine ferme, avec possibilité d’exception.",
+              "portee": "rapprochement partiel",
+              "limite": "Le texte ne définit pas les exceptions. Il ne dit pas si le seuil de l’établissement ou une protection identique de la victime sous suivi permet d’y recourir. Il ne règle pas l’attribution de la chambre."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "09.parquet",
+      "motif": "La responsabilité nationale et la dérogation locale concernent les orientations générales des poursuites. Les deux décisions étudiées ne les départagent pas.",
+      "preuve": "avis/codex/A/lecture.md#L37"
+    },
+    {
+      "id": "09.mineurs",
+      "motif": "À responsabilité comparable, faire varier la sanction selon les progrès éducatifs demande un autre cas. Le relais après décision ne fixe pas cette proportion.",
+      "preuve": "avis/codex/A/lecture.md#L61"
+    },
+    {
+      "id": "09.controle",
+      "motif": "Le contrôle indépendant des actes et le temps du contradictoire peuvent servir plusieurs règles de priorité. Les deux familles sont déjà prêtes à répondre.",
+      "preuve": "avis/neon/A/lecture.md#L51"
+    },
+    {
+      "id": "09.evaluation",
+      "motif": "Exiger des effets établis avant extension est une question de déploiement. Les écarts bruts de récidive ne classent pas les personnes.",
+      "preuve": "avis/neon/A/lecture.md#L95"
+    },
+    {
+      "id": "09.visites",
+      "motif": "Rétablir des visites déjà interrompues ou prévenir leur rupture pour une autre famille relève de l’affectation en détention. La disponibilité d’une chambre extérieure ne teste pas ce mécanisme.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L364"
+    }
+  ],
+  "synthese": {
+    "constat": "Une équipe peut traiter les partages anciens tout en avançant une pension. Une chambre peut servir le jugement ou la sortie.",
+    "couverture": "Les quatre priorités distinguent début de peine, préparation du suivi, accès aux affaires anciennes et continuité après libération. Deux partagent un relais de formation.",
+    "perte": "Le rang des familles, la chambre commune et le dépassement éventuel du seuil local restent ouverts. Un toit indépendant ne garantit pas la liberté de refus des proches.",
+    "objection": "La prévention des pertes irréparables pourrait guider aussi les visites, mais ne départage pas deux préjudices égaux.",
+    "suite": "Vérifier le rang des dossiers, les règles de réservation et de restitution, puis la protection effective de la victime à seuil constant."
+  }
+}

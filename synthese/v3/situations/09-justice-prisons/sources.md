@@ -1,0 +1,12 @@
+# Sources des constats sur la justice et les prisons
+
+- Ministère de la justice, [Références statistiques Justice, édition 2025, chapitre 5](https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20chapitre%205.pdf#page=5). Les durées moyennes observées en 2024 concernent des catégories de litiges familiaux distinctes. Elles ne prédisent pas le délai d’une famille donnée.
+- Ministère de la justice, [Les personnels de greffe](https://www.justice.gouv.fr/justice-france/acteurs-justice/personnels-greffe) et Conseil d’État, [Déposer un recours](https://www.conseil-etat.fr/vos-demarches/je-suis-un-particulier/deposer-un-recours), fiches consultées en 2026. La première décrit les tâches du greffe judiciaire. La seconde précise la portée provisoire des référés d’urgence, distincts du jugement au fond.
+- Ministère de la justice, 2013, [Adoption de la loi sur la fin des instructions individuelles](https://www.justice.gouv.fr/actualites/espace-presse/archives-fin-instructions-individuelles-adoption-loi). La règle concerne les instructions du ministre aux procureurs. Elle ne décrit pas l’ensemble des rapports hiérarchiques du parquet.
+- Ministère de la justice, [La justice pénale des mineurs](https://www.justice.gouv.fr/justice-france/justice-mineurs/justice-penale-mineurs) et [Les peines](https://www.justice.gouv.fr/justice-france/justice-penale/peines), fiches consultées en 2026. La mise à l’épreuve éducative du mineur peut précéder la sanction. Une audience unique reste possible. Le suivi du sursis probatoire relève du service pénitentiaire d’insertion et de probation.
+- Ministère de la justice, 2025, [Mesure de l’incarcération au 1er décembre](https://www.justice.gouv.fr/sites/default/files/2025-12/mesure_mensuelle_01122025.pdf#page=4). Le dépassement de capacité est mesuré pour l’ensemble des maisons et quartiers d’arrêt à une date donnée, avec des différences entre établissements.
+- Ministère de la justice, 2024, [Sortants de prison de 2016 et récidive à cinq ans](https://www.justice.gouv.fr/documentation/etudes-et-statistiques/sortants-prison-2016-recidive-5-ans). Le suivi porte sur les crimes et délits sanctionnés et enregistrés au casier. Les différences de profil empêchent de déduire des taux bruts l’effet propre d’une peine.
+
+## Contrôle indépendant avant découverte
+
+La revue a précisé le champ et la date d’occupation des établissements et distingué la date de l’infraction de celle de la condamnation. Les dispositifs cités décrivent la situation de départ. Aucune prescription détectée.

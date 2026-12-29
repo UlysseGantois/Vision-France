@@ -1,0 +1,380 @@
+{
+  "theme": "12-fiscalite-finances-publiques",
+  "situations": [
+    {
+      "id": "12.centre",
+      "situation": "Le Parlement examine une hausse de TVA pour alléger les charges fixes des établissements. Il reste de quoi financer soit le premier mois de compensation des foyers modestes, soit les travaux lourds du seul centre de soins accessible sans voiture. Il peut aussi réduire l’emprunt prévu. Les mensualités suivantes et le fonctionnement du centre sont financés. Sans travaux, le centre ferme un an et la réparation ultérieure coûtera plus cher. Aucun emprunt supplémentaire cette année. Une retraitée à court d’argent ne fréquente pas le centre, une famille sans voiture y vient chaque semaine. Que protéger en premier, quitte à repousser la réforme fiscale ? Que devient la décision si une autre consultation équivalente devient accessible à pied ?",
+      "perte": "La protection au premier achat se confondrait avec le solde annuel. Le coût d’un bâtiment masquerait la possibilité réelle d’obtenir une consultation.",
+      "questions": [
+        {
+          "id": "12.centre.priorite",
+          "question": "À quoi réserver la seule somme disponible cette année ?",
+          "decideur": "Le Parlement",
+          "nature": "Priorité budgétaire sous contrainte",
+          "reponses": [
+            {
+              "option": "Financer le premier versement et lancer la réforme",
+              "beneficiaire": "Établissements allégés et ménages couverts",
+              "sacrifice": "La famille perd le centre un an et les travaux coûteront davantage."
+            },
+            {
+              "option": "Réparer le centre et différer la réforme",
+              "beneficiaire": "Usagers sans voiture si les consultations sont assurées",
+              "sacrifice": "Les établissements gardent leurs charges fixes. Les difficultés antérieures de la retraitée peuvent subsister."
+            },
+            {
+              "option": "Réduire l’emprunt prévu et reporter la réforme",
+              "beneficiaire": "Contribuables moins endettés cette année",
+              "sacrifice": "Les établissements attendent, le centre ferme un an et le surcoût revient plus tard."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "consolidation-structurelle-depense": {
+              "ligne": 404,
+              "statut": "Choix ouvert",
+              "motif": "Le vote de correction ou de dérogation ne hiérarchise pas la compensation, le désendettement et le centre."
+            },
+            "bascule-production-consommation": {
+              "ligne": 484,
+              "statut": "Choix ouvert",
+              "motif": "La protection du premier mois conditionne la hausse. Elle ne tranche pas entre lancement maintenant et report pour travaux."
+            },
+            "investissement-public-regle-or": {
+              "ligne": 617,
+              "statut": "Choix ouvert",
+              "motif": "Coût du report, urgence et service rétabli entrent dans la sélection. Manquent expertise complète, maturité et financement. Une consultation de remplacement modifie le service perdu."
+            },
+            "justice-fiscale-capital-transmissions": {
+              "ligne": 662,
+              "statut": "Choix ouvert",
+              "motif": "Améliorer le solde à services de référence donnés ne réserve aucune recette au centre. Le périmètre des services à maintenir reste à préciser."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "12.centre.calendrier",
+          "question": "Si la TVA augmente, la compensation peut-elle attendre le mois suivant ?",
+          "decideur": "Le Parlement",
+          "nature": "Calendrier et trésorerie",
+          "reponses": [
+            {
+              "option": "Assurer le premier versement dès l’entrée en vigueur",
+              "beneficiaire": "Foyers modestes exposés aux premiers achats",
+              "sacrifice": "Le crédit manque aux travaux et certains ménages resteront perdants."
+            },
+            {
+              "option": "Commencer sans versement immédiat et rattraper ensuite",
+              "beneficiaire": "Établissements allégés dès maintenant et usagers du centre si les travaux sont engagés",
+              "sacrifice": "Les ménages avancent le coût de la hausse. Le rattrapage exigerait un financement à établir."
+            },
+            {
+              "option": "Différer ensemble la hausse et la baisse d’impôts de production",
+              "beneficiaire": "Ménages qui évitent la hausse immédiate",
+              "sacrifice": "Les établissements conservent leurs charges en attendant."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "consolidation-structurelle-depense": {
+              "ligne": 405,
+              "statut": "Choix ouvert",
+              "motif": "Le réexamen des prestations à échéance ne définit aucun calendrier pour une nouvelle compensation."
+            },
+            "bascule-production-consommation": {
+              "ligne": 489,
+              "statut": "Prévu explicitement",
+              "motif": "Si la réforme démarre, compensation mensuelle selon ressources et famille dès le premier mois. L’acompte doit être finançable. Le versement dès le mois précédent reste une illustration."
+            },
+            "investissement-public-regle-or": {
+              "ligne": 618,
+              "statut": "Choix ouvert",
+              "motif": "La programmation de l’emprunt pour actifs laisse ouverts la date de la hausse et le premier acompte."
+            },
+            "justice-fiscale-capital-transmissions": {
+              "ligne": 662,
+              "statut": "Choix ouvert",
+              "motif": "Le principe de contribution selon les ressources ne prévoit ni délai de compensation de TVA ni rattrapage."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "12.centre.report",
+          "question": "Comment rendre compte des travaux si le centre doit fermer temporairement ?",
+          "decideur": "Le Parlement",
+          "nature": "Évaluation de la dépense et accès au service",
+          "reponses": [
+            {
+              "option": "Isoler la moindre dépense immédiate, la future facture et les trajets imposés",
+              "beneficiaire": "Contribuables et usagers qui peuvent contester la décision",
+              "sacrifice": "Le Parlement ne peut présenter un simple report indispensable comme une économie durable."
+            },
+            {
+              "option": "Réexaminer le besoin de ce bâtiment si une consultation équivalente existe à pied",
+              "beneficiaire": "Usagers pouvant se soigner autrement et autres missions à financer",
+              "sacrifice": "La collectivité supporte le surcoût si les travaux demeurent nécessaires et doit justifier le service réellement disponible."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "consolidation-structurelle-depense": {
+              "ligne": 425,
+              "statut": "Prévu explicitement",
+              "motif": "Les travaux nécessaires seulement différés ne donnent aucune économie certifiée. Les trajets et solutions d’accès sont à publier avant fermeture. La nécessité de l’ouvrage reste à établir."
+            },
+            "bascule-production-consommation": {
+              "ligne": 492,
+              "statut": "Choix ouvert",
+              "motif": "Le suivi de la trajectoire fiscale ne fixe aucune méthode d’évaluation de la fermeture ou de la valeur du bâtiment."
+            },
+            "investissement-public-regle-or": {
+              "ligne": 613,
+              "statut": "Prévu explicitement",
+              "motif": "Chaque projet doit établir le coût du report. Le service rétabli et le coût complet sont examinés, même si une autre consultation réduit la perte d’accès. Le résultat de la sélection reste ouvert."
+            },
+            "justice-fiscale-capital-transmissions": {
+              "ligne": 667,
+              "statut": "Choix ouvert",
+              "motif": "L’inventaire des avantages fiscaux ne règle pas l’évaluation de travaux différés. Il manque un critère d’accès et de coût du bâtiment."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "12.legs",
+      "situation": "Une femme lègue trois sommes identiques à sa fille aisée, à un neveu sans ressources et à une amie qui l’a aidée quotidiennement pendant quinze ans. Seule la fille a déjà beaucoup reçu depuis l’ouverture d’un registre. Elle dépasse le seuil d’un éventuel supplément et ses droits ordinaires laissent de la place sous son plafond. Le législateur envisage séparément un allègement des droits ordinaires. À budget fixé, il peut le concentrer sur un seul profil, le partager à montant réduit ou y renoncer. Quelle règle retenir pour cet avantage et pour le supplément ? Que changerait l’absence de justificatifs de l’aide, à entraide identique ?",
+      "perte": "On confondrait les droits ordinaires, le soutien aux proches et le supplément sur les transmissions. Le cas rend visible le risque d’écarter un aidant sans trace écrite.",
+      "questions": [
+        {
+          "id": "12.legs.avantage",
+          "question": "Faut-il alléger les droits ordinaires et qui doit passer en premier ?",
+          "decideur": "Le Parlement",
+          "nature": "Critère de répartition de l’avantage",
+          "reponses": [
+            {
+              "option": "Réserver l’avantage aux enfants",
+              "beneficiaire": "Fille même aisée",
+              "sacrifice": "Le neveu et l’amie ne bénéficient pas de l’allègement."
+            },
+            {
+              "option": "Privilégier les faibles ressources en tenant compte du passé reçu",
+              "beneficiaire": "Neveu dans le cas donné",
+              "sacrifice": "L’aide quotidienne et la filiation passent après le besoin."
+            },
+            {
+              "option": "Reconnaître l’entraide effective",
+              "beneficiaire": "Amie si son accompagnement est reconnu",
+              "sacrifice": "Les autres bénéficiaires attendent et la vérification expose la vie privée."
+            },
+            {
+              "option": "Partager l’avantage à parts égales",
+              "beneficiaire": "Les trois bénéficiaires",
+              "sacrifice": "La réduction individuelle diminue et le barème initial peut rester différencié."
+            },
+            {
+              "option": "Renoncer au nouvel avantage",
+              "beneficiaire": "Contribuables qui conservent la recette commune",
+              "sacrifice": "Aucun des trois bénéficiaires ne reçoit d’allègement."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "consolidation-structurelle-depense": {
+              "ligne": 407,
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle d’un avantage remplaçant une intervention supprimée ne désigne ici ni bénéficiaire ni priorité. Aucune substitution n’est établie."
+            },
+            "bascule-production-consommation": {
+              "ligne": 489,
+              "statut": "Choix ouvert",
+              "motif": "Le supplément familial de compensation concerne les achats. Aucun critère ne le transpose à un legs."
+            },
+            "investissement-public-regle-or": {
+              "ligne": 620,
+              "statut": "Choix ouvert",
+              "motif": "Une contribution de sortie finance les équipements. Son existence ne tranche ni la création ni le partage d’un avantage successoral."
+            },
+            "justice-fiscale-capital-transmissions": {
+              "ligne": 699,
+              "statut": "Choix ouvert",
+              "motif": "Les droits ordinaires restent dus selon la parenté dans le calcul du supplément. La cible et l’existence d’une réduction séparée restent à voter."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "renaissance",
+              "auteur": "Ensemble pour la République, coalition législative incluant Renaissance",
+              "millesime": 2024,
+              "url": "https://ensemble-2024.fr/notre-projet",
+              "repere": "Programme législatif de juin 2024, alinéa sur les transmissions. « Aucun impôt ne sera appliqué aux successions et donations jusqu’à 150 000 € par enfant »",
+              "public": "Enfants, y compris au sein des familles recomposées, et petits-enfants.",
+              "condition": "Parmi les trois légataires, seule la fille est une descendante de la défunte.",
+              "decision": "Appliquer à la fille le seuil d’exonération prévu pour les enfants. Le passage réserve un autre seuil aux petits-enfants.",
+              "portee": "rapprochement partiel",
+              "limite": "Le texte ne traite pas du neveu ni de l’amie aidante. Le montant des legs et l’effet des dons précédents sur le seuil disponible sont inconnus. La coalition ne classe pas les trois demandes à enveloppe fixe."
+            }
+          ]
+        },
+        {
+          "id": "12.legs.preuve",
+          "question": "Si l’entraide ouvre un avantage, que faire sans justificatif écrit ?",
+          "decideur": "Le Parlement",
+          "nature": "Administration de la preuve et vie privée",
+          "reponses": [
+            {
+              "option": "Exiger des pièces écrites",
+              "beneficiaire": "Personnes dont l’aide a laissé des traces et contrôleurs",
+              "sacrifice": "L’amie risque l’exclusion malgré un accompagnement réel."
+            },
+            {
+              "option": "Accepter un faisceau de témoignages vérifiables",
+              "beneficiaire": "Aidants informels",
+              "sacrifice": "L’administration doit apprécier des relations privées et traiter les contestations."
+            },
+            {
+              "option": "Écarter le critère d’entraide",
+              "beneficiaire": "Personnes qui refusent une enquête sur leur vie privée",
+              "sacrifice": "L’aide apportée ne procure plus d’avantage particulier."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "consolidation-structurelle-depense": {
+              "ligne": 405,
+              "statut": "Choix ouvert",
+              "motif": "Le recensement des bénéficiaires de prestations ne définit pas comment établir une aide personnelle au défunt."
+            },
+            "bascule-production-consommation": {
+              "ligne": 490,
+              "statut": "Choix ouvert",
+              "motif": "Un guichet pour ménages absents des fichiers ne rend pas les témoignages recevables en succession. Les preuves restent à définir."
+            },
+            "investissement-public-regle-or": {
+              "ligne": 619,
+              "statut": "Choix ouvert",
+              "motif": "La réception des travaux concerne les ouvrages. Aucune règle applicable à l’accompagnement informel n’est précisée."
+            },
+            "justice-fiscale-capital-transmissions": {
+              "ligne": 710,
+              "statut": "Choix ouvert",
+              "motif": "Les recours et la rectification des actes enregistrés ne tranchent pas entre justificatifs écrits, témoignages ou exclusion de ce critère."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "12.legs.supplement",
+          "question": "Faut-il imposer davantage la nouvelle part reçue après franchissement du seuil ?",
+          "decideur": "Le Parlement",
+          "nature": "Répartition de l’effort au fil des transmissions",
+          "reponses": [
+            {
+              "option": "Cumuler les actes depuis l’ouverture du registre et plafonner le seul supplément",
+              "beneficiaire": "Bénéficiaires ayant peu reçu en comparaison",
+              "sacrifice": "La fille contribue sur la nouvelle fraction au-dessus du seuil dans la limite disponible. Le registre exige un contrôle des données."
+            },
+            {
+              "option": "Garder les seuls droits ordinaires",
+              "beneficiaire": "Fille qui évite une contribution additionnelle",
+              "sacrifice": "Le nouvel effort ne tient pas compte du cumul prospectif proposé."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "consolidation-structurelle-depense": {
+              "ligne": 421,
+              "statut": "Choix ouvert",
+              "motif": "Aucune modification fiscale autonome n’est budgétée. Cela ne vaut pas décision de refuser ou d’adopter un supplément séparé."
+            },
+            "bascule-production-consommation": {
+              "ligne": 488,
+              "statut": "Choix ouvert",
+              "motif": "Les assiettes de consommation et de production laissent le cumul des legs et le plafond à décider."
+            },
+            "investissement-public-regle-or": {
+              "ligne": 620,
+              "statut": "Choix ouvert",
+              "motif": "Le choix de recettes futures pour rembourser ne fixe ni le recours aux transmissions ni leur barème."
+            },
+            "justice-fiscale-capital-transmissions": {
+              "ligne": 699,
+              "statut": "Prévu explicitement",
+              "motif": "Seule la fille remplit ici les conditions du supplément sur la fraction nouvelle au-dessus du seuil, dans la marge restante après droits ordinaires. Si ces droits épuisent la marge, le supplément tombe à zéro sans remise des droits ordinaires."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+              "repere": "L’Avenir en commun, « Partager les richesses », rubrique « Faire la révolution fiscale ». « en comptabilisant l’ensemble des dons et héritages reçus tout au long de la vie »",
+              "public": "Bénéficiaires de dons ou de successions, notamment les personnes ayant déjà beaucoup reçu.",
+              "condition": "Seule la fille a reçu des transmissions importantes avant ce legs. Les trois legs actuels sont égaux.",
+              "decision": "Cumuler ce que chaque bénéficiaire a déjà reçu pour augmenter les droits sur les plus hauts patrimoines. Les transmissions précédentes de la fille entrent dans ce calcul.",
+              "portee": "rapprochement partiel",
+              "limite": "Le cumul porte sur toute la vie. La période couverte par le registre du cas peut être plus courte. Le programme ne précise pas le supplément distinct proposé dans le cas ni l’avantage dû à une aide quotidienne."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "12.revenus",
+      "motif": "Comparer salaire et dividendes exige de connaître les prélèvements antérieurs, les risques et les ressources sur plusieurs années.",
+      "preuve": "avis/codex/A/lecture.md#L96"
+    },
+    {
+      "id": "12.engagements",
+      "motif": "Protéger temporairement les investissements irréversibles se distingue du maintien permanent d’une niche. Le cas ne comporte aucun engagement de cette nature.",
+      "preuve": "avis/codex/A/lecture.md#L115"
+    },
+    {
+      "id": "12.initiative",
+      "motif": "La prévisibilité des régimes d’entreprise et l’effet des avantages sur l’activité ne sont pas tranchés par la baisse des impôts de production.",
+      "preuve": "avis/neon/A/lecture.md#L91"
+    },
+    {
+      "id": "12.foyer",
+      "motif": "Conserver le logement, aider les locataires et financer le maintien à domicile éprouveraient la priorité familiale au-delà des legs. Le logement de la retraitée est inconnu.",
+      "preuve": "avis/neon/A/lecture.md#L103"
+    }
+  ],
+  "synthese": {
+    "constat": "Une aide immédiate et des soins accessibles ne protègent pas toujours les mêmes personnes. Trois legs égaux peuvent appeler des choix différents.",
+    "couverture": "Les quatre visions encadrent la revue des missions, le premier versement, les travaux et le supplément successoral. Elles laissent ouverts le crédit prioritaire et un allègement distinct.",
+    "perte": "Une compensation annuelle peut arriver trop tard. Le cumul reçu ne dit ni qui a aidé ni qui manque de ressources.",
+    "objection": "Partager inclut les trois héritiers mais dilue le soutien et efface les priorités. Exiger un écrit peut exclure une aidante réelle.",
+    "suite": "Éprouver les priorités de filiation et d’entraide sur le logement et les obligations entre adultes, puis préciser les preuves recevables."
+  }
+}

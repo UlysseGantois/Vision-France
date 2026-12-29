@@ -1,0 +1,269 @@
+{
+  "theme": "05-logement-urbanisme",
+  "situations": [
+    {
+      "id": "05.gare",
+      "situation": "À 400 mètres d’une gare en zone tendue, un propriétaire veut ajouter des logements sur son immeuble, qui atteindrait trois étages sur rez-de-chaussée. Sécurité et patrimoine sont respectés, un tiers de la parcelle reste en pleine terre et les réseaux sont certifiés suffisants. La commune refuse uniquement pour préserver la silhouette de la rue. Faut-il lui laisser le dernier mot ? Supposons maintenant la surélévation autorisée. L’intercommunalité peut soutenir une seule opération cette année. L’autre devra attendre. À coût, délai, nombre et loyers identiques, choisir entre cette surélévation près des emplois et la remise en état de logements vacants disponibles dans un bourg où l’arrivée des familles maintiendrait l’école. Des ménages sont volontaires sur chaque site. Depuis le bourg, les trajets vers le travail sont plus longs. Et si une nouvelle liaison égalisait ces trajets ?",
+      "perte": "Sans ce cas, le droit de surélever pourrait être pris pour une priorité de financement. On perdrait aussi le conflit entre l’école du bourg et les trajets des actifs.",
+      "questions": [
+        {
+          "id": "05.gare.refus",
+          "question": "La commune peut-elle empêcher cette surélévation conforme pour conserver la silhouette de la rue ?",
+          "decideur": "La règle de compétence est fixée par le législateur. Le maire instruit le permis.",
+          "nature": "Pouvoir de refuser un projet privé",
+          "reponses": [
+            {
+              "option": "Ouvrir un droit de surélever sous conditions",
+              "beneficiaire": "Propriétaire et nouveaux habitants proches des emplois",
+              "sacrifice": "Les voisins ne maîtrisent plus la hauteur au-delà des protections prévues."
+            },
+            {
+              "option": "Laisser à la commune le pouvoir de refuser",
+              "beneficiaire": "Habitants attachés à la rue actuelle et élus locaux",
+              "sacrifice": "Les ménages candidats perdent ces logements et le propriétaire ne peut réaliser son projet."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "choc-offre-georgiste": {
+              "ligne": 136,
+              "statut": "Prévu explicitement",
+              "motif": "Le projet respecte le rayon, le gabarit, la pleine terre, le patrimoine, la sécurité et la capacité certifiée des réseaux. Le refus esthétique seul ne bloque pas le droit. Une saturation ouvrirait un report contestable."
+            },
+            "service-public-foncier": {
+              "ligne": 190,
+              "statut": "Choix ouvert",
+              "motif": "Le transfert temporaire du permis vise une carence après procédure. Sans ce contexte, rien ne dit si le maire peut refuser cette opération privée pour son aspect."
+            },
+            "subsidiarite-incitative": {
+              "ligne": 236,
+              "statut": "Déduit de la philosophie",
+              "motif": "Si le choix communal de construire inclut la densité des projets privés, la commune garde le dernier mot. Les refus assumés dans le texte appuient cette lecture. Si seule la signature de la convention de financement est facultative, la lecture rivale prévaut et le pouvoir de refus esthétique reste indéterminé."
+            },
+            "sobriete-reallocation": {
+              "ligne": 282,
+              "statut": "Choix ouvert",
+              "motif": "Les conditions du neuf industriel et des conversions ne déterminent pas le pouvoir communal de refuser une surélévation privée conforme."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "05.gare.soutien",
+          "question": "Quel chantier aider d’abord, et la réponse change-t-elle si les trajets professionnels deviennent égaux ?",
+          "decideur": "Intercommunalité disposant d’une seule aide cette année",
+          "nature": "Programmation des investissements entre deux sites",
+          "reponses": [
+            {
+              "option": "Aider la surélévation près de la gare pour réduire les trajets",
+              "beneficiaire": "Ménages travaillant près de la gare",
+              "sacrifice": "Le bourg attend et risque de perdre son école. Le gain de trajet disparaît si la liaison change."
+            },
+            {
+              "option": "Aider la remise en état des logements du bourg pour maintenir l’école",
+              "beneficiaire": "Familles du bourg et enfants scolarisés sur place",
+              "sacrifice": "Les candidats près de la gare attendent et les nouveaux arrivants au bourg ont initialement des trajets plus longs."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "choc-offre-georgiste": {
+              "ligne": 140,
+              "statut": "Choix ouvert",
+              "motif": "Le remboursement d’équipements après livraison ne crée aucune priorité de chantier. La proximité de l’emploi motive la gare sans réserver la subvention à la surélévation."
+            },
+            "service-public-foncier": {
+              "ligne": 190,
+              "statut": "Choix ouvert",
+              "motif": "Vérifier écoles, soins et desserte avant une opération publique ne donne aucun rang entre ces deux sites. La maîtrise publique des terrains reste à établir."
+            },
+            "subsidiarite-incitative": {
+              "ligne": 240,
+              "statut": "Choix ouvert",
+              "motif": "La dotation couvre les équipements de logements réellement supplémentaires. Les réalisations de référence et le classement entre projets manquent, y compris à trajets égaux."
+            },
+            "sobriete-reallocation": {
+              "ligne": 278,
+              "statut": "Choix ouvert",
+              "motif": "Les deux sites réutilisent du bâti. La gare rapproche du travail mais les autres services et l’emprise comparative sont inconnus. La liaison ne suffit pas à classer les accès aux soins et aux études."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "05.familles",
+      "situation": "Une commission dispose d’un seul logement familial sur son contingent public. Deux familles éligibles, de mêmes ressources et de même taille, l’accepteraient. La première doit quitter son appartement du quartier. Un bail abordable et durable l’attend ailleurs, mais elle perdrait la garde quotidienne des enfants assurée par les grands-parents et devrait changer d’école. La seconde vit à l’hôtel dans une autre commune, sans solution durable. Aucune priorité imposée ne les départage. À qui attribuer le logement ? Si la première famille gardait la même ancienneté locale mais pouvait conserver école et entraide après le départ, que changerait la commission ?",
+      "perte": "Sans les deux familles, il resterait impossible de voir qu’écarter l’ancienneté locale ne pondère ni la perte de garde ni l’absence de logement durable.",
+      "questions": [
+        {
+          "id": "05.familles.besoin",
+          "question": "Faut-il préserver la garde quotidienne des enfants ou faire sortir de l’hôtel la famille sans bail durable ?",
+          "decideur": "Commission chargée du logement familial sur le contingent public",
+          "nature": "Hiérarchie des besoins entre demandes admissibles",
+          "reponses": [
+            {
+              "option": "Maintenir la première famille près des grands-parents et de l’école",
+              "beneficiaire": "Enfants et parents qui dépendent de la garde quotidienne",
+              "sacrifice": "La seconde famille attend encore à l’hôtel."
+            },
+            {
+              "option": "Loger d’abord la famille à l’hôtel",
+              "beneficiaire": "Famille sans solution durable",
+              "sacrifice": "La première famille doit accepter le bail éloigné et réorganiser école et garde."
+            },
+            {
+              "option": "Départager par tirage au sort si les besoins sont jugés équivalents et la procédure admise",
+              "beneficiaire": "Les deux familles gardent une chance",
+              "sacrifice": "Aucune privation ne bénéficie d’une priorité garantie. La famille non retenue subit le coût du départ ou de l’attente."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "choc-offre-georgiste": {
+              "ligne": 138,
+              "statut": "Choix ouvert",
+              "motif": "Un complément temporaire sous conditions pour certains locataires mobiles ne classe pas la garde perdue et l’absence de bail durable."
+            },
+            "service-public-foncier": {
+              "ligne": 193,
+              "statut": "Choix ouvert",
+              "motif": "La grille peut compter la perte concrète d’entraide ou donner plus de poids à l’absence de solution durable. Elle ne pondère pas ces deux besoins."
+            },
+            "subsidiarite-incitative": {
+              "ligne": 244,
+              "statut": "Choix ouvert",
+              "motif": "Les mandats associatifs et la garantie partielle des impayés ne classent pas ces ménages et ne fournissent aucun second bail certain."
+            },
+            "sobriete-reallocation": {
+              "ligne": 286,
+              "statut": "Choix ouvert",
+              "motif": "La mobilisation de logements vacants réhabilités sous bail n’indique pas quelle demande primerait sur ce contingent familial."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "05.familles.anciennete",
+          "question": "Si la garde et l’école sont conservées ailleurs, l’ancienneté locale peut-elle à elle seule donner la priorité à la première famille ?",
+          "decideur": "Commission appliquant les critères du contingent public",
+          "nature": "Critère d’attribution et contre-épreuve de l’entraide",
+          "reponses": [
+            {
+              "option": "Écarter l’ancienneté et réexaminer les besoins restants",
+              "beneficiaire": "Demandeurs arrivés récemment ou venus d’une autre commune",
+              "sacrifice": "Le ménage installé de longue date perd cet avantage sans que l’attribution soit automatique pour son concurrent."
+            },
+            {
+              "option": "Donner la priorité à la durée de résidence si le cadre le permet",
+              "beneficiaire": "Famille installée de longue date",
+              "sacrifice": "La famille hébergée à l’hôtel reste écartée pour un motif indépendant de son besoin. Aucune carte ne prescrit cette priorité."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt",
+            "objections.txt"
+          ],
+          "liens_visions": {
+            "choc-offre-georgiste": {
+              "ligne": 132,
+              "statut": "Choix ouvert",
+              "motif": "L’objectif de loger des entrants mobiles par l’offre privée ne précise pas si la commission écarte la durée de résidence."
+            },
+            "service-public-foncier": {
+              "ligne": 193,
+              "statut": "Prévu explicitement",
+              "motif": "La grille remplace expressément l’ancienneté locale par le besoin. La première famille reste admissible. Ni les poids ni le départage résiduel ne sont donnés."
+            },
+            "subsidiarite-incitative": {
+              "ligne": 244,
+              "statut": "Choix ouvert",
+              "motif": "La gestion confiée aux associations n’indique ni critère de résidence ni règle de neutralité dans ce contingent."
+            },
+            "sobriete-reallocation": {
+              "ligne": 284,
+              "statut": "Choix ouvert",
+              "motif": "Aider des seniors volontaires à déménager à proximité ne dit rien du rôle de la durée de résidence dans une attribution familiale."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "dlf",
+              "auteur": "Debout la France",
+              "millesime": 2026,
+              "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf",
+              "repere": "Livret Famille, p. 18, accès au logement des familles. « des critères de stabilité et d’ancienneté en France »",
+              "public": "Familles avec enfants demandant un logement social.",
+              "condition": "Les deux familles ont des enfants et remplissent les conditions d’accès. Une seule habite déjà le quartier.",
+              "decision": "Accorder une priorité aux familles avec enfants en tenant compte de la stabilité et de l’ancienneté en France.",
+              "portee": "rapprochement partiel",
+              "limite": "La durée de présence en France des deux ménages est inconnue. Le livret ne précise ni la portée de l’ancienneté communale ni le rang de la famille à l’hôtel face à la perte de l’entraide."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "05.contact",
+      "motif": "Proposer un abri et réutiliser des coordonnées sans accord distinct engagent des choix de consentement séparés.",
+      "preuve": "avis/codex/A/lecture.md#L16"
+    },
+    {
+      "id": "05.copropriete",
+      "motif": "La dette refusée face à une isolation votée concerne l’autorité de la majorité et la charge des autres occupants.",
+      "preuve": "avis/codex/A/lecture.md#L101"
+    },
+    {
+      "id": "05.effort",
+      "motif": "L’aide selon le reste à vivre ou le poids relatif du loyer exige de comparer les budgets et les charges.",
+      "preuve": "avis/codex/A/lecture.md#L64"
+    },
+    {
+      "id": "05.mutualisation",
+      "motif": "Le plafonnement des loyers et la répartition des travaux selon les revenus ne départagent pas les deux ménages à ressources égales.",
+      "preuve": "avis/neon/A/lecture.md#L87"
+    },
+    {
+      "id": "05.foyer",
+      "motif": "La liberté de constituer son foyer et l’incitation au partage ne se réduisent pas au droit communal de construire.",
+      "preuve": "avis/neon/A/lecture.md#L33"
+    },
+    {
+      "id": "05.echange",
+      "motif": "L’échange aidé dépend de seniors volontaires et de logements adaptés disponibles. Il n’ouvre pas un second logement par hypothèse.",
+      "preuve": "../../../../themes/05-logement-urbanisme/dossier.md#L284"
+    },
+    {
+      "id": "05.raccordement",
+      "motif": "Le rang sur le réseau pour reloger des enfants en surpeuplement est distinct du permis sur réseau suffisant et de l’attribution familiale.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L204"
+    }
+  ],
+  "synthese": {
+    "constat": "Autoriser à bâtir, aider un chantier et attribuer le logement engagent trois décisions distinctes.",
+    "couverture": "Le droit près des gares et l’exclusion de l’ancienneté locale sont explicites dans deux visions différentes. La portée du refus communal reste conditionnelle.",
+    "perte": "Le réemploi ne départage pas deux bâtiments existants. Une grille sans pondération laisse ouverte la priorité entre garde et sortie d’hôtel.",
+    "objection": "Maintenir l’école et préserver l’entraide pourraient relever d’une même priorité, mais les premières arrivées et les ménages installés peuvent avoir des intérêts opposés.",
+    "suite": "Tester une règle de programmation entre sites et un barème de besoins avant de proposer une nouvelle représentation."
+  }
+}

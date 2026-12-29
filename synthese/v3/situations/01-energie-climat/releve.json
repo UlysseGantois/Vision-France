@@ -1,0 +1,334 @@
+{
+  "theme": "01-energie-climat",
+  "statut": "examen 0C terminé, arbitrage humain réservé",
+  "visions_a_examiner": [
+    "renouvellement-nucleaire-en-serie",
+    "dividende-climatique",
+    "contrats-flexibilite",
+    "chaleur-collective-et-eau"
+  ],
+  "situations": [
+    {
+      "id": "01.ligne",
+      "situation": "Avant les travaux sur une ligne, une réservation dort. Peut-on la récupérer si les engagements le permettent ? Si la pointe reste saturée, un demandeur peut décaler un usage vérifiable aux heures utiles. Qui porte l’interruption ? Après ces vérifications une seule place ferme subsiste. Un centre de données arrivé en premier et une usine quittant le gaz sont aussi prêts et demandent autant. Des logements et un centre de soins pourraient suivre. Qui sert-on ou fait-on attendre ? Inverser les dates de dépôt, puis supposer le renforcement achevé.",
+      "perte": "Sans cette situation, réserver de la puissance et choisir qui peut l’utiliser à toute heure se confondent.",
+      "questions": [
+        {
+          "id": "01.ligne.reservation",
+          "question": "Une place engagée est-elle récupérable ?",
+          "decideur": "gestionnaire sous conditions contractuelles",
+          "reponses": [
+            {
+              "option": "Conserver l’engagement",
+              "beneficiaire": "Chantier retardé",
+              "sacrifice": "Autres demandeurs en attente"
+            },
+            {
+              "option": "Libérer si les clauses le permettent",
+              "beneficiaire": "Projets prêts",
+              "sacrifice": "Le chantier qui repart doit attendre"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "renouvellement-nucleaire-en-serie": {
+              "statut": "Choix ouvert",
+              "motif": "Un engagement industriel est exigé avant réservation durable dans le programme nucléaire. Rien sur la reprise d’une place locale déjà engagée.",
+              "ligne": 214
+            },
+            "dividende-climatique": {
+              "statut": "Choix ouvert",
+              "motif": "Un effacement volontaire ne résilie pas une réservation.",
+              "ligne": 251
+            },
+            "contrats-flexibilite": {
+              "statut": "Choix ouvert",
+              "motif": "Coordonner les lignes ne fixe aucune échéance de déchéance.",
+              "ligne": 289
+            },
+            "chaleur-collective-et-eau": {
+              "statut": "Choix ouvert",
+              "motif": "La planification thermique ne règle pas la file électrique.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": [],
+          "nature": "exécution"
+        },
+        {
+          "id": "01.ligne.modulation",
+          "question": "Qui accepte de limiter sa demande à la pointe ?",
+          "decideur": "gestionnaire et client",
+          "reponses": [
+            {
+              "option": "Accès limité vérifiable",
+              "beneficiaire": "Client capable de décaler",
+              "sacrifice": "Interruption possible et risque de rebond"
+            },
+            {
+              "option": "Attendre la puissance ferme",
+              "beneficiaire": "Activités continues",
+              "sacrifice": "Mise en service reportée"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "renouvellement-nucleaire-en-serie": {
+              "statut": "Choix ouvert",
+              "motif": "Le contrat industriel peut être ferme ou modulé sans que le texte en décide.",
+              "ligne": 214
+            },
+            "dividende-climatique": {
+              "statut": "Choix ouvert",
+              "motif": "Réduction volontaire par lieu et durée, contrôle du rebond et offre prévisible sont prévus. Aucun droit au raccordement limité ne suit automatiquement.",
+              "ligne": 251
+            },
+            "contrats-flexibilite": {
+              "statut": "Choix ouvert",
+              "motif": "La négociation des usages décalables, des durées et des services essentiels est prévue, son résultat et le contrat d’accès restent ouverts.",
+              "ligne": 289
+            },
+            "chaleur-collective-et-eau": {
+              "statut": "Choix ouvert",
+              "motif": "Le bilan de bassin ne dit pas quel client doit déplacer sa demande.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": [],
+          "nature": "exécution"
+        },
+        {
+          "id": "01.ligne.place",
+          "question": "À qui attribuer la dernière place ferme ?",
+          "decideur": "autorité compétente à établir",
+          "reponses": [
+            {
+              "option": "Ordre d’arrivée à maturité égale",
+              "beneficiaire": "Centre de données dans le cas initial",
+              "sacrifice": "L’usine reste au gaz"
+            },
+            {
+              "option": "Émissions évitées sous hypothèse de gain vérifié",
+              "beneficiaire": "Usine",
+              "sacrifice": "Le premier demandeur attend"
+            },
+            {
+              "option": "Réserve pour besoins futurs",
+              "beneficiaire": "Habitants et patients",
+              "sacrifice": "Ligne possiblement inutilisée"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "renouvellement-nucleaire-en-serie": {
+              "statut": "Choix ouvert",
+              "motif": "À engagements égaux, aucun projet ne passe devant l’autre selon le texte.",
+              "ligne": 214
+            },
+            "dividende-climatique": {
+              "statut": "Choix ouvert",
+              "motif": "Le prix carbone peut modifier les demandes, sans donner un rang physique à l’usine.",
+              "ligne": 251
+            },
+            "contrats-flexibilite": {
+              "statut": "Choix ouvert",
+              "motif": "Discuter des usages essentiels ne leur réserve pas la ligne.",
+              "ligne": 289
+            },
+            "chaleur-collective-et-eau": {
+              "statut": "Choix ouvert",
+              "motif": "Une condition de densité thermique ne confère pas de priorité électrique aux logements.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": [],
+          "nature": "priorité"
+        }
+      ]
+    },
+    {
+      "id": "01.barrage",
+      "situation": "À l’échéance d’un titre sur un barrage, le titulaire accepte de rénover malgré la chute des ventes et de garder une réserve peu rémunératrice. Une offre concurrente rapporte davantage à la collectivité, à sûreté et continuité de service identiques. D’abord sans, puis avec les deux mêmes obligations, garanties et contrôles. À qui confier l’exploitation ? Tester le refus d’une seule charge par le titulaire. Des tiers veulent vendre une part de la production. En été, produire davantage compromettrait l’eau potable et les débits écologiques. Qui tranche ces décisions ?",
+      "perte": "Sans cette situation, on ne pourrait distinguer continuité du service et continuité du même titulaire.",
+      "questions": [
+        {
+          "id": "01.barrage.titre",
+          "question": "Qui reprend les commandes à prestations égales ?",
+          "decideur": "autorité attributaire fictive",
+          "reponses": [
+            {
+              "option": "Maintenir le titulaire sous les deux charges",
+              "beneficiaire": "Titulaire",
+              "sacrifice": "Meilleure redevance abandonnée"
+            },
+            {
+              "option": "Choisir la meilleure offre à charges égales",
+              "beneficiaire": "Collectivité",
+              "sacrifice": "Le titulaire perd sa garantie de rester"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "renouvellement-nucleaire-en-serie": {
+              "statut": "Choix ouvert",
+              "motif": "La revue des fournisseurs de réacteurs ne choisit pas le titulaire hydraulique.",
+              "ligne": 214
+            },
+            "dividende-climatique": {
+              "statut": "Choix ouvert",
+              "motif": "Le versement aux habitants ne dit pas qui exploite le barrage.",
+              "ligne": 251
+            },
+            "contrats-flexibilite": {
+              "statut": "Choix ouvert",
+              "motif": "Les appels de flexibilité ne sont pas un concours d’exploitation de barrage.",
+              "ligne": 289
+            },
+            "chaleur-collective-et-eau": {
+              "statut": "Choix ouvert",
+              "motif": "Le bilan du bassin peut accompagner les deux titulaires.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": [],
+          "nature": "priorité"
+        },
+        {
+          "id": "01.barrage.vente",
+          "question": "Qui peut commercialiser la production ?",
+          "decideur": "organisateur de la vente",
+          "reponses": [
+            {
+              "option": "Ouvrir des droits virtuels",
+              "beneficiaire": "Tiers vendeurs",
+              "sacrifice": "Le titulaire ne garde pas toute la vente"
+            },
+            {
+              "option": "Conserver la vente exclusive",
+              "beneficiaire": "Exploitant",
+              "sacrifice": "Tiers exclus de ce débouché"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "renouvellement-nucleaire-en-serie": {
+              "statut": "Choix ouvert",
+              "motif": "Les contrats des acheteurs nucléaires ne portent pas sur cette production.",
+              "ligne": 214
+            },
+            "dividende-climatique": {
+              "statut": "Choix ouvert",
+              "motif": "Le dividende ne crée aucun droit de vente au barrage.",
+              "ligne": 251
+            },
+            "contrats-flexibilite": {
+              "statut": "Choix ouvert",
+              "motif": "La mise en concurrence des réserves ne confère pas des droits virtuels sur l’ouvrage.",
+              "ligne": 289
+            },
+            "chaleur-collective-et-eau": {
+              "statut": "Choix ouvert",
+              "motif": "Les priorités d’eau subsistent avec ou sans vente par un tiers.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "Groupe La France insoumise à l’Assemblée nationale",
+              "millesime": 2026,
+              "url": "https://lafranceinsoumise.fr/2026/02/05/barrages-hydroelectriques-moins-de-controle-public-sans-garantie-dinvestissement/",
+              "repere": "Communiqué du 5 février 2026 sur les barrages hydroélectriques, liste des garanties demandées. « La possibilité que l’Etat puisse demander des travaux »",
+              "public": "État et exploitants des barrages hydroélectriques.",
+              "condition": "Au changement de régime d’exploitation, des travaux sont nécessaires sur le parc.",
+              "decision": "Conserver à l’État la faculté de demander des travaux. Le groupe défend la quasi-régie et conteste la vente obligatoire aux enchères d’une part de la production d’EDF.",
+              "portee": "rapprochement partiel",
+              "limite": "L’opposition à une vente imposée ne tranche pas la demande volontaire des tiers. Le communiqué ne départage pas deux offres assorties des mêmes obligations et ne fixe pas les priorités d’étiage."
+            }
+          ],
+          "nature": "instrument"
+        },
+        {
+          "id": "01.barrage.eau",
+          "question": "Que préserver à l’étiage ?",
+          "decideur": "autorité de bassin à préciser",
+          "reponses": [
+            {
+              "option": "Protéger l’eau potable et les débits",
+              "beneficiaire": "Riverains et milieux",
+              "sacrifice": "Production réduite"
+            },
+            {
+              "option": "Accroître la production si admissible",
+              "beneficiaire": "Usagers électriques",
+              "sacrifice": "Risque accru pour la ressource et les débits"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "renouvellement-nucleaire-en-serie": {
+              "statut": "Choix ouvert",
+              "motif": "Vérifier l’eau pour le nucléaire ne fixe pas l’usage du barrage en été.",
+              "ligne": 214
+            },
+            "dividende-climatique": {
+              "statut": "Choix ouvert",
+              "motif": "Le signal de prix ne fixe aucun débit.",
+              "ligne": 251
+            },
+            "contrats-flexibilite": {
+              "statut": "Choix ouvert",
+              "motif": "Une réserve électrique ne tranche pas le conflit d’étiage.",
+              "ligne": 289
+            },
+            "chaleur-collective-et-eau": {
+              "statut": "Prévu explicitement",
+              "motif": "La protection de l’eau potable et des obligations écologiques à l’étiage exclut la production qui les compromet. L’autorité opérationnelle reste à préciser.",
+              "ligne": 328
+            }
+          },
+          "liens_mesures": [],
+          "nature": "transversale"
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "01.privation",
+      "question": "Comment aider une personne qui ne peut même pas effectuer son trajet ?",
+      "branches": [
+        "Remise par litre",
+        "Dividende individuel",
+        "Service accessible au non-acheteur"
+      ],
+      "motif": "L’essai antérieur oppose déjà achat et besoin. Conserver cette distinction pour la confrontation du thème transports après sa découverte indépendante.",
+      "preuve": "../../pilote/essai31c/01/preuves.md"
+    }
+  ],
+  "synthese": {
+    "constat": "La rareté de la ligne et la continuité d’exploitation révèlent deux choix distincts.",
+    "couverture": "Les usages décalables et la protection de l’eau sont déjà traités.",
+    "perte": "Ni ordre final ni préférence récurrente pour le titulaire.",
+    "objection": "Un concurrent peut assumer toutes les charges.",
+    "suite": "Guide d’accès et arbitrage réservé sur le barrage."
+  }
+}

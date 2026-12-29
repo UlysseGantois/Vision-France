@@ -1,0 +1,282 @@
+{
+  "theme": "07-education-recherche",
+  "situations": [
+    {
+      "id": "07.sixieme",
+      "situation": "Le directeur académique doit attribuer la dernière place de sixième d’un collège public. Inès et Paul le demandent en premier dans le même secteur commun, sans priorité médicale ni liée au handicap. Inès, seule boursière des deux après vérification, habite plus loin. Paul y retrouverait sa sœur à la rentrée. Il manque exactement un boursier pour que le collège atteigne la proportion du secteur. Accueillir Inès rapprocherait les compositions sociales des deux collèges. L’autre enfant a une place accessible dans le second, où les résultats scolaires sont identiques. Qui passe devant ? Et si la proportion était déjà atteinte avant cette attribution ?",
+      "perte": "Sans la dernière place, on perd le moment où la priorité sociale cesse et où la fratrie reprend le dessus malgré un même objectif de mixité.",
+      "questions": [
+        {
+          "id": "07.sixieme.priorite",
+          "question": "À rang égal, la priorité sociale doit-elle passer avant la fratrie et à quelle condition cesse-t-elle ?",
+          "decideur": "Directeur académique dans le secteur commun fictif",
+          "nature": "Règle de départage individuelle et objectif collectif de mixité",
+          "reponses": [
+            {
+              "option": "Favoriser Inès tant que la proportion visée manque, puis Paul si elle est déjà atteinte.",
+              "beneficiaire": "Les boursiers sous-représentés, puis les fratries.",
+              "sacrifice": "Paul est séparé de sa sœur avant le seuil. Inès perd son premier vœu après le seuil."
+            },
+            {
+              "option": "Réunir la fratrie en premier dans les deux états.",
+              "beneficiaire": "Paul et sa famille qui habitent près du collège.",
+              "sacrifice": "Inès perd son premier vœu et le rapprochement des compositions peut être retardé."
+            },
+            {
+              "option": "Tirer au sort entre les deux premiers vœux.",
+              "beneficiaire": "Chaque enfant dispose de la même chance.",
+              "sacrifice": "Ni la fratrie ni le rapprochement social ne sont garantis."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/07-education-recherche/dossier.md#L183",
+            "../../../../themes/07-education-recherche/dossier.md#L252",
+            "../../../../themes/07-education-recherche/dossier.md#L291",
+            "../../../../themes/07-education-recherche/dossier.md#L357"
+          ],
+          "liens_visions": {
+            "socle-primaire-garanti": {
+              "statut": "Choix ouvert",
+              "ligne": 183,
+              "motif": "Le diagnostic de lecture ou de calcul au primaire ne classe aucun vœu de sixième. Fratrie, priorité sociale ou hasard restent à définir."
+            },
+            "filieres-scientifiques-nationales": {
+              "statut": "Choix ouvert",
+              "ligne": 252,
+              "motif": "Le soutien aux admis modestes contraints de déménager ne fixe aucun ordre entre deux familles avant admission au collège."
+            },
+            "garantie-territoriale-parcours": {
+              "statut": "Choix ouvert",
+              "ligne": 291,
+              "motif": "Les deux enfants disposent d’une place accessible. Continuer son parcours reste possible avec ou sans réunion de la fratrie."
+            },
+            "choix-regule-contrats-locaux": {
+              "statut": "Prévu explicitement",
+              "ligne": 357,
+              "motif": "Même premier rang, aucune priorité de santé ou de handicap et bourse vérifiée. Inès passe avant que la proportion soit atteinte. Si elle l’est déjà, Paul passe par la fratrie avant même la comparaison des trajets. La sœur est supposée déjà scolarisée et maintenue. Si elle arrive elle aussi à la rentrée, la fratrie ne suffit plus et il faut comparer les temps de trajet."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "07.recherche",
+      "situation": "Un comité public ne peut financer cette année qu’un investissement, exploitation comprise. Une petite équipe sans créneau voisin étudierait une pollution signalée par les habitants. Une grande plateforme, prête à fonctionner et ouverte un quart du temps aux équipes extérieures, servirait plusieurs équipes de pointe. Un atelier local partagé sauverait une spécialité de lycée professionnel dont le seul autre site est à une heure sans retour assuré. Ses laboratoires partenaires ont déjà accès à des instruments. Aucun site ne peut servir les deux autres besoins. Qui attend ? Séparément, quel que soit le site retenu, une entreprise propose d’accélérer le développement d’une invention publique contre cinq ans d’exploitation exclusive, avec publication libre. Le prix des droits reste à vérifier. Que décide le laboratoire si l’expertise indépendante lève ensuite tout doute sur les conditions de l’accord ?",
+      "perte": "On confondrait premier accès, concentration et continuité scolaire. La différence entre contrôler le prix, publier et autoriser plusieurs exploitants disparaîtrait.",
+      "questions": [
+        {
+          "id": "07.recherche.achat",
+          "question": "Quel besoin doit passer en premier si un seul équipement peut fonctionner cette année ?",
+          "decideur": "Comité public d’investissement fictif",
+          "nature": "Priorité entre premier accès, capacités scientifiques concentrées et continuité de la formation",
+          "reponses": [
+            {
+              "option": "Équiper la petite équipe privée de créneaux.",
+              "beneficiaire": "Les chercheurs isolés et les habitants qui attendent l’étude de la pollution.",
+              "sacrifice": "Le grand centre attend et la spécialité risque de fermer."
+            },
+            {
+              "option": "Financer le grand centre et réserver des créneaux extérieurs.",
+              "beneficiaire": "Plusieurs équipes de pointe et des chercheurs mobiles.",
+              "sacrifice": "L’étude locale attend et la formation reste menacée."
+            },
+            {
+              "option": "Ouvrir l’atelier partagé du lycée.",
+              "beneficiaire": "Les lycéens sans alternative praticable et les établissements utilisateurs.",
+              "sacrifice": "Les deux autres investissements attendent et la commune partage le matériel."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/07-education-recherche/dossier.md#L187",
+            "../../../../themes/07-education-recherche/dossier.md#L253",
+            "../../../../themes/07-education-recherche/dossier.md#L304",
+            "../../../../themes/07-education-recherche/dossier.md#L341"
+          ],
+          "liens_visions": {
+            "socle-primaire-garanti": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 187,
+              "motif": "Si la priorité au premier accès guide aussi ce budget commun, la petite équipe passe avant les laboratoires déjà équipés de l’atelier et le grand centre. Sauver la formation reste un motif concurrent que le texte ne classe pas. Un créneau voisin adapté annulerait la préférence matérielle."
+            },
+            "filieres-scientifiques-nationales": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 253,
+              "motif": "Si la plateforme fait partie des pôles retenus et rassemble réellement les capacités rares, la concentration la favorise malgré les besoins locaux. Le quart réservé ne suffit pas à lui seul. Sans capacité distinctive ou sans personnel disponible, cette déduction tombe."
+            },
+            "garantie-territoriale-parcours": {
+              "statut": "Déduit de la philosophie",
+              "ligne": 304,
+              "motif": "Si seul cet atelier permet de terminer la spécialité, la continuité territoriale le privilégie malgré le premier accès scientifique empêché. Une desserte acceptable avec retour assuré qui sauve aussi la spécialité retire cette justification. Le partage effectif reste à vérifier après un an."
+            },
+            "choix-regule-contrats-locaux": {
+              "statut": "Choix ouvert",
+              "ligne": 341,
+              "motif": "Ni le caractère exploratoire ni l’évaluation externe des projets ne sont fournis. Le signalement local ne donne de priorité automatique à aucun achat."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+              "repere": "Plan ruralité, § 2.1, offre de formation. « en implantant des centres polytechniques professionnels dans les zones dépourvues d’offre diversifiée »",
+              "public": "Élèves des zones rurales ayant peu de choix de formation professionnelle à proximité.",
+              "condition": "La disparition de l’atelier laisserait la seule spécialité comparable à une heure, avec un trajet retour incertain.",
+              "decision": "Équiper les lycées professionnels et implanter des centres de proximité là où les choix de formation manquent. Un atelier partagé pourrait contribuer au maintien de ce choix local.",
+              "portee": "rapprochement partiel",
+              "limite": "La distance pour une seule spécialité ne suffit pas à établir que toute la zone manque de formations diversifiées. Le plan ne classe pas cet atelier face à l’enquête de pollution et à la plateforme scientifique."
+            }
+          ]
+        },
+        {
+          "id": "07.recherche.expertise",
+          "question": "Le laboratoire doit-il attendre une expertise indépendante avant de s’engager quand le prix des droits est incertain ?",
+          "decideur": "Laboratoire public chargé de la collaboration fictive",
+          "nature": "Condition préalable à un engagement contractuel",
+          "reponses": [
+            {
+              "option": "Attendre la vérification indépendante des apports, du prix et des droits avant de s’engager.",
+              "beneficiaire": "Le laboratoire et la collectivité qui évitent de céder trop tôt des droits sous-évalués.",
+              "sacrifice": "Le développement et les premiers usages peuvent prendre du retard."
+            },
+            {
+              "option": "Écarter dès maintenant la demande d’exclusivité, quel que soit le prix.",
+              "beneficiaire": "Les autres exploitants potentiels conservent une possibilité d’accès.",
+              "sacrifice": "Le partenaire peut retirer son offre avant que sa valeur soit connue."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/07-education-recherche/dossier.md#L187",
+            "../../../../themes/07-education-recherche/dossier.md#L259",
+            "../../../../themes/07-education-recherche/dossier.md#L304",
+            "../../../../themes/07-education-recherche/dossier.md#L341"
+          ],
+          "liens_visions": {
+            "socle-primaire-garanti": {
+              "statut": "Choix ouvert",
+              "ligne": 187,
+              "motif": "Le contrôle des créneaux et de l’usage du matériel ne tranche ni le refus de principe ni les vérifications d’une licence."
+            },
+            "filieres-scientifiques-nationales": {
+              "statut": "Prévu explicitement",
+              "ligne": 259,
+              "motif": "Dans une collaboration couverte par ce mécanisme, le texte exige l’expertise indépendante avant engagement et la suspension en cas de doute. Il n’oblige pas à poursuivre la négociation."
+            },
+            "garantie-territoriale-parcours": {
+              "statut": "Choix ouvert",
+              "ligne": 304,
+              "motif": "La vérification du partage de l’atelier ne prescrit ni expertise des droits ni refus de la proposition."
+            },
+            "choix-regule-contrats-locaux": {
+              "statut": "Choix ouvert",
+              "ligne": 341,
+              "motif": "La revue externe des projets et conflits d’intérêts ne fixe pas la procédure de contrôle du prix d’une licence."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "07.recherche.licence",
+          "question": "Une fois les conditions vérifiées, faut-il accepter cinq ans d’exploitation exclusive malgré la liberté de publier ?",
+          "decideur": "Laboratoire public chargé de l’invention fictive",
+          "nature": "Arbitrage entre développement rapide et accès de plusieurs exploitants",
+          "reponses": [
+            {
+              "option": "Accepter les cinq ans si cela permet le développement.",
+              "beneficiaire": "Le partenaire et les premiers utilisateurs si le produit aboutit.",
+              "sacrifice": "Les autres producteurs ne peuvent exploiter l’invention pendant cinq ans."
+            },
+            {
+              "option": "Refuser l’exclusivité et chercher un accord ouvert à plusieurs producteurs.",
+              "beneficiaire": "Les exploitants concurrents et leurs futurs usagers.",
+              "sacrifice": "Le seul financeur pourrait se retirer et le produit rester inachevé."
+            },
+            {
+              "option": "Négocier une période plus courte et réexaminer les droits selon les progrès réalisés.",
+              "beneficiaire": "Le laboratoire conserve une possibilité de rouvrir l’exploitation plus tôt.",
+              "sacrifice": "Le partenaire peut juger la période trop courte pour investir et le suivi mobilise des moyens."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "../../../../themes/07-education-recherche/dossier.md#L187",
+            "../../../../themes/07-education-recherche/dossier.md#L259",
+            "../../../../themes/07-education-recherche/dossier.md#L304",
+            "../../../../themes/07-education-recherche/dossier.md#L341"
+          ],
+          "liens_visions": {
+            "socle-primaire-garanti": {
+              "statut": "Choix ouvert",
+              "ligne": 187,
+              "motif": "Le premier accès aux instruments n’impose aucune durée d’exploitation de leurs résultats. Accorder ou refuser les cinq ans reste possible."
+            },
+            "filieres-scientifiques-nationales": {
+              "statut": "Choix ouvert",
+              "ligne": 259,
+              "motif": "Une expertise favorable lève le motif de suspension lié au doute. Ni l’obligation de signer ni un veto à toute exclusivité ne figurent dans le contrôle des droits. Une offre non exclusive viable changerait le coût du refus."
+            },
+            "garantie-territoriale-parcours": {
+              "statut": "Choix ouvert",
+              "ligne": 304,
+              "motif": "Le partage des heures entre établissements porte sur l’atelier. Il ne distribue pas les droits de produire et laisse ouvertes les deux formes de licence."
+            },
+            "choix-regule-contrats-locaux": {
+              "statut": "Choix ouvert",
+              "ligne": 341,
+              "motif": "La sélection externe d’une recherche locale ne règle pas la durée ni le caractère exclusif de la licence. Il manque une règle d’exploitation."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "07.heures",
+      "motif": "Un remplacement court, le premier soutien et la poursuite d’un tutorat engagé se disputent parfois les mêmes heures. Aucun des cas ne départage ces trois emplois du temps.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L280"
+    },
+    {
+      "id": "07.echeance",
+      "motif": "Le délai pour terminer une expérience en écartant une nouvelle équipe reste ouvert. Le contrat initial et la disponibilité des données ne donnent pas droit à une prolongation.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L284"
+    },
+    {
+      "id": "07.selection",
+      "motif": "Comparer les acquis ou tenir compte du parcours en prépa engage un autre jugement que l’affectation en sixième.",
+      "preuve": "avis/codex/A/lecture.md#L33"
+    },
+    {
+      "id": "07.autonomie",
+      "motif": "La place de la décision du jeune face au choix des parents ne se déduit pas de deux premiers vœux familiaux.",
+      "preuve": "avis/codex/A/lecture.md#L142"
+    },
+    {
+      "id": "07.reconversion",
+      "motif": "La spécialité est menacée par la distance. Aucun débouché comparé ne départage embauche rapide et reconversion future.",
+      "preuve": "avis/codex/A/lecture.md#L92"
+    },
+    {
+      "id": "07.programmation",
+      "motif": "Habitants et chercheurs peuvent vouloir des sujets différents. Une pollution signalée n’établit ni préférence collective ni comparaison de qualité scientifique.",
+      "preuve": "avis/codex/A/lecture.md#L118"
+    }
+  ],
+  "synthese": {
+    "constat": "En sixième, la fratrie reprend la priorité une fois la proportion atteinte. En recherche, l’expertise des droits laisse le choix de signer.",
+    "couverture": "Une procédure départage les familles. Trois priorités suggèrent des achats différents sous conditions. Aucune vision ne fixe les cinq ans d’exclusivité.",
+    "perte": "Confondre accès aux instruments et droits sur les résultats ferait disparaître le choix entre plusieurs producteurs et un développement potentiellement plus rapide.",
+    "objection": "Refuser toute exclusivité pourrait protéger durablement le savoir commun, au risque de perdre le seul partenaire prêt à investir.",
+    "suite": "Comparer les offres réalisables, les usages empêchés et la reprise des droits en cas d’arrêt avant de trancher la représentation."
+  }
+}

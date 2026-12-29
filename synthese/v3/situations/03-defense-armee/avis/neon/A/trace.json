@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29T12:14:55.506961+00:00",
+  "paquet": "13b0114fa6180f3fa7218097d62ab3df0684ac8b9c409d77ff154b43877e9a75",
+  "modele": "gemini-4-neon-high",
+  "repertoire": "atelier-y_aqrrza",
+  "entree": "76a2a37a3a9aeabf7714268d85b35abbec7b62574ac23f2c0e0ff169a9ff89c4",
+  "options": [
+    "--no-server",
+    "--disable-slash-commands",
+    "--model",
+    "gemini-4-neon-high",
+    "--input-format",
+    "stream-json",
+    "--output-format",
+    "stream-json"
+  ],
+  "contexte": "b0536828-130c-4861-87a7-a2f6dd199f67",
+  "resultat": {
+    "conversation_id": "b0536828-130c-4861-87a7-a2f6dd199f67",
+    "status": "SUCCESS",
+    "duration_seconds": 80.2375986,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 15234,
+      "output_tokens": 11093,
+      "thinking_tokens": 6744,
+      "cache_read_tokens": 0,
+      "total_tokens": 26327
+    }
+  },
+  "etapes": [
+    "agent_response",
+    "user_input"
+  ],
+  "evenements_sha256": "cad5d70210f31e454d47cfc8a4540c9ef3708e34ed913bf4027f2de8321dcec5",
+  "sortie": "e40dbce779f82cf572ed21b7d3aba451bdad39c16ce4aee892af393f1998d296"
+}

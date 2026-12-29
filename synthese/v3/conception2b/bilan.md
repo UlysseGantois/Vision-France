@@ -1,0 +1,21 @@
+# Clôture de l’instruction V3-2b
+
+29 décembre 2026 · [Note de décision](README.md) · [Jury et désaccords](evaluation.md) · [Lecture citoyenne](citoyen.md).
+
+**Étude livrée, avis éditorial A_RENFORCER.** L’autonomie économique individuelle traverse les politiques du travail. Le droit personnel et sa priorité ont résisté à la reconstruction par les quatre textes historiques. Un module qui explicite le même sacrifice peut les représenter. Le besoin d’une option exclusive, le financement complet, la qualification européenne et l’accès réel à l’argent restent à établir. Le feu vert de principe n’est pas transformé en décision sur le barème ou le catalogue.
+
+**[Estimation ordre de grandeur]** La [dépense directe](budget.md) supplémentaire en 2032 va de 3,82 à 30,74 Md€ constants 2026, scénario central de 11,76. À plein recours central, 13,80. Avec érosion centrale de l’IR, déficit de 3,68 au taux de 17 % à plein recours. La couverture apparente à 22 % bascule dès un point supplémentaire de perte de base. Aucune compensation supposée ni extrapolation aux quatre programmes.
+
+## Contrôles de livraison
+
+- La copie de départ correspond à `50e753b` alors que le Git du poste est à `e8c09ff`. Le test unique de création temporaire sous .git a échoué. Dépôt temporaire de livraison sur la branche `v3-2b` issue du bundle V3-2a. Vérification des bundles V3-0C, préparation et V3-2a avec filiation `e8c09ff → 2475a3d → 93531ca → 50e753b`. Livraison cumulative prévue dans `Visions-France-V3-2b.bundle`, même base.
+- Rejeu hors ligne depuis la racine avec `uv run --no-sync python -B synthese/v3/conception2b/rejeu.py`. Vérifie les quatre sessions et les 21 paires dans chacune, l’intégrité des textes, les calculs, les renvois et la porte R5 sur le projet d’essai. Le contrôle réutilise celui de 2a et de 0C, donc les sept scellés antérieurs, 106 avis, 36 cas, 98 questions et 392 statuts. Comparaison additionnelle avec les empreintes des programmes de 1b, y compris les choix, ajustements, corrections, budgets, simulations et échéanciers. Aucun appel de modèle dans le rejeu.
+- Calcul isolé avec `uv run --no-sync python synthese/v3/conception2b/calcul.py`. Comparaison stricte au JSON enregistré, 3 362 couples, seuils et scénarios. Conserver les [scellés](scelles.json) et les flux d’avis. Les deux tests après jury sont explicitement signalés dans [les cas](cas.md) et [le budget](budget.md).
+- 18 manifestes validés, 48 tests Python ciblés réussis (diagnostic et scénarios .08, évaluateur et rejeu 1a, R5 et cardinalité), deux tests web de gestion d’état, TypeScript sans émission et Vite sur données déjà présentes, sortie temporaire. Cache pytest désactivé et répertoire temporaire dédié après refus d’accès au répertoire de tests commun. Le périmètre évite la collecte politique, la régénération des données et la simulation macro. Pas de test humain ni de déploiement.
+- Après 2a, seules les pièces de cette étude et le journal de jalon sont à livrer. Faute de validation éditoriale finale, pas de synchronisation des documents de phase. Les mentions de prochaine phase dans STATE et ROADMAP restent celles du jalon 2a. Le journal et ce bilan donnent le statut courant.
+
+## Relais conditionnel, sans démarrage de V3-2c
+
+Si le porteur l’autorise ultérieurement, comparer à contenu identique une vision complète et un droit transversal combinable. Présenter en premier les deux couples du [cas 5](cas.md), puis la carrière interrompue, puis la marge de 0,12 Md€. Inverser l’ordre des présentations entre lecteurs. Recueillir en réponse libre qui reçoit quoi, ce qui change sans partage, qui renonce à quoi et si choisir ce revenu oblige à changer d’âge ou d’horaire. Relever notamment la confusion entre seuil de calcul et minimum garanti. Une lecture qui permet toutes ces décisions sans case supplémentaire affaiblit l’exclusivité. Une perte répétée du prix ou de la priorité dans la présentation transversale justifierait de réexaminer la carte autonome. Aucune bascule de panier, attribution partisane ou préférence humaine anticipée.
+
+Arrêt pour arbitrage. Les quatre décisions réservées restent vierges dans la [copie du registre](../consolidation2a/arbitrages.json). Les 45 fiches réservées demeurent fermées. Aucune modification du site, de la charte, des schémas, des historiques, des scénarios ou de leurs scellés.

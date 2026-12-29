@@ -1,0 +1,11 @@
+# Sources des constats sur les soins et l’autonomie
+
+- DREES, 2025, [Enquête PaRIS sur la médecine générale](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-03/DD_Paris_MEL.pdf#page=18), graphique 9 et commentaire. En France au second semestre 2023, les patients interrogés avaient au moins 45 ans et avaient consulté leur médecin traitant dans les six derniers mois. Le délai déclaré concerne une consultation effectivement réalisée.
+- DREES, 2025, [Capacités d’accueil des établissements de santé en 2024](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-11/ER1353%20-%20SAE%20-%20MEL2.pdf), premiers résultats, p. 1. Les variations nationales entre fin 2023 et fin 2024 portent sur les capacités d’accueil. Elles ne mesurent ni l’attente ni la qualité des soins.
+- Santé publique France, 2025, [Épisodes dépressifs, prévalence et recours aux soins](https://www.santepubliquefrance.fr/sante-mentale/depression-et-anxiete/rapportsynthese/episodes-depressifs-prevalence-et-recours-aux-soins-barometre-de-sante-publique-france-resultats-de), Baromètre 2024, mise à jour en 2026. L’enquête auprès des 18 à 79 ans repère les épisodes dépressifs caractérisés par questionnaire. Elle n’établit pas le motif d’une absence de prise en charge.
+- DREES, 2025, [Comptes de la santé 2024](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-10/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202024%20-%20R%C3%A9sultats%20des%20comptes%20de%20la%20sant%C3%A9%20-%20%C3%89dition%202025.pdf#page=91), p. 91, tableau 3. La répartition globale du financement des médicaments en ambulatoire entre administrations, complémentaires et ménages ne décrit pas les situations individuelles.
+- DREES, 2024, [La perte d’autonomie et les aidants des personnes âgées](https://drees.solidarites-sante.gouv.fr/sites/default/files/2024-12/PAPHMAJ201224.pdf#page=36), fiche 04. Les données de 2015 sur les personnes de 60 ans ou plus à domicile documentent les formes d’aide. Leur fréquence actuelle reste incertaine.
+
+## Contrôle indépendant avant découverte
+
+L’examen séparé a rectifié la temporalité de l’aide à domicile et précisé le champ de l’enquête PaRIS. L’objectif de dépenses n’est pas décrit et les complémentaires sont implicites. Aucun indice de provenance détecté.

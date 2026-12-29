@@ -1,0 +1,377 @@
+{
+  "theme": "14-numerique-ia",
+  "situations": [
+    {
+      "id": "14.rentree",
+      "situation": "Plusieurs communes gèrent une aide de rentrée. Une panne bloque le portail jusqu’après la clôture des demandes. Un guichet peut encore enregistrer les dossiers. Des familles sans connexion comptent sur des proches. Les mêmes agents répondent aux demandes de pièces manquantes. Un assistant indépendant du portail, testé localement, prépare vite ces réponses simples. Il se trompe parfois sur la pièce à fournir. Une erreur peut faire manquer l’échéance. Relire chaque réponse avant envoi oblige à réduire les heures de guichet. Quelle règle commune retenir pour préserver les demandes et pour contrôler les réponses ? Que changerait un délai de régularisation garanti à toute personne mal renseignée ?",
+      "perte": "Sans la panne, la famille qui ne peut même pas déposer disparaît du bilan des erreurs évitées par la relecture.",
+      "questions": [
+        {
+          "id": "14.rentree.depot",
+          "question": "Comment préserver une demande quand le portail reste en panne jusqu’après la clôture ?",
+          "decideur": "Communes et organisme chargé de l’aide",
+          "nature": "Accès aux droits et calendrier",
+          "reponses": [
+            {
+              "option": "Conserver un dépôt daté au guichet avec possibilité de mandat révocable",
+              "beneficiaire": "Familles sans connexion et proches choisis",
+              "sacrifice": "Les organismes assurent l’accueil, les personnes arrivant après fermeture restent exposées."
+            },
+            {
+              "option": "Reporter pour tous la clôture jusqu’après la remise en service",
+              "beneficiaire": "Personnes empêchées de venir ou sans proche disponible",
+              "sacrifice": "Le service doit réorganiser le calendrier et risque de retarder le traitement."
+            },
+            {
+              "option": "Réserver une période de régularisation aux personnes mal renseignées en plus de la réception au guichet",
+              "beneficiaire": "Familles capables de faire reconnaître l’erreur",
+              "sacrifice": "Le service doit identifier les erreurs. Une famille qui les ignore risque de rester à l’écart."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "souverainete-industrielle-numerique": {
+              "ligne": 212,
+              "statut": "Choix ouvert",
+              "motif": "Réconcilier les saisies locales ne fixe ni la date opposable ni le report de la clôture."
+            },
+            "diffusion-productive-ia": {
+              "ligne": 250,
+              "statut": "Choix ouvert",
+              "motif": "Le protocole de travail des entreprises aidées ne départage pas guichet et prolongation."
+            },
+            "acces-effectif-aux-droits": {
+              "ligne": 285,
+              "statut": "Prévu explicitement",
+              "motif": "Organiser plusieurs canaux, le mandat limité et révocable et le dépôt daté en panne. Le sort d’une pièce manquante et la date du versement restent ouverts."
+            },
+            "regulation-democratique-des-plateformes": {
+              "ligne": 321,
+              "statut": "Choix ouvert",
+              "motif": "L’assistance pour les restrictions de comptes ne désigne aucun guichet pour une aide communale."
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/",
+              "repere": "L’Avenir en commun, chapitre 7, « Démocratiser la révolution numérique ». « Garantir le maintien de l’accès à des guichets physiques et à des formulaires papier »",
+              "public": "Usagers des services publics dématérialisés, dont les familles privées de connexion.",
+              "condition": "Le portail de demande d’aide est indisponible jusqu’après la clôture des dossiers.",
+              "decision": "Maintenir une possibilité de dépôt au guichet sur papier et garantir aux familles un interlocuteur humain.",
+              "portee": "rapprochement partiel",
+              "limite": "Le texte ne fixe ni amplitude minimale d’ouverture ni obligation de relire chaque réponse automatique. Il laisse ouverte la conduite à tenir en cas de délai de régularisation garanti."
+            }
+          ]
+        },
+        {
+          "id": "14.rentree.controle",
+          "question": "Faut-il vérifier avant envoi chaque indication sur les pièces si cela réduit l’accueil ?",
+          "decideur": "Communes employant les agents",
+          "nature": "Répartition du temps et du risque d’erreur",
+          "reponses": [
+            {
+              "option": "Faire relire chaque indication par un agent identifié qui accède aux pièces",
+              "beneficiaire": "Familles qui ne détecteraient pas l’erreur",
+              "sacrifice": "Moins d’heures de guichet et risque de validation mécanique."
+            },
+            {
+              "option": "Après essais concluants, contrôler un échantillon et corriger rapidement",
+              "beneficiaire": "Familles qui ont besoin du guichet",
+              "sacrifice": "Les erreurs ignorées peuvent faire manquer une échéance, même si un délai existe."
+            },
+            {
+              "option": "Relire les messages décisifs et automatiser les rappels anodins",
+              "beneficiaire": "Usagers qui ont besoin d’un avis fiable et d’un guichet ouvert",
+              "sacrifice": "Les agents doivent détecter avant envoi une réponse apparemment simple qui menace le droit."
+            },
+            {
+              "option": "Différer l’usage jusqu’à démonstration de la fiabilité",
+              "beneficiaire": "Premiers usagers exposés aux erreurs du logiciel",
+              "sacrifice": "Les agents restent sans renfort. Le seuil de fiabilité manque."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "souverainete-industrielle-numerique": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "Le délai de reprise contractuel n’arbitre pas entre contrôle préalable et sondage."
+            },
+            "diffusion-productive-ia": {
+              "ligne": 250,
+              "statut": "Choix ouvert",
+              "motif": "Le temps de vérification payé et la possibilité d’arrêt visent les entreprises aidées. Ni extension aux agents ni relecture exhaustive fixée."
+            },
+            "acces-effectif-aux-droits": {
+              "ligne": 284,
+              "statut": "Choix ouvert",
+              "motif": "L’autorité pour instruire et corriger ne désigne pas les messages à relire avant envoi."
+            },
+            "regulation-democratique-des-plateformes": {
+              "ligne": 319,
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle des réglages des plateformes ne règle pas l’emploi d’un assistant administratif."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "14.rentree.secours",
+          "question": "Quelle capacité de secours préparer entre communes pour une panne prolongée ?",
+          "decideur": "Groupement territorial et acheteurs adhérents",
+          "nature": "Organisation de la reprise technique",
+          "reponses": [
+            {
+              "option": "Contractualiser et tester des réserves partagées pour reprendre plusieurs services prioritaires",
+              "beneficiaire": "Collectivités ne pouvant financer seules une réserve",
+              "sacrifice": "Les adhérents paient des moyens parfois inutilisés et doivent choisir les services couverts."
+            },
+            {
+              "option": "Garder un fonctionnement local hors ligne et attendre la réparation du portail",
+              "beneficiaire": "Communes qui peuvent maintenir un accueil sans nouvelle réserve partagée",
+              "sacrifice": "Les agents doivent rapprocher les saisies et les usagers à distance attendent la reprise."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "souverainete-industrielle-numerique": {
+              "ligne": 207,
+              "statut": "Prévu explicitement",
+              "motif": "La mutualisation des astreintes et capacités est organisée avec tests de reprise. L’adhésion de cette commune et le délai effectif ne sont pas établis."
+            },
+            "diffusion-productive-ia": {
+              "ligne": 251,
+              "statut": "Choix ouvert",
+              "motif": "Tester la sortie d’un contrat ne garantit pas la reprise simultanée. Choix local ou mutualisé ouvert."
+            },
+            "acces-effectif-aux-droits": {
+              "ligne": 286,
+              "statut": "Choix ouvert",
+              "motif": "Une identité de secours et la continuité du dépôt peuvent accompagner les deux organisations."
+            },
+            "regulation-democratique-des-plateformes": {
+              "ligne": 320,
+              "statut": "Choix ouvert",
+              "motif": "L’environnement sécurisé des chercheurs ne détermine pas les réserves des communes."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "14.reportage",
+      "situation": "Sur une plateforme, des adolescents voient à répétition, sans les chercher, des images violentes d’un reportage licite. Certains veulent ensuite consulter le reportage. L’autorité compétente examine une règle pour l’ensemble des services comparables. Un réglage protecteur pour tous réduirait aussi la diffusion auprès des adultes. Pour réserver ce réglage aux mineurs, le seul contrôle fiable disponible exige que chacun présente une pièce d’identité et rattache durablement ses lectures à son nom. Quelle règle retenir pour les recommandations et pour les recherches volontaires ? Que changerait une preuve d’âge aussi fiable sans identification ni suivi des lectures ?",
+      "perte": "Sans la recherche volontaire, protéger une personne d’une image reçue sans demande se confond avec lui interdire de consulter le même témoignage.",
+      "questions": [
+        {
+          "id": "14.reportage.recommandation",
+          "question": "À qui cesser de proposer par défaut les images violentes du reportage ?",
+          "decideur": "Autorité compétente pour la règle commune et plateformes pour son application",
+          "nature": "Protection contre une exposition non choisie",
+          "reponses": [
+            {
+              "option": "Retirer ces images des recommandations de tous",
+              "beneficiaire": "Adolescents protégés sans identification",
+              "sacrifice": "Les témoins perdent aussi de l’audience auprès des adultes."
+            },
+            {
+              "option": "Cibler uniquement les mineurs après contrôle de tous",
+              "beneficiaire": "Mineurs identifiés et adultes qui souhaitent conserver les suggestions",
+              "sacrifice": "Avec la technique décrite, les lectures de chacun restent liées à un nom."
+            },
+            {
+              "option": "Confier les réglages aux familles sans vérification générale",
+              "beneficiaire": "Lecteurs qui préfèrent choisir leur fil",
+              "sacrifice": "Les jeunes les moins accompagnés restent exposés."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "souverainete-industrielle-numerique": {
+              "ligne": 206,
+              "statut": "Choix ouvert",
+              "motif": "L’allocation du calcul ne choisit pas les publics du réglage."
+            },
+            "diffusion-productive-ia": {
+              "ligne": 247,
+              "statut": "Choix ouvert",
+              "motif": "Le diagnostic des outils en entreprise ne détermine pas qui reçoit ces suggestions."
+            },
+            "acces-effectif-aux-droits": {
+              "ligne": 285,
+              "statut": "Choix ouvert",
+              "motif": "Le mandat administratif ne confie aux familles aucune règle de diffusion."
+            },
+            "regulation-democratique-des-plateformes": {
+              "ligne": 313,
+              "statut": "Choix ouvert",
+              "motif": "Le suivi nominatif permanent de toutes les lectures contredit l’objectif formulé. Le texte ne départage pas une protection générale et d’autres réglages sans ce suivi."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "14.reportage.recherche",
+          "question": "Que faire quand le jeune demande lui-même à voir le reportage licite ?",
+          "decideur": "Autorité compétente pour la règle commune et plateformes pour son application",
+          "nature": "Liberté de consultation et protection",
+          "reponses": [
+            {
+              "option": "Autoriser la consultation volontaire après avertissement adapté",
+              "beneficiaire": "Jeunes cherchant à comprendre un événement",
+              "sacrifice": "Certains verront des images éprouvantes et les familles en assument le risque."
+            },
+            {
+              "option": "Maintenir une restriction si un risque supplémentaire est démontré",
+              "beneficiaire": "Jeunes que l’avertissement protège mal",
+              "sacrifice": "Des jeunes perdent l’accès au témoignage et l’éditeur une partie de son audience."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "souverainete-industrielle-numerique": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "Le niveau de service technique ne précise aucune condition de lecture."
+            },
+            "diffusion-productive-ia": {
+              "ligne": 250,
+              "statut": "Choix ouvert",
+              "motif": "L’accès aux pièces originales au travail ne règle pas la recherche d’un reportage."
+            },
+            "acces-effectif-aux-droits": {
+              "ligne": 284,
+              "statut": "Choix ouvert",
+              "motif": "L’instruction des demandes administratives ne départage pas avertissement et limitation d’accès."
+            },
+            "regulation-democratique-des-plateformes": {
+              "ligne": 321,
+              "statut": "Choix ouvert",
+              "motif": "Distinguer suppression et perte de visibilité pour le recours ne décide pas de la consultation volontaire des mineurs."
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "14.reportage.age",
+          "question": "Quel usage faire d’une preuve d’âge fiable sans identification ni suivi ?",
+          "decideur": "Autorité compétente pour la règle commune et plateformes pour son application",
+          "nature": "Expérimentation et obligation d’accès",
+          "reponses": [
+            {
+              "option": "Tester la preuve avec audit des réglages et correction des erreurs avant de décider",
+              "beneficiaire": "Jeunes exposés et lecteurs exclus à tort",
+              "sacrifice": "Les plateformes assument le contrôle et l’effet du dispositif reste à établir."
+            },
+            {
+              "option": "Exiger la preuve de tous dès l’entrée",
+              "beneficiaire": "Familles qui veulent une protection préalable commune",
+              "sacrifice": "Même anonyme, le contrôle peut fermer des accès ou déplacer les jeunes ailleurs."
+            },
+            {
+              "option": "Ne demander la preuve que pour adapter les recommandations",
+              "beneficiaire": "Personnes qui consultent directement un reportage",
+              "sacrifice": "Le service doit décider quoi montrer à ceux qui ne fournissent aucune preuve."
+            },
+            {
+              "option": "Conserver un réglage général sans demander l’âge",
+              "beneficiaire": "Lecteurs refusant toute condition préalable",
+              "sacrifice": "La diffusion reste aussi réduite auprès des adultes."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "souverainete-industrielle-numerique": {
+              "ligne": 209,
+              "statut": "Choix ouvert",
+              "motif": "Les essais industriels ne prescrivent ni obligation d’âge ni preuve facultative."
+            },
+            "diffusion-productive-ia": {
+              "ligne": 251,
+              "statut": "Choix ouvert",
+              "motif": "La portabilité des outils aidés ne détermine pas les contrôles à l’entrée."
+            },
+            "acces-effectif-aux-droits": {
+              "ligne": 288,
+              "statut": "Choix ouvert",
+              "motif": "Limiter les données des justificatifs administratifs n’arbitre pas les conditions de lecture d’une plateforme."
+            },
+            "regulation-democratique-des-plateformes": {
+              "ligne": 319,
+              "statut": "Prévu explicitement",
+              "motif": "Expérimenter une preuve à divulgation minimale, auditer les réglages et corriger les erreurs. Suspendre si collecte ou exclusions augmentent sans réduction mesurable de l’exposition. Obligation générale et usage final ouverts."
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "14.avance",
+      "motif": "Avance sur simple signalement et traitement de l’indu distincts du dépôt. Le même risque existe avec un signalement humain.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L544"
+    },
+    {
+      "id": "14.energie",
+      "motif": "La pénurie électrique n’est pas posée. Le plafond de calcul et les usages concurrents renvoient aussi au raccordement.",
+      "preuve": "../01-energie-climat/cas.txt"
+    },
+    {
+      "id": "14.travail",
+      "motif": "L’apprentissage sans assistant et la liberté d’interrompre en entreprise ne sont pas éprouvés par les réponses municipales.",
+      "preuve": "../../../../themes/14-numerique-ia/dossier.md#L249"
+    },
+    {
+      "id": "14.createurs",
+      "motif": "La réparation du revenu d’un compte suspendu est distincte du filtrage de recommandations.",
+      "preuve": "../../../../themes/14-numerique-ia/dossier.md#L321"
+    },
+    {
+      "id": "14.territoires",
+      "motif": "Les constats de débits ne fixent pas un niveau minimal partout et ne couvrent pas les outre-mer.",
+      "preuve": "sources.md"
+    },
+    {
+      "id": "14.independance",
+      "motif": "La capacité des petites entreprises à négocier ensemble et le choix d’investir dans une offre européenne ne sont pas départagés par la panne.",
+      "preuve": "cle.md"
+    }
+  ],
+  "synthese": {
+    "constat": "Une erreur passée inaperçue peut survivre au délai de correction. Une preuve anonyme ne décide pas qui doit montrer son âge.",
+    "couverture": "Dépôt daté, secours partagé et essai d’âge sont prévus. La vérification rémunérée en entreprise ne tranche pas la relecture municipale.",
+    "perte": "Sans la panne on oublie les familles écartées du guichet. Sans le reportage on confond exposition subie et lecture voulue.",
+    "objection": "Une prévention systématique réunirait contrôle à l’entrée et report de l’assistant, au prix d’exclusions et d’attente.",
+    "suite": "Distinguer contrôle préalable, correction et accès volontaire. Conserver à part l’avance sur signalement et les choix industriels peu éprouvés."
+  }
+}

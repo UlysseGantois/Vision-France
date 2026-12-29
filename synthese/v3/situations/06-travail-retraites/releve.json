@@ -1,0 +1,296 @@
+{
+  "theme": "06-travail-retraites",
+  "statut": "examen 0C terminé, arbitrage humain réservé",
+  "visions_a_examiner": [
+    "semaine-trente-deux-heures",
+    "retraite-soixante-deux-ans",
+    "vie-active-prolongee",
+    "continuite-emploi-salaire"
+  ],
+  "situations": [
+    {
+      "id": "06.pension",
+      "situation": "Anna et Joël, même âge et résidence, vivent seuls avec la même petite pension totale et rien d’autre. Seule Anna a une carrière complète au taux plein. Joël a soigné un parent pendant une interruption attestée. Un crédit supplémentaire lui permettrait de compléter sa carrière. Que leur verser ? Puis seul changement, Anna vit avec une personne aisée dont elle ne partage pas nécessairement les revenus. Enfin, si la marge permet soit une nouvelle garantie soit de nouveaux crédits de durée, lequel attend ?",
+      "perte": "Sans ce cas, un droit personnel et un secours familial donnant le même total seraient confondus.",
+      "questions": [
+        {
+          "id": "06.pension.carriere",
+          "question": "Faut-il justifier d’une carrière complète pour recevoir le complément ?",
+          "decideur": "collectivité",
+          "reponses": [
+            {
+              "option": "Anna seule si le seuil de carrière est exigé",
+              "beneficiaire": "Anna",
+              "sacrifice": "Joël manque le seuil malgré les soins"
+            },
+            {
+              "option": "Aider sans condition de carrière",
+              "beneficiaire": "Joël aussi",
+              "sacrifice": "Moins de distinction pour la durée travaillée"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "semaine-trente-deux-heures": {
+              "statut": "Choix ouvert",
+              "motif": "Le temps libéré en emploi laisse le montant du complément et son seuil indéterminés.",
+              "ligne": 194
+            },
+            "retraite-soixante-deux-ans": {
+              "statut": "Choix ouvert",
+              "motif": "Le crédit résiduel pour soin est explicite. Il peut raccourcir la distance au seuil, sans créer un minimum de pension.",
+              "ligne": 230,
+              "portee_explicite": "Reconnaître jusqu’à huit trimestres résiduels pour soins attestés après rapprochement des droits existants."
+            },
+            "vie-active-prolongee": {
+              "statut": "Choix ouvert",
+              "motif": "Le lien à la longévité et les exceptions portent sur l’ouverture, sans décider du plancher.",
+              "ligne": 267
+            },
+            "continuite-emploi-salaire": {
+              "statut": "Choix ouvert",
+              "motif": "La garantie entre emplois est temporaire, sans critère de carrière pour la pension.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+              "repere": "L’Avenir en commun, partie 3, chapitre 1, « Garantir une retraite digne ». « toutes les pensions pour une carrière complète (salarié, indépendant, agriculteur) au niveau du SMIC revalorisé »",
+              "public": "Salariés, indépendants et agriculteurs ayant accompli une carrière complète.",
+              "condition": "Anna a une carrière complète. Joël ne la compléterait qu’après validation de son interruption.",
+              "decision": "Porter la pension d’Anna au moins au SMIC revalorisé si elle est inférieure à ce niveau. L’application du même plancher à Joël dépend de la reconnaissance de sa carrière complète.",
+              "portee": "rapprochement partiel",
+              "limite": "La proposition distingue ce plancher du minimum vieillesse. Elle ne précise ni le crédit pour soin à un parent ni le traitement des revenus du conjoint."
+            }
+          ],
+          "nature": "priorité"
+        },
+        {
+          "id": "06.pension.ressources",
+          "question": "Sur quelles ressources calculer le manque ?",
+          "decideur": "collectivité",
+          "reponses": [
+            {
+              "option": "Ressources personnelles",
+              "beneficiaire": "Anna en couple",
+              "sacrifice": "Moins de concentration sur les foyers les plus pauvres"
+            },
+            {
+              "option": "Ressources du couple",
+              "beneficiaire": "Foyers pauvres",
+              "sacrifice": "Dépendance envers le conjoint"
+            },
+            {
+              "option": "Complément propre puis aide résiduelle au foyer",
+              "beneficiaire": "Carrières complètes et ménages pauvres",
+              "sacrifice": "L’aide résiduelle peut absorber le premier gain"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "semaine-trente-deux-heures": {
+              "statut": "Choix ouvert",
+              "motif": "Le salaire mensuel préservé en activité ne désigne aucune assiette de pension.",
+              "ligne": 194
+            },
+            "retraite-soixante-deux-ans": {
+              "statut": "Choix ouvert",
+              "motif": "Le correctif familial vise le prélèvement, pas le calcul du complément. Les deux assiettes restent possibles.",
+              "ligne": 230
+            },
+            "vie-active-prolongee": {
+              "statut": "Choix ouvert",
+              "motif": "L’épargne portable appartient au salarié. Un complément solidaire pourrait rester familial ou individuel.",
+              "ligne": 267
+            },
+            "continuite-emploi-salaire": {
+              "statut": "Choix ouvert",
+              "motif": "Le revenu de référence avant rupture ne définit pas les ressources d’un foyer retraité.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": [],
+          "nature": "transversale"
+        },
+        {
+          "id": "06.pension.priorite",
+          "question": "Quelle dépense nouvelle attend ?",
+          "decideur": "autorité budgétaire",
+          "reponses": [
+            {
+              "option": "Financer le minimum d’abord",
+              "beneficiaire": "Retraités déjà admissibles",
+              "sacrifice": "Le crédit de soin de Joël attend"
+            },
+            {
+              "option": "Créditer les interruptions d’abord",
+              "beneficiaire": "Aidants",
+              "sacrifice": "Le supplément des petites pensions attend"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "semaine-trente-deux-heures": {
+              "statut": "Choix ouvert",
+              "motif": "Financer les relèves ne classe pas deux dépenses de retraite.",
+              "ligne": 194
+            },
+            "retraite-soixante-deux-ans": {
+              "statut": "Choix ouvert",
+              "motif": "Le crédit de soin prévu ne classe pas les extensions nouvelles face à un plancher.",
+              "ligne": 230
+            },
+            "vie-active-prolongee": {
+              "statut": "Choix ouvert",
+              "motif": "L’épargne et les adaptations de poste n’arbitrent pas entre crédit et garantie.",
+              "ligne": 267
+            },
+            "continuite-emploi-salaire": {
+              "statut": "Choix ouvert",
+              "motif": "La durée du relais de revenu ne fixe aucun ordre pour les crédits de retraite.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": [],
+          "nature": "priorité"
+        }
+      ]
+    },
+    {
+      "id": "06.nuit",
+      "situation": "Deux collègues également qualifiés doivent couvrir une nuit par semaine. L’une aide un parent qui a besoin d’elle cette nuit, l’autre a déjà assuré les dernières nuits. Aucun volontaire. Le planning ordinaire doit être arrêté un mois à l’avance, le service est indispensable. Qui décide et qui vient ? Que change une relève disponible ?",
+      "perte": "Le temps libéré ne révèle ni le pouvoir sur le planning ni la personne qui assume la nuit.",
+      "questions": [
+        {
+          "id": "06.nuit.decision",
+          "question": "Qui arrête le planning ?",
+          "decideur": "organisation du service",
+          "reponses": [
+            {
+              "option": "Accord de l’équipe",
+              "beneficiaire": "Personnel représenté",
+              "sacrifice": "Blocage ou minorité perdante"
+            },
+            {
+              "option": "Décision de la direction après consultation",
+              "beneficiaire": "Service assuré à temps",
+              "sacrifice": "L’équipe perd le dernier mot"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "semaine-trente-deux-heures": {
+              "statut": "Choix ouvert",
+              "motif": "Le contrôle de la charge et la prévenance sont prévus. Ni veto de l’équipe ni dernier mot sur la nuit ne sont attribués.",
+              "ligne": 194,
+              "portee_explicite": "Fixer un délai ordinaire de quatorze jours et associer les personnels de nuit au contrôle de la charge."
+            },
+            "retraite-soixante-deux-ans": {
+              "statut": "Choix ouvert",
+              "motif": "La reconnaissance de soins pour la retraite ne délègue pas la fixation du planning.",
+              "ligne": 230
+            },
+            "vie-active-prolongee": {
+              "statut": "Choix ouvert",
+              "motif": "L’examen contradictoire du poste concerne l’inaptitude, absente ici.",
+              "ligne": 267
+            },
+            "continuite-emploi-salaire": {
+              "statut": "Choix ouvert",
+              "motif": "Le minimum contractuel de jours payés ne donne pas le pouvoir de choisir les nuits.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": [],
+          "nature": "transversale"
+        },
+        {
+          "id": "06.nuit.rotation",
+          "question": "Qui travaille cette nuit ?",
+          "decideur": "responsable du planning ou équipe mandatée",
+          "reponses": [
+            {
+              "option": "Égaliser les tours",
+              "beneficiaire": "Collègue déjà mobilisé",
+              "sacrifice": "L’aidante doit organiser le soin si son tour est dû"
+            },
+            {
+              "option": "Exempter l’aidante",
+              "beneficiaire": "Parent dépendant",
+              "sacrifice": "Le collègue enchaîne les nuits"
+            },
+            {
+              "option": "Échange avec rattrapage",
+              "beneficiaire": "Aidante aujourd’hui",
+              "sacrifice": "La compensation du collègue est différée"
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "semaine-trente-deux-heures": {
+              "statut": "Choix ouvert",
+              "motif": "La relève est organisée, mais si elle manque, rotation et protection restent possibles.",
+              "ligne": 194
+            },
+            "retraite-soixante-deux-ans": {
+              "statut": "Choix ouvert",
+              "motif": "Un droit pour soins en fin de carrière ne dispense pas de la prochaine nuit.",
+              "ligne": 230
+            },
+            "vie-active-prolongee": {
+              "statut": "Choix ouvert",
+              "motif": "Le relevé d’exposition n’ordonne ni rotation ni exemption familiale.",
+              "ligne": 267
+            },
+            "continuite-emploi-salaire": {
+              "statut": "Choix ouvert",
+              "motif": "Les jours garantis ne décident pas lesquels sont nocturnes.",
+              "ligne": 304
+            }
+          },
+          "liens_mesures": [],
+          "nature": "priorité"
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "06.reclassement",
+      "question": "Qui assume l’échec après reconversion sans poste compatible ?",
+      "branches": [
+        "Relais temporaire",
+        "Liquidation dérogatoire sur demande",
+        "Poursuite de l’adaptation"
+      ],
+      "motif": "La contre-épreuve de l’offre compatible est déjà documentée. Pas de nouveau cas tant que ce test est inchangé.",
+      "preuve": "../../pilote/essai31c/06/preuves.md"
+    }
+  ],
+  "synthese": {
+    "constat": "La date de départ, le minimum et le pouvoir sur les nuits sont séparables.",
+    "couverture": "Les soins comptent sous conditions et la charge est contrôlée.",
+    "perte": "Ni garantie de montant ni règle de tour imposée.",
+    "objection": "Un crédit déjà acquis peut effacer l’écart de carrière.",
+    "suite": "Guide et examen réservé du plancher et du reclassement."
+  }
+}

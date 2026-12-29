@@ -1,0 +1,359 @@
+{
+  "theme": "10-securite-maintien-ordre",
+  "situations": [
+    {
+      "id": "10.gares",
+      "situation": "Près de deux gares, des commerçants subissent des intimidations graves. Le même réseau recrute des adolescents en ligne. L’enquête sur ses comptes dépasse les moyens du ressort. Les deux communes ont des besoins comparables et les secours ordinaires sont assurés. L’État peut lancer cette année un seul renfort, parmi quatre projets prêts à démarrer. Les communes proposent une médiation avec les usagers, les forces nationales des patrouilles régulières, les enquêteurs un appui comptable et une association un parcours de sortie pour les jeunes. Que finance-t-il en premier, qui choisit l’action et qui attend ? À part ce crédit, une seule commune peut payer un service supplémentaire. Si elle peut librement le partager, doit-elle le faire ? Reprendre cette dernière décision si les deux communes ont les mêmes moyens.",
+      "perte": "Sans les deux gares, on perdrait la distinction entre affecter le premier renfort national, choisir localement une réponse et partager le supplément d’une commune.",
+      "questions": [
+        {
+          "id": "10.gares.renfort",
+          "question": "Que finance l’État en premier cette année face au réseau qui intimide les commerçants et recrute des mineurs ?",
+          "decideur": "L’État attribue le crédit supplémentaire. Les secours ordinaires continuent.",
+          "nature": "Priorité du premier financement, sans ordre pluriannuel acquis",
+          "reponses": [
+            {
+              "option": "Protéger des heures de patrouille près des gares",
+              "beneficiaire": "Commerçants exposés et voyageurs qui demandent une présence régulière",
+              "sacrifice": "Les équipes perdent en souplesse, les habitants risquent des contacts répétés et les enquêteurs attendent."
+            },
+            {
+              "option": "Soutenir la médiation proposée localement",
+              "beneficiaire": "Usagers qui veulent résoudre des difficultés récurrentes avec le gestionnaire",
+              "sacrifice": "Les médiateurs ne peuvent contraindre le réseau. Le renfort d’enquête est différé."
+            },
+            {
+              "option": "Fournir des spécialistes des comptes à l’enquête",
+              "beneficiaire": "Victimes du réseau et enquêteurs dépourvus de cette expertise",
+              "sacrifice": "Les commerçants ne gagnent pas de présence immédiate et l’enquête peut rester sans issue."
+            },
+            {
+              "option": "Mettre les jeunes recrutés à l’abri et les aider à reprendre leur scolarité",
+              "beneficiaire": "Mineurs exposés aux représailles, y compris ceux qui ont déjà causé du tort",
+              "sacrifice": "Les personnes lésées attendent une réponse et les recruteurs peuvent remplacer les jeunes qui sortent."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "presence-nationale-ciblee": {
+              "statut": "Déduit de la philosophie",
+              "motif": "Si le crédit manque pour assurer des heures utiles dans ces gares exposées, la garantie de présence privilégie les patrouilles sur l’appui comptable. Si ces heures sont déjà assurées ou que les urgences voisines se dégradent, ce classement ne tient plus.",
+              "ligne": 174
+            },
+            "prevention-par-bassin": {
+              "statut": "Déduit de la philosophie",
+              "motif": "Si les communes volontaires, les habitants et le gestionnaire retiennent la médiation, le financement du projet local prime sur une patrouille décidée ailleurs. Si les usagers refusent ou choisissent un aménagement, la demande municipale seule ne tranche rien.",
+              "ligne": 211
+            },
+            "enquetes-patrimoniales-nationales": {
+              "statut": "Prévu explicitement",
+              "motif": "Le texte réserve le prochain euro aux affaires graves dépassant les capacités du ressort. Les intimidations et la complexité des comptes réunissent ces conditions. Le montant saisissable ne fixe pas la priorité.",
+              "ligne": 252
+            },
+            "recours-et-controle-independant": {
+              "statut": "Choix ouvert",
+              "motif": "L’examen extérieur vise une intervention contestée. Il ne départage ni la présence et la médiation, ni l’enquête et la sortie des mineurs.",
+              "ligne": 291
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "10.gares.initiative",
+          "question": "Qui définit le problème à traiter et qui dirige l’action financée ?",
+          "decideur": "L’État décide du crédit. Le choix du problème local, l’organisation des patrouilles et la direction judiciaire sont distincts.",
+          "nature": "Répartition du pouvoir de décision selon le service retenu",
+          "reponses": [
+            {
+              "option": "Confier aux forces nationales l’affectation des heures selon les besoins documentés",
+              "beneficiaire": "Secteurs exposés dont la commune dispose de peu de moyens",
+              "sacrifice": "Les habitants et les directions locales ne maîtrisent pas librement les horaires."
+            },
+            {
+              "option": "Choisir le problème avec les communes volontaires, les habitants et le gestionnaire",
+              "beneficiaire": "Usagers et responsables du site, avec un interlocuteur désigné",
+              "sacrifice": "Un accord local est nécessaire et les prestations peuvent diverger à exposition égale."
+            },
+            {
+              "option": "Confier l’enquête à l’autorité judiciaire avec des spécialistes en appui",
+              "beneficiaire": "Enquêteurs et victimes qui ont besoin d’une expertise rare",
+              "sacrifice": "Le financeur et les élus locaux ne dirigent pas les actes d’enquête."
+            },
+            {
+              "option": "Confier à une association le parcours de sortie avec les jeunes concernés",
+              "beneficiaire": "Adolescents qui demandent une protection durable",
+              "sacrifice": "La protection requiert des partenaires pour le logement et la reprise scolaire. Le projet seul ne garantit pas leur disponibilité."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "presence-nationale-ciblee": {
+              "statut": "Prévu explicitement",
+              "motif": "Police et gendarmerie confrontent gravité, fréquentation et accès aux secours. Le préfet rend compte de l’arbitrage territorial.",
+              "ligne": 178
+            },
+            "prevention-par-bassin": {
+              "statut": "Prévu explicitement",
+              "motif": "Les communes volontaires choisissent la difficulté avec les habitants et les gestionnaires. L’État conserve la réponse aux urgences. Cette règle ne désigne pas encore la médiation.",
+              "ligne": 211
+            },
+            "enquetes-patrimoniales-nationales": {
+              "statut": "Prévu explicitement",
+              "motif": "L’autorité judiciaire dirige l’enquête. Les spécialistes viennent en appui sans donner de pouvoirs judiciaires propres aux analystes civils.",
+              "ligne": 256
+            },
+            "recours-et-controle-independant": {
+              "statut": "Choix ouvert",
+              "motif": "Les élus peuvent demander un examen de pratiques sans choisir l’enquêteur chargé du recours. Cela ne répartit pas les responsabilités entre les porteurs des projets des gares.",
+              "ligne": 291
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "10.gares.partage",
+          "question": "La commune qui peut payer un supplément doit-elle en partager une partie, même si elle refuse ?",
+          "decideur": "Dans la scène, la commune décide librement du partage. Une obligation ou une compensation nationale nécessiterait une décision distincte.",
+          "nature": "Solidarité territoriale, autonomie et différence entre incapacité et refus de financer",
+          "reponses": [
+            {
+              "option": "Exiger une mise en commun partielle à besoin égal si la voisine ne peut payer",
+              "beneficiaire": "Habitants de la commune qui manque de ressources",
+              "sacrifice": "Les contributeurs perdent une partie de leur supplément. Le moyen d’imposer ce partage reste à définir."
+            },
+            {
+              "option": "Laisser la commune conserver les crédits ou partager par accord",
+              "beneficiaire": "Habitants qui veulent maîtriser leur dépense locale",
+              "sacrifice": "La commune voisine dépend du consentement de la mieux dotée."
+            },
+            {
+              "option": "Compenser par des moyens nationaux ou une aide ciblée au projet local",
+              "beneficiaire": "Usagers de la commune pauvre même en cas de refus de sa voisine",
+              "sacrifice": "Les ressources nationales mobilisées manquent ailleurs et le reste à charge peut maintenir un écart."
+            },
+            {
+              "option": "À capacités égales, laisser chaque commune assumer son choix de financer ou non",
+              "beneficiaire": "Collectivité qui finance son service sans devoir payer pour le refus voisin",
+              "sacrifice": "Les habitants de la commune qui renonce peuvent rester moins protégés malgré des besoins égaux."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "presence-nationale-ciblee": {
+              "statut": "Choix ouvert",
+              "motif": "La répartition nationale des patrouilles écarte la richesse communale. Elle ne décide pas si la commune conserve son supplément ou le partage, y compris à moyens égaux.",
+              "ligne": 174
+            },
+            "prevention-par-bassin": {
+              "statut": "Choix ouvert",
+              "motif": "L’aide de l’État prend en compte les besoins et le potentiel financier. Ce financement partiel ne décide ni de la contribution directe de la voisine ni de la compensation d’un refus de payer à moyens égaux.",
+              "ligne": 216
+            },
+            "enquetes-patrimoniales-nationales": {
+              "statut": "Choix ouvert",
+              "motif": "Une expertise nationale peut bénéficier aux deux gares sans que les communes partagent leurs crédits. Garder ou céder le supplément demeure possible.",
+              "ligne": 252
+            },
+            "recours-et-controle-independant": {
+              "statut": "Choix ouvert",
+              "motif": "Le recours demeure accessible même sans participation du maire. Cette garantie ne décide ni du partage volontaire ni d’une contribution obligatoire au service de la commune voisine.",
+              "ligne": 291
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "horizons",
+              "auteur": "Maires d’Horizons, guide publié par Horizons",
+              "millesime": 2026,
+              "url": "https://horizonsleparti.fr/wp-content/uploads/2026/01/Guide-des-Maires-HORIZONS-2026-148x210-V5.pdf",
+              "repere": "Guide des maires 2026, rubrique « Sécurité », p. 7. « déployer avec énergie des solutions mutualisées à l’échelle de l’EPCI »",
+              "public": "Communes dont les moyens limitent l’équipement ou le recrutement de policiers municipaux.",
+              "condition": "Une seule des deux communes peut financer le service supplémentaire et toutes deux peuvent le partager.",
+              "decision": "Organiser la mise en commun à l’échelle de l’intercommunalité lorsque les moyens locaux manquent. Le guide cite les policiers municipaux et les caméras.",
+              "portee": "rapprochement partiel",
+              "limite": "Le guide ne dit pas si la commune capable de payer seule doit partager gratuitement. Il ne fixe pas de règle quand les deux communes ont les mêmes moyens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10.place",
+      "situation": "Après une manifestation sur une place où les incidents contestés se répètent, une personne blessée peine à identifier l’agent intervenu. Elle demande à une permanence extérieure de sauver avant son effacement imminent une vidéo prise par une caméra individuelle. L’image pourrait aussi disculper l’agent. Qui doit agir maintenant et qui décide de la conservation ? Pour l’avenir, la ville peut, dans les limites supposées permises, filmer la place en continu ou s’en abstenir. Des passants y dorment chaque nuit. Que choisir si les images peuvent aider une enquête sans effet préventif établi ? Et si un dispositif ponctuel offrait les mêmes preuves ?",
+      "perte": "Sans la place, obtenir une décision à temps sur une image existante pourrait être confondu avec la création d’images de chaque passant pour un usage futur.",
+      "questions": [
+        {
+          "id": "10.place.effacement",
+          "question": "Qui doit agir avant l’effacement de la vidéo individuelle et qui peut en décider la conservation ?",
+          "decideur": "La permanence reçoit la demande. L’autorité habilitée pour la pièce concernée décide dans le circuit proposé.",
+          "nature": "Accès à un recours, pouvoir de décider et délai réel",
+          "reponses": [
+            {
+              "option": "Transmettre immédiatement à l’autorité habilitée et obtenir une trace de sa décision",
+              "beneficiaire": "Personne blessée et agent qui pourrait être disculpé, même si la mairie ne participe pas",
+              "sacrifice": "La demande seule ne suspend pas l’effacement. Une réponse tardive peut laisser les deux parties sans preuve."
+            },
+            {
+              "option": "Créer un gel provisoire dès le signalement, avant examen par l’autorité habilitée",
+              "beneficiaire": "Les deux parties si la décision ne peut arriver à temps",
+              "sacrifice": "Des images de tiers seraient conservées plus longtemps. Il faudrait établir les pouvoirs, le délai, les accès et le recours."
+            },
+            {
+              "option": "Saisir directement le service compétent sans passer par la permanence",
+              "beneficiaire": "Personne qui connaît le bon interlocuteur et peut le joindre à temps",
+              "sacrifice": "Sans aide extérieure, une erreur d’orientation peut faire perdre la vidéo. Cette voie peut coexister avec la permanence."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "presence-nationale-ciblee": {
+              "statut": "Choix ouvert",
+              "motif": "L’évaluation des contrôles et de l’accueil ne désigne pas qui peut sauver la vidéo. Demande à une autorité ou suspension provisoire restent à définir.",
+              "ligne": 182
+            },
+            "prevention-par-bassin": {
+              "statut": "Choix ouvert",
+              "motif": "Le responsable local oriente les incidents vers le service compétent. Ni son pouvoir sur une caméra individuelle ni un délai de décision avant effacement ne sont établis.",
+              "ligne": 215
+            },
+            "enquetes-patrimoniales-nationales": {
+              "statut": "Choix ouvert",
+              "motif": "Tracer les accès aux pièces d’une affaire financière ne désigne pas qui peut conserver cette vidéo d’intervention. Le régime de la séquence fait défaut.",
+              "ligne": 259
+            },
+            "recours-et-controle-independant": {
+              "statut": "Prévu explicitement",
+              "motif": "Le référent transmet sans délai la demande à l’autorité habilitée, qui décide et accuse traitement. Disponibilité ou effacement sont documentés. Le passage à la permanence ne garantit aucun gel ni décision à temps.",
+              "ligne": 297
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "10.place.captation",
+          "question": "Faut-il filmer la place en continu pour disposer de preuves, même sans effet préventif établi ?",
+          "decideur": "La ville, dans les limites supposées permises par la situation, en tenant compte des personnes de passage et de celles qui dorment sur place.",
+          "nature": "Limite à la collecte en amont et arbitrage entre preuve et anonymat quotidien",
+          "reponses": [
+            {
+              "option": "Filmer en continu si le dispositif est le seul à fournir une preuve utile",
+              "beneficiaire": "Victime sans témoin ou agent accusé à tort",
+              "sacrifice": "Les habitudes des passants et surtout des personnes dormant sur la place sont exposées. Le hors-champ peut tromper."
+            },
+            {
+              "option": "Écarter le suivi permanent même si une preuve unique peut manquer",
+              "beneficiaire": "Personnes dont les déplacements ou les nuits seraient enregistrés",
+              "sacrifice": "Les deux parties peuvent perdre le seul élément qui permettrait de départager les récits."
+            },
+            {
+              "option": "Limiter les prises de vue à certains événements si elles fournissent vraiment les mêmes preuves",
+              "beneficiaire": "Usagers ordinaires, personnes filmées lors de l’incident et enquêteurs",
+              "sacrifice": "Il faut démontrer l’équivalence et encadrer les usages. Les événements imprévus risquent de rester hors champ."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_visions": {
+            "presence-nationale-ciblee": {
+              "statut": "Choix ouvert",
+              "motif": "Suivre l’expérience des personnes contrôlées ne demande ni enregistrement permanent ni dispositif ponctuel. Le moyen de documenter les incidents demeure à choisir.",
+              "ligne": 182
+            },
+            "prevention-par-bassin": {
+              "statut": "Choix ouvert",
+              "motif": "Les usages perdus et le risque d’exclusion des personnes sans domicile doivent être examinés. Cette vigilance ne fixe ni le principe ni les horaires de captation.",
+              "ligne": 248
+            },
+            "enquetes-patrimoniales-nationales": {
+              "statut": "Choix ouvert",
+              "motif": "La limitation du suivi nominatif pour évaluer une affaire ne tranche pas la création d’images de rue pour de futurs incidents. Il manque une décision sur ces usages et leur durée.",
+              "ligne": 264
+            },
+            "recours-et-controle-independant": {
+              "statut": "Choix ouvert",
+              "motif": "Le texte distingue les régimes des caméras et demande d’évaluer nécessité et proportionnalité. Préserver une image existante ne choisit ni la permanence, ni le ponctuel, ni le refus d’équiper la place.",
+              "ligne": 303
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "renaissance",
+              "auteur": "Renaissance",
+              "millesime": 2026,
+              "url": "https://parti-renaissance.fr/nos-ambitions/proteger-notre-tranquillite-en-mettant-les-moyens",
+              "repere": "Programme municipal 2026, ambition 12, sécurité. « déployer des caméras de vidéoprotection intelligentes »",
+              "public": "Communes et usagers des espaces filmés.",
+              "condition": "Les images peuvent aider à identifier les personnes impliquées dans des incidents contestés.",
+              "decision": "Déployer des caméras municipales en invoquant notamment leur utilité pour élucider des faits.",
+              "portee": "rapprochement partiel",
+              "limite": "Le passage ne tranche ni la durée de captation lorsque des personnes dorment sur la place ni le choix entre deux dispositifs aussi probants. La sauvegarde des images de la caméra individuelle reste ouverte."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "10.premier-secours",
+      "motif": "La priorité au lieu sans intervenant capable reste à éprouver à danger comparable. Les deux gares ont déjà des secours ordinaires.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L400"
+    },
+    {
+      "id": "10.palpations",
+      "motif": "Le statut de l’intervenant et la possibilité réelle de refuser un contrôle à l’entrée d’un événement appellent une autre situation.",
+      "preuve": "avis/codex/A/lecture.md#L43"
+    },
+    {
+      "id": "10.confidences",
+      "motif": "Distinguer accompagnement sans plainte, confidentialité et vérifications à partir de témoignages indépendants. Le faible recours ne révèle pas les préférences des victimes.",
+      "preuve": "avis/codex/A/lecture.md#L87"
+    },
+    {
+      "id": "10.identification",
+      "motif": "Un moyen direct de retrouver l’agent et les risques de son exposition restent à examiner indépendamment des caméras.",
+      "preuve": "avis/neon/A/lecture.md#L80"
+    },
+    {
+      "id": "10.effacement-tiers",
+      "motif": "La demande d’effacement d’une personne filmée opposée au besoin de preuve d’une autre ne se réduit pas à une échéance automatique.",
+      "preuve": "avis/codex/A/lecture.md#L139"
+    },
+    {
+      "id": "10.publics-absents",
+      "motif": "L’inclusion des publics hors enquête et le financement de l’aide aux personnes victimes de violences sexuelles restent distincts de la protection des jeunes recrutés.",
+      "preuve": "avis/neon/A/lecture.md#L102"
+    },
+    {
+      "id": "10.urgence",
+      "motif": "L’arbitrage entre rapidité de rétablissement de l’ordre et identification individuelle des intervenants n’est pas testé après coup par la seule vidéo.",
+      "preuve": "avis/neon/A/lecture.md#L91"
+    }
+  ],
+  "synthese": {
+    "constat": "Aux gares, le premier renfort national et le partage communal se décident séparément. Sur la place, sauver une vidéo ne tranche pas le choix de filmer les passants.",
+    "couverture": "Présence selon les besoins, prévention choisie localement, expertise financière et recours indépendant restent distincts. Les deux premières priorités dépendent des heures manquantes et de l’accord local.",
+    "perte": "Les quatre visions laissent ouverts le financement prioritaire de la sortie du trafic, le partage direct des moyens communaux et le filmage permanent. Aucune ne garantit un gel immédiat.",
+    "objection": "Un partage volontaire ou une preuve ponctuelle équivalente peuvent rapprocher les réponses. Les divergences réapparaissent en cas de refus ou de perte de la seule preuve.",
+    "suite": "Vérifier la protection durable des jeunes déjà impliqués, le reste à charge des communes, le délai de décision sur la vidéo et la valeur des preuves ponctuelles."
+  }
+}

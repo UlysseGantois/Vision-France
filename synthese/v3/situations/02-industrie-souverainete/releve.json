@@ -1,0 +1,350 @@
+{
+  "theme": "02-industrie-souverainete",
+  "situations": [
+    {
+      "id": "02.usine",
+      "situation": "Les collectivités ne peuvent équiper qu’un site de production. Deux employeurs indépendants s’engagent ensemble sur le site retenu. Les deux projets créent autant d’emplois supplémentaires et disposent des ressources nécessaires. Aucune extension n’est possible. Dans la vallée prospère, les travaux coûtent moins cher et l’usine ouvrirait plus tôt, mais les riverains refusent le trafic des camions après concertation. Sur le plateau frappé par le chômage, les habitants souhaitent l’usine. Les employeurs y formeraient des demandeurs d’emploi et garantiraient durablement leurs postes. L’eau suffit aujourd’hui mais les prélèvements y font courir un risque grave d’épuisement de la nappe à terme. Quel site financer, quitte à différer les deux projets ? Quelle portée donner aux avis locaux ? Que changerait un procédé qui écarte le risque pour la nappe sans autre changement ?",
+      "perte": "Sans ce cas, on confondrait coût par emploi, accès local à un poste durable et pouvoir de refuser un site pour le trafic ou pour l’eau.",
+      "questions": [
+        {
+          "id": "02.usine.classement",
+          "question": "Comment classer les sites qui restent admissibles à nombre égal de nouveaux emplois ?",
+          "decideur": "Les collectivités qui financent les travaux",
+          "nature": "Critère de choix des investissements collectifs",
+          "reponses": [
+            {
+              "option": "Privilégier le coût public par emploi supplémentaire",
+              "beneficiaire": "Contribuables et salariés qui pourraient commencer plus tôt dans la vallée si son coût total est inférieur",
+              "sacrifice": "Le plateau risque de perdre des embauches durables."
+            },
+            {
+              "option": "Donner la priorité aux chômeurs formés et recrutés sur le plateau",
+              "beneficiaire": "Demandeurs d’emploi du bassin en difficulté",
+              "sacrifice": "Les contribuables paient davantage de travaux et les premières embauches attendent."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_mesures": [],
+          "liens_visions": {
+            "comp-horizontale": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "Les employeurs acceptent les deux terrains. Leur liberté d’investir laisse au financeur le choix entre moindre coût et accès local à l’emploi."
+            },
+            "clusters-facteurs": {
+              "ligne": 284,
+              "statut": "Prévu explicitement",
+              "motif": "Classer par coût public par emploi supplémentaire après examen des ressources, des deux utilisateurs indépendants et de l’extension possible. La seule facture des travaux ne suffit pas à désigner le premier."
+            },
+            "souverainete-ue": {
+              "ligne": 347,
+              "statut": "Choix ouvert",
+              "motif": "Aucun produit critique ni écart de délai de secours entre sites n’est décrit. La pluralité des fournisseurs ne départage pas ces bassins."
+            },
+            "planification-nationale": {
+              "ligne": 433,
+              "statut": "Choix ouvert",
+              "motif": "La production et sa criticité restent inconnues. L’exigence de capacité en France ne départage pas deux territoires français."
+            }
+          }
+        },
+        {
+          "id": "02.usine.riverains",
+          "question": "Le refus des riverains après concertation doit-il écarter la vallée ?",
+          "decideur": "Les collectivités qui financent les travaux et les personnes directement exposées au trafic",
+          "nature": "Pouvoir de décision locale",
+          "reponses": [
+            {
+              "option": "Donner le dernier mot aux personnes exposées",
+              "beneficiaire": "Riverains qui refusent les camions",
+              "sacrifice": "Les personnes des communes voisines perdent une possibilité d’embauche rapide."
+            },
+            {
+              "option": "Maintenir une décision publique motivée après consultation et recours possibles",
+              "beneficiaire": "Habitants du bassin au-delà des seuls riverains",
+              "sacrifice": "Les voisins peuvent subir le trafic contre leur avis."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_mesures": [],
+          "liens_visions": {
+            "comp-horizontale": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "La liberté d’engager un capital ne dit pas qui tranche un désaccord sur la circulation."
+            },
+            "clusters-facteurs": {
+              "ligne": 285,
+              "statut": "Choix ouvert",
+              "motif": "Participation effective, évaluation et recours sont prévus. La portée décisive du refus après concertation reste indéterminée."
+            },
+            "souverainete-ue": {
+              "ligne": 351,
+              "statut": "Choix ouvert",
+              "motif": "Les critères de commande ne précisent ni le périmètre du voisinage ni la force de son avis."
+            },
+            "planification-nationale": {
+              "ligne": 439,
+              "statut": "Choix ouvert",
+              "motif": "Les droits de contrôle de la localisation d’une ligne ne fixent aucun pouvoir pour les voisins du site."
+            }
+          }
+        },
+        {
+          "id": "02.usine.nappe",
+          "question": "Le risque grave d’épuiser la nappe doit-il exclure le plateau malgré le soutien local ?",
+          "decideur": "Les collectivités qui financent les travaux sous réserve des autorisations nécessaires",
+          "nature": "Limite environnementale et intérêts des générations futures",
+          "reponses": [
+            {
+              "option": "Écarter le plateau tant que le risque subsiste",
+              "beneficiaire": "Habitants futurs et autres usagers de l’eau",
+              "sacrifice": "Les chômeurs du plateau attendent un procédé plus sobre. Si la vallée est aussi écartée, les deux ouvertures sont reportées."
+            },
+            {
+              "option": "Mettre ce risque en balance avec les engagements d’emploi si le projet est autorisable",
+              "beneficiaire": "Personnes promises à une formation et un poste durable",
+              "sacrifice": "Les futurs usagers de la nappe portent le risque si le projet est retenu."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+              "repere": "Plan sur l’eau, § 3.2.1, protection des nappes. « aucun prélèvement, aucune activité industrielle ne pourra être accepté sans évaluation indépendante »",
+              "public": "Industriels qui souhaitent prélever de l’eau dans une nappe.",
+              "condition": "Le plateau dispose aujourd’hui d’assez d’eau, avec un risque d’épuisement à terme.",
+              "decision": "Soumettre le projet à une évaluation indépendante avant toute acceptation. Les prélèvements doivent rester dans la limite de ce que la nature reconstitue. Le nouveau procédé reste soumis à évaluation.",
+              "portee": "rapprochement partiel",
+              "limite": "Le texte ne fixe ni seuil de risque acceptable ni règle de sélection entre sites une fois la ressource préservée."
+            }
+          ],
+          "liens_visions": {
+            "comp-horizontale": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "La rentabilité privée ne précise pas le seuil de risque collectif acceptable pour la nappe."
+            },
+            "clusters-facteurs": {
+              "ligne": 285,
+              "statut": "Choix ouvert",
+              "motif": "L’évaluation des risques et la suspension des dossiers incomplets ne définissent pas une règle de refus pour ce danger à terme."
+            },
+            "souverainete-ue": {
+              "ligne": 347,
+              "statut": "Choix ouvert",
+              "motif": "La sécurité des livraisons ne donne ni seuil de prélèvement ni priorité entre l’eau future et l’emploi."
+            },
+            "planification-nationale": {
+              "ligne": 433,
+              "statut": "Choix ouvert",
+              "motif": "Préserver une capacité essentielle ne fixe pas de règle pour accepter ou exclure un site exposé à ce risque."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "02.antiseptique",
+      "situation": "Des hôpitaux achètent des doses d’antiseptique indispensables aux soins. À qualité et continuité égales, une commande groupée coûte moins cher sur la durée. Seuls des lots séparés permettent à de petites entreprises de concourir, avec des preuves de livraison équivalentes. Les deux formules laissent la même décision à l’État. Tous les candidats dépendent d’un même principe actif essentiel dont une interruption prolongée épuiserait les stocks avant l’arrivée d’un secours européen. L’État peut soit constituer immédiatement une réserve couvrant cette interruption, soit financer une ligne en France dont il contrôlerait les équipements et les savoir-faire. Ses intrants sont sécurisés mais son ouverture prendra plusieurs années sans protection supplémentaire entre-temps. Comment organiser l’achat et quelle protection financer ? Que changerait un second fournisseur européen indépendant, capable dès maintenant de couvrir la même interruption à moindre coût que chacune des deux protections ?",
+      "perte": "Sans ce cas, ouvrir la commande aux petites entreprises pourrait passer pour une diversification de l’intrant, et livrer à temps pour une maîtrise de la fabrication.",
+      "questions": [
+        {
+          "id": "02.antiseptique.lots",
+          "question": "À qualité et continuité égales, faut-il payer plus pour permettre aux petites entreprises de concourir ?",
+          "decideur": "Les acheteurs des hôpitaux",
+          "nature": "Accès à la commande publique",
+          "reponses": [
+            {
+              "option": "Diviser la commande et accepter des preuves équivalentes",
+              "beneficiaire": "Petites entreprises capables de répondre à un lot",
+              "sacrifice": "La dépense hospitalière augmente sans garantie de succès des petites entreprises."
+            },
+            {
+              "option": "Grouper la commande si cette formule est autorisée",
+              "beneficiaire": "Hôpitaux qui économisent sur la durée",
+              "sacrifice": "Les petits candidats sont exclus et le marché futur pourrait devenir moins concurrentiel."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_mesures": [],
+          "liens_visions": {
+            "comp-horizontale": {
+              "ligne": 215,
+              "statut": "Choix ouvert",
+              "motif": "Un soutien aux machines des petites entreprises n’établit aucun droit d’accès aux commandes hospitalières."
+            },
+            "clusters-facteurs": {
+              "ligne": 286,
+              "statut": "Choix ouvert",
+              "motif": "L’accès aux licences de recherche des petites entreprises laisse ouverts le groupement et la division des achats."
+            },
+            "souverainete-ue": {
+              "ligne": 421,
+              "statut": "Prévu explicitement",
+              "motif": "Le texte prescrit de diviser les marchés et d’accepter les preuves équivalentes pour préserver l’accès des petites entreprises. Le risque sur le principe actif est commun aux deux formats."
+            },
+            "planification-nationale": {
+              "ligne": 441,
+              "statut": "Choix ouvert",
+              "motif": "Disponibilité, qualité et maintenance proportionnées encadrent les consommables sanitaires, sans départager les deux formats à service égal."
+            }
+          }
+        },
+        {
+          "id": "02.antiseptique.transition",
+          "question": "Faut-il financer la réserve disponible maintenant ou la fabrication française qui prendra plusieurs années ?",
+          "decideur": "L’État qui finance la protection des soins",
+          "nature": "Priorité dans le temps sous contrainte exclusive",
+          "reponses": [
+            {
+              "option": "Constituer immédiatement la réserve adaptée à l’interruption",
+              "beneficiaire": "Patients exposés avant l’ouverture de la ligne",
+              "sacrifice": "Le pays diffère la maîtrise de la fabrication. La réserve est finie."
+            },
+            {
+              "option": "Financer la ligne et ses savoir-faire dès maintenant",
+              "beneficiaire": "Utilisateurs futurs de la capacité contrôlée et équipes de la ligne",
+              "sacrifice": "Les patients restent exposés pendant les travaux. Le contribuable peut financer ensuite une capacité sous-utilisée."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/plans-thematiques/sante",
+              "repere": "Plan santé, § 3.2.12, missions du pôle public. « Assurer une relocalisation de la production de médicaments, principes actifs »",
+              "public": "Pôle public du médicament et établissements dépendant d’un approvisionnement essentiel.",
+              "condition": "La chaîne d’approvisionnement repose sur un principe actif unique. Une rupture peut épuiser les stocks.",
+              "decision": "Confier au même pôle la relocalisation de la production de principes actifs et l’approvisionnement d’une réserve de médicaments essentiels.",
+              "portee": "rapprochement partiel",
+              "limite": "Le classement de l’antiseptique parmi ces médicaments reste à établir. Le plan ne départage pas réserve immédiate et ligne future quand le budget impose un choix. Il ne traite pas du fournisseur européen de secours."
+            }
+          ],
+          "liens_visions": {
+            "comp-horizontale": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "La perte d’une capacité non rentable est acceptée. Ici sa rentabilité est inconnue et la règle ne désigne pas le moyen de protéger les patients."
+            },
+            "clusters-facteurs": {
+              "ligne": 284,
+              "statut": "Choix ouvert",
+              "motif": "Il manque un projet de bassin avec engagements indépendants. Les critères de sélection d’un équipement partagé ne règlent pas l’urgence des soins."
+            },
+            "souverainete-ue": {
+              "ligne": 347,
+              "statut": "Choix ouvert",
+              "motif": "Une réserve répondrait à l’urgence et une ligne pourrait diversifier les sources futures. Aucun ordre de priorité entre les deux horizons n’est fixé."
+            },
+            "planification-nationale": {
+              "ligne": 439,
+              "statut": "Choix ouvert",
+              "motif": "Le défaut de secours européen motive une capacité nationale, mais la comparaison exigée entre réserve, contrat et contrôle ne fixe pas le risque acceptable avant ouverture."
+            }
+          }
+        },
+        {
+          "id": "02.antiseptique.secours",
+          "question": "Un second fournisseur européen indépendant, plus rapide et moins cher, suffit-il pour renoncer à contrôler une ligne ?",
+          "decideur": "L’État qui finance la protection des soins",
+          "nature": "Continuité du service et valeur propre du contrôle",
+          "reponses": [
+            {
+              "option": "S’appuyer sur le second fournisseur si le service attendu est assuré",
+              "beneficiaire": "Patients protégés immédiatement et contribuables",
+              "sacrifice": "L’État ne maîtrise pas les équipements et reste dépendant du contrat."
+            },
+            {
+              "option": "Tenir à la maîtrise des moyens de fabrication même si les livraisons sont assurées",
+              "beneficiaire": "Équipes et usagers futurs qui veulent pouvoir produire sans décision extérieure",
+              "sacrifice": "Le contribuable renonce à la solution de livraison la moins chère. La ligne ne protège pas pendant sa construction."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "sources.md"
+          ],
+          "liens_mesures": [],
+          "liens_visions": {
+            "comp-horizontale": {
+              "ligne": 208,
+              "statut": "Choix ouvert",
+              "motif": "La liberté des investisseurs permet un contrat comme une fabrication rentable. Le comportement attendu de l’État acheteur reste à préciser."
+            },
+            "clusters-facteurs": {
+              "ligne": 280,
+              "statut": "Choix ouvert",
+              "motif": "L’activité d’un équipement collectif peut avoir une valeur locale malgré un secours extérieur. Le texte ne compare pas ces deux services."
+            },
+            "souverainete-ue": {
+              "ligne": 347,
+              "statut": "Déduit de la philosophie",
+              "motif": "Si le besoin est la livraison après défaillance, la pluralité européenne et son délai favorisent le second fournisseur face à une ligne plus lente et coûteuse. Une dépendance commune ou un échec au test de livraison invaliderait cette préférence."
+            },
+            "planification-nationale": {
+              "ligne": 509,
+              "statut": "Choix ouvert",
+              "motif": "Préparer la sortie avec reconversion est explicite pour une ligne détenue si le même service coûte moins cher ailleurs. Le cas précède l’acquisition et ne démontre que la même couverture d’une interruption, sans préciser la durée du service exigé."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "02.priorite-stock",
+      "motif": "La concurrence entre deux usines pour le même stock pose la question des usages essentiels et des salaires menacés. Ici les doses ont un seul usage.",
+      "preuve": "avis/codex/A/lecture.md#L70"
+    },
+    {
+      "id": "02.information",
+      "motif": "La communication des stocks et des dépendances aux personnes exposées reste à définir. Le cas suppose connue la dépendance commune.",
+      "preuve": "avis/neon/A/lecture.md#L47"
+    },
+    {
+      "id": "02.etranger",
+      "motif": "Le sort des salariés des pays fournisseurs et le périmètre de la solidarité dépassent les bénéficiaires décrits.",
+      "preuve": "avis/codex/A/lecture.md#L101"
+    },
+    {
+      "id": "02.capital",
+      "motif": "La décision de financer une machine ou de fermer un site déficitaire exigerait un cas de rentabilité connue. Le diagnostic documente déjà la différence.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L89"
+    }
+  ],
+  "synthese": {
+    "constat": "Des postes en nombre égal peuvent profiter à des publics différents. Plusieurs vendeurs peuvent dépendre d’un seul principe actif.",
+    "couverture": "Le coût public par emploi et l’ouverture des lots sont précisés. Les motifs de refus d’un site et la protection pendant les travaux restent ouverts.",
+    "perte": "Seconde source fiable et contrôle des moyens de produire peuvent se séparer malgré des livraisons identiques.",
+    "objection": "Une capacité française conditionnelle pourrait déjà se justifier si le contrat ne couvre pas toute la durée nécessaire.",
+    "suite": "Préciser le service attendu, le risque admis avant ouverture et la portée des refus locaux avant de juger la nécessité d’une autre orientation."
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "theme": "15-culture-tourisme-amenagement",
+  "situations": [
+    {
+      "id": "15.bourg",
+      "situation": "Un bourg ne peut soutenir qu’un seul projet culturel. Une ouverture supplémentaire de la bibliothèque servirait de nombreux habitués. Des sorties accompagnées avec trajet retour et seconde visite autonome permettraient à un petit groupe sans voiture de la fréquenter enfin. Le troisième projet donnerait aux habitants un atelier de création et une part de la programmation dans la seule halle disponible. Des compagnies y ont réservé des répétitions rémunérées et signé pour jouer leurs œuvres en public. Les travaux détruiraient un décor unique, stable en l’état. Quel projet soutenir à coût égal ? Que changerait un aménagement entièrement réversible ?",
+      "perte": "On perd la différence entre entrer, créer et programmer, ainsi que le conflit qui subsiste entre usages après la sauvegarde du décor.",
+      "questions": [
+        {
+          "id": "15.bourg.projet",
+          "question": "Quel projet financer quand un seul peut aboutir ?",
+          "decideur": "Le bourg, dans le scénario de financement commun.",
+          "nature": "Priorité de dépense",
+          "reponses": [
+            {
+              "option": "Ouvrir davantage la bibliothèque.",
+              "beneficiaire": "Les nombreux habitués.",
+              "sacrifice": "Le groupe sans voiture reste à l’écart et les habitants attendent leur atelier."
+            },
+            {
+              "option": "Organiser les sorties avec retour et seconde visite autonome.",
+              "beneficiaire": "Les habitants qui ne pouvaient venir.",
+              "sacrifice": "Les habitués perdent les heures supplémentaires et l’atelier attend."
+            },
+            {
+              "option": "Aménager la halle pour créer et programmer.",
+              "beneficiaire": "Les habitants qui veulent monter et choisir des spectacles.",
+              "sacrifice": "Les deux projets de bibliothèque attendent et le décor disparaît dans le projet initial."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Prévu explicitement",
+              "motif": "Le service prioritaire réunit première rencontre préparée, trajet de retour et nouvelle visite possible pour les personnes empêchées, malgré leur petit nombre.",
+              "ligne": 179
+            },
+            "creation-travail-diffusion": {
+              "statut": "Choix ouvert",
+              "motif": "Un atelier partagé peut primer sur la fréquentation. La valeur des œuvres et la compatibilité des travaux avec leur préparation restent à apprécier avant de choisir.",
+              "ligne": 218
+            },
+            "priorite-usages-residents": {
+              "statut": "Choix ouvert",
+              "motif": "L’aide aux associations suppose une programmation accessible sur l’année. Son existence et un dommage quotidien à corriger ne sont pas établis.",
+              "ligne": 260
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Choix ouvert",
+              "motif": "Ni l’atelier ni les deux services de bibliothèque ne démontrent un allongement de saison. La solidarité limitée ne les départage pas.",
+              "ligne": 290
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "ps",
+              "auteur": "Parti socialiste",
+              "millesime": 2026,
+              "url": "https://parti-socialiste.fr/wp-content/uploads/2026/06/PS_BataillesCommunes_V4_pages.pdf",
+              "repere": "Nos 10 batailles communes, municipales 2026, p. 32, « Petites villes et communes rurales ». « Soutenir la culture amateur et associative »",
+              "public": "Habitants de petites villes et de communes rurales, associations et artistes amateurs.",
+              "condition": "Les habitants souhaitent créer ensemble dans la halle du bourg.",
+              "decision": "Soutenir les pratiques amateurs et ouvrir des maisons des arts réunissant expositions, artisanat et vie associative. Le guide propose aussi des médiathèques itinérantes.",
+              "portee": "rapprochement partiel",
+              "limite": "Le guide ne confie pas aux habitants la programmation de la halle et ne tranche pas entre les répétitions déjà réservées, le décor unique et l’accès à la bibliothèque."
+            }
+          ]
+        },
+        {
+          "id": "15.bourg.programme",
+          "question": "Qui choisit les spectacles si la halle est aménagée ?",
+          "decideur": "Le bourg et le gestionnaire qui fixent les règles de programmation.",
+          "nature": "Partage du pouvoir culturel",
+          "reponses": [
+            {
+              "option": "Réserver une part des décisions aux habitants, y compris les moins organisés.",
+              "beneficiaire": "Les habitants qui souhaitent produire ou choisir des œuvres.",
+              "sacrifice": "L’équipe artistique cède des créneaux et les groupes organisés peuvent capter la parole."
+            },
+            {
+              "option": "Confier la programmation à l’équipe artistique, après consultation locale.",
+              "beneficiaire": "Les responsables qui peuvent construire une saison cohérente.",
+              "sacrifice": "Les habitants peuvent être entendus sans obtenir de décision."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Choix ouvert",
+              "motif": "Les réservations facilitent la visite. La décision sur les œuvres peut rester professionnelle ou être partagée.",
+              "ligne": 183
+            },
+            "creation-travail-diffusion": {
+              "statut": "Choix ouvert",
+              "motif": "L’indépendance éditoriale du diffuseur public et les critères de sélection des aides ne répartissent pas le pouvoir dans cette halle.",
+              "ligne": 224
+            },
+            "priorite-usages-residents": {
+              "statut": "Choix ouvert",
+              "motif": "Une association peut offrir une saison accessible avec ou sans vote des habitants sur les œuvres.",
+              "ligne": 260
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Choix ouvert",
+              "motif": "Le responsable de la réalisation et le calendrier commercial ne fixent pas la composition du comité artistique.",
+              "ligne": 294
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "15.bourg.decor",
+          "question": "La perte du décor suffit-elle à écarter les travaux ?",
+          "decideur": "Le propriétaire de la halle et le bourg, sous réserve des autorisations nécessaires.",
+          "nature": "Transmission d’un bien irremplaçable",
+          "reponses": [
+            {
+              "option": "Écarter les travaux destructeurs même si le décor est stable.",
+              "beneficiaire": "Les générations qui pourront encore voir le décor.",
+              "sacrifice": "Sans solution réversible, les habitants perdent le seul atelier envisagé."
+            },
+            {
+              "option": "Accepter la transformation si le lieu est irremplaçable pour créer ensemble.",
+              "beneficiaire": "Les habitants sans autre lieu de création.",
+              "sacrifice": "Le décor unique est perdu définitivement."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Choix ouvert",
+              "motif": "La faculté de sauver un édifice public menacé ne dit pas si la modification volontaire d’un décor stable doit être refusée.",
+              "ligne": 185
+            },
+            "creation-travail-diffusion": {
+              "statut": "Choix ouvert",
+              "motif": "Une urgence peut différer un équipement neuf. Ni un veto sur ces travaux ni une permission de détruire ne sont établis.",
+              "ligne": 223
+            },
+            "priorite-usages-residents": {
+              "statut": "Choix ouvert",
+              "motif": "Le lien avec la destination touristique et le financement de la conservation restent à établir. La décision sur la transformation demeure entière.",
+              "ligne": 259
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Choix ouvert",
+              "motif": "La réutilisation et les sauvegardes urgentes sont possibles. Leur articulation face à un décor stable reste à décider.",
+              "ligne": 296
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "15.bourg.repetitions",
+          "question": "Que faire des répétitions réservées si les travaux sont réversibles ?",
+          "decideur": "Le gestionnaire, les compagnies et le bourg selon les engagements pris.",
+          "nature": "Conflit de calendrier et de création",
+          "reponses": [
+            {
+              "option": "Préserver les répétitions à leurs dates et différer l’atelier en cas de conflit.",
+              "beneficiaire": "Les compagnies qui préparent une représentation déjà engagée.",
+              "sacrifice": "Les habitants attendent l’ouverture de l’atelier."
+            },
+            {
+              "option": "Négocier un déplacement si le contrat le permet.",
+              "beneficiaire": "Les participants à l’atelier.",
+              "sacrifice": "Les compagnies assument une réorganisation et le risque de temps perdu."
+            },
+            {
+              "option": "Partager le lieu si les dates et les temps de montage sont compatibles.",
+              "beneficiaire": "Les compagnies et les habitants.",
+              "sacrifice": "Chacun dispose de moins de souplesse pour déplacer ses séances."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Choix ouvert",
+              "motif": "Rendre un lieu praticable suppose qu’il soit disponible. La garantie de visite ne règle pas la priorité entre réservations.",
+              "ligne": 179
+            },
+            "creation-travail-diffusion": {
+              "statut": "Déduit de la philosophie",
+              "motif": "Si la valeur artistique est reconnue et que le chevauchement compromet une diffusion sans solution de report, préserver les répétitions rémunérées plutôt que donner les dates à l’atelier. Des dates équivalentes acceptées par les compagnies ou une œuvre écartée à l’examen retirent ce motif. Aucun droit de priorité contractuel n’est déduit.",
+              "ligne": 222
+            },
+            "priorite-usages-residents": {
+              "statut": "Choix ouvert",
+              "motif": "Une réservation déjà prise ne suffit pas à caractériser une saturation touristique. Maintien ou déplacement négocié restent possibles.",
+              "ligne": 254
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Choix ouvert",
+              "motif": "Les engagements commerciaux conditionnent le soutien au calendrier saisonnier. Aucun ordre entre ces réservations culturelles ne s’ensuit.",
+              "ligne": 295
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    },
+    {
+      "id": "15.festival",
+      "situation": "Une commune littorale peut accueillir un festival supplémentaire en août ou en octobre. Août promet davantage de ventes et d’embauches brèves. À cette date, les files du site bloquent déjà le passage des riverains le matin. Des entrées échelonnées dégageraient la rue au prix de ventes perdues. En octobre, les accès sont libres. Hôtels et compagnies ont signé des contrats pour ouvrir ensemble et prolonger le travail de saisonniers logés sur place. L’eau et les transports suffisent aux deux dates. Quel accueil soutenir et sous quelles conditions ? À date fixée, l’organisateur peut garantir des semaines aux techniciens habituels ou partager les mêmes heures avec des débutants. Qui engager ? Si la rue reste libre en août, que change-t-on ?",
+      "perte": "On confondrait la date qui prolonge le travail, le traitement de la file et le choix des personnes qui obtiennent les heures.",
+      "questions": [
+        {
+          "id": "15.festival.date",
+          "question": "Faut-il accueillir le festival en août ou en octobre ?",
+          "decideur": "La commune pour l’accueil, avec les partenaires du financement pour l’aide.",
+          "nature": "Demande estivale ou prolongation du travail",
+          "reponses": [
+            {
+              "option": "Saisir les ventes du mois d’août.",
+              "beneficiaire": "Les commerces et les candidats à une embauche courte.",
+              "sacrifice": "Les saisonniers perdent la prolongation liée au festival et le passage doit être traité."
+            },
+            {
+              "option": "Soutenir le calendrier commun d’octobre.",
+              "beneficiaire": "Les saisonniers logés et les établissements qui prolongent leur activité.",
+              "sacrifice": "Les commerces renoncent au surcroît de ventes attendu en août."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Choix ouvert",
+              "motif": "Aucun écart d’accès à une première visite ni de trajet de retour ne départage les dates.",
+              "ligne": 179
+            },
+            "creation-travail-diffusion": {
+              "statut": "Choix ouvert",
+              "motif": "Les contrats d’ouverture en octobre ne prouvent pas une différence de préparation payée ni de diffusion artistique entre les dates.",
+              "ligne": 222
+            },
+            "priorite-usages-residents": {
+              "statut": "Choix ouvert",
+              "motif": "Une file peut être traitée en août. Octobre la contourne aussi. La protection de la rue ne départage pas ces deux accueils.",
+              "ligne": 254
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Prévu explicitement",
+              "motif": "Soutenir temporairement l’ouverture commune d’octobre sur engagements signés et travail prolongé, sous contrôle des moyens, des ressources et du revenu annuel. Une rue libre en août ne supprime pas cette priorité.",
+              "ligne": 290
+            }
+          },
+          "liens_mesures": []
+        },
+        {
+          "id": "15.festival.passage",
+          "question": "En août, faut-il échelonner les entrées le matin ?",
+          "decideur": "La commune et le gestionnaire du site dans le scénario.",
+          "nature": "Protection ciblée du passage",
+          "reponses": [
+            {
+              "option": "Échelonner les entrées aux heures de saturation, avec réservation gratuite et places au guichet.",
+              "beneficiaire": "Les riverains et les personnes sans réservation.",
+              "sacrifice": "Les exploitants perdent des ventes et certains visiteurs attendent."
+            },
+            {
+              "option": "Laisser les arrivées libres.",
+              "beneficiaire": "Les visiteurs spontanés et les vendeurs.",
+              "sacrifice": "Les riverains subissent le blocage tant que la file occupe la rue."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Choix ouvert",
+              "motif": "Les créneaux de première visite et de retour ne fixent pas les horaires de l’ensemble des arrivées.",
+              "ligne": 183
+            },
+            "creation-travail-diffusion": {
+              "statut": "Choix ouvert",
+              "motif": "Le suivi des séances réellement assurées ne commande ni échelonnement ni libre arrivée.",
+              "ligne": 248
+            },
+            "priorite-usages-residents": {
+              "statut": "Prévu explicitement",
+              "motif": "Sur le site saturé, traiter l’obstruction aux heures concernées avec réservation gratuite et guichet, malgré les ventes perdues. Libérer les horaires sans saturation.",
+              "ligne": 258
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Choix ouvert",
+              "motif": "Les conditions commerciales et physiques de l’aide laissent le choix de réguler les arrivées estivales.",
+              "ligne": 295
+            }
+          },
+          "liens_mesures": [
+            {
+              "acteur": "lfi",
+              "auteur": "La France insoumise, programme présidentiel de Jean-Luc Mélenchon",
+              "millesime": 2027,
+              "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+              "repere": "Plan ruralité, § 2.5 sur le tourisme. « il ne doit pas se développer au détriment de celles et ceux qui y vivent »",
+              "public": "Communes rurales touristiques, habitants et salariés saisonniers.",
+              "condition": "Si la commune littorale est rurale, les files d’août bloquent déjà la rue empruntée par ses habitants.",
+              "decision": "Coordonner l’accueil touristique avec les déplacements des résidents et les conditions de travail des saisonniers. Échelonner les entrées répondrait au problème de passage identifié en août.",
+              "portee": "rapprochement partiel",
+              "limite": "Le texte ne prescrit ni cet aménagement précis ni une préférence pour octobre après rétablissement du passage. Il ne chiffre pas le poids des semaines supplémentaires garanties."
+            }
+          ]
+        },
+        {
+          "id": "15.festival.heures",
+          "question": "À date et heures fixées, qui obtient les engagements techniques ?",
+          "decideur": "L’organisateur employeur, dans le respect des engagements existants.",
+          "nature": "Prévisibilité individuelle et première entrée dans le métier",
+          "reponses": [
+            {
+              "option": "Garantir les semaines à l’équipe habituelle.",
+              "beneficiaire": "Les techniciens qui veulent ces engagements et en dépendent.",
+              "sacrifice": "Les débutants perdent une possibilité d’entrée."
+            },
+            {
+              "option": "Partager les heures avec de vrais débutants.",
+              "beneficiaire": "Les personnes qui cherchent un premier contrat utile pour poursuivre le métier.",
+              "sacrifice": "Les habituels perdent des semaines garanties et des contrats trop brefs peuvent exclure les moins aisés."
+            }
+          ],
+          "sources": [
+            "preuves.md",
+            "cle.md",
+            "cas.txt"
+          ],
+          "liens_visions": {
+            "garantie-nationale-acces": {
+              "statut": "Choix ouvert",
+              "motif": "Les publics empêchés visés par le service de visite ne définissent aucune préférence entre techniciens.",
+              "ligne": 212
+            },
+            "creation-travail-diffusion": {
+              "statut": "Choix ouvert",
+              "motif": "Un besoin répété sur plusieurs saisons appelle une proposition de continuité ou une justification liée au cycle de production. La répétition du besoin et les titulaires concernés restent à établir.",
+              "ligne": 222
+            },
+            "priorite-usages-residents": {
+              "statut": "Choix ouvert",
+              "motif": "Faciliter le logement ou le passage des salariés ne répartit pas les heures entre une équipe et des débutants.",
+              "ligne": 284
+            },
+            "destinations-emploi-annuel": {
+              "statut": "Choix ouvert",
+              "motif": "Le suivi annuel par salarié ne réserve aucune heure aux techniciens habituels ni aux débutants. Les saisonniers logés ne sont pas identifiés comme cette équipe.",
+              "ligne": 340
+            }
+          },
+          "liens_mesures": []
+        }
+      ]
+    }
+  ],
+  "hors_selection": [
+    {
+      "id": "15.report",
+      "motif": "La possibilité effective de reporter une classe au musée demande une place et un accompagnateur. Cette question d’attribution reste distincte de la réversibilité des travaux.",
+      "preuve": "../../pilote/diagnostic08/themes.md#L580"
+    },
+    {
+      "id": "15.representation",
+      "motif": "Le dernier mot des résidents ou une décision partagée avec agents et saisonniers relève de la représentation locale. Protéger la rue ne désigne pas le corps qui vote.",
+      "preuve": "avis/codex/A/lecture.md#L85"
+    },
+    {
+      "id": "15.collecte",
+      "motif": "La date du festival ne règle ni la charge marginale des déchets ni le choix du payeur. Les observations locales ne suffisent pas à imputer les volumes.",
+      "preuve": "avis/neon/A/lecture.md#L49"
+    },
+    {
+      "id": "15.audiovisuel",
+      "motif": "Un écart d’audience par âge ne suffit pas pour décider de maintenir une émission ou de changer de programmation.",
+      "preuve": "avis/neon/A/lecture.md#L101"
+    },
+    {
+      "id": "15.locations",
+      "motif": "Une file ne documente pas une pénurie de locations longues. Le retour des logements à un usage permanent relève d’un contrôle distinct.",
+      "preuve": "../../../../themes/15-culture-tourisme-amenagement/dossier.md#L254"
+    }
+  ],
+  "synthese": {
+    "constat": "Venir, choisir les œuvres et obtenir du travail sont trois décisions différentes.",
+    "couverture": "Le retour, la préparation rémunérée, le passage en pointe et le travail hors saison ont chacun un appui distinct.",
+    "perte": "Le décor stable, le pouvoir de programmer et les premiers contrats restent à arbitrer.",
+    "objection": "Un lieu partagé ou une équipe mixte peuvent réduire le conflit si dates et heures le permettent.",
+    "suite": "Vérifier les réservations et les revenus individuels avant de proposer une règle d’attribution."
+  }
+}
