@@ -1,0 +1,482 @@
+{
+  "statut": "proposition",
+  "date": "2026-12-30",
+  "phase": "V3-2d",
+  "activation_autorisee": false,
+  "validation_humaine": null,
+  "autorisations": {
+    "modifier_catalogue": false,
+    "modifier_schemas": false,
+    "modifier_site": false,
+    "modifier_scenarios": false,
+    "recalcul_macro": false,
+    "tests_reserves": false,
+    "deploiement": false,
+    "lancer_v3_3": false
+  },
+  "niveau_2_approuve": [],
+  "ajouts_autorises": [],
+  "retraits_autorises": [],
+  "combinaisons_autorisees": [],
+  "vagues_autorisees": [],
+  "documents": [
+    "PROMPT_V3-2d.md",
+    "preparation2d/README.md",
+    "preparation2d/annexe.md",
+    "IMPACTS_V3-1.md",
+    "situations/reference.json",
+    "consolidation2a/arbitrages.json",
+    "consolidation2a/releve.md",
+    "ARBITRAGES_V3-1a.md",
+    "conception2b/impact.md",
+    "consolidation2b2/annexe.md",
+    "consolidation2b2/resultats.json",
+    "reperes/06-niveau-de-vie.md",
+    "prototype2c/bilan-essais.md"
+  ],
+  "base_git": "6716d6f",
+  "relais_git": "7c17ba6",
+  "v3_2c": {
+    "statut": "ouverte",
+    "temoin": "112943b",
+    "version": "illustrée du 30 décembre 2026",
+    "constat": "compréhension en première découverte non vérifiée",
+    "navigation_humaine_verifiee": false,
+    "departage_architectures": false,
+    "empreintes_sha256_lf_sauf_pdf": {
+      "animation.md": "307746db88968bf24f5ffc0622279d7a659c87fcf4b5fd64a7d24d035cd36242",
+      "bilan-essais.md": "199ff661f25bd70e3c4e52bb9be824b4cf8ec5affc9673e308139d8e4ee490cb",
+      "bilan.md": "f6491f92663133d072514d4b3d66f840156022b8c54c107cb807daf7c2907cd3",
+      "commun.py": "70217b560bdd8d0cd67e09113c05629d7bb5983af19b37d82a7cd260858ee8c7",
+      "essai.md": "3cc1dea20fe8cee97541f373acb4306776cf209ddae11224d8d46213ce09056f",
+      "fiche-essais.pdf": "7e1a93e3dba0108a796039ade9cc2d83d872ad1e14edd00c1a89ae04571e31a0",
+      "grille.md": "bea1eaf51d2e2424827171e02303fe00668ab4ec1b0d44839a40216f2760bdd3",
+      "lecture.py": "c55e538ac28cbbd1a59d16b1b3ff65f4f66a5d997868389f5ee2648eb911d6ad",
+      "parcours.md": "94f344677a0c0e46643ce44ce1380a5fd6bbf5ca7b51de074723bf60b543ffe5",
+      "prevention.py": "1c5c332f1b43ef34cef14b6f3b6739df758c648a12c30593534e5d577aba05ee",
+      "protocole.md": "f3998c2f209823f034f470e0402556a2b70b4acaa7b63c6d9f1422c668fb683b",
+      "README.md": "f4f49969971d9453cf1fbad8d04c0e81103e5b26449ede181cfae8f6ae235c58",
+      "recette.mjs": "cf90cf67ded5ff988d3a995abf6afa5a79f233b2595bdfef5c62de547d9cd305",
+      "recette.py": "a65bd1e25653254ac3ea8947fd2b46d4bda89034680231d605777f311bb9e3fa",
+      "repere.py": "b6f5624566b07c7cb42b34f6533bcb7aac020ce6c79821620a2a9cb95fce8bb9",
+      "serveur.py": "a8071ee0417d0f803e7723510dbcfdb2f3e6c5e57b56e8598a9bd23be6d20200",
+      "situations.py": "67a59ec9557e6f57c20ca1c0417c384121d1b65e9c583b8051e81bd5e85e1bc9",
+      "style.css": "243dc75858a2119d79cded722f8d7422fb0c02c73cdd8e68e791c223ceccfcb8",
+      "verifier.py": "02c41c06410a702dc2beac81a86a6e6c795b8d9f4cbee8c5cddb13c235f88a03",
+      "visions.py": "523a48dfc69171580257935543ee34cc45e764f20070cbb3642435d5b10ff8b4"
+    }
+  },
+  "acquis": {
+    "accord_de_principe": "Accord de principe pour une cinquième variante du thème 06 sur la sécurité économique à la retraite.",
+    "REFUS": "guide",
+    "DECOUPAGE": "questions"
+  },
+  "arbitrages_ouverts": [
+    {
+      "id": "06.pension",
+      "objet": "Périmètre de la suite",
+      "choix": null,
+      "motif": null,
+      "recommandation": "A",
+      "options": {
+        "A": "Quatre visions et projet visible hors simulation",
+        "B": "Droit transversal à instruire, seul et par combinaison",
+        "C": "Cinquième vision complète à instruire, exclusivité séparée"
+      },
+      "parametres_a_trancher": {
+        "visibilite": null,
+        "exclusivite": null,
+        "cumul": null,
+        "priorite": null,
+        "unite_de_ressources": null,
+        "eligibilite": null,
+        "age": null,
+        "seuil": null,
+        "pente": null,
+        "financement": null
+      }
+    },
+    {
+      "id": "06.reclassement",
+      "objet": "Responsabilité après échec",
+      "choix": null,
+      "motif": null,
+      "recommandation": "Documenter le reclassement infructueux et refaire le cas avec une offre compatible."
+    },
+    {
+      "id": "01.barrage",
+      "objet": "Portée de la continuité d’exploitation",
+      "choix": null,
+      "motif": null,
+      "recommandation": "Garder un guide séparant titre, commercialisation et eau, à charges et garanties égales."
+    },
+    {
+      "id": "transversal.continuite",
+      "objet": "Portée d’une garantie de relais dans le temps",
+      "choix": null,
+      "motif": null,
+      "recommandation": "Traiter la continuité transversalement et comparer un relais ponctuel à une couverture durable."
+    },
+    {
+      "id": "transversal.entraide",
+      "objet": "Représentation de l’entraide effective hors des liens de parenté",
+      "choix": null,
+      "motif": null,
+      "recommandation": "Traiter transversalement l’entraide hors parenté, sa preuve, le consentement et la possibilité de relève."
+    }
+  ],
+  "estimation_06": {
+    "statut": "[Estimation ordre de grandeur]",
+    "source": "consolidation2b2/resultats.json",
+    "champ": "Droit personnel seul, plein recours, Md€ constants 2026 par an en 2032",
+    "depenses_min_central_max": [
+      5.849159,
+      13.798487,
+      30.738245
+    ],
+    "solde_complet": null,
+    "couts_combines": null,
+    "transfert_budgetaire_autorise": false
+  },
+  "correspondance": "Identité des 72 historiques, sans remplacement ni attribution nouvelle à P1–P4.",
+  "hypotheses_non_activees": {
+    "A": {
+      "variantes": 72,
+      "droit_simulable": false
+    },
+    "B": {
+      "variantes": 72,
+      "contrat_distinct_requis": true
+    },
+    "C": {
+      "variantes": 73,
+      "candidat_non_reserve": "06-travail-retraites/autonomie-retraite",
+      "exclusivite": null
+    }
+  },
+  "plafonds": {
+    "max_nouvelles_variantes_total": 9,
+    "min_nouvelles_variantes_total": 0,
+    "max_themes_niveau_2": 7,
+    "max_themes_a_6_variantes": 2,
+    "min_themes_a_4_variantes": 11,
+    "max_variantes_corpus_total": 81
+  },
+  "maximum_themes_par_vague": 3,
+  "conditions_avant_activation": [
+    "Arbitrage humain de périmètre et instruction autorisée",
+    "Droits, priorités et règles de compatibilité explicites, financement et coûts propres, R1, R3 et R5",
+    "Jury indépendant SOLID pour tout ajout de niveau 2",
+    "Références, dépendances, ventilation et parité des moteurs vérifiées",
+    "Non-régression P1–P4 et retour arrière éprouvé",
+    "Décision humaine explicite d’activation distincte"
+  ],
+  "themes": [
+    {
+      "theme_id": "01-energie-climat",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t01",
+      "historiques": [
+        "renouvellement-nucleaire-en-serie",
+        "dividende-climatique",
+        "contrats-flexibilite",
+        "chaleur-collective-et-eau"
+      ],
+      "choix_conserves": {
+        "P1": "contrats-flexibilite",
+        "P2": "renouvellement-nucleaire-en-serie",
+        "P3": "dividende-climatique",
+        "P4": "chaleur-collective-et-eau"
+      }
+    },
+    {
+      "theme_id": "02-industrie-souverainete",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t02",
+      "historiques": [
+        "comp-horizontale",
+        "clusters-facteurs",
+        "souverainete-ue",
+        "planification-nationale"
+      ],
+      "choix_conserves": {
+        "P1": "souverainete-ue",
+        "P2": "comp-horizontale",
+        "P3": "clusters-facteurs",
+        "P4": "planification-nationale"
+      }
+    },
+    {
+      "theme_id": "03-defense-armee",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t03",
+      "historiques": [
+        "autonomie-haute-intensite",
+        "specialisation-europeenne",
+        "projection-reserve-volontaire",
+        "mobilisation-territoriale-obligatoire"
+      ],
+      "choix_conserves": {
+        "P1": "specialisation-europeenne",
+        "P2": "autonomie-haute-intensite",
+        "P3": "projection-reserve-volontaire",
+        "P4": "mobilisation-territoriale-obligatoire"
+      }
+    },
+    {
+      "theme_id": "04-transports-mobilites",
+      "lecture": "maintien",
+      "source": "consolidation2a/selection.md#t04",
+      "historiques": [
+        "rail-fiable",
+        "route-tarifee",
+        "acces-garanti",
+        "kilometres-electrifies"
+      ],
+      "choix_conserves": {
+        "P1": "kilometres-electrifies",
+        "P2": "route-tarifee",
+        "P3": "acces-garanti",
+        "P4": "rail-fiable"
+      }
+    },
+    {
+      "theme_id": "05-logement-urbanisme",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t05",
+      "historiques": [
+        "choc-offre-georgiste",
+        "service-public-foncier",
+        "subsidiarite-incitative",
+        "sobriete-reallocation"
+      ],
+      "choix_conserves": {
+        "P1": "service-public-foncier",
+        "P2": "choc-offre-georgiste",
+        "P3": "subsidiarite-incitative",
+        "P4": "sobriete-reallocation"
+      }
+    },
+    {
+      "theme_id": "06-travail-retraites",
+      "lecture": "fond_en_attente",
+      "source": "consolidation2a/selection.md#t06",
+      "historiques": [
+        "semaine-trente-deux-heures",
+        "retraite-soixante-deux-ans",
+        "vie-active-prolongee",
+        "continuite-emploi-salaire"
+      ],
+      "choix_conserves": {
+        "P1": "retraite-soixante-deux-ans",
+        "P2": "vie-active-prolongee",
+        "P3": "continuite-emploi-salaire",
+        "P4": "semaine-trente-deux-heures"
+      }
+    },
+    {
+      "theme_id": "07-education-recherche",
+      "lecture": "maintien",
+      "source": "consolidation2a/selection.md#t07",
+      "historiques": [
+        "socle-primaire-garanti",
+        "filieres-scientifiques-nationales",
+        "garantie-territoriale-parcours",
+        "choix-regule-contrats-locaux"
+      ],
+      "choix_conserves": {
+        "P1": "filieres-scientifiques-nationales",
+        "P2": "choix-regule-contrats-locaux",
+        "P3": "garantie-territoriale-parcours",
+        "P4": "socle-primaire-garanti"
+      }
+    },
+    {
+      "theme_id": "08-sante-autonomie",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t08",
+      "historiques": [
+        "reseau-hospitalier-etat",
+        "grande-securite-sociale",
+        "responsabilite-territoriale",
+        "autonomie-choisie"
+      ],
+      "choix_conserves": {
+        "P1": "grande-securite-sociale",
+        "P2": "reseau-hospitalier-etat",
+        "P3": "responsabilite-territoriale",
+        "P4": "autonomie-choisie"
+      }
+    },
+    {
+      "theme_id": "09-justice-prisons",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t09",
+      "historiques": [
+        "execution-penale",
+        "courtes-peines-milieu-ouvert",
+        "stocks-anciens-acces-local",
+        "continuite-educative-sortie"
+      ],
+      "choix_conserves": {
+        "P1": "courtes-peines-milieu-ouvert",
+        "P2": "execution-penale",
+        "P3": "continuite-educative-sortie",
+        "P4": "stocks-anciens-acces-local"
+      }
+    },
+    {
+      "theme_id": "10-securite-maintien-ordre",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t10",
+      "historiques": [
+        "presence-nationale-ciblee",
+        "prevention-par-bassin",
+        "enquetes-patrimoniales-nationales",
+        "recours-et-controle-independant"
+      ],
+      "choix_conserves": {
+        "P1": "recours-et-controle-independant",
+        "P2": "enquetes-patrimoniales-nationales",
+        "P3": "prevention-par-bassin",
+        "P4": "presence-nationale-ciblee"
+      }
+    },
+    {
+      "theme_id": "11-drogues-addictions",
+      "lecture": "maintien",
+      "source": "consolidation2a/selection.md#t11",
+      "historiques": [
+        "dissuasion-patrimoniale-ciblee",
+        "depenalisation-sanitaire-integrale",
+        "monopole-public-cannabis-regule",
+        "voie-associative-subsidiarite"
+      ],
+      "choix_conserves": {
+        "P1": "monopole-public-cannabis-regule",
+        "P2": "dissuasion-patrimoniale-ciblee",
+        "P3": "depenalisation-sanitaire-integrale",
+        "P4": "voie-associative-subsidiarite"
+      }
+    },
+    {
+      "theme_id": "12-fiscalite-finances-publiques",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t12",
+      "historiques": [
+        "consolidation-structurelle-depense",
+        "bascule-production-consommation",
+        "investissement-public-regle-or",
+        "justice-fiscale-capital-transmissions"
+      ],
+      "choix_conserves": {
+        "P1": "investissement-public-regle-or",
+        "P2": "consolidation-structurelle-depense",
+        "P3": "bascule-production-consommation",
+        "P4": "justice-fiscale-capital-transmissions"
+      }
+    },
+    {
+      "theme_id": "13-agriculture-alimentation",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t13",
+      "historiques": [
+        "fiscalite-environnementale-agricole",
+        "transmission-producteurs-autonomes",
+        "plafonds-ecologiques-par-bassin",
+        "service-public-territorial-des-repas"
+      ],
+      "choix_conserves": {
+        "P1": "service-public-territorial-des-repas",
+        "P2": "fiscalite-environnementale-agricole",
+        "P3": "transmission-producteurs-autonomes",
+        "P4": "plafonds-ecologiques-par-bassin"
+      }
+    },
+    {
+      "theme_id": "14-numerique-ia",
+      "lecture": "maintien",
+      "source": "consolidation2a/selection.md#t14",
+      "historiques": [
+        "souverainete-industrielle-numerique",
+        "diffusion-productive-ia",
+        "acces-effectif-aux-droits",
+        "regulation-democratique-des-plateformes"
+      ],
+      "choix_conserves": {
+        "P1": "souverainete-industrielle-numerique",
+        "P2": "diffusion-productive-ia",
+        "P3": "acces-effectif-aux-droits",
+        "P4": "regulation-democratique-des-plateformes"
+      }
+    },
+    {
+      "theme_id": "15-culture-tourisme-amenagement",
+      "lecture": "maintien",
+      "source": "consolidation2a/selection.md#t15",
+      "historiques": [
+        "garantie-nationale-acces",
+        "creation-travail-diffusion",
+        "priorite-usages-residents",
+        "destinations-emploi-annuel"
+      ],
+      "choix_conserves": {
+        "P1": "creation-travail-diffusion",
+        "P2": "destinations-emploi-annuel",
+        "P3": "garantie-nationale-acces",
+        "P4": "priorite-usages-residents"
+      }
+    },
+    {
+      "theme_id": "16-institutions-decentralisation",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t16",
+      "historiques": [
+        "garantie-nationale-de-service",
+        "parlement-de-coalition",
+        "bassins-de-vie-responsables",
+        "pactes-territoriaux-soumis-au-vote"
+      ],
+      "choix_conserves": {
+        "P1": "parlement-de-coalition",
+        "P2": "garantie-nationale-de-service",
+        "P3": "bassins-de-vie-responsables",
+        "P4": "pactes-territoriaux-soumis-au-vote"
+      }
+    },
+    {
+      "theme_id": "17-immigration-integration",
+      "lecture": "clarification",
+      "source": "consolidation2a/selection.md#t17",
+      "historiques": [
+        "maitrise-nationale-des-admissions-et-des-sejours",
+        "protection-europeenne-et-accueil-en-france",
+        "sortie-du-travail-irregulier",
+        "priorite-aux-competences-des-residents"
+      ],
+      "choix_conserves": {
+        "P1": "protection-europeenne-et-accueil-en-france",
+        "P2": "maitrise-nationale-des-admissions-et-des-sejours",
+        "P3": "sortie-du-travail-irregulier",
+        "P4": "priorite-aux-competences-des-residents"
+      }
+    },
+    {
+      "theme_id": "18-europe-politique-etrangere",
+      "lecture": "maintien",
+      "source": "consolidation2a/selection.md#t18",
+      "historiques": [
+        "europe-ouverte",
+        "europe-puissance",
+        "autonomie-strategique-multipolaire",
+        "europe-des-nations"
+      ],
+      "choix_conserves": {
+        "P1": "europe-puissance",
+        "P2": "autonomie-strategique-multipolaire",
+        "P3": "europe-ouverte",
+        "P4": "europe-des-nations"
+      }
+    }
+  ]
+}

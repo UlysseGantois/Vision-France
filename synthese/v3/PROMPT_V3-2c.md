@@ -12,6 +12,8 @@ Vérifier une fois les droits Git, l’état de travail et la base effective. La
 
 ## 1. Chercher les preuves avant de figer les écrans et le test
 
+Appliquer le [complément scientifique](../AGENTS.md). Limiter l’ensemble de la phase à cinq méta-analyses pertinentes au maximum, sans minimum ni synthèse statistique à produire. Les solutions inédites restent testables. Pour le 06, le [repère sur le niveau de vie et le logement](reperes/06-niveau-de-vie.md) peut éclairer la navigation libre après les deux lectures. Préserver les textes et le déroulé de l’expérience.
+
 Faire une recherche bibliographique ciblée en français et en anglais **avant** de choisir le protocole et la présentation des chiffres. Priorité aux questions dont la réponse changerait une décision de conception.
 
 - Comment repérer un malentendu sans orienter la réponse par une relance ?

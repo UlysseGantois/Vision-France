@@ -4,14 +4,16 @@ import json
 from pathlib import Path
 import tomllib
 
+import pytest
+
 from scripts.codex_worker import resolve_routing
 
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_evaluateur_sans_ecriture_ni_recherche():
-    name = "evaluateur-aveugle"
+@pytest.mark.parametrize("name", ["evaluateur-aveugle", "relecteur-citoyen"])
+def test_evaluateur_sans_ecriture_ni_recherche(name):
     config = json.loads((ROOT / "config/codex_routing.json").read_text(encoding="utf-8"))
     profile = tomllib.loads((ROOT / f".codex/agents/{name}.toml").read_text(encoding="utf-8"))
     assert profile["name"] == name

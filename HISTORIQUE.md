@@ -342,3 +342,32 @@ L’[étude hors catalogue](synthese/v3/conception2b/README.md) reconnaît une p
 Le [bilan du 06](synthese/v3/consolidation2b2/README.md) clôt V3-2b. Le jury est favorable au test de lecture sous réserve de précisions, intégrées aux deux textes. Financement et faisabilité restent ouverts.
 Les rejeux, les 108 soldes de test, les 18 manifestes, 48 tests Python ciblés, deux tests web, TypeScript et Vite ont été vérifiés. Les 72 variantes et 72 choix de P1–P4 sont intacts.
 Jalon `bb547d3` sur `a28071d` dans `Visions-France-V3-2b.2.bundle`. Arrêt pour arbitrage humain avant V3-2c, sans test humain ni activation.
+
+### 29 décembre 2026 · Prototype technique V3-2c
+
+Les 244 pages libres donnent accès à 36 cas, 98 questions, 392 lectures, 10 principes, 18 thèmes, 72 visions, 4 scénarios et 127 pièces. Parité de l’entretien isolé vérifiée. Rejeux 0C à 2b.2, 18 manifestes, 164 tests Python ciblés, deux tests web, TypeScript, build temporaire, Playwright et QA validés.
+Prototype `f347f48` sur `df91432`, bilan `84a626c`, depuis `6716d6f`, bundle cumulatif `Visions-France-V3-2c.bundle`. Quatre arbitrages ouverts et 45 fiches fermées. Deux lectures avec une personne connaissant les textes. Aucune première découverte. [Bilan](synthese/v3/prototype2c/bilan.md) pour arbitrage. Arrêt avant V3-2d, phase non close.
+
+### 29 décembre 2026 · Préparation des essais V3-2c
+
+Jalon `9522071` après `bf94935`, dans la livraison cumulative `Visions-France-V3-2c-essais.bundle`.
+Fiche A4 prête. Accès local à `/projet` et à `/` vérifié. Contrôle du prototype réussi.
+Aucune nouvelle séance ni note, premier essai conservé à part. [Bilan d’étape](synthese/v3/prototype2c/bilan-essais.md). Arrêt pour arbitrage avant V3-2d.
+
+
+### 30 décembre 2026 · Relecture citoyenne V3-2c
+
+Livraison locale `112943b` dans `Visions-France-V3-2c-relecture-citoyenne.bundle`, sur la base `6716d6f`.
+Après le retour du porteur, la fiche du 06 présente le principe avant les exemples et explicite les unités et les renoncements. Le profil `relecteur-citoyen` est disponible.
+Aucune nouvelle première découverte ni navigation humaine observée. Phase V3-2c ouverte, aucun GO V3-2d ni activation.
+
+### 30 décembre 2026 · Soumission de la préparation V3-2d
+
+Jalon `dc3f513` après `7c17ba6`, témoin `112943b`, base `6716d6f`, livraison cumulative `Visions-France-V3-2d-preparation.bundle`.
+Les scellés et les rejeux 2b.2 et 2c sont conformes. Les contrôles couvrent 18 thèmes, 72 variantes, 72 choix et ajustements, 72 échéanciers et 109 conditions.
+Validation des 18 manifestes, 47 tests Python ciblés, deux tests web, TypeScript et Vite en temporaire.
+Le choix du 06 et quatre arbitrages restent ouverts. V3-2c ouverte, première découverte non vérifiée. Aucune activation, 45 fiches fermées. Arrêt pour arbitrage humain.
+
+### 30 décembre 2026 · Arbitrage du périmètre V3-2d
+
+Après la remise `04b71a0`, le porteur [retient A pour V3-2](synthese/v3/ARBITRAGES_V3-2d.md). Le complément personnel reste visible hors calcul, les 72 variantes simulables sont conservées et B et C seront réexaminées avant V3-4. Reclassement à documenter, guide des barrages, continuité et entraide transversales sont actés pour V3 sauf élément nouveau. Rejeux 2b.2, 2c et 2d conformes. Essais humains encore ouverts, sans activation ni lancement de V3-3.

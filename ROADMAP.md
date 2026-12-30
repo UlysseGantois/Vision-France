@@ -9,6 +9,8 @@
 
 ## 0. Boussole philosophique de la V3 : indépendance des visions, parcimonie et probité budgétaire
 
+**Recherche scientifique proportionnée.** Appliquer le [complément à la charte](synthese/AGENTS.md) pour les études et protocoles à venir. Une recherche ciblée éclaire les hypothèses contestables et laisse place aux options inédites. Au plus cinq méta-analyses existantes par étude, sans minimum. Le [repère du thème 06](synthese/v3/reperes/06-niveau-de-vie.md) illustre la distinction entre pension, niveau de vie, logement et autonomie individuelle.
+
 Visions France **n'est pas un comparateur ou un catalogue de programmes électoraux**. Par construction ([AGENTS.md](AGENTS.md) § 1), le corpus repose sur des **visions politico-philosophiques cohérentes** déduites par principes premiers (incitations économiques, démographie, physique/énergie, capacités administratives, droit). Les programmes des partis viennent ensuite se projeter dans cet espace — **jamais l'inverse**.
 
 **Décision éditoriale du 29 décembre.** La [méthode](synthese/v3/METHODE_PHILOSOPHIES.md) recherche d’abord les philosophies sans catalogue (0A), les confronte à l’offre anonymisée (0B), puis éprouve leurs réponses à des situations concrètes (0C). Chaque question peut éclairer plusieurs variantes, rester sans catégorie ou signaler une priorité absente. La lecture fonctionne depuis les visions comme depuis les situations. La proximité d’une mesure ne vaut aucune adhésion globale. La campagne prépare les arbitrages sans changer le catalogue.
