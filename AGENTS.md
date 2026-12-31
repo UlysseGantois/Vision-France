@@ -65,6 +65,7 @@ Posture obligatoire pour tous les agents :
   - Limite commune : `max_concurrent_threads_per_session = 6` (vagues de 3 thèmes max recommandées).
 - **Anti-polling (`wait`) :** privilégier l'exécution synchrone ou des attentes longues (`yield_time_ms >= 30000`). **Interdiction** de boucler sur `wait` à `1 ms`, `100 ms` ou `1000 ms`.
 - **1 session = 1 phase claire :** s'arrêter proprement après validation locale (`validate_manifests.py`, `pytest`, build) et fournir un résumé compact avant de passer à la phase suivante dans un nouveau fil.
+- **Continuité documentaire à chaque passe.** Le pilote vérifie si une décision, une preuve nouvelle ou une limite change la suite du travail. Mettre à jour uniquement les documents concernés, en respectant les périmètres d’édition et le rythme des journaux et de la synchronisation de fin de phase. Réserver `AGENTS.md` aux règles durables validées, `ROADMAP.md` aux orientations et conditions de passage, les mandats et passations au périmètre autorisé et aux questions ouvertes. Dater les décisions, renvoyer aux pièces et distinguer proposition, autorisation et résultat vérifié. En cas de divergence entre fils, vérifier la décision à sa source avant de la propager. Préserver les témoins historiques.
 - **Écriture atomique, `uv` exclusif et hygiène Git :**
   - Tout exécuter via `uv run --no-sync` (sans `pip` ni `requirements.txt`).
   - Les gros livrables passent par fichier `.tmp`, validation, puis renommage atomique.

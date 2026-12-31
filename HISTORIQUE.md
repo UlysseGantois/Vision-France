@@ -371,3 +371,23 @@ Le choix du 06 et quatre arbitrages restent ouverts. V3-2c ouverte, première d�
 ### 30 décembre 2026 · Arbitrage du périmètre V3-2d
 
 Après la remise `04b71a0`, le porteur [retient A pour V3-2](synthese/v3/ARBITRAGES_V3-2d.md). Le complément personnel reste visible hors calcul, les 72 variantes simulables sont conservées et B et C seront réexaminées avant V3-4. Reclassement à documenter, guide des barrages, continuité et entraide transversales sont actés pour V3 sauf élément nouveau. Rejeux 2b.2, 2c et 2d conformes. Essais humains encore ouverts, sans activation ni lancement de V3-3.
+
+### 30 décembre 2026 · Pilote de lisibilité V3-2c
+
+[Douze variantes et six questions](synthese/v3/essais2c/lisibilite.md) au jalon `babc572` après `725235d`, dans `Visions-France-V3-2c-lisibilite.bundle` sur `62ea595`.
+Le contrôle en aveugle avec repli Codex a repéré les deux altérations. Deux propositions fidèles, une en réserve, aucune appliquée.
+Vérificateurs 2b.2, 2c et 2d et 18 manifestes conformes. Arrêt pour arbitrage sans généralisation, essais humains ouverts.
+
+### 31 décembre 2026 · Fin de série proposée V3-2
+
+[Bilan et passation](synthese/v3/BILAN_V3-2.md) au jalon `7663308` après `4dad55e`, dans `Visions-France-V3-2c-bilan-final.bundle` sur `62ea595`.
+Dernier retour intégré à la fiche locale du 06. Vingt témoins intacts, Playwright à trois largeurs, vérificateurs 2b.2, 2c et 2d et 18 manifestes conformes.
+Clôture exploratoire à décider, compréhension autonome à vérifier. Option A et 72 variantes inchangées. V3-3 préparée sans lancement ni publication. Reprise des scénarios prévue en fin de V3.
+
+### 31 décembre 2026 · Clôture exploratoire de V3-2 et lancement de V3-3
+
+Le porteur a validé la clôture exploratoire et autorisé le [premier lot du 06](synthese/v3/lot06/README.md). Six lignes examinées, dont le cas de Camille. Contrôles de synthèse et 45 tests ciblés réussis. Vérification humaine et arbitrage attendus avant généralisation. Option A maintenue, aucune activation. Livraison cumulative `Visions-France-V3-3-lot06.bundle` après `8872de7` sur `62ea595`.
+
+### 31 décembre 2026 · Pilote V3-3 sur les thèmes 06, 01 et 18
+
+Après validation des orientations, [trois pages soumises à arbitrage](synthese/v3/vague3/README.md) sur 23 couples ouverts. Deux lectures Neon High, 18 manifestes et 45 tests ciblés conformes. 72 variantes, P1–P4 et option A inchangés. Les 45 fiches restent fermées. Attributions à vérifier, compréhension non observée. Arrêt avant extension et audit macro global, aucune publication. Livraison cumulative `Visions-France-V3-3-pilote-06-01-18.bundle` après `09e20e4` sur `62ea595`.

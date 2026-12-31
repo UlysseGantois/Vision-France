@@ -1,0 +1,71 @@
+.lecture-essai{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start}
+.lecture-essai article{max-width:72ch;min-width:0}
+main:has(.lecture-essai) h1{max-width:34ch}
+.guide{position:sticky;top:1.5rem;margin-top:1.2rem;max-height:calc(100vh - 3rem);overflow:auto;background:var(--paper);font:600 .94rem/1.45 system-ui,sans-serif;z-index:1}
+.guide nav{display:grid;gap:0}
+.guide strong{letter-spacing:.07em;color:var(--muted);font-size:.77rem;text-transform:uppercase;padding:0 0 .75rem 1rem}
+.guide a{display:flex;align-items:center;min-height:44px;padding:.55rem .85rem;border-left:3px solid var(--rule);text-decoration:none}
+.guide a[aria-current]{background:#e5edf8;color:#153b80;border-color:var(--blue);text-decoration:none}
+.guide a:hover{color:var(--blue);text-decoration:underline}
+.guide a:focus-visible{outline-offset:-3px}
+.guide button{width:100%;padding:.75rem .4rem;min-height:48px;color:var(--ink);background:var(--paper);font:inherit;border:0;text-align:left;cursor:pointer}
+.guide button span{font-weight:400;color:var(--muted)}
+.guide button:after{content:"+";float:right}
+.guide button[aria-expanded=true]:after{content:"−"}
+.lecture-essai h2{border-top:1px solid var(--rule);padding-top:1.1em}
+.lecture-essai :is(h2,[id],a:target){scroll-margin-top:1.75rem}
+.lecture-essai h3{margin-top:1.5em}
+.lecture-essai details li{padding-left:.2em}
+.lecture-essai details ul{padding-left:1.15em}
+
+.somme{display:grid;grid-template-columns:fit-content(60%) 1.25rem auto;align-items:center;gap:1rem;margin-top:1rem;font:1rem/1.4 system-ui,sans-serif}
+.somme ul{list-style:none;padding:0;margin:0}
+.somme li{border-left:4px solid var(--teinte);padding-left:.65rem}
+.somme svg{height:100%;width:100%;color:#526a8b}
+.somme strong{font:700 clamp(1.15rem,2.4vw,1.9rem)/1.2 Georgia,serif;letter-spacing:-.02em;color:#173c7a}
+.somme strong small{display:block;font-weight:500;letter-spacing:0;margin-top:.25rem}
+.somme b{display:inline-block}
+@media(max-width:60rem){
+ .lecture-essai{display:block}
+ main:has(.lecture-essai){max-width:72ch}
+ .guide{top:0;margin:0;padding:0;border-block:1px solid var(--rule);max-height:65vh;box-shadow:0 5px 8px -8px #435570}
+ .guide nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .guide nav strong{display:none}
+ .guide button[aria-expanded=false]:not([hidden])+nav{display:none}
+ .lecture-essai :is(h2,[id],a:target){scroll-margin-top:5rem}
+}
+@media(max-width:35rem){
+ .guide nav{grid-template-columns:1fr}
+ .somme{font-size:.89rem;gap:.45rem;grid-template-columns:fit-content(62%) .85rem auto}
+ .somme b{display:block}
+ .somme strong{font-size:1.12rem}
+ .somme li{padding-left:.4rem}
+ .lecture-essai .duo :is(th,td){min-width:0}
+}
+@media print{.guide{display:none}.lecture-essai{display:block}.echelle,table{break-inside:avoid}}
+
+.distribution h4{margin:1.1rem 0 .45rem;font:600 1rem/1.4 system-ui,sans-serif}
+.origine{margin-top:1.1rem;padding-bottom:.9rem;border-bottom:1px solid var(--rule);font:1rem/1.45 system-ui,sans-serif}
+.bornes{display:flex;justify-content:space-between;align-items:end;gap:.45rem;font-size:.92rem;font-weight:650}
+.bornes span:last-child{text-align:right}
+.mesure-aide{display:grid;height:1.8rem;margin:.35rem 0}
+.acquis{background:var(--ink)}
+.quarts{display:grid;grid-template-columns:repeat(4,1fr)}
+.quarts i{background:var(--rust);border-left:2px solid white}
+.quarts i:last-child{background:repeating-linear-gradient(135deg,#fff 0 3px,#c3cddb 3px 5px);outline:1px solid var(--muted);outline-offset:-1px}
+.ecart{width:25%;margin-left:auto;text-align:center;font-size:.9rem;color:var(--muted);font-weight:600}
+.ecart:before{content:"";display:block;height:.35rem;border:solid var(--muted);border-width:0 1px 1px;margin-bottom:.3rem}
+.origine p{margin:.25rem 0}
+.verse{color:var(--rust)}
+.origine .legende{font-size:.9rem;color:var(--muted)}
+@media(max-width:40rem){
+ .bornes{font-size:.84rem}
+ .ecart{font-size:.78rem;line-height:1.25;margin-bottom:.75rem}
+ .origine{font-size:.94rem}
+}
+.comparatif table{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums}
+.comparatif caption{text-align:left;font-weight:bold;margin:1rem 0}
+.comparatif :is(th,td){min-width:0;padding:.6rem .25rem;overflow-wrap:anywhere}
+.comparatif :is(th,td):not(:first-child){text-align:right}
+.comparatif th:first-child{width:41%}
+.lecture-essai :is(#fourchette,#alternatives) li{margin-block:1rem}

@@ -1,5 +1,11 @@
 # V3-2c · Essais courts sur la version illustrée
 
+> **Fin de série proposée le 31 décembre.** Le [bilan des retours](essais2c/bilan.md) et la [note de décision](BILAN_V3-2.md) remplacent la consigne de chercher une prochaine personne. La quatrième version intègre le dernier retour. Conserver ce protocole pour une éventuelle reprise demandée par le porteur.
+
+Avant de remettre une version, appliquer les [règles issues des retours](essais2c/regles-lecture.md), notamment la comparaison des coûts à paramètres constants et la vérification des limites d’une extrapolation nationale. Regrouper les propositions de correction et isoler les décisions de fond.
+
+> **Consigne du porteur du 31 décembre 2026 · Essais itératifs.** Pour les séances suivantes, suivre le [relevé en cours](essais2c/bilan.md) et lancer `uv run --no-sync python -B synthese/v3/essais2c/serveur_essais.py` à la place du serveur historique. Garder l’adresse `/projet` et la fiche d’animation. Après chaque retour, consigner les observations par version, intégrer les améliorations de lecture justifiées et vérifier la nouvelle fiche avant de la montrer. Garder les versions antérieures identifiables et les vingt fichiers du témoin intacts. Rejouer aussi `uv run --no-sync python -B synthese/v3/essais2c/verifier.py`. Ne pas regrouper les réponses à des textes différents comme si les personnes avaient lu la même page. Cette consigne remplace les passages ci-dessous qui imposaient une version unique. Les arbitrages de fond restent au porteur.
+
 Sur demande du porteur, conduire la suite de V3-2c uniquement. L’objectif est de repérer ce qu’une personne découvrant le projet comprend, ce qu’elle confond et ce qu’elle sait retrouver sans aide. Les [décisions du 30 décembre](ARBITRAGES_V3-2d.md) retiennent A pour V3-2. Les essais ne rouvrent pas les quatre orientations validées pour V3. Le réexamen de B et C est prévu avant V3-4.
 
 ## Préparation

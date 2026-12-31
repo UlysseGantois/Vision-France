@@ -1,0 +1,99 @@
+<div class="lecture-essai">
+<aside class="guide" aria-label="Sommaire">
+  <button type="button" aria-controls="rubriques" aria-expanded="false" hidden>Sommaire <span></span></button>
+  <nav id="rubriques" aria-label="Dans cette fiche">
+    <strong>Dans cette fiche</strong>
+    <a href="#proposition">La proposition</a>
+    <a href="#calcul">Le calcul</a>
+    <a href="#conditions">Qui y aurait droit ?</a>
+    <a href="#couples">La vie en couple</a>
+    <a href="#financement">Qui paierait ?</a>
+    <a href="#priorite">Qui attendrait ?</a>
+    <a href="#preuves">Vérifier et contester</a>
+  </nav>
+</aside>
+<article>
+<section id="proposition" tabindex="-1">
+$introduction
+</section>
+<section>
+<h2 id="calcul" tabindex="-1">Quel complément pour Camille ?</h2>
+<p>Camille a 67 ans et touche 900 € de retraite par mois. Commençons par ses seules ressources.</p>
+<p>Le projet utilise <strong>1 200 € par mois comme repère de calcul</strong>. L’écart avec la retraite de Camille est de 300 €. L’Assurance retraite en verserait les trois quarts, soit 225 €.</p>
+$calcul
+<p>Le projet ne garantit donc pas un revenu de 1 200 €. Sans aucune ressource, Camille recevrait 900 € de complément.</p>
+<p class="estimate">Exemples fictifs · [Estimation ordre de grandeur] pour les sommes proposées</p>
+</section>
+<section>
+<h2 id="conditions" tabindex="-1">Qui pourrait demander ce complément ?</h2>
+$conditions
+<p>L’écart avec le repère de 1 200 € est de 156,41 €. Le complément couvrirait les trois quarts de cet écart, soit 117,31 €. Le minimum vieillesse compte une seule fois.</p>
+$minimum
+<p>Le montant du minimum vieillesse peut lui-même dépendre des ressources du couple. Ici, on utilise le montant reçu par cette personne seule.</p>
+<p>$preuve_minimum</p></details>
+</section>
+<section>
+<h2 id="couples" tabindex="-1">La vie en couple</h2>
+<p class="lead">Si une personne touche une petite retraite et que son conjoint gagne bien sa vie, faut-il lui verser une aide à son nom ou donner la priorité au couple qui a le moins pour vivre ?</p>
+<p>Tout dépend de ce qu’on veut protéger. Un revenu personnel peut donner plus d’autonomie. Compter les deux revenus permet de concentrer l’aide sur les foyers les plus modestes.</p>
+<div class="duo">
+<h3>À qui donner la priorité avec le même budget ?</h3>
+<p>Camille touche 900 € par mois et vit avec Alex, qui reçoit 2 000 €. Dans un autre couple, chacun reçoit 1 000 €. <strong>Camille a le plus petit revenu des quatre. L’autre couple a le moins à deux.</strong></p>
+<p>Imaginons que l’État dispose de 525 € par mois pour ces deux couples. Voici deux façons de les répartir.</p>
+<table><caption>Compléments mensuels avant impôt · exemple fictif</caption>
+<thead><tr><th scope="col">Qui reçoit l’aide ?</th><th scope="col">Priorité à la personne</th><th scope="col">Priorité au foyer</th></tr></thead>
+<tbody><tr><th scope="row">Camille et Alex<small>2 900 € à deux</small></th><td>$aide<small>pour Camille</small></td><td>0 €</td></tr>
+<tr><th scope="row">Autre couple<small>2 000 € à deux</small></th><td>$autres<small>150 € chacun</small></td><td>$budget<small>à deux</small></td></tr>
+<tr><th scope="row">Total versé</th><td>$budget</td><td>$budget</td></tr></tbody></table>
+<p>Avec le même budget, verser <strong>225 € à Camille</strong> laisse <strong>225 € de moins à l’autre couple</strong>. Donner 525 € au second couple et 225 € à Camille coûterait 750 €.</p>
+<details><summary>Comment obtenir le même budget dans cet exemple ?</summary>
+<p>Par personne, on couvre les trois quarts de l’écart avec 1 200 € pour chacun des revenus inférieurs à ce montant.</p>
+<p>En doublant simplement le repère pour un couple, on obtient 2 400 €. Camille et Alex dépassent ce montant. L’autre couple recevrait les trois quarts de 400 €, soit 300 €. Il resterait 225 € dans l’enveloppe.</p>
+<p>Pour utiliser les 525 € avec un calcul par foyer, on porte le repère à <strong>2 700 € par couple</strong>. Camille et Alex restent au-dessus. Le second couple reçoit les trois quarts de 700 €, soit 525 €.</p>
+<p>Ce réglage vaut pour ces deux couples fictifs. Il faudrait d’autres données pour égaliser la dépense dans toute la France. $preuve_budget utilise d’autres montants et tient compte du minimum vieillesse.</p></details>
+</div>
+<div class="partage">
+<h3>Pourquoi le partage de l’argent change-t-il la situation de Camille ?</h3>
+<p>Si l’État compte les revenus d’Alex, Camille ne reçoit aucun complément dans notre exemple. Mais quelle part de l’argent d’Alex est réellement à la disposition de Camille ? Le total des revenus du couple ne le dit pas.</p>
+<p>Reprenons le <strong>complément personnel de 225 €</strong>. Supposons qu’Alex paie tout l’impôt du couple, soit 100 € par mois aujourd’hui et 117 € avec l’une des <a href="#financement">hausses envisagées</a>. On suppose le complément non imposé.</p>
+$partage
+<p>Camille pourrait dépenser <strong>$difference de plus</strong> si tout était partagé également. Ce gain vient du partage entre Camille et Alex. Dans les deux cas, l’État verse les mêmes 225 € à Camille et le couple paie le même impôt.</p>
+<details><summary>Retrouver le calcul et essayer un partage partiel</summary>
+<p>Avant partage et après impôt, Camille dispose de 900 € + 225 € = 1 125 € et Alex de 2 000 € − 117 € = 1 883 €. À parts égales, chacun dispose de la moitié de 3 008 €, soit 1 504 €.</p>
+<p>Si chacun mettait seulement 40 % de son argent en commun, puis recevait la moitié du pot commun, Camille disposerait de $part_camille et Alex de $part_alex par mois. On ignore comment le couple s’organiserait.</p></details>
+</div>
+<details id="aides"><summary>Comment les aides qui existent déjà en France tiennent-elles compte du couple ?</summary>
+<p>Le complément présenté ici est à l’étude. Pour décider quels revenus compter, on peut regarder trois aides qui répondent à des besoins différents.</p>
+<ul>
+<li><strong>Minimum vieillesse (Aspa).</strong> Pour un couple qui vit ensemble, on additionne les ressources prises en compte, même avec des comptes séparés. En 2026, le plafond est de 1 620,18 € bruts par mois à deux. Si les 2 900 € de Camille et Alex étaient entièrement retenus, le couple dépasserait ce plafond. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16871?quest0=1&amp;quest1=0&amp;quest2=0">Service Public, 2026</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006753721/2026-10-20">Code de la sécurité sociale, article R815-27, 2026</a></li>
+<li><strong>Allocation aux adultes handicapés (AAH).</strong> Depuis octobre 2023, les nouveaux bénéficiaires ont un calcul individuel. Certains anciens bénéficiaires gardent le calcul en couple tant qu’il leur est plus favorable. <a href="https://www.monparcourshandicap.gouv.fr/actualite/deconjugalisation-de-laah-les-reponses-vos-questions">Mon Parcours Handicap, 2023</a></li>
+<li><strong>Allocation personnalisée d’autonomie (Apa) à domicile.</strong> Pour calculer ce que la personne paie sur son plan d’aide, on divise les ressources du couple par 1,7. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1802">Service Public, consulté en 2026</a></li>
+</ul>
+<p><strong>Et avec un compte joint ?</strong> Chaque titulaire peut en principe utiliser seul l’argent du compte. Cela ne dit ni quelle part des revenus y est déposée, ni comment le couple se répartit les dépenses. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F10412">Service Public, 2026</a></p>
+</details>
+</section>
+<section>
+$impots
+<h3>Un foyer pourrait-il payer plus qu’il ne reçoit ?</h3>
+<p>Oui. Avec la hausse de 17 %, Camille et Alex recevraient 225 € et paieraient 17 € d’impôt supplémentaire par mois. <strong>Le couple gagnerait 208 € par mois</strong> avant tout changement éventuel des autres aides.</p>
+<p>Un autre foyer recevant aussi 225 € par mois, mais payant déjà 20 000 € d’impôt par an, verserait 3 400 € de plus pour 2 700 € reçus. Il perdrait <strong>700 € par an</strong>. La personne aidée pourrait pourtant gagner en autonomie.</p>
+<p class="estimate">Exemples fictifs · 225 € × 12 mois − 17 % de l’impôt annuel initial. $preuve_impot</p>
+$cout
+<details id="gestion"><summary>Quelle part du coût servirait à gérer le complément ?</summary>
+<p>Dans l’hypothèse centrale, environ <strong>$frais millions d’euros par an</strong>, soit $part_frais % du coût total, iraient à la gestion et aux outils informatiques. Ces frais sont déjà inclus dans le total. Ils ne sont pas déduits des 225 € versés à Camille.</p>
+<ul><li>Gestion courante, dont l’accueil, les contrôles et les recours. Pour environ 3,775 millions de personnes, une heure de travail par an à 50 € représenterait près de 189 millions d’euros.</li>
+<li>Investissement informatique. Vingt équipes à un million d’euros par an représenteraient 20 millions d’euros.</li></ul>
+<p>Selon le nombre de personnes et le travail nécessaire, ces deux postes réunis iraient de $bas à $haut millions d’euros par an. Ce sont des hypothèses à vérifier. Certains frais de démarrage, comme la formation, restent à chiffrer.</p>
+<p class="estimate">[Estimation ordre de grandeur] · 2032, euros de 2026 · $preuve_gestion</p></details>
+$recettes
+</section>
+<section>
+$priorite
+</section>
+<section>
+<h2 id="preuves" tabindex="-1">Vérifier et contester</h2>
+$preuves
+<p class="estimate">Visions France · Fiche du 31 décembre 2026 · Lecture libre</p>
+</section>
+</article>
+</div>

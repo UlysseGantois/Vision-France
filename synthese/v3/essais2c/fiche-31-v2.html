@@ -1,0 +1,99 @@
+<div class="lecture-essai">
+<aside class="guide" aria-label="Sommaire">
+  <button type="button" aria-controls="rubriques" aria-expanded="false" hidden>Sommaire <span></span></button>
+  <nav id="rubriques" aria-label="Dans cette fiche">
+    <strong>Dans cette fiche</strong>
+    <a href="#proposition">La proposition</a>
+    <a href="#calcul">Le calcul</a>
+    <a href="#conditions">Qui y aurait droit ?</a>
+    <a href="#couples">La vie en couple</a>
+    <a href="#financement">Qui paierait ?</a>
+    <a href="#priorite">Qui attendrait ?</a>
+    <a href="#preuves">Vérifier et contester</a>
+  </nav>
+</aside>
+<article>
+<section id="proposition" tabindex="-1">
+$introduction
+</section>
+<section>
+<h2 id="calcul" tabindex="-1">Quel complément pour Camille ?</h2>
+<p>Camille a 67 ans et touche 900 € de retraite par mois. Commençons par ses seules ressources.</p>
+<p>Pour calculer l’aide, l’État comparerait la retraite de Camille à un <strong>seuil de 1 200 € par mois</strong>. L’Assurance retraite verserait les trois quarts de l’écart.</p>
+$calcul
+<p>Les 1 200 € servent au calcul. Le projet ne garantit pas cette somme. Sans aucune ressource, Camille recevrait 900 € de complément.</p>
+<p class="estimate">Exemples fictifs · [Estimation ordre de grandeur] pour les sommes proposées</p>
+</section>
+<section>
+<h2 id="conditions" tabindex="-1">Qui pourrait demander ce complément ?</h2>
+$conditions
+<p>L’écart avec le repère de 1 200 € est de 156,41 €. Le complément couvrirait les trois quarts de cet écart, soit 117,31 €. Le minimum vieillesse compte une seule fois.</p>
+$minimum
+<p>Le montant du minimum vieillesse peut lui-même dépendre des ressources du couple. Ici, on utilise le montant reçu par cette personne seule.</p>
+<p>$preuve_minimum</p></details>
+</section>
+<section>
+<h2 id="couples" tabindex="-1">La vie en couple</h2>
+<p class="lead">Pour aider les personnes qui ont une petite retraite, l’État doit-il compter l’argent de leur conjoint, même si elles ne peuvent pas s’en servir ?</p>
+<div class="duo">
+<h3>À qui donner la priorité avec le même budget ?</h3>
+<p>Camille touche 900 € par mois et Alex 2 000 €, soit 2 900 € à deux. Claude et Dominique touchent 1 000 € chacun, soit 2 000 € à deux.</p>
+<p><strong>Camille a le plus petit revenu personnel. Claude et Dominique ont le moins à deux.</strong> Imaginons que l’État dispose de 525 € par mois pour ces deux couples.</p>
+<table><caption>Compléments mensuels avant impôt · exemple fictif</caption>
+<thead><tr><th scope="col">Qui reçoit l’aide ?</th><th scope="col">Priorité à la personne</th><th scope="col">Priorité au foyer</th></tr></thead>
+<tbody>${seuils}<tr><th scope="row">Camille et Alex<small>2 900 € à deux</small></th><td>$aide<small>pour Camille</small></td><td>0 €</td></tr>
+<tr><th scope="row">Claude et Dominique<small>2 000 € à deux</small></th><td>$autres<small>150 € chacun</small></td><td>$budget<small>à deux</small></td></tr>
+<tr><th scope="row">Total versé</th><td>$budget</td><td>$budget</td></tr></tbody></table>
+<p>À budget égal, les <strong>225 € versés à Camille</strong> sont autant de moins pour Claude et Dominique. Leur verser 525 € et donner aussi 225 € à Camille coûterait 750 €.</p>
+<details><summary>Comment obtenir le même budget dans cet exemple ?</summary>
+<p>Par personne, on couvre les trois quarts de l’écart avec 1 200 € pour chacun des revenus inférieurs à ce montant.</p>
+<p>En doublant simplement le repère pour un couple, on obtient 2 400 €. Camille et Alex dépassent ce montant. Claude et Dominique recevraient les trois quarts de 400 €, soit 300 €. Il resterait 225 € dans l’enveloppe.</p>
+<p>Pour utiliser les 525 € avec un calcul par foyer, on porte le repère à <strong>2 700 € par couple</strong>. Camille et Alex restent au-dessus. Claude et Dominique reçoivent les trois quarts de 700 €, soit 525 €.</p>
+<p>Ce réglage vaut pour ces deux couples fictifs. Il faudrait d’autres données pour égaliser la dépense dans toute la France. $preuve_budget utilise d’autres montants et tient compte du minimum vieillesse.</p></details>
+</div>
+<h3>Qui risque de passer à côté de l’aide ?</h3>
+<p><strong>En comptant les deux revenus,</strong> l’État ne verserait rien à Camille. Si Camille ne peut pas utiliser l’argent d’Alex, il ne lui reste pourtant que 900 € par mois, moins que Claude ou Dominique avant l’aide.</p>
+<p><strong>En comptant les revenus séparément,</strong> l’État verserait 225 € à Camille même si les deux revenus sont entièrement partagés. Dans ce cas, Camille dispose déjà de <strong>1 450 €</strong> avant l’aide et avant impôt, soit la moitié de 2 900 €. Une personne seule qui dispose de 1 200 € ne recevrait rien.</p>
+<p>Le partage change ce que Camille peut utiliser. À revenus inchangés, il ne change pas le montant calculé par l’État. Quel risque vous paraît le plus grave, laisser une personne dépendre de son conjoint ou donner moins à un foyer plus modeste ?</p>
+<details id="aides"><summary>Comment les aides qui existent déjà en France tiennent-elles compte du couple ?</summary>
+<p>Le complément présenté ici est à l’étude. Pour décider quels revenus compter, on peut regarder trois aides qui répondent à des besoins différents.</p>
+<ul>
+<li><strong>Minimum vieillesse (Aspa).</strong> Pour un couple qui vit ensemble, on additionne les ressources prises en compte, même avec des comptes séparés. En 2026, le plafond est de 1 620,18 € bruts par mois à deux. Si les 2 900 € de Camille et Alex étaient entièrement retenus, le couple dépasserait ce plafond. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16871?quest0=1&amp;quest1=0&amp;quest2=0">Service Public, 2026</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006753721/2026-10-20">Code de la sécurité sociale, article R815-27, 2026</a></li>
+<li><strong>Allocation aux adultes handicapés (AAH).</strong> Depuis octobre 2023, les nouveaux bénéficiaires ont un calcul individuel. Certains anciens bénéficiaires gardent le calcul en couple tant qu’il leur est plus favorable. <a href="https://www.monparcourshandicap.gouv.fr/actualite/deconjugalisation-de-laah-les-reponses-vos-questions">Mon Parcours Handicap, 2023</a></li>
+<li><strong>Allocation personnalisée d’autonomie (Apa) à domicile.</strong> Pour calculer ce que la personne paie sur son plan d’aide, on divise les ressources du couple par 1,7. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1802">Service Public, consulté en 2026</a></li>
+</ul>
+<p><strong>Et avec un compte joint ?</strong> Chaque titulaire peut en principe utiliser seul l’argent du compte. Cela ne dit ni quelle part des revenus y est déposée, ni comment le couple se répartit les dépenses. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F10412">Service Public, 2026</a></p>
+$vie_commune
+</details>
+</section>
+<section>
+$impots
+<h3>Un foyer pourrait-il payer plus qu’il ne reçoit ?</h3>
+<p>Oui, si l’aide est calculée pour une personne et l’impôt pour les deux. Imaginons un couple marié qui déclare ses revenus en commun. Une personne de 67 ans remplit les conditions et n’a que 900 € de ressources par mois. Son conjoint a des revenus élevés.</p>
+<p>Avec la règle individuelle, cette personne recevrait 225 € par mois, soit <strong>2 700 € par an</strong>. Si le couple paie déjà 20 000 € d’impôt par an, la hausse de 17 % lui coûterait <strong>3 400 € de plus</strong>. Le couple perdrait donc <strong>700 € par an</strong>, même si la personne qui reçoit l’aide gagne en autonomie.</p>
+<details id="impot-commun"><summary>Comment un couple pourrait-il payer 20 000 € d’impôt et recevoir cette aide ?</summary>
+<p>Dans cet exemple distinct de celui de Camille et Alex, l’essentiel du revenu imposable vient du conjoint. On suppose que le complément lui-même n’est pas imposé et que les autres aides restent inchangées.</p>
+<p>À titre d’illustration, prenons un couple imposé à deux parts, sans réduction ni crédit d’impôt, avec 112 640 € de revenu net imposable annuel à deux. Cela donne 56 320 € par part. Avec le barème 2026 sur les revenus de 2025, les premiers 11 600 € de chaque part ne sont pas imposés.</p>
+<p>Par part, 17 979 € sont imposés à 11 % et 26 741 € à 30 %. On obtient 1 977,69 € + 8 022,30 €, soit 9 999,99 €. Pour deux parts, l’impôt arrondi atteint 20 000 €.</p>
+<p>La hausse envisagée porterait sur l’impôt déjà dû. Le calcul du complément dépendrait des ressources propres du bénéficiaire. Si on retenait les revenus du couple comme dans le tableau, ce foyer aux revenus élevés ne recevrait rien.</p>
+<p class="estimate">[Estimation ordre de grandeur] · Exemple fictif au barème 2026, sans préjuger du barème futur. <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2705">Service Public, quotient familial du couple, 2026</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1419">Service Public, barème 2026</a> · $preuve_impot</p>
+</details>
+$cout
+<details id="gestion"><summary>Quelle part du coût servirait à gérer le complément ?</summary>
+<p>Dans l’hypothèse centrale, environ <strong>$frais millions d’euros par an</strong>, soit $part_frais % du coût total, iraient à la gestion et aux outils informatiques. Ces frais sont déjà inclus dans le total. Ils ne sont pas déduits des 225 € versés à Camille.</p>
+<ul><li>Gestion courante, dont l’accueil, les contrôles et les recours. Pour environ 3,775 millions de personnes, une heure de travail par an à 50 € représenterait près de 189 millions d’euros.</li>
+<li>Investissement informatique. Vingt équipes à un million d’euros par an représenteraient 20 millions d’euros.</li></ul>
+<p>Selon le nombre de personnes et le travail nécessaire, ces deux postes réunis iraient de $bas à $haut millions d’euros par an. Ce sont des hypothèses à vérifier. Certains frais de démarrage, comme la formation, restent à chiffrer.</p>
+<p class="estimate">[Estimation ordre de grandeur] · 2032, euros de 2026 · $preuve_gestion</p></details>
+$recettes
+</section>
+<section>
+$priorite
+</section>
+<section>
+<h2 id="preuves" tabindex="-1">Vérifier et contester</h2>
+$preuves
+<p class="estimate">Visions France · Fiche du 31 décembre 2026 · Deuxième version · Lecture libre</p>
+</section>
+</article>
+</div>

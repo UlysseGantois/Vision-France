@@ -1,0 +1,26 @@
+# V3-2c · Essai de relecture sur le logement, la santé et la fiscalité
+
+**Mandat facultatif, à exécuter sur demande du porteur.** Déterminer ce que la relecture automatisée sait corriger fidèlement et quelles décisions méritent encore l’attention du porteur. Une seule passe sur les thèmes 05, 08 et 12, en parallèle des [essais humains](PROMPT_V3-2c-essais.md). Arrêt au bilan.
+
+## Partir de ce qui existe
+
+Lire la [charte](../../AGENTS.md), le [journal courant](../../CURRENT_PHASE_DEV.md), les [décisions V3-2d](ARBITRAGES_V3-2d.md) qui font foi sur la proposition archivée, le [retour du porteur](prototype2c/bilan-essais.md) et les [consignes du relecteur](../../.agents/agents/relecteur-citoyen.md). Vérifier une fois la base et les droits Git. Le commit local `62ea595` reprend le contenu de la livraison `a7587e8` sous un autre identifiant.
+
+Comparer les quatre visions de chaque thème telles qu’elles se présentent dans [le lecteur web](../../web/src/Reader.tsx) et dans [le prototype](prototype2c/visions.py). Distinguer les niveaux [Essentiel, Approfondir et Expert](../../web/DESIGN_SPEC.md), les [aides déjà disponibles](../../web/src/Amounts.tsx) et les différences entre supports. Indiquer ce qui a été observé à l’écran et ce qui est déduit du code. Ne pas attribuer au site un défaut propre au prototype.
+
+## Essai borné
+
+1. **Repérer les écarts.** Pour les douze variantes, relever automatiquement les passages de `arbitrages_et_perdants` repris par `Profiles` et ceux accessibles en détail. Vérifier si l’idée figure déjà ailleurs au premier niveau. Laisser en détail ce qui ne change pas la décision. Examiner notamment qui supporte une perte, sous quelle condition et avec quel degré de certitude. Comparer les quatre visions à exigence égale. Conserver les extractions comme travail temporaire.
+2. **Comparer les situations.** Utiliser les six questions principales de la [sélection](consolidation2a/selection.md). Pour `05.familles.besoin`, `08.rappel.temps` et `12.centre.priorite`, vérifier si les motifs et les liens déjà affichés par [le prototype](prototype2c/situations.py) expliquent ce qui change malgré quatre réponses ouvertes. Ne jamais fabriquer de différence ou de priorité. Utiliser `05.gare.refus`, `08.courses.accord` et `12.legs.supplement` pour vérifier que les engagements explicites et les déductions conditionnelles restent distincts.
+3. **Proposer au plus une correction par thème**, sans quota. Préférer un extrait existant ou un changement d’ordre quand cela suffit. Si une phrase doit changer, montrer l’avant, l’après, la source précise et le contresens évité. Garder l’objectif, le mécanisme, le perdant concret, le prix ou le renoncement, les conditions déterminantes et l’incertitude. Une aide au vocabulaire ne doit pas masquer une perte. Un chiffre arrondi ne doit jamais changer le résultat. Vérifier la lisibilité du principe avant l’exemple.
+4. **Éprouver le contrôle indépendant.** Préparer des extraits anonymisés quant à leur origine rédactionnelle. Mélanger les propositions à des témoins temporaires, un passage fidèle inchangé et deux altérations délibérées, l’une effaçant un perdant et l’autre transformant une possibilité en droit garanti. Conserver la clé à part. Donner au contrôleur les sources et les extraits sans le corrigé, le mandat complet ni les justifications de l’auteur. Demander ce qu’autorise chaque source et le passage précis qui justifie une objection. Ne jamais intégrer les altérations aux contenus du projet.
+
+Utiliser le [routage existant](../../config/codex_routing.json) et le [§ 4 du mandat V3-2d](PROMPT_V3-2d.md). Le relecteur diagnostique, l’orchestrateur prépare les corrections, un regard indépendant contrôle la fidélité en contexte séparé. Privilégier Gemini Neon pour un texte Codex, sinon déclarer le repli et ses limites. Regrouper les cas. Aucun nouveau profil, jury ou cycle de réécriture.
+
+## Décision attendue
+
+Livrer uniquement une courte note dans `synthese/v3/essais2c/lisibilite.md`, séparée des observations humaines. Commencer par les décisions à soumettre au porteur, trois au plus. Pour le reste, distinguer les vérifications reproductibles, les corrections rédactionnelles fidèles proposées et les points où seule une observation de lecteur peut lever le doute. Montrer un extrait laissé intact et pourquoi. Signaler les altérations détectées, les omissions et les fausses alertes. Toute altération manquée exclut une délégation autonome sur ce type de risque. Même un essai réussi ne démontre ni la compréhension du public ni la fiabilité sur les 72 variantes.
+
+Si une observation humaine arrive, la traiter séparément selon le mandat des essais. Un test du 06 peut suggérer une difficulté à rechercher ailleurs. Il ne valide pas les trois autres thèmes.
+
+Vérifier les références de la note, le périmètre du diff et les témoins via [le vérificateur de préparation](preparation2d/verifier.py). Respecter les règles de livraison et de journalisation du dépôt. Conserver intacts le prototype, les dossiers, les manifestes, les 392 statuts, les scellés, les scénarios, le catalogue, les schémas et le site. Les 45 fiches réservées restent fermées. Aucune publication, généralisation, modification de la méthode des essais ou ouverture de V3-3.
