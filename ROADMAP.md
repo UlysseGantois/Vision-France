@@ -1,6 +1,6 @@
 # Visions France V3 · Roadmap, Pré-requis R1–R7 & Architecture Multi-Agents
 
-> **31 décembre 2026 · V3-3 en attente d’arbitrage.** Après la [clôture exploratoire de V3-2](synthese/v3/BILAN_V3-2.md) et le [pilote 06, 01 et 18](synthese/v3/vague3/README.md), les deux chantiers ont remis le [prototype B1 et le cas fiscal](synthese/v3/b1/README.md) et l’[audit interne](synthese/v3/audit_comptes/rapport.md). Les attributions, les corrections de référence et l’extension restent à décider. Option A maintenue, B/C ouvert. [Passation](synthese/v3/PASSATION_PILOTAGE_V3-3.md).
+> **31 décembre 2026 · V3-3 en attente d’arbitrage.** Le [prototype B1](synthese/v3/b1/README.md) et l’[audit interne](synthese/v3/audit_comptes/rapport.md) sont remis. La [calibration humaine](synthese/v3/CALIBRATION_V3-3_RESULTATS.md) est terminée sur quatre cas. Les [deux fils proposés](synthese/v3/PROMPT_V3-3-apres-calibration.md) et toute extension attendent arbitrage. Option A maintenue, B/C ouvert. [Passation](synthese/v3/PASSATION_PILOTAGE_V3-3.md).
 >
 > **[De la V1 à la V4](#trajectoire-versions)** — En fin de V3, reprendre les variantes et les quatre scénarios avec une méthode de lecture et des composants React communs. En V4, offrir deux points de départ, « Partir des visions possibles » et « Partir de ma vision ».
 

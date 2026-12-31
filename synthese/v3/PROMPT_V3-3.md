@@ -2,7 +2,7 @@
 
 **31 décembre 2026 · Arrêt après les chantiers A et B.** Le [pilote](vague3/README.md) a été suivi des [deux travaux parallèles](PROMPT_V3-3-B1-comptes.md). [Bilan B1](b1/README.md) · [Audit interne](audit_comptes/rapport.md) · [Passation](PASSATION_PILOTAGE_V3-3.md).
 
-**Reprise.** Attendre l’arbitrage sur la calibration humaine, les corrections et l’extension. Les attributions restent à vérifier. Les objectifs généraux ci-dessous ne valent pas autorisation de modifier les références, d’étendre la collecte ou de lancer V3-4.
+**Reprise.** La [calibration du porteur](CALIBRATION_V3-3_RESULTATS.md) est terminée. Attendre l’arbitrage sur les [deux fils proposés](PROMPT_V3-3-apres-calibration.md). Aucune autorisation de modifier les flux de référence, d’étendre la collecte ou de lancer V3-4.
 
 ## Résultat recherché
 
