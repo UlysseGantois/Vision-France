@@ -1,8 +1,8 @@
 # V3-3 · Consolider les correspondances et les comptes
 
-**31 décembre 2026 · Arrêt après le [pilote 06, 01 et 18](vague3/README.md).** Le porteur a validé les orientations après le premier lot et autorisé la correction du 06 et cette seule vague selon le [mandat complémentaire](PROMPT_V3-3-pilote-06-01-18.md). Les attributions restent à vérifier humainement. [Journal](../../CURRENT_PHASE_DEV.md) · [Feuille de route](../../ROADMAP.md) · [Passation](PASSATION_PILOTAGE_V3-3.md).
+**31 décembre 2026 · Arrêt après les chantiers A et B.** Le [pilote](vague3/README.md) a été suivi des [deux travaux parallèles](PROMPT_V3-3-B1-comptes.md). [Bilan B1](b1/README.md) · [Audit interne](audit_comptes/rapport.md) · [Passation](PASSATION_PILOTAGE_V3-3.md).
 
-**Reprise.** Attendre une décision explicite sur la méthode et les attributions. Les travaux généraux décrits ci-dessous restent hors autorisation, notamment les autres thèmes et l’audit macro global.
+**Reprise.** Attendre l’arbitrage sur la calibration humaine, les corrections et l’extension. Les attributions restent à vérifier. Les objectifs généraux ci-dessous ne valent pas autorisation de modifier les références, d’étendre la collecte ou de lancer V3-4.
 
 ## Résultat recherché
 

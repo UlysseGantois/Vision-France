@@ -16,7 +16,7 @@ from preparation2d.verifier import lire
 THEME = "06-travail-retraites"
 PARTITION = RACINE / "politique/v3/partition_gelee_v3.json"
 CAS = V3 / "situations" / THEME
-PAGES = ("README.md", "preuves.md", "sources.md", "controle.md")
+PAGES = ("README.md", "noe.md", "preuves.md", "sources.md", "controle.md")
 
 
 def empreinte(fichier):

@@ -1,6 +1,6 @@
 # Comment vérifier ce que Camille pourrait recevoir ?
 
-[Retour à la décision](README.md) · [Sources datées](sources.md) · [Entrer par une vision](#visions)
+[Le minimum de Camille](README.md) · [Le départ de Noé](noe.md) · [Sources datées](sources.md) · [Entrer par une vision](#visions)
 
 <a id="mesures"></a>
 

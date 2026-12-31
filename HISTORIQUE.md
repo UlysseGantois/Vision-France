@@ -391,3 +391,9 @@ Le porteur a validé la clôture exploratoire et autorisé le [premier lot du 06
 ### 31 décembre 2026 · Pilote V3-3 sur les thèmes 06, 01 et 18
 
 Après validation des orientations, [trois pages soumises à arbitrage](synthese/v3/vague3/README.md) sur 23 couples ouverts. Deux lectures Neon High, 18 manifestes et 45 tests ciblés conformes. 72 variantes, P1–P4 et option A inchangés. Les 45 fiches restent fermées. Attributions à vérifier, compréhension non observée. Arrêt avant extension et audit macro global, aucune publication. Livraison cumulative `Visions-France-V3-3-pilote-06-01-18.bundle` après `09e20e4` sur `62ea595`.
+
+### 31 décembre 2026 · V3-3 · Vagues A et B
+
+Base `de332ec`. B1 et l’audit interne remis pour arbitrage ; deux lectures Neon par chantier, 15 pièces, 18 passages, 23 usages, 41 décisions prévues.
+67 tests ciblés A (36 rejoués dans B), 18 manifestes, 72 variantes et choix P1–P4 inchangés, 113 dépendances, 109 conditions dont 28 critiques an 1.
+A1–A7 et calendriers 11/13 ouverts ; aucun flux modifié. Option A, B/C ouverts, 45 fiches fermées. Phase non close ; aucune extension, publication ni V3-4.

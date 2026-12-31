@@ -1,10 +1,13 @@
 # Jusqu’où va une promesse ?
 
+**Reprise du 31 décembre 2026.** Les entrées ci-dessous intègrent les corrections du chantier A. Le bilan et les limites qui suivent décrivent la vague initiale. Voir le [bilan B1 et le cas fiscal](../b1/README.md) pour la suite autorisée.
+
 **31 décembre 2026 · V3-3 · Vague soumise à arbitrage.** Je recommande de garder les quatre questions comme méthode de lecture et de laisser les attributions en attente. Le test décisif consiste à changer une seule condition et à regarder si la réponse change pour la même personne. Lorsque deux lectures restent défendables, les montrer côte à côte avec la précision qui les départagerait.
 
 | Partir d’un cas | Ce que le lecteur devrait pouvoir expliquer | Partir des visions et remonter aux sources |
 |---|---|---|
-| [06 · Une petite retraite](../lot06/README.md) | Une vie de travail peut justifier un plancher ou en restreindre l’accès. Être visé ne suffit pas pour toucher davantage. À 62 ans, une interruption de deux ans peut séparer deux projets de départ avancé. | [Quatre visions](../lot06/preuves.md#visions) · [Plancher](../lot06/sources.md) · [Âge et durée](sources06.md) |
+| [06 · Le minimum de Camille](../lot06/README.md) | Une vie de travail peut justifier un plancher ou en restreindre l’accès. Être visée ne suffit pas pour toucher davantage. | [Quatre visions](../lot06/preuves.md#visions) · [Plancher](../lot06/sources.md) |
+| [06 · Le départ de Noé](../lot06/noe.md) | À 62 ans, une interruption de deux ans peut séparer deux projets de départ avancé. La durée qui donne le taux plein ne fixe pas à elle seule le minimum de Camille. | [Comparaison des carrières](../lot06/preuves.md#depart) · [Âge et durée](sources06.md) |
 | [01 · Un barrage en été](01.md) | Deux personnes peuvent vouloir la même exploitation coordonnée et s’opposer sur les ventes. Un changement de vendeur ne modifie pas en soi l’arrêté qui protège la réserve d’eau. | [Quatre visions](preuves01.md#visions) · [Pièces et abstentions](sources01.md) |
 | [18 · Une usine après un refus](18.md) | Trois décisions politiques différentes peuvent laisser l’usine sans versement. Une exception négociée pourrait un jour servir son concurrent. Un vote de rupture garde une portée politique même sans exécution. | [Quatre visions](preuves18.md#visions) · [Pièces et abstentions](sources18.md) |
 

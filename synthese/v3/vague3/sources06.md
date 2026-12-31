@@ -1,6 +1,6 @@
 # Retraites · À quel âge, avec quelle durée et quel minimum ?
 
-[Décision](../lot06/README.md) · [Comparaison](../lot06/preuves.md#depart) · [Registre initial](../lot06/sources.md)
+[Le minimum de Camille](../lot06/README.md) · [Le départ de Noé](../lot06/noe.md) · [Comparaison](../lot06/preuves.md#depart) · [Registre initial](../lot06/sources.md)
 
 **Consultation du 31 décembre 2026. Vérification humaine en attente pour chaque pièce.** Filtre préalable sur les seules affectations de la [partition](../../../politique/v3/partition_gelee_v3.json), préfixe `06-`, valeurs `decouverte` ou `cas_temoins`. Dix couples ouverts. Aucun contenu de fiche utilisé.
 

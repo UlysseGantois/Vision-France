@@ -34,7 +34,7 @@ def selection():
 
 def controle_liens(pages):
     admis = set(pages) | {lot.PARTITION, ICI / "verifier.py", lot.ICI / "verifier.py"}
-    admis.update(V3 / nom for nom in ("ARBITRAGES_V3-1a.md", "ARBITRAGES_V3-2d.md",
+    admis.update(V3 / nom for nom in ("ARBITRAGES_V3-1a.md", "ARBITRAGES_V3-2d.md", "b1/README.md",
                  "PROMPT_V3-3-pilote-06-01-18.md", "PROMPT_V3-3.md",
                  "situations/01-energie-climat/citoyen.md", "situations/18-europe-politique-etrangere/citoyen.md"))
     admis.update(ROOT / "themes" / theme / "dossier.md" for theme in THEMES.values())
@@ -99,10 +99,17 @@ def verifier(web=False):
             assert "https://" in section and "«" in section, (code, acteur)
             assert f"sources{code}.md#{acteur})" in preuve, (code, acteur)
         assert len(set(re.findall(r"themes/" + THEMES[code] + r"/dossier.md#L(\d+)", preuve))) >= 4
-        page = pages[lot.ICI / "README.md" if code == "06" else ICI / f"{code}.md"]
-        assert "Attributions à vérifier humainement" in page and "#visions)" in page
-        if code != "06":
-            assert not re.search(r"1\s?200|75\s?%|225\s?€|525\s?€", page + preuve)
+        lectures = (lot.ICI / "README.md", lot.ICI / "noe.md") if code == "06" else (ICI / f"{code}.md",)
+        for lecture in lectures:
+            page = pages[lecture]
+            assert "Attributions à vérifier humainement" in page and "#visions)" in page
+            renvois = {lien.split("#")[1] for lien in LIEN.findall(page)
+                       if lien.split("#")[0].endswith(f"sources{code}.md") and "#" in lien}
+            assert renvois == set(acteurs), (lecture, renvois ^ set(acteurs))
+            if code != "06":
+                assert not re.search(r"1\s?200|75\s?%|225\s?€|525\s?€", page + preuve)
+    assert "noe.md" in LIEN.findall(pages[lot.ICI / "README.md"])
+    assert "README.md" in LIEN.findall(pages[lot.ICI / "noe.md"])
     europe = pages[ICI / "18.md"].split('id="conduites"')[1].split("###")[0]
     assert len(re.findall(r"^\| \*\*", europe, re.M)) == 3
     for choix in ("Appliquer la décision", "Négocier une exception", "Engager immédiatement"):
