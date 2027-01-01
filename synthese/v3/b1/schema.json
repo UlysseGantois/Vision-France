@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Correspondances B1 hors site",
+  "title": "B1 v2 · Passage, interprétation et rapprochement",
   "type": "object",
   "properties": {
     "version": {
-      "const": "B1"
+      "const": "B1-v2"
     },
     "consultation": {
       "type": "string",
@@ -49,12 +49,52 @@
     "mesures": {
       "type": "object",
       "propertyNames": {
-        "pattern": "^(01|06|12|18)-[0-9]{2}$"
+        "pattern": "^(0[1-9]|1[0-8])-[0-9]{2}$"
       },
       "additionalProperties": {
         "$ref": "#/$defs/mesure"
       },
       "minProperties": 1
+    },
+    "avis": {
+      "type": "object",
+      "patternProperties": {
+        "^A-[a-z0-9-]+$": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/avisA"
+          }
+        },
+        "^I-[0-9]{2}-[0-9]{2}-[1-9][0-9]*$": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/avisI"
+          }
+        },
+        "^L-[0-9]{2}-[0-9]{2}-[1-9][0-9]*-[a-z0-9-]+$": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/avisL"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "situations": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
     }
   },
   "required": [
@@ -63,7 +103,9 @@
     "cas",
     "pieces",
     "passages",
-    "mesures"
+    "mesures",
+    "avis",
+    "situations"
   ],
   "additionalProperties": false,
   "$defs": {
@@ -79,17 +121,8 @@
           "pattern": "\\S"
         },
         "nature": {
-          "enum": [
-            "discours",
-            "campagne",
-            "programme",
-            "question écrite",
-            "brochure",
-            "communiqué",
-            "livret",
-            "liste",
-            "amendement"
-          ]
+          "type": "string",
+          "pattern": "\\S"
         },
         "date": {
           "type": "string",
@@ -166,44 +199,21 @@
             "sondage"
           ]
         },
-        "attribution": {
-          "enum": [
-            "en attente",
-            "confirmée",
-            "contestée"
-          ]
-        },
-        "visa": {
-          "type": "object",
-          "properties": {
-            "par": {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            "date": {
-              "type": "string",
-              "format": "date"
-            },
-            "motif": {
-              "type": "string",
-              "pattern": "\\S"
-            },
-            "empreinte": {
-              "type": "string",
-              "pattern": "^[a-f0-9]{64}$"
-            }
-          },
-          "required": [
-            "par",
-            "date",
-            "motif",
-            "empreinte"
-          ],
-          "additionalProperties": false
-        },
         "page": {
           "type": "integer",
           "minimum": 1
+        },
+        "recherche": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "contexte": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "original": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
         }
       },
       "required": [
@@ -214,7 +224,8 @@
         "sondage",
         "fond",
         "priorite",
-        "attribution"
+        "recherche",
+        "contexte"
       ],
       "additionalProperties": false
     },
@@ -230,17 +241,8 @@
           "pattern": "\\S"
         },
         "portee": {
-          "enum": [
-            "discours",
-            "campagne",
-            "programme",
-            "individuelle",
-            "brochure",
-            "communiqué",
-            "versions distinctes",
-            "liste",
-            "amendement rejeté"
-          ]
+          "type": "string",
+          "pattern": "\\S"
         },
         "cout": {
           "const": "non établi pour ce cas"
@@ -311,13 +313,36 @@
             "pattern": "^[a-z0-9-]+$"
           },
           "additionalProperties": {
-            "type": "array",
-            "items": {
-              "type": "string",
-              "pattern": "\\S"
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "convergence_mecanisme",
+                  "priorite_commune",
+                  "convergence_conditionnelle",
+                  "divergence_contre_exemple"
+                ]
+              },
+              "raison": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "limite": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "preuve_vision": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
             },
-            "minItems": 2,
-            "maxItems": 2
+            "required": [
+              "type",
+              "raison",
+              "limite",
+              "preuve_vision"
+            ],
+            "additionalProperties": false
           },
           "minProperties": 0
         },
@@ -342,6 +367,10 @@
           },
           "uniqueItems": true,
           "minItems": 0
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]{2}-[0-9]{2}-[1-9][0-9]*$"
         }
       },
       "required": [
@@ -351,7 +380,8 @@
         "effet",
         "liens",
         "questions",
-        "appuis"
+        "appuis",
+        "id"
       ],
       "additionalProperties": false,
       "if": {
@@ -370,6 +400,155 @@
         "not": {
           "required": [
             "refus"
+          ]
+        }
+      }
+    },
+    "avisA": {
+      "type": "object",
+      "properties": {
+        "par": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "motif": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "empreinte": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "origine": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "decision": {
+          "enum": [
+            "confirmée",
+            "contestée",
+            "en attente"
+          ]
+        }
+      },
+      "required": [
+        "par",
+        "date",
+        "motif",
+        "empreinte",
+        "origine",
+        "decision"
+      ],
+      "additionalProperties": false
+    },
+    "avisI": {
+      "type": "object",
+      "properties": {
+        "par": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "motif": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "empreinte": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "origine": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "decision": {
+          "enum": [
+            "conserver",
+            "corriger",
+            "suspendre",
+            "en attente"
+          ]
+        }
+      },
+      "required": [
+        "par",
+        "date",
+        "motif",
+        "empreinte",
+        "origine",
+        "decision"
+      ],
+      "additionalProperties": false
+    },
+    "avisL": {
+      "type": "object",
+      "properties": {
+        "par": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "motif": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "empreinte": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "origine": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "decision": {
+          "enum": [
+            "conserver",
+            "corriger",
+            "suspendre",
+            "en attente",
+            "accord de principe"
+          ]
+        },
+        "condition": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "par",
+        "date",
+        "motif",
+        "empreinte",
+        "origine",
+        "decision"
+      ],
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "accord de principe"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "condition"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "condition"
           ]
         }
       }

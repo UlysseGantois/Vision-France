@@ -15,7 +15,9 @@
 
 [Le programme de Jean-Luc Mélenchon (LFI), lu par extrait](../vague3/sources06.md#lfi), lie le plancher à une carrière complète. Il prévoit aussi de relever le minimum vieillesse. Si les règles de ressources restent les mêmes, les revenus d’Alex comptent, même sans partage. Il faut relire le chapitre entier pour vérifier l’attribution de ces deux mesures. La condition de carrière figure bien dans l’extrait.
 
-[David Lisnard (Nouvelle Énergie)](../vague3/sources06.md#nouvelle-energie) annonce un socle pour tous les retraités dès 65 ans, sans condition. Camille correspond au public décrit. Si le socle remplace une part égale de sa pension, elle ne gagne rien. S’il relève le total sans réduire ses autres droits, elle gagne. La règle de transition et le montant manquent.
+[David Lisnard (Nouvelle Énergie)](../vague3/sources06.md#nouvelle-energie) propose de « conserver » un socle pour tous les retraités et de l’attribuer « sans condition » dès 65 ans. Camille perçoit déjà une pension. Elle fait partie du public visé. L’âge seul ne suffit pas à répondre pour quelqu’un sans pension. Quels critères seraient conservés ? Le passage ne donne aucune durée de cotisation.
+
+**Camille gagnerait-elle davantage ?** Si le socle remplace une part égale de ses 900 €, le gain est nul. S’il s’ajoute sans réduire ses autres droits, elle gagne. Le montant et la règle pour les pensions déjà liquidées manquent. La transition annoncée concerne la capitalisation. On ignore si Alex est encore actif ou déjà retraité et ce qui changerait pour lui.
 
 [Essai fictif hors simulation](preuves.md#couple) · En passant du calcul familial au calcul personnel, Camille recevrait 225 € de plus et un autre couple 225 € de moins. Nous ajustons le seuil familial pour garder la même dépense sur ces deux couples seulement. Un autre financement changerait cet arbitrage.
 

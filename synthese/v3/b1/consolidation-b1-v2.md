@@ -1,0 +1,38 @@
+# Fil 2 · B1 v2 · Remise pour arbitrage
+
+**31 décembre 2026 · Base ac5ca41.** Les deux livraisons de 2bee5b0 sont présentes. [Remise A initiale](consolidation.md) · [Audit B initial](../audit_comptes/annexe.md) · [Relevé de calibration](../CALIBRATION_V3-3_RESULTATS.md) · [Contrôles v2](controle-v2.md).
+
+## Décisions reprises et questions à trancher
+
+Les sept empreintes de séance concordaient sur les données initiales. Les neuf usages examinés se ramènent à cinq avis éditoriaux. La [table de migration](migration.json) conserve aussi les anciens identifiants non examinés. Les quinze objets avec un avis sont sept passages, cinq interprétations et trois liens. Ils incluent les attentes et la demande de correction.
+
+| Carte | Arbitrage consigné | Limite ou reprise |
+|---|---|---|
+| [Camille et le minimum](relecture.md#carte-06-05) | Vie et âge confirmés. Garder les deux lectures de 06-05, sans lien imposé. | Une condition de carrière paraît plausible, mais la mention d’une vie de travail peut aussi justifier un plancher général. Le taux plein de la page sur l’âge ne tranche pas. L’usage pour Noé et la piste des métiers pénibles restent hors séance. |
+| [Camille et le socle](relecture.md#carte-06-03) | Attribution confirmée. 06-03-1 à corriger, rapprochement suspendu. | Arbitrer la rédaction proposée. Camille est retraitée. L’âge seul ne suffit pas pour une personne sans pension. La tension entre conserver et ouvrir sans condition laisse des critères indéterminés. Aucune durée déduite. La transition vers la capitalisation ne chiffre ni le gain de Camille ni l’effet pour Alex. |
+| [Usine](relecture.md#carte-18-04) | Les deux passages, 18-04-1 et ses deux liens sont conservés. | Une fermeture peut être perçue comme une régression sociale. La page 20 distingue le retrait des directives et la révision pour les aides. La coalition et la maîtrise des engagements ont deux motifs dissociables. Aucun ordre de payer. |
+| [Plein](relecture.md#carte-12-01) | Taux, prix et 12-01-1 en attente. Lien unique sous accord de principe. | L’original I-748 reste en maintenance lors de la vérification. Le souvenir d’une annulation automatique ne prouve aucune disposition opposable. Montrer la divergence dans les deux sens ne lève pas la réserve. |
+
+## Forme soumise à l’usage
+
+[14 cartes](relecture.md) réunissent les passages utiles, dont deux questions individuelles en regard. Les quatre cas de séance viennent en premier. Chaque carte donne le cas, l’auteur, la version disponible, un lien, un repère de recherche et le passage avant le volet d’analyse. Après contre-audit, la [copie temporaire](controle-v2.md) montre directement les paragraphes des dix passages disponibles en texte intégral, dont les cinq confirmés. Dix sélections reçues et conformes lors du contrôle. Les huit autres passages signalent la lecture partielle ou indirecte. La version hors ligne sépare les citations courtes des résumés de la rédaction. Une source courte garde sa longueur. L’attribution exige encore la lecture de la pièce.
+
+Le [rendu bilatéral](lectures.md) conserve 15 pièces, 18 passages, 16 mesures, 19 interprétations et 12 liens vers 6 visions. Les quatre catégories de liens sont des propositions éditoriales sans score. Aucun avis humain additionnel sur ce typage. Le registre ne demande pas 49 confirmations systématiques. Les liens ne reçoivent un avis que si le lecteur s’est prononcé. La séance de 16 minutes portait sur quatre cas de l’ancien format. Elle ne mesure ni le temps futur ni la compréhension citoyenne.
+
+## Contradiction et contrôles
+
+Gemini Neon High via agy, séances neuves demandées sans outil ni recherche. Le premier essai par entrée standard n’a transmis aucune pièce et a été écarté. La lecture indépendante sur cas anonymisés recommande de distinguer les appuis, de préserver les avis sans réponse et de contrôler le contre-exemple dans les deux sens. **Écart retenu** · l’accès technique reste visible mais une panne ne périme pas une attribution. Changer un appui touche cet appui et les interprétations dépendantes, sans annuler l’autre source. La séquence de lecture reste déclarative. Le volet ne prouve pas l’ordre réel de consultation.
+
+**Contre-audit du bilan.** Neon pointe le filtrage possible par les résumés et la confusion entre validation d’un rapprochement et qualification du type. D’où la copie locale avec originaux et la mention « type proposé ». Les paragraphes disponibles et la qualité de lecture entrent dans la preuve d’attribution. Le résumé et le doute de fond restent éditoriaux. La troisième case du tableau de situation est le chemin de navigation, volontairement exclu. La preuve du lien inclut la ligne de la vision. Le premier paquet de bilan ne permettait pas de vérifier tous les allers-retours ni le schéma. Les tests les contrôlent localement. Neon jugeait les deux retouches du lot 06 hors périmètre. Le mandat les autorise expressément pour la nuance sur le socle. Elles ne valent pas approbation de la rédaction proposée.
+
+**Dernière vérification avec Neon.** Le complément sur les deux parcours, le schéma et les empreintes n’a pas fait ressortir de désaccord décisif sur le socle, le minimum ou les deux liens de l’usine. Neon demande de ne pas étendre le visa au type ajouté. Les deux parcours et les cartes le précisent. Le type reste dans l’empreinte de suivi pour rouvrir le lien s’il change. Le retour fiscal transmis était tronqué avant la réserve. Vérification sur le [bloc complet](lectures.md#bascule-production-consommation) et test dédié de la limite, de l’attente et de la condition. Ces avis sur extraits ne certifient ni les originaux ni l’ensemble du code.
+
+**Contrôles réussis.** Rejeu local du témoin de migration, 55 tests ciblés B1, renvois dans les deux sens et vérifications des cinq pages citoyennes. Comparaison avec la base des 18 extraits, des 19 textes d’interprétation et des raisons et limites des 12 liens. Contrôle du rendu Markdown des deux versions de la file, avec 14 volets fermés et sans objection visible avant ouverture. Les vérificateurs inchangés de la vague, du lot 06 et de 2d passent. La couverture technique interne ne constitue pas un examen des programmes sur 18 thèmes. Les avis non recueillis, les omissions et la portée des textes doivent être instruits manuellement. Les deux seules retouches hors B1 concernent le socle dans la [page de Camille](../lot06/README.md) et ses [preuves](../lot06/preuves.md#socle).
+
+## Périmètre proposé pour la clôture commune
+
+1. **Avant l’interface**, décider de la rédaction du socle, relire I-748 ou maintenir explicitement sa réserve, puis éprouver les deux parcours avec des lecteurs découvrant les cas. Leur demander qui décide, quel résultat reste incertain et pourquoi une divergence ne signifie pas un soutien. Vérifier les omissions et l’accès au contexte original.
+2. **Pour les comptes**, réserver au bilan du Fil 1 la qualification des écarts. Les arbitrages sur les dates, les périmètres, les compensations et les replis éventuels relèvent de la consolidation commune. Aucun résultat comptable déduit de B1.
+3. **Pour la couverture**, les exemples restent sélectifs sur quatre thèmes. Le cas fiscal reste un sondage unique. [Registre et approfondissements](couverture.md) demeurent une proposition pour les quatorze autres thèmes. Aucune collecte effectuée sur eux.
+
+Option A maintenue, B/C ouvert, R4 .02 en échec et .03 à .05 suspendues. Les 45 fiches réservées et leurs dérivés restent exclus. Aucune modification du site, des données partisanes, des variantes ou des comptes. Arrêt avant extension, V3-4, documents partagés, index, commit et bundle.

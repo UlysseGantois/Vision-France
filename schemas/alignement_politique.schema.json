@@ -358,6 +358,7 @@
         {
           "properties": {
             "mode": {"const": "non_documente"},
+            "exclusions_f3": {"maxItems": 0},
             "ponderation_variantes": {"maxItems": 0},
             "hors_spectre_pct": {"type": "null"},
             "hors_spectre_etabli_pct": {"type": "null"},
@@ -371,6 +372,11 @@
         }
       ],
       "allOf": [
+        {
+          "if": {"properties": {"reoriente_inter_themes_pct": {"type": "integer", "minimum": 1}}},
+          "then": {"required": ["reorientations_f1"], "properties": {"reorientations_f1": {"minItems": 1}}},
+          "else": {"properties": {"reorientations_f1": {"maxItems": 0}}}
+        },
         {
           "if": {"properties": {"hors_spectre_etabli_pct": {"type": "integer", "minimum": 1}}},
           "then": {"properties": {"divergences_et_hors_spectre": {"minItems": 1}}}

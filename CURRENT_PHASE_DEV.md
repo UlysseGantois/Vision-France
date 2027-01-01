@@ -1,5 +1,5 @@
-# Visions France V3 · V3-3, vagues A et B soumises pour arbitrage · 31 décembre 2026
-> **État actuel** : V3-3 A/B remis pour arbitrage ; phase non close, aucune extension aux 14 thèmes restants, publication ni V3-4.
+# Visions France V3 · V3-3 post-calibration soumis pour arbitrage · 31 décembre 2026
+> **État actuel** : V3-3 post-calibration remis pour arbitrage sur la clôture ; A1/A2 corrigés, A3–A7 ouverts, compréhension citoyenne non testée, aucune extension ni V3-4 et pas de mise en production.
 
 > **Branche** `feat/v3-extension-spectre` · **Base protégée** `8df777d` · **Livraison initiale V3-1a** `7a93153`
 >
@@ -7,7 +7,7 @@
 >
 > **[Cinq décisions du porteur](synthese/v3/ARBITRAGES_V3-2d.md).** Option A pour V3-2, 72 variantes simulables et complément personnel visible hors calcul. Réexaminer B et C avant V3-4. Reclassement à documenter, barrages en guide, continuité et entraide comme questions transversales. Ces quatre orientations sont closes pour V3 sauf élément nouveau.
 >
-> **Vagues V3-3 A et B remises pour arbitrage.** [B1](synthese/v3/b1/README.md) et [l’audit interne](synthese/v3/audit_comptes/rapport.md) documentent les résultats ; validation humaine et mesure de compréhension restent à faire. Les 45 fiches réservées restent fermées. Phase non close, aucune extension, publication ni V3-4.
+> **Vagues V3-3 A et B remises pour arbitrage après calibration.** [Consolidation des comptes](synthese/v3/consolidation_comptes/README.md) et [B1 v2](synthese/v3/b1/consolidation-b1-v2.md) documentent les résultats post-calibration : cinq attributions confirmées, deux suspendues et onze hors séance. La compréhension citoyenne reste non testée. Les 45 fiches réservées restent fermées. Phase non close, aucune extension, publication ni V3-4.
 >
 > Les 18 thèmes restent SOLID après consolidation. Conserver le [suivi des neuf objections](synthese/v3/pilote/suivi-contre-audit.md), les quatre variantes historiques par thème et la séparation stricte entre proximité doctrinale et budget. La soutenabilité robuste reste à démontrer.
 
@@ -110,3 +110,5 @@
 - [x] **V3-3 · Pilote 06, 01 et 18 · 31 décembre 2026** — [Bilan soumis au porteur](synthese/v3/vague3/README.md) après validation des orientations et autorisation limitée. Trois pages, 23 couples ouverts, deux questions individuelles réunies et trois conduites européennes à égalité. Deux lectures Neon High. Rejeux 2d et vague, 18 manifestes, contrôle de synthèse et 45 tests ciblés réussis. 72 variantes et P1–P4 inchangés, option A et 45 fiches fermées. R4 .02 en échec, .03 à .05 suspendues. Attributions à vérifier humainement, compréhension non observée. Arrêt avant extension et audit macro global, aucune publication. Livraison cumulative `Visions-France-V3-3-pilote-06-01-18.bundle` après le premier lot `09e20e4` sur `62ea595`.
 
 - [x] **V3-3 · Vagues A et B · 31 décembre 2026** — Base `de332ec`. [B1](synthese/v3/b1/README.md) et [audit interne](synthese/v3/audit_comptes/rapport.md) remis pour arbitrage ; deux lectures Neon par chantier. 15 pièces, 18 passages, 23 usages et 41 décisions prévues, sans validation humaine ni mesure de compréhension. 67 tests ciblés A, dont 36 rejoués dans B ; 18 manifestes, 72 variantes et 72 choix P1–P4 inchangés, 113 dépendances, 109 conditions dont 28 critiques an 1. Écarts A1–A7 et calendriers 11/13 à arbitrer, aucun flux modifié. Option A, B/C ouverts, 45 fiches fermées. Pas d’extension aux 14 thèmes restants, de publication ni V3-4 ; phase non close.
+
+- [x] **V3-3 · Post-calibration et arrêt pour arbitrage · 31 décembre 2026** — Base ac5ca41. Contrats A1/A2 corrigés ; 72 échéanciers examinés, 65 comparables, besoin inférieur dans 41 cas et 7 points isolés ; A3–A7 à arbitrer. 14 cartes B1 v2, calibration du porteur sur 4 cas, 5 attributions confirmées et deux attentes ; rédaction du socle à arbitrer, compréhension citoyenne non testée. Rejeu du témoin historique isolé, 38 + 55 + 45 tests ciblés, 18 manifestes et contrôle de synthèse conformes ; 72 variantes et flux P1–P4 inchangés. Option A, B/C ouverts, 45 fiches fermées ; arrêt pour arbitrage sur la clôture, aucune extension ni V3-4 lancée, pas de mise en production.

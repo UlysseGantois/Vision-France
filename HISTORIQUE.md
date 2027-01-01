@@ -397,3 +397,9 @@ Après validation des orientations, [trois pages soumises à arbitrage](synthese
 Base `de332ec`. B1 et l’audit interne remis pour arbitrage ; deux lectures Neon par chantier, 15 pièces, 18 passages, 23 usages, 41 décisions prévues.
 67 tests ciblés A (36 rejoués dans B), 18 manifestes, 72 variantes et choix P1–P4 inchangés, 113 dépendances, 109 conditions dont 28 critiques an 1.
 A1–A7 et calendriers 11/13 ouverts ; aucun flux modifié. Option A, B/C ouverts, 45 fiches fermées. Phase non close ; aucune extension, publication ni V3-4.
+
+### 31 décembre 2026 · V3-3 post-calibration et arrêt pour arbitrage
+
+Base ac5ca41. A1/A2 corrigés ; 72 échéanciers examinés, 65 comparables, besoin inférieur dans 41 cas, 7 points isolés ; A3–A7 à arbitrer.
+B1 v2 : 14 cartes, calibration sur 4 cas, 5 attributions confirmées, deux attentes ; socle à arbitrer, compréhension citoyenne non testée.
+Rejeu isolé, 38 + 55 + 45 tests, 18 manifestes et synthèse conformes ; 72 variantes et P1–P4 inchangés. Option A, B/C ouverts, 45 fiches fermées ; arrêt sur arbitrage, pas d’extension, V3-4 ni mise en production.

@@ -38,6 +38,34 @@ NIVEAUX_NORMATIFS_R5 = (
 
 NIVEAUX_REQUERANT_CONDITION = frozenset(NIVEAUX_NORMATIFS_R5) - {"reglementaire"}
 TYPES_FLUX_R5 = ("depense", "economie", "recette", "cout_transition")
+CHAMPS_REPLI = {"sans_repli", "montant_repli_central", "repli_indetermine"}
+TRACES_R5 = (
+    "flux_actifs", "flux_suspendus", "flux_repli", "flux_sans_repli",
+    "flux_repli_indetermine", "flux_indetermines",
+)
+
+
+def _verifier_repli(flux: dict[str, Any]) -> None:
+    """Un choix explicite par flux conditionnel, y compris pour un repli chiffré à zéro."""
+    champs = CHAMPS_REPLI.intersection(flux)
+    if not isinstance(flux.get("conditionnel"), bool):
+        raise ValueError(f"Flux {flux['id']} : conditionnel doit être booléen")
+    if not flux["conditionnel"]:
+        if champs:
+            raise ValueError(f"Flux inconditionnel {flux['id']} : repli interdit")
+        return
+    if len(champs) != 1:
+        raise ValueError(
+            f"Flux {flux['id']} : un seul choix de repli requis parmi {sorted(CHAMPS_REPLI)}"
+        )
+    champ = champs.pop()
+    valeur = flux[champ]
+    if champ == "montant_repli_central":
+        if (isinstance(valeur, bool) or not isinstance(valeur, (int, float, Decimal))
+                or not _dec(valeur).is_finite()):
+            raise ValueError(f"Flux {flux['id']} : montant_repli_central numérique fini requis")
+    elif valeur is not True:
+        raise ValueError(f"Flux {flux['id']} : {champ} doit valoir true")
 
 
 def _dec(val: Any) -> Decimal:
@@ -104,6 +132,7 @@ def evaluer_porte_juridique(contraintes: dict[str, Any]) -> dict[str, dict[str, 
         if fid in flux_ids:
             raise ValueError(f"Identifiant de flux juridique R5 dupliqué : {fid}")
         flux_ids.add(fid)
+        _verifier_repli(f)
         if f["type_flux"] not in TYPES_FLUX_R5:
             raise ValueError(f"Flux {fid} : type_flux invalide '{f['type_flux']}'")
         reqs = f.get("conditions_requises") or []
@@ -129,97 +158,64 @@ def evaluer_porte_juridique(contraintes: dict[str, Any]) -> dict[str, dict[str, 
                     "'sans_incidence_budgetaire_justifiee'"
                 )
 
+    flux_tries = sorted(flux_list, key=lambda flux: flux["id"])
+
     def _compute(mode: str) -> dict[str, Any]:
         dep = Decimal(0)
         rec = Decimal(0)
-        suspended_ids: list[str] = []
-        active_ids: list[str] = []
-        repli_ids: list[str] = []
-        for f in flux_list:
-            if not f.get("decomposable", True):
-                return {
-                    "depenses_central": None,
-                    "recettes_central": None,
-                    "solde_net_central": None,
-                    "indetermine": True,
-                    "flux_actifs": active_ids,
-                    "flux_suspendus": suspended_ids,
-                    "flux_repli": repli_ids,
-                    "detail": f"Indétermination propagée : flux '{f['id']}' non décomposable.",
-                }
-            is_cond = bool(f["conditionnel"])
-            val = f.get("montant_mdeur_central")
-            if not is_cond:
-                if val is None:
-                    return {
-                        "depenses_central": None,
-                        "recettes_central": None,
-                        "solde_net_central": None,
-                        "indetermine": True,
-                        "flux_actifs": active_ids,
-                        "flux_suspendus": suspended_ids,
-                        "flux_repli": repli_ids,
-                        "detail": f"Indétermination propagée : flux inconditionnel '{f['id']}' sans montant.",
-                    }
-                dd, dr = _apply_flow(f, _dec(val))
-                dep += dd
-                rec += dr
-                active_ids.append(f["id"])
-                continue
+        traces: dict[str, list[str]] = {field: [] for field in TRACES_R5}
+        for f in flux_tries:
+            fid = f["id"]
+            decomposable = f.get("decomposable", True)
+            if not decomposable:
+                # La part des préparatifs déjà engagés est inconnue dans les trois scénarios.
+                traces["flux_indetermines"].append(fid)
 
-            if mode == "apres_realisation":
-                if val is None:
-                    return {
-                        "depenses_central": None,
-                        "recettes_central": None,
-                        "solde_net_central": None,
-                        "indetermine": True,
-                        "flux_actifs": active_ids,
-                        "flux_suspendus": suspended_ids,
-                        "flux_repli": repli_ids,
-                        "detail": f"Indétermination propagée : flux conditionnel '{f['id']}' sans montant.",
-                    }
-                dd, dr = _apply_flow(f, _dec(val))
-                dep += dd
-                rec += dr
-                active_ids.append(f["id"])
-            elif mode == "a_droit_constant":
-                suspended_ids.append(f["id"])
-            elif mode == "refus_repli":
-                suspended_ids.append(f["id"])
-                if f.get("repli_indetermine", False):
-                    return {
-                        "depenses_central": None,
-                        "recettes_central": None,
-                        "solde_net_central": None,
-                        "indetermine": True,
-                        "flux_actifs": active_ids,
-                        "flux_suspendus": suspended_ids,
-                        "flux_repli": repli_ids,
-                        "detail": f"Indétermination propagée : repli non chiffrable pour '{f['id']}'.",
-                    }
-                repli = f.get("montant_repli_central")
-                if repli is not None:
-                    dd, dr = _apply_flow(f, _dec(repli))
-                    dep += dd
-                    rec += dr
-                    repli_ids.append(f["id"])
+            if f["conditionnel"] and mode != "apres_realisation":
+                traces["flux_suspendus"].append(fid)
+                if mode == "a_droit_constant":
+                    continue
+                if f.get("sans_repli"):
+                    traces["flux_sans_repli"].append(fid)
+                    continue
+                if f.get("repli_indetermine"):
+                    traces["flux_repli_indetermine"].append(fid)
+                    if decomposable:
+                        traces["flux_indetermines"].append(fid)
+                    continue
+                traces["flux_repli"].append(fid)
+                montant = f["montant_repli_central"]
             else:
-                raise ValueError(f"Scénario R5 inconnu : {mode}")
+                traces["flux_actifs"].append(fid)
+                montant = f.get("montant_mdeur_central")
+                if montant is None and decomposable:
+                    traces["flux_indetermines"].append(fid)
 
-        solde = rec - dep
+            if decomposable and montant is not None:
+                dd, dr = _apply_flow(f, _dec(montant))
+                dep += dd
+                rec += dr
+
+        inconnus = traces["flux_indetermines"]
+        detail = (
+            f"Scénario {mode} : {len(traces['flux_actifs'])} flux actif(s), "
+            f"{len(traces['flux_suspendus'])} flux conditionnel(s) suspendu(s)."
+        )
+        if mode == "refus_repli":
+            detail += (
+                f" Sans repli : {len(traces['flux_sans_repli'])}, "
+                f"replis chiffrés : {len(traces['flux_repli'])}, "
+                f"replis indéterminés : {len(traces['flux_repli_indetermine'])}."
+            )
+        if inconnus:
+            detail += f" Total indéterminé pour les flux suivants : {', '.join(inconnus)}."
         return {
-            "depenses_central": dep,
-            "recettes_central": rec,
-            "solde_net_central": solde,
-            "indetermine": False,
-            "flux_actifs": active_ids,
-            "flux_suspendus": suspended_ids,
-            "flux_repli": repli_ids,
-            "detail": (
-                f"Scénario {mode} : {len(active_ids)} flux actif(s), "
-                f"{len(suspended_ids)} flux conditionnel(s) suspendu(s), {len(repli_ids)} repli(s)."
-            ),
+            "depenses_central": None if inconnus else dep,
+            "recettes_central": None if inconnus else rec,
+            "solde_net_central": None if inconnus else rec - dep,
+            "indetermine": bool(inconnus),
+            **traces,
+            "detail": detail,
         }
 
     return {
@@ -240,6 +236,7 @@ def projeter_scenarios_publies(resultats: dict[str, dict[str, Any]]) -> dict[str
             "solde_net_central": float(row["solde_net_central"]) if row["solde_net_central"] is not None else None,
             "indetermine": bool(row["indetermine"]),
             "detail": row["detail"],
+            **{field: list(row[field]) for field in TRACES_R5},
         }
     return out
 
@@ -264,6 +261,9 @@ def verifier_scenarios_juridiques(contraintes: dict[str, Any]) -> list[str]:
             continue
         pub = published[key]
         exp = computed[key]
+        for field in TRACES_R5:
+            if pub.get(field) != exp[field]:
+                errors.append(f"{key}.{field}={pub.get(field)} != attendu {exp[field]}")
         if pub["indetermine"] != exp["indetermine"]:
             errors.append(f"{key} : indetermine={pub['indetermine']} != attendu {exp['indetermine']}")
             continue

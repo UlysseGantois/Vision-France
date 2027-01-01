@@ -1,8 +1,8 @@
 # V3-3 · Consolider les correspondances et les comptes
 
-**31 décembre 2026 · Arrêt après les chantiers A et B.** Le [pilote](vague3/README.md) a été suivi des [deux travaux parallèles](PROMPT_V3-3-B1-comptes.md). [Bilan B1](b1/README.md) · [Audit interne](audit_comptes/rapport.md) · [Passation](PASSATION_PILOTAGE_V3-3.md).
+**31 décembre 2026 · Arrêt après les [deux fils post-calibration](PROMPT_V3-3-apres-calibration.md).** [B1 v2](b1/consolidation-b1-v2.md) · [Contrats et échéanciers](consolidation_comptes/README.md) · [Passation](PASSATION_PILOTAGE_V3-3.md).
 
-**Reprise.** La [calibration du porteur](CALIBRATION_V3-3_RESULTATS.md) est terminée. Attendre l’arbitrage sur les [deux fils proposés](PROMPT_V3-3-apres-calibration.md). Aucune autorisation de modifier les flux de référence, d’étendre la collecte ou de lancer V3-4.
+**Reprise.** Attendre l’arbitrage sur la [proposition de clôture limitée](REVUE_V3-3-post-calibration.md). Les objectifs de couverture ci-dessous restent en vigueur tant que le porteur ne les a pas replanifiés. Aucune autorisation de modifier les flux de référence, d’étendre la collecte ou de lancer V3-4.
 
 ## Résultat recherché
 

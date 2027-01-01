@@ -659,7 +659,6 @@ def test_r5_suspension_symetrique_et_trois_scenarios():
                 "conditionnel": False,
                 "conditions_requises": [],
                 "montant_mdeur_central": 0.4,
-                "montant_repli_central": None,
                 "decomposable": True,
             },
             {
@@ -679,7 +678,7 @@ def test_r5_suspension_symetrique_et_trois_scenarios():
                 "conditionnel": True,
                 "conditions_requises": ["cond-constit-89"],
                 "montant_mdeur_central": 3.0,
-                "montant_repli_central": None,
+                "sans_repli": True,
                 "decomposable": True,
             },
             {
@@ -689,7 +688,7 @@ def test_r5_suspension_symetrique_et_trois_scenarios():
                 "conditionnel": True,
                 "conditions_requises": ["cond-ue-48"],
                 "montant_mdeur_central": 4.0,
-                "montant_repli_central": None,
+                "sans_repli": True,
                 "decomposable": True,
             },
             {
@@ -699,7 +698,7 @@ def test_r5_suspension_symetrique_et_trois_scenarios():
                 "conditionnel": True,
                 "conditions_requises": ["cond-constit-89"],
                 "montant_mdeur_central": 1.5,
-                "montant_repli_central": None,
+                "sans_repli": True,
                 "decomposable": True,
             },
         ],
@@ -760,9 +759,9 @@ def test_r5_rejet_niveau_non_couvert_et_flux_dupliques():
         }],
         "flux_juridiques": [
             {"id": "f1", "libelle": "Flux 1", "type_flux": "depense", "conditionnel": True,
-             "conditions_requises": ["c1"], "montant_mdeur_central": 2.0, "decomposable": True},
+             "conditions_requises": ["c1"], "montant_mdeur_central": 2.0, "decomposable": True, "sans_repli": True},
             {"id": "f1", "libelle": "Doublon", "type_flux": "depense", "conditionnel": True,
-             "conditions_requises": ["c1"], "montant_mdeur_central": 2.0, "decomposable": True},
+             "conditions_requises": ["c1"], "montant_mdeur_central": 2.0, "decomposable": True, "sans_repli": True},
         ],
     }
     with pytest.raises(ValueError, match="dupliqué"):
@@ -779,7 +778,7 @@ def test_r5_rejet_niveau_non_couvert_et_flux_dupliques():
         ],
         "flux_juridiques": [
             {"id": "f1", "libelle": "Flux 1", "type_flux": "depense", "conditionnel": True,
-             "conditions_requises": ["c1", "c2"], "montant_mdeur_central": 2.0, "decomposable": True},
+             "conditions_requises": ["c1", "c2"], "montant_mdeur_central": 2.0, "decomposable": True, "sans_repli": True},
         ],
     }
     with pytest.raises(ValueError, match="absent de niveaux_normatifs_r5"):
@@ -797,7 +796,7 @@ def test_r5_rejet_niveau_non_couvert_et_flux_dupliques():
         ],
         "flux_juridiques": [
             {"id": "f1", "libelle": "Flux 1", "type_flux": "depense", "conditionnel": True,
-             "conditions_requises": ["c1"], "montant_mdeur_central": 2.0, "decomposable": True},
+             "conditions_requises": ["c1"], "montant_mdeur_central": 2.0, "decomposable": True, "sans_repli": True},
         ],
     }
     with pytest.raises(ValueError, match="orpheline"):
@@ -812,6 +811,7 @@ def test_r5_rejet_niveau_non_couvert_et_flux_dupliques():
     assert res_ok["apres_realisation"]["depenses_central"] == Decimal("2.0")
 
     # Gemini W1 : repli_indetermine=True validé par manifest.schema.json et propage l'indétermination sur refus_repli seul
+    del ok_non_budget["flux_juridiques"][0]["sans_repli"]
     ok_non_budget["flux_juridiques"][0]["repli_indetermine"] = True
     res_repli = pj.evaluer_porte_juridique(ok_non_budget)
     assert res_repli["a_droit_constant"]["indetermine"] is False
@@ -841,7 +841,7 @@ def test_r5_propagation_indetermination_si_non_decomposable():
                 "conditionnel": True,
                 "conditions_requises": ["cond-50"],
                 "montant_mdeur_central": 10.0,
-                "montant_repli_central": None,
+                "repli_indetermine": True,
                 "decomposable": False,
             }
         ],

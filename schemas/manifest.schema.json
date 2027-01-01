@@ -52,11 +52,25 @@
         "traite_international"
       ]
     },
+    "identifiantsFluxR5": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$" }
+    },
     "scenarioJuridiqueR5": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["depenses_central", "recettes_central", "solde_net_central", "indetermine", "detail"],
+      "required": [
+        "depenses_central", "recettes_central", "solde_net_central", "indetermine", "detail",
+        "flux_actifs", "flux_suspendus", "flux_repli", "flux_sans_repli", "flux_repli_indetermine", "flux_indetermines"
+      ],
       "properties": {
+        "flux_actifs": { "$ref": "#/definitions/identifiantsFluxR5" },
+        "flux_suspendus": { "$ref": "#/definitions/identifiantsFluxR5" },
+        "flux_repli": { "$ref": "#/definitions/identifiantsFluxR5" },
+        "flux_sans_repli": { "$ref": "#/definitions/identifiantsFluxR5" },
+        "flux_repli_indetermine": { "$ref": "#/definitions/identifiantsFluxR5" },
+        "flux_indetermines": { "$ref": "#/definitions/identifiantsFluxR5" },
         "depenses_central": { "type": ["number", "null"] },
         "recettes_central": { "type": ["number", "null"] },
         "solde_net_central": { "type": ["number", "null"] },
@@ -282,6 +296,7 @@
               },
               "flux_juridiques": {
                 "type": "array",
+                "minItems": 1,
                 "items": {
                   "type": "object",
                   "additionalProperties": false,
@@ -308,9 +323,27 @@
                       "uniqueItems": true
                     },
                     "montant_mdeur_central": { "type": ["number", "null"] },
-                    "montant_repli_central": { "type": ["number", "null"] },
-                    "repli_indetermine": { "type": "boolean" },
+                    "montant_repli_central": { "type": "number", "description": "Repli chiffré, zéro compris." },
+                    "sans_repli": { "const": true },
+                    "repli_indetermine": { "const": true },
                     "decomposable": { "type": "boolean" }
+                  },
+                  "if": { "properties": { "conditionnel": { "const": true } } },
+                  "then": {
+                    "properties": { "conditions_requises": { "minItems": 1 } },
+                    "oneOf": [
+                      { "required": ["sans_repli"] },
+                      { "required": ["montant_repli_central"] },
+                      { "required": ["repli_indetermine"] }
+                    ]
+                  },
+                  "else": {
+                    "properties": {
+                      "conditions_requises": { "maxItems": 0 },
+                      "sans_repli": false,
+                      "montant_repli_central": false,
+                      "repli_indetermine": false
+                    }
                   }
                 }
               },

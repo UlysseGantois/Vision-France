@@ -10,13 +10,13 @@ Si tu reprends seulement le pilotage, donne une synthèse courte, le prochain ar
 
 ## Périmètre actualisé le 31 décembre 2026
 
-Les [deux chantiers](PROMPT_V3-3-B1-comptes.md) sur de332ec sont remis. [A](b1/README.md) prépare 18 attributions et 23 décisions sur l’utilisation des passages. [B](audit_comptes/rapport.md) rejoue les comptes et signale les [écarts](audit_comptes/annexe.md). Deux lectures Neon par chantier. Rejeu commun des 67 tests, dont les 36 de B, des contrôles B1, du pilote, des 18 manifestes, de la synthèse et de l’audit réussi. Aucun test humain. Aucune modification des flux.
+Les [deux fils après calibration](PROMPT_V3-3-apres-calibration.md) sont remis sur la base `ac5ca41`. Lire la [revue commune et la proposition de clôture](REVUE_V3-3-post-calibration.md). 138 tests ciblés, 18 manifestes, contrôle de synthèse, témoin isolé, migration B1 et vérificateurs du pilote conformes. Aucun flux modifié.
 
-**Calibration terminée le 31 décembre 2026.** Les [décisions du porteur](CALIBRATION_V3-3_RESULTATS.md) portent sur sept passages et cinq interprétations. Les sept empreintes correspondent au jeu initial de B1. Les 16 minutes rapportées incluent une recherche de texte restée infructueuse. Le [mandat en deux fils](PROMPT_V3-3-apres-calibration.md) est proposé pour arbitrage.
+**Calibration du porteur.** Les [avis](CALIBRATION_V3-3_RESULTATS.md) ont été repris dans [B1 v2](b1/consolidation-b1-v2.md). La rédaction du socle reste à arbitrer. Le lien fiscal demeure un contre-exemple conditionnel. Ne pas extrapoler les 16 minutes de la première séance aux dix cartes restantes.
 
-L’instruction des anomalies de contrat A1 et A2 peut avancer indépendamment de la calibration après autorisation. Préserver le rejeu de de332ec, qui reproduit ces défauts. Pour A3 à A7 et les thèmes 11 et 13, confronter les conventions et chiffrer les effets des corrections candidates hors référence avant décision. Séparer redressement hérité et financement du programme. Arrêt avant extension aux quatorze autres thèmes et V3-4. Les mentions d’attente ci-dessous sont historiques.
+Les [corrections A1/A2 et le diagnostic des échéanciers](consolidation_comptes/README.md) sont livrés. Les décisions A3 à A7 et les profils de dépenses et recettes restent ouverts. Préserver la distinction entre engagement différé et économie. Aucun recalcul de référence, aucune extension ni V3-4 sans décision du porteur.
 
-Conserver le [protocole](CALIBRATION_V3-3.md) et le relevé de séance. Cinq attributions confirmées, deux en attente. Trois interprétations conservées, une à corriger et une en attente. Les visas du prototype initial ne sont pas encore migrés.
+Les lectures du porteur ne démontrent pas la compréhension autonome. Les mentions d’attente ci-dessous sont historiques.
 
 ### Revue du pilote 06, 01 et 18 · Proposition du 31 décembre 2026
 

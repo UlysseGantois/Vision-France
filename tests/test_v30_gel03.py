@@ -144,7 +144,7 @@ def test_voies_alternatives_isolees():
             niveaux_normatifs_r5=list(voies),
             conditions_juridiques=[dict(id=v, niveau_normatif=v) for v in voies],
             flux_juridiques=[dict(id="versement", type_flux="depense", conditionnel=True,
-                                 conditions_requises=list(voies), montant_mdeur_central=1)]))
+                                 conditions_requises=list(voies), montant_mdeur_central=1, sans_repli=True)]))
     a, b = "loi_ordinaire", "traite_international"
     assert scenario(a, b)["a_droit_constant"]["flux_suspendus"] == ["versement"]
     assert scenario(a)["refus_repli"]["flux_suspendus"] == ["versement"]

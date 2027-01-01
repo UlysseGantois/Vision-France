@@ -138,7 +138,15 @@ def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qu
     if statut_qualification == "indeterminee":
         require(statut in ("non_transferable", "indetermine") and tb.get("table_externe_reconciliee") is None,
                 "Une fiche en statut_qualification='indeterminee' ne peut déclarer un transfert budgétaire actif (R1/R2)")
+    reorientations = link.get("reorientations_f1", [])
+    require(isinstance(reorientations, list), "reorientations_f1 doit être une liste")
     if link["mode"] == "non_documente":
+        require(not reorientations, "Réorientation F1 interdite en mode non_documente")
+        require(link.get("exclusions_f3", []) == [], "Exclusion F3 interdite en mode non_documente")
+        require(link.get("ponderation_variantes") == [] and all(
+            field in link and link[field] is None for field in (
+                "hors_spectre_pct", "hors_spectre_etabli_pct", "indetermine_pct", "reoriente_inter_themes_pct"
+            )), "Mode non_documente : pondération vide et masses nulles obligatoires (R3)")
         require(statut in ("non_transferable", "indetermine"),
                 "Une fiche non documentée ne peut avoir de transfert budgétaire actif")
         require(tb.get("table_externe_reconciliee") is None,
@@ -153,9 +161,12 @@ def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qu
     require(len(weights) == len(parts), "Variante répétée")
     require(weights.keys() <= amounts.keys(), f"Variante hors thème · {weights.keys() - amounts.keys()}")
 
-    hs = link["hors_spectre_etabli_pct"]
-    u = link["indetermine_pct"]
-    t = link["reoriente_inter_themes_pct"]
+    hs = link.get("hors_spectre_etabli_pct")
+    u = link.get("indetermine_pct")
+    t = link.get("reoriente_inter_themes_pct")
+    require(all(isinstance(value, (int, float, Decimal)) and not isinstance(value, bool)
+                and 0 <= value <= 100 and value == int(value) for value in (hs, u, t)),
+            "Masses documentées obligatoirement entières entre 0 et 100 (R3)")
     require(link["hors_spectre_pct"] == hs,
             "hors_spectre_pct doit égaler hors_spectre_etabli_pct (R3)")
 
@@ -182,10 +193,10 @@ def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qu
                 "Conservation à 4 masses violée : somme des poids + HS_etabli + U_indetermine + T_reoriente != 100")
 
     # Contrôles F1 (unicité du propriétaire comptable par mesure_index, bornage, plafond par mesure et disjonction F3)
-    reorientations = link.get("reorientations_f1") or []
     n_evaluable = (n_measures - len(f3_indices)) if n_measures is not None else None
     max_per_measure = math.ceil(100 / n_evaluable) if (n_evaluable is not None and n_evaluable > 0) else 100
     if reorientations:
+        require(t > 0, "Réorientation F1 sans masse positive documentée")
         f1_indices = set()
         for item in reorientations:
             idx = item["mesure_index"]
@@ -195,7 +206,11 @@ def verify_alignment(link, amounts, theme_id=None, *, n_measures=None, statut_qu
                     f"Règle anti-double-comptage F1 : mesure_index {idx} déjà réorientée vers un propriétaire comptable")
             require(idx not in f3_indices,
                     f"Conflit F1/F3 : mesure_index {idx} ne peut être simultanément réorientée (F1) et exclue (F3)")
-            require(item["poids_pct"] <= max_per_measure,
+            poids = item["poids_pct"]
+            require(isinstance(poids, (int, float, Decimal)) and not isinstance(poids, bool)
+                    and 1 <= poids <= 100 and poids == int(poids),
+                    f"reorientations_f1 : mesure_index {idx} exige un poids_pct entier positif")
+            require(poids <= max_per_measure,
                     f"reorientations_f1 : mesure_index {idx} a poids_pct={item['poids_pct']} > plafond par mesure {max_per_measure} (100/{n_evaluable})")
             f1_indices.add(idx)
             if theme_id is not None:

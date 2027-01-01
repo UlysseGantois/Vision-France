@@ -1,5 +1,5 @@
 {
-  "version": "B1",
+  "version": "B1-v2",
   "consultation": "2026-12-31",
   "cas": {
     "camille": [
@@ -174,7 +174,9 @@
       "sondage": "Chercher une durée explicite ou une transition dans le reste du discours et dans la campagne du même auteur.",
       "fond": "ambigu",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "aucune retraite",
+      "contexte": "Le discours vient de demander que les salaires suivent les prix. Il passe aux retraités et demande une hausse des pensions. Après la référence au travail de toute une vie, l’orateur revient à la possibilité de vivre de son travail et à la reconnaissance des salariés.",
+      "original": "11a5532727d851eeac2a99b56ecc11c81bc93434523f7b1765082bbdded58fff"
     },
     "age": {
       "piece": "campagne",
@@ -184,7 +186,9 @@
       "sondage": "Contrôler la fiche générale et distinguer le texte d’un autre auteur sur les périodes familiales.",
       "fond": "silence ciblé",
       "priorite": "sondage",
-      "attribution": "en attente"
+      "recherche": "taux plein",
+      "contexte": "La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ.",
+      "original": "4a441a898fa4c589b378fcde763b98be13046816a722ca87d28f6ddf134a6eb8"
     },
     "minimum": {
       "piece": "livre",
@@ -194,17 +198,19 @@
       "sondage": "Relire la phrase entière, les droits pour soins et l’assiette du minimum vieillesse. Distinguer la garantie d’autonomie.",
       "fond": "contexte incomplet",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "carrière complète",
+      "contexte": "Le passage indexé suit la proposition sur les annuités. Il évoque un plancher de pension puis le minimum vieillesse. Le chapitre intégral manque ici."
     },
     "annuites": {
       "piece": "livre",
-      "repere": "Même rubrique, puce sur le départ",
+      "repere": "Partie 3, ch. 1, Garantir une retraite digne, puce sur le départ",
       "extrait": "à 60 ans à taux plein pour 40 annuités de cotisations",
       "question": "La durée se rapporte-t-elle seulement au départ dans ce passage ?",
       "sondage": "Rechercher la proratisation et toute définition explicite de la carrière du minimum.",
       "fond": "contexte incomplet",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "40 annuités",
+      "contexte": "La rubrique sur les retraites commence par la question du départ. Le point suivant évoque un plancher pour une carrière complète. Le chapitre intégral manque ici."
     },
     "universel": {
       "piece": "socle",
@@ -214,7 +220,9 @@
       "sondage": "Comparer la fiche du 17 décembre et isoler la transition de capitalisation du calcul du socle.",
       "fond": "silence ciblé",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "sans condition",
+      "contexte": "Le programme présente le relèvement de l’âge comme un préalable. Le premier tiret commence par « conserver un socle de pension minimale par répartition pour tous les retraités » et poursuit avec l’extrait ci-dessus. Il mentionne ensuite le maintien du minimum vieillesse en complément. Le tiret suivant concerne la capitalisation des autres régimes. La transition par tranches est décrite à l’échelle du système.",
+      "original": "f39874a8c887b5b76c97c61b73611ca1e80332e5a0b9cc3651206b5490b50187"
     },
     "personne": {
       "piece": "qe2130",
@@ -224,7 +232,8 @@
       "sondage": "Séparer invalidité et vieillesse, question et réponse du gouvernement.",
       "fond": "délimité",
       "priorite": "sondage",
-      "attribution": "en attente"
+      "recherche": "ressources du bénéficiaire",
+      "contexte": "La question porte sur la dépendance financière au conjoint. Elle évoque à la fois invalidité et vieillesse. Le passage explique ce que changerait un calcul individuel."
     },
     "couple": {
       "piece": "qe12006",
@@ -234,7 +243,8 @@
       "sondage": "Chercher une règle pour un conjoint aisé sans attribuer le communiqué budgétaire à la députée.",
       "fond": "silence ciblé",
       "priorite": "sondage",
-      "attribution": "en attente"
+      "recherche": "pouvoir d’achat",
+      "contexte": "La députée compare la situation de deux allocataires vivant ensemble à celle de personnes seules. Elle interroge le gouvernement sur le calcul du minimum vieillesse. La citation vient de la demande finale."
     },
     "vallee": {
       "piece": "lr",
@@ -244,7 +254,9 @@
       "sondage": "Vérifier exceptions du Rhône et des concessions internationales, sûreté, irrigation et autorité en sécheresse.",
       "fond": "silence ciblé",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "gestion coordonnée",
+      "contexte": "La page 16 décrit le sort des exploitants actuels et des droits virtuels sur la production. La page 17 présente deux exigences dont la sûreté des ouvrages. Elle évoque aussi l’accès des fournisseurs et l’irrigation.",
+      "original": "8d434897f5afc3937c12604c1d1a0c1e6709ea678b0fa1766efc5a66d10bc479"
     },
     "report": {
       "piece": "regie",
@@ -254,7 +266,8 @@
       "sondage": "Contrôler le rejet final et distinguer le titre d’exploitation des droits de vente.",
       "fond": "délimité",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "quasi-régie",
+      "contexte": "Le groupe évoque la commande publique des travaux. Il revient sur ses amendements concernant les enchères puis sur son rejet du texte. Le corps indexé est disponible par fragments ici."
     },
     "recours": {
       "piece": "yerres",
@@ -264,7 +277,9 @@
       "sondage": "Contrôler le passage général de sortie après le paragraphe migratoire.",
       "fond": "silence ciblé",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "directive européenne",
+      "contexte": "Le discours traite d’abord de l’immigration. Il évoque ensuite la réorientation de l’Union et un recours si les partenaires refusent. Les deux fragments viennent de passages distincts.",
+      "original": "d24b288420debdde820a276f8bd4db9071d3c8777f0a445e9543534d8c409d61"
     },
     "sortie": {
       "piece": "livret",
@@ -274,7 +289,9 @@
       "sondage": "Chercher un remplacement explicite du discours et une consigne si aucun traité n’aboutit.",
       "fond": "délimité",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "moratoire",
+      "contexte": "Le livret envisage de quitter le cadre actuel. Il décrit la période de négociation d’un nouvel accord. Après le moratoire, il prévoit une consultation par référendum.",
+      "original": "4abd7b21a26dc8c2a27012bb1d60caf3985bc64063e6077bd6700f4a61ffab1a"
     },
     "front": {
       "piece": "liste",
@@ -284,8 +301,10 @@
       "sondage": "Distinguer mandat avant sommet et consigne après défaite.",
       "fond": "délimité",
       "priorite": "bascule",
-      "attribution": "en attente",
-      "page": 9
+      "page": 9,
+      "recherche": "régressions sociales",
+      "contexte": "La liste souhaite pouvoir déroger aux règles qu’elle juge contraires aux intérêts du monde du travail. Elle propose de construire des alliances sur des sujets précis en Europe. La phrase citée commence par « Si cela se révèle impossible ». Le paragraphe suivant demande un mandat parlementaire avant les sommets.",
+      "original": "de446e3e63e5997cc78126eb409417f0efd8c3ae1d63b1a6fcca64420a04efc6"
     },
     "retrait": {
       "piece": "liste",
@@ -295,8 +314,10 @@
       "sondage": "Relire la phrase suivante sur la modification du traité. Ne pas s’arrêter à la première occurrence.",
       "fond": "délimité",
       "priorite": "sondage",
-      "attribution": "en attente",
-      "page": 20
+      "page": 20,
+      "recherche": "ces directives",
+      "contexte": "La liste propose un moratoire sur les directives de libéralisation. À défaut, elle demande que les États puissent se retirer de leur application. Pour les aides d’État, la phrase suivante propose d’abroger les articles 101 à 107 du traité.",
+      "original": "9c4667096bb6b854d062735166e02200330acea69415e44e93be6eab09e7b5ad"
     },
     "suspendre": {
       "piece": "vote",
@@ -306,7 +327,8 @@
       "sondage": "Vérifier les services publics et rechercher l’acte d’exécution industrielle.",
       "fond": "contexte incomplet",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "règles bloquantes",
+      "contexte": "Le premier fragment porte sur un vote du Parlement en cas de nécessité. Le second se trouve en fin de chapitre, à propos des négociations. Le texte intégral manque ici."
     },
     "taux": {
       "piece": "budget",
@@ -316,7 +338,8 @@
       "sondage": "Chercher décret, dérogation ou autre texte précisant l’entrée en vigueur.",
       "fond": "délimité",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "carburants",
+      "contexte": "Le texte original du dispositif I à III manque ici. B1 a relevé ce fragment dans une copie indexée de l’amendement de repli. La mention du taux ne reproduit pas les articles. Rechercher aussi le sort de l’amendement et les gages."
     },
     "prix": {
       "piece": "budget",
@@ -326,7 +349,8 @@
       "sondage": "Chercher une référence de prix, un contrôle, une sanction et une version rectifiée.",
       "fond": "effet incertain",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "stricte répercussion",
+      "contexte": "Le fragment provient de l’exposé des motifs indexé. L’auteur y évoque l’inflation importée et le prix payé. Le dispositif complet reste à lire directement en regard de cette phrase."
     },
     "edf": {
       "piece": "edf",
@@ -336,7 +360,9 @@
       "sondage": "Distinguer ce programme de la tribune du délégué sur le refroidissement nucléaire. Vérifier la durée et les autres exploitants.",
       "fond": "silence ciblé",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "giron d’EDF",
+      "contexte": "La mesure traite des barrages hydroélectriques. Elle annonce des travaux de rénovation. Elle les relie à une hausse de puissance et nomme l’opérateur.",
+      "original": "84e7cf305d6ceb6c9ecf126a8400ad65fa7621e2014f67193f0a095529617118"
     },
     "arbitrer": {
       "piece": "arbitrer",
@@ -346,7 +372,9 @@
       "sondage": "Relire le projet de traité et la hiérarchie des normes. Ne pas importer la clause propre à l’immigration.",
       "fond": "ambigu",
       "priorite": "bascule",
-      "attribution": "en attente"
+      "recherche": "en cas de blocage",
+      "contexte": "Le programme propose de négocier un traité pour modifier la répartition des compétences. Il envisage un référendum si des règles supranationales bloquent l’exercice de la souveraineté. La phrase suivante évoque une révision partielle de la hiérarchie des normes.",
+      "original": "f8e81d59ba224da467ff6dc06161bac55f2a26bce4b6f84161c199083cb9f8ef"
     }
   },
   "mesures": {
@@ -368,7 +396,8 @@
           ],
           "appuis": [
             "age"
-          ]
+          ],
+          "id": "06-05-1"
         },
         {
           "passage": "vie",
@@ -382,7 +411,8 @@
           "appuis": [
             "age"
           ],
-          "refus": "La durée pourrait compter. Rien ne dit comment reconnaître une interruption pour soins. En déduire la règle de la vision à 62 ans serait prématuré."
+          "refus": "La durée pourrait compter. Rien ne dit comment reconnaître une interruption pour soins. En déduire la règle de la vision à 62 ans serait prématuré.",
+          "id": "06-05-2"
         }
       ]
     },
@@ -398,13 +428,16 @@
           "objection": "Une condition de durée peut subsister.",
           "effet": "Les 40 ans de Noé ne suffisent pas pour conclure.",
           "liens": {
-            "retraite-soixante-deux-ans": [
-              "Avancer l’ouverture libère du temps.",
-              "À 60 ans, la vision à 62 ans le ferait encore attendre."
-            ]
+            "retraite-soixante-deux-ans": {
+              "type": "priorite_commune",
+              "raison": "Avancer l’ouverture libère du temps.",
+              "limite": "À 60 ans, la vision à 62 ans le ferait encore attendre.",
+              "preuve_vision": "8d21354f9d602598c37c890064eda960d491beb9184760a50723bc708c633686"
+            }
           },
           "questions": [],
-          "appuis": []
+          "appuis": [],
+          "id": "06-09-1"
         }
       ]
     },
@@ -420,15 +453,18 @@
           "objection": "Une période assimilée pourrait compléter les droits.",
           "effet": "Camille ne peut invoquer ce seul plancher avec une carrière incomplète.",
           "liens": {
-            "retraite-soixante-deux-ans": [
-              "Le décompte des périodes reconnues importe.",
-              "Valider des soins modifie la durée sans promettre le SMIC."
-            ]
+            "retraite-soixante-deux-ans": {
+              "type": "convergence_conditionnelle",
+              "raison": "Le décompte des périodes reconnues importe.",
+              "limite": "Valider des soins modifie la durée sans promettre le SMIC.",
+              "preuve_vision": "8d21354f9d602598c37c890064eda960d491beb9184760a50723bc708c633686"
+            }
           },
           "questions": [
             "06.pension.carriere"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "06-01-1"
         }
       ]
     },
@@ -448,7 +484,8 @@
           "questions": [
             "06.pension.ressources"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "06-02-1"
         }
       ]
     },
@@ -464,13 +501,16 @@
           "objection": "Le taux de calcul laisse subsister la question du prorata.",
           "effet": "À 60 ans avec 160 trimestres cotisés, Noé remplit les critères annoncés. Le montant reste inconnu.",
           "liens": {
-            "retraite-soixante-deux-ans": [
-              "Âge et durée commandent ensemble le taux plein.",
-              "Avec une référence fictive de 172, cette vision demande 62 ans et 168 trimestres. À 62 ans sans cotiser davantage, il en manquerait huit."
-            ]
+            "retraite-soixante-deux-ans": {
+              "type": "convergence_mecanisme",
+              "raison": "Âge et durée commandent ensemble le taux plein.",
+              "limite": "Avec une référence fictive de 172, cette vision demande 62 ans et 168 trimestres. À 62 ans sans cotiser davantage, il en manquerait huit.",
+              "preuve_vision": "8d21354f9d602598c37c890064eda960d491beb9184760a50723bc708c633686"
+            }
           },
           "questions": [],
-          "appuis": []
+          "appuis": [],
+          "id": "06-08-1"
         }
       ]
     },
@@ -490,7 +530,8 @@
           "questions": [
             "06.pension.ressources"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "06-03-1"
         }
       ]
     },
@@ -510,7 +551,8 @@
           "questions": [
             "06.pension.ressources"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "06-06-1"
         }
       ]
     },
@@ -530,7 +572,8 @@
           "questions": [
             "06.pension.ressources"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "06-07-1"
         }
       ]
     },
@@ -546,21 +589,26 @@
           "objection": "On peut coordonner des ouvrages pour la seule production électrique. La manière de satisfaire les acheteurs en cas de sécheresse reste à vérifier dans les contrats.",
           "effet": "Le vendeur peut changer sans transfert des vannes. Aucun ordre de conserver l’eau en juillet ne suit.",
           "liens": {
-            "contrats-flexibilite": [
-              "Épreuve proposée par Visions France. Si l’eau manque le jour de l’appel, qui doit remplacer l’énergie vendue ?",
-              "Une enchère ne garantit ni appel en sécheresse ni sanction du défaut."
-            ],
-            "chaleur-collective-et-eau": [
-              "Une décision sur un ouvrage affecte les autres. La coordination par vallée et le bilan de bassin dépassent tous deux le barrage isolé.",
-              "La vallée électrique ne fixe ni le périmètre du bassin ni la priorité à l’eau potable et aux débits écologiques."
-            ]
+            "contrats-flexibilite": {
+              "type": "convergence_conditionnelle",
+              "raison": "Épreuve proposée par Visions France. Si l’eau manque le jour de l’appel, qui doit remplacer l’énergie vendue ?",
+              "limite": "Une enchère ne garantit ni appel en sécheresse ni sanction du défaut.",
+              "preuve_vision": "f94537114df0135eff334b663f01e4f0bc1745aa167a7f70cf28164c3d6a9985"
+            },
+            "chaleur-collective-et-eau": {
+              "type": "priorite_commune",
+              "raison": "Une décision sur un ouvrage affecte les autres. La coordination par vallée et le bilan de bassin dépassent tous deux le barrage isolé.",
+              "limite": "La vallée électrique ne fixe ni le périmètre du bassin ni la priorité à l’eau potable et aux débits écologiques.",
+              "preuve_vision": "cb9cf83d4a7ac3c6144e251ee2baac1e47767a5f31c5ce4bb091450a8e6f431e"
+            }
           },
           "questions": [
             "01.barrage.titre",
             "01.barrage.vente",
             "01.barrage.eau"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "01-02-1"
         }
       ]
     },
@@ -582,7 +630,8 @@
             "01.barrage.vente",
             "01.barrage.eau"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "01-03-1"
         }
       ]
     },
@@ -602,7 +651,8 @@
           "questions": [
             "18.caisse.instruction"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "18-03-1"
         },
         {
           "passage": "sortie",
@@ -610,15 +660,18 @@
           "objection": "Le livret ne révoque pas explicitement le discours. Le résultat du vote reste ouvert.",
           "effet": "Le conflit pourrait toucher cette aide. Si le service refuse, aucun paiement ne suit du seul moratoire.",
           "liens": {
-            "europe-des-nations": [
-              "Chercher un accord nouveau rend le consentement national décisif.",
-              "La révision négociée laisse subsister l’obligation existante. Le moratoire unilatéral la conteste immédiatement."
-            ]
+            "europe-des-nations": {
+              "type": "priorite_commune",
+              "raison": "Chercher un accord nouveau rend le consentement national décisif.",
+              "limite": "La révision négociée laisse subsister l’obligation existante. Le moratoire unilatéral la conteste immédiatement.",
+              "preuve_vision": "c9d0bfbee841db738db86031295779bbdeb8ffd644c2481c6f3462c7387e26b8"
+            }
           },
           "questions": [
             "18.caisse.instruction"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "18-03-2"
         }
       ]
     },
@@ -634,21 +687,26 @@
           "objection": "Pour les aides, la liste demande de modifier le traité. Le retrait voisin vise les directives de libéralisation.",
           "effet": "Un gouvernement pourrait chercher une coalition sans ordonner de payer aujourd’hui. La décision négative demeure dans le cas fictif.",
           "liens": {
-            "autonomie-strategique-multipolaire": [
-              "Former une coalition sur un objectif précis pour obtenir davantage de partenaires.",
-              "Le contrôle des obligations peut conduire à honorer une règle même après l’échec."
-            ],
-            "europe-des-nations": [
-              "Garder une prise nationale sur les engagements et négocier la révision pour les aides.",
-              "Refuser une convention future et écarter une règle déjà applicable auraient des effets opposés sur sa force obligatoire."
-            ]
+            "autonomie-strategique-multipolaire": {
+              "type": "convergence_mecanisme",
+              "raison": "Former une coalition sur un objectif précis pour obtenir davantage de partenaires.",
+              "limite": "Le contrôle des obligations peut conduire à honorer une règle même après l’échec.",
+              "preuve_vision": "4b9b71a3f26104e92cfcdeca466432828d43e97cbe168dfc74f7be687cd51598"
+            },
+            "europe-des-nations": {
+              "type": "priorite_commune",
+              "raison": "Garder une prise nationale sur les engagements et négocier la révision pour les aides.",
+              "limite": "Refuser une convention future et écarter une règle déjà applicable auraient des effets opposés sur sa force obligatoire.",
+              "preuve_vision": "c9d0bfbee841db738db86031295779bbdeb8ffd644c2481c6f3462c7387e26b8"
+            }
           },
           "questions": [
             "18.caisse.instruction"
           ],
           "appuis": [
             "retrait"
-          ]
+          ],
+          "id": "18-04-1"
         }
       ]
     },
@@ -664,15 +722,18 @@
           "objection": "Le conflit peut donc commencer sans attendre l’échec, mais la mention des services publics ne désigne pas cette usine.",
           "effet": "Un vote politique peut avoir lieu sans que le service paie. Un versement exposerait l’usine à un risque de récupération.",
           "liens": {
-            "europe-des-nations": [
-              "La décision nationale compte.",
-              "Suspendre une obligation et demander une révision ne donnent pas la même instruction."
-            ]
+            "europe-des-nations": {
+              "type": "priorite_commune",
+              "raison": "La décision nationale compte.",
+              "limite": "Suspendre une obligation et demander une révision ne donnent pas la même instruction.",
+              "preuve_vision": "c9d0bfbee841db738db86031295779bbdeb8ffd644c2481c6f3462c7387e26b8"
+            }
           },
           "questions": [
             "18.caisse.instruction"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "18-01-1"
         }
       ]
     },
@@ -688,15 +749,18 @@
           "objection": "L’exposé demande une transmission stricte, sans définir ici de prix de référence opposable. La voie juridique demeure à établir.",
           "effet": "À base inchangée, le client gagne sur chaque litre. À prix affiché inchangé, la chaîne conserve davantage hors TVA. La marge nette reste inconnue.",
           "liens": {
-            "bascule-production-consommation": [
-              "Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ?",
-              "La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser."
-            ]
+            "bascule-production-consommation": {
+              "type": "divergence_contre_exemple",
+              "raison": "Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ?",
+              "limite": "La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser.",
+              "preuve_vision": "662cbe16763c54df5145db5bb9b83eaa501ab69b3b381b1deb90b064a923092e"
+            }
           },
           "questions": [],
           "appuis": [
             "prix"
-          ]
+          ],
+          "id": "12-01-1"
         }
       ],
       "incidence": {
@@ -723,7 +787,8 @@
             "01.barrage.vente",
             "01.barrage.eau"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "01-01-1"
         }
       ]
     },
@@ -739,15 +804,18 @@
           "objection": "La révision de la hiérarchie des normes suggère une ambition qui dépasse la négociation.",
           "effet": "Le service attendrait un nouvel accord applicable au projet.",
           "liens": {
-            "europe-des-nations": [
-              "La France chercherait à réviser ce qui la lie.",
-              "Un mandat ne vaut pas accord des partenaires."
-            ]
+            "europe-des-nations": {
+              "type": "convergence_conditionnelle",
+              "raison": "La France chercherait à réviser ce qui la lie.",
+              "limite": "Un mandat ne vaut pas accord des partenaires.",
+              "preuve_vision": "c9d0bfbee841db738db86031295779bbdeb8ffd644c2481c6f3462c7387e26b8"
+            }
           },
           "questions": [
             "18.caisse.instruction"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "18-02-1"
         },
         {
           "passage": "arbitrer",
@@ -755,17 +823,180 @@
           "objection": "La question posée reste inconnue. Le texte envisage aussi un traité.",
           "effet": "Le conflit pourrait commencer avant un accord. Sans acte de paiement, la caisse reste fermée.",
           "liens": {
-            "europe-des-nations": [
-              "Les citoyens pourraient réaffirmer la maîtrise nationale de la décision.",
-              "Cette voie pourrait court-circuiter la révision négociée. La décision négative demeure dans le cas fictif."
-            ]
+            "europe-des-nations": {
+              "type": "priorite_commune",
+              "raison": "Les citoyens pourraient réaffirmer la maîtrise nationale de la décision.",
+              "limite": "Cette voie pourrait court-circuiter la révision négociée. La décision négative demeure dans le cas fictif.",
+              "preuve_vision": "c9d0bfbee841db738db86031295779bbdeb8ffd644c2481c6f3462c7387e26b8"
+            }
           },
           "questions": [
             "18.caisse.instruction"
           ],
-          "appuis": []
+          "appuis": [],
+          "id": "18-02-2"
         }
       ]
     }
+  },
+  "avis": {
+    "A-vie": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 1",
+        "decision": "confirmée",
+        "motif": "Attribution confirmée après lecture de l’original.",
+        "empreinte": "a9bd14336195c61464dd5e62ced21435e7d92dd5284ec5d726bddf38681ea359"
+      }
+    ],
+    "A-age": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 1",
+        "decision": "confirmée",
+        "motif": "Attribution confirmée après lecture de l’original.",
+        "empreinte": "0a02d33b9e58658366085a9eefadd86657fa062219731e5f2948d1589944afd8"
+      }
+    ],
+    "A-universel": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 2",
+        "decision": "confirmée",
+        "motif": "Attribution confirmée après lecture de l’original.",
+        "empreinte": "65cd41267b6c4be92e47f3c1ccd63863f08ce49d5a3bdc0b7fb45bb540fa5e78"
+      }
+    ],
+    "A-front": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 3",
+        "decision": "confirmée",
+        "motif": "Attribution confirmée après lecture de l’original.",
+        "empreinte": "d6c2cff1c57369f11ab09bedc3a511d8e24c2af8e73573cf7f491bf0e9c013d4"
+      }
+    ],
+    "A-retrait": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 3",
+        "decision": "confirmée",
+        "motif": "Attribution confirmée après lecture de l’original.",
+        "empreinte": "f3cb24002cda595aa289038ca2d39ae38bcfc248dd72a0d3ee56f14e1890436c"
+      }
+    ],
+    "A-taux": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 4",
+        "decision": "en attente",
+        "motif": "Assemblée en maintenance. Aucun miroir complet du dispositif trouvé pendant la séance.",
+        "empreinte": "052ebeebf49759183130d76509df40f3b69a706627649aa594f465c761400a21"
+      }
+    ],
+    "A-prix": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 4",
+        "decision": "en attente",
+        "motif": "Assemblée en maintenance. Aucun miroir complet du dispositif trouvé pendant la séance.",
+        "empreinte": "b6661051b9e3a57b253c2b60367e805f0fe9616d6f4ce8e3c4e93b6b164de08a"
+      }
+    ],
+    "I-06-05-1": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 1",
+        "decision": "conserver",
+        "motif": "Le discours ne mentionne pas le taux plein. Conserver la lecture large sans lien imposé.",
+        "empreinte": "4270ce2f2a02236333b4057cda2c5d62ad34df2230ee719d6566667bd868a4e6"
+      }
+    ],
+    "I-06-05-2": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 1",
+        "decision": "conserver",
+        "motif": "Une condition implicite reste plausible. Conserver cette lecture concurrente sans lien imposé.",
+        "empreinte": "1b073071c46ad2f9333ea29d1ca0650be4fcaa4f927a911ebeb531b68896f917"
+      }
+    ],
+    "I-06-03-1": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 2",
+        "decision": "corriger",
+        "motif": "Distinguer le statut de retraité, la tension entre conserver et ouvrir sans condition et le statut du conjoint. Rapprochement suspendu.",
+        "empreinte": "82c3c30cf93cea5008f98da06b026625f5327c2cc615c6d5120cc4934a8c4574"
+      }
+    ],
+    "I-18-04-1": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 3",
+        "decision": "conserver",
+        "motif": "Le retrait de la page 20 vise les directives de libéralisation. La liste demande de modifier le traité pour les aides.",
+        "empreinte": "de15822d0669f8564e3c9fbd382e8bcfc010f811da765cdfb45aa81da2c80547"
+      }
+    ],
+    "L-18-04-1-autonomie-strategique-multipolaire": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 3",
+        "decision": "conserver",
+        "motif": "Lien expressément conservé après confrontation avec la page 20.",
+        "empreinte": "e7df8366dd013dac632bb53dac4a58ece066e6329d66428e9cbd0d1b18160deb"
+      }
+    ],
+    "L-18-04-1-europe-des-nations": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 3",
+        "decision": "conserver",
+        "motif": "Lien expressément conservé après confrontation avec la page 20.",
+        "empreinte": "dfcb8daa7972c6ea65ce0fb3e83d8d9b9b447777174f1e4396f4caea7afd7917"
+      }
+    ],
+    "I-12-01-1": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 4",
+        "decision": "en attente",
+        "motif": "Relire directement le dispositif et distinguer la règle opposable de l’intention de l’exposé.",
+        "empreinte": "1d5bb24f509afe087d19875897aaa0c4e932029a06e8cdb0b96d15c21afb97c3"
+      }
+    ],
+    "L-12-01-1-bascule-production-consommation": [
+      {
+        "par": "Porteur du projet",
+        "date": "2026-12-31",
+        "origine": "CALIBRATION_V3-3_RESULTATS.md · cas 4",
+        "decision": "accord de principe",
+        "motif": "Maintien conditionnel du seul contre-exemple. Attente documentaire inchangée.",
+        "empreinte": "d3e4db5e06095b0df9bb2b37fb0d6a40c5de794d9154198a370086f4fa465ca7",
+        "condition": "Divergence explicite dans le schéma et à l’écran dans les deux sens. Aucun soutien déduit."
+      }
+    ]
+  },
+  "situations": {
+    "camille": "Camille a 67 ans. Sa retraite est déjà liquidée. Elle perçoit 900 € par mois après une carrière interrompue. Alex reçoit 2 000 € sans les partager. Son statut est inconnu.",
+    "noe": "Noé a 60 ans et 40 années cotisées, sans droits supplémentaires dans cet exemple.",
+    "usine": "Les partenaires ont refusé de changer la règle. Une décision distincte, toujours applicable, déclare cette aide incompatible. Rien n’a été versé.",
+    "barrage": "La commune compte sur l’eau en août. Produire davantage en juillet épuiserait la réserve.",
+    "pompe": "Une personne achète 40 litres à 1,80 € le litre. Elle a besoin de sa voiture pour travailler."
   }
 }
