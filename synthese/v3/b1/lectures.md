@@ -32,7 +32,7 @@ Ctrl+F **aucune retraite** · texte intégral · document reçu.
 
 > « aucune retraite en dessous du SMIC. Quand on a travaillé toute sa vie, c’est légitime. »
 
-**Contexte résumé par la rédaction.** Le discours vient de demander que les salaires suivent les prix. Il passe aux retraités et demande une hausse des pensions. Après la référence au travail de toute une vie, l’orateur revient à la possibilité de vivre de son travail et à la reconnaissance des salariés. Attribution · **confirmée**. Doute · ambigu.
+**Contexte résumé par la rédaction.** Le discours vient de demander que les salaires suivent les prix. Il passe aux retraités et demande une hausse des pensions. Après la référence au travail de toute une vie, l’orateur revient à la possibilité de vivre de son travail et à la reconnaissance des salariés. Attribution · **confirmée** · texte ambigu.
 
 [Fabien Roussel](https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans) · campagne · 2027, page modifiée le 20 novembre 2026 · Retraite à 60 ans, proposition
 
@@ -40,7 +40,7 @@ Ctrl+F **taux plein** · texte intégral · document reçu.
 
 > « retour de la retraite à 60 ans à taux plein »
 
-**Contexte résumé par la rédaction.** La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ. Attribution · **confirmée**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ. Attribution · **confirmée** · silence ciblé.
 
 ### 06-05-1 · Relever les pensions jusqu’au SMIC (discours)
 
@@ -68,7 +68,7 @@ Ctrl+F **aucune retraite** · texte intégral · document reçu.
 
 > « aucune retraite en dessous du SMIC. Quand on a travaillé toute sa vie, c’est légitime. »
 
-**Contexte résumé par la rédaction.** Le discours vient de demander que les salaires suivent les prix. Il passe aux retraités et demande une hausse des pensions. Après la référence au travail de toute une vie, l’orateur revient à la possibilité de vivre de son travail et à la reconnaissance des salariés. Attribution · **confirmée**. Doute · ambigu.
+**Contexte résumé par la rédaction.** Le discours vient de demander que les salaires suivent les prix. Il passe aux retraités et demande une hausse des pensions. Après la référence au travail de toute une vie, l’orateur revient à la possibilité de vivre de son travail et à la reconnaissance des salariés. Attribution · **confirmée** · texte ambigu.
 
 [Fabien Roussel](https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans) · campagne · 2027, page modifiée le 20 novembre 2026 · Retraite à 60 ans, proposition
 
@@ -76,7 +76,7 @@ Ctrl+F **taux plein** · texte intégral · document reçu.
 
 > « retour de la retraite à 60 ans à taux plein »
 
-**Contexte résumé par la rédaction.** La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ. Attribution · **confirmée**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ. Attribution · **confirmée** · silence ciblé.
 
 ### 06-05-2 · Relever les pensions jusqu’au SMIC (discours)
 
@@ -104,7 +104,7 @@ Ctrl+F **carrière complète** · extrait indexé · 403. **Texte intégral non 
 
 > « pour une carrière complète […] le minimum vieillesse au niveau du seuil de pauvreté »
 
-**Contexte résumé par la rédaction.** Le passage indexé suit la proposition sur les annuités. Il évoque un plancher de pension puis le minimum vieillesse. Le chapitre intégral manque ici. Attribution · **hors séance**. Doute · contexte incomplet.
+**Contexte résumé par la rédaction.** Le passage indexé suit la proposition sur les annuités. Il évoque un plancher de pension puis le minimum vieillesse. Le chapitre intégral manque ici. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet.
 
 ### 06-01-1 · Garantir le plancher d’une carrière complète (programme)
 
@@ -134,7 +134,7 @@ Ctrl+F **carrière complète** · extrait indexé · 403. **Texte intégral non 
 
 > « pour une carrière complète […] le minimum vieillesse au niveau du seuil de pauvreté »
 
-**Contexte résumé par la rédaction.** Le passage indexé suit la proposition sur les annuités. Il évoque un plancher de pension puis le minimum vieillesse. Le chapitre intégral manque ici. Attribution · **hors séance**. Doute · contexte incomplet.
+**Contexte résumé par la rédaction.** Le passage indexé suit la proposition sur les annuités. Il évoque un plancher de pension puis le minimum vieillesse. Le chapitre intégral manque ici. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet.
 
 ### 06-02-1 · Relever le minimum vieillesse (programme)
 
@@ -162,21 +162,17 @@ Ctrl+F **sans condition** · texte intégral · document reçu.
 
 > « attribué à tous sans condition dès l’âge de 65 ans »
 
-**Contexte résumé par la rédaction.** Le programme présente le relèvement de l’âge comme un préalable. Le premier tiret commence par « conserver un socle de pension minimale par répartition pour tous les retraités » et poursuit avec l’extrait ci-dessus. Il mentionne ensuite le maintien du minimum vieillesse en complément. Le tiret suivant concerne la capitalisation des autres régimes. La transition par tranches est décrite à l’échelle du système. Attribution · **confirmée**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** Le programme présente le relèvement de l’âge comme un préalable. Le premier tiret commence par « conserver un socle de pension minimale par répartition pour tous les retraités » et poursuit avec l’extrait ci-dessus. Il mentionne ensuite le maintien du minimum vieillesse en complément. Le tiret suivant concerne la capitalisation des autres régimes. La transition par tranches est décrite à l’échelle du système. Attribution · **confirmée** · silence ciblé.
 
-### 06-03-1 · Ouvrir un socle à tous dès 65 ans (programme)
+### 06-03-1 · Un socle pour les retraités dès 65 ans (programme)
 
 **Texte principal** · A-universel
 
-**Nouvelle rédaction proposée · à relire.** Camille touche déjà une pension. Elle fait partie des retraités visés. L’âge seul ne permet pas de conclure pour une personne sans pension. « Conserver » laisse ouverte la reprise des critères antérieurs, tandis que « sans condition » suggère un accès même après une interruption. Aucune durée de cotisation ne se déduit de ces mots. Pour Camille, il manque la règle applicable aux pensions déjà liquidées et le montant du socle. À remplacement égal, le gain est nul. Si le socle s’ajoute sans réduire ses autres droits, elle gagne. La transition par tranches concerne la capitalisation. Alex cotise-t-il encore ou est-il déjà retraité ? On ignore ce qui changerait pour lui.
+**Lecture.** Camille touche déjà une pension. Elle fait partie des retraités visés. Le texte annonce un socle sans condition dès 65 ans, sans préciser si une personne sans pension en bénéficierait. **Objection.** Le mot “conserver” ne dit pas quelles règles actuelles subsisteraient. Aucune durée de cotisation n’est indiquée.
 
-**Rédaction examinée en séance · à corriger**
+**Conséquence.** Si le socle remplace une part égale des 900 € de Camille, elle ne gagne rien. S’il s’ajoute à sa pension sans réduire ses autres droits, elle gagne. Il manque le montant et la règle pour les pensions déjà liquidées. Le passage sur la capitalisation ne permet pas de calculer l’effet pour Alex, dont on ignore s’il cotise encore. Coût propre non établi pour ce cas.
 
-**Lecture.** À 67 ans, Camille appartient au public décrit. **Objection.** La réforme pourrait convertir une part égale des droits existants.
-
-**Conséquence.** Si le socle s’ajoute, le total monte. À remplacement égal, le gain est nul. Coût propre non établi pour ce cas.
-
-Avis éditorial · **corriger** · Distinguer le statut de retraité, la tension entre conserver et ouvrir sans condition et le statut du conjoint. Rapprochement suspendu.
+Avis éditorial · **conserver** · Rédaction simplifiée adoptée après la demande de correction du 31 décembre. Rapprochement suspendu.
 
 **Rapprochement suspendu.** Ni cumul établi ni complément calculé selon les ressources personnelles.
 
@@ -194,7 +190,7 @@ Ctrl+F **ressources du bénéficiaire** · copie de la question · maintenance. 
 
 > « les ressources du bénéficiaire et non celles du couple »
 
-**Contexte résumé par la rédaction.** La question porte sur la dépendance financière au conjoint. Elle évoque à la fois invalidité et vieillesse. Le passage explique ce que changerait un calcul individuel. Attribution · **hors séance**. Doute · délimité.
+**Contexte résumé par la rédaction.** La question porte sur la dépendance financière au conjoint. Elle évoque à la fois invalidité et vieillesse. Le passage explique ce que changerait un calcul individuel. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · délimité.
 
 ### 06-06-1 · Interroger sur la dépendance au conjoint (individuelle)
 
@@ -222,7 +218,7 @@ Ctrl+F **pouvoir d’achat** · copie de la question · maintenance. **Texte int
 
 > « afin de protéger le pouvoir d’achat »
 
-**Contexte résumé par la rédaction.** La députée compare la situation de deux allocataires vivant ensemble à celle de personnes seules. Elle interroge le gouvernement sur le calcul du minimum vieillesse. La citation vient de la demande finale. Attribution · **hors séance**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** La députée compare la situation de deux allocataires vivant ensemble à celle de personnes seules. Elle interroge le gouvernement sur le calcul du minimum vieillesse. La citation vient de la demande finale. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé.
 
 ### 06-07-1 · Interroger sur l’Aspa en couple (individuelle)
 
@@ -258,7 +254,7 @@ Ctrl+F **taux plein** · texte intégral · document reçu.
 
 > « retour de la retraite à 60 ans à taux plein »
 
-**Contexte résumé par la rédaction.** La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ. Attribution · **confirmée**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** La page demande aussi d’abroger la réforme de 2023. Elle invoque les années de retraite en bonne santé, notamment pour les ouvriers et les métiers pénibles. Elle évoque ensuite l’emploi, les salaires et les cotisations pour financer le départ. Attribution · **confirmée** · silence ciblé.
 
 ### 06-09-1 · Rétablir le taux plein à 60 ans (campagne)
 
@@ -286,7 +282,7 @@ Ctrl+F **40 annuités** · extrait indexé · 403. **Texte intégral non reprodu
 
 > « à 60 ans à taux plein pour 40 annuités de cotisations »
 
-**Contexte résumé par la rédaction.** La rubrique sur les retraites commence par la question du départ. Le point suivant évoque un plancher pour une carrière complète. Le chapitre intégral manque ici. Attribution · **hors séance**. Doute · contexte incomplet.
+**Contexte résumé par la rédaction.** La rubrique sur les retraites commence par la question du départ. Le point suivant évoque un plancher pour une carrière complète. Le chapitre intégral manque ici. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet.
 
 ### 06-08-1 · Ouvrir le taux plein à 60 ans après 40 années cotisées (programme)
 
@@ -322,7 +318,7 @@ Ctrl+F **gestion coordonnée** · texte intégral · document reçu.
 
 > « la gestion coordonnée des réservoirs par vallée - actif stratégique national - devra être préservée »
 
-**Contexte résumé par la rédaction.** La page 16 décrit le sort des exploitants actuels et des droits virtuels sur la production. La page 17 présente deux exigences dont la sûreté des ouvrages. Elle évoque aussi l’accès des fournisseurs et l’irrigation. Attribution · **hors séance**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** La page 16 décrit le sort des exploitants actuels et des droits virtuels sur la production. La page 17 présente deux exigences dont la sûreté des ouvrages. Elle évoque aussi l’accès des fournisseurs et l’irrigation. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé.
 
 ### 01-02-1 · Coordonner la vallée tout en ouvrant des ventes (brochure)
 
@@ -356,7 +352,7 @@ Ctrl+F **quasi-régie** · corps indexé · 403. **Texte intégral non reproduit
 
 > « la solution de la quasi-régie […] limiter le report des enchères »
 
-**Contexte résumé par la rédaction.** Le groupe évoque la commande publique des travaux. Il revient sur ses amendements concernant les enchères puis sur son rejet du texte. Le corps indexé est disponible par fragments ici. Attribution · **hors séance**. Doute · délimité.
+**Contexte résumé par la rédaction.** Le groupe évoque la commande publique des travaux. Il revient sur ses amendements concernant les enchères puis sur son rejet du texte. Le corps indexé est disponible par fragments ici. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · délimité.
 
 ### 01-03-1 · Conserver la commande publique et limiter les cessions (communiqué)
 
@@ -384,7 +380,7 @@ Ctrl+F **giron d’EDF** · texte intégral · document reçu.
 
 > « ils resteront dans le giron d’EDF »
 
-**Contexte résumé par la rédaction.** La mesure traite des barrages hydroélectriques. Elle annonce des travaux de rénovation. Elle les relie à une hausse de puissance et nomme l’opérateur. Attribution · **hors séance**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** La mesure traite des barrages hydroélectriques. Elle annonce des travaux de rénovation. Elle les relie à une hausse de puissance et nomme l’opérateur. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé.
 
 ### 01-01-1 · Garder les barrages dans le giron d’EDF (programme)
 
@@ -420,7 +416,7 @@ Ctrl+F **directive européenne** · texte intégral · document reçu.
 
 > « La directive européenne dite “retour” ne sera plus appliquée […] Un escalier de secours »
 
-**Contexte résumé par la rédaction.** Le discours traite d’abord de l’immigration. Il évoque ensuite la réorientation de l’Union et un recours si les partenaires refusent. Les deux fragments viennent de passages distincts. Attribution · **hors séance**. Doute · silence ciblé.
+**Contexte résumé par la rédaction.** Le discours traite d’abord de l’immigration. Il évoque ensuite la réorientation de l’Union et un recours si les partenaires refusent. Les deux fragments viennent de passages distincts. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé.
 
 ### 18-03-1 · Envisager la sortie et un nouvel accord (versions distinctes)
 
@@ -448,7 +444,7 @@ Ctrl+F **moratoire** · texte intégral · document reçu.
 
 > « n’appliquera plus le droit communautaire […] Au terme du moratoire d’un an »
 
-**Contexte résumé par la rédaction.** Le livret envisage de quitter le cadre actuel. Il décrit la période de négociation d’un nouvel accord. Après le moratoire, il prévoit une consultation par référendum. Attribution · **hors séance**. Doute · délimité.
+**Contexte résumé par la rédaction.** Le livret envisage de quitter le cadre actuel. Il décrit la période de négociation d’un nouvel accord. Après le moratoire, il prévoit une consultation par référendum. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · délimité.
 
 ### 18-03-2 · Envisager la sortie et un nouvel accord (versions distinctes)
 
@@ -478,7 +474,7 @@ Ctrl+F **régressions sociales** · texte intégral · document reçu.
 
 > « la France doit se garder la possibilité de ne pas appliquer les règles qui rendent possibles des régressions sociales »
 
-**Contexte résumé par la rédaction.** La liste souhaite pouvoir déroger aux règles qu’elle juge contraires aux intérêts du monde du travail. Elle propose de construire des alliances sur des sujets précis en Europe. La phrase citée commence par « Si cela se révèle impossible ». Le paragraphe suivant demande un mandat parlementaire avant les sommets. Attribution · **confirmée**. Doute · délimité.
+**Contexte résumé par la rédaction.** La liste souhaite pouvoir déroger aux règles qu’elle juge contraires aux intérêts du monde du travail. Elle propose de construire des alliances sur des sujets précis en Europe. La phrase citée commence par « Si cela se révèle impossible ». Le paragraphe suivant demande un mandat parlementaire avant les sommets. Attribution · **confirmée** · délimité.
 
 [Liste de Léon Deffontaines, dont le PCF](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=20) · liste · européennes du 9 juin 2024 · p. 20, Développer les services publics, retrait des directives puis abrogation proposée des articles 101 à 107 pour permettre les aides
 
@@ -486,7 +482,7 @@ Ctrl+F **ces directives** · texte intégral · document reçu.
 
 > « pour ne pas mettre en application ces directives »
 
-**Contexte résumé par la rédaction.** La liste propose un moratoire sur les directives de libéralisation. À défaut, elle demande que les États puissent se retirer de leur application. Pour les aides d’État, la phrase suivante propose d’abroger les articles 101 à 107 du traité. Attribution · **confirmée**. Doute · délimité.
+**Contexte résumé par la rédaction.** La liste propose un moratoire sur les directives de libéralisation. À défaut, elle demande que les États puissent se retirer de leur application. Pour les aides d’État, la phrase suivante propose d’abroger les articles 101 à 107 du traité. Attribution · **confirmée** · délimité.
 
 ### 18-04-1 · Chercher des alliés puis garder une faculté de refus (liste)
 
@@ -520,7 +516,7 @@ Ctrl+F **règles bloquantes** · extrait indexé · 403. **Texte intégral non r
 
 > « Le Parlement français votera sur la suspension […] désobéissons aux règles bloquantes en parallèle »
 
-**Contexte résumé par la rédaction.** Le premier fragment porte sur un vote du Parlement en cas de nécessité. Le second se trouve en fin de chapitre, à propos des négociations. Le texte intégral manque ici. Attribution · **hors séance**. Doute · contexte incomplet.
+**Contexte résumé par la rédaction.** Le premier fragment porte sur un vote du Parlement en cas de nécessité. Le second se trouve en fin de chapitre, à propos des négociations. Le texte intégral manque ici. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet.
 
 ### 18-01-1 · Faire voter une suspension ciblée (programme)
 
@@ -550,7 +546,7 @@ Ctrl+F **en cas de blocage** · texte intégral · document reçu.
 
 > « il devra être possible, en cas de blocage, de demander aux citoyens d’arbitrer par référendum »
 
-**Contexte résumé par la rédaction.** Le programme propose de négocier un traité pour modifier la répartition des compétences. Il envisage un référendum si des règles supranationales bloquent l’exercice de la souveraineté. La phrase suivante évoque une révision partielle de la hiérarchie des normes. Attribution · **hors séance**. Doute · ambigu.
+**Contexte résumé par la rédaction.** Le programme propose de négocier un traité pour modifier la répartition des compétences. Il envisage un référendum si des règles supranationales bloquent l’exercice de la souveraineté. La phrase suivante évoque une révision partielle de la hiérarchie des normes. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · sens à vérifier sur la pièce.
 
 ### 18-02-1 · Permettre un référendum en cas de blocage (programme)
 
@@ -580,7 +576,7 @@ Ctrl+F **en cas de blocage** · texte intégral · document reçu.
 
 > « il devra être possible, en cas de blocage, de demander aux citoyens d’arbitrer par référendum »
 
-**Contexte résumé par la rédaction.** Le programme propose de négocier un traité pour modifier la répartition des compétences. Il envisage un référendum si des règles supranationales bloquent l’exercice de la souveraineté. La phrase suivante évoque une révision partielle de la hiérarchie des normes. Attribution · **hors séance**. Doute · ambigu.
+**Contexte résumé par la rédaction.** Le programme propose de négocier un traité pour modifier la répartition des compétences. Il envisage un référendum si des règles supranationales bloquent l’exercice de la souveraineté. La phrase suivante évoque une révision partielle de la hiérarchie des normes. Attribution · **hors séance** · attribution non confirmée. Lecture provisoire · sens à vérifier sur la pièce.
 
 ### 18-02-2 · Permettre un référendum en cas de blocage (programme)
 
@@ -618,7 +614,7 @@ Ctrl+F **carburants** · dispositif et exposé indexés · maintenance. **Texte 
 
 > « une TVA à 5,5 % sur les carburants et le fioul »
 
-**Contexte résumé par la rédaction.** Le texte original du dispositif I à III manque ici. B1 a relevé ce fragment dans une copie indexée de l’amendement de repli. La mention du taux ne reproduit pas les articles. Rechercher aussi le sort de l’amendement et les gages. Attribution · **en attente**. Doute · délimité.
+**Contexte résumé par la rédaction.** Le texte original du dispositif I à III manque ici. B1 a relevé ce fragment dans une copie indexée de l’amendement de repli. La mention du taux ne reproduit pas les articles. Rechercher aussi le sort de l’amendement et les gages. Attribution · **en attente** · attribution non confirmée. Lecture provisoire · délimité.
 
 [Jean-Philippe Tanguy](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/748) · amendement · PLF 2027, déposé le 8 octobre 2026, rejeté le 2 novembre · I-748, exposé, phrase sur l’inflation importée
 
@@ -626,7 +622,7 @@ Ctrl+F **stricte répercussion** · dispositif et exposé indexés · maintenanc
 
 > « à condition que l’État garantisse sa stricte répercussion sur les prix »
 
-**Contexte résumé par la rédaction.** Le fragment provient de l’exposé des motifs indexé. L’auteur y évoque l’inflation importée et le prix payé. Le dispositif complet reste à lire directement en regard de cette phrase. Attribution · **en attente**. Doute · effet incertain.
+**Contexte résumé par la rédaction.** Le fragment provient de l’exposé des motifs indexé. L’auteur y évoque l’inflation importée et le prix payé. Le dispositif complet reste à lire directement en regard de cette phrase. Attribution · **en attente** · attribution non confirmée. Lecture provisoire · effet incertain.
 
 ### 12-01-1 · Abaisser la TVA sur les carburants et le fioul à 5,5 % (amendement rejeté)
 
@@ -644,7 +640,7 @@ Avis éditorial · **en attente** · Relire directement le dispositif et disting
 
 **Incertitude** · Le partage entre client et chaîne de vente varie selon le carburant, le lieu et la période. La transmission intégrale est une hypothèse.
 
-**Contre-exemple · divergence** (type proposé) · [Bascule des impôts de production vers la consommation](#bascule-production-consommation) · Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ? **Limite.** La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser.
+**Contre-exemple · divergence** (type proposé) · [Bascule des impôts de production vers la consommation](#bascule-production-consommation) · Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ? **Limite.** La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser. Choix opposés, aucun soutien déduit.
 
 Avis sur ce lien · **accord de principe** · Maintien conditionnel du seul contre-exemple. Attente documentaire inchangée. Divergence explicite dans le schéma et à l’écran dans les deux sens. Aucun soutien déduit. L’accord porte uniquement sur l’affichage d’une divergence, sous réserve de lecture.
 
@@ -660,9 +656,9 @@ Une divergence indique un choix opposé. Les cas sans rapprochement restent acce
 
 ### [Autonomie stratégique et coalitions](../../../themes/18-europe-politique-etrangere/dossier.md#L341)
 
-[Chercher des alliés puis garder une faculté de refus](#18-04-1) · liste · [Liste de Léon Deffontaines, dont le PCF / front](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=9) (européennes du 9 juin 2024, texte intégral, confirmée) · [Liste de Léon Deffontaines, dont le PCF / retrait](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=20) (européennes du 9 juin 2024, texte intégral, confirmée)
+[Chercher des alliés puis garder une faculté de refus](#18-04-1) · liste · [Liste de Léon Deffontaines, dont le PCF / front](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=9) (européennes du 9 juin 2024, texte intégral, **confirmée** · délimité) · [Liste de Léon Deffontaines, dont le PCF / retrait](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=20) (européennes du 9 juin 2024, texte intégral, **confirmée** · délimité)
 
-Les fronts d’entente viennent en premier. Si cette voie échoue, garder une liberté de décision contre une régression sociale. **Objection.** Pour les aides, la liste demande de modifier le traité. Le retrait voisin vise les directives de libéralisation. Avis éditorial · **conserver**.
+Les fronts d’entente viennent en premier. Si cette voie échoue, garder une liberté de décision contre une régression sociale. **Objection.** Pour les aides, la liste demande de modifier le traité. Le retrait voisin vise les directives de libéralisation. Coût propre non établi pour ce cas. Avis éditorial · **conserver**.
 
 **Mécanisme commun** (type proposé) · [Autonomie stratégique et coalitions](../../../themes/18-europe-politique-etrangere/dossier.md#L341) · Former une coalition sur un objectif précis pour obtenir davantage de partenaires. **Limite.** Le contrôle des obligations peut conduire à honorer une règle même après l’échec.
 
@@ -674,11 +670,11 @@ Avis sur ce lien · **conserver** · Lien expressément conservé après confron
 
 ### [Bascule des impôts de production vers la consommation](../../../themes/12-fiscalite-finances-publiques/dossier.md#L488)
 
-[Abaisser la TVA sur les carburants et le fioul à 5,5 %](#12-01-1) · amendement rejeté · [Jean-Philippe Tanguy / taux](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/748) (PLF 2027, déposé le 8 octobre 2026, rejeté le 2 novembre, dispositif et exposé indexés, en attente) · [Jean-Philippe Tanguy / prix](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/748) (PLF 2027, déposé le 8 octobre 2026, rejeté le 2 novembre, dispositif et exposé indexés, en attente)
+[Abaisser la TVA sur les carburants et le fioul à 5,5 %](#12-01-1) · amendement rejeté · [Jean-Philippe Tanguy / taux](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/748) (PLF 2027, déposé le 8 octobre 2026, rejeté le 2 novembre, dispositif et exposé indexés, **en attente** · attribution non confirmée. Lecture provisoire · délimité) · [Jean-Philippe Tanguy / prix](https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/748) (PLF 2027, déposé le 8 octobre 2026, rejeté le 2 novembre, dispositif et exposé indexés, **en attente** · attribution non confirmée. Lecture provisoire · effet incertain)
 
-L’auteur vise un gain de pouvoir d’achat par litre. Sur une vente ordinaire au particulier, le vendeur assujetti est redevable. **Objection.** L’exposé demande une transmission stricte, sans définir ici de prix de référence opposable. La voie juridique demeure à établir. Avis éditorial · **en attente**.
+L’auteur vise un gain de pouvoir d’achat par litre. Sur une vente ordinaire au particulier, le vendeur assujetti est redevable. **Objection.** L’exposé demande une transmission stricte, sans définir ici de prix de référence opposable. La voie juridique demeure à établir. Coût propre non établi pour ce cas. Avis éditorial · **en attente**.
 
-**Contre-exemple · divergence** (type proposé) · [Bascule des impôts de production vers la consommation](../../../themes/12-fiscalite-finances-publiques/dossier.md#L488) · Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ? **Limite.** La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser.
+**Contre-exemple · divergence** (type proposé) · [Bascule des impôts de production vers la consommation](../../../themes/12-fiscalite-finances-publiques/dossier.md#L488) · Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ? **Limite.** La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser. Choix opposés, aucun soutien déduit.
 
 Avis sur ce lien · **accord de principe** · Maintien conditionnel du seul contre-exemple. Attente documentaire inchangée. Divergence explicite dans le schéma et à l’écran dans les deux sens. Aucun soutien déduit. L’accord porte uniquement sur l’affichage d’une divergence, sous réserve de lecture.
 
@@ -688,9 +684,9 @@ Avis sur ce lien · **accord de principe** · Maintien conditionnel du seul cont
 
 ### [Chaleur collective et eau par bassin](../../../themes/01-energie-climat/dossier.md#L327)
 
-[Coordonner la vallée tout en ouvrant des ventes](#01-02-1) · brochure · [Les Républicains / vallee](https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf#page=16) (PDF créé le 6 mai 2026, publication non établie, texte intégral, hors séance)
+[Coordonner la vallée tout en ouvrant des ventes](#01-02-1) · brochure · [Les Républicains / vallee](https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf#page=16) (PDF créé le 6 mai 2026, publication non établie, texte intégral, **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé)
 
-La brochure décrit le maintien des exploitants sous exceptions et des ventes virtuelles. Elle exige sûreté et coordination. **Objection.** On peut coordonner des ouvrages pour la seule production électrique. La manière de satisfaire les acheteurs en cas de sécheresse reste à vérifier dans les contrats. Avis éditorial · **hors séance**.
+La brochure décrit le maintien des exploitants sous exceptions et des ventes virtuelles. Elle exige sûreté et coordination. **Objection.** On peut coordonner des ouvrages pour la seule production électrique. La manière de satisfaire les acheteurs en cas de sécheresse reste à vérifier dans les contrats. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Priorité commune** (type proposé) · [Chaleur collective et eau par bassin](../../../themes/01-energie-climat/dossier.md#L327) · Une décision sur un ouvrage affecte les autres. La coordination par vallée et le bilan de bassin dépassent tous deux le barrage isolé. **Limite.** La vallée électrique ne fixe ni le périmètre du bassin ni la priorité à l’eau potable et aux débits écologiques.
 
@@ -702,9 +698,9 @@ Avis sur ce lien · **hors séance**
 
 ### [Contrats de flexibilité](../../../themes/01-energie-climat/dossier.md#L290)
 
-[Coordonner la vallée tout en ouvrant des ventes](#01-02-1) · brochure · [Les Républicains / vallee](https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf#page=16) (PDF créé le 6 mai 2026, publication non établie, texte intégral, hors séance)
+[Coordonner la vallée tout en ouvrant des ventes](#01-02-1) · brochure · [Les Républicains / vallee](https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf#page=16) (PDF créé le 6 mai 2026, publication non établie, texte intégral, **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé)
 
-La brochure décrit le maintien des exploitants sous exceptions et des ventes virtuelles. Elle exige sûreté et coordination. **Objection.** On peut coordonner des ouvrages pour la seule production électrique. La manière de satisfaire les acheteurs en cas de sécheresse reste à vérifier dans les contrats. Avis éditorial · **hors séance**.
+La brochure décrit le maintien des exploitants sous exceptions et des ventes virtuelles. Elle exige sûreté et coordination. **Objection.** On peut coordonner des ouvrages pour la seule production électrique. La manière de satisfaire les acheteurs en cas de sécheresse reste à vérifier dans les contrats. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Convergence sous condition** (type proposé) · [Contrats de flexibilité](../../../themes/01-energie-climat/dossier.md#L290) · Épreuve proposée par Visions France. Si l’eau manque le jour de l’appel, qui doit remplacer l’énergie vendue ? **Limite.** Une enchère ne garantit ni appel en sécheresse ni sanction du défaut.
 
@@ -716,9 +712,9 @@ Avis sur ce lien · **hors séance**
 
 ### [Europe des nations](../../../themes/18-europe-politique-etrangere/dossier.md#L374)
 
-[Envisager la sortie et un nouvel accord](#18-03-2) · versions distinctes · [Debout la France / sortie](https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf#page=3) (fichier de juin 2026, texte intégral, hors séance)
+[Envisager la sortie et un nouvel accord](#18-03-2) · versions distinctes · [Debout la France / sortie](https://www.debout-la-france.fr/wp-content/uploads/2026/06/Refonder-et-moraliser-notre-democratie-2026_06-09_Livret.pdf#page=3) (fichier de juin 2026, texte intégral, **hors séance** · attribution non confirmée. Lecture provisoire · délimité)
 
-La sortie devient un objectif. Non-application générale annoncée pendant les négociations, puis référendum. **Objection.** Le livret ne révoque pas explicitement le discours. Le résultat du vote reste ouvert. Avis éditorial · **hors séance**.
+La sortie devient un objectif. Non-application générale annoncée pendant les négociations, puis référendum. **Objection.** Le livret ne révoque pas explicitement le discours. Le résultat du vote reste ouvert. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Priorité commune** (type proposé) · [Europe des nations](../../../themes/18-europe-politique-etrangere/dossier.md#L374) · Chercher un accord nouveau rend le consentement national décisif. **Limite.** La révision négociée laisse subsister l’obligation existante. Le moratoire unilatéral la conteste immédiatement.
 
@@ -726,9 +722,9 @@ Avis sur ce lien · **hors séance**
 
 [Revoir ma question](#usine)
 
-[Chercher des alliés puis garder une faculté de refus](#18-04-1) · liste · [Liste de Léon Deffontaines, dont le PCF / front](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=9) (européennes du 9 juin 2024, texte intégral, confirmée) · [Liste de Léon Deffontaines, dont le PCF / retrait](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=20) (européennes du 9 juin 2024, texte intégral, confirmée)
+[Chercher des alliés puis garder une faculté de refus](#18-04-1) · liste · [Liste de Léon Deffontaines, dont le PCF / front](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=9) (européennes du 9 juin 2024, texte intégral, **confirmée** · délimité) · [Liste de Léon Deffontaines, dont le PCF / retrait](https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf#page=20) (européennes du 9 juin 2024, texte intégral, **confirmée** · délimité)
 
-Les fronts d’entente viennent en premier. Si cette voie échoue, garder une liberté de décision contre une régression sociale. **Objection.** Pour les aides, la liste demande de modifier le traité. Le retrait voisin vise les directives de libéralisation. Avis éditorial · **conserver**.
+Les fronts d’entente viennent en premier. Si cette voie échoue, garder une liberté de décision contre une régression sociale. **Objection.** Pour les aides, la liste demande de modifier le traité. Le retrait voisin vise les directives de libéralisation. Coût propre non établi pour ce cas. Avis éditorial · **conserver**.
 
 **Priorité commune** (type proposé) · [Europe des nations](../../../themes/18-europe-politique-etrangere/dossier.md#L374) · Garder une prise nationale sur les engagements et négocier la révision pour les aides. **Limite.** Refuser une convention future et écarter une règle déjà applicable auraient des effets opposés sur sa force obligatoire.
 
@@ -736,9 +732,9 @@ Avis sur ce lien · **conserver** · Lien expressément conservé après confron
 
 [Revoir ma question](#usine)
 
-[Faire voter une suspension ciblée](#18-01-1) · programme · [Jean-Luc Mélenchon / suspendre](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/) (2027, livre du 6 novembre 2026, révision inconnue, extrait indexé, hors séance)
+[Faire voter une suspension ciblée](#18-01-1) · programme · [Jean-Luc Mélenchon / suspendre](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/) (2027, livre du 6 novembre 2026, révision inconnue, extrait indexé, **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet)
 
-Si la suspension est indispensable au programme, le Parlement voterait. La désobéissance peut accompagner la négociation. **Objection.** Le conflit peut donc commencer sans attendre l’échec, mais la mention des services publics ne désigne pas cette usine. Avis éditorial · **hors séance**.
+Si la suspension est indispensable au programme, le Parlement voterait. La désobéissance peut accompagner la négociation. **Objection.** Le conflit peut donc commencer sans attendre l’échec, mais la mention des services publics ne désigne pas cette usine. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Priorité commune** (type proposé) · [Europe des nations](../../../themes/18-europe-politique-etrangere/dossier.md#L374) · La décision nationale compte. **Limite.** Suspendre une obligation et demander une révision ne donnent pas la même instruction.
 
@@ -746,9 +742,9 @@ Avis sur ce lien · **hors séance**
 
 [Revoir ma question](#usine)
 
-[Permettre un référendum en cas de blocage](#18-02-1) · programme · [David Lisnard / arbitrer](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/) (2027, date de publication inconnue, texte intégral, hors séance)
+[Permettre un référendum en cas de blocage](#18-02-1) · programme · [David Lisnard / arbitrer](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/) (2027, date de publication inconnue, texte intégral, **hors séance** · attribution non confirmée. Lecture provisoire · sens à vérifier sur la pièce)
 
-Le vote pourrait donner mandat pour renégocier un traité. **Objection.** La révision de la hiérarchie des normes suggère une ambition qui dépasse la négociation. Avis éditorial · **hors séance**.
+Le vote pourrait donner mandat pour renégocier un traité. **Objection.** La révision de la hiérarchie des normes suggère une ambition qui dépasse la négociation. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Convergence sous condition** (type proposé) · [Europe des nations](../../../themes/18-europe-politique-etrangere/dossier.md#L374) · La France chercherait à réviser ce qui la lie. **Limite.** Un mandat ne vaut pas accord des partenaires.
 
@@ -756,9 +752,9 @@ Avis sur ce lien · **hors séance**
 
 [Revoir ma question](#usine)
 
-[Permettre un référendum en cas de blocage](#18-02-2) · programme · [David Lisnard / arbitrer](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/) (2027, date de publication inconnue, texte intégral, hors séance)
+[Permettre un référendum en cas de blocage](#18-02-2) · programme · [David Lisnard / arbitrer](https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/) (2027, date de publication inconnue, texte intégral, **hors séance** · attribution non confirmée. Lecture provisoire · sens à vérifier sur la pièce)
 
-Le vote pourrait viser à surmonter l’obstacle en droit interne. **Objection.** La question posée reste inconnue. Le texte envisage aussi un traité. Avis éditorial · **hors séance**.
+Le vote pourrait viser à surmonter l’obstacle en droit interne. **Objection.** La question posée reste inconnue. Le texte envisage aussi un traité. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Priorité commune** (type proposé) · [Europe des nations](../../../themes/18-europe-politique-etrangere/dossier.md#L374) · Les citoyens pourraient réaffirmer la maîtrise nationale de la décision. **Limite.** Cette voie pourrait court-circuiter la révision négociée. La décision négative demeure dans le cas fictif.
 
@@ -770,9 +766,9 @@ Avis sur ce lien · **hors séance**
 
 ### [Retraite à 62 ans](../../../themes/06-travail-retraites/dossier.md#L228)
 
-[Garantir le plancher d’une carrière complète](#06-01-1) · programme · [Jean-Luc Mélenchon / minimum](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/) (2027, livre du 6 novembre 2026, révision du chapitre inconnue, extrait indexé, hors séance)
+[Garantir le plancher d’une carrière complète](#06-01-1) · programme · [Jean-Luc Mélenchon / minimum](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/) (2027, livre du 6 novembre 2026, révision du chapitre inconnue, extrait indexé, **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet)
 
-La condition vise la pension contributive. **Objection.** Une période assimilée pourrait compléter les droits. Avis éditorial · **hors séance**.
+La condition vise la pension contributive. **Objection.** Une période assimilée pourrait compléter les droits. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Convergence sous condition** (type proposé) · [Retraite à 62 ans](../../../themes/06-travail-retraites/dossier.md#L228) · Le décompte des périodes reconnues importe. **Limite.** Valider des soins modifie la durée sans promettre le SMIC.
 
@@ -780,9 +776,9 @@ Avis sur ce lien · **hors séance**
 
 [Revoir ma question](#camille)
 
-[Rétablir le taux plein à 60 ans](#06-09-1) · campagne · [Fabien Roussel / age](https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans) (2027, page modifiée le 20 novembre 2026, texte intégral, confirmée)
+[Rétablir le taux plein à 60 ans](#06-09-1) · campagne · [Fabien Roussel / age](https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans) (2027, page modifiée le 20 novembre 2026, texte intégral, **confirmée** · silence ciblé)
 
-Avancer le départ pour profiter de sa retraite en bonne santé. **Objection.** Une condition de durée peut subsister. Avis éditorial · **hors séance**.
+Avancer le départ pour profiter de sa retraite en bonne santé. **Objection.** Une condition de durée peut subsister. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Priorité commune** (type proposé) · [Retraite à 62 ans](../../../themes/06-travail-retraites/dossier.md#L228) · Avancer l’ouverture libère du temps. **Limite.** À 60 ans, la vision à 62 ans le ferait encore attendre.
 
@@ -790,9 +786,9 @@ Avis sur ce lien · **hors séance**
 
 [Revoir ma question](#noe)
 
-[Ouvrir le taux plein à 60 ans après 40 années cotisées](#06-08-1) · programme · [Jean-Luc Mélenchon / annuites](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/) (2027, livre du 6 novembre 2026, révision du chapitre inconnue, extrait indexé, hors séance)
+[Ouvrir le taux plein à 60 ans après 40 années cotisées](#06-08-1) · programme · [Jean-Luc Mélenchon / annuites](https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/) (2027, livre du 6 novembre 2026, révision du chapitre inconnue, extrait indexé, **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet)
 
-Les deux conditions figurent ensemble. **Objection.** Le taux de calcul laisse subsister la question du prorata. Avis éditorial · **hors séance**.
+Les deux conditions figurent ensemble. **Objection.** Le taux de calcul laisse subsister la question du prorata. Coût propre non établi pour ce cas. Avis éditorial · **hors séance**.
 
 **Mécanisme commun** (type proposé) · [Retraite à 62 ans](../../../themes/06-travail-retraites/dossier.md#L228) · Âge et durée commandent ensemble le taux plein. **Limite.** Avec une référence fictive de 172, cette vision demande 62 ans et 168 trimestres. À 62 ans sans cotiser davantage, il en manquerait huit.
 

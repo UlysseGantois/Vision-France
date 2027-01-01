@@ -52,6 +52,9 @@ def verifier_migration(d, rejouer=False):
     initiaux = {k: d["avis"][k][0] for k in trace["avis_migres"] if k in d["avis"]}
     exiger(h(initiaux) == "2d56bc59bc49bdca88f171a76a3060c4967d3231fb317d2bbe74dbbdab605d92",
            "Avis de séance manquant ou altéré")
+    socle = d["avis"]["I-06-03-1"]
+    exiger(len(socle) >= 2 and h(socle[1]) == "9b7ab765fcfc5534686a6df4cfe57b5d76a970bb3f08e038ea32451e79eb87c5",
+           "Arbitrage du 1er janvier manquant ou altéré")
     attendus = dict(re.findall(r"`(A-\w+)` \(`([a-f0-9]{64})`", releve))
     exiger(len(attendus) == 7 and attendus.items() <= trace["attributions"].items(), "Empreintes B1")
     usages = re.findall(r"`(U-[a-z]+-[0-9-]+)`", releve)
@@ -121,16 +124,19 @@ def valider(ouverts, schema, d):
 
 def verifier_visions(d):
     # Aucune ouverture à partir d'une URL ou d'un chemin libre.
+    extraits = {}
     ref = lot.lire(V3 / "situations/reference.json")["themes"]
     for t, visions in ref.items():
         for v in TITRES.keys() & set(visions):
             cible = V3.parents[1] / "themes" / t / "dossier.md"
             with cible.open(encoding="utf8") as fichier:
                 ligne = next(l for i, l in enumerate(fichier, 1) if i == TITRES[v][1]).rstrip("\n")
+            extraits[v] = ligne
             for cle, _, lecture in lignes(d):
                 if v in lecture["liens"]:
                     exiger(h([t, v, ligne]) == lecture["liens"][v]["preuve_vision"],
                            f"L-{cle}-{v} · vérifier la ligne de la vision et mettre à jour sa preuve")
+    return extraits
 
 
 def ancre(nom):
@@ -174,16 +180,6 @@ PONTS = {
     "camille": "[R1 · Quels droits existants seraient remplacés avant de compter une dépense supplémentaire ?](../lot06/preuves.md#socle)",
     "noe": "[Préalable · Quelles périodes sont reconnues pour le taux plein ?](../lot06/preuves.md#depart)",
 }
-PROPOSITION = (
-    "**Nouvelle rédaction proposée · à relire.** Camille touche déjà une pension. Elle fait partie des "
-    "retraités visés. L’âge seul ne permet pas de conclure pour une personne sans pension. "
-    "« Conserver » laisse ouverte la reprise des critères antérieurs, tandis que « sans condition » "
-    "suggère un accès même après une interruption. Aucune durée de cotisation ne se déduit de ces mots. "
-    "Pour Camille, il manque la règle applicable aux pensions déjà liquidées et le montant du socle. "
-    "À remplacement égal, le gain est nul. Si le socle s’ajoute sans réduire ses autres droits, elle gagne. "
-    "La transition par tranches concerne la capitalisation. Alex cotise-t-il encore ou est-il déjà retraité ? "
-    "On ignore ce qui changerait pour lui."
-)
 
 
 def avis(d, etat, cible):
@@ -194,6 +190,16 @@ def avis(d, etat, cible):
         if "condition" in a:
             texte += ' ' + a["condition"]
     return texte
+
+
+def attribution(d, etat, k):
+    etat_a = etat["A-" + k]
+    fond = d["passages"][k]["fond"]
+    if etat_a != "confirmée":
+        if fond == "ambigu":
+            fond = "sens à vérifier sur la pièce"
+        return f"**{etat_a}** · attribution non confirmée. Lecture provisoire · {fond}"
+    return f"**{etat_a}** · " + ("texte ambigu" if fond == "ambigu" else fond)
 
 
 def citation(d, k):
@@ -208,21 +214,19 @@ def citation(d, k):
 def rapprochement(d, etat, cle, v, lien, destination):
     cible = f"L-{cle}-{v}"
     portee = ""
-    if cible in d["avis"] and not etat[cible].startswith("à réexaminer"):
-        portee = (" L’accord porte uniquement sur l’affichage d’une divergence, sous réserve de lecture."
-                  if etat[cible] == "accord de principe" else
-                  " L’avis porte sur le rapprochement. Le type proposé reste à relire.")
+    if etat[cible] == "accord de principe":
+        portee = " L’accord porte uniquement sur l’affichage d’une divergence, sous réserve de lecture."
+    elif etat[cible] == "conserver" and d["avis"][cible][-1]["origine"].startswith("CALIBRATION_"):
+        portee = " L’avis porte sur le rapprochement. Le type proposé reste à relire."
+    opposition = " Choix opposés, aucun soutien déduit." if lien["type"] == "divergence_contre_exemple" else ""
     return (f'**{TYPES[lien["type"]]}** (type proposé) · [{TITRES[v][0]}]({destination}) · {lien["raison"]} '
-            f'**Limite.** {lien["limite"]}\n\nAvis sur ce lien · {avis(d, etat, cible)}{portee}')
+            f'**Limite.** {lien["limite"]}{opposition}\n\nAvis sur ce lien · {avis(d, etat, cible)}{portee}')
 
 
 def analyse(d, etat, cle, m, l, prefixe):
     blocs = [f'### {cle} · {m["mesure"]} ({m["portee"]})',
              f'**Texte principal** · A-{l["passage"]}' +
              (f' · **Contexte** · {", ".join("A-" + k for k in l["appuis"])}' if l["appuis"] else "")]
-    if cle == "06-03-1" and etat["I-" + cle] == "corriger":
-        blocs.append(PROPOSITION)
-        blocs.append("**Rédaction examinée en séance · à corriger**")
     blocs += [f'**Lecture.** {l["sens"]} **Objection.** {l["objection"]}',
               f'**Conséquence.** {l["effet"]} Coût propre {m["cout"]}.',
               'Avis éditorial · ' + avis(d, etat, "I-" + cle)]
@@ -260,10 +264,12 @@ def cartes(d, etat):
                         "Les ajouts de présentation et de contexte restent à relire.")
         for k in passages:
             p = d["passages"][k]
-            attribution = f'**{etat["A-"+k]}**'
+            statut = attribution(d, etat, k)
+            if "A-" + k in d["avis"] and not etat["A-" + k].startswith("à réexaminer"):
+                statut += " · " + d["avis"]["A-" + k][-1]["motif"]
             if k in vus:
-                attribution += f' · [Attribution déjà présentée](#{k}) · ne pas la ressaisir.'
-            file += [f'**A-{k}** · {attribution}', f'{p["question"]} {p["sondage"]}']
+                statut += f' · [Attribution déjà présentée](#{k}) · ne pas la ressaisir.'
+            file += [f'**A-{k}** · {statut}', f'{p["question"]} {p["sondage"]}']
             vus.add(k)
         for cle, m, l in entrees:
             file += analyse(d, etat, cle, m, l, "lectures.md")
@@ -292,7 +298,7 @@ def rendre(d):
             carte = next(codes[0] for _, codes in CARTES if cle.rsplit("-", 1)[0] in codes)
             guide += [ancre(cle), f'[Carte de relecture](relecture.md#carte-{carte})']
             for k in sources(l):
-                guide.append(citation(d, k) + f' Attribution · **{etat["A-"+k]}**. Doute · {d["passages"][k]["fond"]}.')
+                guide.append(citation(d, k) + f' Attribution · {attribution(d, etat, k)}.')
             guide += analyse(d, etat, cle, m, l, "")
             for v in l["liens"]:
                 index[v].append((cle, m, l, theme))
@@ -310,10 +316,10 @@ def rendre(d):
         guide += [ancre(v), f"### [{titre}]({cible})"]
         for cle, m, l, _ in entrees:
             auteurs = " · ".join(f'[{piece(d,k)["auteur"]} / {k}]({adresse(d,k)}) '
-                                f'({piece(d,k)["date"]}, {piece(d,k)["lecture"]}, {etat["A-"+k]})'
+                                f'({piece(d,k)["date"]}, {piece(d,k)["lecture"]}, {attribution(d, etat, k)})'
                                 for k in sources(l))
             guide += [f'[{m["mesure"]}](#{cle}) · {m["portee"]} · {auteurs}',
-                      f'{l["sens"]} **Objection.** {l["objection"]} Avis éditorial · **{etat["I-"+cle]}**.',
+                      f'{l["sens"]} **Objection.** {l["objection"]} Coût propre {m["cout"]}. Avis éditorial · **{etat["I-"+cle]}**.',
                       rapprochement(d, etat, cle, v, l["liens"][v], cible),
                       f'[Revoir ma question](#{m["cas"]})']
     return {"lectures.md": "\n\n".join(guide) + "\n", "relecture.md": cartes(d, etat)}
@@ -365,12 +371,13 @@ def main():
         path = ICI / nom
         if "--generer" in sys.argv:
             tmp = path.with_suffix(".md.tmp")
-            tmp.write_text(texte, encoding="utf8")
+            tmp.write_text(texte, encoding="utf8", newline="\n")
             exiger(tmp.read_text("utf8") == texte, nom)
             tmp.replace(path)
         exiger(path.read_text("utf8") == texte, f"{nom} périmé")
     print(f'{len(CARTES)} cartes · {len(d["passages"])} passages · {sum(1 for _ in lignes(d))} lectures · '
-          f'{sum(len(l["liens"]) for _, _, l in lignes(d))} liens · {len(d["avis"])} avis consignés')
+          f'{sum(len(l["liens"]) for _, _, l in lignes(d))} liens · '
+          f'{sum(map(len, d["avis"].values()))} avis sur {len(d["avis"])} objets')
     for cible, etat in etats(d).items():
         if etat.startswith("à réexaminer"):
             print(cible, etat)

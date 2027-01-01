@@ -42,11 +42,11 @@ Ctrl+F **taux plein** · texte intégral · document reçu.
 
 Les avis de séance concernent les extraits et les usages examinés. Les ajouts de présentation et de contexte restent à relire.
 
-**A-vie** · **confirmée**
+**A-vie** · **confirmée** · texte ambigu · Attribution confirmée après lecture de l’original.
 
 Les deux lectures restent-elles défendables, y compris pour une pension déjà liquidée ? Chercher une durée explicite ou une transition dans le reste du discours et dans la campagne du même auteur.
 
-**A-age** · **confirmée**
+**A-age** · **confirmée** · silence ciblé · Attribution confirmée après lecture de l’original.
 
 La page définit-elle les années exigées ou seulement l’âge et le taux ? Contrôler la fiche générale et distinguer le texte d’un autre auteur sur les périodes familiales.
 
@@ -108,23 +108,19 @@ Ctrl+F **sans condition** · texte intégral · document reçu.
 
 Les avis de séance concernent les extraits et les usages examinés. Les ajouts de présentation et de contexte restent à relire.
 
-**A-universel** · **confirmée**
+**A-universel** · **confirmée** · silence ciblé · Attribution confirmée après lecture de l’original.
 
 Le socle vient-il en supplément pour les pensions déjà liquidées ? Comparer la fiche du 17 décembre et isoler la transition de capitalisation du calcul du socle.
 
-### 06-03-1 · Ouvrir un socle à tous dès 65 ans (programme)
+### 06-03-1 · Un socle pour les retraités dès 65 ans (programme)
 
 **Texte principal** · A-universel
 
-**Nouvelle rédaction proposée · à relire.** Camille touche déjà une pension. Elle fait partie des retraités visés. L’âge seul ne permet pas de conclure pour une personne sans pension. « Conserver » laisse ouverte la reprise des critères antérieurs, tandis que « sans condition » suggère un accès même après une interruption. Aucune durée de cotisation ne se déduit de ces mots. Pour Camille, il manque la règle applicable aux pensions déjà liquidées et le montant du socle. À remplacement égal, le gain est nul. Si le socle s’ajoute sans réduire ses autres droits, elle gagne. La transition par tranches concerne la capitalisation. Alex cotise-t-il encore ou est-il déjà retraité ? On ignore ce qui changerait pour lui.
+**Lecture.** Camille touche déjà une pension. Elle fait partie des retraités visés. Le texte annonce un socle sans condition dès 65 ans, sans préciser si une personne sans pension en bénéficierait. **Objection.** Le mot “conserver” ne dit pas quelles règles actuelles subsisteraient. Aucune durée de cotisation n’est indiquée.
 
-**Rédaction examinée en séance · à corriger**
+**Conséquence.** Si le socle remplace une part égale des 900 € de Camille, elle ne gagne rien. S’il s’ajoute à sa pension sans réduire ses autres droits, elle gagne. Il manque le montant et la règle pour les pensions déjà liquidées. Le passage sur la capitalisation ne permet pas de calculer l’effet pour Alex, dont on ignore s’il cotise encore. Coût propre non établi pour ce cas.
 
-**Lecture.** À 67 ans, Camille appartient au public décrit. **Objection.** La réforme pourrait convertir une part égale des droits existants.
-
-**Conséquence.** Si le socle s’ajoute, le total monte. À remplacement égal, le gain est nul. Coût propre non établi pour ce cas.
-
-Avis éditorial · **corriger** · Distinguer le statut de retraité, la tension entre conserver et ouvrir sans condition et le statut du conjoint. Rapprochement suspendu.
+Avis éditorial · **conserver** · Rédaction simplifiée adoptée après la demande de correction du 31 décembre. Rapprochement suspendu.
 
 **Rapprochement suspendu.** Ni cumul établi ni complément calculé selon les ressources personnelles.
 
@@ -174,11 +170,11 @@ Ctrl+F **ces directives** · texte intégral · document reçu.
 
 Les avis de séance concernent les extraits et les usages examinés. Les ajouts de présentation et de contexte restent à relire.
 
-**A-front** · **confirmée**
+**A-front** · **confirmée** · délimité · Attribution confirmée après lecture de l’original.
 
 La faculté est-elle conditionnelle à l’échec des alliances ? Distinguer mandat avant sommet et consigne après défaite.
 
-**A-retrait** · **confirmée**
+**A-retrait** · **confirmée** · délimité · Attribution confirmée après lecture de l’original.
 
 Le retrait porte-t-il aussi sur les aides d’État ? Relire la phrase suivante sur la modification du traité. Ne pas s’arrêter à la première occurrence.
 
@@ -246,11 +242,11 @@ Ctrl+F **stricte répercussion** · dispositif et exposé indexés · maintenanc
 
 Les avis de séance concernent les extraits et les usages examinés. Les ajouts de présentation et de contexte restent à relire.
 
-**A-taux** · **en attente**
+**A-taux** · **en attente** · attribution non confirmée. Lecture provisoire · délimité · Assemblée en maintenance. Aucun miroir complet du dispositif trouvé pendant la séance.
 
 Confirmer le repli, le périmètre, le rejet et la demande de levée du gage. Chercher décret, dérogation ou autre texte précisant l’entrée en vigueur.
 
-**A-prix** · **en attente**
+**A-prix** · **en attente** · attribution non confirmée. Lecture provisoire · effet incertain · Assemblée en maintenance. Aucun miroir complet du dispositif trouvé pendant la séance.
 
 Une obligation contrôlable de transmission figure-t-elle dans le dispositif ? Chercher une référence de prix, un contrôle, une sanction et une version rectifiée.
 
@@ -270,7 +266,7 @@ Avis éditorial · **en attente** · Relire directement le dispositif et disting
 
 **Incertitude** · Le partage entre client et chaîne de vente varie selon le carburant, le lieu et la période. La transmission intégrale est une hypothèse.
 
-**Contre-exemple · divergence** (type proposé) · [Bascule des impôts de production vers la consommation](lectures.md#bascule-production-consommation) · Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ? **Limite.** La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser.
+**Contre-exemple · divergence** (type proposé) · [Bascule des impôts de production vers la consommation](lectures.md#bascule-production-consommation) · Contre-exemple. À objectif de protection affiché, faut-il agir sur le prix de chaque litre ou compenser séparément les ménages ? **Limite.** La bascule augmente le taux normal et compense selon les ressources. À base fixe avant compensation, le même plein devient plus cher au lieu de baisser. Choix opposés, aucun soutien déduit.
 
 Avis sur ce lien · **accord de principe** · Maintien conditionnel du seul contre-exemple. Attente documentaire inchangée. Divergence explicite dans le schéma et à l’écran dans les deux sens. Aucun soutien déduit. L’accord porte uniquement sur l’affichage d’une divergence, sous réserve de lecture.
 
@@ -306,7 +302,7 @@ Ctrl+F **carrière complète** · extrait indexé · 403. **Texte intégral non 
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-minimum** · **hors séance**
+**A-minimum** · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet
 
 Confirmer deux dispositifs distincts et le champ de la condition de carrière. Relire la phrase entière, les droits pour soins et l’assiette du minimum vieillesse. Distinguer la garantie d’autonomie.
 
@@ -380,11 +376,11 @@ Ctrl+F **pouvoir d’achat** · copie de la question · maintenance. **Texte int
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-personne** · **hors séance**
+**A-personne** · **hors séance** · attribution non confirmée. Lecture provisoire · délimité
 
 Confirmer l’auteur, le champ Aspa et la formulation interrogative. Séparer invalidité et vieillesse, question et réponse du gouvernement.
 
-**A-couple** · **hors séance**
+**A-couple** · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé
 
 Le cas comparé porte-t-il sur deux allocataires ou un seul ? Chercher une règle pour un conjoint aisé sans attribuer le communiqué budgétaire à la députée.
 
@@ -444,7 +440,7 @@ Ctrl+F **taux plein** · texte intégral · document reçu.
 
 Les avis de séance concernent les extraits et les usages examinés. Les ajouts de présentation et de contexte restent à relire.
 
-**A-age** · **confirmée** · [Attribution déjà présentée](#age) · ne pas la ressaisir.
+**A-age** · **confirmée** · silence ciblé · Attribution confirmée après lecture de l’original. · [Attribution déjà présentée](#age) · ne pas la ressaisir.
 
 La page définit-elle les années exigées ou seulement l’âge et le taux ? Contrôler la fiche générale et distinguer le texte d’un autre auteur sur les périodes familiales.
 
@@ -494,7 +490,7 @@ Ctrl+F **40 annuités** · extrait indexé · 403. **Texte intégral non reprodu
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-annuites** · **hors séance**
+**A-annuites** · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet
 
 La durée se rapporte-t-elle seulement au départ dans ce passage ? Rechercher la proratisation et toute définition explicite de la carrière du minimum.
 
@@ -544,7 +540,7 @@ Ctrl+F **giron d’EDF** · texte intégral · document reçu.
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-edf** · **hors séance**
+**A-edf** · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé
 
 La préférence pour EDF couvre-t-elle le prochain renouvellement ? Distinguer ce programme de la tribune du délégué sur le refroidissement nucléaire. Vérifier la durée et les autres exploitants.
 
@@ -592,7 +588,7 @@ Ctrl+F **gestion coordonnée** · texte intégral · document reçu.
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-vallee** · **hors séance**
+**A-vallee** · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé
 
 Qu’est-ce qui est décrit et qu’est-ce qui est exigé ? Vérifier exceptions du Rhône et des concessions internationales, sûreté, irrigation et autorité en sécheresse.
 
@@ -646,7 +642,7 @@ Ctrl+F **quasi-régie** · corps indexé · 403. **Texte intégral non reproduit
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-report** · **hors séance**
+**A-report** · **hors séance** · attribution non confirmée. Lecture provisoire · délimité
 
 Le repli modifie-t-il le refus du dispositif ? Contrôler le rejet final et distinguer le titre d’exploitation des droits de vente.
 
@@ -694,7 +690,7 @@ Ctrl+F **règles bloquantes** · extrait indexé · 403. **Texte intégral non r
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-suspendre** · **hors séance**
+**A-suspendre** · **hors séance** · attribution non confirmée. Lecture provisoire · contexte incomplet
 
 Confirmer la condition de nécessité, le calendrier et les règles visées. Vérifier les services publics et rechercher l’acte d’exécution industrielle.
 
@@ -744,7 +740,7 @@ Ctrl+F **en cas de blocage** · texte intégral · document reçu.
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-arbitrer** · **hors séance**
+**A-arbitrer** · **hors séance** · attribution non confirmée. Lecture provisoire · sens à vérifier sur la pièce
 
 Que pourrait autoriser le vote en cas de blocage ? Relire le projet de traité et la hiérarchie des normes. Ne pas importer la clause propre à l’immigration.
 
@@ -820,11 +816,11 @@ Ctrl+F **moratoire** · texte intégral · document reçu.
 
 <details><summary>Confronter ma lecture aux objections, aux liens et aux avis</summary>
 
-**A-recours** · **hors séance**
+**A-recours** · **hors séance** · attribution non confirmée. Lecture provisoire · silence ciblé
 
 La non-application annoncée vise-t-elle cette aide ? Contrôler le passage général de sortie après le paragraphe migratoire.
 
-**A-sortie** · **hors séance**
+**A-sortie** · **hors séance** · attribution non confirmée. Lecture provisoire · délimité
 
 Le texte change-t-il l’objectif et la portée avant le vote ? Chercher un remplacement explicite du discours et une consigne si aucun traité n’aboutit.
 

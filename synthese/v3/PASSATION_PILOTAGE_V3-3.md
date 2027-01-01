@@ -16,6 +16,12 @@ Si tu reprends seulement le pilotage, donne une synthèse courte, le prochain ar
 - **Dernier lot technique V3-3 autorisé.** Outil CLI local de saisie des avis B1 v2 avec aperçu et calcul automatique d’empreinte, intégration de la rédaction Lisnard validée, tests automatisés des limites d’affichage sur cas fictifs (divergence ≠ soutien, donnée manquante ≠ 0, zéro transfert de coût/condition de scénario vers un acteur, source non vérifiée ≠ ambiguïté confirmée) et préparation groupée des 10 cartes restantes (accès directs séparés des 403/maintenances).
 - **Cap de clôture de V3-3.** Clôture méthodologique limitée aux **4 thèmes pilotes (`01`, `06`, `12`, `18`)**, sous réserve de la dernière relecture humaine des 10 cartes restantes. La couverture des 14 autres thèmes reste un objectif du projet, replanifié après les premiers enseignements de l’interface V3-4. Option A maintenue, B/C à départager avant/en entrée de V3-4 à information équivalente (ou laissé ouvert), 45 fiches réservées fermées, aucune activation ni publication.
 
+## Remise technique du 1er janvier 2027 · Arrêt avant la séance
+
+Partir du [bilan préparatoire et des critères proposés](b1/bilan-preparatoire.md) puis de la [file des dix cartes](b1/README.md#dix-cartes). La correction de 06-03-1 est intégrée avec son historique. Les réserves sur I-748 subsistent. Les accès indiqués sont ceux du registre. La séance pourra progresser avis par avis avec `saisir.py`, en gardant les réserves motivées. La préparation ne préjuge d’aucune réponse. Les deux anciens scripts locaux de comptes 01 et 06 nécessitent un choix de repli explicite avec A2. Voir le bilan pour le rejeu isolé.
+
+Après la relecture seulement, soumettre la clôture limitée et les reports. Attendre une décision distincte avant V3-4. Les mentions d’une rédaction à arbitrer ci-dessous décrivent l’état antérieur.
+
 ## Périmètre actualisé le 31 décembre 2026
 
 Les [deux fils après calibration](PROMPT_V3-3-apres-calibration.md) sont remis sur la base `ac5ca41`. Lire la [revue commune et la proposition de clôture](REVUE_V3-3-post-calibration.md). 138 tests ciblés, 18 manifestes, contrôle de synthèse, témoin isolé, migration B1 et vérificateurs du pilote conformes. Aucun flux modifié.

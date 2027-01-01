@@ -1,18 +1,32 @@
-"""Mutations synthétiques, sans consultation de fiches ni modification sur disque."""
+"""Fictions en mémoire et saisies sur copies temporaires, sans fiches partisanes."""
 from decimal import Decimal as D
 from copy import deepcopy
 import json
+from pathlib import Path
+import re
 import subprocess
 
 import pytest
 from jsonschema import ValidationError
 
-from synthese.v3.b1 import verifier as b, contrat, originaux
+from synthese.v3.b1 import verifier as b, contrat, originaux, saisir
 
 
 @pytest.fixture
 def jeu():
-    return b.charger()
+    # Les séances suivantes peuvent ajouter des avis. Rejouer les mutations
+    # sur le seul historique de départ, sans modifier le registre du porteur.
+    args = b.charger()
+    d = args[-1]
+    cibles = b.lot.lire(b.ICI / "migration.json")["avis_migres"]
+    d["avis"] = {c: d["avis"][c][:2 if c == "I-06-03-1" else 1] for c in cibles}
+    return args
+
+
+def test_registre_courant_et_sorties():
+    args = b.charger()
+    pages, _ = saisir.controler(args)
+    saisir.verifier_version(b.ICI, args[-1], pages)
 
 
 
@@ -95,10 +109,13 @@ def test_migration_et_absence_de_deduction(jeu):
     assert {k: v for k, v in etats.items() if v != "hors séance"} == {
         **{"A-" + k: "confirmée" for k in ("vie", "age", "universel", "front", "retrait")},
         "A-taux": "en attente", "A-prix": "en attente",
-        "I-06-05-1": "conserver", "I-06-05-2": "conserver", "I-06-03-1": "corriger",
+        "I-06-05-1": "conserver", "I-06-05-2": "conserver", "I-06-03-1": "conserver",
         USINE: "conserver", COALITION: "conserver", NATIONS: "conserver",
         "I-12-01-1": "en attente", POMPE: "accord de principe"}
-    assert all(len(historique) == 1 for historique in d["avis"].values())
+    ancien, actuel = d["avis"]["I-06-03-1"]
+    assert ancien["decision"] == "corriger" and ancien["date"] == "2026-12-31"
+    assert actuel["date"] == "2027-01-01" and ancien["empreinte"] != actuel["empreinte"]
+    assert sum(map(len, d["avis"].values())) == 16
     assert etats["I-06-09-1"] == "hors séance"
     assert d["passages"]["vie"]["fond"] == "ambigu"
     assert {v["type"] for _, _, l in b.lignes(d) for v in l["liens"].values()} == b.TYPES.keys()
@@ -256,7 +273,7 @@ def test_cartes_autonomes(jeu):
             assert l["objection"] in apres and f'Texte principal** · A-{l["passage"]}' in apres
     assert "Lecture directe" in file or "lecture directe à compléter" in file
     assert "Contexte** · A-retrait" in file and "Contexte** · A-prix" in file
-    assert "Nouvelle rédaction proposée · à relire" in file
+    assert "Nouvelle rédaction proposée" not in file and "Rédaction simplifiée adoptée" in file
     assert "ne pas la ressaisir" in file
 
 
@@ -297,7 +314,7 @@ def test_pages_citoyennes(jeu):
     b.valider(*jeu)
     pages = {k: (b.ICI / nom).read_text("utf8") for k, nom in b.PAGES.items()}
     for fragment in ("retraités", "sans condition", "conserver", "pensions déjà liquidées",
-                     "actif ou déjà retraité", "le gain est nul"):
+                     "s’il cotise encore", "elle ne gagne rien"):
         assert fragment in pages["camille"]
     assert "160 trimestres" in pages["noe"] and "taux plein" in pages["noe"]
     assert "juillet" in pages["barrage"] and "août" in pages["barrage"]
@@ -309,7 +326,7 @@ def test_pages_citoyennes(jeu):
 def test_temoin_editorial_et_limite_du_schema(jeu):
     d = jeu[-1]
     page = b.rendre(d)["lectures.md"]
-    for fragment in ("À remplacement égal, le gain est nul", "aucun engagement collectif",
+    for fragment in ("part égale des 900 € de Camille, elle ne gagne rien", "aucun engagement collectif",
                      "Aucun ordre de conserver", "Aucun financement transféré",
                      "La décision négative demeure", "le même plein devient plus cher"):
         assert fragment in page
@@ -344,6 +361,15 @@ def test_integrite_des_textes_de_depart(jeu):
     for cle, m, l in b.lignes(d):
         code, i = cle.rsplit("-", 1)
         precedent = original["mesures"][code]["lectures"][int(i)-1]
+        if cle == "06-03-1":
+            # La seule substitution autorisée est celle du 1er janvier.
+            revision = {k: l[k] for k in ("sens", "objection", "effet")}
+            texte = " ".join(revision.values())
+            revue = (b.V3 / "REVUE_V3-3-post-calibration.md").read_text("utf8")
+            assert texte.replace("“conserver”", "« conserver »") in revue
+            for nom in ("README.md", "preuves.md"):
+                assert texte in (b.V3 / "lot06" / nom).read_text("utf8").replace("\n\n", " ")
+            precedent = dict(precedent, **revision)
         liens = {v: [x["raison"], x["limite"]] for v, x in l["liens"].items()}
         assert {k: v for k, v in dict(l, liens=liens).items() if k != "id"} == precedent
 
@@ -363,3 +389,221 @@ def test_paragraphe_manquant_ou_modifie(jeu):
     assert perimes(d) == {"A-vie", "I-06-05-1", "I-06-05-2"}
     with pytest.raises(ValueError, match="ambiguë"):
         originaux.extraire("vie", html + original.replace("fictive", "différente").encode())
+
+
+@pytest.fixture
+def copie(tmp_path, jeu):
+    d = jeu[-1]
+    pages = b.rendre(d)
+    for nom, texte in {**pages, "exemples.json": json.dumps(d, ensure_ascii=False)}.items():
+        (tmp_path / nom).write_text(texte, encoding="utf8")
+    return tmp_path
+
+
+def simuler(monkeypatch, copie, jeu, code, *reponses):
+    entrees = iter(["Première impression", "Test local", *reponses, ""])
+    monkeypatch.setattr("builtins.input", lambda invite: next(entrees))
+    codes = next(c for _, c in b.CARTES if c[0] == code)
+    saisir.seance(copie, jeu, codes)
+    resultat = b.lot.lire(copie / "exemples.json")
+    pages, _ = saisir.controler((*jeu[:2], resultat))
+    saisir.verifier_version(copie, resultat, pages)
+    return resultat
+
+
+def test_saisie_progressive_et_dissociation(monkeypatch, copie, jeu, capsys):
+    avant = jeu[-1]
+    apres = simuler(monkeypatch, copie, jeu, "18-04", "5", "3", "Second lien seul", "oui")
+    assert "Aperçu" in capsys.readouterr().out
+    assert b.etats(apres)[NATIONS] == "suspendre"
+    assert apres["avis"][NATIONS][:-1] == avant["avis"][NATIONS]
+    assert apres["avis"][COALITION] == avant["avis"][COALITION]
+    assert b.etats(apres)[USINE] == "conserver"
+    assert "Le type proposé reste à relire" not in b.rendre(apres)["lectures.md"].split(
+        "Second lien seul", 1)[1].split("\n\n")[0]
+    reprise = simuler(monkeypatch, copie, (*jeu[:2], apres), "18-04", "4", "4", "Pièce à revoir", "oui")
+    assert b.etats(reprise)[COALITION] == "en attente"
+    assert reprise["avis"][NATIONS] == apres["avis"][NATIONS]
+
+
+def test_saisie_en_chaine_sur_copie(monkeypatch, copie, jeu):
+    d = simuler(monkeypatch, copie, jeu, "01-02", "1", "1", "Pièce lue", "oui",
+                "2", "1", "Interprétation examinée", "oui",
+                "3", "1", "Lien retenu", "oui", "4", "3", "Lien distinct", "oui")
+    assert [b.etats(d)[c] for c in saisir.objets(d, ["01-02"])] == [
+        "confirmée", "conserver", "conserver", "suspendre"]
+    assert len(d["avis"]) == len(jeu[-1]["avis"]) + 4
+    assert "Le type proposé reste à relire" not in b.rendre(d)["relecture.md"].split(
+        b.ancre("carte-01-02"))[1].split("</details>")[0]
+
+
+def test_dependances_et_copie_absente(monkeypatch, copie, jeu, capsys):
+    for code, reponses, actifs in [
+        ("06-09", ["1", "3"], ["I-06-05-1", "I-06-05-2"]),
+        ("18-04", ["3", "3"], [COALITION, NATIONS]),
+        ("06-06", ["1", "1", "non"], ["Confirmation annulée"]),
+    ]:
+        assert simuler(monkeypatch, copie, jeu, code, *reponses) == jeu[-1]
+        message = capsys.readouterr().out.split("</summary>")[-1]
+        assert all(x in message for x in actifs)
+        if code != "06-06":
+            assert "Réviser d’abord les avis dépendants · " + ", ".join(actifs) in message
+
+
+def test_verrou_et_reexamen(monkeypatch, copie, jeu):
+    d = jeu[-1]
+    verrou = copie / ".saisie-b1.tmp"
+    verrou.touch()
+    with pytest.raises(FileExistsError):
+        simuler(monkeypatch, copie, jeu, "01-01", "1", "1", "Test", "oui")
+    assert verrou.exists() and b.lot.lire(copie / "exemples.json") == d
+    verrou.unlink()
+    d["mesures"]["18-04"]["lectures"][0]["liens"]["europe-des-nations"]["raison"] += " Correction."
+    assert perimes(d) == {NATIONS}
+    for nom, texte in {**b.rendre(d), "exemples.json": json.dumps(d)}.items():
+        (copie / nom).write_text(texte, encoding="utf8")
+    apres = simuler(monkeypatch, copie, jeu, "18-04", "5", "1", "Nouvelle lecture", "oui")
+    assert not perimes(apres) and apres["avis"][NATIONS][:-1] == d["avis"][NATIONS]
+    assert apres["avis"][NATIONS][-1]["empreinte"] != d["avis"][NATIONS][-1]["empreinte"]
+
+
+def test_file_de_reprise(jeu):
+    d = jeu[-1]
+    guide = (b.ICI / "README.md").read_text("utf8").split("## Pour une relecture")[0]
+    groupes = guide.split("### ")[1:]
+    assert len(groupes) == 3
+    cibles = set()
+    for groupe, acces, nombre in zip(groupes, ["document reçu", "403", "maintenance"], [5, 4, 1], strict=True):
+        codes = re.findall(r"relecture.md#carte-(\d\d-\d\d)", groupe.split("**Hors des dix")[0])
+        assert len(codes) == nombre
+        for code in codes:
+            objets = saisir.objets(d, next(c for _, c in b.CARTES[4:] if c[0] == code))
+            assert {b.piece(d, c[2:])["acces"] for c in objets if c.startswith("A-")} == {acces}
+            cibles.update(objets)
+    assert cibles & d["avis"].keys() == {"A-age"}
+    assert cibles - d["avis"].keys() == {c for c, e in b.etats(d).items() if e == "hors séance"}
+
+
+def test_saisie_attente_condition_et_annulation(monkeypatch, copie, jeu):
+    d = simuler(monkeypatch, copie, jeu, "12-01",
+                "1", "2", "Copie absente", "oui", "2", "1", "Sans suite", "",
+                "3", "3", "Dispositif manquant", "oui",
+                "4", "4", "Comparaison fictive", "Uniquement si explicite", "oui")
+    assert d["avis"]["A-prix"] == jeu[-1]["avis"]["A-prix"]
+    for cible in ("A-taux", "I-12-01-1", POMPE):
+        assert d["avis"][cible][:-1] == jeu[-1]["avis"][cible]
+        assert d["avis"][cible][-1]["empreinte"] == b.empreintes(d)[cible]
+    assert b.etats(d)["A-taux"] == b.etats(d)["I-12-01-1"] == "en attente"
+    assert d["avis"][POMPE][-1]["condition"] == "Uniquement si explicite"
+    assert b.rendre(d)["lectures.md"].count("Uniquement si explicite") == 2
+
+
+@pytest.mark.parametrize("modification", ["passage", "page", "autre avis"])
+def test_changement_pendant_apercu(monkeypatch, copie, jeu, modification):
+    entrees = iter(["", "Fiction", "1", "1", "Contrôlé"])
+    attendu = {}
+
+    def repondre(invite):
+        if "Taper oui" not in invite:
+            return next(entrees)
+        autre = deepcopy(jeu[-1])
+        if modification == "page":
+            (copie / "relecture.md").write_text("Carte différente", encoding="utf8")
+        else:
+            if modification == "passage":
+                autre["passages"]["edf"]["extrait"] += " Mise à jour."
+            else:
+                avis(autre, "A-edf", "en attente")
+            (copie / "exemples.json").write_text(json.dumps(autre), encoding="utf8")
+            for nom, contenu in b.rendre(autre).items():
+                (copie / nom).write_text(contenu, encoding="utf8")
+        attendu.update({p: p.read_bytes() for p in copie.iterdir()})
+        return "oui"
+
+    monkeypatch.setattr("builtins.input", repondre)
+    with pytest.raises(ValueError, match="Version modifiée"):
+        saisir.seance(copie, jeu, ["01-01"])
+    assert attendu == {p: p.read_bytes() for p in copie.iterdir()}
+
+
+def test_avis_perime_et_echec_ecriture(monkeypatch, copie, jeu):
+    d = jeu[-1]
+    avant = {p: p.read_bytes() for p in copie.iterdir()}
+    a = dict(d["avis"]["A-age"][0], motif="Autre lecture")
+    with pytest.raises(ValueError, match="Avis périmé"):
+        saisir.enregistrer(copie, jeu, b.rendre(d), "A-edf", a)
+    remplacer = Path.replace
+
+    def panne(fichier, destination):
+        if fichier.name == "exemples.json":
+            raise PermissionError("Fichier indisponible")
+        return remplacer(fichier, destination)
+
+    monkeypatch.setattr(Path, "replace", panne)
+    with pytest.raises(PermissionError):
+        simuler(monkeypatch, copie, jeu, "01-01", "1", "1", "Test", "oui")
+    assert avant == {p: p.read_bytes() for p in copie.iterdir()}
+
+
+def blocs_fictifs(d):
+    pages = b.rendre(d)
+    aller, retour = pages["lectures.md"].split(b.ancre("visions"))
+    yield pages["relecture.md"].split(b.ancre("carte-18-02"))[1].split("</details>")[0]
+    yield aller.split(b.ancre("18-02-1"))[1].split("<a id=")[0]
+    yield retour.split(b.ancre("europe-des-nations"))[1].split("[Mesure fictive]")[1].split("[Revoir ma question]")[0]
+
+
+@pytest.fixture
+def fiction(jeu):
+    d = jeu[-1]
+    s = b.piece(d, "arbitrer")
+    s.update(auteur="Auteur fictif", url="https://example.org/fiction")
+    d["passages"]["arbitrer"].update(extrait="Choisir la voie A ou B", recherche="voie", contexte="Texte fictif")
+    m = d["mesures"]["18-02"]
+    m["mesure"] = "Mesure fictive"
+    for i, l in enumerate(m["lectures"]):
+        l.update(sens="Lecture fictive", objection="Portée contestable", effet=f"Voie {'AB'[i]}")
+        l["liens"]["europe-des-nations"].update(type="divergence_contre_exemple",
+                                               raison="L’autre texte exclut ce choix.", limite="Cas fictif.")
+    b.valider(*jeu)
+    return d
+
+
+def test_divergence_et_cout_absent_sur_les_trois_vues(fiction):
+    for bloc in blocs_fictifs(fiction):
+        assert "Auteur fictif" in bloc and "**Contre-exemple · divergence**" in bloc
+        assert "aucun soutien déduit" in bloc
+        assert not re.search(r"soutien|adhésion|convergence|priorité commune|mécanisme commun",
+                             bloc.replace("aucun soutien déduit", ""), re.I)
+        assert "Coût propre non établi pour ce cas" in bloc
+        assert not re.search(r"\b0(?:[,.]0+)?\s*(?:€|Md|euros?)|coût (?:propre )?(?:nul|gratuit|0)", bloc, re.I)
+
+
+@pytest.mark.parametrize("champ,valeur", [("montant_scenario", "987,65 Md€"),
+                                         ("condition_scenario", "Si le seuil fictif est franchi")])
+def test_aucun_transfert_vers_acteur(jeu, fiction, champ, valeur):
+    m = fiction["mesures"]["18-02"]
+    l = m["lectures"][0]
+    initial = b.rendre(fiction)
+    for objet in (b.piece(fiction, "arbitrer"), m, l, l["liens"]["europe-des-nations"]):
+        objet[champ] = valeur
+        with pytest.raises(ValidationError):
+            b.valider(*jeu)
+        assert b.rendre(fiction) == initial
+        del objet[champ]
+
+
+def test_source_incomplete_et_ambiguite_apres_confirmation(jeu, fiction):
+    s = b.piece(fiction, "arbitrer")
+    s.update(lecture="extrait indexé", acces="403")
+    avis(fiction, "A-arbitrer", "en attente")
+    b.valider(*jeu)
+    for bloc in blocs_fictifs(fiction):
+        assert "extrait indexé" in bloc and "attribution non confirmée" in bloc
+        assert "ambigu" not in bloc and "Lecture provisoire" in bloc
+    s.update(lecture="texte intégral", acces="document reçu")
+    avis(fiction, "A-arbitrer", "confirmée")
+    b.valider(*jeu)
+    for bloc in blocs_fictifs(fiction):
+        assert "**confirmée**" in bloc and "texte ambigu" in bloc
+        assert "attribution non confirmée" not in bloc and "hors séance" in bloc

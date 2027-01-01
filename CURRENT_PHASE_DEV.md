@@ -1,5 +1,5 @@
-# Visions France V3 · V3-3 post-calibration soumis pour arbitrage · 31 décembre 2026
-> **État actuel** : V3-3 post-calibration remis pour arbitrage sur la clôture ; A1/A2 corrigés, A3–A7 ouverts, compréhension citoyenne non testée, aucune extension ni V3-4 et pas de mise en production.
+# Visions France V3 · V3-3 en attente de relecture · 1er janvier 2027
+> **État actuel** · V3-3 ouverte. [Dix cartes à relire](synthese/v3/b1/README.md#dix-cartes) avant décision sur la clôture limitée aux quatre thèmes. Quatorze thèmes reportés. Aucune V3-4 ni publication.
 
 > **Branche** `feat/v3-extension-spectre` · **Base protégée** `8df777d` · **Livraison initiale V3-1a** `7a93153`
 >
@@ -112,3 +112,5 @@
 - [x] **V3-3 · Vagues A et B · 31 décembre 2026** — Base `de332ec`. [B1](synthese/v3/b1/README.md) et [audit interne](synthese/v3/audit_comptes/rapport.md) remis pour arbitrage ; deux lectures Neon par chantier. 15 pièces, 18 passages, 23 usages et 41 décisions prévues, sans validation humaine ni mesure de compréhension. 67 tests ciblés A, dont 36 rejoués dans B ; 18 manifestes, 72 variantes et 72 choix P1–P4 inchangés, 113 dépendances, 109 conditions dont 28 critiques an 1. Écarts A1–A7 et calendriers 11/13 à arbitrer, aucun flux modifié. Option A, B/C ouverts, 45 fiches fermées. Pas d’extension aux 14 thèmes restants, de publication ni V3-4 ; phase non close.
 
 - [x] **V3-3 · Post-calibration et arrêt pour arbitrage · 31 décembre 2026** — Base ac5ca41. Contrats A1/A2 corrigés ; 72 échéanciers examinés, 65 comparables, besoin inférieur dans 41 cas et 7 points isolés ; A3–A7 à arbitrer. 14 cartes B1 v2, calibration du porteur sur 4 cas, 5 attributions confirmées et deux attentes ; rédaction du socle à arbitrer, compréhension citoyenne non testée. Rejeu du témoin historique isolé, 38 + 55 + 45 tests ciblés, 18 manifestes et contrôle de synthèse conformes ; 72 variantes et flux P1–P4 inchangés. Option A, B/C ouverts, 45 fiches fermées ; arrêt pour arbitrage sur la clôture, aucune extension ni V3-4 lancée, pas de mise en production.
+
+- [x] **V3-3 · B1 et arrêt avant séance · 1er janvier 2027** — [Bilan du jalon](synthese/v3/b1/bilan-preparatoire.md) `7383948` sur `40d4a32`. Saisie avec reprise, socle 06-03-1 adopté avec historique et lien suspendu, réserve I-748 maintenue. Dix cartes à relire dont cinq avec texte reçu, quatre en 403 et une en maintenance. Une contradiction Neon High. 70 tests B1, 38 contrats, 45 scénarios, 18 manifestes, synthèse et 279 renvois réussis. Deux anciens scripts 01/06 rejoués isolément après rejet par A2. 72 variantes et P1–P4 intacts. 45 fiches fermées. A hors simulation, B/C non départagé. Clôture en attente.

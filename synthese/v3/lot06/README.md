@@ -15,9 +15,9 @@
 
 [Le programme de Jean-Luc Mélenchon (LFI), lu par extrait](../vague3/sources06.md#lfi), lie le plancher à une carrière complète. Il prévoit aussi de relever le minimum vieillesse. Si les règles de ressources restent les mêmes, les revenus d’Alex comptent, même sans partage. Il faut relire le chapitre entier pour vérifier l’attribution de ces deux mesures. La condition de carrière figure bien dans l’extrait.
 
-[David Lisnard (Nouvelle Énergie)](../vague3/sources06.md#nouvelle-energie) propose de « conserver » un socle pour tous les retraités et de l’attribuer « sans condition » dès 65 ans. Camille perçoit déjà une pension. Elle fait partie du public visé. L’âge seul ne suffit pas à répondre pour quelqu’un sans pension. Quels critères seraient conservés ? Le passage ne donne aucune durée de cotisation.
+[David Lisnard (Nouvelle Énergie)](../vague3/sources06.md#nouvelle-energie) · Camille touche déjà une pension. Elle fait partie des retraités visés. Le texte annonce un socle sans condition dès 65 ans, sans préciser si une personne sans pension en bénéficierait. Le mot “conserver” ne dit pas quelles règles actuelles subsisteraient. Aucune durée de cotisation n’est indiquée.
 
-**Camille gagnerait-elle davantage ?** Si le socle remplace une part égale de ses 900 €, le gain est nul. S’il s’ajoute sans réduire ses autres droits, elle gagne. Le montant et la règle pour les pensions déjà liquidées manquent. La transition annoncée concerne la capitalisation. On ignore si Alex est encore actif ou déjà retraité et ce qui changerait pour lui.
+Si le socle remplace une part égale des 900 € de Camille, elle ne gagne rien. S’il s’ajoute à sa pension sans réduire ses autres droits, elle gagne. Il manque le montant et la règle pour les pensions déjà liquidées. Le passage sur la capitalisation ne permet pas de calculer l’effet pour Alex, dont on ignore s’il cotise encore.
 
 [Essai fictif hors simulation](preuves.md#couple) · En passant du calcul familial au calcul personnel, Camille recevrait 225 € de plus et un autre couple 225 € de moins. Nous ajustons le seuil familial pour garder la même dépense sur ces deux couples seulement. Un autre financement changerait cet arbitrage.
 

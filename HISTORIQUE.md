@@ -403,3 +403,8 @@ A1–A7 et calendriers 11/13 ouverts ; aucun flux modifié. Option A, B/C ouvert
 Base ac5ca41. A1/A2 corrigés ; 72 échéanciers examinés, 65 comparables, besoin inférieur dans 41 cas, 7 points isolés ; A3–A7 à arbitrer.
 B1 v2 : 14 cartes, calibration sur 4 cas, 5 attributions confirmées, deux attentes ; socle à arbitrer, compréhension citoyenne non testée.
 Rejeu isolé, 38 + 55 + 45 tests, 18 manifestes et synthèse conformes ; 72 variantes et P1–P4 inchangés. Option A, B/C ouverts, 45 fiches fermées ; arrêt sur arbitrage, pas d’extension, V3-4 ni mise en production.
+
+### 1er janvier 2027 · V3-3 · B1 avant relecture
+Jalon bundle 7383948 vérifié. CLI avec reprise, 70 tests B1, 38 contrats, 45 scénarios, 18 manifestes, synthèse et 279 renvois réussis. 72 variantes et P1–P4 intacts.
+Dix cartes en attente humaine, cinq textes reçus, quatre 403 et une maintenance. Une contradiction Neon High. Socle 06-03-1 adopté avec historique, lien suspendu et réserve I-748 maintenue.
+V3-3 ouverte, arrêt avant la séance et la décision sur la clôture limitée aux quatre thèmes. Quatorze thèmes reportés, 45 fiches fermées, A hors simulation, B/C non départagé. Pas de V3-4 ni publication.
