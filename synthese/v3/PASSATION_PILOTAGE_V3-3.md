@@ -8,6 +8,14 @@ Lis les [deux](../../AGENTS.md) [chartes](../AGENTS.md), l’en-tête et la fin 
 
 Si tu reprends seulement le pilotage, donne une synthèse courte, le prochain arbitrage et ta recommandation. Ne lance aucune exécution. Si le porteur t’apporte déjà une décision ou un résultat, traite-le sans lui redemander les décisions acquises. Vérifie en particulier si la clôture de V3-2 et l’ouverture de V3-3 ont été données depuis le 31 décembre, dans le dépôt ou le message.
 
+## Arbitrages validés le 1er janvier 2027 · Préparation de la clôture limitée de V3-3
+
+- **Conformité Git vérifiée.** Le commit `8ea9e8e` déjà synchronisé sur `origin/feat/v3-extension-spectre` a un arbre Git strictement identique octet par octet (`50b9780a310686740968d4e35b6d10bffb088f02`) à la livraison `87aa667` (`logs/.steps/livraisons/Visions-France-V3-3-post-calibration.bundle`).
+- **Socle de Camille (`06-03-1`, Lisnard).** Le porteur adopte la rédaction simplifiée par Astra ([REVUE_V3-3-post-calibration.md](REVUE_V3-3-post-calibration.md)), en conservant la traçabilité de sa demande de correction initiale ([CALIBRATION_V3-3_RESULTATS.md](CALIBRATION_V3-3_RESULTATS.md)) et le rapprochement vision suspendu.
+- **Comptes et réserves.** Les flux de référence `P1`–`P4` et les 72 variantes demeurent inchangés. Tout recalcul éventuel (dont les écarts d’échéanciers `P1-08`, `P3-11`, `P4-03`, `11`, `13`, `P2-18`, `P1-01` et `A3`–`A7`) est reporté à la reprise consolidée des scénarios en fin de V3. Les réserves documentaires sont maintenues, notamment `I-748` (maintenance Assemblée).
+- **Dernier lot technique V3-3 autorisé.** Outil CLI local de saisie des avis B1 v2 avec aperçu et calcul automatique d’empreinte, intégration de la rédaction Lisnard validée, tests automatisés des limites d’affichage sur cas fictifs (divergence ≠ soutien, donnée manquante ≠ 0, zéro transfert de coût/condition de scénario vers un acteur, source non vérifiée ≠ ambiguïté confirmée) et préparation groupée des 10 cartes restantes (accès directs séparés des 403/maintenances).
+- **Cap de clôture de V3-3.** Clôture méthodologique limitée aux **4 thèmes pilotes (`01`, `06`, `12`, `18`)**, sous réserve de la dernière relecture humaine des 10 cartes restantes. La couverture des 14 autres thèmes reste un objectif du projet, replanifié après les premiers enseignements de l’interface V3-4. Option A maintenue, B/C à départager avant/en entrée de V3-4 à information équivalente (ou laissé ouvert), 45 fiches réservées fermées, aucune activation ni publication.
+
 ## Périmètre actualisé le 31 décembre 2026
 
 Les [deux fils après calibration](PROMPT_V3-3-apres-calibration.md) sont remis sur la base `ac5ca41`. Lire la [revue commune et la proposition de clôture](REVUE_V3-3-post-calibration.md). 138 tests ciblés, 18 manifestes, contrôle de synthèse, témoin isolé, migration B1 et vérificateurs du pilote conformes. Aucun flux modifié.

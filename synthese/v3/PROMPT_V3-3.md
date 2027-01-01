@@ -1,8 +1,8 @@
 # V3-3 · Consolider les correspondances et les comptes
 
-**31 décembre 2026 · Arrêt après les [deux fils post-calibration](PROMPT_V3-3-apres-calibration.md).** [B1 v2](b1/consolidation-b1-v2.md) · [Contrats et échéanciers](consolidation_comptes/README.md) · [Passation](PASSATION_PILOTAGE_V3-3.md).
+**1er janvier 2027 · Arbitrages du porteur acquis.** Après vérification de conformité entre `8ea9e8e` et la livraison `87aa667`, le porteur valide : (1) la rédaction Lisnard simplifiée (`06-03-1`, avec traçabilité de la correction initiale et rapprochement suspendu) ; (2) le maintien inchangé des flux `P1`–`P4` et des 72 variantes (recalcul éventuel reporté à la reprise consolidée des scénarios) et des réserves documentaires dont `I-748` ; (3) le dernier lot technique préparatoire décrit dans [REVUE_V3-3-post-calibration.md](REVUE_V3-3-post-calibration.md) ; (4) une clôture méthodologique limitée aux 4 thèmes pilotes (`01`, `06`, `12`, `18`) sous réserve de la dernière relecture humaine des 10 cartes restantes, la couverture des 14 autres thèmes restant un objectif replanifié après les premiers enseignements de l’interface V3-4. [Passation](PASSATION_PILOTAGE_V3-3.md).
 
-**Reprise.** Attendre l’arbitrage sur la [proposition de clôture limitée](REVUE_V3-3-post-calibration.md). Les objectifs de couverture ci-dessous restent en vigueur tant que le porteur ne les a pas replanifiés. Aucune autorisation de modifier les flux de référence, d’étendre la collecte ou de lancer V3-4.
+**Reprise.** Exécuter uniquement le dernier lot technique autorisé, puis s’arrêter avant la revue humaine des 10 cartes restantes, la clôture formelle de V3-3 (`sync-docs-phase`) et l’ouverture de V3-4. Aucune modification des flux de référence, aucune collecte des 14 autres thèmes, aucune ouverture des 45 fiches réservées ni publication.
 
 ## Résultat recherché
 
